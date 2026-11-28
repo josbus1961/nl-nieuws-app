@@ -1,16 +1,52 @@
 {
- "gegenereerd": "2026-11-28T21:34:19.438Z",
+ "gegenereerd": "2026-11-28T21:59:38.539Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Kelly Osbourne noemt reacties op lichaam 'wreed'",
-    "normalized": "kelly osbourne noemt reacties op lichaam wreed",
+    "titel": "Kinderen omgekomen bij Myanmarese luchtaanvallen op school en bruiloft",
+    "normalized": "kinderen omgekomen bij myanmarese luchtaanvallen op school en bruiloft",
+    "link": "https://www.nu.nl/buitenland/6418141/kinderen-omgekomen-bij-myanmarese-luchtaanvallen-op-school-en-bruiloft.html",
+    "samenvatting": "Luchtaanvallen door het Myanmarese leger hebben zeker dertig mensen het leven gekost. Onder hen zijn ook kinderen. De aanvallen volgen kort nadat het Internationaal Gerechtshof Myanmar in een historische veroordeling schuldig bevond aan genocide.",
+    "datum": "2026-11-28T21:53:40.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/zb9xr9aatafw_sqr256/1802/0/3603/3603/kinderen-omgekomen-bij-myanmarese-luchtaanvallen-op-school-en-bruiloft.jpg"
+   },
+   {
+    "titel": "Kyiv legt mediabeperkingen op in verslag over Russische aanvallen",
+    "normalized": "kyiv legt mediabeperkingen op in verslag over russische aanvallen",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5667759/kyiv-legt-mediabeperkingen-op-verslag-over-russische-aanvallen",
+    "samenvatting": "Oekraïne legt de media beperkingen op in het publiceren van details over de gevolgen van Russische aanvallen op kritieke infrastructuur. President Volodymyr Zelensky heeft een decreet daartoe ondertekend.",
+    "datum": "2026-11-28T21:48:21.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/11/28/ANP-576633575.jpg?itok=sSpoNFvJ&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Video | Bokser Kraus slaat tegenstander knock-out met snoeiharde leverstoot",
+    "normalized": "video bokser kraus slaat tegenstander knock out met snoeiharde leverstoot",
+    "link": "https://www.nu.nl/332734/video/bokser-gradus-kraus-slaat-tegenstander-knock-out-met-snoeiharde-leverstoot.html",
+    "samenvatting": "",
+    "datum": "2026-11-28T21:39:05.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ojkxes7ap83x_sqr256/225/0/1080/1080/bokser-gradus-kraus-slaat-tegenstander-knock-out-met-snoeiharde-leverstoot.jpg"
+   },
+   {
+    "titel": "Kelly Osbourne over reacties op gewichtsverlies: 'Nog nooit zo wreed behandeld'",
+    "normalized": "kelly osbourne over reacties op gewichtsverlies nog nooit zo wreed behandeld",
+    "link": "https://www.nu.nl/achterklap/6418149/kelly-osbourne-over-reacties-op-gewichtsverlies-nog-nooit-zo-wreed-behandeld.html",
+    "samenvatting": "Kelly Osbourne is niet te spreken over reacties op haar lichaam die ze kreeg na de dood van haar vader Ozzy Osbourne. In een interview met The Telegraph uit ze haar verbazing over hoe \"wreed\" mensen waren, omdat ze flink was afgevallen.",
+    "datum": "2026-11-28T21:32:39.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/k5sxh7fancmp_sqr256/264/0/1944/1944/kelly-osbourne-over-reacties-op-gewichtsverlies-nog-nooit-zo-wreed-behandeld.jpg"
+   },
+   {
+    "titel": "Kelly Osbourne blikt terug op 'wrede' reacties op haar lichaam na de dood van haar vader Ozzy",
+    "normalized": "kelly osbourne blikt terug op wrede reacties op haar lichaam na de dood van haar vader ozzy",
     "link": "https://www.rtl.nl/boulevard/artikel/5667758/kelly-osbourne-noemt-reacties-op-lichaam-wreed",
-    "samenvatting": "Kelly Osbourne is niet te spreken over de reacties op haar lichaam na de dood van haar vader, heavymetalzanger Ozzy Osbourne. In een interview met The Telegraph uit ze haar verbazing over hoe \"wreed\" mensen waren, omdat ze flink was afgevallen. \"Ik ben nog nooit zo wreed behandeld. En op een moment ",
+    "samenvatting": "Kelly Osbourne (42) is niet te spreken over de reacties op haar lichaam na de dood van haar vader, heavymetalzanger Ozzy Osbourne. In een interview met The Telegraph uit ze haar verbazing over hoe 'wreed' mensen waren, omdat ze flink was afgevallen.",
     "datum": "2026-11-28T21:20:16.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP281126105-1.jpg?itok=ElCoeMb4&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP060926134-1.jpg?itok=pv_TPVz3&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Gradus Kraus imponeert opnieuw met knock-out in bokspartij om Europese titels",
@@ -166,15 +202,6 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/11/26/Split%20bzv.jpg?itok=M1xuMUZb&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1200&amp;cropHeight=675&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Video | Márquez springt net op tijd van brandende motor vlak voor sprintrace",
-    "normalized": "video marquez springt net op tijd van brandende motor vlak voor sprintrace",
-    "link": "https://www.nu.nl/332730/video/marquez-springt-net-op-tijd-van-brandende-motor-vlak-voor-start-sprintrace.html",
-    "samenvatting": "",
-    "datum": "2026-11-28T19:37:02.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/nfpxrrha24i9_sqr256/124/1/867/867/marquez-springt-net-op-tijd-van-brandende-motor-vlak-voor-start-sprintrace.jpg"
-   },
-   {
     "titel": "PSV wint ruim van Go Ahead dankzij goals Van Bommel en reddingen Kovár",
     "normalized": "psv wint ruim van go ahead dankzij goals van bommel en reddingen kovar",
     "link": "https://www.nu.nl/voetbal/6418129/psv-wint-ruim-van-go-ahead-dankzij-goals-van-bommel-en-reddingen-kovar.html",
@@ -245,33 +272,6 @@
     "datum": "2026-11-28T18:47:26.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=b90629e5-242c-425a-a88b-0e3367e81438"
-   },
-   {
-    "titel": "Nederlanders met 72 kilo wiet in bagage opgepakt op luchthaven Boedapest",
-    "normalized": "nederlanders met 72 kilo wiet in bagage opgepakt op luchthaven boedapest",
-    "link": "https://www.nu.nl/buitenland/6418128/nederlanders-met-72-kilo-wiet-in-bagage-opgepakt-op-luchthaven-boedapest.html",
-    "samenvatting": "Twee Nederlanders zijn deze week gearresteerd op de luchthaven van Boedapest nadat bleek dat er in totaal meer dan 72 kilo wiet in bagage zat. Beide verdachten zitten nog vast, meldt de Hongaarse politie in een verklaring.",
-    "datum": "2026-11-28T18:42:19.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/pcgx92nakl4w_sqr256/179/2/1198/1198/nederlanders-met-72-kilo-wiet-in-bagage-opgepakt-op-luchthaven-boedapest.jpg"
-   },
-   {
-    "titel": "Domenik en Ferenc uit Married at First Sight brengen samen boek en single uit",
-    "normalized": "domenik en ferenc uit married at first sight brengen samen boek en single uit",
-    "link": "https://www.rtl.nl/boulevard/video/80c0efd5-4cc7-4f75-a5fd-c01f5fcba6df/domenik-en-ferenc-uit-married-first-sight",
-    "samenvatting": "Domenik Romano (53) en Ferenc Damen (47) hebben grootse plannen! Het 'Married At First Sight'-koppel opent zaterdag een nieuwe winkel in Hilversum. En alsof dat nog niet genoeg is, komt er ook een boek aan en de twee werken aan eigen single. RTL Boulevard ging langs.",
-    "datum": "2026-11-28T18:42:14.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=80c0efd5-4cc7-4f75-a5fd-c01f5fcba6df"
-   },
-   {
-    "titel": "Vraagtekens rond huwelijk van Clen V. maken moordzaak nog ingewikkelder",
-    "normalized": "vraagtekens rond huwelijk van clen v maken moordzaak nog ingewikkelder",
-    "link": "https://www.rtl.nl/boulevard/video/a8de2651-6d08-47be-a4af-41db875e7af5/vraagtekens-rond-huwelijk-van-clen-v-maken",
-    "samenvatting": "Afgelopen maart wordt de 40-jarige Leonie dood aangetroffen in bad van haar huis in Amsterdam-Zuid. Haar man Clen V. zit sindsdien al maanden vast op verdenking van moord. Hoewel er volgens het Openbaar Ministerie meerdere aanwijzingen zijn, blijft hard bewijs vooralsnog uit. Zaterdag komt Het Paroo",
-    "datum": "2026-11-28T18:39:30.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=a8de2651-6d08-47be-a4af-41db875e7af5"
    }
   ],
   "binnenland": [
@@ -548,6 +548,24 @@
   ],
   "buitenland": [
    {
+    "titel": "Kinderen omgekomen bij Myanmarese luchtaanvallen op school en bruiloft",
+    "normalized": "kinderen omgekomen bij myanmarese luchtaanvallen op school en bruiloft",
+    "link": "https://www.nu.nl/buitenland/6418141/kinderen-omgekomen-bij-myanmarese-luchtaanvallen-op-school-en-bruiloft.html",
+    "samenvatting": "Luchtaanvallen door het Myanmarese leger hebben zeker dertig mensen het leven gekost. Onder hen zijn ook kinderen. De aanvallen volgen kort nadat het Internationaal Gerechtshof Myanmar in een historische veroordeling schuldig bevond aan genocide.",
+    "datum": "2026-11-28T21:53:40.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/zb9xr9aatafw_sqr256/1802/0/3603/3603/kinderen-omgekomen-bij-myanmarese-luchtaanvallen-op-school-en-bruiloft.jpg"
+   },
+   {
+    "titel": "Intieme gesprekken van miljoenen chatbotgebruikers dreigen verkocht te worden",
+    "normalized": "intieme gesprekken van miljoenen chatbotgebruikers dreigen verkocht te worden",
+    "link": "https://nos.nl/l/2641455",
+    "samenvatting": "Een opmerkelijke veiling staat dinsdag op het programma in Amerika: chatbot Character.AI wil de gesprekken van 21 miljoen accounts verkopen bij een veiling. Het bedrijf achter de chatbot heeft namelijk faillissement aangevraagd. Bij de verkoop zal ook data van zo'n twee miljoen kinderen aangeboden w",
+    "datum": "2026-11-28T21:36:39.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/6/X/h/4/m/tsmqndLh3bEn1grkqkpHMrmbgpHpiq6PRG1FrLt/0x375x4000x2250-1024x576.webp"
+   },
+   {
     "titel": "Tien doden bij aanvallen op Oekraïne, Rusland onderschept recordaantal drones",
     "normalized": "tien doden bij aanvallen op oekraine rusland onderschept recordaantal drones",
     "link": "https://www.nu.nl/spanningen-oekraine/6418131/tien-doden-bij-aanvallen-op-oekraine-rusland-onderschept-recordaantal-drones.html",
@@ -782,15 +800,6 @@
     "foto": "https://images.cdn.nos.nl/3/D/3/1/9/s/f4637aBqBG7GafNG3LDt8EbqNMQvnGh7ehFM6iW/34x10x2256x1269-1024x576.webp"
    },
    {
-    "titel": "Britse ITV News toont beelden van live aangestuurde aanslag in VK vanuit Irak",
-    "normalized": "britse itv news toont beelden van live aangestuurde aanslag in vk vanuit irak",
-    "link": "https://nos.nl/l/2641328",
-    "samenvatting": "Er zijn beelden opgedoken waarop te zien is hoe een aanslag in Londen, waarbij brand werd gesticht, live wordt aangestuurd vanuit een loods in de Iraakse hoofdstad Bagdad. De Britse televisiezender ITV News heeft de beelden in handen gekregen. Op de beelden is te zien hoe een man via een videogespre",
-    "datum": "2026-11-27T22:27:48.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/A/D/P/i/i/XVPNiLqybYP8cP9wGQ27JgA7gYaLvnTWDVkTdKL/8x421x3984x2241-1024x576.webp"
-   },
-   {
     "titel": "74-jarige man uit Gouda overleden bij auto-ongeluk in Tanzania, vrouw gewond",
     "normalized": "74 jarige man uit gouda overleden bij auto ongeluk in tanzania vrouw gewond",
     "link": "https://www.nu.nl/buitenland/6418051/74-jarige-man-uit-gouda-overleden-bij-auto-ongeluk-in-tanzania-vrouw-gewond.html",
@@ -807,15 +816,6 @@
     "datum": "2026-11-27T20:52:24.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/beix7hdagp8x_sqr256/831/0/2224/2224/nederlander-die-als-hitler-in-het-openbaar-verschijnt-veroordeeld-in-duitsland.jpg"
-   },
-   {
-    "titel": "Iranoorlog die een maand moest duren gaat tiende maand in",
-    "normalized": "iranoorlog die een maand moest duren gaat tiende maand in",
-    "link": "https://www.nu.nl/midden-oostenconflict/6418007/iranoorlog-die-een-maand-moest-duren-gaat-tiende-maand-in.html",
-    "samenvatting": "De Amerikaans-Israëlische oorlog tegen Iran, die ongeveer een maand moest duren, gaat zijn tiende maand in. De onderhandelingen zitten muurvast. Washington lijkt geen doordachte exitstrategie te hebben en in Teheran maken revolutionaire hardliners de dienst uit.",
-    "datum": "2026-11-27T20:18:02.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/spwxqqfay7c9_sqr256/177/0/1872/1872/iranoorlog-die-een-maand-moest-duren-gaat-tiende-maand-in.jpg"
    }
   ],
   "politiek": [
@@ -1274,13 +1274,22 @@
   ],
   "sport": [
    {
+    "titel": "Bellingham weggestuurd na schwalbe tijdens thuisnederlaag Real Madrid in La Liga",
+    "normalized": "bellingham weggestuurd na schwalbe tijdens thuisnederlaag real madrid in la liga",
+    "link": "https://www.nu.nl/voetbal/6418148/bellingham-weggestuurd-na-schwalbe-tijdens-thuisnederlaag-real-madrid-in-la-liga.html",
+    "samenvatting": "Real Madrid heeft zaterdag een misstap in La Liga begaan. Vijf dagen na de 5-1-zege op PSV in de Champions League ging de grootmacht thuis onderuit tegen Deportivo Alavés: 1-2. Jude Bellingham kreeg een tweede gele kaart vanwege een schwalbe.",
+    "datum": "2026-11-28T21:55:21.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/vy6x66ja2ufs_sqr256/300/0/1339/1339/bellingham-weggestuurd-na-schwalbe-tijdens-thuisnederlaag-real-madrid-in-la-liga.jpg"
+   },
+   {
     "titel": "Problemen Red Bull nog niet opgelost, blijkt in Qatar: 'Krijgen balans niet op orde'",
     "normalized": "problemen red bull nog niet opgelost blijkt in qatar krijgen balans niet op orde",
     "link": "https://nos.nl/l/2641454",
     "samenvatting": "De serie van negen podiumplaatsen op rij voor Max Verstappen zou in Qatar zomaar ten einde kunnen komen. Na een tegenvallende zesde plek in de kwalificatie klaagde de Nederlander over de slechte balans in zijn auto. \"We krijgen die balans maar niet op orde\", legde Verstappen uit tegen Sky Sports. \"O",
     "datum": "2026-11-28T21:30:32.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/C/1/W/m/F/Zn9U3xpbcvkWVyZRs9uYS4go9VUBGH24iiSmih9/8x4x3984x2241-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/4/C/1/W/m/F/Zn9U3xpbcvkWVyZRs9uYS4go9VUBGH24iiSmih9/532x355x3360x1890-1024x576.webp"
    },
    {
     "titel": "Van Gerwen en Zonneveld naar kwartfinales Players Championship Finals",
@@ -1481,13 +1490,13 @@
     "foto": "https://images.nu.nl/m/wy0xqjjay5t1_sqr256/926/0/3992/3992/verstappen-opnieuw-ver-achter-mercedes-in-derde-vrije-training-gp-qatar.jpg"
    },
    {
-    "titel": "Live | Eredivisie | Sparta maakt gelijk in vermakelijke tweede helft tegen Cambuur",
-    "normalized": "live eredivisie sparta maakt gelijk in vermakelijke tweede helft tegen cambuur",
-    "link": "https://www.nu.nl/voetbal/6418115/eredivisie-sparta-maakt-gelijk-in-vermakelijke-tweede-helft-tegen-cambuur.html",
+    "titel": "Live | Eredivisie | Cambuur en Sparta delen punten na vermakelijke tweede helft",
+    "normalized": "live eredivisie cambuur en sparta delen punten na vermakelijke tweede helft",
+    "link": "https://www.nu.nl/voetbal/6418115/eredivisie-cambuur-en-sparta-delen-punten-na-vermakelijke-tweede-helft.html",
     "samenvatting": "Goedendag en welkom bij dit liveblog! Hier hou ik (Bram Schutte) je op de hoogte van al het Eredivisie-voetbal. Veel plezier!",
     "datum": "2026-11-28T15:02:19.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/czsxz4laorew_sqr256/250/0/4000/4000/eredivisie-sparta-maakt-gelijk-in-vermakelijke-tweede-helft-tegen-cambuur.jpg"
+    "foto": "https://images.nu.nl/m/j9zxlv9a04gi_sqr256/222/0/2359/2359/eredivisie-cambuur-en-sparta-delen-punten-na-vermakelijke-tweede-helft.jpg"
    },
    {
     "titel": "Márquez ontvlucht rokende motor in zijn laatste weekend en wordt dertiende in sprintrace",
@@ -1533,15 +1542,6 @@
     "datum": "2026-11-28T12:46:18.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/4/F/P/6/v/kQaNxfm3hvL9hUvrJYFjzWrpkZNn9mwZPP6SByd/1212x413x2784x1566-1024x576.webp"
-   },
-   {
-    "titel": "In beeld | Volle tribunes bij Ajax, Feyenoord laat zich kort zien voor Klassieker",
-    "normalized": "in beeld volle tribunes bij ajax feyenoord laat zich kort zien voor klassieker",
-    "link": "https://www.nu.nl/voetbal/6418099/volle-tribunes-bij-ajax-feyenoord-laat-zich-kort-zien-voor-klassieker.html",
-    "samenvatting": "Ajax heeft zaterdagochtend voor afgeladen tribunes de laatste training voor De Klassieker afgewerkt. Enkele duizenden fans kwamen op de training af, waar veel vuurwerk werd afgestoken.",
-    "datum": "2026-11-28T12:07:02.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/fsbxjn0ab73a_sqr256/369/0/2358/2358/volle-tribunes-bij-ajax-feyenoord-laat-zich-kort-zien-voor-klassieker.jpg"
    }
   ],
   "cultuur": [
@@ -1982,6 +1982,15 @@
     "foto": ""
    },
    {
+    "titel": "Google moet bouw Belgisch datacenter stilleggen",
+    "normalized": "google moet bouw belgisch datacenter stilleggen",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaERvcjJLWmNyZEtUdS1vbkxWSGdnWi1aVkVoeHZWa0lfczhELVNVZTJOOXJtSkp4MURPVDN4el9zbDQ5SVVjeWt3ZDFBY0JTX1lINDF6OWtCTHhRSUNsX0Z4b3U4SnBzMkxmOENnRFNKX0pLUzZJVWprUGlrb1REb1Ntam1pMkE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-28T15:35:38.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Noors staatsfonds verzet zich tegen megabeloning Musk bij Tesla",
     "normalized": "noors staatsfonds verzet zich tegen megabeloning musk bij tesla",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX29FREdPNWppS2JMSjJPd0FKUzc1MmpxeWlfSkpXZF9kc3htSGotMGFrcTBjcFVtTEFncDV0QzV1b1pQNFFfN0ZpWk5sN21JTlRVbnRvaFV6d1J3ck9RMzdWRm9mUV9adDdBaktfTnN4a2c5SWdaUmJkVjNScWZSdjNQS1FjWkExS0lXcVRCZm9ZbUp3d0hRVHktb08?oc=5",
@@ -2169,15 +2178,6 @@
     "datum": "2026-11-27T18:03:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Jongedame nagekeken na ongeval 's-Gravenpolder",
-    "normalized": "jongedame nagekeken na ongeval s gravenpolder",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRVBWN19hZTRPNHQxN1B1dHhlemNxeXctcnl1a05zN19LWDdXN3h3RnpPaS10YWZnNkhOS3o0R3VOZzFITy1GV19IQkVIeEpmRlZaZXkxSWhjb2VxNEphVTZnaFhJbkxiSUp4MU9mVURXOW8tTGhLTU5KNnZSRmhCYWM3el9UY1JheURNRg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-27T17:57:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
@@ -2191,9 +2191,9 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.40/cmV2aXNpb25zLzQ4OTY5NjAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz10d3hCM25IY0VuRzVYckdwa1VUMklGaVZQVUR6RVVnUm9FaiUyQndGVDBzS3clM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
-    "titel": "Matěj Kovář geeft verklaring voor bijzonder shirt: &#39;Ik leek op Spiderman&#39;",
-    "normalized": "matej kovar geeft verklaring voor bijzonder shirt 39 ik leek op spiderman 39",
-    "link": "https://www.omroepbrabant.nl/nieuws/6036631/matj-kova-geeft-verklaring-voor-bijzonder-shirt-ik-leek-op-spiderman",
+    "titel": "Spiderman-tenue Matěj Kovář gesprek van de dag: &#39;Is mijn favoriete tenue&#39;",
+    "normalized": "spiderman tenue matej kovar gesprek van de dag 39 is mijn favoriete tenue 39",
+    "link": "https://www.omroepbrabant.nl/nieuws/6036631/spiderman-tenue-matj-kova-gesprek-van-de-dag-is-mijn-favoriete-tenue",
     "samenvatting": "PSV won zaterdagavond met 4-0 van Go Ahead Eagles , maar na de wedstrijd ging het veel over keeperstenue van Matěj Kov&aacute;ř. De keeper van PSV werd 'man of the match' en moest maar liefst tien keer een bal stoppen. Zelf zag hij er de humor wel van in. &#xD;&#xA; Normaliter zien we de keeper van ",
     "datum": "2026-11-28T21:01:00.000Z",
     "bron": "Omroep Brabant",
@@ -2825,18 +2825,18 @@
     "foto": ""
    },
    {
-    "titel": "Grote brand in schuur aan Kerkeboomgaardstraat in Kwadendamme, heg vat ook vlam",
-    "normalized": "grote brand in schuur aan kerkeboomgaardstraat in kwadendamme heg vat ook vlam",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmFlTTlkNWtLWUVNaE5pdlhfa2JhcnRwLVk3alZHMEQySkdMNzFfZ2haYVlfQnZSZ3QyVFFmXzhrVksxSXNic0dDUDdGcktXeGwwNmFoWDJ1RV8tZ2xWMzEwYV9iYzl5VTFRcVAzbVpXSHZSMFM5TkR5WnN3bzF6aXI0RG9kbVJ2ek0xU0R6YkhSQzJKelJGRjBkZTlrbjlYOWc0am84U2NQQ2gwRG9pbkpoanVvWFlSN0NINFRoMVdzLW9Z?oc=5",
+    "titel": "Grote brand Kerkeboomgaardstraat Kwadendamme",
+    "normalized": "grote brand kerkeboomgaardstraat kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTktTN0FnOUhEeWRiR2Z0aEIzVE5tYzdyd1lyMlJjNTBxVkJzSXc3VjBMLUc3dlFYbktlQ01FZVdzdjdYX3pQd1Q5bzZpWTE2c01aZEpMQVRobHpFUlh1U1NrS0Y0X0l4MWNkcFBBc1JGUkkwbThFcTRYckV1eEFodWZOV19RRmc1eExV?oc=5",
     "samenvatting": "",
     "datum": "2026-06-16T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Grote brand Kerkeboomgaardstraat Kwadendamme",
-    "normalized": "grote brand kerkeboomgaardstraat kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTktTN0FnOUhEeWRiR2Z0aEIzVE5tYzdyd1lyMlJjNTBxVkJzSXc3VjBMLUc3dlFYbktlQ01FZVdzdjdYX3pQd1Q5bzZpWTE2c01aZEpMQVRobHpFUlh1U1NrS0Y0X0l4MWNkcFBBc1JGUkkwbThFcTRYckV1eEFodWZOV19RRmc1eExV?oc=5",
+    "titel": "Grote brand in schuur aan Kerkeboomgaardstraat in Kwadendamme, heg vat ook vlam",
+    "normalized": "grote brand in schuur aan kerkeboomgaardstraat in kwadendamme heg vat ook vlam",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmFlTTlkNWtLWUVNaE5pdlhfa2JhcnRwLVk3alZHMEQySkdMNzFfZ2haYVlfQnZSZ3QyVFFmXzhrVksxSXNic0dDUDdGcktXeGwwNmFoWDJ1RV8tZ2xWMzEwYV9iYzl5VTFRcVAzbVpXSHZSMFM5TkR5WnN3bzF6aXI0RG9kbVJ2ek0xU0R6YkhSQzJKelJGRjBkZTlrbjlYOWc0am84U2NQQ2gwRG9pbkpoanVvWFlSN0NINFRoMVdzLW9Z?oc=5",
     "samenvatting": "",
     "datum": "2026-06-16T07:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2991,7 +2991,7 @@
    {
     "titel": "Huisdieren verbrand of vergiftigd, mannen die alles overheersen: vrouwen bij Orange the World-wandeling vertellen schokkende verhalen",
     "normalized": "huisdieren verbrand of vergiftigd mannen die alles overheersen vrouwen bij orange the world wandeling vertellen schokkende verhalen",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUWpHMEkweHB6OEJHbFVKUkwzSklWajZDOTBjQjV4TWRvMV9wcHdHUmNMbV9LRVV3VWJxTkVCYnk3MVJKeXRIWGRIMnIwT00tdmRzbjRkMU1pbTRoTVJ2NV9Na1hjeVpCa211OGJWQVNOUHJGS2ZvZDVTZEg0WnlPUFZTS041Mk5rNkM1ZkFNYWJrTWxCRDNnVjNlQVQ3SWhGTXdmdE5VMVlWT2NsdXh4dTZFQXhXOU1ZdFhSbEYyQk9aYl95VGxheFU0VjdUZC1XQjEtTU1xX0ZLTDVqYUlwVkFhbm4tbHQ2dk1sMXlVektrWGNMTEFITUQzOVZNUU0?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUms5ekdLVjd4TXNRYXRFNk5RVmtQTTFlSlNaZzQtZzM3Z3lKVzlCTmdyT2RFUUhQZWZiaExlUlZoZElQbnhNeno5NXNvSkRxZU9WWHZIX1lHQWhTVXFJaF85OVpzb3F1aW5jRWdUZUh6REkySU1uYjVwbXZ5ejhCdUxqMnVFbFYtaUxRVHZKVWxxQmJUYlN3cWsxWncyZnE1MFhMZjNsMU4ybkZCbEhIRHlyUW8tODJCeTU4M0NWRW83NXVFVE1sNHFTQ1FPSW1welZUV0Vjem84QmVMUzlSS2o4djNKRmNtS3d3S0ZkWVVET3dmV1EwN3FFX3dMUER6WFhicHVjbw?oc=5",
     "samenvatting": "",
     "datum": "2026-11-28T17:13:00.000Z",
     "bron": "Google Nieuws",
