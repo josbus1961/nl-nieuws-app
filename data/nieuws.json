@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-11-28T22:24:59.986Z",
+ "gegenereerd": "2026-11-28T22:50:20.868Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Dominique De Groen wint De Bronzen Uil, lezersprijs voor Perquin",
+    "normalized": "dominique de groen wint de bronzen uil lezersprijs voor perquin",
+    "link": "https://www.rtl.nl/boulevard/artikel/5667763/dominique-de-groen-wint-de-bronzen-uil-lezersprijs-voor-perquin",
+    "samenvatting": "Schrijver Dominique De Groen heeft De Bronzen Uil gewonnen, voor de beste Nederlandstalige debuutroman. De Vlaamse dichteres won zaterdag de prijs voor het boek Corpus Britney, meldt de organisatie. Eerder bracht De Groen vier dichtbundels uit.",
+    "datum": "2026-11-28T22:43:38.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP281126116-1.jpg?itok=xTEBc_r7&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Cambuur en Sparta houden elkaar in evenwicht: 2-2",
     "normalized": "cambuur en sparta houden elkaar in evenwicht 2 2",
@@ -263,15 +272,6 @@
     "datum": "2026-11-28T19:06:23.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/E/K/k/d/F/eApfTQXjvqhjzzdbeBERTcjWQFhpR71Sy6HDb8t/173x261x3568x2007-1024x576.webp"
-   },
-   {
-    "titel": "Verstappen wordt geklopt door Hadjar en start GP Qatar als zesde, pole Russell",
-    "normalized": "verstappen wordt geklopt door hadjar en start gp qatar als zesde pole russell",
-    "link": "https://www.nu.nl/formule-1/6418132/verstappen-wordt-geklopt-door-hadjar-en-start-gp-qatar-als-zesde-pole-russell.html",
-    "samenvatting": "Max Verstappen heeft zich zaterdag als zesde gekwalificeerd voor de Grand Prix van Qatar. De Nederlander had het de hele sessie lastig en moest ook zijn teamgenoot Isack Hadjar voor zich dulden. George Russell pakte poleposition.",
-    "datum": "2026-11-28T19:02:21.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/yfyxfadaobv7_sqr256/775/8/3992/3992/verstappen-wordt-geklopt-door-hadjar-en-start-gp-qatar-als-zesde-pole-russell.jpg"
    }
   ],
   "binnenland": [
@@ -1292,13 +1292,13 @@
     "foto": "https://images.cdn.nos.nl/8/F/V/E/x/q/kCxS7UuLiCt6WwF9BodQTQhmbwSQfCSGvSC9BQr/7x517x3200x1800-1024x576.webp"
    },
    {
-    "titel": "Bellingham weggestuurd na schwalbe bij thuisnederlaag Real Madrid in La Liga",
-    "normalized": "bellingham weggestuurd na schwalbe bij thuisnederlaag real madrid in la liga",
-    "link": "https://www.nu.nl/voetbal/6418148/bellingham-weggestuurd-na-schwalbe-bij-thuisnederlaag-real-madrid-in-la-liga.html",
-    "samenvatting": "Real Madrid heeft zaterdag een misstap in La Liga begaan. Vier dagen na de 5-1-zege op PSV in de Champions League ging de grootmacht thuis onderuit tegen Deportivo Alavés: 1-2. Jude Bellingham kreeg een tweede gele kaart vanwege een schwalbe.",
+    "titel": "Bellingham weggestuurd na schwalbe tijdens thuisnederlaag Real Madrid in La Liga",
+    "normalized": "bellingham weggestuurd na schwalbe tijdens thuisnederlaag real madrid in la liga",
+    "link": "https://www.nu.nl/voetbal/6418148/bellingham-weggestuurd-na-schwalbe-tijdens-thuisnederlaag-real-madrid-in-la-liga.html",
+    "samenvatting": "Real Madrid heeft zaterdag een misstap in La Liga begaan. Vijf dagen na de 5-1-zege op PSV in de Champions League ging de grootmacht thuis onderuit tegen Deportivo Alavés: 1-2. Jude Bellingham kreeg een tweede gele kaart vanwege een schwalbe.",
     "datum": "2026-11-28T21:55:21.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/vy6x66ja2ufs_sqr256/300/0/1339/1339/bellingham-weggestuurd-na-schwalbe-bij-thuisnederlaag-real-madrid-in-la-liga.jpg"
+    "foto": "https://images.nu.nl/m/vy6x66ja2ufs_sqr256/300/0/1339/1339/bellingham-weggestuurd-na-schwalbe-tijdens-thuisnederlaag-real-madrid-in-la-liga.jpg"
    },
    {
     "titel": "Problemen Red Bull nog niet opgelost, blijkt in Qatar: 'Krijgen balans niet op orde'",
@@ -1451,7 +1451,7 @@
     "samenvatting": "Excelsior heeft zaterdag een nipte zege op Telstar in de Eredivisie geboekt. Aymen Sliti bezorgde de thuisploeg vlak voor tijd de overwinning met een fraaie zweefduik: 1-0. SC Cambuur en Sparta Rotterdam speelden in een vermakelijk duel gelijk: 2-2.",
     "datum": "2026-11-28T17:25:10.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/biux0boa7zjl_sqr256/117/0/709/709/excelsior-wint-van-telstar-na-zweefduik-sliti-sparta-toont-veerkracht-bij-cambuur.jpg"
+    "foto": "https://images.nu.nl/m/pkax4doabyea_sqr256/663/0/2361/2361/excelsior-wint-van-telstar-na-zweefduik-sliti-sparta-toont-veerkracht-bij-cambuur.jpg"
    },
    {
     "titel": "Sliti kopt Excelsior in zouteloos duel langs Telstar en richting linkerrijtje",
@@ -1508,13 +1508,13 @@
     "foto": "https://images.nu.nl/m/wy0xqjjay5t1_sqr256/926/0/3992/3992/verstappen-opnieuw-ver-achter-mercedes-in-derde-vrije-training-gp-qatar.jpg"
    },
    {
-    "titel": "Live | Teruglezen | Cambuur en Sparta delen punten na vermakelijke tweede helft",
-    "normalized": "live teruglezen cambuur en sparta delen punten na vermakelijke tweede helft",
-    "link": "https://www.nu.nl/voetbal/6418115/teruglezen-cambuur-en-sparta-delen-punten-na-vermakelijke-tweede-helft.html",
+    "titel": "Live | Eredivisie | Cambuur en Sparta delen punten na vermakelijke tweede helft",
+    "normalized": "live eredivisie cambuur en sparta delen punten na vermakelijke tweede helft",
+    "link": "https://www.nu.nl/voetbal/6418115/eredivisie-cambuur-en-sparta-delen-punten-na-vermakelijke-tweede-helft.html",
     "samenvatting": "Goedendag en welkom bij dit liveblog! Hier hou ik (Bram Schutte) je op de hoogte van al het Eredivisie-voetbal. Veel plezier!",
     "datum": "2026-11-28T15:02:19.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/j9zxlv9a04gi_sqr256/222/0/2359/2359/teruglezen-cambuur-en-sparta-delen-punten-na-vermakelijke-tweede-helft.jpg"
+    "foto": "https://images.nu.nl/m/j9zxlv9a04gi_sqr256/222/0/2359/2359/eredivisie-cambuur-en-sparta-delen-punten-na-vermakelijke-tweede-helft.jpg"
    },
    {
     "titel": "Márquez ontvlucht rokende motor in zijn laatste weekend en wordt dertiende in sprintrace",
@@ -1973,15 +1973,6 @@
     "foto": ""
    },
    {
-    "titel": "Lezing oud-Boekelnaar Willem van Zeeland",
-    "normalized": "lezing oud boekelnaar willem van zeeland",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObjVuQmppRWREU0NvTGZrNDNNcFVPYjBqMUZVeENTNjlib0NCaDlhaWVPRnY1eTRQOXNtY0NLNjluWE4xdkJ3cVU0M3ZhR2RINEpYTDlLQjB3LWdvYVBaZ1ViaHJGRU91NWlzM2FEN0pNdno3YTdNSDdTOWgxYVVlNlplb09McFdlcEc2STBacUxNeWxBUmJQeg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-28T16:42:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Google moet bouw Belgisch datacenter stilleggen",
     "normalized": "google moet bouw belgisch datacenter stilleggen",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaERvcjJLWmNyZEtUdS1vbkxWSGdnWi1aVkVoeHZWa0lfczhELVNVZTJOOXJtSkp4MURPVDN4el9zbDQ5SVVjeWt3ZDFBY0JTX1lINDF6OWtCTHhRSUNsX0Z4b3U4SnBzMkxmOENnRFNKX0pLUzZJVWprUGlrb1REb1Ntam1pMkE?oc=5",
@@ -2014,6 +2005,15 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM0syQlpPRUF0eWpqZWJSY1JyQTV1Q3ZwRzB6NTRFTkFScVJEWF9FVi1KWlM2VC1KUDhZYUVMQ1E3TzVKZHFxZ1I1NmMwbHQ1LTNYWlRYQVpzUkc5cUxpT1I5dWlBODF6V01IbjhGLXFDaDR2RWFfamc1S1pDT2FKR2Q2QUxwZE5WM1ZiN0lQUWpnT3VtSk9IeEN3?oc=5",
     "samenvatting": "",
     "datum": "2026-11-28T14:43:19.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Twee ernstig gewonden bij ongeval in Kapelle",
+    "normalized": "twee ernstig gewonden bij ongeval in kapelle",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONXJnUzFMSG4yQmRxVzFxbHdxRE85YmtGTExub3hraTAxOW9qbU1DNjU3bGRucFBPb0tsSzJQa2lFTGNRMDBXX2xxcHI1UFU4MFpDT1ZCeHJZVk1nRVRERmFqdXdMb2RGMkpvVVVKem8xdHRvd290TDduQXBXTmM1X2FWby16elR2UGJTdi1mSldjQQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-28T12:27:25.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2108,15 +2108,6 @@
     "foto": ""
    },
    {
-    "titel": "Twee ernstig gewonden bij ongeval in Kapelle",
-    "normalized": "twee ernstig gewonden bij ongeval in kapelle",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRVJ5cEFHQ3ZTX0JkOHlIcENvWWRLdGNsdXdaeUJ2VXctSUhuS196X0pJV0owZmRWQlFENkJEM1VMWTd6NG5WemNYWVRSN0pkQnBjOHlJX1gtZEJfaXF4QTVhbjV0XzhEUFhHamUwV29DU1dGVHFCWVJrc3lfTjh6bjBFU0RicElaODNSbGk2ZmNmMUhlSy1J?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-28T05:41:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Zeeuwse bevolking blijft de komende jaren fors groeien, aantal 80-plussers verdubbelt bijna",
     "normalized": "zeeuwse bevolking blijft de komende jaren fors groeien aantal 80 plussers verdubbelt bijna",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeS01alo4VGx1SDZEX0EtMWM1WkhWTWJUR2MtVVVoMFhEdlBpTFNhRG9QVkcyNVUtTkhSZmgxUlY4ZXVDb3F2X1B5eFUwU0d1bzNad080aWxQcHVlMnh1eTFTZmcyZnAwTkw2ck5JWUloUnNkTjJ5VVZaODdHMHlUZUh4WW9sUVJhVEZOT3VoQ3VXNWNBdS1mN0tQdGZVbXNmRHFob2tBQ1lyZVhBTEtETG8xd2k2WmR2YVU4VEE2dmNicmktVjd2YzY0OA?oc=5",
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUlVDUzlyTkJ2VHlEaEQ4b1Jpa1NEb2U2akdGSjRTa01YYnlGcV9zMzNubkU2REJMaUU5a1Q0NnNJTnYySl9vcERzbklxWUdCTE9fd1lPSXFlaWVHNmdaVU1ZU01ZMFRNRGE3OTdaNlR1UmVBTnlQdmpIRXNULVNVREozOGN3alFHWUkzN1dWcTNWanNBNGVicm5hUFVrTnNYMkd2Mkc1d25rR0k5ajYwVEZnQzljX2FBdVdLMTlOMU5RMm11LWc?oc=5",
     "samenvatting": "",
     "datum": "2026-11-27T18:03:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Jongedame nagekeken na ongeval 's-Gravenpolder",
+    "normalized": "jongedame nagekeken na ongeval s gravenpolder",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRVBWN19hZTRPNHQxN1B1dHhlemNxeXctcnl1a05zN19LWDdXN3h3RnpPaS10YWZnNkhOS3o0R3VOZzFITy1GV19IQkVIeEpmRlZaZXkxSWhjb2VxNEphVTZnaFhJbkxiSUp4MU9mVURXOW8tTGhLTU5KNnZSRmhCYWM3el9UY1JheURNRg?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-27T17:57:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2481,6 +2481,15 @@
     "foto": ""
    },
    {
+    "titel": "Student agrarische hogeschool (22) uit Kwadendamme overleden in Dronten",
+    "normalized": "student agrarische hogeschool 22 uit kwadendamme overleden in dronten",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTE44WjROR1dnNWEwczM5RXZQSWpoODlKaGszR2R3SzBxQjktZ253UFJnTS1hNGhhZFJhTnU4RUJFR0ljLTFveXRndjVMNHpBdWE3eDE1Rk14aTVEdjFvRmtlY0hjM08tZE1zNm1PTzdVVV9hUjJTUDQzZTdScFFNVm1SaXhGalA1TTQwcHdWSDVibndURkx1bkZxVTcyR3JBejJpZ0hZWVNqUQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-20T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Zeeuwse plaatsnamen en dorpswapens op komborden Borsele",
     "normalized": "zeeuwse plaatsnamen en dorpswapens op komborden borsele",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDJfS0o2WFZIWWg5RXRQZk5mcVlGamlzTk52Y1FCSDctSmJPVXNDMjFQYWRNay1ya2pteEdmRFF6MFpOcFUyaGFHSHRDbGg5cF85LUR5UXIxa2ZhcVgyMTN3eXhvbzJ1d28xal9jMGpTQTg4SnI4bXpLbFFnLWFKSFNHbEx1QXdLOGlRaDluZ0lZbGliYlhtWFJHYkpGSXU1N2c?oc=5",
@@ -2668,15 +2677,6 @@
     "datum": "2026-03-02T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Misschien wordt deze kandidaat de jongste wethouder ooit in Borsele",
-    "normalized": "misschien wordt deze kandidaat de jongste wethouder ooit in borsele",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcUhwUDlFUEN0QmdOVVRIUkx3NDcwNUxIMWxheE94MmpnZzAzTGZ4Z3JtS0NXYUxCNjZDRWlpWGI5U0VXeXNwaGg0SkRkZnFSNl9aQ2JTWXhtaTBnUzhrSDRrcC1sVTBxNHFyd1hmV3FWbEhoRHNkUlY2aHE4THFvWGE4VXFlM1dPb2xITlFqMjdmUUtZSER2b3dTLWh4Y0k0VXFINDJuTUxOSWNMT0FrWjRR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-02-16T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "kwadendamme": [
@@ -2712,7 +2712,7 @@
     "normalized": "student agrarische hogeschool 22 uit kwadendamme overleden in dronten",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTE44WjROR1dnNWEwczM5RXZQSWpoODlKaGszR2R3SzBxQjktZ253UFJnTS1hNGhhZFJhTnU4RUJFR0ljLTFveXRndjVMNHpBdWE3eDE1Rk14aTVEdjFvRmtlY0hjM08tZE1zNm1PTzdVVV9hUjJTUDQzZTdScFFNVm1SaXhGalA1TTQwcHdWSDVibndURkx1bkZxVTcyR3JBejJpZ0hZWVNqUQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-20T09:11:04.000Z",
+    "datum": "2026-11-20T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3025,15 +3025,6 @@
     "foto": ""
    },
    {
-    "titel": "Blauw-Wit Heren 1 blijft koploper na grote zege op SBU",
-    "normalized": "blauw wit heren 1 blijft koploper na grote zege op sbu",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGE3YlotYjkzMzh1NzdoRUVFMDJYSzRyTVIzcGctd1EtcHhCNjZLM2ZIY1pXNFoxcVFsdHNpSnphcTVaV1FUUXRuWEk2Tkw0ajU2TGtzQ0FPRy1IQi02WFJ2LTZLQmtvS2pDdGdjREl3aC1sa2JtY2F5WWp3UzhTTlRfbERhblpzRnZNZmhWRGdpZ3F6LURCZGp6cllHTFp5QjV0SzQ1dGFFQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-28T09:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Stroomstoring op Jasmijnberg in Roosendaal opgelost",
     "normalized": "stroomstoring op jasmijnberg in roosendaal opgelost",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUnh0aVhCZVI2UzFjQmY1RFpUenlGMDVDdElhSURHWWxjWkx2V1VOcVdvMDBjbHd4VXp4UWVVMHp5R0JqSjBDNWlyYnBPYVh5VW9NR1lodG5DRjNaVmF2RTVQbnBDY0gzNGV4cXN4T2N5b1A4Y0dDd0k2VGFMMVZsdmp6UW9GT2k1aDZOMVZkRTl6bFNId2c?oc=5",
@@ -3072,27 +3063,9 @@
    {
     "titel": "Man uit Roosendaal belt politie voor discussie over beschimmeld brood: ‘Bel ons niet voor dit soort kinderachtige ruzies’",
     "normalized": "man uit roosendaal belt politie voor discussie over beschimmeld brood bel ons niet voor dit soort kinderachtige ruzies",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTTFFMWkyT1dGb1BXRE1jZGZ2X3FTLXpDc0p5Q2JmU3AyTTg0MW1JM1hfTVpZN2o0eThVbkxHLXd1bTltQkZ5SDgwYWFIU1gxRmx0bzRjWGUzRnRCOC1xZ0ZnLV9IZGhVMVAtV1V6WjZLYmdNQWt0UXRETmJtUTBiQ2pjZ1owbE1QQVYxd3JPdGRGOXFoUEVRbVIyUGxuNHk0dzByRzB4N045S25wckpkZkY1WERKSE9DMzhEa3BRWmxVSUJWMmxiTHZCUS1zWUlaVzNZZG5NZUJ6TUNBOEVhS0tFcVVRcWJxVkE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUHNzb2YxaGJJR2ZyUVcxaU5xSmRWTTE2QnZuMlA3SGZBZ19GbFZEdERXaGFDbnp6alpzdkx3REstVWFJYldfbW5TM3ZiU2E0UlU2b0d3Y1NwOGxaakJsbFBEZFdmQk16Y05fQUFxaVBOb2pveXgwSHlNeU1BT0g1LVVrRnk1LUhuekVYZThhSjA5VUdaeXozS2dDQ3AwRlE0YjZhMFE3VU1vMFpfMUpuOWwyYnRQM3JpNEctRWQyNDFfRkJFV2pCRWVqSjBDOVJYRkU3RVBMY21TVEZLRlpuek53N1Y2Y1pBSUFxWmpKSDRwX0ZzZ0E?oc=5",
     "samenvatting": "",
     "datum": "2026-11-27T17:50:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "The Pack Junior danst zich naar EK Hiphop 2027",
-    "normalized": "the pack junior danst zich naar ek hiphop 2027",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOEkzcEdWem1NTUZvNEdHQ1drc0h6dUJUbnNzNGtrbEl3RXFocU9IV2dLOEhVemQxTnlTOTFhSXVoMUtDS2hkSVVRNmk3TTI4c3pRMHZ2RnZpVXNLWDk4MTZackJrVWhtbEVkcnRYVlVmUXFMXzZ4QmhQbXF4bnVGRFlwS2xHbElkYXhRU3RDaTlvN21TWDcw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-27T17:06:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Huisgenoten hebben ruzie om beschimmeld brood en schakelen politie in",
-    "normalized": "huisgenoten hebben ruzie om beschimmeld brood en schakelen politie in",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVktxbzdyczE0LUpvZkhYc3FnWkhudWNQeXlCQS1ZblhnRHZOWVphU21lZWE2V2ZIeEpJTFNacjVYWmdOWmR3N3NzVkJ6MHNOYzhuZEdVZVpvTGJBbnUza042NU42VGI0cFZHYnJMNnNHQXRlbWNrN0REbHJsWWVfUmJ2TkcwRS13SHVGSk5FdnJ4Zy1yUDRYc2dFNjhYamFZbFVHbXc1MXRReXBDTEF5aXE3Yw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-27T16:33:31.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3102,15 +3075,6 @@
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPelpkN1N6QXMyVUVCd3BLM2VrbkEzdmd2MHpycXRmM05xUnB5bjczczlyZWV6TkNNOERrQ09oNUtYZElUcVV5UzBwXy1xQ29PS0VBUnEtN1lCQlpOLUdvRGVfQXdIRzhFaVUtaXhPYTJKRFpvUmhxZksxaEpSV2htc2gxYkw1SS13Y21lMGZOMTNuWlRuclh3UVA2QVFPYUpPTll3V1VPUUk0VThpVlp4RGd5TDVsUXozV3lpdDBhejg5eGxuYkNySQ?oc=5",
     "samenvatting": "",
     "datum": "2026-11-27T16:01:14.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Natuurijs-app laat zien waar je nu al kunt schaatsen, en welke van de 641 ijsbanen echt open is",
-    "normalized": "natuurijs app laat zien waar je nu al kunt schaatsen en welke van de 641 ijsbanen echt open is",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00aDdNNlVkX25waThwb0tGZktkOFFVaFBkcS1peWlkeXlfaWtrQk9mcGtwSlRFSDhQTmEya0w4RW9PclByaEF1blpUSFNfZG1PQ042V0V5S3V5MnlhYWpkU0lBXzE2bzB6QU1pUmxpLTlZZWJGUDQ2V09zOGE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-27T14:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3133,20 +3097,20 @@
     "foto": ""
    },
    {
-    "titel": "Nieuwbouw Bravis officieel van start met slaan van palen",
-    "normalized": "nieuwbouw bravis officieel van start met slaan van palen",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcTFLcHFkYnVXN01pTF9zUGpwcFY2aVZ3VS1FX1NobTU4Q1lZOFJUcGprT2o4OElabHZvR1dlYUE5SUlSY3I5Q0RDWnh1WDd3dXZCS3J1ZTFkTTdJTDl3Vm1IWmFEb1NlYlJ6Nk9BOHZlXzhVWEN4OXVLWVVaa1lsQXNhSTdrb2tuMGNjd3NJcTg3RjFaQUd6VHJFZTQ1NENhLTdJ?oc=5",
+    "titel": "Kunstwerk De Kaart van Thuis onthuld in Roosendaal",
+    "normalized": "kunstwerk de kaart van thuis onthuld in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSE1wRURNc0ltLU5wRjNFQkUxdXhHc3hXaThuQjBYaGRQTzZ4WmI3VFdBajFmS3laNlF3ZVhnRm5ldTkxclprSFNDX3dxdW1PRHBiWlZfdkpmVkJTb3kwNnZ6X3lHeWVfRFFWZnlNdVJsTFlQRWxjLTlqTnFrRks5bHRpTzdlV1hfNHRwd1hiVC1WYVVJRzREMzFDaTF3RXM4ZG42Q0pQNA?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-27T10:33:19.000Z",
+    "datum": "2026-11-27T11:05:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Feestelijke opening van winkel op de SDW Plataan",
-    "normalized": "feestelijke opening van winkel op de sdw plataan",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNHFCVnRxMXBYNzJhb1JLWGZPMnkxSTBJOUMtT1dSVkQ3VWduV1Z2SXJSS1h5eUJGQjJodXA4Wi11T2dyd3JTNEZ4d3UzWFpHTTRRMWpLcEVTZWYxU1BhckV0RnN6Q1FaSnd0RlFwTlFOX2lWRXJfWDdGcVFzYTdScjItcmhhOTlHdnRCeg?oc=5",
+    "titel": "Ongeval met letsel op A58 in Roosendaal",
+    "normalized": "ongeval met letsel op a58 in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWFMxdEFRemE2WUxRV2Eyc1NROGlselFfOHYxV0lpbHotejF6XzNWQ0NRUUw1YUdSSktVSlBHN2thVEhXakU1OUVSSVRfUDUxZ3dTSXV6eDEwU1J1WVFOUVRRaE9aMFBsZnp2czZTYXhhYThkX1dmZkZIN2YzaUNUUU9sVy0xazVrVEVST3FZcG9lNGM?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-27T09:38:14.000Z",
+    "datum": "2026-11-26T23:22:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3156,15 +3120,6 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUjkzb2RkQTBGX3dFMTRQdjVOamxHb1ktaWJDOHU3endjcnBSVWtxOUNzaHlrV2pHTzROMmtienRqNWlmX25MS0RfNDlKYzl3TXFqX3gxX3V3a215ZENOeURYOVNPQ0dSRFlZRGVQQS0yUWxCU0ZwRGZLOVZwVWtiNEtRcXRqQjNIbE9GSzUyRlFOUGRSRm5FYTNCY3k1eDIyUWU4?oc=5",
     "samenvatting": "",
     "datum": "2026-11-26T19:58:19.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Bouw nieuw Bravis ziekenhuis op De Bulkenaar officieel begonnen",
-    "normalized": "bouw nieuw bravis ziekenhuis op de bulkenaar officieel begonnen",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeURWYU15bnU5YTdTZHdaZnBFdHdfa2ZicktBaERkQTE0SnFOeUtCTk9kMXZ2cTNVQno3emZmb2p4S3lXTXNneU9IOGptZXFwcWkxMFdyZUNNSWFZQUNDS0hhUTNaaENFWi03RGxGVk5aM3NoMVVtQWFfWHpQbTJpZG5zWWZJY2Z1d0k2OU1wVl9hR2xidDlXcEtGOXU3SEN6UUE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-26T19:45:33.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3187,11 +3142,29 @@
     "foto": ""
    },
    {
+    "titel": "Roosendaalse uitvoerder van fatale aanslag Tarwekamp ‘stond slechts op de uitkijk’: ‘Tegenover u zit geen moordenaar’",
+    "normalized": "roosendaalse uitvoerder van fatale aanslag tarwekamp stond slechts op de uitkijk tegenover u zit geen moordenaar",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeHFGd3VwSEsyUkd4TDVJcjVEQ2hpZWdVODhMZHNwRmRtTEgtYnpWTm1tZ0JrdGc1cmh5ZEZqNXFTN0ZMclBsVHE2ZzJLX1htX195UGVVcTZ3U19pWVl3V0VuVXBiUjJpUFdlMkhYR2xMMEFOeGdGV21fMTdhYWdFM0ltaGJNX1BoOUtubGppSnUzaDZfWFhPaUdnc2VGRjNSMkFEeUhiZU8xbWktNWJ0WER4S1BlM0M3azh2NF9lNHJqVHlSWW1lcGtvV0Z1QkFHQTkybFhSUHlJSkdyalFvZzBWNTJ6WmhGR0FBMTZ3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-26T16:25:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Het grote aftellen is begonnen in Roosendaal: Bravis zegt nu écht te bouwen, al is die eerste paal niet de eerste",
     "normalized": "het grote aftellen is begonnen in roosendaal bravis zegt nu echt te bouwen al is die eerste paal niet de eerste",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOci1Pc25hUnB6cnNaSE50VmxxWm5NVkhiY3l1ZEwyVFZEaXJvQ296UjZ5Tmw3V0JMdTZyb1dySkswY1NzZ3h6NkpodEM2TWdjdGhFeE1IWjdmbVhseFFWYjJZUXktS1RLT0Y0bmpGdVBXM3czS3ZCbnBBMlJ5UkxuUVc0UG5xeE4xN1hUTHJKdDRmZ3hCNFBoWlNPaGF3LXM1ZUh3aXUxTWtvbW9xbGhmRmk5dWlQYTFKZnR6TS1hZlgyZnFCNTZTRlpHV3RKTVdVdF9qMmFvRk9tRUl0SEFTdUpFSWlRNTYwcVhET0RB?oc=5",
     "samenvatting": "",
     "datum": "2026-11-26T16:24:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "België ziet trend: arbeidsmigranten voor Brabant zorgen in Vlaanderen voor overlast",
+    "normalized": "belgie ziet trend arbeidsmigranten voor brabant zorgen in vlaanderen voor overlast",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYURDcDZKekt1enp0YzdwRUd4N0hHX3JoQTN0d20xUXBQWk5aM3Blb3BTalpVUDFKRDI0enVtVkxnNTdIYzU3VHh4eVNmcE1UcXdtOWlIem9STnVXVWtSQ0dSYWM0TjRkb19MYlEwS0VhQjVoYVljdm14blNkbWRncVJTXy1rMjA1ZUl3S2tzY3VleFVOaUJFbVdDMTNCa1N5WGpRYldTaHBOSkthWjI0OEVkeGJUT1gwa0RvbUVEZWRVc0k?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-26T15:04:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3216,9 +3189,36 @@
    {
     "titel": "The Cosmic Carnival speelt Fleetwood Mac-tribute in Roosendaal",
     "normalized": "the cosmic carnival speelt fleetwood mac tribute in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQnIxVUhudVBSbUNoM2ZJVXhHbnZNZjlJUU5uYzBzd2Q2dkc0N1BtbmxfNkdFbTc3OU90MzVnR042RlFOQXFEQ2NJQU1fU2kxVU44bmRJX05iLUk4RHNyRlpZdzdRNnlFOFpUNm95TVF4S3o3U2Rfa2U2SWw5dlppeTJxazJMTXN0cUV5djY2bTc2OGlUc2t4SGlCczZuRW5xbDQxdw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGZLaE5ibjdDTjNudmdpdVV1RTI4WHFvd0FQTEItVWptSWdyeGlMb09uRV9CZlloX1JFM3RIYndrYXBjRWdmREdmazVOQUlXRjl4NEl1RnRIc2xaOTJfSnlJeHZSb1Bwb0FkT0l0cVVQcm00S09SMXAtX2lWek9WUE1ET2lROHBQa1RSMVlBRnVhNGxFYUhHT0VoRkpTenpwSFhNX0VTcG02RGc?oc=5",
     "samenvatting": "",
     "datum": "2026-11-26T12:27:28.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Drie dagen hinder door werkzaamheden rond station Roosendaal",
+    "normalized": "drie dagen hinder door werkzaamheden rond station roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMGZmRGZreGRBSkFYS3U5U1ZVQVNhSGtLbUJNLS1yYmZ1cFhURnNQRGhNVFMwbXI3RGNCU2VNamtrakF6NVlKa0RIYjU5ZFdWcGM0eGRrOE9kQ01kd1Q3b0Q0QUdKOVhPdzFOWDN4b2M2QjdMTzlkWWhPbGMzZVdwUWdfZ0F3dGNzbjdNYmt4NmdhdDJkSzdzVm9SSDdwYTZicXd4cG5UTQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-26T12:24:50.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Ook Roosendaal kleurt oranje in strijd tegen femicide",
+    "normalized": "ook roosendaal kleurt oranje in strijd tegen femicide",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMXVXNTVhZ0dNdmY5dnJ1eWtPTW5tdjZUdFc0NENoMkRQU0NLZ3BUVmtQSkk2MkJIbm96WGpUeXMtbGJOdGd2bEdxbUhRcTJ4d2xvNlBnSzFhWGxsWDFqNktFVWpWazVyWFBqY1ktbVIxS0tvWTB4cTZyTVd0eXktaHJFb3UwSTBnam8yR3NBbGFpNWpLOVhWeHJKRW1nR1Mt?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-26T12:03:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Geen treinen tussen Breda en Roosendaal",
+    "normalized": "geen treinen tussen breda en roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fVV94VGs0NEtJQVBsblB1QUlhQ3UxbWkwX1lRSXhsQ2ZoRTZGeERnS0tsZUwydGFBcGM4OW5BTEE3WEtQdTRLOV9oT3RaSDdMcEc0QllUeUNRRmtuemZ0cjVJWmRiS2JadGFBa0FubDctZjdzNy1LStIBfkFVX3lxTE1UcXRxTGlzeFdTZHN1azVFMDE4YWdqNHUxbWR5YmtIcUZHb293RVhvaVkyM1p1SU1Mam1IbVk5aEJOUTZXYUFSc05FS3ZCSmRNdkhlTnhmRkowQWlpOHdYOXM4enoxanVsUDc0Q3lvSU5VOWRXZ2E3RXhpVWhuZw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-26T11:27:54.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
