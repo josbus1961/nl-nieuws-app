@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-11-29T14:03:08.518Z",
+ "gegenereerd": "2026-11-29T14:28:29.557Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Demonstratie in Albanië loopt uit de hand",
+    "normalized": "demonstratie in albanie loopt uit de hand",
+    "link": "https://www.rtl.nl/nieuws/buitenland/video/59fb7cb3-87c0-4700-8674-2ba8f1906b41/demonstratie-albanie-loopt-uit-de-hand",
+    "samenvatting": "In de Albanese hoofdstad Tirana zijn demonstranten slaags geraakt met de politie. De betogers zijn boos over vermeende corruptie binnen de regering en eisen het vertrek van premier Edi Rama.",
+    "datum": "2026-11-29T14:04:19.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/11/29/thumb.jpg?itok=Z66qLHKN&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Wallonië legt bouw datacenter Google stil om onduidelijkheid vergunning",
     "normalized": "wallonie legt bouw datacenter google stil om onduidelijkheid vergunning",
@@ -29,15 +38,6 @@
     "datum": "2026-11-29T13:55:10.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP291126083-1.jpg?itok=A4HMUewp&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "RTL bevestigt vervolg op De Frogers nog niet",
-    "normalized": "rtl bevestigt vervolg op de frogers nog niet",
-    "link": "https://www.rtl.nl/boulevard/artikel/5667820/rtl-bevestigt-vervolg-op-de-frogers-nog-niet",
-    "samenvatting": "RTL en Videoland hebben nog geen nieuws over een tweede seizoen van de realityserie De Frogers. Kijkanalist Tina Nijkamp meldde zondag op Instagram dat er een tweede seizoen van de serie in de maak zou zijn.",
-    "datum": "2026-11-29T13:50:31.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP291126082-1.jpg?itok=I5NgypQE&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Klassieker later begonnen na door Feyenoord afgestoken vuurwerk",
@@ -83,15 +83,6 @@
     "datum": "2026-11-29T13:16:39.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/11/29/ANP-576979473.jpg?itok=-P-ZE7Ym&amp;offsetX=0&amp;offsetY=84&amp;cropWidth=1277&amp;cropHeight=718&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Nieuwe Fockers-film weet Hunger Games niet in te halen",
-    "normalized": "nieuwe fockers film weet hunger games niet in te halen",
-    "link": "https://www.rtl.nl/boulevard/artikel/5667815/nieuwe-fockers-film-weet-hunger-games-niet-te-halen",
-    "samenvatting": "De nieuwe Hunger Games-film blijft het goed doen in de Amerikaanse bioscopen. De prequel over het personage Haymitch die in de jaarlijkse Hunger Games moet vechten, blijft ook na drie weken de best bezochte film in de VS. Sunrise on the Reaping, zoals de subtitel van The Hunger Games 6 luidt, blijft",
-    "datum": "2026-11-29T13:14:34.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP291126075-1.jpg?itok=JeAULBf3&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Slachtoffer schietpartij N11 is 17-jarige jongen, verdachten komen uit Turkije",
@@ -166,7 +157,7 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP291126069-1.jpg?itok=aF0humzm&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Washington Post: 'Iran gebruikte Starlink voor aanvallen in Midden-Oosten'",
+    "titel": "Washington Post: Iran gebruikte Starlink voor aanvallen in Midden-Oosten",
     "normalized": "washington post iran gebruikte starlink voor aanvallen in midden oosten",
     "link": "https://nos.nl/l/2641511",
     "samenvatting": "Iran heeft gebruikt gemaakt van het satellietnetwerk Starlink voor aanvallen op Amerikaanse militaire bases in het Midden-Oosten. Dat meldt de Washington Post op basis van anonieme bronnen. Volgens de krant gaat het om raket- en droneaanvallen van Iran in maart, die als vergelding werden uitgevoerd ",
@@ -272,9 +263,27 @@
     "datum": "2026-11-29T10:42:35.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/qznxrafar4va_sqr256/705/0/2852/2852/eredivisie-feyenoord-maakt-meteen-1-1-tegen-ajax-in-heerlijke-openingsfase.jpg"
+   },
+   {
+    "titel": "Willem-Alexander ontsteekt kerstboom en laat Huis ten Bosch stralen",
+    "normalized": "willem alexander ontsteekt kerstboom en laat huis ten bosch stralen",
+    "link": "https://www.rtl.nl/boulevard/entertainment/artikel/5667797/huis-ten-bosch-heeft-weer-kerstboom-koning-ontsteekt",
+    "samenvatting": "Paleis Huis ten Bosch heeft sinds zondag weer een kerstboom voor de deur. In een filmpje dat de Rijksvoorlichtingsdienst (RVD) zondag heeft verspreid, is te zien hoe de metershoge boom voor de trap van het paleis wordt geplaatst. De beelden worden omlijst met een vrolijk kerstmuziekje.",
+    "datum": "2026-11-29T10:37:39.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/11/29/WILLEMKONING.jpg?itok=lR-ufRem&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Dollemansrit over afgesloten N65, wegwerkers springen net op tijd weg",
+    "normalized": "dollemansrit over afgesloten n65 wegwerkers springen net op tijd weg",
+    "link": "https://nos.nl/l/2641531",
+    "samenvatting": "Een automobilist heeft aan het begin van de middag voor levensgevaarlijke situaties gezorgd op de N65 tussen Vught en Tilburg. Ondanks een wegafsluiting vanwege werkzaamheden reed de man ter hoogte van Helvoirt met hoge snelheid de weg op. Meerdere wegwerkers en verkeersregelaars moesten opzij sprin",
+    "datum": "2026-11-29T14:27:18.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/H/F/M/g/w/JA1Sv34vetjZdngzCEc5XeC7sYWDyWTMh36GvMF/8x102x1904x1071-1024x576.webp"
+   },
    {
     "titel": "Straatpastor met bakfiets op zoek naar daklozen in Rotterdam: 'Geen agenda'",
     "normalized": "straatpastor met bakfiets op zoek naar daklozen in rotterdam geen agenda",
@@ -294,13 +303,13 @@
     "foto": "https://images.cdn.nos.nl/8/G/a/e/i/Z/Hcz67GADgRn5HaApteW1FcYGvuHNQ1QEJRw1yet/280x215x2112x1188-1024x576.webp"
    },
    {
-    "titel": "Gewonde inzittende van schietpartij op N11 is jongen (17) uit Den Haag",
-    "normalized": "gewonde inzittende van schietpartij op n11 is jongen 17 uit den haag",
-    "link": "https://www.nu.nl/binnenland/6418177/gewonde-inzittende-van-schietpartij-op-n11-is-jongen-17-uit-den-haag.html",
-    "samenvatting": "Bij de schietpartij op een rijdende auto op de N11 is zaterdag een zeventienjarige jongen uit Den Haag gewond geraakt. De aangehouden verdachten zijn drie mannen uit Turkije.",
+    "titel": "Gewonde van schietpartij op N11 is zeventienjarige jongen uit Den Haag",
+    "normalized": "gewonde van schietpartij op n11 is zeventienjarige jongen uit den haag",
+    "link": "https://www.nu.nl/binnenland/6418177/gewonde-van-schietpartij-op-n11-is-zeventienjarige-jongen-uit-den-haag.html",
+    "samenvatting": "Bij de schietpartij op een rijdende auto op de N11 bij Zoeterwoude is zaterdag een zeventienjarige jongen uit Den Haag gewond geraakt. De aangehouden verdachten zijn drie mannen uit Turkije.",
     "datum": "2026-11-29T13:09:28.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/eqxxyexazf8d_sqr256/0/0/1600/1600/gewonde-inzittende-van-schietpartij-op-n11-is-jongen-17-uit-den-haag.jpg"
+    "foto": "https://images.nu.nl/m/eqxxyexazf8d_sqr256/0/0/1600/1600/gewonde-van-schietpartij-op-n11-is-zeventienjarige-jongen-uit-den-haag.jpg"
    },
    {
     "titel": "Fietsster zwaargewond na aanrijding in Tilburg, automobilist slaat op de vlucht",
@@ -535,15 +544,6 @@
     "datum": "2026-11-28T06:20:58.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/F/7/K/u/e/88YYxJQbhcKLteqWUJ499abZ4YNqSUNJhRBnKfB/733x349x3168x1782-1024x576.webp"
-   },
-   {
-    "titel": "Wekdienst 28/11: Partijcongres VVD • World Tour shorttrack in Shanghai",
-    "normalized": "wekdienst 28 11 partijcongres vvd world tour shorttrack in shanghai",
-    "link": "https://nos.nl/l/2641337",
-    "samenvatting": "Goedemorgen! Vandaag komen in Den Bosch de leden van de VVD bijeen voor het partijcongres. En in Shanghai wordt de World Tour shorttrack geschaatst. Eerst het weer: Vandaag is het droog met eerst ruimte voor de zon, later komt vanuit het westen wat meer bewolking. De maxima liggen tussen 1 en 3 grad",
-    "datum": "2026-11-28T05:41:05.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/A/T/o/u/9/pv4qR9X8G7jw7xBm2fRL2jht4wc1y1q9xB3RQYB/8x4x1904x1071-1024x576.webp"
    }
   ],
   "buitenland": [
@@ -557,13 +557,13 @@
     "foto": "https://images.cdn.nos.nl/2/H/D/r/c/Y/8CbLaDnbZNyETRQdWrAGcohkSN3fTDYUbaAGj5L/8x156x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Griekse kustwacht redt ruim 1.000 migranten tijdens 'moeilijkste dagen dit jaar'",
-    "normalized": "griekse kustwacht redt ruim 1 000 migranten tijdens moeilijkste dagen dit jaar",
-    "link": "https://www.nu.nl/buitenland/6418181/griekse-kustwacht-redt-ruim-1000-migranten-tijdens-moeilijkste-dagen-dit-jaar.html",
-    "samenvatting": "Griekenland zag dit weekend een piek in het aantal migranten dat Kreta bereikte of van zee gered werd. Bij verschillende reddingsacties haalde de kustwacht meer dan duizend vluchtelingen van zee.",
+    "titel": "Griekse kustwacht redt ruim duizend migranten tijdens 'moeilijkste dagen dit jaar'",
+    "normalized": "griekse kustwacht redt ruim duizend migranten tijdens moeilijkste dagen dit jaar",
+    "link": "https://www.nu.nl/buitenland/6418181/griekse-kustwacht-redt-ruim-duizend-migranten-tijdens-moeilijkste-dagen-dit-jaar.html",
+    "samenvatting": "Griekenland zag dit weekend een piek in het aantal migranten dat Kreta bereikte of van zee werd gered. De kustwacht haalde meer dan duizend vluchtelingen van zee bij verschillende reddingsacties.",
     "datum": "2026-11-29T13:57:46.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/m32xfava7qye_sqr256/242/0/3872/3872/griekse-kustwacht-redt-ruim-1000-migranten-tijdens-moeilijkste-dagen-dit-jaar.jpg"
+    "foto": "https://images.nu.nl/m/m32xfava7qye_sqr256/242/0/3872/3872/griekse-kustwacht-redt-ruim-duizend-migranten-tijdens-moeilijkste-dagen-dit-jaar.jpg"
    },
    {
     "titel": "Illegale bijeenkomst met 800 auto's leidt tot ravage op Belgisch vliegveld",
@@ -572,10 +572,10 @@
     "samenvatting": "Een illegale bijeenkomst met auto's op het vliegveld van het Belgische Oostmalle heeft in de nacht van zaterdag op zondag tot flinke schade geleid. Naar schatting kwamen tweeduizend autoliefhebbers met achthonderd auto's bijeen, meldt onder meer VRT .",
     "datum": "2026-11-29T13:08:03.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/tqfxdc8aio9l_sqr256/47/0/1080/1080/illegale-bijeenkomst-met-800-autos-leidt-tot-ravage-op-belgisch-vliegveld.jpg"
+    "foto": "https://images.nu.nl/m/yklxzntajzkb_sqr256/343/0/1080/1080/illegale-bijeenkomst-met-800-autos-leidt-tot-ravage-op-belgisch-vliegveld.jpg"
    },
    {
-    "titel": "Washington Post: 'Iran gebruikte Starlink voor aanvallen in Midden-Oosten'",
+    "titel": "Washington Post: Iran gebruikte Starlink voor aanvallen in Midden-Oosten",
     "normalized": "washington post iran gebruikte starlink voor aanvallen in midden oosten",
     "link": "https://nos.nl/l/2641511",
     "samenvatting": "Iran heeft gebruikt gemaakt van het satellietnetwerk Starlink voor aanvallen op Amerikaanse militaire bases in het Midden-Oosten. Dat meldt de Washington Post op basis van anonieme bronnen. Volgens de krant gaat het om raket- en droneaanvallen van Iran in maart, die als vergelding werden uitgevoerd ",
@@ -1002,19 +1002,19 @@
   ],
   "economie": [
    {
-    "titel": "Bezoek van docenten aan neonazistisch kooigevecht leidt niet meteen tot ontslag",
-    "normalized": "bezoek van docenten aan neonazistisch kooigevecht leidt niet meteen tot ontslag",
-    "link": "https://www.nu.nl/economie/6418001/bezoek-van-docenten-aan-neonazistisch-kooigevecht-leidt-niet-meteen-tot-ontslag.html",
+    "titel": "Baan kwijt na bezoek aan nazistisch kooigevecht? 'De vraag of het strafbaar is'",
+    "normalized": "baan kwijt na bezoek aan nazistisch kooigevecht de vraag of het strafbaar is",
+    "link": "https://www.nu.nl/economie/6418001/baan-kwijt-na-bezoek-aan-nazistisch-kooigevecht-de-vraag-of-het-strafbaar-is.html",
     "samenvatting": "Een wiskundeleraar en een docent medische hulpverlening zijn door hun werkgevers op non-actief gezet vanwege hun aanwezigheid bij extreemrechtse kooigevechten. Toch is het maar de vraag of zij zich schuldig hebben gemaakt aan strafbare feiten en daardoor hun baan verliezen, zeggen deskundigen.",
     "datum": "2026-11-29T09:46:40.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/0vxxgflakggi_sqr256/32/0/737/737/bezoek-van-docenten-aan-neonazistisch-kooigevecht-leidt-niet-meteen-tot-ontslag.jpg"
+    "foto": "https://images.nu.nl/m/kntxh3la2asc_sqr256/457/0/1824/1824/baan-kwijt-na-bezoek-aan-nazistisch-kooigevecht-de-vraag-of-het-strafbaar-is.jpg"
    },
    {
     "titel": "VK krijgt gelijk in ruzie met Argentinië over oliewinning bij Falklandeilanden",
     "normalized": "vk krijgt gelijk in ruzie met argentinie over oliewinning bij falklandeilanden",
     "link": "https://www.nu.nl/economie/6418146/vk-krijgt-gelijk-in-ruzie-met-argentinie-over-oliewinning-bij-falklandeilanden.html",
-    "samenvatting": "Een internationale rechter heeft het Verenigd Koninkrijk groen licht gegeven om door te gaan met een olieproject op de Falklandeilanden. De Argentijnse regering probeerde dat tegen te houden omdat zij beweert dat de eilandengroep Argentijns is.",
+    "samenvatting": "Een internationale rechter heeft het Verenigd Koninkrijk groen licht gegeven om door te gaan met een olieproject op de Falklandeilanden. De Argentijnse regering probeerde dat tegen te houden, omdat zij beweert dat de eilandengroep Argentijns is.",
     "datum": "2026-11-28T21:11:11.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/ojhxtrga71nc_sqr256/2409/0/5104/5104/vk-krijgt-gelijk-in-ruzie-met-argentinie-over-oliewinning-bij-falklandeilanden.jpg"
@@ -1274,6 +1274,33 @@
   ],
   "sport": [
    {
+    "titel": "Nederlandse veldrijdsters voor het eerst sinds 2019 niet op wereldbekerpodium",
+    "normalized": "nederlandse veldrijdsters voor het eerst sinds 2019 niet op wereldbekerpodium",
+    "link": "https://nos.nl/l/2641529",
+    "samenvatting": "De Nederlandse veldrijdsters hebben in Tábor voor het eerst sinds september 2019 (in Waterloo) allemaal naast een podiumplaats gegrepen bij een wereldbekerwedstrijd. De Italiaanse Sara Casasola schreef in de Tsjechische sneeuw de cross op haar naam. Casasola, die twee dagen terug bij de eerste werel",
+    "datum": "2026-11-29T14:13:56.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/o/2/m/c/m/CvzjFA3bDJh7WAwptnXSK1gyHA8j6udnSYrELA/8x4x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Geëmotioneerde Marc Márquez wordt op gouden motor tweede in laatste MotoGP-race",
+    "normalized": "geemotioneerde marc marquez wordt op gouden motor tweede in laatste motogp race",
+    "link": "https://www.nu.nl/sport/6418183/geemotioneerde-marc-marquez-wordt-op-gouden-motor-tweede-in-laatste-motogp-race.html",
+    "samenvatting": "Motorsportlegende Marc Márquez is zondag in Valencia op de tweede plek geëindigd bij zijn laatste Grand Prix. De 33-jarige Spanjaard kondigde vrijdag verrassend zijn afscheid aan. Ter gelegenheid van zijn laatste race reed hij op een gouden Ducati-motor.",
+    "datum": "2026-11-29T14:05:32.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/swtxn41akb9i_sqr256/978/2/4664/4664/geemotioneerde-marc-marquez-wordt-op-gouden-motor-tweede-in-laatste-motogp-race.jpg"
+   },
+   {
+    "titel": "Merseyside-derby tussen Everton en Liverpool in balans, eigen goal Frimpong",
+    "normalized": "merseyside derby tussen everton en liverpool in balans eigen goal frimpong",
+    "link": "https://nos.nl/l/2641527",
+    "samenvatting": "Liverpool heeft op bezoek bij stadgenoot Everton punten laten liggen in de Premier League. De 249ste Merseyside-derby (in alle competities, sinds 1894) eindigde in 1-1. Later vandaag speelt nummer twee Brighton & Hove Albion thuis tegen Newcastle United (15.05 uur) en ontvangt koploper Arsenal numme",
+    "datum": "2026-11-29T14:05:13.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/G/w/k/b/q/TxE6PMwgDUHcroog3SJv3G2JHLCbJfEwmF9Wurd/4x156x2560x1440-1024x576.webp"
+   },
+   {
     "titel": "Eigen goal Frimpong leidt tot puntenverlies Liverpool in derby met Everton",
     "normalized": "eigen goal frimpong leidt tot puntenverlies liverpool in derby met everton",
     "link": "https://www.nu.nl/voetbal/6418182/eigen-goal-frimpong-leidt-tot-puntenverlies-liverpool-in-derby-met-everton.html",
@@ -1328,13 +1355,13 @@
     "foto": "https://images.nu.nl/m/bqsxqq1agmrm_sqr256/1842/0/5472/5472/ajax-moet-doelman-ter-stegen-twee-weken-missen-vanwege-lichte-blessure.jpg"
    },
    {
-    "titel": "Live | Eredivisie | Feyenoord maakt meteen 1-1 tegen Ajax in heerlijke openingsfase",
-    "normalized": "live eredivisie feyenoord maakt meteen 1 1 tegen ajax in heerlijke openingsfase",
-    "link": "https://www.nu.nl/voetbal/6418168/eredivisie-feyenoord-maakt-meteen-1-1-tegen-ajax-in-heerlijke-openingsfase.html",
+    "titel": "Live | Eredivisie | Feyenoord en Ajax in evenwicht na levendige openingsfase",
+    "normalized": "live eredivisie feyenoord en ajax in evenwicht na levendige openingsfase",
+    "link": "https://www.nu.nl/voetbal/6418168/eredivisie-feyenoord-en-ajax-in-evenwicht-na-levendige-openingsfase.html",
     "samenvatting": "Goedendag en welkom in dit liveblog! Hier houden we je op de hoogte van de Eredivisie, met vanmiddag Feyenoord-Ajax. Veel plezier!",
     "datum": "2026-11-29T10:42:35.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/qznxrafar4va_sqr256/705/0/2852/2852/eredivisie-feyenoord-maakt-meteen-1-1-tegen-ajax-in-heerlijke-openingsfase.jpg"
+    "foto": "https://images.nu.nl/m/qznxrafar4va_sqr256/705/0/2852/2852/eredivisie-feyenoord-en-ajax-in-evenwicht-na-levendige-openingsfase.jpg"
    },
    {
     "titel": "Olympisch kampioenen pakken eindelijk goud, ook succes bij gemengde aflossing",
@@ -1515,33 +1542,6 @@
     "datum": "2026-11-28T21:05:29.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/qqlx7zxamfff_sqr256/126/0/709/709/baeten-hekelt-uithaal-gertjan-verbeek-na-spelen-van-gta-ik-ben-volwassener.jpg"
-   },
-   {
-    "titel": "Vollering verkozen tot beste renster van het jaar, ook Velo d'Or voor Pogacar",
-    "normalized": "vollering verkozen tot beste renster van het jaar ook velo d or voor pogacar",
-    "link": "https://nos.nl/l/2641449",
-    "samenvatting": "Demi Vollering is na 2023 voor de tweede keer verkozen tot beste wielrenster van het jaar. De 30-jarige renster dankte de prijs, de Velo d'Or, onder meer aan haar tweede eindzege in de Tour, de eindzege in de Giro d'Italia, haar wereldtitel op de weg en de overwinningen in de Ronde van Vlaanderen en",
-    "datum": "2026-11-28T20:39:33.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/9/u/x/q/D/puMkohFry9obyUeHbDq3jghiyhjQ7H9UY9dixqH/1x73x3232x1818-1024x576.webp"
-   },
-   {
-    "titel": "Levi Rigters wint op basis van jurybeslissing bij boksdebuut in Amsterdam",
-    "normalized": "levi rigters wint op basis van jurybeslissing bij boksdebuut in amsterdam",
-    "link": "https://www.nu.nl/sport-overig/6418058/levi-rigters-wint-op-basis-van-jurybeslissing-bij-boksdebuut-in-amsterdam.html",
-    "samenvatting": "Levi Rigters heeft zaterdagavond een overwinning geboekt bij zijn professionele boksdebuut. Hij versloeg de Belg Eric Pascal Signe op punten bij Boxing Gladiators in Amsterdam.",
-    "datum": "2026-11-28T20:33:55.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/vplx4dja3onl_sqr256/1543/0/2780/2780/levi-rigters-wint-op-basis-van-jurybeslissing-bij-boksdebuut-in-amsterdam.jpg"
-   },
-   {
-    "titel": "Bekijk de startopstelling voor de Grand Prix van Qatar met Verstappen op plek 6",
-    "normalized": "bekijk de startopstelling voor de grand prix van qatar met verstappen op plek 6",
-    "link": "https://www.nu.nl/formule-1/6418139/bekijk-de-startopstelling-voor-de-grand-prix-van-qatar-met-verstappen-op-plek-6.html",
-    "samenvatting": "Max Verstappen kwalificeerde zich zaterdag als zesde voor de Grand Prix van Qatar. Bekijk hier de startopstelling.",
-    "datum": "2026-11-28T20:27:59.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/rpbxld4af76q_sqr256/543/54/3488/3488/bekijk-de-startopstelling-voor-de-grand-prix-van-qatar-met-verstappen-op-plek-6.jpg"
    }
   ],
   "cultuur": [
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Chalet in Nieuwvliet volledig afgebrand",
+    "normalized": "chalet in nieuwvliet volledig afgebrand",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcklfdm1admNpY0VGNVpUYWJ4MWtJVVVoZ2hqWmVTMUVFLVhmbS02OFdjaTBXbG9jX0dQMkxIOUdONGJRWjhCdHBORjZQdWFWcm83MTBMUXJDU3NLRHdjb3J2MVhKMzlYUzZQdVg4Tm8zeFZhMlo4Mm16VUFHZVFnTmtPdkNGWktLclFXXw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-29T14:17:18.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Frustratie in Oostkapelle: Jacques meldt illegale verhuur naast zijn huis, maar de gemeente doet er niets aan",
     "normalized": "frustratie in oostkapelle jacques meldt illegale verhuur naast zijn huis maar de gemeente doet er niets aan",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRXNyNHI5dFgwV3p4MFVaZ2o1aW1tNWNsYmV3aVNlUnJSZHpEcER0TkxXc3BoMHQzekliMmNJSGROUFN0WWdoTlA0cjZmbXFsdkk5ai1QSHFZOU11cHFEUWV5MmFDUm8yclhSbE5qLTFxSWVibERHRHpFdDVUMHlCcDREQ2hnZXFVbzV4US1uNGNCWTJLU1d3eVM1R1QzMjlCYWY2aTZrOGpOd3BxX1BwQ0YwZW1fX1g5RFNfd3Frdktaal9tVFlTREVmQmVvUkgtTGtBdkVxZk5Sdw?oc=5",
@@ -1921,7 +1930,7 @@
    {
     "titel": "Zeeland heeft nu twee wensambulances voor ernstig zieke patiënten: ‘We hebben eventjes geen wensen meer’",
     "normalized": "zeeland heeft nu twee wensambulances voor ernstig zieke patienten we hebben eventjes geen wensen meer",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNmxXYTdjd3dmUEZqZm1CLVJTcGlUdVcyb3B6cFZZUTVRWlJBVnhFVHRCZ1VnZ1JWM3lIQkE3Um5EWFctWXQ3aGtLdnpJZlpINm00dTVWVHdjYTJQcXFTZWljYTR2NU1rbzZDTEtfd1RWQ0dSSy1Yd1ZZNU9pMllxQ1dPcHBUT21icU5qUjN1ZEl4RHUycWdGa2Y4dWZXblBXWVpNVThnamVkd1o5SXhtcnBvcE9nTmg0Q0RJaGFYdzNVVk5zMjVwSVVTSFZxaWw5OFFXUkFQMA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeGI2UWJ6Y0RMa2xxRXgwaGIxWlhkWHZLZDF1Wk5GTTA1U3FNa3J0NDZmaHV5R2dGMW5SVnJFRDdyN2VBMVJBUndzMDJsU2x6UlNEOHhDZXlJVWdmVHdhWG5uN0dJVm1TLWx0emc0X2lLUFpnSUFiMGhWN3RrSmljTGluTUw5b3VfVlQxNFVrR01pRW5ZUHk5TzBZQTQxLTZULXhZcVF5VldpTXhXeGFXSzdSTENrUXVLbTBVWi1hOEdjaUVpT2tzLTRBNnU4LUlNa1N0eg?oc=5",
     "samenvatting": "",
     "datum": "2026-11-29T11:00:00.000Z",
     "bron": "Google Nieuws",
@@ -1937,11 +1946,29 @@
     "foto": ""
    },
    {
+    "titel": "Voetganger zwaargewond na aanrijding met auto bij Kapelle",
+    "normalized": "voetganger zwaargewond na aanrijding met auto bij kapelle",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRGlac24xeVk5ZFN4MjVUTkZRVzF2Mjc5c3psczNQSE5EX1ZOUUdqVldIUTdQMUhWOFg5cVFkQ0w0cWZ6cHVxVzJVZU5YaXpBZXM3QklsdnFDQ1drQjRaOGs1NXBBanl1TnR1TmhPYXp5ZHBwdG5HNDF0YmlkZFI4V2ZmMDF0MkkzQXRTbTF5ZG5zX1dYRFJrSU9uRkdsV3A4SHRPQw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-29T09:45:34.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Oostenrijks stel breekt wereldrecord aantal kerstlampjes om huis",
     "normalized": "oostenrijks stel breekt wereldrecord aantal kerstlampjes om huis",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWmdVckFwN2MxLS0wSnlTTzF4RzlZY19tS2pJN1YyMDRZY1dVS0NHc05PS3JxNjFGc1BLbmhGUUFhXzhiejQwMzIyLVRRNk9IQndkSFBieTZBTXF2MFp0WWxwbjdGR3BrQVpjMkdkczNwRXlobGY2RmNpUm91VExubEpkVXNGYzZnVFg1T2hQa0JyRmtiMEc3SnFTaU1qdw?oc=5",
     "samenvatting": "",
     "datum": "2026-11-29T09:30:38.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Uitslaande brand zet paardenstal bij Nieuwvliet in vuur en vlam; paarden gered",
+    "normalized": "uitslaande brand zet paardenstal bij nieuwvliet in vuur en vlam paarden gered",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeC0zNWlHTERHYjNtNE0xOV9NYkVSNzhPWWhZeFVHV3FsdVhKbWJBM21NS0ZwRWFjSFQzTGp6bHNySWVOU0c2X2R3S2o5ai1nVWVEM3FCNFV4MWNhZENvTHNxVG5wNXkxbW9wMXVzc29lLVVkVmtQN2RNeVZZQ3RlbWM5emdFX2NBRThTQUFpTUtTX2RQcWs1QUtFSG9QZXZLRU9SWGdEa094UEI3dl8xZUg2NF9XYXk1?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-29T09:15:02.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1955,20 +1982,20 @@
     "foto": ""
    },
    {
+    "titel": "Bescheiden Jan Dellaert werd nooit groots gevierd, nu krijgt hij eindelijk de eer die hij verdient",
+    "normalized": "bescheiden jan dellaert werd nooit groots gevierd nu krijgt hij eindelijk de eer die hij verdient",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTktrX0VsMmJDSkFpbHZBVjVuWm5feFQ0a2oxeHR1TjdKblRIX1ZWbXFDbDdLQWpaMWZwblBUTzE3VEYtNTdVaDZIdnN2OVdVdFdGUEVhTXAyVWNTYkdjcGxrd0JoXy13NzdoX0hHLUZVd2s3d2lqNGpsenBodXZMdzhPeEZILUJvV3IxU3VKSENCVGpZS2ttN2ZJQVpkNFFrTEFJMXNJeU5CQ2tBRzlFM0RfeHUzajBtcjYwdWpZbTRVbEhKY2ZncUQwUW5zRXZrMmc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-29T09:01:03.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Jan Dellaert leefde 40 jaar voor Schiphol, nu krijgt de man uit Westdorpe eindelijk zijn verhaal",
     "normalized": "jan dellaert leefde 40 jaar voor schiphol nu krijgt de man uit westdorpe eindelijk zijn verhaal",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOXzdtdGplSGh4eWh4Vmh3NjJUNjIwTVNzelg5NFF3U2FZa2pMU2FFak50d0xqclQ5eXVhMGVhZlJhVjdZVDlieVUtOEFFNlpzWVBjX0tHblBwQTcxVzl0SjdyakN0RFFtNUhhNEtCNmVmeVFXMVItR0Q1SzRoLXgwUmlUZkZwM2FEenZDLWxJOGFqTkJiNEtIS0V5MV81cXlJb2JQX1E1SnhONWc3cVR2alRncm9xd3ljTFpvTFlPYW1mVVhlRnRoVkEyN2NaLUk?oc=5",
     "samenvatting": "",
     "datum": "2026-11-29T09:01:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Uitslaande brand zet paardenstal bij Nieuwvliet in vuur en vlam; paarden gered",
-    "normalized": "uitslaande brand zet paardenstal bij nieuwvliet in vuur en vlam paarden gered",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVXo5ZTg3SDV0SmhlcWRXREVaU2toVGhGejRfMmdMNDJlWFBVR0o0cGNpNWt6UFNTcXU5TUtVYWJraDJ0ajBWS21ybHdrdEhVZ3VvWjQ0a2dNdEdKbTVyU3VJVWZUNFBzWlVsYzNwTlBLMEVfSVBkcThyX1RCYXdIYmlCSWNjRDRFaTdKX2J1Ui1GcUZaVmRIYk1YSmxrQzlnU1VMbFFlRHRWRmtvdlMzcVBvcTl2TnI3WWg0QjJib20?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-29T08:48:02.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1987,6 +2014,15 @@
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbFFlTWpyZFZNYWxISmZnc1pXV0FXOHFHLWRPVUg4RWs0ek5raVBzdFJsWWh6djZHeUV0blBtMkx6Y1g3WGtRcXNNa0RvTzg0V3VIeGkwaGZDRVVBYlNkNWxBckhOSjZzRDVxWFJLTVBJT1poS29Hb201cWRQS1JnUDl0Mm9Ua0phcC1iTk5BaGNOY21tREY3SFNEUGlmX3Qzd2trbW5CT1BsdTFycXJBTDNKcW5QMHJZQ3NWbVFiYzQzT2ZvOE9tSHRYTGg?oc=5",
     "samenvatting": "",
     "datum": "2026-11-29T08:00:18.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Beach Boys-zanger Mike Love op 85-jarige leeftijd overleden",
+    "normalized": "beach boys zanger mike love op 85 jarige leeftijd overleden",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWm1uTlJjLUpjWXROQmUwT0ZBSWJ2ZmlZYnAyS3ZPS1hzdzBaTXBXczRHbW1TWXlweDd3dUo3RW50Ry1ocUxNa1ZmVzNOZDBSeHNXaktISWt6bzdNTUtrVHFvMXUzS2MzcGVSSjRVaUlCazRoTDk3V0ltRGR4QjlJbXVIenplSkFrZ001aUtTVU9nS0pzakZF?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-29T06:10:37.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2018,11 +2054,11 @@
     "foto": ""
    },
    {
-    "titel": "WP: Iran gebruikte Starlink voor aanvallen tegen VS",
-    "normalized": "wp iran gebruikte starlink voor aanvallen tegen vs",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZjFqbEhUVnREUW02NXVzNjNIaGJpdjgwZnA5ZDZiOXctT1pnUlB2emNpTlJKVF8xc2dNbm9fZHhzcWhTQmtoeWNJdDFieWZweGtXVFpGQV9fQ1NlSE9MRmRPQXBKU05lMERZY1NtZTRjZlVlWDVGR0Q4OHRueW4tdnFCNE9JT3FQSFZj?oc=5",
+    "titel": "Brand in een paardenstal in Nieuwvliet",
+    "normalized": "brand in een paardenstal in nieuwvliet",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT1I2NU1zZWQzSkItWEpPM1BBMExyTmlBNTg4X0J5N1lyWlZPTDlLWGVrcnpxcEdvNWZtYTV0LUVpWU1id2plQ3I1SjJSaTlDSlZBenVHMU52Z2pRamJaVlViWkhiLXJ4YkloVi1EVUYxeEw2NlNBeVQyQTFRWHpRY1FmLWh0SGl4MUFj?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-28T22:40:36.000Z",
+    "datum": "2026-11-28T22:18:40.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2140,42 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYnRZd09ZU3Bnb0VpT1AzY0paVkZqbzhmaW5haGZKaUozM3NQa2t1azJzMF9yZXhFOHVGX054WWFGaWt2d05ORUlLR2FkRXRRaDVvT3dnTzNCN2N3ckR4bFBuTUh2SlZZQnVOM1l5bDJoTFRtSTUtQmotYUF5MHhJYzM0MXRqVXlHal90R2FpdXloTzUxUHdabnNudm1RU2Y3SHZJTXpBYVNVTHotS094d3JUMTBQUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-11-28T09:00:36.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Stralen als een ster: fotoboek eert Arnemuidse vrouwen die tot het laatst trouw bleven aan hun dracht",
-    "normalized": "stralen als een ster fotoboek eert arnemuidse vrouwen die tot het laatst trouw bleven aan hun dracht",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYk9Tb1czVjJvZzY4RXZ6OHg1M25XZTZodlRVU1RyLTEwV1FMazJXeVFSUWJod2hpbmVxTWM3VDB3OFV0eUkwVC1aMXhFdkNDcF9ia0g0OWVMVFZaakZKZ21CNjhSeDNKQjd4dkJYbUpaTkpuYzJDVU5OTklDck9RSXNreFNnR3FvWVFzcWl3OXM4QmlrVjd3d3Z0bDVsUy15aG9rM0FjTlBJZDBFMkpzdWtOSFZEUkJWUDZ4RDJ3aW1YRWpFREU5cUdvNVhKMXFnblJxRjVhZw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-28T08:30:04.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Provincie Zeeland houdt inloopbijeenkomsten over rijksaanpak voor landbouw, natuur en stikstof",
-    "normalized": "provincie zeeland houdt inloopbijeenkomsten over rijksaanpak voor landbouw natuur en stikstof",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN25VbEVBOGZFMnVkLXdSMTBxemp2M3Q3bXVqUUMxRlVZUGVPeHloanhRdHhNZHBIODNMWFhqOTJBYXRzNy1iUUpRZHEyeXoyUl9rSHJtd0dTSnRvOHRlTnU4WmxTSXhhbENUOHEwY3RXTWhORDVLMm9QZXRQajBkb3FrRHNGNjJTM0FCdkVpZy1wcVRLQldBNkg2WUtkRHRmaU5iaC1yMDRyanJqeGExc29peTNITjgwTkoxaEhLb2xWc0pna2dWSHA0ZWlQSWxHVDVz?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-28T08:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Botsing Sluis: Auto reed vanuit vluchthaven de weg op",
-    "normalized": "botsing sluis auto reed vanuit vluchthaven de weg op",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbXVYQzd1SHZUVi03V1BReWpPaW9pcGc2YkY1bDhfcWhmQmZEN21PODRqX2ZfdVZUZk1hemgyTXYyNmpmVEpBbEtWYXlNeWdja1RlazhVb0FBa3B6ZlBOUlJhVjZhbTk4anpBMU1SOE1KRG1ZVzNibm8zVGhROTlvNmFnRXdNeWRmcW5hNnNlaUppVXdBZ0E?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-28T08:26:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Pro maakt complete lijst bekend • Koppejan opnieuw lijsttrekker bij ChristenUnie",
-    "normalized": "pro maakt complete lijst bekend koppejan opnieuw lijsttrekker bij christenunie",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcEZPMkh5MDA5YW8zRUtIdlhsU3ZrcDZLN096VUVRbFBUZHdHV1FyYVVxMm11d1dIemVKZ1FFSzl2WWJ3VXdPR2p5MUxVLVZiSHIxRU8xSFJKalFlb0xVeUxFT0oyNnY1VzdESDE2Zkg1TW9nUGRtLWlieTFCZlIxTXN1cWZGd1BLcHBEb2hLMF92MGtwc0JnZFNIR2xKWnUyX0hmUGFTS3lPY0JzMzlfYUpiU2V5ZXkyblBVRUktV1U?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-28T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2427,11 +2427,29 @@
     "foto": ""
    },
    {
+    "titel": "Heb jij Minoes gezien? Dit huisdier wordt in Borsele vermist",
+    "normalized": "heb jij minoes gezien dit huisdier wordt in borsele vermist",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObE5ZbzBHVlhfN2o0WFpCdk5yX01Ea3JLUEpSR2QwaUdxVnJrQ0ZtazFnbGJPWXg0ZGc1b2xZc2tZYVA0RjJwVWk4MFZlLTB5S3ZNb1V1TWxxY1pCNnJvSGg0QkZHWkJFbUZxVkk4UVMxcDZqN0NjQmItaURBbGFVeU1hemdsSTZFSUttMTB5NWM0aVllcHM2eFNoQTA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-29T10:10:47.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Gemiddelde inwoner Borsele heeft vorig jaar 202 kilo restafval weggegooid",
     "normalized": "gemiddelde inwoner borsele heeft vorig jaar 202 kilo restafval weggegooid",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTU9DLXp4aUNNY1o4NTNjelZEUHZ4R2xEU3BscHBrNEt5OFEtSGRnS1EyZjNNbzlJamxQVlgtaEl6Sl9TZGNJLUFQalJ0b04wbTRrMmFPTHlYamFid1BlSi03cEZLR2I1UmctRGJSb2xHRGZWYm9pYVVRZlZVMEZsNFZZNU9ERVlqcDVCWlpsbVRPbkNWaFhzeWlCendSVTV6ajZsRnZ2cndKYkZFTi1B?oc=5",
     "samenvatting": "",
     "datum": "2026-11-29T05:08:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Bijna 1300 corporatiewoningen in Borsele slecht geïsoleerd",
+    "normalized": "bijna 1300 corporatiewoningen in borsele slecht geisoleerd",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1p5X1ZjV0JGVWJwc2NrOWRCdjVVdnVMeTZVQzZIWDd6anVYcW8tRmRwcC1Cb2s3akZnUVVkeExSVmRYSVpPNm1idWhMZjg1STI4bFNTMzdVSW5DZkpRYlNfeHNJWDhiQ3FJX2ZQSmFuVUExZ3h3VWRWNmExSWwwdWlIWVU0TXp0dEJlYnZxbFV3R3Z1UnBLQmNEaw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-28T14:04:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2445,11 +2463,29 @@
     "foto": ""
    },
    {
+    "titel": "Ongeval met letsel op Goesestraatweg in 's-Gravenpolder",
+    "normalized": "ongeval met letsel op goesestraatweg in s gravenpolder",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRW5tR0ZxZFhPRXZFdTZyeGJuWmhFSWVVUXR1SFR6Y0doc2FuRDhtOWlrZ192Q2phQ3JqcHFTSndza0NvY0RLOXBpRmo3N1RoQ2RHLTEyeVM2ZExKa1ZXTE54aVQ0b3BJVXFXa1pSLUtLYUpheTdvdmoyU05tRFljeC16b3h1NllXdEI1bm0xZ0NXZXQ2Wm1RU1RBT2Exb25MbWdjeg?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-27T15:45:52.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Niek van den Berge (18) rijdt iedereen op achterstand en droomt al groot: ‘Ik weet zeker dat ik het in me heb’",
     "normalized": "niek van den berge 18 rijdt iedereen op achterstand en droomt al groot ik weet zeker dat ik het in me heb",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZFEzTWUzM3F0dW82R0dicVR5RWtBRnplb1JMOC02bVdMYXdnWUdweVNfeGhJU0poM3gwYmVHTElRM0F4TkhRTTVXcmdCUkVXS1ZRazJYcFFHaG9faS0wU3BGX3BLR0lxYU1od2E1aTE4cTlYT0l1MmY1aW44RUFfaWhWWjRNWjhic2lSc21NZ0Y1YmhvTnRyZERPOGg3WEx3T2FHMDEyQ1RYbVZiVUNYZUo4TmFlTjdNb2hqdWJJNVZXOEpBWXZEUVdEVjlHbDk0NGRQd21ycXY?oc=5",
     "samenvatting": "",
     "datum": "2026-11-27T12:34:59.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Omwonenden horen brom- en fluitgeluiden van hoogspanningsinstallaties in Borssele",
+    "normalized": "omwonenden horen brom en fluitgeluiden van hoogspanningsinstallaties in borssele",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQmRlS3FwZXdoTm51ZVpTNk1tOWQwX3lUal9SWUxUSTRTcTZmXzY0aDlhcHVvdXQ1a3pZN2pSVDhXSnF5cUd1S0xjNjgzWGoxaTFPVi05NWVCXzJVX3U4REk3U1ZRaENuUnRKbnA1amozYXBXQjdjNzVvbmNSc29JakJKRXY4cWxKdzZsdjBvVDhfTEwtbU5ESzBWazVORl9TSU02bWp1MG81eW1ub2VBTENYb25QQjdE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-26T19:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2477,15 +2513,6 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnhrdHF4QTJORm1ITWJ6MHlxX3J3ZUhsazB2SC1yT1JGbm9ZTGd0R1pCZHE4TGlGaTRyZ296MHJJZENSTUt5LUJ1WDRBX1FSRk1teDVCck9RZE9XaE52VV9uOVJCMHF6SENTMVU3dmVpTGNvb25BMVNZZUphTXF1RDVUemRXNFdxeGU2MGZ4MUtRUXgwaUZjaEw2THJrSGxET1F0cTdwdW9CRm1xX3F6UA?oc=5",
     "samenvatting": "",
     "datum": "2026-11-25T10:01:56.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "ZRD waarschuwt voor bevroren afval in afvalcontainers: 'Als het achterblijft, komen we er niet voor terug'",
-    "normalized": "zrd waarschuwt voor bevroren afval in afvalcontainers als het achterblijft komen we er niet voor terug",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNREI3aXdIRzVSTnE0d05aZnNSRVZEV1FoMGJtLS1BMkRxTHZRcEg5U3M0TDZ3OWxJQl9KaktCSlcwUzk3VDIxRWwyNldxcDNOaEl5OWZHS2VuaXdCQjk5cEYyS2J1VlVzVF91NDlnclpyWVBKRG9jblF4QmZIbERVWWlQeXRYTUtZVUNZQXFhaTN0OWdFbVBKdGZPbkdZNFNrZWtNUGdZSG9CV2tXZWRtckhSdTBJQ05DQVNLR2ZuNzZiVzN0d1lVbTNjV1dZdjVHd3ZiX25EX2xLVnJTNTFMQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-23T15:53:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2650,33 +2677,6 @@
     "datum": "2026-07-01T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Gemeente Borsele trekt nu bijna half miljoen uit voor drukke Stenevate: fietsers en voetgangers ‘heel kwetsbaar’",
-    "normalized": "gemeente borsele trekt nu bijna half miljoen uit voor drukke stenevate fietsers en voetgangers heel kwetsbaar",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObmVTbFd6MGE3b0x0TGZyRmRVdHJaVm5IbDBRUmVqY2hncWRDTkV1V3dJc2RfYzRlUGRDOFg5VTNVRjQwOThob3o4TXN1TUpHUTh4dEEyMGRCSFZocWhONnBjMTJaMUtTODBHenBNVXFFU1lFdjNGekxBSTZQNEJqcUpINFNSNkRfS1g0UEhjclBtQjl3S21VUzJxSVhUUmt3WjNnZUJ0ZmVkY1VYSVAydnQ3TjhFLTBhVXBfUWx0T2FYZHVBV3JXOEVLdk9wTU93VGVBaTluQ1VaMGZvUXlF?oc=5",
-    "samenvatting": "",
-    "datum": "2026-05-28T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Borsele wil plaatsnaamborden in het Zeeuws: 'Oetjeskerke op het bord zou toch mooi zijn'",
-    "normalized": "borsele wil plaatsnaamborden in het zeeuws oetjeskerke op het bord zou toch mooi zijn",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLXl4LUtRYmFXWGtoNV8wVk9yOTYzUE9YLWNxWEp5Q0lCaW9JVXhrUmFJTmxta0NEdWRfa2JSYncycHZNbGhJRXd3NFlsQ2ZCcTFYbGZYN19WZjliRThEbTdfUkZTYWw3YjZIR18yZTFaQmhDd3V2MEpWVWRCZEN0RUtZQzRnSFNRbS1mbTZ5eWdPQmFvRnI4eGZPaDBJOXZEQTRPLUZRRzhBLXYwR2xmblZmOTdoOEZkRExfVm9HM3JjSE8zdGlzTEhn?oc=5",
-    "samenvatting": "",
-    "datum": "2026-04-21T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Inwoners Borsele mogen 5 miljoen euro verdelen om de leefbaarheid in hun dorp te vergroten",
-    "normalized": "inwoners borsele mogen 5 miljoen euro verdelen om de leefbaarheid in hun dorp te vergroten",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLWl5ZVpFRjJpaHNjY0tJNVI1NFYxVXQ0T2t5OVh2TVRNbUQwZ0VubHI3MFlfZkw2TzJYQVdiVC1obUlIeW5WZ0NBUVdkendDbk5JNkZuMldBd1VOcGd1bno5T0pEQ1M2RUlMTUQyb05MMHpCRU1jQlRvYlFmMC03V1NmSWxka0F3dVA1aE1kSWFlRnZyMk1yd0NnN19lcTliYzM4QTFBT3VKM0RjNml4YmV0dEpaMmw0Z2dEd015SmlfdEkwNkVHVUpGV0JZRlJW?oc=5",
-    "samenvatting": "",
-    "datum": "2026-04-03T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "kwadendamme": [
@@ -2686,15 +2686,6 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkMyN2ZtdjluakxwVE81N3pHdmFqODM4bG52U19zUnZRRjVyYl9rakMzakllRlh1U2xYcElfTHhVX1o5Z2xLTXh4NlRHUXd3S293YXhfMk95UlFJak50dGRZaHp4bXNfLWxHeFVoNUlHcTJlRllWNUE4aGZ1Ti1FNmRiSVpnQ2VMenFQZEJtcGFHb0s3VXp0ek9jSXNNQjRmbk1TUVlnTVhtUng1YWRqM2FVTTA?oc=5",
     "samenvatting": "",
     "datum": "2026-11-27T17:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Kwadendamme verwelkomt Wereldvredesvlam",
-    "normalized": "kwadendamme verwelkomt wereldvredesvlam",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcS03RjRjelpIRkx2LVhnanU3alE4bWtTczRmZ2hyaC1hN3ZkMzlqOEphRmIyUU55T05ZN1J4dmYtWldqRWUybHZGTWFxU29tbEhRR284aGV0UXllNG43d21GbEpfX0FTX2dLcEVIVFk3NkQ4WXZpdkl4X1BQaGVhLU1LU1lGaFlvZGxGZHgtTnl0UmNx?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-24T17:05:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2719,27 +2710,9 @@
    {
     "titel": "Stroomstoring op Sportweg in Kwadendamme opgelost",
     "normalized": "stroomstoring op sportweg in kwadendamme opgelost",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR0ZPWEVNeS10STBwMGhiYUxEQXNnTzA3TVY3NjBVSkl2S2d2dUpweTVTODRDN1NaLXNSM0szejVYUjJpUWhaRHVIbFR1Y0hJejFvbExqdTZ5NFNrRTNpUVJFZEVlUHBSWm5VX2p2c3cxdXpzdnNmcmY3bDBmN2Z4LVd5czFJT01rZHA0dG92RXNDeXFaeGxPVUk2UEk?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNXdBWm9IWjdsaDhmQW9WVUdXMTh5a0JXa2ZFZ3ctUkoyRkhLa0cwUkE2dUU3WWN4MmNUa2VaVzQ1c19WVVl6Q3ZOR2JtaUg4elJoeUVYM09GNnRHUFRXV2pobWNRdWREVmNwUG1EMG85WUhwMVJka3h2NkdSMkx1WE1OYmZpME5Cb01XemZjRQ?oc=5",
     "samenvatting": "",
     "datum": "2026-11-05T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Drie carnavalsdorpen slaan handen ineen: 'We willen over jaren nog door de dorpen rijden'",
-    "normalized": "drie carnavalsdorpen slaan handen ineen we willen over jaren nog door de dorpen rijden",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaDZWdlRQREFkdUkzbEI3eDMyNGQ4amw4OWxleXVTWEFoNVBEWG8zR05FMFR3aDdVanZLb3RwdVk2NlhXMnpueHlYMFFJZ0huZmFPOVVxYXBxNGJnbnNaQ0Nselo1eWhXbC16Z3hLTS1mbDJYdHVTZzhYNXRMeFlBYWZBOGVIR19YQTFDUlkyb2k0bEotZ2I3dmtWTmRNX1Q0U0R5Y0hEZHpNcWFxemlmaFFuVF9Ydk5Cd0ZRRXY2RGZ3NmFjVldfWUFZTQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-10-29T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Drie carnavalsdorpen in Borsele werken samen aan toekomst van optochten",
-    "normalized": "drie carnavalsdorpen in borsele werken samen aan toekomst van optochten",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDJ3SGVwUUpGdFhrWmJKUTRiemxCdVpOa0pETm5WRlBycmlwMHpfQ2dSQVJRVlU3b3cyMFdjWGZGZGpYZkYyQkVxNTREMzQ0LThGQmF4RGwxRDR2VTNkYWprcnQtMFlNSjh3dTFZUl9xckY1SDIzanJUTWgtQ0hrQmNzbks1MWRURjk2bjhUV0szX2hlclFOV2VsWTc3WmRXdkZCd0hFaUYta0ky?oc=5",
-    "samenvatting": "",
-    "datum": "2026-10-21T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2762,29 +2735,11 @@
     "foto": ""
    },
    {
-    "titel": "11 weken na zware val start Pim van de Swaluw aan de Ronde van Kwadendamme: „Ik wil die koers gewoon niet missen”",
-    "normalized": "11 weken na zware val start pim van de swaluw aan de ronde van kwadendamme ik wil die koers gewoon niet missen",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOHlGZTZpSlhCU21TMnpvSjM1cXpJMUpHWTdnTTRyQlNJdFkzNE1lc3hNQmlDQ1dCOTM3Ry1IQWJPLUVINk1PZEh4X0c2czhqQTZ3Z05OV0hVckFGdHpGcko5bDZlNHBJZ0xvY2dBM2JZVEktSFZUVm5YZzA4cFlaVHZtSlVUTTJDbl83VTVsQzU2NGxIdlc4NDlJLWxkUVBkd3JUYlAyaGpQc2Uxa2hWbVBJRTZEX04tMlI2YUEzN2pER3l5X3JDNkdvajdDSEpPaG5YR3hZMmhEQTB6Y0h3N3NrTUFBNjBRUHJFdw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-09-19T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Marjolein (40) uit Kwadendamme is Nederlands kampioen skyrunning: ‘De combinatie tussen lopen en klimmen is onweerstaanbaar’",
     "normalized": "marjolein 40 uit kwadendamme is nederlands kampioen skyrunning de combinatie tussen lopen en klimmen is onweerstaanbaar",
     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVHZiT1MxUmFUR09pQWQwVGJqc0hmTlJqUlYwbGF4RVQxVUtrMERNS0JQdGRMS01nTXdRUXlSV29UQ1lhR0h2Q3hoa1M4NENKQi1tSFI3cHhKSXRHcFJET0d1eEVrblNPVEJlTnlJaWExUjdZLVlyLXVDS2NXcHRoUjR1eWFYS1YtQ1dzbVpOZk5yeG1TaDRIYlZ1WnhZaXNZc1pBT1VqNVV2UEFyZzVLSXlnaVBmMjhHclUtcDNidTFxZkpYVlVZTEVPQ1p4dUxqS1gtRHRKRkJpTkxhY0o5RzZLYVlBbHZZU1o3Z1pua1p4am5vckxVZA?oc=5",
     "samenvatting": "",
     "datum": "2026-08-27T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Badkamerbrand zorgt voor flinke rookontwikkeling in Kwadendamme",
-    "normalized": "badkamerbrand zorgt voor flinke rookontwikkeling in kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2ZBTHNKVnB5UFVhWW5jZ09zX2lkWU5SaHF1NDhsSHJ6ZjY1QUVJMWpvSWd3aUZBcmVNcjlSZFpVelpLbFVvTnh1UXQtTFdJWWpwemtPdFNaMElDbVpzVTB6YmduSG55ZTNqeUVNMWh2QlNkUjVCUDFPa3Z5NXpxVjU1Z1Q3a0xxR1BNTTY2Z01VTG0xN2FWakFUbzgzSGlhbXMzZA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-08-18T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2807,36 +2762,9 @@
     "foto": ""
    },
    {
-    "titel": "Ongeval met letsel op Rozenstraat in Kwadendamme",
-    "normalized": "ongeval met letsel op rozenstraat in kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeXVHVlhlekFCUXM0YXFtUnhySEF5dWRHYVBUZV9pYzhodmdOSzJPby14Y2dWaVlINEhrTDJCa2xCVkxzUEswajhLX3hOX0xGX3BqWGRiY3Z3YlFOTHZuRDRmalJkNndxcXZUQVJjNkFhcjNiREZ5Skw4dlZ5SXhCSWMxZjhQMEVrN292TVItdk9iVFBBNHlDTU81MA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-08-17T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Broers uit Kwadendamme krijgen 30 maanden cel, waarvan 10 voorwaardelijk, na brute wraakactie op verkeerde jongen",
-    "normalized": "broers uit kwadendamme krijgen 30 maanden cel waarvan 10 voorwaardelijk na brute wraakactie op verkeerde jongen",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY25aS19qRGlfbk9CczA5MlB2NEYwZ01NMzRXQlN2bjAxMEt1Slg2enhnOFlYUWJZOEdDMmZkYV9EcTY0QkZuVjJ3cDk0bDhtdVYxYVlMekJNUWt2YnFzZ2p6NEdpV09VbU5hWWF0aDBBTlhrazB2cTZKUzRnbGtnNkdaMGpuTzl2M2xRa25NbUpNT0M1QVIxRmM0ZWpOQVM5Y3BjQnhIZEpOQkwxLVZpR1VTbThyMkE4YXY3bFRYbjJUWjdzUWRxeDgxZEJSTlZkS1lHejYxZ3EzajgxTGV5SlotSQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-07-07T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Grote brand Kerkeboomgaardstraat Kwadendamme",
-    "normalized": "grote brand kerkeboomgaardstraat kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTktTN0FnOUhEeWRiR2Z0aEIzVE5tYzdyd1lyMlJjNTBxVkJzSXc3VjBMLUc3dlFYbktlQ01FZVdzdjdYX3pQd1Q5bzZpWTE2c01aZEpMQVRobHpFUlh1U1NrS0Y0X0l4MWNkcFBBc1JGUkkwbThFcTRYckV1eEFodWZOV19RRmc1eExV?oc=5",
-    "samenvatting": "",
-    "datum": "2026-06-16T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Grote brand in schuur aan Kerkeboomgaardstraat in Kwadendamme, heg vat ook vlam",
     "normalized": "grote brand in schuur aan kerkeboomgaardstraat in kwadendamme heg vat ook vlam",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmFlTTlkNWtLWUVNaE5pdlhfa2JhcnRwLVk3alZHMEQySkdMNzFfZ2haYVlfQnZSZ3QyVFFmXzhrVksxSXNic0dDUDdGcktXeGwwNmFoWDJ1RV8tZ2xWMzEwYV9iYzl5VTFRcVAzbVpXSHZSMFM5TkR5WnN3bzF6aXI0RG9kbVJ2ek0xU0R6YkhSQzJKelJGRjBkZTlrbjlYOWc0am84U2NQQ2gwRG9pbkpoanVvWFlSN0NINFRoMVdzLW9Z?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOclZLXzd1ZC1QdXhmYXhhNWNDUTE3MW03LTVsQ21WSlpfUy1nOXI5QmFwaWxGeTdKZjlxQTlzZ0pTR3o1cUdxNm1lM0R3X1pvTjJXeF9hTG1rZnhkXzVEUVRpSkpMQUxEbUZXNEVpZkMwNGZBUE0yRVlSNlRYLWd4ZE4ycXdMcVhxQzB2VWxta0diaXNFT1ZydjRDV3k3b2g0NFFWRlNTZ19vTTJSb3U5NQ?oc=5",
     "samenvatting": "",
     "datum": "2026-06-16T07:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2879,33 +2807,6 @@
     "foto": ""
    },
    {
-    "titel": "Trouwe bluesfan Joop (84) slaapt in tent van 60 jaar oud in Kwadendamme: 'Ik ga er altijd met open vizier in'",
-    "normalized": "trouwe bluesfan joop 84 slaapt in tent van 60 jaar oud in kwadendamme ik ga er altijd met open vizier in",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2w1RWFEUE1LSzlkaUZuWnJUeTlZYTRDVlh6SlRmVkg0akdtNVFka2c0ZFYwTy1FbVk1N05DYmdlRFhCc3NZbE9tWE53RlpTN2x6aXZtaWpCaThVSF9CeVNlTWJaa1dWdFhCSEdmOEFJbmR5ZlRnc050MF9mRXNrNVBpNmdGa2Y1bXNXSVFSa2dKT0VNQlVzMDMtM0JjZUdlaFhIRmhYX0ZBWWFNd3p0VGI2UkQ4ZHVYWFNhajg1V0YyRVpQQjY3WEpIYWlBd01iZmtpVkZKSFM?oc=5",
-    "samenvatting": "",
-    "datum": "2026-05-10T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Al 32 jaar vaste prik: Jan ontwerpt affiches, tapt bier én geniet op het Bluesfestival Kwadendamme",
-    "normalized": "al 32 jaar vaste prik jan ontwerpt affiches tapt bier en geniet op het bluesfestival kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa0lVbzZlZktpN09vNEF5dk1YOU56WkJvZHNram41RDRvaGZEend1LUxPSklqeHEtRDltbnV1cU9nNk4yS25LaFBwTkJhaG1yWUkxWjQ1dDNmTHRWeTRsdGo4aDZBWTlFMm1hczJESWthaElEZFpCbGZpYlNLZFNxT1A1VnBaM2Y4QU5DMURUTjJEVU1OMG11QlF5NkI0bjFCNl9STTd3SWt0T28yVnZuV3p3UzJvZnloSGRiZFAxaHBIeGtXeU1TQ0hBSW9ZQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-05-10T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Kwadendamme: Motorrijder (20) overleden na ernstig eenzijdig ongeval",
-    "normalized": "kwadendamme motorrijder 20 overleden na ernstig eenzijdig ongeval",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT1hhUUtOMWhMYjh0cVg1OVJNWHdYVkU2UFhSSFFLTldkcG41djhEbTVjb2NDR3JhTXF6NFJQcEF6aDdhdW9lSWd3RGl3UG95bXFmX2RXR3ZYWFo4bjU2aTg0dlF4Mk0zbV9sb2U2RklFYW9VSm1TQnhnZjBLWURYM0Z5ejBPSW5hbUotczlabVo?oc=5",
-    "samenvatting": "",
-    "datum": "2026-04-20T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "20-Jarige motorrijder verongelukt bij Kwadendamme",
     "normalized": "20 jarige motorrijder verongelukt bij kwadendamme",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNklPMUFna3k3SnNOT3NXbnRmdFN4eGJ4Y1pDTUxmWHhYdEtyTFoybFJJdGl1eUlFQzd1aXBBR3Zrb2RyTVQ2d0w5Zm05SDB0Q1I0LTJJeHBhTVZoQktDVGpxN2pZSHR3d3BEejBuT1R0NG1BUVRZeGJ5T3N6Vjl6MTRUVDJYdVpBaFJCOE8zdDRFUQ?oc=5",
@@ -2915,9 +2816,9 @@
     "foto": ""
    },
    {
-    "titel": "Ernstig ongeval met motor Baarlandsezandweg Kwadendamme",
-    "normalized": "ernstig ongeval met motor baarlandsezandweg kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOekV4a3RwbzREVHdtcjNZeEhXdF92OFV6dUpPYWZuc3NhREprOGFrWjdxLUt1MWM5Z2s2al90MFBQTEZPSWpVcW9pTEhIV0djdmJzSml5aWNRLW5mOWI3M3hUUTVtV0xzc182bFFiOU5jSm1RS3NTQ2dRX0toUVZSS2RJWUVoTXJqN0hPN2p1NUNtb1lwVGJwcVRR?oc=5",
+    "titel": "20-jarige motorrijder overleden na eenzijdig ongeval in Kwadendamme",
+    "normalized": "20 jarige motorrijder overleden na eenzijdig ongeval in kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZDRGcTJPbGpuRzlsY0VGLThkNVZiamZHS2JaV3ZaSE9vRnNSRUVaYkRrVzlHdm4zYWViY1Njanh0aWNJRklNS3Y5VGsyMXVmbi13MjJoOWcxOWNUa1dGRVNudThZRE91T3hfdFNqZGlROXQxWGFxZFJSQlNlV29Fd2RIVmZjX0xFUzVMNW9CZnRJcHhJSTRUbVVpNVo3TkVjY1hXVEk1R3FSRTJBaWFGUUhKNVlnQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-04-19T07:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2942,11 +2843,110 @@
     "foto": ""
    },
    {
-    "titel": "Motorrijder (20) overleden na ongeluk Kwadendamme",
-    "normalized": "motorrijder 20 overleden na ongeluk kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcDE2LURMME1ScUVmc041QkNUZjdWb05CTDNEb2g1WFZQR3pZRnpYa2Z6aHZrRGVkWW01REhDZmdBSER6V3o5dUJBb1I3UXAzUnZhTU5TVXNkNG5TYjNNQnYzbXZhWnU0VTNpSS1kVHFMMWJsQ2haRy1qWi1QWDh6bUxCOHRhOTBJYWdaRnVKd2lLTVQwbVBJ?oc=5",
+    "titel": "Carnaval in Kwadendamme",
+    "normalized": "carnaval in kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXNm5YcS1MZXdUM2VBVlQ2ZnRXZzlqWmJ4ZGRXZHhQYUwzTWcyZmtHVlNkNjVzMzM4NEhjd1BfQ1NxMVFDRXZiQVNRZ1hIQWpIbDliNlRMZm1QeXhhVXhDQjc4aVRiMC00N0Q0NzduNHg3dG44UnpHV1BB?oc=5",
     "samenvatting": "",
-    "datum": "2026-04-19T07:00:00.000Z",
+    "datum": "2026-02-14T17:03:55.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Oeteldonkse praktijken in Kwadendamme: carnavalsbal alleen nog met kaartje",
+    "normalized": "oeteldonkse praktijken in kwadendamme carnavalsbal alleen nog met kaartje",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTndmc0hRczY4bi1oT2oybDh3a3dzQ1kwVVVWOUFoSjVZdUx3RF9GYjFRZ2NqLWQ4VmdCWFFIbERjS1d0NEFyeHZyM2JfTkZReFFxZmhmTFNZTVRuenFsXzAyYzg5cHhOSmZ5VlF5LXd3azdFQkJlV01oNkpndzhhbGFkcW9DNTlKTF9kaEtNamt3Tm10RkdmREdpekZDOTNuNWhRZ3paNmd1eEpUWGhuaW1vdU82eFF5R0E?oc=5",
+    "samenvatting": "",
+    "datum": "2026-02-14T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Dieseltrein botst met tractor op spoorovergang bij Kwadendamme",
+    "normalized": "dieseltrein botst met tractor op spoorovergang bij kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWkNLQi1TQzA0WVBGNURvd0hMN3NhTGRLX3hZbFl6RTl3V0VxYWJha09iR3RHeEI2b2p5eGFFeGtFcU51WHA5UnRwbTNfZUNOUmo4R1g4aGJYYlB4b1BtQ1MwQ2Z5U19tSzZTTzE5b0NsSkJQZEY3TGxyMTRtMlNmSHAwdjJHRGJmenhTTlNGME9jLXRmNE40MGhNeTZ2b1p1QkI2LW5lbGQyZEE?oc=5",
+    "samenvatting": "",
+    "datum": "2025-12-29T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Trekker botst met historische trein in Kwadendamme: ‘Gelukkig geen gewonden’",
+    "normalized": "trekker botst met historische trein in kwadendamme gelukkig geen gewonden",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZCQWc1ZGhOanMydXNDUHFKNmlfTnR1U1pDbW9lT1VZVDJZVkZCdjFmN2NpWTVjX3ZZeXlWVk1TNjg0Vm9fcVJkZzlkLXJiWHRBVnBMeDdMd3NSbGltamw5OHc0SFNTajdoeVpZR09vTkNCYTBRNjFvenBaLVN4ekY5el96RlpXVDhlZm5JYTdPOHRuY29FdXFfRTk1Qy05NE54MFdSU3Q1Y0RHNENYUG5CVHpMd3FCRDVFdW5B?oc=5",
+    "samenvatting": "",
+    "datum": "2025-12-29T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Na vierenhalf jaar en halve ton korting is monumentale boerderij in Kwadendamme nog steeds niet verkocht",
+    "normalized": "na vierenhalf jaar en halve ton korting is monumentale boerderij in kwadendamme nog steeds niet verkocht",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQakpIdzVpS01aWVlxT2tsUjF0WmN4ZE5HUHdtLUhLdUdjVnB6a0pNZnVPRkNZV2xmSnVQNGMxc252ellPUUI2djkwMU5qZDdXdXYxUWZOMGY0cVdrY0xodFJtNzFXMzJQLTNyaVJocWV2Z3pHZGFuYmRFbVRSNG5hUUg4bWtqaE9PNFRZcTZBVWZPLVp5VG1GVjhFd1R3bkhIVDdHX0dnMG5qMDc3aERMaHp2eG1fZmxMU2RpLXNOX0xDemVXalpaS3JmMHFDQUJMRGRJUEpNNA?oc=5",
+    "samenvatting": "",
+    "datum": "2025-10-22T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Sacramentsprocessie trekt weer door de straten van Kwadendamme",
+    "normalized": "sacramentsprocessie trekt weer door de straten van kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcVRKOUlZaHdKS1dxczFEUk0zV3hHY0lnQllCUXNaUlJ6cFB5UDB0ZXZxcXB0RFZqYVlZOENkVW5ld1Y3S3dPMGlvYlgwVjBZY1dtMVBqclJ2RlJMZ0VubWxJMGs1N1g4emExQS1VLVl2NEl4VHhWUkVFZjFRNmNaeHkzdVB0b2o1M0haYU9GM3pjWjI3NnlpRkNXcTZpVG1Ba3h3bjE1MVBxX28?oc=5",
+    "samenvatting": "",
+    "datum": "2025-06-19T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Het wapen van Kwadendamme weg bij de burgemeester: 'Ik ben heel blij'",
+    "normalized": "het wapen van kwadendamme weg bij de burgemeester ik ben heel blij",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLUxtY2dFUWZQWVJUQktLTkJEenQzenpnZ0cyU24yaG41MHYtTW1MVEpqUkNYQXdXZlRXSnBWTnNtcDIyUkw2dzhxM3E1YWFuZG5ESmFVNWtaczJzNG1nZVFudzJhMmhRa1NmZng3VWRrampPSjBDS3NBNHdSeVVTeVFHQkhjakFid1dSU3FHa3pFM3dKaVRlWENxcTd2RVI4T0dhQTByT0I3YndVRENaMg?oc=5",
+    "samenvatting": "",
+    "datum": "2024-12-20T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Ongeloof in Kwadendamme over sluiting katholieke kerk: ‘Het hart van het dorp wordt ons ontnomen’",
+    "normalized": "ongeloof in kwadendamme over sluiting katholieke kerk het hart van het dorp wordt ons ontnomen",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVVk1dC1UUTJNZVBTeGQ2S0xWdkxtanJ0NGJycHZKalVoVUR3WGJwdWtGanllaWpaVC1IWmdhb25zbzBta0dSYkxIVzFMcm9QUXltN0E2SUhLYjJsQlRtQ29odWp5LTZBVkdHaXEyanpVQk9zbDdPZldYblFYeXZFdnlwYUsyd2FkMU80T1c1LXB2bVgyNnJBNFMxd24wbEhVaXNOUDVSdUg2M3VHakRKUDdwWmQ2a01LdUdBTTBSN0lickp4d0VxYUZHMA?oc=5",
+    "samenvatting": "",
+    "datum": "2024-11-21T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Spar-supermarkten in de problemen, in Kwadendamme vrezen ze voor de toekomst",
+    "normalized": "spar supermarkten in de problemen in kwadendamme vrezen ze voor de toekomst",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSE9PVnJhWFl3SWs4cllNV1JaSzZJbms2eEdYOGpFM1BGNlpvME5DZ3VFdnpidkFvc1dVXzZBTXE0a3RaSFhFdi0yXzNleWxwSDZtR21rTDhmRDlzOUNZc2JNak1ZRG1ZZ3A2SFlIUlhLb2NhUmxMWWRDdVhLN1hDSGswWHRwT3hDQXZjRll1ZDhpREpBZU5taGlrTl9OTWl4X1JVUTM4T1hNZWEwV2tDVXExb2trUG1pTnk1ZA?oc=5",
+    "samenvatting": "",
+    "datum": "2024-11-06T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Het 'oude wielerrondje' keert terug in Kwadendamme: 'Het werd zo gemist'",
+    "normalized": "het oude wielerrondje keert terug in kwadendamme het werd zo gemist",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemRLXzR5Q1owRDZrZTQxMHVvVzFvb2Q4WllMaXdQNS1HY2hKdnVXN0Z5a29qZzlnRWdKdDl5Nl9kVGhJX1pNb0pEU0RJSDdMclNhQVl2NWFRa0hITjJUS09QUE0wczEwSXh0RVRZMHQyN3M5a09sVEpJUGZ1dkxGblNEU3F0TkNhYkVNTXJmVlpCenJGUHpuUV9WM1BDbTNpT3k0eUlFS2FiQktWSkQwOQ?oc=5",
+    "samenvatting": "",
+    "datum": "2024-09-20T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Gerry over haar dorp: ‘Kwadendamme is precies zoals het moet zijn, van mij hoeft hier niets te veranderen’",
+    "normalized": "gerry over haar dorp kwadendamme is precies zoals het moet zijn van mij hoeft hier niets te veranderen",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ1M2dlBtSVlIRWw3NkRLTmFBdGRoMVBCWVVHTDJnLU1xMm83ZUhUSEtwSzlxc001R2VSMnY4Qm93bFVoTjFGcC03QXVSaU9hS2tRaExaWTVsZ0lScGtMNWpBV2dfOWVxWnc2Ukk5djI1Znh0QUsxSUVYajM3eXZuc2p4VEhBczlCM09jZmlxTXZrTm1RUHZ5RW9mSUZJNGdsVF9oQTFHb2U3YXVWZGlNUjFSaURiSmFxZzkyTWdqekZxd21vRWZnVXIzc3dkN1otNGFtaGFR?oc=5",
+    "samenvatting": "",
+    "datum": "2024-08-20T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Hoe een dorpje internationale faam kreeg door zijn Bluesfestival, Kwadendamme is (voor even) Bluestown",
+    "normalized": "hoe een dorpje internationale faam kreeg door zijn bluesfestival kwadendamme is voor even bluestown",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ1k3bHFKUmw0Q29zZEM4d2ctR21FY1R4SjRHd1BVSGwzak1GZU96TXlrRmJmQmtFaGRtcWNGTTJXM09rTjVLMnJsX2c1SG0taWRjUzdlUVpLeUZrMzg5Q1RjTDJjZWxyc3NtenNCcmFrVTJJcVgyVnN6cGZxOGowZ1lmVEswc2ozTkxyYUhreDdYOGhUYmpkd1JEUUxWN1hFdVFSYlRsaTJnV1FTa3VubE9Vc2pkWmVjYnJUZnNuWGM2bXVWbmxndDJEY1ZTTWFpcHlqcVQtRmMzVkZ2?oc=5",
+    "samenvatting": "",
+    "datum": "2024-04-30T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2989,20 +2989,20 @@
     "foto": ""
    },
    {
+    "titel": "Automobilist (20) belandt tijdens politieachtervolging bij Roosendaal in het water",
+    "normalized": "automobilist 20 belandt tijdens politieachtervolging bij roosendaal in het water",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXpBNWRBX05LTHQyOW85WEVGSUp0UHQ0QWs4OFdzNnkyMXA0QjNmeUx3MzRMdlZBU1BwY3VxeExyb1dQTmplWE5rWUQ0NFdoa3VlTUhLSWlEaVZVQ1JtaEU5T3JMRVU5eDNBVTFyTHNkUlpMaHFaTjRKWWxBbWN0d3VrRzhoUWtoNlVkTC0tWkxWTXRJM2htN2E5M2U2dGpsWXhMSVpBWU5GSzdxQWMtZnFIUndQSXVL?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-29T10:33:32.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Heb jij Sakti of Noesje gezien? Deze twee huisdieren worden in Roosendaal vermist",
     "normalized": "heb jij sakti of noesje gezien deze twee huisdieren worden in roosendaal vermist",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQTJYdC0yS1p3YzdGNXJyYXIxemxRNk9NY2ZnbGVBRlFhM0NNZm1ibW9rQ05Ic1lJOXp3NTlWeEhPcWFERVgtdnlKYkdsNFpsd1lKa1FGRTBxZndlVDlaLXp0Vno5cm5pUlVtZXhmRFY1Zzd1S09uRTh6ODMxUVFxX0h1SjYzXzZ0bGpub0JnRWJ0UHNOdWdONU1tRlRfa1p6dkJQUzZMc24ycU9vZGc1VzNxaW1NYjEwUTV3QzdiV3hZR00?oc=5",
     "samenvatting": "",
     "datum": "2026-11-29T10:11:12.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Auto in het water na politieachtervolging Roosendaal",
-    "normalized": "auto in het water na politieachtervolging roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOUlVb1Z2WURULVViSGJCZWc1QUtYaXdDZkhSZW1iRDMtYXhHXzB6b3gtTURZNl9xbzlGUmw5SWJrT0VvTW9IX1hyQ0Q4R2xxUkFEZVFSVi05UmlwTkQxNTI2WnVPVkYyN0I3ME8yYXRqN1hUZHNINl9pOFRSejdvVmswWXAwNWJXN0RJeFoxbFNib3RiTW9GQm1EbnFQQW8tX1Nn?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-29T09:50:19.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
