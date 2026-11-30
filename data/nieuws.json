@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-11-30T03:09:46.791Z",
+ "gegenereerd": "2026-11-30T03:35:09.861Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Franse hardlopers gearresteerd in Chili na beklimmen archeologische opgraving",
+    "normalized": "franse hardlopers gearresteerd in chili na beklimmen archeologische opgraving",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5667876/franse-hardlopers-chili-arrestatie-archeologische-opgraving",
+    "samenvatting": "In Chili zijn veertien Franse hardlopers flink de fout in gegaan. Ze zijn gearresteerd omdat ze een beschermde, archeologische opgraving zouden hebben geschonden.",
+    "datum": "2026-11-30T03:25:53.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/11/30/ANP-577120500.jpg?itok=L6_5Di9p&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1280&amp;cropHeight=720&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
    {
     "titel": "Met interactief dossier wil justitie moordenaar van Antoinette Bont opsporen",
     "normalized": "met interactief dossier wil justitie moordenaar van antoinette bont opsporen",
@@ -263,15 +272,6 @@
     "datum": "2026-11-29T19:18:39.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/3skxb2ma7rq0_sqr256/1396/0/5558/5558/verkiezingsuitslag-bekend-in-spanje-rechts-blok-het-grootst-premier-sanchez-erkent-verlies.jpg"
-   },
-   {
-    "titel": "Ontketende Donyell Malen verbetert 66 jaar oud record én loopt blessure op",
-    "normalized": "ontketende donyell malen verbetert 66 jaar oud record en loopt blessure op",
-    "link": "https://www.nu.nl/voetbal/6418209/ontketende-donyell-malen-verbetert-66-jaar-oud-record-en-loopt-blessure-op.html",
-    "samenvatting": "Donyell Malen is zondag wéér van grote waarde geweest voor AS Roma. De Nederlandse spits leverde een goal en een assist af bij de 4-0-zege op AC Monza. Malen haalde het einde van de wedstrijd niet door een blessure.",
-    "datum": "2026-11-29T19:16:17.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/9xuxw8taso13_sqr256/2013/1/5328/5328/ontketende-donyell-malen-verbetert-66-jaar-oud-record-en-loopt-blessure-op.jpg"
    }
   ],
   "binnenland": [
@@ -285,13 +285,13 @@
     "foto": "https://images.cdn.nos.nl/4/H/v/R/R/N/aGznCpo2DBXie3ghmBkafV7kxKKCFeMD4R1RhJv/5x765x1072x603-1024x576.webp"
    },
    {
-    "titel": "Code geel tot en met maandagochtend in het westen vanwege dichte mist",
-    "normalized": "code geel tot en met maandagochtend in het westen vanwege dichte mist",
-    "link": "https://www.nu.nl/binnenland/6418214/code-geel-tot-en-met-maandagochtend-in-het-westen-vanwege-dichte-mist.html",
+    "titel": "Code geel tot en met maandagochtend in westen van het land vanwege dichte mist",
+    "normalized": "code geel tot en met maandagochtend in westen van het land vanwege dichte mist",
+    "link": "https://www.nu.nl/binnenland/6418214/code-geel-tot-en-met-maandagochtend-in-westen-van-het-land-vanwege-dichte-mist.html",
     "samenvatting": "In het westen van het land geldt zondagavond en maandagochtend code geel vanwege dichte mist. Plaatselijk kan het zich minder dan 200 meter zijn. Weggebruikers moeten maandag tijdens de spits rekening houden met vertragingen.",
     "datum": "2026-11-29T20:34:08.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/lmcx3w3ah2tx_sqr256/38/2274/1530/1530/code-geel-tot-en-met-maandagochtend-in-het-westen-vanwege-dichte-mist.jpg"
+    "foto": "https://images.nu.nl/m/lmcx3w3ah2tx_sqr256/38/2274/1530/1530/code-geel-tot-en-met-maandagochtend-in-westen-van-het-land-vanwege-dichte-mist.jpg"
    },
    {
     "titel": "Grote kans op mist, code geel in westelijke helft van het land",
@@ -611,13 +611,13 @@
     "foto": "https://images.cdn.nos.nl/6/6/n/B/2/7/gAyKyfh4aFgjVfKwUNHXMfCBzM1eZbQ88xvzATS/458x390x3744x2106-1024x576.webp"
    },
    {
-    "titel": "Verkiezingsuitslag bekend in Spanje: rechts blok het grootst, premier Sánchez erkent verlies",
-    "normalized": "verkiezingsuitslag bekend in spanje rechts blok het grootst premier sanchez erkent verlies",
-    "link": "https://www.nu.nl/buitenland/6418184/verkiezingsuitslag-bekend-in-spanje-rechts-blok-het-grootst-premier-sanchez-erkent-verlies.html",
-    "samenvatting": "De rechts-conservatieve partij PP en de extreemrechtse partij Vox lijken een parlementaire meerderheid te behalen bij de Spaanse verkiezingen. Dat blijkt zondagavond uit de eerste uitslagen. De socialistische partij PSOE van premier Pedro Sánchez krijgt een pak slaag na een opeenstapeling van crises",
+    "titel": "Rechts blok het grootst bij Spaanse verkiezingen, premier Sánchez erkent verlies",
+    "normalized": "rechts blok het grootst bij spaanse verkiezingen premier sanchez erkent verlies",
+    "link": "https://www.nu.nl/buitenland/6418184/rechts-blok-het-grootst-bij-spaanse-verkiezingen-premier-sanchez-erkent-verlies.html",
+    "samenvatting": "De rechts-conservatieve partij PP en de extreemrechtse partij Vox hebben een parlementaire meerderheid behaald bij de Spaanse verkiezingen. De socialistische partij PSOE van premier Pedro Sánchez krijgt een pak slaag na een opeenstapeling van crises.",
     "datum": "2026-11-29T19:18:39.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3skxb2ma7rq0_sqr256/1396/0/5558/5558/verkiezingsuitslag-bekend-in-spanje-rechts-blok-het-grootst-premier-sanchez-erkent-verlies.jpg"
+    "foto": "https://images.nu.nl/m/3skxb2ma7rq0_sqr256/1396/0/5558/5558/rechts-blok-het-grootst-bij-spaanse-verkiezingen-premier-sanchez-erkent-verlies.jpg"
    },
    {
     "titel": "Rechts-conservatieve PP wint Spaanse verkiezingen, radicaal-rechts flink groter",
@@ -1955,6 +1955,15 @@
     "foto": ""
    },
    {
+    "titel": "Daklozen De Belt: Vlissingen loopt vast met zorg en opvang",
+    "normalized": "daklozen de belt vlissingen loopt vast met zorg en opvang",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14WnBmNmpSYzduQThhWDJHY3hTZ2hGckt5UmNULVFCbzdWaUE2UnR4Q0xEbzhFeE9ZdVlZUU1qTzFndmZpWmhTU0k4T0xqYWpYNlgtcEZZY0VHV1lQUG5Eczg1VGlTZGtHbE1YcFVOSWV5czQxMGc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-29T16:23:56.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Hoveniersstel Michiel en Sophie neemt afscheid van bedrijf: ‘Het is een enorm dubbel gevoel’",
     "normalized": "hoveniersstel michiel en sophie neemt afscheid van bedrijf het is een enorm dubbel gevoel",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObi1ITERNM2RaaERsNnlncFlMUjBXWVlnbHVsWGYyTWl1cV9HLVBmNWRBSHoyYm03dXYyejBKb3cyVUN0LVR2cWZONGFZMjFOVkU5LU14VXdjUF9lNXZaeU5mX3R3VEdDNHUyVElneVpRVjVTU19qRnFSUllmUkJEVnlhWlRKcVcxY1A1enNuSi1XZEhZeG1mcDk5M3MyVWNsbHlSdUZydndNY01UTlFfTjU5el9RYTNaZkFkWWRLcG15UQ?oc=5",
@@ -1987,6 +1996,15 @@
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNmxXYTdjd3dmUEZqZm1CLVJTcGlUdVcyb3B6cFZZUTVRWlJBVnhFVHRCZ1VnZ1JWM3lIQkE3Um5EWFctWXQ3aGtLdnpJZlpINm00dTVWVHdjYTJQcXFTZWljYTR2NU1rbzZDTEtfd1RWQ0dSSy1Yd1ZZNU9pMllxQ1dPcHBUT21icU5qUjN1ZEl4RHUycWdGa2Y4dWZXblBXWVpNVThnamVkd1o5SXhtcnBvcE9nTmg0Q0RJaGFYdzNVVk5zMjVwSVVTSFZxaWw5OFFXUkFQMA?oc=5",
     "samenvatting": "",
     "datum": "2026-11-29T11:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Uitslaande brand zet paardenstal bij Nieuwvliet in vuur en vlam; paarden gered",
+    "normalized": "uitslaande brand zet paardenstal bij nieuwvliet in vuur en vlam paarden gered",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeC0zNWlHTERHYjNtNE0xOV9NYkVSNzhPWWhZeFVHV3FsdVhKbWJBM21NS0ZwRWFjSFQzTGp6bHNySWVOU0c2X2R3S2o5ai1nVWVEM3FCNFV4MWNhZENvTHNxVG5wNXkxbW9wMXVzc29lLVVkVmtQN2RNeVZZQ3RlbWM5emdFX2NBRThTQUFpTUtTX2RQcWs1QUtFSG9QZXZLRU9SWGdEa094UEI3dl8xZUg2NF9XYXk1?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-29T09:15:02.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2054,20 +2072,20 @@
     "foto": ""
    },
    {
+    "titel": "Brand in een paardenstal in Nieuwvliet",
+    "normalized": "brand in een paardenstal in nieuwvliet",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT1I2NU1zZWQzSkItWEpPM1BBMExyTmlBNTg4X0J5N1lyWlZPTDlLWGVrcnpxcEdvNWZtYTV0LUVpWU1id2plQ3I1SjJSaTlDSlZBenVHMU52Z2pRamJaVlViWkhiLXJ4YkloVi1EVUYxeEw2NlNBeVQyQTFRWHpRY1FmLWh0SGl4MUFj?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-28T22:18:40.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Chalet in Nieuwvliet volledig afgebrand",
     "normalized": "chalet in nieuwvliet volledig afgebrand",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcklfdm1admNpY0VGNVpUYWJ4MWtJVVVoZ2hqWmVTMUVFLVhmbS02OFdjaTBXbG9jX0dQMkxIOUdONGJRWjhCdHBORjZQdWFWcm83MTBMUXJDU3NLRHdjb3J2MVhKMzlYUzZQdVg4Tm8zeFZhMlo4Mm16VUFHZVFnTmtPdkNGWktLclFXXw?oc=5",
     "samenvatting": "",
     "datum": "2026-11-28T22:14:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Uitslaande brand verwoest chalet naast stal Nieuwvliet",
-    "normalized": "uitslaande brand verwoest chalet naast stal nieuwvliet",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLUVhNWNBaUtydXI2OEhjY2lydFcwTVdXeWtJa3h2bEtIX3hSaWdtZHB0eDVxbW5zTmJxaGF0MkExbE9ISDVRc2NIakVPUDlXczkxOU9hNnpSanJ2b3FXeUpVaWZSMnZDSVlUbDB1T094bXBJT082ZDFURzVlUmlCX01Db1ZLaktBUGdYM3o0T0E?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-28T22:07:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2117,6 +2135,15 @@
     "foto": ""
    },
    {
+    "titel": "Brandweerkorpsen strijden in het donker: eerste nachtwedstrijd voor brandweer",
+    "normalized": "brandweerkorpsen strijden in het donker eerste nachtwedstrijd voor brandweer",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkVnNUswaGh6Ny1NNzRFTzZiSHI2STBzWmFnSEJmNTRGT25JbXdkZW5lV2tkTEVSNWQ2eUE1eFRLQl84UGdsLXZaSDlrcEltQ0I5OHFBcVI0UFlJeUVSRm1nTk5HMGFKT0I3R2xnUkNvcWZobGJaS1RKcTNqSVR0Q2VoU1BRUnpIbG5saTJEQm5XSUV5NUU1bk1lQzdXZi1WVkxqRVVEZUh2bHYtcmRZRGljSEVvLVVBZFZpaGVR?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-28T16:58:15.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Lezing oud-Boekelnaar Willem van Zeeland",
     "normalized": "lezing oud boekelnaar willem van zeeland",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObjVuQmppRWREU0NvTGZrNDNNcFVPYjBqMUZVeENTNjlib0NCaDlhaWVPRnY1eTRQOXNtY0NLNjluWE4xdkJ3cVU0M3ZhR2RINEpYTDlLQjB3LWdvYVBaZ1ViaHJGRU91NWlzM2FEN0pNdno3YTdNSDdTOWgxYVVlNlplb09McFdlcEc2STBacUxNeWxBUmJQeg?oc=5",
@@ -2149,33 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaC1hbkVHTkpqaUlCbVFsa01iN245MGg5X0ZVMmdubGd6TWpGMkwwVVhHX1FRX2JCUGVNUlNDaFhhWFdrY01sVHlhRDBRSm1VSmFiN3ZZOWRIakFfcXZualBGT05SYnBnQ0s4SWR2OTEzU0R6X1NaVDBlVzkxUVRISU1wNlFGYjhjSXlRTUh4eVBHZXcwTHB2MWpkRXlIRFBVN0NTNUEtUC0xT3NPenVjZU0tbDlwTkRvY2lpbFNCN21idTBZcXpn?oc=5",
     "samenvatting": "",
     "datum": "2026-11-28T08:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Botsing Sluis: Auto reed vanuit vluchthaven de weg op",
-    "normalized": "botsing sluis auto reed vanuit vluchthaven de weg op",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbXVYQzd1SHZUVi03V1BReWpPaW9pcGc2YkY1bDhfcWhmQmZEN21PODRqX2ZfdVZUZk1hemgyTXYyNmpmVEpBbEtWYXlNeWdja1RlazhVb0FBa3B6ZlBOUlJhVjZhbTk4anpBMU1SOE1KRG1ZVzNibm8zVGhROTlvNmFnRXdNeWRmcW5hNnNlaUppVXdBZ0E?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-28T08:26:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Pro maakt complete lijst bekend • Koppejan opnieuw lijsttrekker bij ChristenUnie",
-    "normalized": "pro maakt complete lijst bekend koppejan opnieuw lijsttrekker bij christenunie",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcEZPMkh5MDA5YW8zRUtIdlhsU3ZrcDZLN096VUVRbFBUZHdHV1FyYVVxMm11d1dIemVKZ1FFSzl2WWJ3VXdPR2p5MUxVLVZiSHIxRU8xSFJKalFlb0xVeUxFT0oyNnY1VzdESDE2Zkg1TW9nUGRtLWlieTFCZlIxTXN1cWZGd1BLcHBEb2hLMF92MGtwc0JnZFNIR2xKWnUyX0hmUGFTS3lPY0JzMzlfYUpiU2V5ZXkyblBVRUktV1U?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-28T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Boerin Arianne veroverde niet alleen het hart van Bart-Jan, maar ook dat van de kijkers: ‘Wat een leuke vrouw!’",
-    "normalized": "boerin arianne veroverde niet alleen het hart van bart jan maar ook dat van de kijkers wat een leuke vrouw",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNUJWTC0yYlBockR6eWlaa0M5WUcyQTN3WTlZMWRSdFNicFY3YW5YT00tZ2VvZG5mUTlDSjF1RUt4ZGdSRDRmUGZMVi1yeUJfaGhPc2ZXTTV5Qm1iUF9xNzlMekxCRkRkdFpDQzd3cHVfbXhHaTZkYzBiM3dpdFNiNjJSVEw3OWtrbm5SZUVKeDJ0dEFtYmJJalpZNDRjVk1XZWtsWDhOSjJNc0NXXy1DTTNFODhuTl8xdi0tVnQ3RDdRUVVGYVN2OWJ5ZVpWOWd2ZjZocXljYw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-28T07:06:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2463,29 +2463,11 @@
     "foto": ""
    },
    {
-    "titel": "Niek van den Berge (18) rijdt iedereen op achterstand en droomt al groot: ‘Ik weet zeker dat ik het in me heb’",
-    "normalized": "niek van den berge 18 rijdt iedereen op achterstand en droomt al groot ik weet zeker dat ik het in me heb",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZFEzTWUzM3F0dW82R0dicVR5RWtBRnplb1JMOC02bVdMYXdnWUdweVNfeGhJU0poM3gwYmVHTElRM0F4TkhRTTVXcmdCUkVXS1ZRazJYcFFHaG9faS0wU3BGX3BLR0lxYU1od2E1aTE4cTlYT0l1MmY1aW44RUFfaWhWWjRNWjhic2lSc21NZ0Y1YmhvTnRyZERPOGg3WEx3T2FHMDEyQ1RYbVZiVUNYZUo4TmFlTjdNb2hqdWJJNVZXOEpBWXZEUVdEVjlHbDk0NGRQd21ycXY?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-27T12:34:59.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Vrijwilligers in Borsele krijgen chocoladereep als blijk van waardering",
     "normalized": "vrijwilligers in borsele krijgen chocoladereep als blijk van waardering",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmo1UmtFamRCUkI2Z3ludU1yRFNRX0diZnViOU1RTl96X1JNUG5EbThNVXk1WWcwemJMcU9jTy1Cb3o1c2FmWGNib2pIVkQzRTBqZU5wVnN3VHFLaFVVU09BTU1Ja2Z3cHVGWEYwcnR6UmEtTXF3RnFUYzJEbk9HSGY1aFNZblBNTVlxY3pxYWNuQm9rcWQ0S0Z6SzB6SnEwanhLQXk2aDBqbk5ZRXZFek5n?oc=5",
     "samenvatting": "",
     "datum": "2026-11-27T11:10:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Omwonenden horen brom- en fluitgeluiden van hoogspanningsinstallaties in Borssele",
-    "normalized": "omwonenden horen brom en fluitgeluiden van hoogspanningsinstallaties in borssele",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQmRlS3FwZXdoTm51ZVpTNk1tOWQwX3lUal9SWUxUSTRTcTZmXzY0aDlhcHVvdXQ1a3pZN2pSVDhXSnF5cUd1S0xjNjgzWGoxaTFPVi05NWVCXzJVX3U4REk3U1ZRaENuUnRKbnA1amozYXBXQjdjNzVvbmNSc29JakJKRXY4cWxKdzZsdjBvVDhfTEwtbU5ESzBWazVORl9TSU02bWp1MG81eW1ub2VBTENYb25QQjdE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-26T19:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2675,6 +2657,24 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTU1yQUZSdDMyRVVmZDZtOHFXdi1KZTlVQlRha3JHRjNhTUZUM3lVM2FKSXYxVEw5cUo0cnFCU3JWZUhJam04dUxBeFZ1R3FzbVV2OGlHdzBNOW9FbnVhakRNVEJNZnVuT0VPc0tvZFhla09pLVVoWEtnRHctQkpRVXZRWUtKSVRZOFMybmJTNHVxN3VHM2lVRDdn?oc=5",
     "samenvatting": "",
     "datum": "2026-11-18T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Middelbrand op Wolphaartsweg in Borssele",
+    "normalized": "middelbrand op wolphaartsweg in borssele",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU2VxdThfMDhiejJFN0lTYnFnVEpiMnNJZXhZZ29qT0VYdGstd2dodnNfUWZxM25CV24tcmNVbnUyNEwyQXJNcjZEZTUzRVFNdVdqZ01pZ0locGp4Z1BUTFo1dUduVXhCWlNGaW5pZmdEOEhSSm1jRUVodWUyWXlNcGFKNVgwb1hvWldJdEhhLXE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-18T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Veilig Thuis Zeeland sluit aan bij Week tegen Kindermishandeling",
+    "normalized": "veilig thuis zeeland sluit aan bij week tegen kindermishandeling",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY1Y5b2d5aE04OGtNNm5PWm1CN2hkOFk0RU9xZTVjMWVoekw3OVoxbmdjMnRzbWdaRUZSbkRxMFdLTVBUSWJkSXFCOG9tNjRQb2ZtQ09Vdlg5b1RjS0R6SS1qckZlbHVjRnctVWI2ek5YSWlzWTZkOFI1NnpjVjNzVHBwUFZrN2lqa3A2MTBQN3VnSkZaS0d0NkVwdHRnRldQQk1BSUltQ0t1WklQX211M1NJX2ZWZw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-18T07:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
