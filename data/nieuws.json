@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-02T02:09:28.426Z",
+ "gegenereerd": "2026-12-02T02:34:54.094Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "School mocht leerling (14) wegsturen na wangedrag moeder",
+    "normalized": "school mocht leerling 14 wegsturen na wangedrag moeder",
+    "link": "https://nos.nl/l/2641899",
+    "samenvatting": "Het Norbertuscollege in Roosendaal heeft een meisje van 14 terecht van school gestuurd, zo oordeelt het gerechtshof in Den Bosch. De moeder van het meisje had zich misdragen toen haar dochter niet naar 3 vwo mocht, zoals zij eiste. En daardoor zit het meisje al meer dan een jaar thuis, zo meldt Omro",
+    "datum": "2026-12-02T02:13:04.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/3/d/E/X/g/KL55acJdoQNSQAucaH5ego8s3qzdVaLd5rXDHDb/8x212x3984x2241-1024x576.webp"
+   },
    {
     "titel": "Christa Pike overgeplaatst, mag weer contact hebben met andere gevangenen",
     "normalized": "christa pike overgeplaatst mag weer contact hebben met andere gevangenen",
@@ -263,15 +272,6 @@
     "datum": "2026-12-01T19:40:35.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/01/ANP-468631322.jpg?itok=RxVlSEZc&amp;offsetX=0&amp;offsetY=124&amp;cropWidth=2002&amp;cropHeight=1126&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Channel 4 zwicht voor kritiek en stelt documentaire over oud-nieuwslezer Huw Edwards uit",
-    "normalized": "channel 4 zwicht voor kritiek en stelt documentaire over oud nieuwslezer huw edwards uit",
-    "link": "https://www.rtl.nl/boulevard/artikel/5668256/channel-4-zwicht-voor-kritiek-en-stelt-documentaire-over-huw-edwards-uit",
-    "samenvatting": "De controversiële documentaire over Huw Edwards (65) is uren voor de geplande uitzending uitgesteld door Channel 4. In een verklaring op de website schrijft CEO Priya Dogra dat die keuze is gemaakt na aanhoudende kritiek van slachtofferbewegingen. Eerder op de dag stapte een bestuurslid van de zende",
-    "datum": "2026-12-01T19:36:06.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2024/09/16/ANP-508620761.jpg?itok=UWFS_fbN&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
@@ -1955,24 +1955,6 @@
     "foto": ""
    },
    {
-    "titel": "Grote reorganisatie bij Omoda: hoofdkantoor en distributiecentrum weg uit Zeeland",
-    "normalized": "grote reorganisatie bij omoda hoofdkantoor en distributiecentrum weg uit zeeland",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHM4dnNJMFlMZFd6RW5oRmprZ2paQ0FqRnFhOUNpU19Hdm55aG1fWWlHd2J6OXVGVFdnbHNwQ3N3VkpJRjNLeDVhTDFGTXRsLU8wVDVqY3padU1mTWFfNktBeVB0MGdKMlVMenRvMWFHLTZqcHQ1RjY4dndndHc5U3puWWZHOEY1bER5LU1lVEQwNThBY3Z1NXdRbmk1dkRzWGMzSDhYVWJvTGU3WGVjX1lkYXZBZFVnVmo4a1pPOXZ2NnVVTWtZ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-01T18:59:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Omoda verplaatst hoofdkantoor naar Rotterdam: ‘Dat collega’s hun baan verliezen raakt ons’",
-    "normalized": "omoda verplaatst hoofdkantoor naar rotterdam dat collega s hun baan verliezen raakt ons",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSjJxYTRlZi1UeVV5SkdKV19OSElsaFFRMVM5ZjFuZ0g2ZlpNRm8xaXBqWEpvZG1rZ1NDcUNUVXRaWm9ZSTNGSVhzQUtlMHVMczRyd1pWUVJrUVBqazZSUldVVzJ2YVhuczJDZUFqTXVPaVhnc09VUmFla3FBSVVodTVkUkZNemFWbERIQ0JBNTBCM3F2RWpWN3VUNUt1MUc0T1QtN3B3TGFmdk5jLUlpQjI4NGpUTGpiX0FaU3A2QlhOUmU2akd3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-01T18:59:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Restaurant van woonzorgcentrum gaat drie dagen dicht, tot woede van ouderen in Rilland: 'Het is een persoonlijke rampspoed'",
     "normalized": "restaurant van woonzorgcentrum gaat drie dagen dicht tot woede van ouderen in rilland het is een persoonlijke rampspoed",
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYUFjZFdqRXdIdmEwU3pJa3RzbEJabW11TmQxZ3pUX2VaZFdNUDROcGdjZE9jZDZpZEN4QTUzNVo2TVJoY0JWYkRfSjU1NWZ3M211ZVUwT201LUw4dWlfb2FYVWwwcG90VDExUXhLdXdUM1VqS3JkUTZWbm5xN0hlV2xlWkhOUXBxbDY3LVBycXhIbFNGd0tlMW1QS0VrWHRrT1N0UWxMWTJENkxOc2hHa2dVVHE1b2ZrTWl5U2tiNnU5Y2N6ckFoSk1oamJjV2xULVhSdDdtSjFhYlk1Qmd1aXlOM2JiWGpZa0lfSmpMUGxMXzU5eXVz?oc=5",
@@ -2108,6 +2090,15 @@
     "foto": ""
    },
    {
+    "titel": "Extra kaarten voor bekerkraker Hoek tegen AZ",
+    "normalized": "extra kaarten voor bekerkraker hoek tegen az",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVHl4Yng4RTR0NGV2S0x5OE02VklfcEtISmRuWEF5SDBxUXQ1cGhsZUh2Y2RjQ2s0ZWtreThZME1tc2dIZTJCdlhPSEJhMXl2M25ydHBCUF9DYk10V3NkQm1KU2NjM0RQbExld3ZlUVVFSmRWOHhHTWxDcVVweU1YSnlRVEFTRm5xcVlmVi1pTWNJU00?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-01T10:15:34.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Zeeland voldoet ruim aan opvangopgave Spreidingswet",
     "normalized": "zeeland voldoet ruim aan opvangopgave spreidingswet",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZV8zRlJ1WUExQUJlMzBzdWszcGRQMmtuN1U3WkhkMXB4TGZwYVB2cEoxSVRYdVZobnlNWjlGRllBY0c4Y3VzSldzWVZjdVE3ZXpucWtNbEp0SVltX2ZtQXlnQkkwYzl3ajRDUmpoNXZWZTBxNUdwVkF5d201Z2hoWE13cXBBelFPMjJr?oc=5",
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT2Foa3dEdjlYNW53aDJLb2lkLWRtWWR4eFB0NndxVEItaFFITkVZdGhHQS1zcXdMOHlOS3RpYk5KLWp6Tm0yUHdUVGg2VG1KdS1KcV9CZzZJdHlkR1ZpRnlfNkd5Zno1b1JGZTYzay15aFJpQThvU1RIRk1Jak9Nb21TS0ZFT001QV9ZZFZpVFR4T19qUzFna21wWTR5eWxxdG1TR2tUZE1xYmx3SWFZcnJYcUctc2pfTFhYSmdyWDRRQnc1engxd0E5MnJDSTRXbW1sTTFnZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-01T09:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Man (66) overleden na frontale botsing bij Kapelle, tweede slachtoffer nog in ziekenhuis",
+    "normalized": "man 66 overleden na frontale botsing bij kapelle tweede slachtoffer nog in ziekenhuis",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN2NHSTRWdi1nbEJIMXFCUDljVThZUW83VzM5Vnp5Yi1TVWN0Y3o2RFg1eGJmU3VfRktmOTQxZEthcjRoM3EtWUhuVUR6aVFUcEpnaXM0MGlFb1dNdVZqX1ZfWUdGTmVUSExueENJNUlNdzB5ZmRSZE42WnlDR2FsTW8xWkVOZDZKQ2JJSHIxcmd6ZDcyOENIZ0xRSnlfYklpMUZYMEMwbnRyYksycEtKb2JVdXFiTWtmNzlTS0NKRQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-01T08:37:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2771,9 +2771,18 @@
     "foto": ""
    },
    {
+    "titel": "Ongeval met letsel op Rozenstraat in Kwadendamme",
+    "normalized": "ongeval met letsel op rozenstraat in kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVml4OG0zenZhWjBYNWl5cGlfNVBnRGRGUDhWcU1XNlFfd2ctZ1R5WnB0XzEweHI2QzRWVlpobm9jQlR1ZmVtSGJSOHVQNGk1RWtneTBxVHJMcTRJeHJISTUydG0xejJQTVoxbnJXb1QxSVJ4WGxfQ0VyZDBCakRmTnF0Nlp3ejJhSC1HRjhHZXJIMHhxUkFGQTQ0T2s?oc=5",
+    "samenvatting": "",
+    "datum": "2026-08-17T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Grote brand in schuur aan Kerkeboomgaardstraat in Kwadendamme, heg vat ook vlam",
     "normalized": "grote brand in schuur aan kerkeboomgaardstraat in kwadendamme heg vat ook vlam",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOclZLXzd1ZC1QdXhmYXhhNWNDUTE3MW03LTVsQ21WSlpfUy1nOXI5QmFwaWxGeTdKZjlxQTlzZ0pTR3o1cUdxNm1lM0R3X1pvTjJXeF9hTG1rZnhkXzVEUVRpSkpMQUxEbUZXNEVpZkMwNGZBUE0yRVlSNlRYLWd4ZE4ycXdMcVhxQzB2VWxta0diaXNFT1ZydjRDV3k3b2g0NFFWRlNTZ19vTTJSb3U5NQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmFlTTlkNWtLWUVNaE5pdlhfa2JhcnRwLVk3alZHMEQySkdMNzFfZ2haYVlfQnZSZ3QyVFFmXzhrVksxSXNic0dDUDdGcktXeGwwNmFoWDJ1RV8tZ2xWMzEwYV9iYzl5VTFRcVAzbVpXSHZSMFM5TkR5WnN3bzF6aXI0RG9kbVJ2ek0xU0R6YkhSQzJKelJGRjBkZTlrbjlYOWc0am84U2NQQ2gwRG9pbkpoanVvWFlSN0NINFRoMVdzLW9Z?oc=5",
     "samenvatting": "",
     "datum": "2026-06-16T07:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2940,15 +2949,6 @@
     "datum": "2024-11-06T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Het 'oude wielerrondje' keert terug in Kwadendamme: 'Het werd zo gemist'",
-    "normalized": "het oude wielerrondje keert terug in kwadendamme het werd zo gemist",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemRLXzR5Q1owRDZrZTQxMHVvVzFvb2Q4WllMaXdQNS1HY2hKdnVXN0Z5a29qZzlnRWdKdDl5Nl9kVGhJX1pNb0pEU0RJSDdMclNhQVl2NWFRa0hITjJUS09QUE0wczEwSXh0RVRZMHQyN3M5a09sVEpJUGZ1dkxGblNEU3F0TkNhYkVNTXJmVlpCenJGUHpuUV9WM1BDbTNpT3k0eUlFS2FiQktWSkQwOQ?oc=5",
-    "samenvatting": "",
-    "datum": "2024-09-20T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "roosendaal": [
@@ -3099,7 +3099,7 @@
    {
     "titel": "Man sticht brand bij bedrijfspand in Roosendaal en wordt getroffen door steekvlam",
     "normalized": "man sticht brand bij bedrijfspand in roosendaal en wordt getroffen door steekvlam",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX0VBUXhadEFoaGp1OUhDdjE2M1c2MElYNnpIWlFoUUZxaE9tVlZaRDB2ejhWaldYM01hZFVBOVUyejJBeXdkSVpBLVlRXy10X3NSa01yemM2NkgwTlcxM0x5dEhVSDNYYlcyazVya2tzbGJtSjRCdTVTY0hodTktWUdVWVNsQW5jaGFqS0l5QUhBMGtQSDJzVzRKSE1IdTJBN0cwbDBGLUEwNUJQR1JSS1QwTE4yMFBnVElkUWV4cENCaG9Q?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUlY4OEVTdVNNWXQwamRTbGt2eEl2TVB1VjNQVnRRancwaVNyZDVJaWRuVFpSVUFEdGZDQ1Y2aG1vQUVuMFVBOWNiV1l3UHpDUWFqdnVLT0dyRkt4bk9rRjJVUWFOYXR1WFZMUG9PQ0N3b0JSZm5TYjJELXNPNTVLNElBN3J3TThNRWZEQ2Z5eXVmYXBRc3duRW80czhXa24xWkk4OGFLaE5CM083b0lERDBTTEdENWtTMENVZQ?oc=5",
     "samenvatting": "",
     "datum": "2026-11-30T18:03:00.000Z",
     "bron": "Google Nieuws",
