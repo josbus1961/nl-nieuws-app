@@ -1,8 +1,62 @@
 {
- "gegenereerd": "2026-12-03T05:18:44.096Z",
+ "gegenereerd": "2026-12-03T05:44:10.814Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Regels moeten uitzendsector veiliger maken, maar werkgevers vrezen rompslomp",
+    "normalized": "regels moeten uitzendsector veiliger maken maar werkgevers vrezen rompslomp",
+    "link": "https://nos.nl/l/2642035",
+    "samenvatting": "Om uitbuiting van arbeidsmigranten en andere misstanden tegen te gaan, komen er per 1 januari ingrijpende regels voor de uitzendmarkt. Bedrijven die geen uitzendbureau zijn, maar wel onder de nieuwe regels vallen, vinden dat de wet zijn doel voorbijschiet. Na het afschaffen van de vergunningsplicht ",
+    "datum": "2026-12-03T05:41:15.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/8/M/g/C/X/UQxgasz7rghzhtqkPvwhaYEnPCsFZHn9vhtYsR2/8x274x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "0.0-biertje waarin je de alcohol proeft: Belgische onderzoekers maakten het",
+    "normalized": "0 0 biertje waarin je de alcohol proeft belgische onderzoekers maakten het",
+    "link": "https://www.rtl.nl/nieuws/video/video/721051dd-412f-4ceb-afd3-804a33935777/00-biertje-waarin-je-de-alcohol-proeft",
+    "samenvatting": "Belgische onderzoekers zijn erin geslaagd om met AI de smaak van alcohol na te bootsen: ideaal voor een 0.0-biertje. De onderzoekers lieten 174 bieren analyseren, en met de kenmerken die daaruit kwamen mocht AI aan de slag.",
+    "datum": "2026-12-03T05:39:08.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=721051dd-412f-4ceb-afd3-804a33935777"
+   },
+   {
+    "titel": "Berget Lewis kreeg weinig complimenten van haar moeder: 'We moesten geen kapsones krijgen'",
+    "normalized": "berget lewis kreeg weinig complimenten van haar moeder we moesten geen kapsones krijgen",
+    "link": "https://www.rtl.nl/boulevard/artikel/5668138/berget-lewis-kreeg-van-haar-moeder-weinig-complimenten",
+    "samenvatting": "Dat Berget Lewis (55) over een flinke dosis zangtalent beschikt, had haar moeder al vroeg door. Toch strooide zij niet met complimenten. In een interview met Margriet blikt de zangeres terug op haar opvoeding, de band met haar ouders en de onzekerheid waarmee ze als tiener kampte.",
+    "datum": "2026-12-03T05:37:17.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/01/ANP-532053590%20%281%29.jpg?itok=no0EHJSB&amp;offsetX=0&amp;offsetY=209&amp;cropWidth=1997&amp;cropHeight=1123&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Steeds meer woningen vallen onder een vve doordat Nederland kleiner bouwt",
+    "normalized": "steeds meer woningen vallen onder een vve doordat nederland kleiner bouwt",
+    "link": "https://www.nu.nl/economie/6418559/steeds-meer-woningen-vallen-onder-een-vve-doordat-nederland-kleiner-bouwt.html",
+    "samenvatting": "Ruim de helft van de woningen die tussen 2022 en 2025 zijn gebouwd valt onder een vereniging van eigenaren. Nederland telde vorig jaar bijna 150.000 van die verenigingen, met gemiddeld ruim tien woningen per vereniging.",
+    "datum": "2026-12-03T05:31:42.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/6wsxlkmacumq_sqr256/963/0/3343/3343/steeds-meer-woningen-vallen-onder-een-vve-doordat-nederland-kleiner-bouwt.jpg"
+   },
+   {
+    "titel": "Geruchten over terugkeer van De TV Kantine, maar Irene Moors keert niet terug",
+    "normalized": "geruchten over terugkeer van de tv kantine maar irene moors keert niet terug",
+    "link": "https://www.rtl.nl/boulevard/video/90d0eb99-6feb-4fc1-9549-b6a50b501437/geruchten-over-terugkeer-van-de-tv-kantine",
+    "samenvatting": "Sinds 2021 zit de verkleedkist van 'De TV Kantine' op slot, maar daar lijkt nu verandering in te komen. Carlo Boszhard (57) heeft grootse plannen om het programma weer op de buis te krijgen.",
+    "datum": "2026-12-03T05:31:18.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=90d0eb99-6feb-4fc1-9549-b6a50b501437"
+   },
+   {
+    "titel": "AI schrijft steeds vaker sollicitatiebrieven voor werkzoekenden",
+    "normalized": "ai schrijft steeds vaker sollicitatiebrieven voor werkzoekenden",
+    "link": "https://www.nu.nl/economie/6418534/ai-schrijft-steeds-vaker-sollicitatiebrieven-voor-werkzoekenden.html",
+    "samenvatting": "Werkzoekenden maken steeds meer gebruik van AI bij het schrijven van een sollicitatiebrief, het voorbereiden van een gesprek en het zoeken naar een nieuwe baan. Jongeren en hoogopgeleiden doen dat vaker dan ouderen, blijkt uit onderzoek van uitkeringsinstantie UWV.",
+    "datum": "2026-12-03T05:30:12.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/cp3xdtia394k_sqr256/1503/0/3449/3449/ai-schrijft-steeds-vaker-sollicitatiebrieven-voor-werkzoekenden.jpg"
+   },
    {
     "titel": "Explainer | Het was behoorlijk koud, maar waar is de sneeuw?",
     "normalized": "explainer het was behoorlijk koud maar waar is de sneeuw",
@@ -40,8 +94,8 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/03/ANP-516295206.jpg?itok=BxNIimk1&amp;offsetX=81&amp;offsetY=176&amp;cropWidth=796&amp;cropHeight=448&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "3915 vermisten door vloedgolf Nepal doodverklaard, status Nederlanders onbekend",
-    "normalized": "3915 vermisten door vloedgolf nepal doodverklaard status nederlanders onbekend",
+    "titel": "3.915 vermisten door vloedgolf Nepal doodverklaard, status Nederlanders onbekend",
+    "normalized": "3 915 vermisten door vloedgolf nepal doodverklaard status nederlanders onbekend",
     "link": "https://www.nu.nl/buitenland/6418593/3915-vermisten-door-vloedgolf-nepal-doodverklaard-status-nederlanders-onbekend.html",
     "samenvatting": "De Nepalese overheid heeft woensdag 3.915 mensen die vermist raakten tijdens de vloedgolf in augustus doodverklaard. Onder hen zijn 623 buitenlanders uit negentien verschillende landen. Het is nog onduidelijk of de twee Nederlandse vermisten onder de mensen die zijn doodverklaard vallen.",
     "datum": "2026-12-03T04:40:14.000Z",
@@ -65,15 +119,6 @@
     "datum": "2026-12-03T03:26:45.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/03/ANP-540543913.jpg?itok=O7AUmJIR&amp;offsetX=73&amp;offsetY=71&amp;cropWidth=833&amp;cropHeight=468&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Alicia Keys en Swizz Beatz kondigen gezamenlijk album aan",
-    "normalized": "alicia keys en swizz beatz kondigen gezamenlijk album aan",
-    "link": "https://www.rtl.nl/boulevard/artikel/5668490/alicia-keys-en-swizz-beatz-kondigen-gezamenlijk-album-aan",
-    "samenvatting": "Zangeres Alicia Keys en haar echtgenoot dj Swizz Beatz hebben samen een album gemaakt. Lovers Rose verschijnt op 5 februari, meldt het stel op Instagram.",
-    "datum": "2026-12-03T03:17:00.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP021226192-1.jpg?itok=J8xHdxgN&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Zoon van gedode regisseur Rob Reiner wil psychiater aanklagen",
@@ -128,15 +173,6 @@
     "datum": "2026-12-03T01:42:30.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/03/ANP-313995165.jpg?itok=oFiMqGNr&amp;offsetX=33&amp;offsetY=19&amp;cropWidth=554&amp;cropHeight=311&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Rolling Stone: Olivia Rodrigo maakte beste album van 2026",
-    "normalized": "rolling stone olivia rodrigo maakte beste album van 2026",
-    "link": "https://www.rtl.nl/boulevard/artikel/5668486/rolling-stone-olivia-rodrigo-maakte-beste-album-van-2026",
-    "samenvatting": "you seem pretty sad for a girl so in love van Olivia Rodrigo is door Rolling Stone uitgeroepen tot het beste album van 2026. Het muziekblad omschrijft het derde album van de Amerikaanse zangeres als \"haar meest complete en muzikaal meest avontuurlijke album tot nu toe\".",
-    "datum": "2026-12-03T01:08:00.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP021226180-1.jpg?itok=zO9AoZtG&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Amerikaans hof bepaalt dat executie Fort Hood-schutter toch kan doorgaan",
@@ -236,42 +272,6 @@
     "datum": "2026-12-02T21:06:54.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2021/07/22/ANP-203357826.jpg?itok=YwKcvUsA&amp;offsetX=0&amp;offsetY=25&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Owen Wilson bevestigt comeback als Mobius in Avengers-film",
-    "normalized": "owen wilson bevestigt comeback als mobius in avengers film",
-    "link": "https://www.rtl.nl/boulevard/artikel/5668469/owen-wilson-bevestigt-terugkeer-als-mobius-avengers-doomsday",
-    "samenvatting": "Owen Wilson (58) is te zien in de aanstaande Avengers-film 'Doomsday'. Hij herneemt zijn rol als Mobius M. Mobius, bevestigt de acteur in een interview met GQ. Owen speelde die rol eerder in de Marvel-serie 'Loki'.",
-    "datum": "2026-12-02T21:04:14.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP021226190-1.jpg?itok=x1GRi4Sl&amp;offsetX=0&amp;offsetY=53&amp;cropWidth=1024&amp;cropHeight=576&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Niet de kermis, maar gastjurylid zorgt voor meeste spektakel in Het Perfecte Plaatje",
-    "normalized": "niet de kermis maar gastjurylid zorgt voor meeste spektakel in het perfecte plaatje",
-    "link": "https://www.rtl.nl/boulevard/artikel/5668200/het-perfecte-plaatje-martijn-steiner-lovisa",
-    "samenvatting": "Voor een nieuwe opdracht zijn de kandidaten van 'Het Perfecte Plaatje' beland op de kermis. Een omgeving waar veel prikkels zijn, maar degene die voor de meeste tumult zorgt is gastjurylid Martijn Steiner Lovisa. Hij stuwt als 'wervelwind' de foto's van de deelnemers naar ongekende hoogtes.",
-    "datum": "2026-12-02T21:00:55.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/01/martijnmerelhpp.jpg?itok=kbtbVGi3&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1200&amp;cropHeight=675&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Video van de Bankzitters trok dit jaar meeste Nederlandse kijkers op YouTube",
-    "normalized": "video van de bankzitters trok dit jaar meeste nederlandse kijkers op youtube",
-    "link": "https://nos.nl/l/2642022",
-    "samenvatting": "YouTube heeft bekendgemaakt welke video's dit jaar het meest bekeken zijn in Nederland. Bovenaan de lijst staat een video van de Bankzitters. Daarin is te zien hoe de vijf youtubers hun oude gewoontes oppakken en weer een dag gamen, net als jaren geleden. Op de tweede plek staat een reportage van Fr",
-    "datum": "2026-12-02T21:00:02.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/3/X/1/R/A/PHtGMFNYkZKQu9YGEV9xvGgytPub63So1ubACoF/8x365x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Emiraten trekken zich terug uit gesprekken over einde aan oorlog in Sudan",
-    "normalized": "emiraten trekken zich terug uit gesprekken over einde aan oorlog in sudan",
-    "link": "https://nos.nl/l/2642021",
-    "samenvatting": "De Verenigde Arabische Emiraten hebben zich teruggetrokken uit gesprekken die een eind zouden moeten maken aan de verwoestende oorlog in Sudan. De Emiraten spelen een belangrijke rol in die oorlog: volgens de VN en mensenrechtenorganisaties steunen ze de paramilitaire groep RSF, die al jaren gruweld",
-    "datum": "2026-12-02T20:53:40.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/G/D/3/f/Z/T6M7fBFu72H3721gAtaEUBFK3aTQN4jhpu5FW51/7x2x3984x2241-1024x576.webp"
    }
   ],
   "binnenland": [
@@ -294,13 +294,13 @@
     "foto": "https://images.cdn.nos.nl/3/2/n/K/3/9/2n1oxCv9FuyKmWyPcqwhcfxpJBfaFzWnuimMkzP/0x14x2560x1440-1024x576.webp"
    },
    {
-    "titel": "Video van de Bankzitters trok dit jaar meeste Nederlandse kijkers op YouTube",
-    "normalized": "video van de bankzitters trok dit jaar meeste nederlandse kijkers op youtube",
+    "titel": "Video van Bankzitters trok dit jaar meeste Nederlandse kijkers op YouTube",
+    "normalized": "video van bankzitters trok dit jaar meeste nederlandse kijkers op youtube",
     "link": "https://nos.nl/l/2642022",
     "samenvatting": "YouTube heeft bekendgemaakt welke video's dit jaar het meest bekeken zijn in Nederland. Bovenaan de lijst staat een video van de Bankzitters. Daarin is te zien hoe de vijf youtubers hun oude gewoontes oppakken en weer een dag gamen, net als jaren geleden. Op de tweede plek staat een reportage van Fr",
     "datum": "2026-12-02T21:00:02.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/3/X/1/R/A/PHtGMFNYkZKQu9YGEV9xvGgytPub63So1ubACoF/8x365x3984x2241-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/3/6/Y/b/F/p/6WX4hLhMkRHzGsXA7wfzFsKkuzHYznyzhhHGm58/8x296x3984x2241-1024x576.webp"
    },
    {
     "titel": "Gegevens klanten HEMA en Hornbach op straat na hack bij softwarebedrijf",
@@ -557,8 +557,8 @@
     "foto": "https://images.cdn.nos.nl/3/H/K/s/p/8/qMtzPPLM5ZFEtayhXMYbQxuRptV6m7myde8ceAD/2x1x672x378-672x378.webp"
    },
    {
-    "titel": "3915 vermisten door vloedgolf Nepal doodverklaard, status Nederlanders onbekend",
-    "normalized": "3915 vermisten door vloedgolf nepal doodverklaard status nederlanders onbekend",
+    "titel": "3.915 vermisten door vloedgolf Nepal doodverklaard, status Nederlanders onbekend",
+    "normalized": "3 915 vermisten door vloedgolf nepal doodverklaard status nederlanders onbekend",
     "link": "https://www.nu.nl/buitenland/6418593/3915-vermisten-door-vloedgolf-nepal-doodverklaard-status-nederlanders-onbekend.html",
     "samenvatting": "De Nepalese overheid heeft woensdag 3.915 mensen die vermist raakten tijdens de vloedgolf in augustus doodverklaard. Onder hen zijn 623 buitenlanders uit negentien verschillende landen. Het is nog onduidelijk of de twee Nederlandse vermisten onder de mensen die zijn doodverklaard vallen.",
     "datum": "2026-12-03T04:40:14.000Z",
@@ -1002,6 +1002,33 @@
   ],
   "economie": [
    {
+    "titel": "Regels moeten uitzendsector veiliger maken, maar werkgevers vrezen rompslomp",
+    "normalized": "regels moeten uitzendsector veiliger maken maar werkgevers vrezen rompslomp",
+    "link": "https://nos.nl/l/2642035",
+    "samenvatting": "Om uitbuiting van arbeidsmigranten en andere misstanden tegen te gaan, komen er per 1 januari ingrijpende regels voor de uitzendmarkt. Bedrijven die geen uitzendbureau zijn, maar wel onder de nieuwe regels vallen, vinden dat de wet zijn doel voorbijschiet. Na het afschaffen van de vergunningsplicht ",
+    "datum": "2026-12-03T05:41:15.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/8/M/g/C/X/UQxgasz7rghzhtqkPvwhaYEnPCsFZHn9vhtYsR2/8x274x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Steeds meer woningen vallen onder een vve doordat Nederland kleiner bouwt",
+    "normalized": "steeds meer woningen vallen onder een vve doordat nederland kleiner bouwt",
+    "link": "https://www.nu.nl/economie/6418559/steeds-meer-woningen-vallen-onder-een-vve-doordat-nederland-kleiner-bouwt.html",
+    "samenvatting": "Ruim de helft van de woningen die tussen 2022 en 2025 zijn gebouwd valt onder een vereniging van eigenaren. Nederland telde vorig jaar bijna 150.000 van die verenigingen, met gemiddeld ruim tien woningen per vereniging.",
+    "datum": "2026-12-03T05:31:42.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/6wsxlkmacumq_sqr256/963/0/3343/3343/steeds-meer-woningen-vallen-onder-een-vve-doordat-nederland-kleiner-bouwt.jpg"
+   },
+   {
+    "titel": "AI schrijft steeds vaker sollicitatiebrieven voor werkzoekenden",
+    "normalized": "ai schrijft steeds vaker sollicitatiebrieven voor werkzoekenden",
+    "link": "https://www.nu.nl/economie/6418534/ai-schrijft-steeds-vaker-sollicitatiebrieven-voor-werkzoekenden.html",
+    "samenvatting": "Werkzoekenden maken steeds meer gebruik van AI bij het schrijven van een sollicitatiebrief, het voorbereiden van een gesprek en het zoeken naar een nieuwe baan. Jongeren en hoogopgeleiden doen dat vaker dan ouderen, blijkt uit onderzoek van uitkeringsinstantie UWV.",
+    "datum": "2026-12-03T05:30:12.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/cp3xdtia394k_sqr256/1503/0/3449/3449/ai-schrijft-steeds-vaker-sollicitatiebrieven-voor-werkzoekenden.jpg"
+   },
+   {
     "titel": "KLM vliegt niet meer naar Belgrado door sancties VS tegen Servisch oliebedrijf",
     "normalized": "klm vliegt niet meer naar belgrado door sancties vs tegen servisch oliebedrijf",
     "link": "https://www.nu.nl/economie/6418586/klm-vliegt-niet-meer-naar-belgrado-door-sancties-vs-tegen-servisch-oliebedrijf.html",
@@ -1243,36 +1270,18 @@
     "datum": "2026-12-01T12:43:50.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/8lzxzvxa74c4_sqr256/208/0/4245/4245/stakingen-in-streekvervoer-van-de-baan-na-akkoord-over-nieuwe-cao.jpg"
-   },
-   {
-    "titel": "Week van de waarheid voor Jensen Huang: hoe kwamen NVIDIA-chips in China?",
-    "normalized": "week van de waarheid voor jensen huang hoe kwamen nvidia chips in china",
-    "link": "https://www.nu.nl/tech/6418403/week-van-de-waarheid-voor-jensen-huang-hoe-kwamen-nvidia-chips-in-china.html",
-    "samenvatting": "De teruggekeerde NVIDIA-directeur Jensen Huang verschijnt dinsdagmiddag voor het Amerikaans Congres. Huang moet daar zorgen wegnemen die na zijn affaire met een vermeende spion zijn ontstaan. Die affaire leidde er mogelijk toe dat Amerikaanse geheimen in Chinese handen kwamen.",
-    "datum": "2026-12-01T11:44:03.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/jtkxhkpadttv_sqr256/1413/0/4423/4423/week-van-de-waarheid-voor-jensen-huang-hoe-kwamen-nvidia-chips-in-china.jpg"
-   },
-   {
-    "titel": "Veel minder mbo'ers met stage doordat bedrijven geen begeleider in huis hebben",
-    "normalized": "veel minder mbo ers met stage doordat bedrijven geen begeleider in huis hebben",
-    "link": "https://www.nu.nl/economie/6418404/veel-minder-mboers-met-stage-doordat-bedrijven-geen-begeleider-in-huis-hebben.html",
-    "samenvatting": "Het aantal mbo-studenten dat geen stage of leerbaan heeft is met 40 procent togenomen ten opzichte van vorig jaar. Vooral in sectoren met een personeelstekort, zoals zorg, onderwijs en techniek, zijn de tekorten groot.",
-    "datum": "2026-12-01T11:43:43.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/u6jxnpyad6un_sqr256/588/0/3990/3990/veel-minder-mboers-met-stage-doordat-bedrijven-geen-begeleider-in-huis-hebben.jpg"
-   },
-   {
-    "titel": "Inflatie in eurozone zwakt af tot 3,7 procent",
-    "normalized": "inflatie in eurozone zwakt af tot 3 7 procent",
-    "link": "https://www.nu.nl/economie/6418398/inflatie-in-eurozone-zwakt-af-tot-37-procent.html",
-    "samenvatting": "Het leven in de eurozone was in november 3,7 procent duurder dan een jaar eerder, meldt het Europese statistiekbureau Eurostat dinsdag. De inflatie is daarmee gedaald ten opzichte van oktober, toen de prijzen nog 4 procent hoger lagen dan een jaar eerder. Dat was het hoogste niveau sinds september 2",
-    "datum": "2026-12-01T11:17:58.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/fuxxj8eaxudj_sqr256/2020/2/3887/3887/inflatie-in-eurozone-zwakt-af-tot-37-procent.jpg"
    }
   ],
   "sport": [
+   {
+    "titel": "Megacrisis bij Manchester United: 'Geen visie, geen beleid, geen resultaat'",
+    "normalized": "megacrisis bij manchester united geen visie geen beleid geen resultaat",
+    "link": "https://nos.nl/l/2642034",
+    "samenvatting": "Manchester United verkeert in een megacrisis. Een negentiende plaats op de ranglijst, een ontslagen trainer , een weggestuurde directeur voetbal én politie op het trainingscomplex om boze supporters op te vangen. Het typeert de chaos aan de rode kant van Manchester. Wat gaat er eigenlijk mis bij de ",
+    "datum": "2026-12-03T05:20:09.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/2/m/P/y/k/HgjZFGL1bSVoHhbdo7v7iozMkesxuycdkqDG6ja/459x126x1776x999-1024x576.webp"
+   },
    {
     "titel": "Zoetemelk viert tachtigste verjaardag in theater: 'Joop is nog steeds van ons allen'",
     "normalized": "zoetemelk viert tachtigste verjaardag in theater joop is nog steeds van ons allen",
@@ -1283,8 +1292,8 @@
     "foto": "https://images.nu.nl/m/juhxdxdarv4b_sqr256/1501/0/3996/3996/zoetemelk-viert-tachtigste-verjaardag-in-theater-joop-is-nog-steeds-van-ons-allen.jpg"
    },
    {
-    "titel": "Arsenal verspeelt zege bij Brentford, ManUnited ontsnapt aan laatste plaats",
-    "normalized": "arsenal verspeelt zege bij brentford manunited ontsnapt aan laatste plaats",
+    "titel": "Arsenal verspeelt zege bij Brentford, Manchester United ontsnapt aan laatste plaats",
+    "normalized": "arsenal verspeelt zege bij brentford manchester united ontsnapt aan laatste plaats",
     "link": "https://nos.nl/l/2642029",
     "samenvatting": "Arsenal heeft voor de vierde keer op rij, waarvan één keer in de Champions League, gelijkgespeeld. De koploper in de Premier, met assistent Albert Stuivenberg als vervanger voor de geschorste manager Mikel Arteta, was bij Brentford hard op weg naar de zege, maar kreeg kort voor tijd de verdiende 1-1",
     "datum": "2026-12-02T22:42:03.000Z",
@@ -1322,7 +1331,7 @@
     "titel": "Barça wint topper van Atlético, maar ziet uitblinker Yamal uitvallen",
     "normalized": "barca wint topper van atletico maar ziet uitblinker yamal uitvallen",
     "link": "https://www.nu.nl/voetbal/6418582/barca-wint-topper-van-atletico-maar-ziet-uitblinker-yamal-uitvallen.html",
-    "samenvatting": "FC Barcelona heeft woensdag de topper in de Spaanse competitie met 2-1 gewonnen van Atlético Madrid. Lamine Yamal blonk uit, maar moest het veld wel vroegtijdig verlaten met een ogenschijnlijke blessure. Eerder op de avond won Real Madrid ruim van Real Sociedad (0-4).",
+    "samenvatting": "FC Barcelona heeft woensdag de topper in de Spaanse competitie met 2-1 gewonnen van Atlético Madrid. Lamine Yamal blonk uit, maar moest het veld verlaten met een ogenschijnlijke blessure. Eerder op de avond won Real Madrid ruim van Real Sociedad (0-4).",
     "datum": "2026-12-02T20:03:54.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/p5ixtqva1eu4_sqr256/700/0/1525/1525/barca-wint-topper-van-atletico-maar-ziet-uitblinker-yamal-uitvallen.jpg"
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-02T05:00:23.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/m80xig5at2iv_sqr256/256/0/1606/1606/bij-4-graden-maakt-lynn-wilms-haar-mooiste-goal-ooit-kus-was-voor-oma.jpg"
-   },
-   {
-    "titel": "Willem II na lange penaltyserie door in beker, bijzonder slot bij AFC-Purmersteijn",
-    "normalized": "willem ii na lange penaltyserie door in beker bijzonder slot bij afc purmersteijn",
-    "link": "https://www.nu.nl/voetbal/6418474/willem-ii-na-lange-penaltyserie-door-in-beker-bijzonder-slot-bij-afc-purmersteijn.html",
-    "samenvatting": "Willem II heeft dinsdag na een lange penaltyserie de achtste finales van de KNVB-beker bereikt. Na in totaal 24 penalty's trokken de Tilburgers aan het langste eind tegen Excelsior Rotterdam. Purmersteijn bekerde door na een merkwaardige strafschoppenreeks tegen AFC.",
-    "datum": "2026-12-01T22:21:14.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/behxh5payy3t_sqr256/505/0/2362/2362/willem-ii-na-lange-penaltyserie-door-in-beker-bijzonder-slot-bij-afc-purmersteijn.jpg"
    }
   ],
   "cultuur": [
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Goedemorgen! Tholen maakt afspraken COA, viering echtparen en banenmarkt",
+    "normalized": "goedemorgen tholen maakt afspraken coa viering echtparen en banenmarkt",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTGNQRFZVSl91aTdzSktFSVVqQ3hTQ0xxWHEyU2tCUUwya2ZfTFNCUlhyeHZJZ1Y4cHM5dzVWWEJFVlNSNHNVRkptT19RMWF0eFlxN29wXzl1d21EMGFYeUM4U1pZeGdHN0pZUWRYdVpnQ0F1NkRsYmtuOWQwMUNjRDhoNHJndmtuR1g2SVpUSmFEM0NWX0IyZHRkVHVQNzdxQlhIM2poeHlvMm45N0pQQnhNQ3pBZw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-03T05:11:05.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Delta, Roompot en nu ook Omoda: Zeeland raakt grote namen kwijt, moeten we ons zorgen maken?",
     "normalized": "delta roompot en nu ook omoda zeeland raakt grote namen kwijt moeten we ons zorgen maken",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVk9xbzBQSThnczlrQUhSR1IyWjJianVKa1R1ZktjenVqdkpJa09JRU83UW9oOWxJbXQzbFBjVjlLb0c3cVp0aldKbFktTXEtTDRSMFRjRHFPMFc3R25vUDVkWklpdGJpZVhSVy1nUU9IODBaMWRQdGxrMzdvMXZFZGNmVUNPX1JJeVJoRHQ2WU42MHczclQyWm9oRm9mbkxpWHVxYlhtT1BrU0VJSTZqakR3UlpDV0ZJV3pVNjN6czJWcEJBd0VZWnNB?oc=5",
@@ -1966,7 +1975,7 @@
    {
     "titel": "Hoofdkantoor Omoda weg uit Zeeland, maar gemeente houdt hoop: wat betekent dat voor het enorme pand?",
     "normalized": "hoofdkantoor omoda weg uit zeeland maar gemeente houdt hoop wat betekent dat voor het enorme pand",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUEMzblJrTUlSSFZfN0c2MmRLVkJseXZqTG1zcVdkenFBU2txMmZGRmJycm12YkpEU0RuMmlGMXlnNTdqRWtLdjBHUUJTN3p3QVdVc2VSRHF1UV9QUl9wNFQ2R3FfRTFuTWZyXzB0Q1hfUGVoYnM4bTRCMk9sZlh3bDdYdk0waHp0T3BiNF8tSVpLdHB0Qi03OGQ1MHpjX0pySEttODNMdHdRel9FUnhWVkJCMFNFOWZFamNFb1BEZWxjVXVXVkpxcFdPYnFsdE5qam4zZkwwSVItVGhVM2c?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeVFwSjBSQTBvdGdyczNfUUlWS19acUJlcXoxYWNxX3phVVBOV0FTOThtc0hLbFE3ZHZ0NFo5UENRY3NUTTc3THl2c1JuRDd3R1BDZXVDNmp3dUJVd0dhbktVcjZkZ1o2aF96dTlzVVctV2xGTmxtRGU0X0NhdXliMmoxV1laS0xsdDk2U3pJaHFHRHRXOHYxRVRXTUc1M3JvMTRIZ2tqeGRKWHdvWWFsYWJxX09JZE1od3BNMy1pMDk1TEVncjd3amJ4ZHJ6MkNRZGNfVTlTWU8zZlZW?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T18:30:00.000Z",
     "bron": "Google Nieuws",
@@ -2169,18 +2178,18 @@
     "datum": "2026-12-02T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Wapens en drugs gevonden bij inval in Vlissingen",
-    "normalized": "wapens en drugs gevonden bij inval in vlissingen",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFFFRWU1YmVxX0IwOHhqX2hWUm00Q2JodnB6aWpPNmhQTEZxZExJWDFTeldqNWZTUFIwRWZQRkJkdFNkaGVaekIyMUJtbFlpZnpIV1VYRnowZE9fc0JKU0cxZ3pnNFZJVlpXTmo2bjVCOXpaQVdyLUFfdXdoemhybXJwVkhnV1VTbU0yRG1faUc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T06:39:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Gewonde bij ongeval tussen twee auto&#39;s op A73 bij Cuijk",
+    "normalized": "gewonde bij ongeval tussen twee auto 39 s op a73 bij cuijk",
+    "link": "https://www.omroepbrabant.nl/nieuws/6037196/gewonde-bij-ongeval-tussen-twee-autos-op-a73-bij-cuijk",
+    "samenvatting": "Een inzittende van een auto is woensdagavond gewond geraakt bij een botsing met een andere automobilist op de A73 in Cuijk.&nbsp; &#xD;&#xA; Het ongeluk gebeurde tussen Haps en Cuijk. Twee auto's botsten daar op elkaar. De gewonde is overgebracht naar een ziekenhuis in Nijmegen, het is niet bekend h",
+    "datum": "2026-12-03T05:07:49.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjAwNjYtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1ESHBVbWZpYXBpc0IlMkZVNThJMElxaWhWZWtJcSUyQnlDOHdFc3RKVG1PMG5YOCUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
+   },
    {
     "titel": "Woonwagenbewoonster Jaantje woedend: &#39;Ze behandelen me als een stuk vuil&#39;",
     "normalized": "woonwagenbewoonster jaantje woedend 39 ze behandelen me als een stuk vuil 39",
@@ -2191,9 +2200,9 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.42/cmV2aXNpb25zLzQ5NzQ5MjctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1EWW9jRm5SbnRPamhOcWllQmhGS2pUNkxQd25WOGZBNG1HSndQb2RQcWpvJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    },
    {
-    "titel": "Tilburger (23) opgepakt na vondst drugslab in Wijchen",
-    "normalized": "tilburger 23 opgepakt na vondst drugslab in wijchen",
-    "link": "https://www.omroepbrabant.nl/nieuws/6037195/tilburger-23-opgepakt-na-vondst-drugslab-in-wijchen",
+    "titel": "Drugslab ontdekt in Wijchen: Tilburger (23) opgepakt als verdachte",
+    "normalized": "drugslab ontdekt in wijchen tilburger 23 opgepakt als verdachte",
+    "link": "https://www.omroepbrabant.nl/nieuws/6037195/drugslab-ontdekt-in-wijchen-tilburger-23-opgepakt-als-verdachte",
     "samenvatting": "Een 23-jarige man uit Tilburg is woensdagavond in Wijchen (provincie Gelderland) opgepakt als verdachte bij de vondst van een drugslab. ook een 35-jarige man uit Almere en twee mannen van 51 en 54 jaar (zonder vaste woon- of verblijfplaats) zijn aangehouden.&nbsp; &#xD;&#xA; De politie kreeg woensda",
     "datum": "2026-12-03T04:49:38.000Z",
     "bron": "Omroep Brabant",
@@ -2396,15 +2405,6 @@
     "datum": "2026-12-02T08:30:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMTk0OTEtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0lMkJHaG9YRU1SY2JwRmV1WVJoeDhtYzVyVk12QXNIcWtndWxIV1FCUmNHd2slM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
-   },
-   {
-    "titel": "Provinciebestuurder zond Moerdijk-rapport naar slecht beveiligd privéadres",
-    "normalized": "provinciebestuurder zond moerdijk rapport naar slecht beveiligd priveadres",
-    "link": "https://www.omroepbrabant.nl/nieuws/6036770/provinciebestuurder-zond-moerdijk-rapport-naar-slecht-beveiligd-priveadres",
-    "samenvatting": "Gedeputeerde Wilma Dirken stuurde begin dit jaar een gevoelig document over de toekomst van Moerdijk naar haar eigen, slecht beveiligde priv&eacute;-mailadres. Dat blijkt uit documenten die in handen zijn van Omroep Brabant. Mails doorsturen naar een priv&eacute;adres is volgens het beleid van de pr",
-    "datum": "2026-12-02T05:00:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.58/cmV2aXNpb25zLzUwMTgyODUtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz00cmI3dnNBRzQyZmZ2eEViZGdzYWU1RGtkNnNpMGdNR0dPTXRGVmRZUzdzJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    }
   ],
   "borsele": [
@@ -2468,15 +2468,6 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLUtfbXdqTTl6cVNNX1pnSk41ME5kM1N3VnRyU1pDaEZsYzd3YU9PQWY3enhXMlVFQ1UzYnBUUDBSMEI1czVnNW5WSklRaE4tdEdHZDdnQWQxY09PYnAyRUowaXBJMjhmZGp6Y1VmUWFGbjdlYVdUSmpKTGN0ZV9RSllyX3M0Y1FlUTRuc0ZqN0NjLUl3eFU0NnZmaldXb2dKOUhJTzR1YXo2OE1DdExxdkIyU0dQT2oxUEhxaGg4WXFkbHNwblQyNVI1OXVPa1hLblJV?oc=5",
     "samenvatting": "",
     "datum": "2026-12-01T14:20:58.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Cantatekaravaan brengt kerstverhaal in het Zeeuws naar Dreischor, ’s-Heer Abtskerke en Goes",
-    "normalized": "cantatekaravaan brengt kerstverhaal in het zeeuws naar dreischor s heer abtskerke en goes",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQnprTzlTNXhpMTBwU1JER3VlaTUtRDg0bER3Y2RpVlp1T0pLSFpyaDhfSTAwaGIzMFg0akZqOUpKWGNWS1NhV2lIWEVPaWRMWF9tOXVNYnl3eERWYTZLMGZxZ2htQ1JSS2RxRzZBQ1pPYUpxd05uSnk4dWdsaGJtN0l2a2lMaEpMeklaeWhGcS11TXFPMWd3RGxNcVo1VGluU2lsMnhuZ1BqSndjWDRlQnVPdS1VQWdYOTBfcXIwWTdrTXAw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-30T15:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2675,6 +2666,15 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTDhoQVZMRFZUZGJSbVZnb20xeTRLSmR2LUxmY1U5ZTNMZlI2ejUxN1ZDMzlhcWxzeThZRUZLa2dGOExSSWJyNGlrbVJ6T0RXLXFJUW52WTZwc1dFSHd3a1VHYm12Q1Y4aHNKY2VhVklBeHYxa1VvWHBVdWtCTldBNG1YbUFSMzltcWl0Mlh6NWhoeHg5VHBUMGVLZWRtSVQzdU9HSmdUdHZJMU9XM3hGQg?oc=5",
     "samenvatting": "",
     "datum": "2026-09-02T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Knops looft aanpak Borsele bij kerncentrales: ‘Voorbeeld voor Nederland’",
+    "normalized": "knops looft aanpak borsele bij kerncentrales voorbeeld voor nederland",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOElmSnlWU1RTdGNnSUlfbm1rUjNBQk1QOFNzVjVua0Zqb09ObzNrTTRHQ2xWdzBVNFVzX24zYmJyTW9YcHF0am5QcV9uUERTZ2dlZlFkVUV5TG5oYzBKSUdLYXN2RTRteHBwYjVIVWFici1wQ3BRWTAyVWtnei1CZi16WnkyTXZURHpGNjdLbDhzcFZqa01Jem9hNFhHM3lRNUxpWG9FbU5sdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-07-23T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3178,11 +3178,29 @@
     "foto": ""
    },
    {
+    "titel": "Explosie bij bedrijf aan de Vlierwerf in Roosendaal (video)",
+    "normalized": "explosie bij bedrijf aan de vlierwerf in roosendaal video",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWE5Bd0xmMV96cnlEbG9aS2FlSVUtd243ZUxTZExOekZuNkV0b0FsU1YxTTZ4RV9OMTVxNWxCUVZFQ0FGd0l4MmozSDhvTWVvZFEwUlh4WVVvaUR4bVdGS2E0NkZnVXdWb1NXbVdHc1UzMncxM2hIQkVvMFdmT3pnQWtiMUluU1RBcVJJcHRESEdaS0M0?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-30T18:11:49.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Man sticht brand bij bedrijfspand in Roosendaal en wordt getroffen door steekvlam",
     "normalized": "man sticht brand bij bedrijfspand in roosendaal en wordt getroffen door steekvlam",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX0VBUXhadEFoaGp1OUhDdjE2M1c2MElYNnpIWlFoUUZxaE9tVlZaRDB2ejhWaldYM01hZFVBOVUyejJBeXdkSVpBLVlRXy10X3NSa01yemM2NkgwTlcxM0x5dEhVSDNYYlcyazVya2tzbGJtSjRCdTVTY0hodTktWUdVWVNsQW5jaGFqS0l5QUhBMGtQSDJzVzRKSE1IdTJBN0cwbDBGLUEwNUJQR1JSS1QwTE4yMFBnVElkUWV4cENCaG9Q?oc=5",
     "samenvatting": "",
     "datum": "2026-11-30T18:03:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Deze man zorgt voor enorme explosie bij bedrijf en slaat op de vlucht",
+    "normalized": "deze man zorgt voor enorme explosie bij bedrijf en slaat op de vlucht",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNazdSYVp2VEpEQWYwdTlxQkhqN3ZvV2FjSWJIbnRWRDd4OEJZcFp6OU9DZ0Z2YldOSW9na2xISGJvYmRTUUlTVExEc1RRaGVNcXhzTHpOb3ZpV0I2eUxQWGpibjE4Q25UOTZOUXRHd0xwa1lnRkx2Q2xmSWthdWlzT042Zm5HdVlsb2hEVmo4aUR4V1NBZG4yc0NSeFlPTEg3MUp2cUpzZEt6Ui1STXE4LWJxcw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-30T16:15:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3201,24 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZU5pT2E2REczNmhvU09xMmdsLVRtWXEwT2x0bHBMblFwcWdYblJwRlg1Z0puZm9jZ3lSYXRvZl9sQ0R0bGQxMWE2R0VBc1NZeVNPWFVfUXdvVVp2bUpVMGZuSEFPb2JCNUxSVVBmRlVLTnNCTkZfaUlIXzJSSnFvR0pHY0JWcGtBT0F3RkF6Nno5T3drejQ1M25Nb1FXZmdsRXpyeW9jWkZYOW01X0wtTk9pYW1TSDZjYjdFRXNzY2dxY1YwcHdPLW1jVWVERFFhWHAzcmNWZWllbzctSHRGeQ?oc=5",
     "samenvatting": "",
     "datum": "2026-11-30T15:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Werk aan het spoor legt treinverkeer rond Roosendaal dit weekend deels stil",
-    "normalized": "werk aan het spoor legt treinverkeer rond roosendaal dit weekend deels stil",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdnE4U0ZWMVhJZFAzNkM4NmROa0VOSmRNU05hVjVTMUxRejdPN2dTNnBNUGhoeTNTdlVWQWd4ZXJfaXB6dEZ1QnF2QnI0TmdxX3Z1M2ZBX2VMUndXQjdXLUFiOFVqXzl4ajZOV3Frd3lpazdodUl6Vmhsam9qa3cwODN5ZzlHZF83dERrRFByUkFieFo5bllzeHhoUVUzRlpCNExtMF96MFZBcEVIZjMtaERWbTlLYkM2Z1BxMEN3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-30T13:08:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "BN DeStem komt naar Buurtcentrum Kalsdonk in Roosendaal",
-    "normalized": "bn destem komt naar buurtcentrum kalsdonk in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOckowODVmdnRwVEt0RGY2eTN1T3VFdUcwZWRXNDFDZUZNa2c0SldWRndjUnhneXpPUmtjcEJVck8xMUQtejFaa3RaRFFSaHN2NHhiTklla2k0Q1UweUF5dDlrMkxCbjdFWlN0YzhFT2lWM2d6STg0NXZpSXJPdlhadUxCd0lFb2RvTzJ6X2FCeXhyVFJKc3NfNnNKNmhmOG5qdXc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-30T13:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
