@@ -1,8 +1,62 @@
 {
- "gegenereerd": "2026-12-03T12:30:53.553Z",
+ "gegenereerd": "2026-12-03T12:56:16.801Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "'Pentagon verzwijgt Amerikaanse verliezen in Straat van Hormuz'",
+    "normalized": "pentagon verzwijgt amerikaanse verliezen in straat van hormuz",
+    "link": "https://nos.nl/l/2642093",
+    "samenvatting": "Het Amerikaanse conflict met Iran is momenteel veel intenser dan de regering-Trump wil doen geloven, meldt The New York Times. Militaire bronnen zeggen tegen de krant dat er sinds afgelopen zomer niet zo veel aanvallen zijn geweest als nu. Vanaf midden november zouden er zeker vijftien vrachtschepen",
+    "datum": "2026-12-03T12:48:02.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/2/z/i/5/i/CmCyUWy7DptLNQyZtsVJQiMvnzf9c9Ze3tqUbBe/5x30x560x315-560x315.webp"
+   },
+   {
+    "titel": "Bitcoin duikt naar laagste koers in twee jaar na waarschuwing voor AI",
+    "normalized": "bitcoin duikt naar laagste koers in twee jaar na waarschuwing voor ai",
+    "link": "https://www.nu.nl/economie/6418648/bitcoin-duikt-naar-laagste-koers-in-twee-jaar-na-waarschuwing-voor-ai.html",
+    "samenvatting": "De waarde van de cryptomunt bitcoin is donderdag naar het laagste niveau in meer dan twee jaar gezakt, nadat de Amerikaanse veiligheidsdienst NSA alarm had geslagen over de gevolgen van AI voor de cyberveiligheid.",
+    "datum": "2026-12-03T12:47:21.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/agpxmxwa5gk2_sqr256/857/0/5304/5304/bitcoin-duikt-naar-laagste-koers-in-twee-jaar-na-waarschuwing-voor-ai.jpg"
+   },
+   {
+    "titel": "Paradiso viert 50 jaar punkmuziek in popzaal",
+    "normalized": "paradiso viert 50 jaar punkmuziek in popzaal",
+    "link": "https://www.rtl.nl/boulevard/artikel/5668585/paradiso-viert-50-jaar-punkmuziek-popzaal",
+    "samenvatting": "Omdat er in 2027 al vijftig jaar punkmuziek wordt gespeeld in Paradiso, viert de Amsterdamse popzaal dat door het hele jaar concerten, filmvertoningen en een verdiepend programma binnen het genre te organiseren. De aftrap is op donderdag 6 januari met een concert en een Q&A van Sex Pistols-bassist G",
+    "datum": "2026-12-03T12:43:57.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP031226135-1.jpg?itok=lJRScyrA&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Honderden leerlingen de dupe bij rijschool Noord-Holland, eigenaar onbereikbaar",
+    "normalized": "honderden leerlingen de dupe bij rijschool noord holland eigenaar onbereikbaar",
+    "link": "https://nos.nl/l/2642089",
+    "samenvatting": "Ruim duizend leerlingen van een rijschool in Noord-Holland vrezen dat ze hun geld kwijt zijn. Rijschool West-Friesland verkeert in financieel zwaar weer: meerdere lesauto's zijn ingenomen, personeel kreeg vorige maand geen salaris en twee schuldeisers dienden een faillissementsaanvraag in. De eigena",
+    "datum": "2026-12-03T12:38:10.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/8/Z/S/d/v/i298sZ9qb7DFodivNqrUoW5FV2t9e76pq2siCpr/366x91x416x234-416x234.webp"
+   },
+   {
+    "titel": "Directeur Waddenfonds onder slachtoffers verkeersongeluk Drenthe waarbij drie doden vielen",
+    "normalized": "directeur waddenfonds onder slachtoffers verkeersongeluk drenthe waarbij drie doden vielen",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5668578/directeur-waddenfonds-omgekomen-bij-verkeersongeluk-drenthe",
+    "samenvatting": "Bij het fatale verkeersongeluk in het Drentse Eursinge waarbij zondag drie doden vielen, is directeur Geert Boesjes van het Waddenfonds om het leven gekomen. \"Onze wereld stond stil toen we maandagochtend het droevige bericht kregen, dat Geert samen met zijn bonuszoon bij een noodlottig verkeersonge",
+    "datum": "2026-12-03T12:32:43.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/03/MEI5025kopie47-scaled.jpg?itok=oxaYXuaC&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Sem trekt zich niets aan van commotie in De Bondgenoten",
+    "normalized": "sem trekt zich niets aan van commotie in de bondgenoten",
+    "link": "https://www.rtl.nl/boulevard/video/video/4c5de0b2-29b0-4991-a3d9-dc54f2078857/sem-trekt-zich-niets-aan-van-commotie-de",
+    "samenvatting": "Is het vriendschap of speelt er toch meer tussen Sem en Bo? In 'De Bondgenoten' zijn de bewoners van de loods er nog lang niet over uitgepraat. Waar Teaux denkt dat Bo Sem puur als vriend ziet, vermoedt Marjolein dat er onder andere omstandigheden meer in zou zitten. Sem heeft ondertussen geen boods",
+    "datum": "2026-12-03T12:30:55.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=4c5de0b2-29b0-4991-a3d9-dc54f2078857"
+   },
    {
     "titel": "Minimumleeftijd voor fatbikes wordt 14 jaar",
     "normalized": "minimumleeftijd voor fatbikes wordt 14 jaar",
@@ -67,13 +121,22 @@
     "foto": "https://images.nu.nl/m/vvdx0y5aoyoz_sqr256/825/3/3445/3445/antonelli-wil-24-uur-nurburgring-rijden-met-verstappen-als-teamgenoot-in-2028.jpg"
    },
    {
-    "titel": "Vin Diesel deelt emotioneel eerbetoon aan 'vader' Michael Caine",
-    "normalized": "vin diesel deelt emotioneel eerbetoon aan vader michael caine",
+    "titel": "Geschorste topman vertrekt bij noodlijdend moederbedrijf van Bruna",
+    "normalized": "geschorste topman vertrekt bij noodlijdend moederbedrijf van bruna",
+    "link": "https://www.nu.nl/economie/6418642/geschorste-topman-vertrekt-bij-noodlijdend-moederbedrijf-van-bruna.html",
+    "samenvatting": "Paul Sies, de geschorste topman van Bruna-moederbedrijf Audax, stapt per direct op. Dat heeft hij donderdag toegezegd tijdens een zitting bij de Ondernemingskamer in Amsterdam. Volgens Audax wordt daarmee voldaan aan een belangrijke voorwaarde om het noodlijdende bedrijf te redden.",
+    "datum": "2026-12-03T11:56:40.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/65pxd2aakoge_sqr256/2477/0/4952/4952/geschorste-topman-vertrekt-bij-noodlijdend-moederbedrijf-van-bruna.jpg"
+   },
+   {
+    "titel": "Vin Diesel rouwt om Michael Caine: 'Je behandelde mij als een zoon'",
+    "normalized": "vin diesel rouwt om michael caine je behandelde mij als een zoon",
     "link": "https://www.rtl.nl/boulevard/artikel/5668573/vin-diesel-deelt-emotioneel-eerbetoon-aan-vader-michael-caine",
-    "samenvatting": "Vin Diesel heeft op Instagram uitgebreid stilgestaan bij het overlijden van collega-acteur Michael Caine, die hem liefkozend \"zoon\" noemde. Caine overleed dinsdag op 93-jarige leeftijd. Hij en Diesel waren samen te zien in de film The Last Witch Hunter uit 2015. Vorig jaar waren ze allebei op het Re",
+    "samenvatting": "Vin Diesel (59) heeft op Instagram uitgebreid stilgestaan bij het overlijden van collega-acteur Michael Caine, die hem liefkozend 'zoon' noemde. Caine overleed dinsdag op 93-jarige leeftijd. Hij en Vin waren samen te zien in de film 'The Last Witch Hunter' uit 2015. Vorig jaar waren ze allebei op he",
     "datum": "2026-12-03T11:53:05.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP031226126-1.jpg?itok=zvPwQrmd&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/03/vin.jpg?itok=eEKZkyde&amp;offsetX=0&amp;offsetY=66&amp;cropWidth=1997&amp;cropHeight=1123&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
     "titel": "Wiskundig probleem na 150 jaar opgelost, maar dan wordt beloning van 1 miljoen ingetrokken",
@@ -209,69 +272,6 @@
     "datum": "2026-12-03T11:00:56.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP020125087-1.jpg?itok=dFQEilIZ&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "YouTube-koppel Gio Latooy en Lynn Hermanussen kijken uit naar komst tweede kind",
-    "normalized": "youtube koppel gio latooy en lynn hermanussen kijken uit naar komst tweede kind",
-    "link": "https://www.rtl.nl/boulevard/video/5cdb9459-83f3-45cc-96a8-6225d8875be4/youtube-koppel-gio-latooy-en-lynn-hermanussen",
-    "samenvatting": "Gio Latooy (27) en Lynn Hermanussen (25) verwachten hun tweede kind. Naast de komst van een nieuwe kleine spruit staat er nog een grote verandering op de planning: een nieuw huis. Met een baby op komst, een verhuizing en alle andere bezigheden hebben de twee hun handen meer dan vol. Hoe combineren z",
-    "datum": "2026-12-03T11:00:34.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=5cdb9459-83f3-45cc-96a8-6225d8875be4"
-   },
-   {
-    "titel": "Amsterdamse vrouw vermoedelijk verdronken in bad, haar partner zwijgt",
-    "normalized": "amsterdamse vrouw vermoedelijk verdronken in bad haar partner zwijgt",
-    "link": "https://www.nu.nl/misdaad/6418549/amsterdamse-vrouw-vermoedelijk-verdronken-in-bad-haar-partner-zwijgt.html",
-    "samenvatting": "Ook een nieuw rapport brengt geen duidelijkheid over de doodsoorzaak van de vrouw die in maart dood in bad werd aangetroffen in Amsterdam. Het OM vermoedt dat het slachtoffer door verdrinking om het leven is gekomen. Haar veertigjarige partner Clen V. werd kort daarna aangehouden.",
-    "datum": "2026-12-03T10:55:12.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/xkfx8cwao9fv_sqr256/1116/0/4000/4000/amsterdamse-vrouw-vermoedelijk-verdronken-in-bad-haar-partner-zwijgt.jpg"
-   },
-   {
-    "titel": "Tientallen oud-voetballers dringen aan op inspraak bij FIFA",
-    "normalized": "tientallen oud voetballers dringen aan op inspraak bij fifa",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5668552/tientallen-oud-voetballers-dringen-aan-op-inspraak-bij-fifa",
-    "samenvatting": "Enkele tientallen (oud-)voetballers dringen in een open brief aan op inspraak bij wereldvoetbalbond FIFA. Onder anderen de Engelsman Gary Lineker, de Ivoriaan Didier Drogba en de Duitser Mesut Özil zijn kritisch op het beleid onder voorzitter Gianni Infantino en willen twee stemmen in de FIFA-raad, ",
-    "datum": "2026-12-03T10:42:47.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP031226109-1.jpg?itok=11J9NCoA&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Nederlander Max T. (20) opgepakt door FBI voor online kindermisbruik, riskeert minimaal 20 jaar cel",
-    "normalized": "nederlander max t 20 opgepakt door fbi voor online kindermisbruik riskeert minimaal 20 jaar cel",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5668530/max-t-opgepakt-fbi-kinderuitbuiting-misbruik-verenigde-staten",
-    "samenvatting": "De Nederlander Max T. (20) is gearresteerd door de FBI en uitgeleverd aan de Verenigde Staten. Hij wordt verdacht van het online misbruiken en uitbuiten van kinderen. Hem hangt een celstraf van minimaal 20 jaar in de VS boven het hoofd.",
-    "datum": "2026-12-03T10:39:49.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/03/Scherm%C2%ADafbeelding%202026-12-03%20om%2009.55.57.png?itok=HtYDSu8W&amp;offsetX=0&amp;offsetY=3&amp;cropWidth=1512&amp;cropHeight=851&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Speelgoedketen Miniso leek succesvol, maar is nu bijna failliet",
-    "normalized": "speelgoedketen miniso leek succesvol maar is nu bijna failliet",
-    "link": "https://www.rtl.nl/nieuws/economie/artikel/5668508/speelgoedketen-miniso-op-rand-faillissement",
-    "samenvatting": "De speelgoed- en gadgetketen Miniso Nederland zit in de problemen. Aan het begin van de cadeaumaand december heeft de onderneming uitstel van betaling gekregen. De van oorsprong Chinese winkelketen is bekend van haar mierzoete pluche knuffeldieren en handige hebbedingetjes.",
-    "datum": "2026-12-03T10:35:42.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/03/Miniso%20Amsterdam.jpg?itok=Jkx9RNI8&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Hartkloppingen, zweten en trillen: deze app helpt je tijdens een paniekaanval",
-    "normalized": "hartkloppingen zweten en trillen deze app helpt je tijdens een paniekaanval",
-    "link": "https://www.rtl.nl/nieuws/editienl/video/14609c35-4748-481b-a409-fed85d4e4851/paniekaanval-app-angst-aria",
-    "samenvatting": "Hartkloppingen, benauwdheid en een plotselinge golf van extreme angst: een paniekaanval kan doodeng zijn. Menno weet er alles van en ontwikkelde daarom zelf een app die mensen tijdens een paniekaanval begeleidt.",
-    "datum": "2026-12-03T10:35:34.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=14609c35-4748-481b-a409-fed85d4e4851"
-   },
-   {
-    "titel": "Partner van Lang Leve de Liefde-deelnemer Clen V. mogelijk overleden door verdrinking",
-    "normalized": "partner van lang leve de liefde deelnemer clen v mogelijk overleden door verdrinking",
-    "link": "https://www.rtl.nl/boulevard/artikel/5668542/partner-clen-v-mogelijk-overleden-door-verdrinking",
-    "samenvatting": "Leonie (40), de overleden echtgenote van Clen V., is mogelijk door verdrinking om het leven gekomen. Dat blijkt donderdag tijdens de derde pro-formazitting in de rechtbank in Amsterdam. V., bekend van zijn deelname aan 'Lang Leve de Liefde', wordt verdacht van moord op zijn vrouw. Het Openbaar Minis",
-    "datum": "2026-12-03T10:30:15.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/09/23/ANP-562522841.jpg?itok=Gz9fUDlI&amp;offsetX=0&amp;offsetY=7&amp;cropWidth=1279&amp;cropHeight=719&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
@@ -323,7 +323,7 @@
    {
     "titel": "Regels voor e-bikes en fietshelm stimuleren: kabinet wil veiliger verkeer",
     "normalized": "regels voor e bikes en fietshelm stimuleren kabinet wil veiliger verkeer",
-    "link": "https://www.nu.nl/binnenland/6418608/regels-voor-e-bikes-en-fietshelm-stimuleren-kabinet-wil-veiliger-verkeer.html",
+    "link": "https://www.nu.nl/politiek/6418608/regels-voor-e-bikes-en-fietshelm-stimuleren-kabinet-wil-veiliger-verkeer.html",
     "samenvatting": "Het kabinet heeft plannen om het stijgende aantal slachtoffers in het verkeer terug te dringen. Minister Vincent Karremans van Infrastructuur en Waterstaat wil in 2035 17 tot 21 procent minder slachtoffers. Naast nieuwe regels en maatregelen worden veelplegers harder aangepakt.",
     "datum": "2026-12-03T08:05:15.000Z",
     "bron": "NU.nl",
@@ -547,6 +547,15 @@
    }
   ],
   "buitenland": [
+   {
+    "titel": "'Pentagon verzwijgt Amerikaanse verliezen in Straat van Hormuz'",
+    "normalized": "pentagon verzwijgt amerikaanse verliezen in straat van hormuz",
+    "link": "https://nos.nl/l/2642093",
+    "samenvatting": "Het Amerikaanse conflict met Iran is momenteel veel intenser dan de regering-Trump wil doen geloven, meldt The New York Times. Militaire bronnen zeggen tegen de krant dat er sinds afgelopen zomer niet zo veel aanvallen zijn geweest als nu. Vanaf midden november zouden er zeker vijftien vrachtschepen",
+    "datum": "2026-12-03T12:48:02.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/2/z/i/5/i/CmCyUWy7DptLNQyZtsVJQiMvnzf9c9Ze3tqUbBe/5x30x560x315-560x315.webp"
+   },
    {
     "titel": "El Niño is officieel zwaarste ooit en gaat nog maanden duren",
     "normalized": "el nino is officieel zwaarste ooit en gaat nog maanden duren",
@@ -807,15 +816,6 @@
     "datum": "2026-12-02T17:36:54.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/p25xsrbakunn_sqr256/464/0/2596/2596/122-lichamen-verspreid-over-kaapstad-gevonden-mogelijk-uitvaartfraude.jpg"
-   },
-   {
-    "titel": "Zware Russische aanvallen gaan door: tien doden in Kyiv en Duitse ambassade geraakt",
-    "normalized": "zware russische aanvallen gaan door tien doden in kyiv en duitse ambassade geraakt",
-    "link": "https://nos.nl/l/2641994",
-    "samenvatting": "Bij zware Russische aanvallen op Kyiv zijn zeker tien mensen omgekomen. Ook raakten tientallen gewond. Dat meldt de Oekraïense president Zelensky. Bij de aanvallen werd ook de Duitse ambassade in de Oekraïense hoofdstad geraakt. De aanvallen waren op het historisch centrum. Door de aanvallen viel de",
-    "datum": "2026-12-02T17:03:55.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/n/s/f/v/8/5d8WdbMmXyWxCnJjJArKdUkaDzhpTX1CBrCkc2/153x1158x2304x1296-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1001,6 +1001,15 @@
    }
   ],
   "economie": [
+   {
+    "titel": "Bitcoin duikt naar laagste koers in twee jaar na waarschuwing voor AI",
+    "normalized": "bitcoin duikt naar laagste koers in twee jaar na waarschuwing voor ai",
+    "link": "https://www.nu.nl/economie/6418648/bitcoin-duikt-naar-laagste-koers-in-twee-jaar-na-waarschuwing-voor-ai.html",
+    "samenvatting": "De waarde van de cryptomunt bitcoin is donderdag naar het laagste niveau in meer dan twee jaar gezakt, nadat de Amerikaanse veiligheidsdienst NSA alarm had geslagen over de gevolgen van AI voor de cyberveiligheid.",
+    "datum": "2026-12-03T12:47:21.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/agpxmxwa5gk2_sqr256/857/0/5304/5304/bitcoin-duikt-naar-laagste-koers-in-twee-jaar-na-waarschuwing-voor-ai.jpg"
+   },
    {
     "titel": "Geschorste topman vertrekt bij noodlijdend moederbedrijf van Bruna",
     "normalized": "geschorste topman vertrekt bij noodlijdend moederbedrijf van bruna",
@@ -1261,18 +1270,18 @@
     "datum": "2026-12-02T08:31:13.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/bx8ximyaf4nk_sqr256/448/0/2053/2053/zakenwereld-herdenkt-superbelegger-warren-buffett-een-vaderfiguur-verloren.jpg"
-   },
-   {
-    "titel": "Nederlands databedrijf Icecat eist 155 miljoen euro van OpenAI",
-    "normalized": "nederlands databedrijf icecat eist 155 miljoen euro van openai",
-    "link": "https://www.nu.nl/economie/6418488/nederlands-databedrijf-icecat-eist-155-miljoen-euro-van-openai.html",
-    "samenvatting": "Het Amsterdamse databedrijf Icecat heeft OpenAI voor de rechter gedaagd. Volgens Icecat heeft OpenAI zonder toestemming gegevens uit zijn databank gebruikt om ChatGPT te trainen. Het bedrijf zou daardoor 155 miljoen euro zijn misgelopen.",
-    "datum": "2026-12-02T07:49:14.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/iulxk6wa46op_sqr256/0/4/4012/4012/nederlands-databedrijf-icecat-eist-155-miljoen-euro-van-openai.jpg"
    }
   ],
   "sport": [
+   {
+    "titel": "Hoe oorlog Oekraïne diepe kloof sloeg tussen toptennissters Sabalenka en Svitolina",
+    "normalized": "hoe oorlog oekraine diepe kloof sloeg tussen toptennissters sabalenka en svitolina",
+    "link": "https://nos.nl/l/2642092",
+    "samenvatting": "De Oekraïense tennisster Elina Svitolina heeft de ophef rond haarzelf en de Belarussische Aryna Sabalenka nieuw leven ingeblazen. Svitolina trekt de eerder aangeboden excuses van de Belarussische, die Sabalenka maakte na haar scheldpartij in november, in twijfel. De Oekraïense stelt dat Sabalenka \"b",
+    "datum": "2026-12-03T12:44:45.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/4/x/E/4/b/W3ybCF7G2pzCUTZaNWUv2UfBcJhU7d7skjpCTq5/8x4x1904x1071-1024x576.webp"
+   },
    {
     "titel": "KNVB laat het bij 'opmerking' over krakkemikkig Sloveens stadion, wat zijn de regels?",
     "normalized": "knvb laat het bij opmerking over krakkemikkig sloveens stadion wat zijn de regels",
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-02T19:34:31.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/gw3xswsakf57_sqr256/620/455/3639/3639/heerenveen-wint-overtuigend-van-de-treffers-van-theo-janssen-in-knvb-beker.jpg"
-   },
-   {
-    "titel": "Live | Premier League | United staat weer achter, bekijk de tussenstanden",
-    "normalized": "live premier league united staat weer achter bekijk de tussenstanden",
-    "link": "https://www.nu.nl/voetbal/6418578/premier-league-united-staat-weer-achter-bekijk-de-tussenstanden.html",
-    "samenvatting": "De Premier League dendert door met een doordeweekse speelronde. Onder meer Liverpool, Manchester City en het geplaagde Manchester United komen in actie. Bekijk hier de tussenstanden.",
-    "datum": "2026-12-02T19:34:10.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ov7x4wqac49w_sqr256/1164/304/2114/2114/premier-league-united-staat-weer-achter-bekijk-de-tussenstanden.jpg"
    }
   ],
   "cultuur": [
@@ -1921,9 +1921,9 @@
    {
     "titel": "Zeeland moet zijn eigen burgerberaad krijgen: ‘Met wie praten politici?’",
     "normalized": "zeeland moet zijn eigen burgerberaad krijgen met wie praten politici",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcVlLTTVqeEk1VlRNNlpQaDNWN2lrOHA5UGdfdlBZTEZ5blJLUXVaVEgtcW9FbEtQVTJMOTdSZTEyNTJtTmFGYlFGaE13Vm5tRTdMQTdaajBvTUI0ZWM4SlNIUFoxcmhPT2pqenJFb2JaODJocG1tZ196ckVWYTQ3N21xYUhLOU83VzFoWEVDTjE0djdnVzcwWTc3S2tuOXBOSFhoZkd5OUhvYkU?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOemJieXF0MHJSZFkwalc1X0VMaG9uUDJZYnZFdnctdldiRlBHZnBYd3VFc1JudUhCV0c2Zm1LTlRyblBMSmZONHhJRUtvd1U0Vm1nOG9qdWR5SC0ta2Nhekx6TGk1MnNsYlcyS2wwaWlXb3dDYWFJUVZCUGZCMWdlUzNWYmRFbkxlQzRybDNQY0xGQzM3VzdtUHNJejlOVEJsWDl2Nw?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-03T11:33:50.000Z",
+    "datum": "2026-12-03T12:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1946,6 +1946,15 @@
     "foto": ""
    },
    {
+    "titel": "Hoofdkantoor Omoda weg uit Zeeland, maar gemeente houdt hoop: wat betekent dat voor het enorme pand?",
+    "normalized": "hoofdkantoor omoda weg uit zeeland maar gemeente houdt hoop wat betekent dat voor het enorme pand",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeVFwSjBSQTBvdGdyczNfUUlWS19acUJlcXoxYWNxX3phVVBOV0FTOThtc0hLbFE3ZHZ0NFo5UENRY3NUTTc3THl2c1JuRDd3R1BDZXVDNmp3dUJVd0dhbktVcjZkZ1o2aF96dTlzVVctV2xGTmxtRGU0X0NhdXliMmoxV1laS0xsdDk2U3pJaHFHRHRXOHYxRVRXTUc1M3JvMTRIZ2tqeGRKWHdvWWFsYWJxX09JZE1od3BNMy1pMDk1TEVncjd3amJ4ZHJ6MkNRZGNfVTlTWU8zZlZW?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-03T09:32:31.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Provincie evalueert zeegroentenseizoen en verkent heropening snijgebied",
     "normalized": "provincie evalueert zeegroentenseizoen en verkent heropening snijgebied",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZnZ3emJfbHhfZUR5LWM1eG0zVTlQMnlGOWEtZVhKblZDYVpFeXNtQ2J3bVJDU3dNN0cxNzdqRDFIbGdBeUxkcEJkQXVvakNKUUp2SWl1dlh4NWQ0SFFDbWpENm9LTjNVQU44Y2h4X2xkNGJ2VHozU3h3aWdpMXppU0FjdzRZRTNmajVwejJmNFkzNlF5QUswRFF6VEUxc09ERDFiaA?oc=5",
@@ -1964,15 +1973,6 @@
     "foto": ""
    },
    {
-    "titel": "Lijst CDA kent veel nieuwe namen • Progressieve partijen onder één lijst voor waterschap",
-    "normalized": "lijst cda kent veel nieuwe namen progressieve partijen onder een lijst voor waterschap",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjRkMmFpLUgtWGg0STJrU2JsNGNhVkMxcHRubkVRN2RxcTVtTmZpUWo5Rm91TTB4SXl3R3JKOFFnODBFRGZYWmliV3k5UXNaM3NNajc5eDE4M0Q1a0o2ZFZzNXVqdDg4TlNNWFE4YWJiLXB4U2dEUHhRLXlWZ0UwS3dCQkhFMkgzbW1nRFFhZUhvcExkQzZWRk9GUWtpSThBN0RCQlNfdUlkOHVoT01nLUVOczBTbGk3MUNVMTBlcGdPS01EUlVHX2xwMA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-03T08:47:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Oosterscheldegemeenten slaan alarm om strenge natuurplannen: ‘Disproportioneel’",
     "normalized": "oosterscheldegemeenten slaan alarm om strenge natuurplannen disproportioneel",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOVJ3T2xrMGtwdnRzNGh6SnM0OEN4MjdKNlVCeU5feTdqUlJzZGVTNDZoZHh0c3FnQXRMUHBwVzVuU3BTeldiOXk1cmt5bTZjSnlrYzRCa292RDV6WjU0b3ZEY012TUtycVFOWHNUSFRxVzhNaHJoTEVvZVQ0Y1VISDVHblVZem5hcHV0eHA2N18zS1FqSThfT184VWQ5Y0FjRjlUOTJvRzllYlNpUDRZ?oc=5",
@@ -1982,9 +1982,18 @@
     "foto": ""
    },
    {
-    "titel": "EBS neemt Zeelandse buslijnen over, reizigers krijgen ook Flex in avond en weekend",
-    "normalized": "ebs neemt zeelandse buslijnen over reizigers krijgen ook flex in avond en weekend",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaGhjQXgyRW5JWUZsOTZGdjI0VjJ5dFViZFNjbVgxTG9pT24xLUJaWlc3bHF1bGJ6b0t2QmxVY1lwMkt6cjlmUUxYczZEYXhrWDJrUTlhWEdIS3JkNmc5YUlVb0ZrbGtxX194RTByYTdBR1pHQTlkd2VrdkdrVEVCNmM1OHhkakJOTzY0bWNrQnZiZTFZNWRiY3pJTlJhMVVyeW9GN3JOWVpSNnBaSm1RUGxtcnhvODdwbkpwRQ?oc=5",
+    "titel": "Gemeenten maken zich zorgen over Oosterschelde-plan: recreatie en landbouw onder druk",
+    "normalized": "gemeenten maken zich zorgen over oosterschelde plan recreatie en landbouw onder druk",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc1lBUm9RU3A5S1FZRGZDTkR4SFRWMVh4THl5Z3lzVkc1dVFjbjVjN29WWlI3STFCTE5zdFl3aDg1ZTdUZFAyTm91N0IzM2dwYVh5QU0tVXVRS3Zha2pib0g3UENHOHQ5VzJBZUhscTZVaHE1WkF2OHYtOXY0dWxYMF9ZOHRHengxVmxqVGNCczhfSWU2X1dRM3dWMHNsckRhcHhsU2l6VlFoWmdvUjNwaFFFWFZEakRPYnc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-03T08:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "EBS neemt Zeeuwse buslijnen over, reizigers krijgen ook Flex in avond en weekend",
+    "normalized": "ebs neemt zeeuwse buslijnen over reizigers krijgen ook flex in avond en weekend",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYjlFWUY2VDJjVWhONkxzbFRxR1UxMERIbTh5NWFqN0EwUXJFdUpQS2tPdnFpVTdDY01fUUtUZC1xN2FkZ2puVlA2Rl9DM1MzZ3N4N2UwRGhqQnZFdWNzaTFKLXVmQVJmS1FtcmlmcU9jeUQxNXphaDF6MTZMdnplQy1oS0MzdXdwZ0lvNUs1Z3lIYXlBS0ZVaFJPRU80bmpLNXpYNzdUNXRDT2V5aGRTalNIRmRtRTA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T08:18:32.000Z",
     "bron": "Google Nieuws",
@@ -2002,7 +2011,7 @@
    {
     "titel": "Bruggen tussen Zeeland en Brabant hebben meer onderhoud nodig dan verwacht door slecht beton en giftige verf",
     "normalized": "bruggen tussen zeeland en brabant hebben meer onderhoud nodig dan verwacht door slecht beton en giftige verf",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVktfZEM1Z3BSalFVRGxORmxVMHJIT25HTmtmWFFfZHlkZFptLXI2WUdnTEFtYnUzSS1uU0xXT05OYklpMkdSV1h4cUhmNnFtYlRxUzN0WjZpMXJIZTNCN0dQNUpselRxQ1gwYmhkNHBSTGQ3WTA5VTMwQVhKcEYybDJKcFBrZGJqTDVoZllpWWVxUC1lb09jRzd1U0d2YjhxcE50WUI4QlBrTXAzMmxDMmdZcjdMQmRvbkxqMmJpQV9YS2FYQTZlakY4U29PVVJUS3RBbWNpXzdSanVqZVNqYk1NVQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOelRWeEJ3cnFyQXJRM1Z0Q0xpRkxXS0FleW52VVZkMmFTM1pjVDZZODZGTUN6azBmTHhMLVFTb0xpYkRkSjFmV0ZYekJMR1EtN1B0UUxNUmJ2amVPdzlhNEFTZGJjbXdXMnFlN3pUcnNCNVVTUnpldnpBOGpQZVZlbHUyMUowVjJfRk5HSkw0VGtiTlFSalNoNFI3WFRiTFhEYm9BR1RGU2FZYXBSNEE3Q09ScG4tZlR2Zkk4cGJqY3cwUDdiZ2RkazNZU2hUOVBwbjUzai12cnZaTzBjZXd2blBTdw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T07:00:35.000Z",
     "bron": "Google Nieuws",
@@ -2011,18 +2020,9 @@
    {
     "titel": "Rijkswaterstaat ontdekt gevaarlijke verf en tegenvallend beton bij bruggen tussen Zeeland en Brabant",
     "normalized": "rijkswaterstaat ontdekt gevaarlijke verf en tegenvallend beton bij bruggen tussen zeeland en brabant",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVHhvVXk2NlV3dTN5X3BNT01WOWJiYThxX093bDgxYWN4ZUtxVlJsUFRVTXJsTGFmRHgzX0JONENxQzI3bEUySXpTNlRZeFF4SFN4OUxwYWdBMnc3MTZDQ2JhWEY4MXBNcUcwNnRnSkVkcHZidjBfaUw5N3BVZFdMTTRWbE54ZW5POUtPYVQ5X1dZSUtROU5tWDFURlNhZnZiOEk3NjVMbHRLUDBkQXpKZVpVcXRkTmVYTkcyOVB3Q1pMV2RlTE0xZjRtVF8wSTRMRDhST1BRQks?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaVVLbS1XS05vRDJSNFdMQmFMMDh6dFZNNmVpekhyc0g4bVlJZEZEcktfVV9MaE9wRE1kQ21jSndzT21pcFF2bW1hdHBUeFV6TEdpX2FacWV3MEJ4dE8wQldSeXhyZThhQ0NZU3hCVERldTBMWFA2ZHF3dzd6MlMwNXpsVmR5NEJScVN4Rm9hWVNtUlRnZWVPOERYRTJlY2ctWFJwOFVuOVUyUlNsTnVaUEpwVk1wXzRDdDRxZHA2cFVIalVncVc4UXU5OEZLLXNVNTZHa1V4ZVc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Schouwen-Duiveland ziet af van een scanauto: kosten hoger dan de baten",
-    "normalized": "schouwen duiveland ziet af van een scanauto kosten hoger dan de baten",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMzRBT19OQ3h4NUNVWDRuZ25TMThlejRmR2pGenhIMUNjZXU1TjZfVFAxT1RHaF9wZ3QzN2tFNHI0V01vWVRVajZsdWdicDJhOEgwdU1YM1dKblh1MEZFaTdfZFhsYzBlTk5FU1hWRXBVc0JHTnJVdFJKdDBHeTdSclZOQWxZQlBLeXp1M0JmY0JrVkQ3VVJvLUh0cFVLdTNpajZGT25QZjVFYlFlMkpBVGI0eUxicm4y?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-03T06:30:11.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2041,6 +2041,15 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTGNQRFZVSl91aTdzSktFSVVqQ3hTQ0xxWHEyU2tCUUwya2ZfTFNCUlhyeHZJZ1Y4cHM5dzVWWEJFVlNSNHNVRkptT19RMWF0eFlxN29wXzl1d21EMGFYeUM4U1pZeGdHN0pZUWRYdVpnQ0F1NkRsYmtuOWQwMUNjRDhoNHJndmtuR1g2SVpUSmFEM0NWX0IyZHRkVHVQNzdxQlhIM2poeHlvMm45N0pQQnhNQ3pBZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T05:11:05.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Delta, Roompot en nu ook Omoda: Zeeland raakt grote namen kwijt, moeten we ons zorgen maken?",
+    "normalized": "delta roompot en nu ook omoda zeeland raakt grote namen kwijt moeten we ons zorgen maken",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONWp6a2VHT1liakdXdVlObHNvRXZnM1RyTWxsV2xOX2hteHJxcUJteUI1TEFyWE1fLVEtOEs5cWk5YWxoTGU5QVJqVUVzdFllMWp5cjQzbHN3QWhjeVZET0xGZ21YdEFxNE5KQmp4aHNmSFJjT3pIdFpRODJtVHg2RVF1Qi1RQkd0MjA4N3lCMnNZNzZ3NGpxNkJTTUZYaWp4Nl82eWNFMGR4QVV0N3RremdST2hlenJ5TlFHWW5KY21xWkNHR0JYWlRxZGJMa081?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-03T05:00:15.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2081,11 +2090,11 @@
     "foto": ""
    },
    {
-    "titel": "Hoofdkantoor Omoda weg uit Zeeland, maar gemeente houdt hoop: wat betekent dat voor het enorme pand?",
-    "normalized": "hoofdkantoor omoda weg uit zeeland maar gemeente houdt hoop wat betekent dat voor het enorme pand",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUEMzblJrTUlSSFZfN0c2MmRLVkJseXZqTG1zcVdkenFBU2txMmZGRmJycm12YkpEU0RuMmlGMXlnNTdqRWtLdjBHUUJTN3p3QVdVc2VSRHF1UV9QUl9wNFQ2R3FfRTFuTWZyXzB0Q1hfUGVoYnM4bTRCMk9sZlh3bDdYdk0waHp0T3BiNF8tSVpLdHB0Qi03OGQ1MHpjX0pySEttODNMdHdRel9FUnhWVkJCMFNFOWZFamNFb1BEZWxjVXVXVkpxcFdPYnFsdE5qam4zZkwwSVItVGhVM2c?oc=5",
+    "titel": "Fotoalbum van de Oranjes met Hugo de Jonge naar Den Haag",
+    "normalized": "fotoalbum van de oranjes met hugo de jonge naar den haag",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcjI5RUR5WW8xMzk3NlRJVEJaeW9jdmNlMk9HY0RlM2VzZWVZb3dzZ1RFXzhsaXJhdmZPRWxLR203MjYwTW13WUQ3Zk5nYU9hY2dUWUM3TENIWjBvYUVDUjlDdVFsN3RrWi1XcjJEVVo0VjNPd0E2b1V4N0tSeHFTT2lCSDhPQnZXX2pjbGwtVm8zeGc1OEV0Q250MUtjVlpVY2I4?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-02T18:30:00.000Z",
+    "datum": "2026-12-02T18:53:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2104,6 +2113,15 @@
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZGJ6YUVWcDBqclg5Q0hjOEJ1NEZDQUY4UEktd09uZTV1MW1PcExSSEdpWFc5UzhmLTM4RHJkaTRHTllwbURDMl8wemI0STQ5dnpKQldJTGJCN05Zajl6VE54UEs3RHhlUWttNGl3dFhDUm8xcmZpTmZtLUFLVjNYMzZPVW5yajk0TUI4ZUNxZm9Zekx2MUJPQUJIVUNDdnVsc093MUxJdDZKcnA5QXYwRjVSajVOS19UbmZnMkswOFZMUmFSZFowdUl5RkU?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T17:30:44.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Karel V vertrok uit Arnemuiden om koning te worden: Zeeuws schilderij krijgt plek in Madrileens museum",
+    "normalized": "karel v vertrok uit arnemuiden om koning te worden zeeuws schilderij krijgt plek in madrileens museum",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTjZfTEpPaWlDZDk3clJtTm9ldVJYeTlLV2V6YW5mTncyNmM3bjZHX2g5TzhnNW1UdWQtQzUzV3ZnbHlLNjU0Z0R0dFBOaEw4M1NVVEdobUF4cEhuY3FZUjFMbnB3dnFGTmZFTDNub2NmSEl1YUYwNzIxVzQ0V0hLYjlwVUl6SjktYUZkeE1wNUxEaFczakR0X0wwa0JUc0RVN2hqWVNRVGxfdGxTdk9YWlNQM1hHZXgzSFVsY1BlVEZ4VnpaQldTZ0FDcmgxM1AxTzZNZV9VZVNuQllWZUtF?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-02T16:50:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2160,40 +2178,40 @@
     "datum": "2026-12-02T14:51:16.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Provincie baalt van vertrek Omoda: ‘Jammer dat juist dit soort banen Zeeland verlaat’",
-    "normalized": "provincie baalt van vertrek omoda jammer dat juist dit soort banen zeeland verlaat",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc200ZFhSLWROWWpieXNHY2tocGhJN3EybXZnNkl3MFR5UXF0bC0xYkhOR1kzdXd3TEg2WHFIcDZjRUdxa0RRSEFHOE5VSUhqdTdkUDlGNlNtYWR6dlkzY2dIZ1FRakUwbEJiSFVDdjl4Z0tyUjJWV0l3bGQ0akp2ZHREYi1pUHdMbnRfcElGbnh5R29sU2ppS0NPdmpqWXIwQy1YSURtOEdhS04yelNqcXZMN3hRZEpWUVdDeDdYOWV2c2ktSWRqTmxR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T13:34:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Nathan (21) had net drie dagen zijn eerste motor toen beroepschauffeur hem doodreed: ‘Ons gezin is verwoest’",
-    "normalized": "nathan 21 had net drie dagen zijn eerste motor toen beroepschauffeur hem doodreed ons gezin is verwoest",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT0NDN056Q01ucy1Uejg0b05ieFhXblExanlnZWx6UjFJcVlkQ1MzSTJSczZRQ0xQUjZlSjRRS19vZWtxX0tSbkN2R3FESmJQTS1QQWtBQkFLVXdMTjhTM0tScG1hbDE0RU9TMEhfSjJhTE90RkNnZ085SkMyUkNOREg5LXpRakM1SlhhN3Z2VG0yQnNvYzBNTGJtZk5MUmF6V29jWlprMHd3RHJsUV9NUFM4c29EbVRPTHc5T1JoTUg1VURpLW1CTmdxM2Z3MTNCcFhpZm5n?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T13:00:43.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
    {
-    "titel": "Stuttgart zonder fans naar PSV in Champions League na straf UEFA",
-    "normalized": "stuttgart zonder fans naar psv in champions league na straf uefa",
-    "link": "https://www.omroepbrabant.nl/nieuws/6037300/stuttgart-zonder-fans-naar-psv-in-champions-league-na-straf-uefa",
+    "titel": "ASML dreigt miljarden mis te lopen door Amerikaanse plannen: hoe zit dat?",
+    "normalized": "asml dreigt miljarden mis te lopen door amerikaanse plannen hoe zit dat",
+    "link": "https://www.omroepbrabant.nl/nieuws/6037281/asml-dreigt-miljarden-mis-te-lopen-door-amerikaanse-plannen-hoe-zit-dat",
+    "samenvatting": "De Tweede Kamer wil voorkomen dat de Verenigde Staten de zogenoemde Match Act invoeren. Dit Amerikaanse wetsvoorstel kan grote gevolgen hebben voor chipmachinefabrikant ASML uit Veldhoven. Maar wat houdt het precies in? En waarom is Nederland er zo bezorgd over? &#xD;&#xA; MATCH staat voor Multilate",
+    "datum": "2026-12-03T12:46:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMDYzNTQtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1CUnlWWml6elR2RExadUpOTWJ0TUZrRjNjV0hWN1JWSmoyY2VwbmxXNUQ0JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
+   {
+    "titel": "Geen uit-fans van Stuttgart mee naar Eindhoven voor Champions League",
+    "normalized": "geen uit fans van stuttgart mee naar eindhoven voor champions league",
+    "link": "https://www.omroepbrabant.nl/nieuws/6037300/geen-uit-fans-van-stuttgart-mee-naar-eindhoven-voor-champions-league",
     "samenvatting": "De Duitse voetbalclub VfB Stuttgart mag op 27 januari geen supporters meenemen naar de uitwedstrijd tegen PSV&nbsp;in de laatste speelronde van de competitiefase van de Champions League. Dat heeft de Europese voetbalbond UEFA donderdag bekendgemaakt.&nbsp; &#xD;&#xA; De supporters van Stuttgart word",
     "datum": "2026-12-03T12:15:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzQ4MTk2NDgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1IaWtmYzA2MDNCV1RYTE9QazZhZDF6b09nNTN0T1liU3BRaFNxcFJ3NSUyRk0lM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
-    "titel": "Zwemster Marrit Steenbergen tweede op 100 meter vrij op WK kortebaan",
-    "normalized": "zwemster marrit steenbergen tweede op 100 meter vrij op wk kortebaan",
-    "link": "https://www.omroepbrabant.nl/nieuws/6037294/zwemster-marrit-steenbergen-tweede-op-100-meter-vrij-op-wk-kortebaan",
+    "titel": "Inhaalactie gaat mis: twee bestuurders gewond na ongeluk bij Nispen",
+    "normalized": "inhaalactie gaat mis twee bestuurders gewond na ongeluk bij nispen",
+    "link": "https://www.omroepbrabant.nl/nieuws/6037305/inhaalactie-gaat-mis-twee-bestuurders-gewond-na-ongeluk-bij-nispen",
+    "samenvatting": "Drie auto's zijn donderdagochtend betrokken geraakt bij een ongeluk op de N262 bij Nispen. Een automobilist was bezig met inhalen en raakte daarbij een busje op de andere weghelft. Ook een auto met aanhanger werd geraakt.&nbsp; &#xD;&#xA; De automobilist raakte gewond en is naar een ziekenhuis gebra",
+    "datum": "2026-12-03T12:02:25.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjA0NjMtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1CcDRwdSUyQmZaWjFBVWJmbWM1MkdsY2tTMzY0U3BqQzJQMGhGblZzdk9qcE0lM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
+   {
+    "titel": "WK-zilver en Europees record voor Steenbergen op 100 meter vrije slag",
+    "normalized": "wk zilver en europees record voor steenbergen op 100 meter vrije slag",
+    "link": "https://www.omroepbrabant.nl/nieuws/6037294/wk-zilver-en-europees-record-voor-steenbergen-op-100-meter-vrije-slag",
     "samenvatting": "Zwemster Marrit Steenbergen heeft donderdag op de 100 meter vrije slag bij de WK kortebaan in Beijing genoegen moeten nemen met het zilver. De 26-jarige Eindhovense, die dit seizoen ongeslagen was op de 100 vrij, was niet snel genoeg om de Amerikaanse Kate Douglass te verslaan. &#xD;&#xA; Steenberge",
     "datum": "2026-12-03T11:34:00.000Z",
     "bron": "Omroep Brabant",
@@ -2387,24 +2405,6 @@
     "datum": "2026-12-02T12:55:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.51/0.50/cmV2aXNpb25zLzUwMTk2MzAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1LbjBTb1FPQXdrRkZWbWwzUkpkQkVWUVhEQjFhSWNwaWdPOTdhNVVZNE5rJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Spoorsabotage op Prinsjesdag: man (56) uit Deurne aangehouden",
-    "normalized": "spoorsabotage op prinsjesdag man 56 uit deurne aangehouden",
-    "link": "https://www.omroepbrabant.nl/nieuws/6037106/spoorsabotage-op-prinsjesdag-man-56-uit-deurne-aangehouden",
-    "samenvatting": "Voor de spoorsabotage op Prinsjesdag heeft de politie dinsdag een 56-jarige man uit Deurne opgepakt. Op de derde dinsdag van september werden in het buitengebied van Deurne spullen op het spoor gelegd. De man wordt ervan verdacht daarbij betrokken te zijn geweest, zo maakte de politie woensdag beken",
-    "datum": "2026-12-02T11:12:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzQ5NzA0MTUtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1sWVNQdDklMkJ0aW81TjB5YUVNdGszaDVXTlVkNUV4NlBHd3hpMTl3NGpwbk0lM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
-   },
-   {
-    "titel": "RKC&#39;er verbaasd na ontslag Duits: &#39;Niemand heeft gezegd dat hij eruit moet&#39;",
-    "normalized": "rkc 39 er verbaasd na ontslag duits 39 niemand heeft gezegd dat hij eruit moet 39",
-    "link": "https://www.omroepbrabant.nl/nieuws/6037090/rkcer-verbaasd-na-ontslag-duits-niemand-heeft-gezegd-dat-hij-eruit-moet",
-    "samenvatting": "De selectie van RKC heeft met verbazing gereageerd op het ontslag van hoofdtrainer Sander Duits. De coach werd vrijdag op straat gezet na tegenvallende resultaten. Verdediger en vice-aanvoerder Liam van Gelderen wist dat er spanningen waren, maar voelt nog steeds de pijn na het gedwongen vertrek van",
-    "datum": "2026-12-02T10:45:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMTk1MTctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0lMkZrOGtRSzhzWTFjcDRuV3R0UXUlMkZpVDNzJTJCc3pKaXZDSTJaNTVrcmpNUlZJJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    }
   ],
   "borsele": [
@@ -2418,15 +2418,6 @@
     "foto": ""
    },
    {
-    "titel": "Oude Veerhaven Hoedekenskerke krijgt zeldzame baggerbeurt",
-    "normalized": "oude veerhaven hoedekenskerke krijgt zeldzame baggerbeurt",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYmpaVG1PM2l6RTAzTXRXVXZFSllMc3FDcHRIOS1ITW93ZmZXUDQ1VXh6NjliQjhtR0ZnbGVKYVdlVVFCT3I4MnNaT2dXZ2l0a3h6YUVCOVZwZlRrc3FMejljUkF2Rm1YR0I0VHBOVUVkN21rV29ac1luczlGVHZvV19hRDU0amhKVlktSzRUeDhCRk5iNi1jUWZ4TXZFYjJVMjVXZUprQjhTMHdU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-03T07:17:43.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Defensie oefent vanavond met helikopters",
     "normalized": "defensie oefent vanavond met helikopters",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTnkwTkRmSzJZT19zNmppVE1iMTVCOUJ2RmFLRUVreGpTVHpiYXZhc1BHejJuaEJRSGZfZ3VfcXZGazd4X092TTdGaVhMOU9VNUNfY1p3TTZVQW9Dd0dYZFpiUXluNXI0QmJRZHl4cGlQSVYyWVRESDN4OVZVS0JjOUVmZ1k0dw?oc=5",
@@ -2436,38 +2427,11 @@
     "foto": ""
    },
    {
-    "titel": "PFAS rond Westerschelde blijft punt van zorg",
-    "normalized": "pfas rond westerschelde blijft punt van zorg",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUY5VnJmenZZV3RoUGNJSEJ2c3ZmVmE0MU9NQkRIM3g1TW5xNVRtQlhMak1zRUM4SHd1cTR2b2NzMzQ2cjZDVjFFTE5oWE8xUmxjanNqSFo5VzlCbDdVb0txOG1vbWRLcFdIT3ZlQ1V6dGNQbW5RQmxrNmZ0Tl9KRjlMemdZS1pMRkkxT2otdGswTV9zeUpoNDFwdw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T17:07:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Lewedorp krijgt subsidie voor woningbouw op vervuilde grond",
     "normalized": "lewedorp krijgt subsidie voor woningbouw op vervuilde grond",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjN1TVJtMVl6Y0JGVnJncmtqOWRsaEpGUDA4ZTg2ejMzQWxVcnlWcE45b3IxZkNQdy1kaTFiZk9jM0dvUkQ3Uk0zdHhGa0J3NlkzakJMRW5IVE5sYjB1Vi00LVBERVh6YVlGaGJqWTR6Q2pxdUFhbEtWXzhUZjVfSDQ2SlQ3ODNtYURPSHctN2FFWVVvNGF1cmU3Q0M?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T16:38:14.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "‘Groene sint’ deelt ruim 33.000 boompjes uit",
-    "normalized": "groene sint deelt ruim 33 000 boompjes uit",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMU1rTVE2TVJjdl9OdGxSQ3FnanZGSWZ3VHdaeFU3VUd5c0pVX2NrRVVxZlUwX2EtLW5zUW1pYVQ4aGQyaXVmRDJDLVVLN0FocUxHZy1zZUtMTVFDaGZQRWRISnV6eVhCVzlIeGF3Mncwd3daSGlVYk1fWXdmbUQ3alNnaFJuT2Q1OENQVk43Qmhicl9YSXJYcQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T15:58:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Bronzen beeld ‘De Man van De Overkant’ onthuld in Hoedekenskerke",
-    "normalized": "bronzen beeld de man van de overkant onthuld in hoedekenskerke",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaURfUGJoSGN6MGtuWjNERnFCSzJlSldnMzZqUHBWZlM4Z0g1QlA2VVlJc2dkZDZWN0ZQRVdnRXV6dGZ2d3VCRXFBUGZOeVJ6WVJmMlNseW4yLWlSUFRQT3RwWkRUZW1uUWl6dHU0T09Hc1FfVjhEZkVtYkFwM1dIdnMyaVhibFBrRERCVzJXZlZ1MWpmSGh3bngtckNZTTg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T15:09:28.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2490,33 +2454,6 @@
     "foto": ""
    },
    {
-    "titel": "Filmmaker Pien Vroonland wint Zeeland Refinery Cultuurprijs Borsele",
-    "normalized": "filmmaker pien vroonland wint zeeland refinery cultuurprijs borsele",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2dwYjVfRVoxdThnR09qUEFzZGk1MEkwTlllcThmUmZpN2RFcVJ1MHB3OTM1U0RQVWpkM3VrdXpEejd5ZVBsSWhhR0JYbzVsQ3VlX1AzT1VKeEhReG5lZVU4a2hXVlpuNlN1V3dQRjljR3lLTW9fMjhvYjRjRDRLSkFJblFKMkl3Vy14dVV0X0dmTU5ibzlYczByWEphaUlLemppTHF3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T10:53:29.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Afgelopen week 15 meldingen van de gemeente over bouw, bomenkap en horeca in Borsele",
-    "normalized": "afgelopen week 15 meldingen van de gemeente over bouw bomenkap en horeca in borsele",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWEVzdVY0YkZpc3pOdW14Y1pPZGI0V0hjU3pTb2VZYXNCV2xCdDlzcGp5ZFVRcXU1ZEhJNlBaZ3Y4SHZUdllxMmk0eUJ0dGxCeFQzSEhDR05TQWpzUWRVcWlIQV9PNnhyVjFqalVkdDdyazhrcEU3SVA0N0lHR09GT0FKNkpvTlEwTHRORXB6UklKTkk1emtqSkZpRVU5MlNNY2tObEQ0N2tGcFhFVW1sWThsUE1oeGtOVl95eg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T10:01:51.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Pien Vroonland ontvangt Zeeland Refinery Cultuurprijs",
-    "normalized": "pien vroonland ontvangt zeeland refinery cultuurprijs",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWlZ1X3NUV2puQmhHUTZDN19rZGdwLVBwUm9MUVlRNEtSWnVLTlJhMUNvcWlGMXF1U1h6djM4UFhIdzVBVnpNWUZkSXlGaVFzZFZSSWlJYmZDSW5zenhWOG9jSGJqbEowZ0VENUFUazM0dUNOVExYaUhGX19MMW16Y0w2QkVVaVpoS1lKRWtBeTB0b2RYMndCbWVhTl9kbEVXZWd0cFNQTQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T09:19:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Pien Vroonland wint Cultuurprijs Borsele: 'Dit geeft echt een boost'",
     "normalized": "pien vroonland wint cultuurprijs borsele dit geeft echt een boost",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVTFaWEFCRFFRM2NEaktFZ1FoTnBLRThZNl9QUjMxVFFiOXdZM3psWGt4LUxvU2l0WGtfbjJLM2ZQbUllY0NYazRJZEpodmZBNGZGLUxwQTZIT3pmSkp5M2YzS3J0OTRhSVZLUi1HX0JSR3A5U3BGN0pxenV0ZUVWX0xrRkNhWEpwQmZtWWt1bXVVV256aTZLQVNIQ2ZTRzR4MWdaaGJJUmFNT1ByODVr?oc=5",
@@ -2531,33 +2468,6 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLUtfbXdqTTl6cVNNX1pnSk41ME5kM1N3VnRyU1pDaEZsYzd3YU9PQWY3enhXMlVFQ1UzYnBUUDBSMEI1czVnNW5WSklRaE4tdEdHZDdnQWQxY09PYnAyRUowaXBJMjhmZGp6Y1VmUWFGbjdlYVdUSmpKTGN0ZV9RSllyX3M0Y1FlUTRuc0ZqN0NjLUl3eFU0NnZmaldXb2dKOUhJTzR1YXo2OE1DdExxdkIyU0dQT2oxUEhxaGg4WXFkbHNwblQyNVI1OXVPa1hLblJV?oc=5",
     "samenvatting": "",
     "datum": "2026-12-01T14:20:58.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Kerstpakketjes voor huisdieren en baasjes",
-    "normalized": "kerstpakketjes voor huisdieren en baasjes",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZENGNG9FMGw0Y1FzWGFtZlF2eGx3clN5MzJZVjFBNmpEMy0xdGlGdklJdFN3elBCb3J2WVVUZW5JaWt2N2FQdjJGek1UOTlqYWhTRlZmM3BQX2lBbWtCZlB2WGZLbktPOHdhcWZJdDZ6TXRhblpwcC1xVFp3VlpPVzBJdzR4Vms1b2FTM05fYWpOUU96eDRJ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-30T13:06:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Stedin verhoogt netbeheertarieven",
-    "normalized": "stedin verhoogt netbeheertarieven",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNkFra3RVRTBaU0FVU0FxUENldEF6ZE9IRzNKeElfd1l3enJQdFF2NWJlalJIQThvQjU0b2lYX2I2a1gyTWhXMjgtc2J6MXVlOU1sVUhJN01mNTE0TnVYcGR2cWRJbGJxVVFRSE01RG1nc241eU5Ka3RiNWlFcnh6VWxMeVVOV1RqbnJITQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-30T08:01:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Heb jij Minoes gezien? Dit huisdier wordt in Borsele vermist",
-    "normalized": "heb jij minoes gezien dit huisdier wordt in borsele vermist",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdW9uQWs3VnJRQ25ZQ0YxRDRjWWo2NWZGOHc1Wm00QllRR2V1X0lyVnlOaDl0M3BlTlpERDNJVlJlWVFPOEMyRGNaZk1jeWlha09Seks3OEd0eEt6VHJXeW82QXlwY2ZLYzBMQnZpV2Y4SnR2RThuY2pCWXVPNHdUaGhPcHZha0JXZ3l0LUpadmFLX0xnQ3M4M0VXaw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-29T10:10:47.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2580,29 +2490,11 @@
     "foto": ""
    },
    {
-    "titel": "Bijna 1300 corporatiehuizen in Borsele matig of onvoldoende geïsoleerd",
-    "normalized": "bijna 1300 corporatiehuizen in borsele matig of onvoldoende geisoleerd",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMlpzVmFfeWtSbU05dWcyRUdzZWVxcEtpdFgxSDQ4c0ZzVEpNamVZcDRyZ1YweVVVTHNtcXlzTC1ieWdVUERJbW1BX21QWlNjWEhpd1ZjZTZrUHVWNE9RM3JEX2U5UzhKcVYtZ21GTjZmMnF3XzhuYURHSXBTUUZUM1JUZmpMRWZXVjVCaEJRTFNEbF9RYUR4TXpfSXp2ZTFvcTlYamExQ3BNd0U?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-28T14:04:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Eintjeszand en Kwedamme: Borselse plaatsnaamborden worden voorzien van dialect",
     "normalized": "eintjeszand en kwedamme borselse plaatsnaamborden worden voorzien van dialect",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkMyN2ZtdjluakxwVE81N3pHdmFqODM4bG52U19zUnZRRjVyYl9rakMzakllRlh1U2xYcElfTHhVX1o5Z2xLTXh4NlRHUXd3S293YXhfMk95UlFJak50dGRZaHp4bXNfLWxHeFVoNUlHcTJlRllWNUE4aGZ1Ti1FNmRiSVpnQ2VMenFQZEJtcGFHb0s3VXp0ek9jSXNNQjRmbk1TUVlnTVhtUng1YWRqM2FVTTA?oc=5",
     "samenvatting": "",
     "datum": "2026-11-27T17:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Vrijwilligers in Borsele krijgen chocoladereep als blijk van waardering",
-    "normalized": "vrijwilligers in borsele krijgen chocoladereep als blijk van waardering",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmo1UmtFamRCUkI2Z3ludU1yRFNRX0diZnViOU1RTl96X1JNUG5EbThNVXk1WWcwemJMcU9jTy1Cb3o1c2FmWGNib2pIVkQzRTBqZU5wVnN3VHFLaFVVU09BTU1Ja2Z3cHVGWEYwcnR6UmEtTXF3RnFUYzJEbk9HSGY1aFNZblBNTVlxY3pxYWNuQm9rcWQ0S0Z6SzB6SnEwanhLQXk2aDBqbk5ZRXZFek5n?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-27T11:10:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2616,15 +2508,6 @@
     "foto": ""
    },
    {
-    "titel": "Koude nachten? Voorkom vastgevroren GFT+E-afval",
-    "normalized": "koude nachten voorkom vastgevroren gft e afval",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNUd1M0g0Ml96U3YxVWMwelNMaDByWUxEbFdGN0o1cWR1eVJEa3RwcUdscVl5ai1uYzdRU01JbDJqQzAtMkNxMjB4ek9EcFB2SlFraFNLUVBKbEZFRjE0QnZSaUFWY1RFVjIwSG9yX0d1SmlFRC0tdl8yWThUOUhrR3lsYXdNamJ2dmlQREtydlgyUWV1MHN4cGlqVm5uQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-26T15:14:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Borsele verleent geen vuurwerkontheffingen tijdens eerste jaarwisseling met landelijk verbod",
     "normalized": "borsele verleent geen vuurwerkontheffingen tijdens eerste jaarwisseling met landelijk verbod",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRDVzb2dJWUJYaUZ1LXdFN2xOWlJTZ3FLdFFLSGU2cVBaMmVzM3l1OVhwY1ZpazVsQS1BRElDaVFqSlVxY1RSc0MtaDRYRE1mWXBXVkhSQnRIVXI0VUIxNVJOb09BX3ZXQjQ1WmwwcUxkUHJnUEdUTF80YlZ1YlVobTVlaDREa1k5VW1SaUZkZHg5VDRHa0t5RlZlZ2dobUE4YTNxYll5TjdKaW9CeWpWV1R6TVEzcGdCelc3S01vWkM2QV9LU2ZvZA?oc=5",
@@ -2634,47 +2517,164 @@
     "foto": ""
    },
    {
-    "titel": "Meer auto’s doelwit van inbrekers in Borsele",
-    "normalized": "meer auto s doelwit van inbrekers in borsele",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnJWM3pxUzZUZjQ4SmJ0Y19hUW5xRmNpaHpMSW82aGdfZi0wSHJsVkxnYWgyVUZSVE5Sdnc0WXY2R21RNlBfUUVMWmVnTmxmdDJEUDB5UU5uT1JyR2M5QVBzM2YxRjBkOWJfZ0pUaEUzckVxN29uaGFuQmtWRWFtY3JxVHBpR0FNemQ0UWR2RTQtZ09ERTFLTHJ3?oc=5",
+    "titel": "Zeeland Refinery Cultuurprijs gaat naar jong talent in Borsele",
+    "normalized": "zeeland refinery cultuurprijs gaat naar jong talent in borsele",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZGg0ajJnaEhsTDZ1OXRvUTFBVUtjVmFEanU5bGdBQlk1dnhLVS1DbFlaelRVd25Ta2NzQmd1TVQ2ZXVYQVBZMmJXTHM4OFg1NnoyVnk2bkp1RVNnR1NET2NiYWRtSGJkLVlYXzE1b0YxQUZLUUgwU2l0YlJfMk1lR3oyNkdkZ2NpQVNTTzlpUlN4VGZNeE5mVnpSUEtDaUE?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-25T11:49:00.000Z",
+    "datum": "2026-11-19T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Afgelopen week 14 meldingen van de gemeente over onder meer bouw in Borsele",
-    "normalized": "afgelopen week 14 meldingen van de gemeente over onder meer bouw in borsele",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnhrdHF4QTJORm1ITWJ6MHlxX3J3ZUhsazB2SC1yT1JGbm9ZTGd0R1pCZHE4TGlGaTRyZ296MHJJZENSTUt5LUJ1WDRBX1FSRk1teDVCck9RZE9XaE52VV9uOVJCMHF6SENTMVU3dmVpTGNvb25BMVNZZUphTXF1RDVUemRXNFdxeGU2MGZ4MUtRUXgwaUZjaEw2THJrSGxET1F0cTdwdW9CRm1xX3F6UA?oc=5",
+    "titel": "Politie vindt mogelijk drugslab in schuur waar brand uitbrak in Borssele",
+    "normalized": "politie vindt mogelijk drugslab in schuur waar brand uitbrak in borssele",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2Z6SUlXZG1yb2JFbE5jS2NtWDg3aS1LQWx5Sl81Q1k2U3ZQVzM3MzRNcHNzWWxJVmlhdDhWTjZvUjBUYmx6NFlFQTE4b1h0QTZnNTlvYU9FMmg4eERyLVpvZDJhZmdYcU1kaGNNM1NmZnRpTEZiQVFqVk5GR2thWXlNZ1pZV1dOODZVSElFQS1QZkQtMk1MUTROQUlLS2JsNzZVVTd3clkxYzdWWnc?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-25T10:01:56.000Z",
+    "datum": "2026-11-19T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Borsele hijst vlag voor Orange the World: ‘‘Ieder klein beetje helpt’’",
-    "normalized": "borsele hijst vlag voor orange the world ieder klein beetje helpt",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLWhrVnRYanlkZ05EOVFyN0Q5WTBTQnpjT2NrVEVTNm5PQ082QjkzczB6Mm1RandDbFZaNHdXNG5iSXAwd0c0TmM0S3RXY0kzM3ZhV0xoVzNJM3lUaXF6VHh1bzU3Qk5PMFlvQkZ2aENTSlZDbHpiVXZqYm9LZ0tGN1c0VUNzNWdsWjlEVnF1MmF6dkFLR1lQUVB6Z0UyN29ISzhjcUxJWTlyQURjVVVxQjJXY0FOc2M?oc=5",
+    "titel": "Zeeuwse plaatsnamen en dorpswapens op komborden Borsele",
+    "normalized": "zeeuwse plaatsnamen en dorpswapens op komborden borsele",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDJfS0o2WFZIWWg5RXRQZk5mcVlGamlzTk52Y1FCSDctSmJPVXNDMjFQYWRNay1ya2pteEdmRFF6MFpOcFUyaGFHSHRDbGg5cF85LUR5UXIxa2ZhcVgyMTN3eXhvbzJ1d28xal9jMGpTQTg4SnI4bXpLbFFnLWFKSFNHbEx1QXdLOGlRaDluZ0lZbGliYlhtWFJHYkpGSXU1N2c?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-25T08:42:00.000Z",
+    "datum": "2026-11-10T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Afvalcontainers vastgevroren: niet alle containers geleegd in Borsele, gemeente heeft tips",
-    "normalized": "afvalcontainers vastgevroren niet alle containers geleegd in borsele gemeente heeft tips",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY0pHSEdZY0dxdzl2bVNkWFgwbl9sY1I4dDhfZ2UyazdJSlJQMjFlQ1R2U3pQd1Z0c1p0d3dvU0Jud2EyRm9JcjVTaGtSbXAzNWxHOW9qTExLY0RtXzhLNTl3LXhGQjVLRmoyVEoxWFF2Z0VCVWp3ZUxuQnFTMGVacjdfTTMtT3ZQdnQ1cmRqd0xLcmkzSE5xbjBXTUdBNk5DaVNpMUJZRHhhRkVIdEwybjhJSUplQkhMYlAtUC1fYjdSUQ?oc=5",
+    "titel": "Borsele onderzoekt verlenging noodopvang asielzoekers én moet op zoek naar plek langdurige opvang",
+    "normalized": "borsele onderzoekt verlenging noodopvang asielzoekers en moet op zoek naar plek langdurige opvang",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUWJLaTRPUDVfYjZSRHV2dF9QWm9mWHZtb1FtR3hDSXl4MHQtMHkwT3l1a0NzYkFPSlI5YW14c05MNnI3MGFPMkkzQWIyN1puSzI2ZE1XVERXMEc2M1JGMHA5c29mOWd5TUFDNmZWbndiVU1GTXJ1SDI2WFlqTjNHQnZIV3FueHpLZ1JBSF9zVGdVNi1Zd2xjWmYxLWpBT0lnY3BudWRrZDZsRmc5bVlmalZEM0drUzA1NEZkRVdXdWR0WEZRQWF5TWNCY3MzM0k?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-24T12:13:48.000Z",
+    "datum": "2026-11-10T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Grondwerk voor uitloopgebied Zuidzaksedijk in volle gang",
-    "normalized": "grondwerk voor uitloopgebied zuidzaksedijk in volle gang",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLVFabmVUeURpUWNMOTlaNndzeTJZa3Zzb1NoZzBSNF9CY21LMHNqTFRZZFdqaE1KQTBXYXVxUU9RbVpDZlFUNEFRWHlZLS1ZT2hDRUg1ekVOREpfOXVGRFZCS25aM3JqNHFSSGNPcFpiTVNLRXlWelV1RUlSUEREbW9KQnVRRWpRSHlGOGRqYmhfd3dlUThSWm9OUGltaTVfb3prYldtd0pIeFE?oc=5",
+    "titel": "Defensie houdt militaire oefening in gemeente Borsele",
+    "normalized": "defensie houdt militaire oefening in gemeente borsele",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON2gtRGtHQllKejRIMUdNV1Y2b0RadDFxS0ZOY3ZpcHdNandqZzFzXzhvNERVcjdSXzJUSks2VElmb3BVcVFpVzg1Zkd5QWdkYzJRbVhXMEhUUkFPYmRhdnFqLVAycU01cHpNeGhXMWpGbVljdkZnUmVIRS12R3U2OGd0ckNwV2VmTF9DWmV5SFlpTVhK?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-24T07:51:00.000Z",
+    "datum": "2026-11-10T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Busdienstregeling in Borsele verandert vanaf 13 december",
+    "normalized": "busdienstregeling in borsele verandert vanaf 13 december",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWWNfOW12WHBZb1VkTWZhbVhlQXJxTVdhTXZrVE5rUmY0MnV5dHlwWG1GTkxFcVlfTTA2R19mUFJJX2NvNEU1M05xSzlRLWJwbGl0NHFDQ0taQW4wSUk1QndMMHFpbEVWV2JPV3lTaEkxU0FhaDFZSjZWS2ZWbExiSjlPaWtBZ2RTT2pXSnNyWWhUWjZhc1k5Rg?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-06T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Gemeente Borsele roept inwoners op mee te denken over leven in 'North Sea Port District'",
+    "normalized": "gemeente borsele roept inwoners op mee te denken over leven in north sea port district",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMjc2bElyMFZ4dFAxd004bGR3QXpTVENqN1NkWVlIZE1Pell1WXBqaWhNTVVvZldtbW5SMHJHcWtodWpzYTR1MjBDdHk3UG9BX1dwckRvci1qeGhheDlTVVdYNkJrSFREM0M0Z3BEbzBhSEVlWk5Udk9id0ZJWlY1Rmo5MEhHbk15YV83aGNGSGQ2Y2ZNSmVyLVlrbm9nNkpHR3I2dHppcFJRTzRtRFdUU2h3X3B5cHN4MkswekZDODI?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-05T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "PRO Borsele niet blij met burgemeester: 'Raad hoort dit niet via de media te vernemen'",
+    "normalized": "pro borsele niet blij met burgemeester raad hoort dit niet via de media te vernemen",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXE2UHRrNFh1Um1mX085MVRpRVZfTk5HRHhxX2VzaVpHdFpucDNYdVllNkJVSmVMRlNMRHI3QjA2TG0xWDA4Q0tySTY0c3Z3ZjBVeFZrM2dycmVOTUpoV2ktdWZQVWg5UDVYVjRLb3ozWF9JN1RFb3BJSmVjblZwVGYyMzZtcEs3cEI3TFctOWtyQ3Bxb19mc3kwSnJBX2pkR3JBcG5uUEhGU0pmcVNuR0tKRDdYc2NnMFZnb1NYU0QyUnE3UDA0?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-02T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "'Doe dan een SMR': Borsele zet in op kleinere kerncentrale",
+    "normalized": "doe dan een smr borsele zet in op kleinere kerncentrale",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObXdNQ3BDa0dOY1N5MElZSnRDZVdNcGtORjlPcjZnQndiNWlqOGZLcDh6N0dTUGR1MmdmcmRrOHcyVEJhbnA1WFI4X1pQZ1lyeUtKLUo1Yl9ZQVJBczhqc0xoRmRmb2xYcExlYXBSNzA1SEpqbkc1eHp6M0czZ3NBUW8zRVVlaUFRQnVmWUExSS1xMzdqTjZjVnFNb3FlTkREd2c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-10-30T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Bevolkingsdichtheid Borsele voor het eerst sinds 2023 iets omhoog",
+    "normalized": "bevolkingsdichtheid borsele voor het eerst sinds 2023 iets omhoog",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRWZOaGIwU0dQMlRkcUhwZ0RaVVI4S1A2al91djRJdmpxWHBZdTcydmhRMGducE1pNFN4ZFV6WENoWVBVeDdBVFducVQyUGZScjRtVzNUYlRNS0F6WnhBaHpESTRRbGVGTjByNUdKSTJpR20xVlJBeTNxMVRBWjdJdldNVElGT0g3MXVxMVlHZTZ5b210VktfZjJxelQ0VlZEcmJj?oc=5",
+    "samenvatting": "",
+    "datum": "2026-10-30T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Gemeente Borsele moet voor einde jaar zeven statushouders huisvesten",
+    "normalized": "gemeente borsele moet voor einde jaar zeven statushouders huisvesten",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejlDSlFNVm9jUU9MWkJ2b1Z4U3NGYnZ2NG9DMHBvZXVKc25VeDlWY0YwN2RlZDQ4TkRrM0pnVlB4eS1mcWRkQ1c3d0FNNnBkMmlKeFZjSXlnVFlKWjBESjU0YnM1dm41cTFBajRJTjFnVTgtb2pqN1JweWFGd2I2akU2R0kxSTZqNmdKbzZ6Rm1Pa3VvMW0xNzVSelE1MDNlQnFXQ1VtRTQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-10-14T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Van vieze klompen naar nette kleren - Gemeenteraad Borsele vergadert in monumentale boerderij",
+    "normalized": "van vieze klompen naar nette kleren gemeenteraad borsele vergadert in monumentale boerderij",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdm5SWkdHRGgtVDlfZjVWN2liQnpVY21IODlpcTZVM3RzYk1hdjMxT3ZFVGZSdUQ5Sm1WSExHdVl5LThOdFg0dHlmY0RSWnBvT0tTSnh2YUpXUE9nVTZKNWk0bXMxX25RX1J0S045aE4tMHdXaURPMm1hM04wYi11dmt1ME1nY1llRlZzdVRyczFhS1pNVWQxaDQtU05pSmlYN25FeTNTdWg3bUxIRUE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-09-28T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "78 echtparen uit Borsele vieren minstens 50 jaar huwelijk in Heinkenszand: 'Je bent twee verschillende mensen'",
+    "normalized": "78 echtparen uit borsele vieren minstens 50 jaar huwelijk in heinkenszand je bent twee verschillende mensen",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQakxtTUx0X2NCWDVJM0tOdmlGVVd5N2lIRjZmZHVWWFNUR1plcFNiZno3NHJHRDR1TTVaNzllc1QwYXdrV3ozcVJsSzllY2ozRVNTNDBrS2xqTVBDdXlHeE5lY2RKOWp5anZ6R1A4eWdYMkxNWXV3VnRYWms1c2R2N0VwbktwQnhadWNqUzRfWG40NjhlTVU1dEVyRVRJcEF3LUk4NmV1MlNSSl9hT0wwQk1kenhVU254c0dJS2x4Um9Zc2YtMi1aOFl1U1dBZGlpTkhfR3dlM0pabEdQNGNacU1jUEt4c00?oc=5",
+    "samenvatting": "",
+    "datum": "2026-09-25T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "74-jarige man uit gemeente Borsele overleden bij ongeluk op de A4: 71-jarige vrouw ernstig gewond",
+    "normalized": "74 jarige man uit gemeente borsele overleden bij ongeluk op de a4 71 jarige vrouw ernstig gewond",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWVA1NHpqUFgwMy1ZdjNSdGR3UW9IN2dsaFpEMkRxVkt3UkVBMDZkbGJPb2NzSXVnT2JUaDNnTmRISVIwMUl5UFk5MzJnRUotNkVDWnZLM3lWRW5aTzlSVVgyRzczenpiOUxldnpVMmpZMUdoWHlMVU5qV1Fpc3U5eVBRSUVBNk1QQ0VZaGJxSG14WE1XOTNyNGhlUUJ4RktaREhsb1d0NTJ1N2JmS0tVZmlFWFNMcjUtMXd1Z0lOSG9nRVhRdUdnWUJhUFdVbXVXYk1vWDhPbW0?oc=5",
+    "samenvatting": "",
+    "datum": "2026-09-24T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Borsele maakt overgang tussen dorp en industrie zo vriendelijk mogelijk",
+    "normalized": "borsele maakt overgang tussen dorp en industrie zo vriendelijk mogelijk",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObG13UlR4Uk45T2JDMXk5SmdxMEZPY3VEbHJrWmNJTmhCdzRmMGFrX3BGcTVkSFdkODhzQ3hVQjZoRVpzMTdoMnhLMkhRVk1ONG5DM2kwdGhhUldRcWEtcEs1MDU2S0gzQkFkTjFqZ21XeGtBbGluTW04WWFKeW1HRjEyUGUzQ2FHamlyUWtVUDNybkNaVUJTa21NZUNiaHBfTDJKOWVLR0VzWl9X?oc=5",
+    "samenvatting": "",
+    "datum": "2026-09-22T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Geduld van gemeente Borsele met opslag van auto’s raakt op: ‘Er is gewaarschuwd en nu nemen we maatregelen’",
+    "normalized": "geduld van gemeente borsele met opslag van auto s raakt op er is gewaarschuwd en nu nemen we maatregelen",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLTZ3d1BaOGRtamhQckdHOHlvWkozZXhDY1VuVnE0NmFTVDgtMlh6dE5VYVVJR0RUaG1Ydi01M3B4WkZib0pvMlZEdHBRNlpWaklLQWxEakpqYjBsVWszQ0ZteFgtbEs0WkhIWHUwcE95WXR1N1dJUmpHbjhKaGdmVjliZ3ZfVFRUOEQ5N2RFOEd3UEpMMjd4TlBQOEdtamZjNUhvSnVtTXBJTDVsMmZ4SWhmMktLU21yeVNneUlxbnN1Yk03UHltVjl0MGdkbWZaX0ROZkJLRQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-09-13T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Provincie kritisch over meer salaris voor bestuurders Borsele",
+    "normalized": "provincie kritisch over meer salaris voor bestuurders borsele",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYWxsMWpycWIyeWNJbklZUUs2aEVZdW42SXFOS1NzTy13NHVGQ1dTZnhCQkxGLXYzbm1PanNFOGpUNEwzUVFmTmFVeHJiQmlDZjVfM05ENDBzN0x4V3Q4MktfOVJoTmgyMGdfQWs1TDgyLVRsbThWRVhaODIwNEtjWVRPd1RYcnE0YnNoQXo5Rm15bjVPc3NGQ3JhaFVlWnNMNXZmaVlkNk9xdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-09-08T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Ook Borsele wil hoger salaris voor burgemeester en wethouders",
+    "normalized": "ook borsele wil hoger salaris voor burgemeester en wethouders",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMkdwOE51TFpHZHdibGRkQkxKWDEtenZBMnlJTnBkczYzZXdzbDZaamo2NTlqU3Z5XzNpdWhYTU1LZGZFRHNDNHJLczZWTkllVy12aFVGR3RmSUJFUUw2N3ZLb09DeG9OMmVQcXIya1dXRmNINWwzYjJvQ1JZaW1EaGh5SWxlWnJmenRYSXNXTF9MSl9HT0NvaHZ2TEg1N2J6Ylk4RUlhU1BDdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-09-03T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2683,7 +2683,7 @@
    {
     "titel": "Oppas (38) uit Kwadendamme die jongen misbruikte hoeft niet terug de cel in: wel taakstraf en strenge voorwaarden",
     "normalized": "oppas 38 uit kwadendamme die jongen misbruikte hoeft niet terug de cel in wel taakstraf en strenge voorwaarden",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWTNpSERTUVNiRl9Rc0RaLXFDU3RGcnNaMlRHd3EzNG5mRjZxTjBfdi1VX20zVjNpd0kzZXZrSVhyMkJ5WGRxYVlhQzZVWmI2NHBFZFRodmtLcHNCcEtNcS1wVmxLbGpvdlk3T0RJM19KWkRmQnVSMkx2UkZ4aDZtdnh4ZjRERk9mZ3FGZHJJTXQ1LXFuOGYzS01mR3Jmb2d4ZnlZZlVsQkUtZ0h0ZE1zZDdNZnFCRHNYdi1jMGpBanhXWnVSWmVsOGJvRWxobktGZ19qUjJYRVlRdmV4VVlVaA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcWRRMWFBT0FXSWZZcHVrUUYzWFZVVFItM2hfd0ppLWE0eFZnN2hiV1FKU3dQNjgtU2hwcWxBNmZRb0dKMFFVOW9jdlJiVVd0R2o1MGVmbTQxamExakx1NmtiOWNmS3NyaFdWNFp2Q0VzNFRUOWVkeEdQYWFaaXN2NjZqaDZISDQ1SHJLbnFXNW11bjBPQjlFNW11aVhuVEo0X3RQSUUtWGgxMVJ4a2dHTldjRENNTWtsQ2lnZjZhOVZLSDl4U3dILXpkeFNrSmM3RFJWTVFMVWwxVVU?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T14:44:41.000Z",
     "bron": "Google Nieuws",
@@ -2953,6 +2953,24 @@
   ],
   "roosendaal": [
    {
+    "titel": "Nieuw leven voor Villa Vrouwenhof: komst van kantoren en horeca kan doorgaan",
+    "normalized": "nieuw leven voor villa vrouwenhof komst van kantoren en horeca kan doorgaan",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZWhEdE9oeFpTR2w4MVNrZ1ZtTzl3T05FeTR1ajlIY3FCT2tZNWhXT0pPLWFGU195S0ZWZVJIQXg4a1FnNGZiam5qMnRFd0pKS3YzeW9WQllDbGxUZWt3a2lpMk03UXFVZWtzUDBXQWVjaUxoMHNFUnpvLUZHMmlYZXhFcWYza2dNSEN2azliREZWb0MxRHl3OEt4UGdHTGJYakQyVm5wQkprb1lucXRYZlZfQ2hLV2FYN2w0Qw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-03T12:52:21.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Ongeval met letsel op Commandobaan in Roosendaal",
+    "normalized": "ongeval met letsel op commandobaan in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQclpRVU4yT0kwNUJpUTZ3TEYtVW5CVHpLQTRXZ1F1MHg3Ml9ZeGpmME1id3RfVXhBRGF2SXdHUF96dEtQMjBfOUtGdi1abks4cWFEZXR2ZUNVdUhKREpTaFAyemVoLW1BQldONVJqcDh2cXNDd3EyNEt4eEI0Z1pRM3dHNzZ4UGYyR2RNazQyUXdTMXZFSll1N3FDTmY1MUt1d0ZFS19wOA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-03T12:41:13.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Drie voertuigen botsen bij inhaalactie op N262, twee bestuurders naar het ziekenhuis",
     "normalized": "drie voertuigen botsen bij inhaalactie op n262 twee bestuurders naar het ziekenhuis",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ1dQNlQtWW9vWktkZlZZTlppdWNMNFY2NTczOTVwTGk1Q2h1anduYVR1Y2lEamJyVFVEVlczQUtnakFjaWRySGJsd1JhVWIyUEVZLUplUUw0T1FidmVKQUlOMlc4Nno0MDlUV1lSUGtIRkYtVk1fQjNQM2l2OVQ4cU1VclZwMkFYME1nSXVPc3JtRUl0LUlXRjdmNllqaExWbGswejNiZ2FKLW1nXzktbHdMNmdhWC0zR3dPWkRMclI?oc=5",
@@ -2991,9 +3009,9 @@
    {
     "titel": "Brand op Vaartveld in Roosendaalgemeld",
     "normalized": "brand op vaartveld in roosendaalgemeld",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdE83aE1Od2NoWFZyRHdjR05PaHYxWmtnNlZ3WUJUN09UMHE4Y3VpSjBsM0FBeXlXbkc5YV9IcndjSjY0anN0U0NkaWZ6ems5R2hxX0N6eERlczdRWWs4LWUtcmtTdV9YWE1fOU9zRHJydjhOa3RGWDlCdGc1NXlrZTFlMmc3MUpqQmFZdkxnMzl1MUFSb3lPaG5R?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYWYtTzFnaVgyWk5haDBrc3BnUVN4bHZjQV9XNUlDaFhxV3F0MzYyTV8zcW1NZEpLNm0zQXByOGNvV0xMbkRueXQtYVJaaG1Wd0c3TzMtRy1VUUNIelJaekw4dXVpWmtQdEo1anA0TjJoSnNFSjhLU2RyRzFIdEVrZ25BMUdBX2lUTDFscGdnaWFZOTJMcnk0Y04zTmVURkFySldVY0JuUXRySE81WFdqd0pXbnFMOVFfVV9fWHdKb3hBd2JLWTYzQXdudjcxdw?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-03T09:17:44.000Z",
+    "datum": "2026-12-03T09:17:35.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3063,7 +3081,7 @@
    {
     "titel": "In Roosendaal opgepakte man (36) gooit met eigen ontlasting in cellencomplex Breda en vernielt celdeur",
     "normalized": "in roosendaal opgepakte man 36 gooit met eigen ontlasting in cellencomplex breda en vernielt celdeur",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWk1BV0E4akhwTnhSVkhpUVpiTWdMcXhxV3dhWWlyVU5BRFNVZ2RWbDQ5SUVZb18yUDBablBoS1BQdzg1UWpOZFAtNTlpSkVqUjZfdm10Y2w0QjQzMTlQWE8zZXc0ZTE5UFVqclBjOWp0VlhucktiNWdFVzY1XzM1SmFYb2NtUC1QV2hQWm5EaUx1SG4yeERRWDdoaVBJYWdMUGlLcDA4VmVqVTdfMW1tOVViM3d2Y1M3NUJuUkw4V0hYY0QyNjdWWURXSExHZVZHNlhQOHhjYUxaeVdhcmc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQlBSRllyQy16eEFYZUtTVFFoOFlDUVFqbGxXUW5SRlpJNjlZTzFPMXRLTXpEbW9ldjRmc2EyNTJNdmR2M09xNldOMW9DbmFmRjNlaDZEZnZJZUU5RHppR1Z4LWxla2FEVGZTWUZuMGl1UmFoRkZiblFJeEhtTU1yVkI1OHhIY1IwZEdWOTE1eXB2YUxrby0wS3l2S0N1NDdkam5JcjYycXdyX1lxNF91LXFrTngxNVEtZ08zdVFFOTh6dFo0cG1aTDE5dGRkdEFnR0MzNzhJaw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T11:43:00.000Z",
     "bron": "Google Nieuws",
@@ -3099,7 +3117,7 @@
    {
     "titel": "Middelbare school in Roosendaal vindt gedrag van moeder zo vervelend dat het leerlinge (14) van school stuurt (en dat blijkt terecht)",
     "normalized": "middelbare school in roosendaal vindt gedrag van moeder zo vervelend dat het leerlinge 14 van school stuurt en dat blijkt terecht",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQX21hSHNoWV9LRFpsbVNNS0d0NFJpN0F0Y2hPbTJPRW03TmVjMVNiYjFtZ1czQlFmT0xuaUw5aGZKWllYdmN5VzBEcFJMd0NwTDF5cXpJWjRBT0Vad05mVG9jU3lkcTZ1aE9vM2ZTSkNoV2EySWpDU2N6WVZIRnVGTllDSUl3a1l0cUhCZGJvcWRYYVNlSUZKZGtQdFBWV05RbGVJQzBqSkxpUUhuRTVyUjZoOS1aN2xEQUNRcUZjRm5rZ3dldzNFMUxCMldTM1hHaHJFWEhHbnVhay1VUUdDYkVxVlJFeXF0N21ic1RjalpmZDlJOVBnUA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQM0sxdC1jaGxoRWRlNTJoVzdhV1RIWXFsRWpwd3NZZlF0NHBVVTFUTWNyOEdoV3BCdUo3cnBXQ0FmT2Z4dzM2Vm1TUjRiQVU4REdDNTZnMkJrVF91clllbVJoN1o5amk5X1I3Mk9jLUprVk1tQ3hjTWxTdldrS1pEdDBnSE44T09BNFlITS1YZnhiODZ3WVRkVF9SNGZqZFk3dnltX3llWjFVN1dlUWFXNlN0ZFlMbWoxdEVXelY2OHhjY0M4ZThvdFBzYVBKTExtd0k4VmFTWmxGM0FRYVZYREtVU3ZkYTVwM0l4bWViZUNROWxpZzVpd2I0aTZiREhxdEZKNEl3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T09:10:14.000Z",
     "bron": "Google Nieuws",
@@ -3124,27 +3142,9 @@
     "foto": ""
    },
    {
-    "titel": "Waterstoring rond de Noordlaan in Roosendaal",
-    "normalized": "waterstoring rond de noordlaan in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaW0yeHN0S3J1WXItRWxzdXpGZHZXbUxYNi1HcHJhNFhaTkc2SDhLTDZ5UWZNSHQwWUJHYVRCbG5rSjNkclBJeVF3QXlaWUh0Wk9wSkJabXNnNUQ4LW52aVpvdkMyQWVIQ1k1MnlaaHNMNkc1VkkweGVJWGF1QnNxSnNJTXJSVUVuWmZySFEwQmk1UQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T07:34:51.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Ongeval met letsel op Enclaveberg in Roosendaal",
-    "normalized": "ongeval met letsel op enclaveberg in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTkI2VHVoQV9ET3gxSWIyc056UWV4c21PZTZMdWgyTkZtaUVuRk9ZYVhqb1FIUkhDaFBhNkUtUnJPTVQyY1JxX3lYcXpQaUdhWlh3bFNyYWNzUVV4MnR5SXhkeUNPTWhFTHBqWlZOX0tKWlZCNmM5OEhWT0wtOHBKblJWbW00RVBOd0Q2RldpMml1WU5Wc0RVNzM2ZlV6UQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T06:27:06.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Omwonende opnieuw naar de rechter om bouw nieuw Bravis Ziekenhuis in Roosendaal: ‘Waarheid moet boven tafel’",
     "normalized": "omwonende opnieuw naar de rechter om bouw nieuw bravis ziekenhuis in roosendaal waarheid moet boven tafel",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUzc4Zk43YUJDenI2S2xwbEJ5Sy12YzBmc0lBTDVMR0JkYnJZVnVUNGRkVWhwRnVyV3lLNE9mVUtUQnNQckJ6dEZsVW1QbUlIRGhMbWtrcWVPUG9PWEtIenB0b3VZLWx5V0RBeDRnbVg5bC1ENVV5TVZLNWVUbXltYl9JdWFnM1JFRjNrcUhvRHhubGVjanU1S3V3SHBqVDZ0ZngzMmZsdlNwUW9oZ3JRbzVEbW56c25GbmNvaXg1U3R3UURtMEJZSFloLThVU3Znem9LNk1TMFZCWUc2UXZEbHpaanU?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeTBHSzZFNm56TC1SZW9pSHdaTlNrQVdmZTlFTHBXZ3ZtRkdJM2NkV3Y1djdDTVBCajN5YkZicnl4UDd2STJmS3BjZ3VQVFI3d1dRYkpOUlE0NlN4Y0hYVnZsdXFvY0YxYnJTZDRoelViNWM0cUZzRVR1TWdYSHJJWF85RkJTQlJGbWw0T3FlcGtzZzQyY3RVdlNNTFRfWUY0WTVRQ0pTUWZ5T0dKdUlvc2R2aUNtMnFlXzBNVkZrMWFjTmI4dnVwdmtEOW1iUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T05:41:00.000Z",
     "bron": "Google Nieuws",
