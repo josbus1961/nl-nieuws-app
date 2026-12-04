@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-04T02:55:53.612Z",
+ "gegenereerd": "2026-12-04T03:21:11.825Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "NASA-medewerker probeert wiel ruimteverkenner op Facebook te verkopen",
+    "normalized": "nasa medewerker probeert wiel ruimteverkenner op facebook te verkopen",
+    "link": "https://www.rtl.nl/nieuws/opmerkelijk/artikel/5668713/ruimteverkenner-nasa-wiel-gestolen-op-facebook-proberen-verkopen",
+    "samenvatting": "Een man die meewerkte aan een project van ruimtevaartorganisatie NASA heeft een wiel van een maanrover gestolen. Hij probeerde dat vervolgens te verkopen via Facebook voor veel minder geld dan het waard is.",
+    "datum": "2026-12-04T03:13:14.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/04/ANP-439858449.jpg?itok=IBtjXV2m&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1024&amp;cropHeight=576&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Inheemse slachtoffers 'menselijke dierentuin' Parijs na 134 jaar terug naar Zuid-Amerika",
+    "normalized": "inheemse slachtoffers menselijke dierentuin parijs na 134 jaar terug naar zuid amerika",
+    "link": "https://nos.nl/l/2642174",
+    "samenvatting": "Na 134 jaar worden de stoffelijke resten van zes inheemse mensen teruggebracht naar Zuid-Amerika. Een delegatie van Frans-Guyana nam gisteren tijdens een ceremonie in het Musée de l'Homme in Parijs de lichamen in ontvangst. In de 19de eeuw werden duizenden inheemse mensen slachtoffer van zogenoemde ",
+    "datum": "2026-12-04T02:56:58.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/6/c/5/U/W/AhLmTjX7r9Kkb9W2gyaMpWQatPuu8YeFqcMtHbA/0x0x3712x2088-1024x576.webp"
+   },
    {
     "titel": "Vijf doden bij aanval op winkelcentrum Kyiv, derde dag op rij dat stad overdag wordt getroffen",
     "normalized": "vijf doden bij aanval op winkelcentrum kyiv derde dag op rij dat stad overdag wordt getroffen",
@@ -254,24 +272,6 @@
     "datum": "2026-12-03T21:00:51.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/03/Scherm%C2%ADafbeelding%202026-12-03%20om%2014.08.41.png?itok=g89Q9TQe&amp;offsetX=0&amp;offsetY=57&amp;cropWidth=1997&amp;cropHeight=1123&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Agent in New York opgepakt na aanrijding onder invloed na kerstborrel",
-    "normalized": "agent in new york opgepakt na aanrijding onder invloed na kerstborrel",
-    "link": "https://www.nu.nl/opmerkelijk/6418706/agent-in-new-york-opgepakt-na-aanrijding-onder-invloed-na-kerstborrel.html",
-    "samenvatting": "Een 32-jarige politieagent uit de Amerikaanse stad New York is woensdag opgepakt op verdenking van rijden onder invloed. De vrouw was op de terugweg van een kerstborrel toen ze op een kruispunt met hoge snelheid een man aanreed, die daarbij ernstig gewond raakte.",
-    "datum": "2026-12-03T20:56:03.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/rk8xzefa7mlj_sqr256/1151/5/2760/2760/agent-in-new-york-opgepakt-na-aanrijding-onder-invloed-na-kerstborrel.jpg"
-   },
-   {
-    "titel": "KNVB betreurt racistische teksten van drie speelsters Oranje",
-    "normalized": "knvb betreurt racistische teksten van drie speelsters oranje",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5668684/knvb-betreurt-racistische-teksten-van-drie-speelsters-oranje",
-    "samenvatting": "Voetbalsters Caitlin Dijkstra, Janou Levels en Marisa Olislagers van het Nederlands elftal hebben zich in 2017 racistisch uitgelaten op Instagram onder een vakantiefoto van hun huidige ploeggenote Lynn Wilms.",
-    "datum": "2026-12-03T20:44:16.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP031226217-1.jpg?itok=j_UVmZHx&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Inheemse slachtoffers 'menselijke dierentuin' Parijs na 134 jaar terug naar Zuid-Amerika",
+    "normalized": "inheemse slachtoffers menselijke dierentuin parijs na 134 jaar terug naar zuid amerika",
+    "link": "https://nos.nl/l/2642174",
+    "samenvatting": "Na 134 jaar worden de stoffelijke resten van zes inheemse mensen teruggebracht naar Zuid-Amerika. Een delegatie van Frans-Guyana nam gisteren tijdens een ceremonie in het Musée de l'Homme in Parijs de lichamen in ontvangst. In de 19de eeuw werden duizenden inheemse mensen slachtoffer van zogenoemde ",
+    "datum": "2026-12-04T02:56:58.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/6/c/5/U/W/AhLmTjX7r9Kkb9W2gyaMpWQatPuu8YeFqcMtHbA/0x0x3712x2088-1024x576.webp"
+   },
+   {
     "titel": "Waarschuwingsbericht voor aanval op Pearl Harbor na 85 jaar teruggevonden",
     "normalized": "waarschuwingsbericht voor aanval op pearl harbor na 85 jaar teruggevonden",
     "link": "https://nos.nl/l/2642173",
@@ -807,15 +816,6 @@
     "datum": "2026-12-03T09:47:36.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/H/n/D/4/4/EDiyCvBtzkLBQcb3UBQFxEQSPRbQscXNr9eJjBj/8x280x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Maanden na verwoestende vloedgolf verklaart Nepal bijna 4000 vermisten dood",
-    "normalized": "maanden na verwoestende vloedgolf verklaart nepal bijna 4000 vermisten dood",
-    "link": "https://nos.nl/l/2642047",
-    "samenvatting": "Na maanden zoeken heeft Nepal 3915 vermisten doodverklaard. Zij verdwenen na de verwoestende vloedgolf in augustus in Nepal en Tibet. Het dodental van de natuurramp loopt daarmee op tot ruim 5000 mensen. Niet alle vermisten zijn doodverklaard, laat de Nepalese rampendienst weten aan persbureau ANP. ",
-    "datum": "2026-12-03T08:20:56.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/E/L/R/F/q/1BzGE6WfSwJFhMuEZxiqqeeE4qWp2M3fibfrdkz/0x115x4000x2250-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1914,7 +1914,7 @@
     "normalized": "lijst cda kent veel nieuwe namen progressieve partijen onder een lijst voor waterschap",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjRkMmFpLUgtWGg0STJrU2JsNGNhVkMxcHRubkVRN2RxcTVtTmZpUWo5Rm91TTB4SXl3R3JKOFFnODBFRGZYWmliV3k5UXNaM3NNajc5eDE4M0Q1a0o2ZFZzNXVqdDg4TlNNWFE4YWJiLXB4U2dEUHhRLXlWZ0UwS3dCQkhFMkgzbW1nRFFhZUhvcExkQzZWRk9GUWtpSThBN0RCQlNfdUlkOHVoT01nLUVOczBTbGk3MUNVMTBlcGdPS01EUlVHX2xwMA?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-04T02:53:53.000Z",
+    "datum": "2026-12-04T03:19:06.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2032,15 +2032,6 @@
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeVFwSjBSQTBvdGdyczNfUUlWS19acUJlcXoxYWNxX3phVVBOV0FTOThtc0hLbFE3ZHZ0NFo5UENRY3NUTTc3THl2c1JuRDd3R1BDZXVDNmp3dUJVd0dhbktVcjZkZ1o2aF96dTlzVVctV2xGTmxtRGU0X0NhdXliMmoxV1laS0xsdDk2U3pJaHFHRHRXOHYxRVRXTUc1M3JvMTRIZ2tqeGRKWHdvWWFsYWJxX09JZE1od3BNMy1pMDk1TEVncjd3amJ4ZHJ6MkNRZGNfVTlTWU8zZlZW?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T09:32:31.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Celstraf van 18 maanden voor Jordy de J. die slachtoffer in Vlissingen tegen hoofd trapt en in rug steekt",
-    "normalized": "celstraf van 18 maanden voor jordy de j die slachtoffer in vlissingen tegen hoofd trapt en in rug steekt",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWHJXclplVnNYUXJFblhiaWJjamNqZ0VYemVqcEN5akoyWXhMNHBTc29oZmc2RDVoNHctT3RaSGtTeDVYSjVJd1V6N0lOSDROLVJ0eEJNSVNydHAwVTFxWHBhdkptTFNmTTdfS3NVMmlaOGJxdFg2djZnd0FpS2lvLVZ3QVM5X0k5ZDZkOG1rbTFqcnlPSDVjQXlNZVliajMtZ1V0VVlseFJCNmVqMXo3WlFwclYxYjJuSHRGT2R5eEIxaVpjR1JPQi1vU2twamNPbDF4NnZNUHVYaGxo?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-03T09:30:24.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZGJ6YUVWcDBqclg5Q0hjOEJ1NEZDQUY4UEktd09uZTV1MW1PcExSSEdpWFc5UzhmLTM4RHJkaTRHTllwbURDMl8wemI0STQ5dnpKQldJTGJCN05Zajl6VE54UEs3RHhlUWttNGl3dFhDUm8xcmZpTmZtLUFLVjNYMzZPVW5yajk0TUI4ZUNxZm9Zekx2MUJPQUJIVUNDdnVsc093MUxJdDZKcnA5QXYwRjVSajVOS19UbmZnMkswOFZMUmFSZFowdUl5RkU?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T17:30:44.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Oud politieman Dries liep PTSS op: ‘Mijn motto was: ‘Als het toch moet gebeuren, dan wil ik wel helpen’’",
+    "normalized": "oud politieman dries liep ptss op mijn motto was als het toch moet gebeuren dan wil ik wel helpen",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYlJIX2J6NXRLWTNveHVJVHQ5OUt4ZnNxRzY0ak8wNHhYdEM2bzFzLWt1Z1I4S19nbWRnRlBiVGhmMndVVFl2WHZMV0Z1S0hQa2toeEJ5R0ZhaFI4YzVON1hrQnlNajdhTmRoSWs2OXAyNHRWWEJNV2hXamh1T3dZYkNxNTBQd3BvcGhqbk9JNzZVRE8ydDRpd2w0c1J0TEQxaUFRWEJ2Uy1ZMHB4a1BUckkxOEZCOFZzd09TUFp6ZHdvQjREMjllODQxYw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-02T17:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2429,7 +2429,7 @@
    {
     "titel": "Lewedorp krijgt subsidie voor woningbouw op vervuilde grond",
     "normalized": "lewedorp krijgt subsidie voor woningbouw op vervuilde grond",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjN1TVJtMVl6Y0JGVnJncmtqOWRsaEpGUDA4ZTg2ejMzQWxVcnlWcE45b3IxZkNQdy1kaTFiZk9jM0dvUkQ3Uk0zdHhGa0J3NlkzakJMRW5IVE5sYjB1Vi00LVBERVh6YVlGaGJqWTR6Q2pxdUFhbEtWXzhUZjVfSDQ2SlQ3ODNtYURPSHctN2FFWVVvNGF1cmU3Q0M?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMVlTc3lzSWx5YnRDSVRHVjZPNzRLMEtBdU5IYlVNdi1jNTBsRkhKZ2RDNVJVRzdNN2l4enlOWG5LOEZzS1FaNzBCdWtuUkllbGtQOFd5M1BuQ0JROXo1UGR0MncxMWV0akZPQ0x0ekhFUHVPU1llOGZFSDNJM1BaU2NXUV9wRWZjVEFpdmh2MWdXMy15Ump0ano3aXNQUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T16:38:14.000Z",
     "bron": "Google Nieuws",
