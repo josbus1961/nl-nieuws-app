@@ -1,16 +1,52 @@
 {
- "gegenereerd": "2026-12-05T21:13:11.664Z",
+ "gegenereerd": "2026-12-05T21:38:34.533Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "PSV ontsnapt door goal in achtste minuut van blessuretijd aan puntenverlies bij AZ",
-    "normalized": "psv ontsnapt door goal in achtste minuut van blessuretijd aan puntenverlies bij az",
-    "link": "https://www.nu.nl/voetbal/6418915/psv-ontsnapt-door-goal-in-achtste-minuut-van-blessuretijd-aan-puntenverlies-bij-az.html",
-    "samenvatting": "PSV heeft zaterdag op de valreep een zege geboekt in de kraker bij AZ. De landskampioen stevende af op puntenverlies, maar maakte in de achtste minuut van de blessuretijd de 1-2. Het uitvallen van doelpuntenmaker Sven Mijnans was voor PSV een extra smet.",
-    "datum": "2026-12-05T21:10:35.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/gu6x6krakna4_sqr256/71/0/2362/2362/psv-ontsnapt-door-goal-in-achtste-minuut-van-blessuretijd-aan-puntenverlies-bij-az.jpg"
+    "titel": "NEC boekt eenvoudige zege bij Sparta: 0-3",
+    "normalized": "nec boekt eenvoudige zege bij sparta 0 3",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5669043/nec-boekt-eenvoudige-zege-bij-sparta-0-3",
+    "samenvatting": "NEC kan zich met een overwinning op zak voorbereiden op het Europa League-duel met Ararat-Armenia van aanstaande donderdag. Het elftal van trainer Dick Schreuder kende in de Eredivisie weinig problemen tegen Sparta en won met 3-0 op Het Kasteel in Rotterdam.",
+    "datum": "2026-12-05T21:27:58.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP051226119-1.jpg?itok=HE5SvLV6&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Bondscoach Wiegman plaatst zich met Engelse voetbalsters voor WK",
+    "normalized": "bondscoach wiegman plaatst zich met engelse voetbalsters voor wk",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5669041/bondscoach-wiegman-plaatst-zich-met-engelse-voetbalsters-voor-wk",
+    "samenvatting": "Bondscoach Sarina Wiegman heeft zich met de Engelse voetbalsters ten koste van Oekraïne gekwalificeerd voor het WK van komende zomer in Brazilië. Op Wembley werd het 3-0, na de 4-0-uitzege van dinsdag.",
+    "datum": "2026-12-05T21:26:42.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP051226118-1.jpg?itok=A6ZHIN-K&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Koploper PSV ontsnapt in blessuretijd aan puntenverlies bij AZ",
+    "normalized": "koploper psv ontsnapt in blessuretijd aan puntenverlies bij az",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5669040/koploper-psv-ontsnapt-blessuretijd-aan-puntenverlies-bij-az",
+    "samenvatting": "Koploper PSV is in de Eredivisie aan puntenverlies ontsnapt. De Eindhovenaren beslisten de uitwedstrijd tegen AZ in de 98e minuut: 1-2.",
+    "datum": "2026-12-05T21:25:26.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP051226117-1.jpg?itok=CVhnFE9x&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "AZ tegen PSV na vuurwerk op tribune met vertraging begonnen",
+    "normalized": "az tegen psv na vuurwerk op tribune met vertraging begonnen",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5669039/az-tegen-psv-na-vuurwerk-op-tribune-met-vertraging-begonnen",
+    "samenvatting": "De wedstrijd tussen AZ en PSV in de Eredivisie is zaterdag een aantal minuten later begonnen dan gepland. Fans van AZ staken achter het doel vuurwerk af toen beide teams het veld betraden. Dat zorgde voor flinke rookontwikkeling, waardoor het zicht minimaal was.",
+    "datum": "2026-12-05T21:24:11.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP051226116-1.jpg?itok=q0Yg8_xS&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Manchester United boekt tweede competitiezege van het seizoen",
+    "normalized": "manchester united boekt tweede competitiezege van het seizoen",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5669038/manchester-united-boekt-tweede-competitiezege-van-het-seizoen",
+    "samenvatting": "Manchester United heeft na elf Premier League-duels zonder zege weer eens gewonnen. Het elftal van trainer Mauricio Pochettino was met 3-1 te sterk voor Coventry. Het duel op Old Trafford begon ruim anderhalf uur later dan gepland nadat boze supporters van United de spelersbus tegenhielden bij de in",
+    "datum": "2026-12-05T21:21:08.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP051226115-1.jpg?itok=SUJflaEh&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "MI6: wereld moet zich voorbereiden op complexe cyberverstoringen door AI",
@@ -236,42 +272,6 @@
     "datum": "2026-12-05T18:33:06.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=e683f29b-05f5-4c97-b0cf-9a6458849a81"
-   },
-   {
-    "titel": "Shary-An zingt speciaal lied als laatste hoop in cold case Antoinette Bont",
-    "normalized": "shary an zingt speciaal lied als laatste hoop in cold case antoinette bont",
-    "link": "https://www.rtl.nl/boulevard/video/36d32ddd-6415-4c80-8fdf-cf95e0bcafd7/shary-zingt-speciaal-lied-als-laatste-hoop",
-    "samenvatting": "Sinds afgelopen maandag staat de cold case-zaak van Antoinette Bont weer volop in de spotlight. Politie en justitie in Groningen hopen met een landelijke actie na ruim 30 jaar de gruwelijke moord op te lossen. De Peter R. de Vries Foundation haakt nu aan. Zij doen nog eens 100.000 euro bovenop de 25",
-    "datum": "2026-12-05T18:30:36.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=36d32ddd-6415-4c80-8fdf-cf95e0bcafd7"
-   },
-   {
-    "titel": "Girlband KATSEYE scoort hits, maar treedt al maanden incompleet op",
-    "normalized": "girlband katseye scoort hits maar treedt al maanden incompleet op",
-    "link": "https://www.nu.nl/muziek/6418731/girlband-katseye-scoort-hits-maar-treedt-al-maanden-incompleet-op.html",
-    "samenvatting": "KATSEYE staat al wekenlang hoog in de Nederlandse Top 40 met het nummer Animal , maar achter de schermen rommelt het. De girlband treedt al bijna een jaar niet in volledige bezetting op vanwege mentale problemen en blessures. Fans maken zich zorgen.",
-    "datum": "2026-12-05T18:27:51.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/oo1xobpad1rc_sqr256/834/0/3543/3543/girlband-katseye-scoort-hits-maar-treedt-al-maanden-incompleet-op.jpg"
-   },
-   {
-    "titel": "PSV begint tegen AZ met Obispo, Til en Perišić",
-    "normalized": "psv begint tegen az met obispo til en perisic",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5669014/psv-begint-tegen-az-met-obispo-til-en-perisic",
-    "samenvatting": "PSV begint de uitwedstrijd tegen AZ in de Eredivisie met Armando Obispo, Guus Til en Ivan Perišić in het basiselftal. Perišić is hersteld van de blessure die hij anderhalve week geleden opliep in de ontmoeting met Real Madrid in de Champions League. Esmir Bajraktarević, die hem vorige week zaterdag ",
-    "datum": "2026-12-05T18:15:52.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP051226107-1.jpg?itok=D4muFyKT&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Feyenoord verliest van hekkensluiter Willem II",
-    "normalized": "feyenoord verliest van hekkensluiter willem ii",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5669013/feyenoord-verliest-van-hekkensluiter-willem-ii",
-    "samenvatting": "Feyenoord heeft in de Eredivisie opnieuw niet weten te winnen. De ploeg van trainer Giovanni van Bronckhorst ging met 1-0 onderuit bij hekkensluiter Willem II. Devin Haen zorgde met het enige doelpunt van de wedstrijd voor de eerste competitiezege van het seizoen voor de club uit Tilburg.",
-    "datum": "2026-12-05T18:14:59.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP051226106-1.jpg?itok=Msk64Sfr&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -1274,13 +1274,31 @@
   ],
   "sport": [
    {
-    "titel": "AZ leek in slotfase punt te pakken tegen PSV, maar Obispo helpt koploper alsnog aan winst",
-    "normalized": "az leek in slotfase punt te pakken tegen psv maar obispo helpt koploper alsnog aan winst",
+    "titel": "WK-ticket voelt als 'opluchting' na roerige week Oranjevrouwen: 'Het deed pijn'",
+    "normalized": "wk ticket voelt als opluchting na roerige week oranjevrouwen het deed pijn",
+    "link": "https://www.nu.nl/voetbal/6418923/wk-ticket-voelt-als-opluchting-na-roerige-week-oranjevrouwen-het-deed-pijn.html",
+    "samenvatting": "Na roerige dagen zijn de Oranjevrouwen vooral opgelucht dat ze zich geplaatst hebben voor het WK van 2027 in Brazilië. In Stadion Galgenwaard lagen vreugde en pijn dicht bij elkaar, vanwege het racisme-incident uit 2017. \"Ik was bang, maar ook heel blij dat ik mocht spelen.\"",
+    "datum": "2026-12-05T21:36:09.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/6spxp7tapjni_sqr256/957/6/3572/3572/wk-ticket-voelt-als-opluchting-na-roerige-week-oranjevrouwen-het-deed-pijn.jpg"
+   },
+   {
+    "titel": "AZ lijkt laat punt te pakken tegen PSV, maar frommeldoelpunt helpt koploper aan winst",
+    "normalized": "az lijkt laat punt te pakken tegen psv maar frommeldoelpunt helpt koploper aan winst",
     "link": "https://nos.nl/l/2642479",
-    "samenvatting": "PSV heeft in de absolute slotseconde de overwinning gepakt bij AZ in Alkmaar. De wedstrijd leek door een late treffer van Mexx Meerdink te eindigen in een 1-1 gelijkspel, maar de Eindhovenaren gingen door een frommeldoelpunt van Armando Obispo er alsnog vandoor met de zege. Na de treffer kreeg AZ-tr",
+    "samenvatting": "PSV heeft in de absolute slotseconden de overwinning gepakt bij AZ in Alkmaar. De topwedstrijd leek door een late treffer van Mexx Meerdink te eindigen in een 1-1 gelijkspel, maar de Eindhovenaren gingen door een frommeldoelpunt er alsnog vandoor met de zege: 1-2. Na de late tegentreffer kreeg een w",
     "datum": "2026-12-05T21:10:51.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/A/p/4/T/h/DFWChaFzvzFfNqaa5GSwZ8Pf6HrzygmEXyeJUz3/628x106x2208x1242-1024x576.webp"
+   },
+   {
+    "titel": "PSV wint kraker tegen AZ door eigen goal Stengs in tumultueuze slotfase",
+    "normalized": "psv wint kraker tegen az door eigen goal stengs in tumultueuze slotfase",
+    "link": "https://www.nu.nl/voetbal/6418915/psv-wint-kraker-tegen-az-door-eigen-goal-stengs-in-tumultueuze-slotfase.html",
+    "samenvatting": "PSV heeft zaterdag op de valreep een zege geboekt in de kraker bij AZ. De landskampioen stevende af op puntenverlies, maar in de slotfase trok PSV alsnog de wedstrijd naar zich toe door een eigen goal van Calvin Stengs: 1-2.",
+    "datum": "2026-12-05T21:10:35.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/gu6x6krakna4_sqr256/71/0/2362/2362/psv-wint-kraker-tegen-az-door-eigen-goal-stengs-in-tumultueuze-slotfase.jpg"
    },
    {
     "titel": "Bekijk de startopstelling voor de Grand Prix van Abu Dhabi met Hadjar op pole",
@@ -1319,7 +1337,7 @@
     "foto": "https://images.cdn.nos.nl/5/7/D/B/5/Z/GM11iCrz36zBEC77BLucN7NLpAAQ8tQWdqDgD95/488x527x2976x1674-1024x576.webp"
    },
    {
-    "titel": "Thialf maakt buiging voor Jílek: ‘Zijn recordrace deed me denken aan Kramer’",
+    "titel": "Thialf maakt buiging voor Jílek: 'Zijn recordrace deed me denken aan Kramer'",
     "normalized": "thialf maakt buiging voor jilek zijn recordrace deed me denken aan kramer",
     "link": "https://www.nu.nl/schaatsen/6418910/thialf-maakt-buiging-voor-jilek-zijn-recordrace-deed-me-denken-aan-kramer.html",
     "samenvatting": "Een twintigjarige Tsjech gaf zaterdag een fraai sinterklaascadeau aan Thialf. Metodej Jílek schaatste op indrukwekkende wijze naar een wereldrecord op de 10 kilometer. \"Zijn wil om te winnen doet me denken aan Sven Kramer.\"",
@@ -1445,13 +1463,13 @@
     "foto": "https://images.cdn.nos.nl/7/F/S/U/X/g/bQYsUtVRSPky9uq8TyeS2TPgbf53jDRjswKQe6x/0x0x4000x2250-1024x576.webp"
    },
    {
-    "titel": "Live | Eredivisie | AZ maakt in blessuretijd gelijk tegen pover PSV",
-    "normalized": "live eredivisie az maakt in blessuretijd gelijk tegen pover psv",
-    "link": "https://www.nu.nl/voetbal/6418892/eredivisie-az-maakt-in-blessuretijd-gelijk-tegen-pover-psv.html",
+    "titel": "Live | Eredivisie | PSV viert feest na late zege op AZ",
+    "normalized": "live eredivisie psv viert feest na late zege op az",
+    "link": "https://www.nu.nl/voetbal/6418892/eredivisie-psv-viert-feest-na-late-zege-op-az.html",
     "samenvatting": "Goedendag en welkom in dit liveblog! Mijn naam is Nemo Schillemans en hier hou ik je op de hoogte van de vijftiende speelronde van de Eredivisie. Veel plezier!",
     "datum": "2026-12-05T14:54:22.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/lzaxpt7azpzd_sqr256/625/0/2854/2854/eredivisie-az-maakt-in-blessuretijd-gelijk-tegen-pover-psv.jpg"
+    "foto": "https://images.nu.nl/m/lzaxpt7azpzd_sqr256/625/0/2854/2854/eredivisie-psv-viert-feest-na-late-zege-op-az.jpg"
    },
    {
     "titel": "Tsjech Jílek schaatst op 10 kilometer eerste wereldrecord in Thialf sinds 2021",
@@ -1524,24 +1542,6 @@
     "datum": "2026-12-05T11:43:57.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/8rrxniiak6u2_sqr256/367/1/2129/2129/oranjevrouwen-spelen-eindelijk-vroeg-maar-door-monster-wel-op-pakjesavond.jpg"
-   },
-   {
-    "titel": "Verstappen kan goede lijn niet doortrekken in laatste vrije training Abu Dhabi",
-    "normalized": "verstappen kan goede lijn niet doortrekken in laatste vrije training abu dhabi",
-    "link": "https://www.nu.nl/formule-1/6418875/verstappen-kan-goede-lijn-niet-doortrekken-in-laatste-vrije-training-abu-dhabi.html",
-    "samenvatting": "Max Verstappen heeft zaterdag de goede lijn niet kunnen doortrekken in de derde vrije training voor de GP van Abu Dhabi. De Red Bull-coureur klokte de vierde tijd tijdens de laatste oefensessie van het jaar.",
-    "datum": "2026-12-05T11:34:37.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/xkhxc1va2ss2_sqr256/0/0/3836/3836/verstappen-kan-goede-lijn-niet-doortrekken-in-laatste-vrije-training-abu-dhabi.jpg"
-   },
-   {
-    "titel": "Live | F1 | Hadjar had niet meer gerekend op pole, Verstappen ontevreden",
-    "normalized": "live f1 hadjar had niet meer gerekend op pole verstappen ontevreden",
-    "link": "https://www.nu.nl/formule-1/6418872/f1-hadjar-had-niet-meer-gerekend-op-pole-verstappen-ontevreden.html",
-    "samenvatting": "Goedemorgen en welkom in dit liveblog. Hier hou ik (Patrick Moeke) je op de hoogte van alle ontwikkelingen bij de Grand Prix van Abu Dhabi. Veel plezier!",
-    "datum": "2026-12-05T10:20:28.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/6flxsbma1h8q_sqr256/367/0/3916/3916/f1-hadjar-had-niet-meer-gerekend-op-pole-verstappen-ontevreden.jpg"
    }
   ],
   "cultuur": [
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Voetbalsters Oranje opnieuw naar WK na simpele zege op Slovenië",
+    "normalized": "voetbalsters oranje opnieuw naar wk na simpele zege op slovenie",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT2JqZDVfak9ycXU1dWhBRHZIMXA2NVlNWWNETmpaN2lOOGhmN3BBd3FaRHlpNU1LbmstLXptZThrWG5memlIVWlXOWtPTlMxcVN0VnNrTG9mQklIcHJYV2pkWTJpTk10cU56Rk4ydmsxN0RjdDBxOVRuOWVob2hHb2l4dkJjazJkeTljMTh2YXpobEhVZnB5bm1xNVg?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-05T21:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Samenvatting Jong Sparta - Kloetinge",
     "normalized": "samenvatting jong sparta kloetinge",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVXE4U1FhTHBnN2RhXzZFQnFmVFdWLW5UazJHU3VIZlBDWHJyRDJVRDdMbklBSUdXRHloOGVKM21QWEMxYnhwYjVnSEV3WmJWd0xBS1BEYmlWeEYzRFVuY0g3cFpENEJIV0R3c2V1cnlWWFdJRGM2ZVRTVDRWRzFjbXhIcXQyeEcx?oc=5",
@@ -1982,6 +1991,15 @@
     "foto": ""
    },
    {
+    "titel": "LEES TERUG | Hoek boekt belangrijke zege op Rijnsburgse Boys: 2-1",
+    "normalized": "lees terug hoek boekt belangrijke zege op rijnsburgse boys 2 1",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTV9yeDZlTTlKeWF2QWRnUy1jeHpELUcydFRKbHdpd3Z2RWxDdVU4ZFktYkEwc3JlTGF5TWxzQThUQjBDLTNaUGhlOUVvNEs3RzJ5XzhtTmRHb1FLRFdVaFQxb1paRGwtOG1LSVBxYldIOXVCbjZkdG9lbzlWcHAyRHhibnc4R2wwTlFaS2R3UFRQMVhHaXlFQzhsRlVRZG5VZlZoNGtCdTN3UQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-05T12:47:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Deel winkelcentrum Alexandrium afgesloten door wateroverlast",
     "normalized": "deel winkelcentrum alexandrium afgesloten door wateroverlast",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV1ZGZmNuNnhGTkZpbl9GQThhOTdpSW9qMnRKMHlEMjhaejZZRnJfZ0JqcURtaENHQU5lVVFiTlEyM08xYWVTRnJYS2RadHZqSzFNTE4xTjVUdklQdjZPMnh3N0FtZkpTdTFYSW41dmdJVXJtWlFiRnpIZUpnbTVac1ZXeWJmRlVLWGxzS2tTeVZQWnNMNkh2OA?oc=5",
@@ -2032,15 +2050,6 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWFvUTlCaTZDQmhudnRGY01kZFowcmVTandJY19GWFNaTDdnVjRlY1BpcDdiOTRQYWxzV29XRUxmbXdib2xndURPb0NOWDRjRVBvMGNQaGFucTNsZlQzbnc2aWNWUW5VVjRTckVfbkg5eUl0M2tFaEUzZnZfUGpMZ2N2a0l2cEZjNXRaWEdkakdaRzNKNWZITXIwUkV0R3pQSWxj?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T09:00:40.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Zijn vader maakte goals, Ralph dicht de gaten: ‘Ik scoor nooit een 9, maar ook nooit een 3’",
-    "normalized": "zijn vader maakte goals ralph dicht de gaten ik scoor nooit een 9 maar ook nooit een 3",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3RZS2dFcXpzZTNqUzEzTWUwWDMteHAwMDdBQWFheWxzdEZSN2Q1dDlWS1pvcjN4bTg1UjRTQi1OZngxX3ltajQxQVppUURZOFhybmlGS1VtM254Tl9jV0d1OUwtQUJYZTNSMnZpUGcyX1d1Wk9KLUFKQ1p3RTFhZ1VWWndHYzNtbWczb1Zmczhoa2JPaEF2SEcwS0QtWUhjNDdCbk1jbVdjMXFhU3pqWmR3ZHd5OUh4ZkhWUlUySk1ReGFuVnU5eGlR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T08:30:19.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2108,15 +2117,6 @@
     "foto": ""
    },
    {
-    "titel": "Flinke file bij Westerscheldetunnel door pechgeval",
-    "normalized": "flinke file bij westerscheldetunnel door pechgeval",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc0VpY0hqY3VfVVRGNlQ5MFZ6Y01lc25zRm1nZElqOC1CYkdrWXRVS2ZKaHl1aWUxMU1kTUQ2U3JwdEJYa0UwMzdpelFITjBKWGZxY3d1Q2ZvNjZmSHhFcFBxMHVrLUJIbTJYUVdkY1llWHJnVTcwMmpXUVI2UWhwLWlQWjlLc3lBa1MxbklaUFdUQ2M?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-04T16:26:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Stroomnet dreigt vast te lopen door kerncentrales: ‘Alleen snel vergroenen industrie voorkomt problemen’",
     "normalized": "stroomnet dreigt vast te lopen door kerncentrales alleen snel vergroenen industrie voorkomt problemen",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa2JNbXl4UF9mMW9WTU9OVUoyZUFxdnJGblROR0ZmMVJ1UHl0NFJjTHBib1VLUGJMUU9Pbl9KSjkzUm1ySUtrdXJGMTFScGpBQmpITTNNaDk2QTlqX3FxODI5TVpLd1R4Ylc2bTVudWxYenJkWmwtbEdMaUFwUElsWUU3R2RLbUlwU3FXUEUtM1hqTVVwekJ3R3lCLTkwUmdJOEFiUFR5d0ZtUnBvN2E5WlN2VTlNSDVrN0ppbjd6ZjluaFhzMmJuVTI2NjZsc3lHZFpOb0pnWQ?oc=5",
@@ -2139,16 +2139,7 @@
     "normalized": "pechgeval zorgde voor lange file bij westerscheldetunnel",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZENpZHAtVVJRMjFTTjBzSnM4OGVJYm41UEItQUFZcVZzZUQxdG1sNWFObzdtYXJ3MXdRaFRyeXNCRUo0RmRUODBBekFobkZJTkU4cngzc19ab0JVaXhrLWlrR01DLTZ0c2xibzFBSlIwMDZZQV83cnM4MEhpOUgzUTVCZXhPVUhBZlo2dzU2OG1LbWlsQmNnU3hfUVRnYm1tZmRV?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-04T15:51:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "ZorgSaam verplaatst afspraken en kleine ingrepen naar Adrz in Vlissingen door sluiting Westerscheldetunnel",
-    "normalized": "zorgsaam verplaatst afspraken en kleine ingrepen naar adrz in vlissingen door sluiting westerscheldetunnel",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQWl5UEdaRkxadUY3YW1FdEs2NUhjN3RvcVhyaDdQN1V2X1U5VkxqTkk3dDFXVEdOb1VCSmI0ZW1hcklyb1RfUXk5Q3hUOTd6OXJLTlAzQ2dacThsVlJaTkMyaVpfUG1mTjJlVnNuejczaWNNZWc3c1dVZDZRWllkQVRjcFdtcW9ubzVZblBrQzNhZl85MDRuZnY3Xzg4OHFleW1TdTJHa1BYRVlqNFBldFhia0hab1N6aDFjZU9HX01RWmdlRnpvLWtIZ000a2hSWTdCMkxLbjNsSE1WTGdZ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-04T11:25:00.000Z",
+    "datum": "2026-12-04T15:51:55.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2178,9 +2169,27 @@
     "datum": "2026-12-04T07:47:38.000Z",
     "bron": "Google Nieuws",
     "foto": ""
+   },
+   {
+    "titel": "FvD in Zeeland vergaderde 78 keer in restaurants: 9124 euro aan etentjes en drankjes gedeclareerd",
+    "normalized": "fvd in zeeland vergaderde 78 keer in restaurants 9124 euro aan etentjes en drankjes gedeclareerd",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRlFEZExLRTBWWnBUdDJsMU1oSkZuSzJ6b05kT19YenJiazRJTXR3N1dqM056TVNYaEtCS084YmctTmZWMnFaaHVTY0dmaTBfX3dNWU55WFlTSXdGMXpBaUZPN2hWSVN5ekxKRDR2aF9WUXd5TWFXN2RpVkUyN3dBYllGcXVwaHhOYUhQWFZVcFRoU1dOMzNvZ01nUzFSWWdzUnBPTlliNTltSW9VZUJKeEZUUU5yanY0TVdVS1p3VFFGSUNsQ1dYMTc1OVJpenI1M0I5Q3JwTmVfQQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-04T07:47:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "PSV wint in laatste minuut van AZ, maar ziet topscorer geblesseerd raken",
+    "normalized": "psv wint in laatste minuut van az maar ziet topscorer geblesseerd raken",
+    "link": "https://www.omroepbrabant.nl/nieuws/6037566/psv-wint-in-laatste-minuut-van-az-maar-ziet-topscorer-geblesseerd-raken",
+    "samenvatting": "PSV heeft weer afstand genomen van een concurrent in de Eredivisie. Zaterdagavond werd er na een zinderend slot met 1-2 van AZ gewonnen. Sven Mijnans maakte de openingstreffer, maar viel daarna geblesseerd uit. In de blessuretijd maakte AZ terecht gelijk en leek dat de eindstand te worden. Tot Arman",
+    "datum": "2026-12-05T21:13:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjIyMDMtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1OSElpJTJCMHdIQUFVSFpaUXVkJTJGRlklMkZCJTJGcmRHZHh1ZTNtcldNcVdxemFiN2MlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
    {
     "titel": "Man gewond bij steekpartij in Moerdijk, vrouw aangehouden",
     "normalized": "man gewond bij steekpartij in moerdijk vrouw aangehouden",
@@ -2396,22 +2405,13 @@
     "datum": "2026-12-05T05:00:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjA4ODgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0zbjIlMkJ6cGdFZXglMkJmQVE4TU81cHBXTTJNMEI5MEVjTnlsVzF1biUyQmNhNUs0JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Boer uit Deurne zat in appgroep met instructies voor spoorsabotage",
-    "normalized": "boer uit deurne zat in appgroep met instructies voor spoorsabotage",
-    "link": "https://www.omroepbrabant.nl/nieuws/6037481/boer-uit-deurne-zat-in-appgroep-met-instructies-voor-spoorsabotage",
-    "samenvatting": "Een melkveehouder uit Deurne zat in een WhatsAppgroep waarin instructies werden gedeeld over hoe het treinspoor ontregeld moest worden op Prinsjesdag. Dat blijkt uit berichten die zijn ingezien door&nbsp; Nieuwsuur . &#xD;&#xA; Op de derde dinsdag van september werd het treinverkeer in heel Nederlan",
-    "datum": "2026-12-04T17:30:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjE1NzQtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz05bkJ0TXhSWjdDVFZ1ck5iVlRKdTFDcU9hU1VaOEFiTGs5OVdvY0hyRFd3JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    }
   ],
   "borsele": [
    {
     "titel": "Aannemer begonnen met grondig uitbaggeren van Oude Veerhaven in Hoedekenskerke",
     "normalized": "aannemer begonnen met grondig uitbaggeren van oude veerhaven in hoedekenskerke",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc1lSeW40a0h0NF9YSXlYaHlndEdMSldPWWRFRjRQWHhQa3l2S3FqQ0tpSGEweU92d29TWFQyeDlZcGFkTFJlTHNoZVJFaERzcXRJQlYxWEluQmJoamNUQ0xSbTl3allKSzZIXzM1WjVNcE5RR2d2THNvakQzMi1vZGFrS3hoUEZTZVlrRzVmVWxkaWNCRjAxbkRKeDRFRENiN200aFZMOHN5Q3pJLUZMUHVRYUw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0ExNDVPMThveTNGNTRmbThQLVVrRW1aYm55TXZ5OE4tUll4eGlWeng4N0sxV2xVeU9HWG1pbDV5VmF0VU1lcUtOZGJ0X2RHQkc0SU4xdUZoaUlYY291eFlzc3RlWGFRcXROV3g0cXhvM09PbEtJR2d0MGE0dUxDaFpJSHBLTnhDMWdVcXl0SmU1VTZqbVBJWlVhRVNQU3BMNnZLb2hwb0llZDNHQVlzX1FCdTR1dw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-04T13:30:30.000Z",
     "bron": "Google Nieuws",
@@ -2571,6 +2571,15 @@
     "foto": ""
    },
    {
+    "titel": "Hardloopwedstrijd Den Inkelcross keert terug",
+    "normalized": "hardloopwedstrijd den inkelcross keert terug",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFU2OEtoUmRZWmJKRHBLRC1MSVpPd1ZWTmhYY3ExVnVYODNXTEVNWlhIcGZIN0FNMDBMOU8zRkNzS3RweWFkZXV6dUlWdi1LYm9vVXFVSjJIQ0ZCNUhBX0lMUnFjUTZWRmNwNEQ1d1BseGNWTVVDWWcyb1I4QzJEUlJiZnl4b3hWT3E4cmhyUC0yZDV6b19mZWRaaw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-27T14:04:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Vrijwilligers in Borsele krijgen chocoladereep als blijk van waardering",
     "normalized": "vrijwilligers in borsele krijgen chocoladereep als blijk van waardering",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmo1UmtFamRCUkI2Z3ludU1yRFNRX0diZnViOU1RTl96X1JNUG5EbThNVXk1WWcwemJMcU9jTy1Cb3o1c2FmWGNib2pIVkQzRTBqZU5wVnN3VHFLaFVVU09BTU1Ja2Z3cHVGWEYwcnR6UmEtTXF3RnFUYzJEbk9HSGY1aFNZblBNTVlxY3pxYWNuQm9rcWQ0S0Z6SzB6SnEwanhLQXk2aDBqbk5ZRXZFek5n?oc=5",
@@ -2580,11 +2589,11 @@
     "foto": ""
    },
    {
-    "titel": "Ongeval met letsel op Goesestraatweg in 's-Gravenpolder",
-    "normalized": "ongeval met letsel op goesestraatweg in s gravenpolder",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOak83Rlh1X1FvS0RkVUVVT3JSaTd4cV9lX1B1Tk1PazEzQjNyMk55QlVaWEJZQlU4cFpqU1VVQVZWU0VSc3VkdU90SlhRakJFbU9ieVFfck1ZLWZLN2JOUHRZMnlSMjNGWWc0cUJIUkhEYzEtb25NaDVmcEY4SUVfeWxweW1FaHdXeVd1Umd2dldJS2o2MEhzbzBVRHNCX2pQSXhZ?oc=5",
+    "titel": "Omwonenden horen brom- en fluitgeluiden van hoogspanningsinstallaties in Borssele",
+    "normalized": "omwonenden horen brom en fluitgeluiden van hoogspanningsinstallaties in borssele",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXdLZHdrOVY3TmN6T0czUy03NGJxMDMxU2Z0VFhSRjk3YTBhMkYzcU1QSl9heTFXTk4wS1JEUVI0WkIwdWQ0cjE4VHB2Wkp6LXF0V0RScldibVA4Ulc4cHBaQTJsazRKTk1Gbmxnd0o4c3ppamdUakZFbHFwYWczbzR3cXdQbHJJMFZseUlzNFlVTHVrOTMwN2F5U2VnRXJpa3JSMnhLaUVRNFVNSnhleEFXRkRPaEU?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-27T08:00:00.000Z",
+    "datum": "2026-11-27T08:16:41.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2652,29 +2661,20 @@
     "foto": ""
    },
    {
+    "titel": "Waterschap heft Zeeuws onttrekkingsverbod op",
+    "normalized": "waterschap heft zeeuws onttrekkingsverbod op",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVjZCUWV5MnJITUI1QmxWdkVSSkV0UGthM0Q3RXVzWDk1ZGhCclpCVlQ2NHh1d1ZoWEh2X2MxR0twZDJXS3JSNVJZY3M3a25NZUgtUXZMOXgzX3RXQWdsdGdIdGM5ZGJSaVJNeHVGSEJsTzlDT01oclZKX3Rtak5Ib2I3NlFuV0diQWdtVVZpQ0lkWlQ3RG5Wa1dmdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-23T15:04:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Let op: fietsverlichting in donkere maanden",
     "normalized": "let op fietsverlichting in donkere maanden",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXZRS1VQNHBxSUp0NEw5SHdKZEFoalFWWlI4ZVV4bWxCRE43YVpQLUQ4OFA5WnBVTTlIeTJabGpjaFZXTU8tUF9wU29XNmNaNTIyLXA3NUFoR3NvTnpTdDJSUU42OHVjUi0zZlJPMEc2eXoyRTNSa2NoRl9sbTJMNDJzYldmM3FUeTQ4eWg0NUtiSGYyWW5Obw?oc=5",
     "samenvatting": "",
     "datum": "2026-11-23T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Jeugdzorg in Borsele: 11 procent van de jongeren krijgt hulp",
-    "normalized": "jeugdzorg in borsele 11 procent van de jongeren krijgt hulp",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRWxtWGpzNG1tRl9YR0I2eDBmT1Z2a1hNd01CcW5yQmZSaXZxRUtCWTFJSk9HTzQ2OTlTTWZ2VW5RbElyQkVFeFBPUkFDYjB6NlI5aGlBMkhwTVNwOFNGVnJXQjFUQkZJcXcwejhvXzU1R2lJR2JMVGdpal95QnMxRXRTdFozYllGZGIzWVlpRTNKR0lzbnFUbU4zLXg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-20T16:29:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Geen vuurwerk, wel carbidschieten: dit zijn de regels in Borsele",
-    "normalized": "geen vuurwerk wel carbidschieten dit zijn de regels in borsele",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXRBY3U3Y0x1VjVwRFlOamVVQ1pvUVgzZVU1UDRtcllOZ0xmcUdnSVE5NHpad1M5R3FKWDhiMDZHOGRsUE1Fbk9uU2RVdlcwcDVMZTZTTHBrejdCLVRiUkRib1ZBaVFqTHRJOTNBWllCM0taeWJUQkVLbDJnY2FlS1U2MDJ5dXpUcnhrOXI0Slo5QjVRNldrX1BUWVdMRDJWYlBnenRYZDd1SGdjMUF0YWpURQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-20T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2740,6 +2740,15 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTE44WjROR1dnNWEwczM5RXZQSWpoODlKaGszR2R3SzBxQjktZ253UFJnTS1hNGhhZFJhTnU4RUJFR0ljLTFveXRndjVMNHpBdWE3eDE1Rk14aTVEdjFvRmtlY0hjM08tZE1zNm1PTzdVVV9hUjJTUDQzZTdScFFNVm1SaXhGalA1TTQwcHdWSDVibndURkx1bkZxVTcyR3JBejJpZ0hZWVNqUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-11-20T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Subsidie en samenwerking om Borsels carnaval toekomstbestendig te maken",
+    "normalized": "subsidie en samenwerking om borsels carnaval toekomstbestendig te maken",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM0lyalpjM3BJMS1keG9XWlpyOEd5ek5nX01uV1BtM3FBRVh3anFsRkVwWHRhUFRvbDQ0QXBVVlF0UjN3MWpGNzVDRFJaSEJYQ0t1azRXdWRGUldyRmRPYnhKcU1TNVpzenBxRFY2M0FiVFhUVnJyVXR2a0RnaHRGN2I1cnZjUzB2ZHk4NW5aWUVQWlFNTnppUVhZNWEtYW1kSV9NbWZINlR3MVg3VHN4akJ3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-06T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2940,51 +2949,15 @@
     "datum": "2026-04-19T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Ernstig ongeval met motor Baarlandsezandweg Kwadendamme",
-    "normalized": "ernstig ongeval met motor baarlandsezandweg kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOekV4a3RwbzREVHdtcjNZeEhXdF92OFV6dUpPYWZuc3NhREprOGFrWjdxLUt1MWM5Z2s2al90MFBQTEZPSWpVcW9pTEhIV0djdmJzSml5aWNRLW5mOWI3M3hUUTVtV0xzc182bFFiOU5jSm1RS3NTQ2dRX0toUVZSS2RJWUVoTXJqN0hPN2p1NUNtb1lwVGJwcVRR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-04-19T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "roosendaal": [
-   {
-    "titel": "BSC klopt Alliance in Roosendaalse stadsderby: ‘Voor beide ploegen was het een belangrijke duel’",
-    "normalized": "bsc klopt alliance in roosendaalse stadsderby voor beide ploegen was het een belangrijke duel",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQS1tcENsOUVfM0hLVDFDRUNkZVN0V295Z295cldrQTdSUHlFVWdSQnBKSGh3emZMOFVDS2tKN01yMXBIdzdxempNYTJzQjY0REZKVjNPSUZnZFdQVC1HazFkWlJ1c3ZWaEtvWjlYelJNYTB5Qm9Bc1JlRmpsU1RzSWpjaW5QaFpfVFk1RGV2Q19RRUgxemcwUHBZaE1EYUk0ZmtCVzhrVTBvMTI1QnhpcDJUNGhMWHc2d3VSYnhjS1oybTNmaVZTZEZQcVljWXgyeVZ5NkViNlkybkh1?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T19:48:27.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
    {
     "titel": "Tim (9) en Luuk (13) leven de komende weken op de schaatsbaan van Roosendaal on Ice: ‘Leuk om langs alle schaatsbanen te gaan’",
     "normalized": "tim 9 en luuk 13 leven de komende weken op de schaatsbaan van roosendaal on ice leuk om langs alle schaatsbanen te gaan",
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNb3p4MVZMYU0tQ1lQT1hnRlVjbWVCSThRLUk2Mmx2S195U1FsSUJJTW5JNlhiczB0S1ZTNU9ObjJQNzJQQzRTSXBqa3FMZGwyMlJuSHJFMm1DMC0zVDBwTFRKVFlQMTdoSE1naEZteWxDSHFxRE5YWjFQTGJpMjNCYVRHVEQxenhXdUxCTmZyTmJqdnMtQ2RtYjNDclJ4dkpjc0dfaXpCZ29vSktJZUJDdFJXNUt1V2Mzdm9YYjF4bjJSZElQUUVQdDdmU09BTHdMRngtWWRNUkFXVWhlZ0RqMURtUGo5VGp0cVBVVEV5RTY5SVRINEFR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T18:31:09.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Roosendaalse lezersfoto van de week is gemaakt door Ineke Paelinck",
-    "normalized": "roosendaalse lezersfoto van de week is gemaakt door ineke paelinck",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcE9WQ1NUcVhhd3hCS2hFTHVaNkt2ZHdVVGM3Y3FPdHhDU1hwckNmNk8tZUJqTF9vSy1QcGRmWjlWOGljdGI3R1Nid0pUZ0otaEt0YnpRUVNrQnVKQTlvNldGUGJSenh4MXRueFlHdTBjcktjNjd3SmFkc2RTQ3Q2UXh2S2FyT1FDTDdKTnplS3RLY0VobTRtbVkxejd4TF8xSk9reHQ1V1hTS3hwaVVjU2dB?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T18:02:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Tiental RBC kent ‘middag om snel te vergeten’ bij Poortugaal: ‘Vreemde en vervelende wedstrijd’",
-    "normalized": "tiental rbc kent middag om snel te vergeten bij poortugaal vreemde en vervelende wedstrijd",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSmJld1BmdnN2SVBSR3AxRTRTYnpXODROcWI2VjVBWUppd29iRm1UdXFzU3RHMVctZjRoY0xEcnNOME1aWk1VbW1kWGRwLTdrbXUxVTNLTzJHZ2U3a0ZDeU50aXJrNEtibldaMk5vV3BtdjVieUxaV2pqQWV0VmdyTDd4eFI3MFlEUzdtMWVqaWFxYVFpbnZ5ZFM1Y3p1MHJxZnhXXzNyaVpLODZWSnY3TFdoWkNZRktVUldNeEhhN29RSHlYb1F6cV9qZ3ZHVzI1ZzdsYzRKaWI?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T17:20:38.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3198,9 +3171,18 @@
    {
     "titel": "Brand op Vaartveld in Roosendaalgemeld",
     "normalized": "brand op vaartveld in roosendaalgemeld",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdE83aE1Od2NoWFZyRHdjR05PaHYxWmtnNlZ3WUJUN09UMHE4Y3VpSjBsM0FBeXlXbkc5YV9IcndjSjY0anN0U0NkaWZ6ems5R2hxX0N6eERlczdRWWs4LWUtcmtTdV9YWE1fOU9zRHJydjhOa3RGWDlCdGc1NXlrZTFlMmc3MUpqQmFZdkxnMzl1MUFSb3lPaG5R?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcVFTUW9nS2k5WFRoTEJVVjlJYllhUWtMOWxyMVdpdWVuWXRNOFZQeTdNMFZhWVJJMjBidk9OdDJwLW1ZMGlfdy1pb1ZHdmlLdEw4dnc0NHhyMkQxRjkwM2N1cUsyNGFCTkFwNExHNDVBajh5Z2dvWXdSdEtzNzdSeF9jS1Vqd2U4aWxUN3R2T1VXaEE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T09:17:44.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Op deze winterevents in regio Antwerpen snuif je de kerstsfeer op: van een bezoek aan een kerstkasteel tot Warm Winterfeest",
+    "normalized": "op deze winterevents in regio antwerpen snuif je de kerstsfeer op van een bezoek aan een kerstkasteel tot warm winterfeest",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVWVzWVJabTVyWEVxOUJ6WDNacGpHeEM3T3ZVa3l2VFc5WXhTcDVJU3hRX2RuZk1VN2pJRDNFRlRaZWU5WlVJbDZ6TE1WT1c3QU1TTWpDS3FFcEJFVnNjNllRRFF1OVB6M2VGck9RN2V6ZndXWVpmMEZIcUdKNDl4Z1dSVHlOX1Q3SThIN2QwcDZXZTQ2OVJCcThLcE5zYjdkQWxDRnJoNlc4Wmp5bUc5a3RNSDFDNGRZbC1Oc2llR1o4dUpuQTNRYjFqbW1JS1hLcWN5cWJmWVphRHhQWkNUd1dKOVhjbnFVOTZnYi1vYTNQYW03ZXJLQW55Zkx4OUhISDZYOEJnYw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-03T07:30:57.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3219,6 +3201,24 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnZGam9CaUUxakNTdkRockhidlc0YmVEc2VoUDNnY3pZS3lFWDNMLTVvSGVwM3ZNQUpLMmJFUWJHdTlxNUhBdThicEhSWXM1Y25PVGk1d3NPMzJpYk1uZnltamZCc2JmbVZKX20zUTNndUl5UkdjYXVIYWowZTE1WlZjbzJCNlRtc2dWUi1ab0RONVUzRnAyRzhTb1ZON0R6VmNNNkRlaElQdGRJYThfcE9GOXBXckUwWjZYYUduaTVNUnA2ZXJudWg3dUhoVlRLeTdv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T16:09:06.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Poepgooiende verdachte (36) heeft overal schijt aan",
+    "normalized": "poepgooiende verdachte 36 heeft overal schijt aan",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeE1sdmpZcWFzb0ZkRGw4bWd4NXFoQV9KNU9WSTlpZ2lkanpvaEpLWThLMExRUXlOcDdXajFkNDlvRGk3b1RZakxobVhyemZ4S0tGcXA1bk5pSThIWEVUMHlFd3VCWlljN21UMGgwZFpNNnp2bU10bTBSZGtQOWplLWlaZDFxTE5ERTQ2V0ZhOF8tQ0tiMzVJTQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-02T12:55:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Man uit Roosendaal sloopt cellencomplex en gooit met eigen ontlasting",
+    "normalized": "man uit roosendaal sloopt cellencomplex en gooit met eigen ontlasting",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUzl6b2ZPZkRYU2xjd3NqMkN5ZTRPay1HdllndTBfbEdlVjVkZ2gybm5DS2U2WGJ6MnVScnYzVEhTRWVXYldQNGRNcldzQ0pHRUtjaGZXZDU3UmZpMkdxZWN6bF9aT2xqeFlxa3lmQXlMYmRvRlk2QWlBeDFmTXI1LWFZWjVpclBWWXRvRUd2b3dfTFFCT0RrSWdaZEg0M2lRLXJCSFRSeTcxT0U?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-02T11:56:39.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
