@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-05T04:43:57.626Z",
+ "gegenereerd": "2026-12-05T05:09:19.234Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Trump benoemt Mike Waltz, die journalist aan geheime chat toevoegde, tot perschef",
+    "normalized": "trump benoemt mike waltz die journalist aan geheime chat toevoegde tot perschef",
+    "link": "https://nos.nl/l/2642343",
+    "samenvatting": "Mike Waltz wordt de nieuwe perschef van het Witte Huis, zo maakte de Amerikaanse president Trump vanochtend bekend. Dat hij de nieuwe woordvoerder van de Amerikaanse regering wordt, is een opmerkelijke keuze omdat Waltz in een eerdere functie een journalist had toegevoegd aan een groepschat waarin g",
+    "datum": "2026-12-05T04:51:32.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/8/R/h/c/z/EYbqtazFQxnC7sYQgECk8kM6TZ929Ghxmm6BQH6/8x132x3984x2241-1024x576.webp"
+   },
    {
     "titel": "Stroomprijs sinds april verdrievoudigd door hoge gasprijs en sluiting centrales",
     "normalized": "stroomprijs sinds april verdrievoudigd door hoge gasprijs en sluiting centrales",
@@ -263,15 +272,6 @@
     "datum": "2026-12-04T20:30:41.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP051124063-1.jpg?itok=IA4NzeVQ&amp;offsetX=0&amp;offsetY=16&amp;cropWidth=1024&amp;cropHeight=576&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Familie van Jan G. wil terug naar huis in Overasselt, stapt naar de rechter",
-    "normalized": "familie van jan g wil terug naar huis in overasselt stapt naar de rechter",
-    "link": "https://nos.nl/l/2642316",
-    "samenvatting": "De familie van Jan G. wil terug naar huis in Overasselt en spant daarom een zaak aan bij de bestuursrechter. De woning is door de burgemeester voor een jaar gesloten . De burgemeester van de gemeente Heumen, waar Overasselt onder valt, besloot daartoe na een geweldsexplosie bij de woning op 1 septem",
-    "datum": "2026-12-04T20:26:07.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/5/k/r/j/F/PwcjW1zqmGTno2L6Br9CU1egfaTdJfAgsTnNL6t/302x511x3376x1899-1024x576.webp"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Trump benoemt Mike Waltz, die journalist aan geheime chat toevoegde, tot perschef",
+    "normalized": "trump benoemt mike waltz die journalist aan geheime chat toevoegde tot perschef",
+    "link": "https://nos.nl/l/2642343",
+    "samenvatting": "Mike Waltz wordt de nieuwe perschef van het Witte Huis, zo maakte de Amerikaanse president Trump vanochtend bekend. Dat hij de nieuwe woordvoerder van de Amerikaanse regering wordt, is een opmerkelijke keuze omdat Waltz in een eerdere functie een journalist had toegevoegd aan een groepschat waarin g",
+    "datum": "2026-12-05T04:51:32.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/8/R/h/c/z/EYbqtazFQxnC7sYQgECk8kM6TZ929Ghxmm6BQH6/8x132x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "26 doden bij brand waarbij automobilisten in Chinese tunnel ingesloten zaten",
     "normalized": "26 doden bij brand waarbij automobilisten in chinese tunnel ingesloten zaten",
     "link": "https://nos.nl/l/2642342",
@@ -807,15 +816,6 @@
     "datum": "2026-12-04T09:30:52.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/46dxbc1anu95_sqr256/561/0/3590/3590/vijf-doden-door-brand-bij-russisch-onderzoekscentrum-voor-kernwapens.jpg"
-   },
-   {
-    "titel": "Eisenkot na mislukte sabotagepoging dicht bij nieuwe Israëlische regering",
-    "normalized": "eisenkot na mislukte sabotagepoging dicht bij nieuwe israelische regering",
-    "link": "https://www.nu.nl/buitenland/6418742/eisenkot-na-mislukte-sabotagepoging-dicht-bij-nieuwe-israelische-regering.html",
-    "samenvatting": "De Israëlische politicus Gadi Eisenkot lijkt op weg om een coalitie te vormen en daarmee premier Benjamin Netanyahu naar huis te sturen. Oud-premier Naftali Bennett gooide woensdag roet in het eten, maar de leden van zijn fractie volgen zijn voorbeeld niet.",
-    "datum": "2026-12-04T09:26:58.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3yqxyzpadai2_sqr256/618/0/3934/3934/eisenkot-na-mislukte-sabotagepoging-dicht-bij-nieuwe-israelische-regering.jpg"
    }
   ],
   "politiek": [
@@ -1274,6 +1274,24 @@
   ],
   "sport": [
    {
+    "titel": "Van de Donk is weer gelukkig, maar WK is nog vraagteken: 'Vooruitkijken durf ik niet'",
+    "normalized": "van de donk is weer gelukkig maar wk is nog vraagteken vooruitkijken durf ik niet",
+    "link": "https://nos.nl/l/2642345",
+    "samenvatting": "Met haar 35 jaar is ze met enige afstand de oudste speler in de selectie van Oranje, maar wie Daniëlle van de Donk ziet voetballen, zou dat niet zeggen. Van de Donk is ook na 177 interlands 'gewoon' nog basisspeler van Oranje en kwam afgelopen dinsdag nog tot scoren tegen Slovenië. Toch is het maar ",
+    "datum": "2026-12-05T05:00:02.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/9/U/h/g/y/RkfaXfYy2hnWr7rjwDZWnjuSfSAY8VyoMkjQjMi/2x379x3936x2214-1024x576.webp"
+   },
+   {
+    "titel": "Jansen maakte opmars 'kleine en iele' Van Bommel mee bij zowel PSV als AZ",
+    "normalized": "jansen maakte opmars kleine en iele van bommel mee bij zowel psv als az",
+    "link": "https://nos.nl/l/2642344",
+    "samenvatting": "Opa Bert had vlaai meegenomen voor het AZ-bezoek uit Alkmaar. En het gesprek met trainer Pascal Jansen, directeur Max Huiberts, hoofdscout Koen Veenstra aan de ene kant en PSV-jeugdspeler Ruben van Bommel, zijn vader Mark en dus opa Bert van Marwijk aan de andere kant, duurde de hele middag. Aan het",
+    "datum": "2026-12-05T05:00:02.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/5/s/J/2/Z/nXJu1zBunkDzY6LBkBvXkppnSCMtEZUzdchf27D/179x2x1536x864-1024x576.webp"
+   },
+   {
     "titel": "Bayern wint en duwt Dortmund en Veerman naar tweede plek in Bundesliga",
     "normalized": "bayern wint en duwt dortmund en veerman naar tweede plek in bundesliga",
     "link": "https://www.nu.nl/voetbal/6418850/bayern-wint-en-duwt-dortmund-en-veerman-naar-tweede-plek-in-bundesliga.html",
@@ -1524,24 +1542,6 @@
     "datum": "2026-12-04T14:02:09.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/ye8xhumacwmw_sqr256/701/0/2803/2803/verstappen-moet-alleen-norris-voor-zich-dulden-in-tweede-vrije-training.jpg"
-   },
-   {
-    "titel": "Dweilorkesten en snert hartje zomer: parcours NK wielrennen volgt route Elfstedentocht",
-    "normalized": "dweilorkesten en snert hartje zomer parcours nk wielrennen volgt route elfstedentocht",
-    "link": "https://nos.nl/l/2642238",
-    "samenvatting": "Het parcours van de Nederlandse kampioenschappen wielrennen volgt volgend jaar de route van de Elfstedentocht. \"Ik verwacht dweilorkesten en snert\", laat organisator Thijs Rondhuis enthousiast weten, \"en dat hartje zomer.\" De renners gaan van start bij de Elfstedenhal in Leeuwarden. Ze finishen naas",
-    "datum": "2026-12-04T13:14:05.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/D/8/8/4/n/L8GSfzeWids2GcwUXh43ufTp3PbueR1Y2QRa7bf/45x86x1760x990-1024x576.webp"
-   },
-   {
-    "titel": "Bosz wacht weerzien met AZ na 0-4 in JC Schaal: 'Dat duel duurde vijf minuten'",
-    "normalized": "bosz wacht weerzien met az na 0 4 in jc schaal dat duel duurde vijf minuten",
-    "link": "https://www.nu.nl/voetbal/6418779/bosz-wacht-weerzien-met-az-na-0-4-in-jc-schaal-dat-duel-duurde-vijf-minuten.html",
-    "samenvatting": "PSV-trainer Peter Bosz heeft in de voorbereiding op de aankomende Eredivisie-wedstrijd tegen AZ niets gedaan met de 0-4-nederlaag in de strijd om de Johan Cruijff Schaal eerder dit seizoen. Volgens de coach was die wedstrijd tegen de Alkmaarders geen goede graadmeter.",
-    "datum": "2026-12-04T13:10:12.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/p2xxq4kab098_sqr256/2686/87/3126/3126/bosz-wacht-weerzien-met-az-na-0-4-in-jc-schaal-dat-duel-duurde-vijf-minuten.jpg"
    }
   ],
   "cultuur": [
@@ -2018,15 +2018,6 @@
     "foto": ""
    },
    {
-    "titel": "Forum voor Democratie in Zeeland vergaderde 78 keer in restaurants en gaat nu ruim over nieuwe norm",
-    "normalized": "forum voor democratie in zeeland vergaderde 78 keer in restaurants en gaat nu ruim over nieuwe norm",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYXNONWpMZDhpcEZrWXNWY1NZS2xBancyX2pxZmg0Y3FNSEpnZWE1VGYwWGNVVUQwQXM2bElwM3QxU29MSjh3VE1GRURfUGZZbFA4RG04N2FscnBYUENyWmpuaEV2SzJyOW5kUVA3NFhRaFZJb1hzcVh0MUdENnUxNlF4VDdDN0k1d1M4M2NEeEpVaThoblBpcDZYOEpjYndUNG8tdXJHeENIa3F4YXZOeV9IaUV3R3dyYVFCSGhMOS1oa183QlJRUV9KM0dxZHhQOE5vVFlR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-04T07:47:38.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "FvD in Zeeland vergaderde 78 keer in restaurants: 9124 euro aan etentjes en drankjes gedeclareerd",
     "normalized": "fvd in zeeland vergaderde 78 keer in restaurants 9124 euro aan etentjes en drankjes gedeclareerd",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRlFEZExLRTBWWnBUdDJsMU1oSkZuSzJ6b05kT19YenJiazRJTXR3N1dqM056TVNYaEtCS084YmctTmZWMnFaaHVTY0dmaTBfX3dNWU55WFlTSXdGMXpBaUZPN2hWSVN5ekxKRDR2aF9WUXd5TWFXN2RpVkUyN3dBYllGcXVwaHhOYUhQWFZVcFRoU1dOMzNvZ01nUzFSWWdzUnBPTlliNTltSW9VZUJKeEZUUU5yanY0TVdVS1p3VFFGSUNsQ1dYMTc1OVJpenI1M0I5Q3JwTmVfQQ?oc=5",
@@ -2178,9 +2169,27 @@
     "datum": "2026-12-03T14:08:08.000Z",
     "bron": "Google Nieuws",
     "foto": ""
+   },
+   {
+    "titel": "Provincie grijpt de regie over Zeeland 2050: waarom groei zonder zorgplan volgens bestuurders geen optie is",
+    "normalized": "provincie grijpt de regie over zeeland 2050 waarom groei zonder zorgplan volgens bestuurders geen optie is",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQW91VEtPZl9JUU5ja0g3NG0tOVNBMndySUlwc0dabmhpSk1OcGVUdHBMUWYtb19TUE52ZDJfc1A3UXh0NGZpZUMwd3NUN0tXdnJ4RVB6dTVsamNpUmRPTWJaVWk5TFJUVVVSZTQyR2pOMmM5STRidm9YVEhNc1JldzFJaTN1Z0xwSk11Y0ttRE9pUUhsbnduVWN4MnNzRk1WSVVmWUttSmFyajhzMnl6MEUzc0NwTWU0NTZucVQ3V182ODA3b1R2SUxOUjVlaHZ5ck55WmViN0U5UU1LMW1RTHhUeF9YZw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-03T14:08:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Jaap vreest voor zijn voetbalclub nu gezinnen uit Moerdijk vertrekken",
+    "normalized": "jaap vreest voor zijn voetbalclub nu gezinnen uit moerdijk vertrekken",
+    "link": "https://www.omroepbrabant.nl/nieuws/6037347/jaap-vreest-voor-zijn-voetbalclub-nu-gezinnen-uit-moerdijk-vertrekken",
+    "samenvatting": "&#34;Er moeten echt leden bij.&#34; Jaap de Visser vreest dat 'zijn' voetbalclub in Moerdijk ten onder gaat. Er zijn nog maar vier teams en vooral gezinnen met kinderen vertrekken uit het dorp. Een jaar nadat de gemeente zei dat Moerdijk moest wijken voor industrie, ziet het kabinet toch opties voor",
+    "datum": "2026-12-05T05:00:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjA4ODgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0zbjIlMkJ6cGdFZXglMkJmQVE4TU81cHBXTTJNMEI5MEVjTnlsVzF1biUyQmNhNUs0JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
    {
     "titel": "Josje Huisman weer op het podium met K3: &#39;Het was huilen, het was lachen&#39;",
     "normalized": "josje huisman weer op het podium met k3 39 het was huilen het was lachen 39",
@@ -2396,15 +2405,6 @@
     "datum": "2026-12-04T11:15:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjEzOTYtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1TQUVlN2pKZEI0eWtoVHh5NnZoV2FKdkpoOWxtQThXZVZkTGtCViUyQm8wdkUlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
-   },
-   {
-    "titel": "Vlammen bij autobranden reiken tot slaapkamer 1-jarige Moos: &#39;In shock&#39;",
-    "normalized": "vlammen bij autobranden reiken tot slaapkamer 1 jarige moos 39 in shock 39",
-    "link": "https://www.omroepbrabant.nl/nieuws/6037395/vlammen-bij-autobranden-reiken-tot-slaapkamer-1-jarige-moos-in-shock",
-    "samenvatting": "Verdriet en ongeloof. Bij bewoners van de Javastraat in Tilburg is de verslagenheid groot nadat een man meerdere auto's in brand heeft gestoken. &#34;Het is barre ellende&#34;, zegt bewoonster Eva. De man stichtte daarna ook brand bij de AH to go op het station en in prullenbakken in de stationspass",
-    "datum": "2026-12-04T09:00:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjExOTAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0waExWNjYlMkZleWlISW92SUFXZGU5VGNEMjJuRXBMZ1dDbm9CbmNBdkwwUHMlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    }
   ],
   "borsele": [
@@ -2980,15 +2980,6 @@
     "foto": ""
    },
    {
-    "titel": "Josse De Maesschalck blikt met eindejaarsvoorstelling terug op 2026 in Essen",
-    "normalized": "josse de maesschalck blikt met eindejaarsvoorstelling terug op 2026 in essen",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaWdqRWR1aHdrcXBqQkRrWUVJZFhhZ3REYzNqVy1sNjE5bGlEZ1prdXpVTlZZMlByMHA0ZWl2SkxYN290bFl2YzVHZ1NhaHBfWmlIZTNaOVBVbjJkb3M4UzdTcWVSSWIyak5uZEFVMW5rR2JWTEJ1bWF6OHZ6YVRKanViX0lMcmozOHhmUnI0Q0d3YW5NTWlOZ0poTGpkODA3Z1BWREVSYnRhdlRYc1VFajhuOUhoV1ZxeVUtX3B3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-04T13:06:32.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Profwielrenner, zwemploeg en grote talenten vallen in de prijzen: dit was het Sportgala van Roosendaal",
     "normalized": "profwielrenner zwemploeg en grote talenten vallen in de prijzen dit was het sportgala van roosendaal",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWUlDY25Yb0hPZ2lFbF9pTVhyREc4THZ6MElZQW5mWTkzUkV5b01pOTgycEhZa1daWkVkWmJEdEItVndEYXNTTmRSR3hweWpSaTZyTXRlZW02WTl2UWdYQ3hWOU5SLVFEUlBobGx0V0cyLWdyRlJUcEIwLU9peUVXUVY3QXdudVBrTlJCSXRYcFBZcHBlTnpKLWlCeFJDNGtCZ1lVODVUVXJYeGxVeHY5Z2NCV3RBSTR1SnhaWXNWcmpnS285bnNEa2pqdXJBLWtDemlBa1FR?oc=5",
@@ -3043,38 +3034,11 @@
     "foto": ""
    },
    {
-    "titel": "Ongeval met letsel op Kade in Roosendaal",
-    "normalized": "ongeval met letsel op kade in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmFGX0NsM2s2YVNrX1VxQmVZbzlLZDV0Y1I0X3l6dzBaeWpXczNQSmRocnNuMDVpbUdpMEdvcWoyNGtCamRWN3FobHZtVDE4TEthLW04Y1BZUGZoVWp6dGwyYnQtOFpyNFVjWk83eFFoemJ4d3o2dnIzb2owUjZNdTRBcGJ3LWJfdzN4OGs2VnFQUk04?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-03T21:07:55.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Henk van der Vliet (98), oudste componist van Nederland, overleden",
     "normalized": "henk van der vliet 98 oudste componist van nederland overleden",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMi1MVVJMTmNxQjRMVUU1U0J1YVN1aWg2TkE1RGktY016QXM2S3Y0SVdKTG41dk0td0hHaGhYM0pEZDNGeEtIckw0Q2tDbXpZZkdteUhzX1FMX0NNVGdaMGc0Smw0bFctS1dTZDEzalpJRHVxN1FzYzk1MG1tQURTc044R2pBbFMzZUZYaTdGMkZqbFQyVXhISV9nVlFWX0RtRjJPRXRDbWR2U3Ro?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T19:22:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Gemeente Roosendaal en HZ University of Applied Sciences stap verder in samenwerking voor de toekomst van Ad-hoger beroepsonderwijs in Roosendaal",
-    "normalized": "gemeente roosendaal en hz university of applied sciences stap verder in samenwerking voor de toekomst van ad hoger beroepsonderwijs in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRV85V1I5VGVCMDFHb2FPUDREcnFTbVFuOXJJWHFONzA3RDNMeXFCdElQSE5aU2poa25TY2lBVldsclZvbEhPVEVqOG1CbHVPbVY1bHl0OWJfZnNZUS1IZHY3NlBYbVM1eVN5Q2gtMXFYT3RObGdDWjhsZ3VSeVJJNWhrT29NanBDdk5OWi1hMG9rNFJNalJ5UGxsV21kSmJmZGF1N1B0a2VnZ0RudXl1a3NkcS1WMjhkdXJmQ1AyTjhENWFnMzFsZVB3ZV9YdGxaTjJMcXo2ZmcxYUQ3RXZQY2JWWC1MR2U2dWQ1Qi01STVZVUE2T0JURWVKQU1qS2sxQ2ZlT183MjFpV00?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-03T16:04:52.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Roosendaal zoekt een nieuwe stadsdichter",
-    "normalized": "roosendaal zoekt een nieuwe stadsdichter",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzME12di01Y2VacHltaG43dF84TG5uOUZNMFl6VElGcWUySVh6emhMTWFvc0d4LXdmemtEd0MwY2FLMlE4S285dzltMExPdmU4aUxnYktUNEN6bHV4SHNMLVp3a2lSUWtwVy15RkhKMlVfdG9Kck5WWDgwLWgtNDA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-03T15:51:29.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3219,6 +3183,42 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmVBQWRHc08xdDlzdUFlTjNTNjVHUUF5V0w2RXFKNWFyQmtIUWQtZVBLQm1fVmRwZmI4QmtHQVZQRXJ6ZWMwM2Nsbm9rWVJfdUxtWjVYVUl2R3hnNWI3YVVhSTVkZFdveTg2VkdMcUF5U1R5OVZaa2VYM1Zrb2VJQ25VcS11c09Pc3Q5bjFzNjhuM3BTNkZQZERjLVFxMTA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T11:54:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "In Roosendaal opgepakte man (36) gooit met eigen ontlasting in cellencomplex Breda en vernielt celdeur",
+    "normalized": "in roosendaal opgepakte man 36 gooit met eigen ontlasting in cellencomplex breda en vernielt celdeur",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd1VtUXMzeUxXeHduelBiRThwQjZOOVZwbUhuQmhwSzloekpsS1NYN0YyUVU5cW0xNjZTMmR3WDAxR284eGxJajIteGoxbHA5bmVCOVZUYXJkd2lfbzRlblU4YkwtSHhDUEZDTkcwYzQ0cm95Z3Mta3dmSkJXZk9TdlVaeEFSX1UzamRrWjNRcnNqM29JTTQteHlYcnUwRnU2OENab2ozRTFZS0hyZGRsYVduTm1fN3hHd2Q3Y2JFaFVtSTdmRlJzenNhT2x1MUVBeFY1cVA0MWZBQlY5MVNv?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-02T11:43:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Lichtjestocht trekt vrijdag door binnenstad van Roosendaal",
+    "normalized": "lichtjestocht trekt vrijdag door binnenstad van roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOXIwZE81RDlCdGZHU2lLeFExaTM1aGRVRHFXM05HVThtMnJmU25PSE5xYjEyYS1rUkphdnREd0RiVE9CTFRVR2F4aWxFbjlhUG1pcEpsVExPdmNReEEwa01SQTlxM01FeC15QnRKMFhyY2hKRkFMVmc3d2NyZDRhNTZ1enRnd1drdWdsM2Fqbm0yaElGMFpGRnRtN090SmVycVBaT2Z3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-02T10:37:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Afgelopen week 12 meldingen van de gemeente over sloop en verkeer in Roosendaal",
+    "normalized": "afgelopen week 12 meldingen van de gemeente over sloop en verkeer in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeFNMVXRtTkJ0Qm5xdG0xRWg3QzVFN1VHZWhmZ0tXQjljUC1DV0c4YmtEVkVTY2c2TnNCVEVndnJITEY0Smh3djd4REpIMzdiYjktOWtGcC1Sem4tbVpjQXA2aURfMkw5elVvbmRoWVJYZklkb0htSjNwX1RiM1ItS1RCSURSVmVhN3ZuRWVBVnVDU0phQkZhVTIzN2FwTkg3Ukt3SWIwUHR4aEFaMTI5NFQ2QzhCSVQ2V0UtQUw5MGtLQQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-02T10:02:17.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Rijden in donker in Roosendaal: Westelaarsestraat afgelopen jaren plek met meeste ongelukken",
+    "normalized": "rijden in donker in roosendaal westelaarsestraat afgelopen jaren plek met meeste ongelukken",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYlZDNXZTVVJPcEs3YzB4eEJuanI5dHBiUUpGbG53cjc2bzlBU2ZHYkNDTEhwNVJKTVlPRjEtRVpBXzB0WndaR2drMzJBMk5fQ0M3ak9ua0thbk9uUlRBb1RIMFotRkJWdkZZUVhoU1lzZUFGWXhNTUJkM1o5Q0QzZXhuN0pKdnNVN3Bkc3lUTU8xV3V1TTk3aG9HbHJhaHc1U1daazZQaDl3S1NsUGxPdnJiSkJrSTFRSVNZV1U3dm5jeWtXQmJ5T3Y2Y1lsNlhnaUE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-02T09:32:23.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
