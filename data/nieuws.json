@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-05T00:30:23.317Z",
+ "gegenereerd": "2026-12-05T00:55:44.417Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Duitse schlagerproducer Ralph Siegel (Ein Bisschen Frieden) overleden",
+    "normalized": "duitse schlagerproducer ralph siegel ein bisschen frieden overleden",
+    "link": "https://nos.nl/l/2642340",
+    "samenvatting": "De Duitse producer, liedjesschrijver en componist Ralph Siegel is overleden. Hij had al enkele jaren een slechte gezondheid en was 81 jaar. Siegel was een hofleverancier in het schlagergenre. Hij werkte sinds de jaren 70 mee aan meer dan 2000 nummers, waaronder Fiesta Mexicana van Rex Gildo, Moskau ",
+    "datum": "2026-12-05T00:51:49.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/H/F/5/G/P/KTgqHt1V1FxBLtuEcGGDLK4ApFfkPy6EyAMcx4h/837x3x3008x1692-1024x576.webp"
+   },
    {
     "titel": "Koploper Paris Saint-Germain boekt eenvoudige zege bij Toulouse",
     "normalized": "koploper paris saint germain boekt eenvoudige zege bij toulouse",
@@ -20,15 +29,6 @@
     "datum": "2026-12-05T00:07:45.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/8/r/G/W/f/ebUiaKvrCtf68Sgd5YRLFpFkxSAsd9q6g9q2xUd/8x150x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Ein bischen Frieden-componist Ralph Siegel (81) overleden",
-    "normalized": "ein bischen frieden componist ralph siegel 81 overleden",
-    "link": "https://www.nu.nl/muziek/6418852/ein-bischen-frieden-componist-ralph-siegel-81-overleden.html",
-    "samenvatting": "De Duitse componist Ralph Siegel is vrijdag op 81-jarige leeftijd overleden in München. Hij componeerde het lied Ein bisschen Frieden, waarmee Duitsland in 1982 voor het eerst het Eurovisie Songfestival won. Siegel kampte al langere tijd met gezondheidsproblemen.",
-    "datum": "2026-12-04T23:31:09.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/5khxj4fa41ke_sqr256/359/0/4966/4966/ein-bischen-frieden-componist-ralph-siegel-81-overleden.jpg"
    },
    {
     "titel": "IJSLAND wint Song van het Jaar van 3voor12 met TIJDSGEEST",
@@ -61,7 +61,7 @@
     "titel": "Duitsland geeft geroofde prehistorische voorwerpen terug aan Griekenland",
     "normalized": "duitsland geeft geroofde prehistorische voorwerpen terug aan griekenland",
     "link": "https://www.nu.nl/wetenschap/6418849/duitsland-geeft-geroofde-prehistorische-voorwerpen-terug-aan-griekenland.html",
-    "samenvatting": "Duitsland heeft vrijdag meer dan 8.000 prehistorische voorwerpen teruggegeven aan Griekenland. De potscherven, botten en stenen objecten werden tijdens de Tweede Wereldoorlog door de nazi's meegenomen.",
+    "samenvatting": "Duitsland heeft vrijdag meer dan 8.000 prehistorische voorwerpen teruggegeven aan Griekenland. De potscherven, botten en stenen objecten werden tijdens de Tweede Wereldoorlog door de nazi's gestolen.",
     "datum": "2026-12-04T22:25:14.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/n33xe4pa4nmd_sqr256/225/221/434/434/duitsland-geeft-geroofde-prehistorische-voorwerpen-terug-aan-griekenland.jpg"
@@ -184,6 +184,15 @@
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=5927332c-f051-4c59-bc21-97127d49ee20"
    },
    {
+    "titel": "Songfestival-componist Ralph Siegel (81) overleden",
+    "normalized": "songfestival componist ralph siegel 81 overleden",
+    "link": "https://www.rtl.nl/boulevard/artikel/5668905/songfestival-componist-ralph-siegel-81-overleden",
+    "samenvatting": "Componist Ralph Siegel, onder meer bekend van het songfestivalnummer 'Ein bisschen Frieden', is vrijdag op 81-jarige leeftijd overleden, melden Duitse media. Een doodsoorzaak is niet bekendgemaakt. Siegel kampte al langere tijd met gezondheidsproblemen.",
+    "datum": "2026-12-04T20:45:54.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP041226179-1.jpg?itok=zECfMKCZ&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
     "titel": "Mathilde Keuter uit Urk! krijgt pikante berichten van mannen na relatiebreuk",
     "normalized": "mathilde keuter uit urk krijgt pikante berichten van mannen na relatiebreuk",
     "link": "https://www.rtl.nl/boulevard/artikel/5668790/mathilde-keuter-rare-berichten-na-relatiebreuk",
@@ -263,15 +272,6 @@
     "datum": "2026-12-04T20:12:11.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/nsuxlckaowtt_sqr256/193/5/4328/4328/executie-fort-hood-schutter-gaat-definitief-door-hooggerechtshof-grijpt-niet-in.jpg"
-   },
-   {
-    "titel": "Samantha de Jong wilde vooral erkenning in uitbuitingszaak tegen ex-partner: 'Enorme impact op haar'",
-    "normalized": "samantha de jong wilde vooral erkenning in uitbuitingszaak tegen ex partner enorme impact op haar",
-    "link": "https://www.rtl.nl/boulevard/video/7ffe5fd3-9419-43ee-8e30-4541f8c34339/samantha-de-jong-wilde-vooral-erkenning",
-    "samenvatting": "Dave T., de ex-partner van Samantha de Jong (37), is donderdag in hoger beroep veroordeeld tot veertien maanden cel. Slachtofferadvocaat Sébas Diekstra (46) vertelt aan RTL Boulevard dat het Samantha nooit om de hoogte van de straf te doen is geweest, maar om erkenning. Het langdurige juridische pro",
-    "datum": "2026-12-04T20:09:20.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=7ffe5fd3-9419-43ee-8e30-4541f8c34339"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Duitse schlagerproducer Ralph Siegel (Ein Bisschen Frieden) overleden",
+    "normalized": "duitse schlagerproducer ralph siegel ein bisschen frieden overleden",
+    "link": "https://nos.nl/l/2642340",
+    "samenvatting": "De Duitse producer, liedjesschrijver en componist Ralph Siegel is overleden. Hij had al enkele jaren een slechte gezondheid en was 81 jaar. Siegel was een hofleverancier in het schlagergenre. Hij werkte sinds de jaren 70 mee aan meer dan 2000 nummers, waaronder Fiesta Mexicana van Rex Gildo, Moskau ",
+    "datum": "2026-12-05T00:51:49.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/H/F/5/G/P/KTgqHt1V1FxBLtuEcGGDLK4ApFfkPy6EyAMcx4h/837x3x3008x1692-1024x576.webp"
+   },
+   {
     "titel": "Opnieuw resten 21 baby's opgegraven bij voormalig tehuis West-Ierland",
     "normalized": "opnieuw resten 21 baby s opgegraven bij voormalig tehuis west ierland",
     "link": "https://nos.nl/l/2642339",
@@ -807,15 +816,6 @@
     "datum": "2026-12-04T08:02:46.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/najxy7ca0x0x_sqr256/192/0/1175/1175/recordinvestering-trump-in-midterms-maar-democraten-boeken-historische-zege.jpg"
-   },
-   {
-    "titel": "Oud-medewerker van NASA probeerde gestolen wiel van maanrover te verkopen",
-    "normalized": "oud medewerker van nasa probeerde gestolen wiel van maanrover te verkopen",
-    "link": "https://www.nu.nl/buitenland/6418728/oud-medewerker-van-nasa-probeerde-gestolen-wiel-van-maanrover-te-verkopen.html",
-    "samenvatting": "Een oud-medewerker van ruimteorganisatie NASA heeft toegegeven dat hij in 2025 een wiel van een maanrover heeft gestolen en te koop heeft aangeboden op Facebook. Hij riskeert een gevangenisstraf van tien jaar en een boete van 230.000 euro.",
-    "datum": "2026-12-04T07:57:46.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/o5nxma4a7k8b_sqr256/145/0/506/506/oud-medewerker-van-nasa-probeerde-gestolen-wiel-van-maanrover-te-verkopen.jpg"
    }
   ],
   "politiek": [
@@ -1955,15 +1955,6 @@
     "foto": ""
    },
    {
-    "titel": "Jongerenparlement geeft politiek Zeeland concrete opdrachten mee",
-    "normalized": "jongerenparlement geeft politiek zeeland concrete opdrachten mee",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVlvT3ZlUFc1eDFfUDYyWVpoWWplc1Z0ZTV2blhGblgzbG9XZi1iS0g3dFVvUE1mWlk4TXNTTkNYeVBmZjh1UllSNkxualcwdjhVektCU1VXNm0zRGVOV0ltMVBzREEyTVFmMGlDU3Q1SVYxTHZDOVM0ZjFkdkJORHd2U3g1MUZTNEtPanBNQU1NTUJ2RFd6d3pFRQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-04T15:14:31.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Kabinet overweegt kentekenplicht voor alle elektrische fietsen",
     "normalized": "kabinet overweegt kentekenplicht voor alle elektrische fietsen",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQekhnRnEtaHNHdUg0SXdmMm1JRGl0OEFwYmc3ekJXV1NPT0Z0Uk1TaU5mX0hGRXViTExxRS1TNU50MHZmaTFvVXZ3Uk5OTUxrekxLNFNjOE5OWV9xcng4eUVraTZmRDhjR1dfdVdPNXZ3M2dsNVBGT3JYaUNBUjNpZDh2Qm4wWFB4UnE4RS1KcTJVaVJDazJyYmhNbw?oc=5",
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQW91VEtPZl9JUU5ja0g3NG0tOVNBMndySUlwc0dabmhpSk1OcGVUdHBMUWYtb19TUE52ZDJfc1A3UXh0NGZpZUMwd3NUN0tXdnJ4RVB6dTVsamNpUmRPTWJaVWk5TFJUVVVSZTQyR2pOMmM5STRidm9YVEhNc1JldzFJaTN1Z0xwSk11Y0ttRE9pUUhsbnduVWN4MnNzRk1WSVVmWUttSmFyajhzMnl6MEUzc0NwTWU0NTZucVQ3V182ODA3b1R2SUxOUjVlaHZ5ck55WmViN0U5UU1LMW1RTHhUeF9YZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T14:08:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Zeeland moet zijn eigen burgerberaad krijgen: ‘Met wie praten politici?’",
+    "normalized": "zeeland moet zijn eigen burgerberaad krijgen met wie praten politici",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWm51NmhMQjNTU0diNThsQ3VPU2dQN2Njc0ZQVFpJZXlrR2ZsN3F4UVY2TVdBVmQzMW5DR0JkTUN5UVdLZVhxZDdXal8xci0zQjdIa0dTT3ZiV1kteTdtSHBycC1jWmtkS3NwSlFBWVBnYk00TkpSaVBBN1I2MGhkdjU5QlJDVEU4ZE5JMjJQd3A5UmZOUHlHUjZERldQQ2RfeGZWZXF3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-03T12:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2535,11 +2535,11 @@
     "foto": ""
    },
    {
-    "titel": "Kerstpakketjes voor huisdieren en baasjes",
-    "normalized": "kerstpakketjes voor huisdieren en baasjes",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZENGNG9FMGw0Y1FzWGFtZlF2eGx3clN5MzJZVjFBNmpEMy0xdGlGdklJdFN3elBCb3J2WVVUZW5JaWt2N2FQdjJGek1UOTlqYWhTRlZmM3BQX2lBbWtCZlB2WGZLbktPOHdhcWZJdDZ6TXRhblpwcC1xVFp3VlpPVzBJdzR4Vms1b2FTM05fYWpOUU96eDRJ?oc=5",
+    "titel": "Stedin verhoogt netbeheertarieven",
+    "normalized": "stedin verhoogt netbeheertarieven",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNkFra3RVRTBaU0FVU0FxUENldEF6ZE9IRzNKeElfd1l3enJQdFF2NWJlalJIQThvQjU0b2lYX2I2a1gyTWhXMjgtc2J6MXVlOU1sVUhJN01mNTE0TnVYcGR2cWRJbGJxVVFRSE01RG1nc241eU5Ka3RiNWlFcnh6VWxMeVVOV1RqbnJITQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-30T13:06:00.000Z",
+    "datum": "2026-11-30T08:01:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2567,6 +2567,15 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1p5X1ZjV0JGVWJwc2NrOWRCdjVVdnVMeTZVQzZIWDd6anVYcW8tRmRwcC1Cb2s3akZnUVVkeExSVmRYSVpPNm1idWhMZjg1STI4bFNTMzdVSW5DZkpRYlNfeHNJWDhiQ3FJX2ZQSmFuVUExZ3h3VWRWNmExSWwwdWlIWVU0TXp0dEJlYnZxbFV3R3Z1UnBLQmNEaw?oc=5",
     "samenvatting": "",
     "datum": "2026-11-28T14:04:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Ongeval met letsel op Goesestraatweg in 's-Gravenpolder",
+    "normalized": "ongeval met letsel op goesestraatweg in s gravenpolder",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOak83Rlh1X1FvS0RkVUVVT3JSaTd4cV9lX1B1Tk1PazEzQjNyMk55QlVaWEJZQlU4cFpqU1VVQVZWU0VSc3VkdU90SlhRakJFbU9ieVFfck1ZLWZLN2JOUHRZMnlSMjNGWWc0cUJIUkhEYzEtb25NaDVmcEY4SUVfeWxweW1FaHdXeVd1Umd2dldJS2o2MEhzbzBVRHNCX2pQSXhZ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-27T15:45:52.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2657,15 +2666,6 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXRBY3U3Y0x1VjVwRFlOamVVQ1pvUVgzZVU1UDRtcllOZ0xmcUdnSVE5NHpad1M5R3FKWDhiMDZHOGRsUE1Fbk9uU2RVdlcwcDVMZTZTTHBrejdCLVRiUkRib1ZBaVFqTHRJOTNBWllCM0taeWJUQkVLbDJnY2FlS1U2MDJ5dXpUcnhrOXI0Slo5QjVRNldrX1BUWVdMRDJWYlBnenRYZDd1SGdjMUF0YWpURQ?oc=5",
     "samenvatting": "",
     "datum": "2026-11-20T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Zeeland Refinery Cultuurprijs gaat naar jong talent in Borsele",
-    "normalized": "zeeland refinery cultuurprijs gaat naar jong talent in borsele",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGp2MEtMZnVqbmw5SWppbWROc1B5OXRPeVVzanFxQlNJSHFac3RXcnFuamJYRnZ4aUlaMmpvbk9BWDRKNm11eVRsakl6NDFMSFU0eF96bkE1VU5TNFFQdTY4Mjhzbm9kTzRzNEF2ZkthRV9hRU83Nzd4UVNzeW9GT2NmZDlNOGJRS0tMM1hoWk00OFgtT2Z5dkw0VGxvbVFa?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-19T15:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3072,7 +3072,7 @@
    {
     "titel": "Nieuw leven voor Villa Vrouwenhof in Roosendaal: komst van kantoren en horeca kan doorgaan",
     "normalized": "nieuw leven voor villa vrouwenhof in roosendaal komst van kantoren en horeca kan doorgaan",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa2RzdG9pWXBKazBuZWRKaTdtYXFCTG9kal9NUVV6N1M2cDE3bmRFajhJLTVtNDNxZExMUmY2VXlXM0ViTm1QY210MVViN3p5NmswYnVBdkxkVHh5NWVFdjZHOFdfTDVZeHlSS3pqUGZBUE95Vy1peW5WUy14MWlMME5OR3RoTE14LXRhTzRFWXdzaTdLUW16Y3U5dnk1V1ZLdGtrRUdkZXZKZzRvRnEycjg1RUtnZ0VjTlc5T2FGNVNIQXZ2UlRz?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON3h1V1NRdWY0VUd4bzYzZzBfZ2c1cmM1RzZVZ044d0tQTy11WWhoa0s4Y09FclNSS0ZkUV9fTVZidXQzampQYlFZQ0d0SzFKcGhsT0RMREZnWFNaS2RFT3k3Ukxya253ZEZoWmx1MzBxRF95M1g2c1Z3aWx1N2JoZ2dsd0Y5am16dXBhUmw0RThWUHotQVdxeTBzY1JLaUtLZGNLN2dlbHM5OW5ONXlmVHozQXRQbmo1cy1nU0FLRHVkYzA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T12:52:00.000Z",
     "bron": "Google Nieuws",
