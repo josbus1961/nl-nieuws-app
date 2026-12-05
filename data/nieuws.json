@@ -1,30 +1,66 @@
 {
- "gegenereerd": "2026-12-05T19:06:24.440Z",
+ "gegenereerd": "2026-12-05T19:31:49.111Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Prinses Margarita is van plan te gaan verhuizen",
-    "normalized": "prinses margarita is van plan te gaan verhuizen",
-    "link": "https://www.rtl.nl/boulevard/entertainment/artikel/5669027/prinses-margarita-van-plan-te-gaan-verhuizen",
-    "samenvatting": "Prinses Margarita wil volgend jaar gaan verhuizen. De dochter van prinses Irene heeft haar woning in Wassenaar te koop gezet, meldt zij in gesprek met het AD.",
+    "titel": "Jílek schenkt Thialf een fraai wereldrecord: 'Zelfde wil om te winnen als Kramer'",
+    "normalized": "jilek schenkt thialf een fraai wereldrecord zelfde wil om te winnen als kramer",
+    "link": "https://www.nu.nl/schaatsen/6418910/jilek-schenkt-thialf-een-fraai-wereldrecord-zelfde-wil-om-te-winnen-als-kramer.html",
+    "samenvatting": "Een twintigjarige Tsjech gaf zaterdag een fraai sinterklaascadeau aan Thialf. Metodej Jílek schaatste op indrukwekkende wijze naar een wereldrecord op de 10 kilometer. \"Zijn wil om te winnen doet me denken aan Sven Kramer.\"",
+    "datum": "2026-12-05T19:24:31.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/rn7xsi0am8ap_sqr256/731/2/2360/2360/jilek-schenkt-thialf-een-fraai-wereldrecord-zelfde-wil-om-te-winnen-als-kramer.jpg"
+   },
+   {
+    "titel": "Nidal Hasan geëxecuteerd door vuurpeleton: eerste militaire executie in 65 jaar",
+    "normalized": "nidal hasan geexecuteerd door vuurpeleton eerste militaire executie in 65 jaar",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669030/nidal-hasan-geexecuteerd-vuurpeleton-eerste-militaire-executie-65",
+    "samenvatting": "Nidal Hasan, de man die in 2009 dertien militairen doodschoot, is geëxecuteerd. Dat gebeurde door een vuurpeloton in Texas. Het was voor het eerst sinds 1961 dat het Amerikaanse leger weer een executie uitvoerde.",
+    "datum": "2026-12-05T19:24:20.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/05/ANP-576715898.jpg?itok=aPDzIetV&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1022&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Fort Hood-schutter Nidal Hasan geëxecuteerd door vuurpeloton",
+    "normalized": "fort hood schutter nidal hasan geexecuteerd door vuurpeloton",
+    "link": "https://nos.nl/l/2642466",
+    "samenvatting": "Op de Texaanse legerbasis Fort Hood is de 56-jarige Nidal Hasan geëxecuteerd, de voormalige majoor die in 2009 op diezelfde basis 13 collega's doodschoot. Hij werd om 20.00 uur (Nederlandse tijd) gedood door een vuurpeloton. Het was de eerste keer sinds 1961 dat het Amerikaanse leger de doodstraf ui",
+    "datum": "2026-12-05T19:23:56.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/H/N/9/G/3/b2zkoRxemHZiaHefz7Y7T51VtdicsXmze3v6qcd/8x212x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "India zet lokgeiten en drones in om ontsnapte tijger te vangen",
+    "normalized": "india zet lokgeiten en drones in om ontsnapte tijger te vangen",
+    "link": "https://www.nu.nl/opmerkelijk/6418911/india-zet-lokgeiten-en-drones-in-om-ontsnapte-tijger-te-vangen.html",
+    "samenvatting": "In de Indiase staat Tamil Nadu wordt hard gezocht naar een tijger die is ontsnapt uit zijn kooi in de dierentuin. Het bestuur van de staat heeft politie, drones uitgerust met hittecamera's en lokgeiten ingezet om het dier te vinden.",
+    "datum": "2026-12-05T19:15:13.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/p0lxcdwat1nu_sqr256/1869/0/4000/4000/india-zet-lokgeiten-en-drones-in-om-ontsnapte-tijger-te-vangen.jpg"
+   },
+   {
+    "titel": "Prinses Margarita zet woning in Wassenaar te koop: 'Tijd voor een nieuwe stap'",
+    "normalized": "prinses margarita zet woning in wassenaar te koop tijd voor een nieuwe stap",
+    "link": "https://www.rtl.nl/boulevard/artikel/5669027/prinses-margarita-van-plan-te-gaan-verhuizen",
+    "samenvatting": "Prinses Margarita (54) wil volgend jaar gaan verhuizen. De dochter van prinses Irene (87) heeft haar woning in Wassenaar te koop gezet, meldt zij in gesprek met het AD.",
     "datum": "2026-12-05T18:55:58.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP051226111-1.jpg?itok=4UXH6Mxz&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/03/02/Prinses%20Margarita%20.jpg?itok=DssYWiyX&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Felix Meurders terug op oude nest voor laatste aflevering van Kassa: 'Emotioneel moment'",
     "normalized": "felix meurders terug op oude nest voor laatste aflevering van kassa emotioneel moment",
-    "link": "https://www.rtl.nl/boulevard/video/video/e9ac57f1-140e-47c2-8a10-fdfd69040b7e/felix-meurders-terug-op-oude-nest-voor",
+    "link": "https://www.rtl.nl/boulevard/video/e9ac57f1-140e-47c2-8a10-fdfd69040b7e/felix-meurders-terug-op-oude-nest-voor-laatste",
     "samenvatting": "Zaterdagavond rinkelt 'Kassa' voor de allerlaatste keer. Na 37 jaar valt het doek voor het langstlopende consumentenprogramma van de Nederlandse televisie. Omdat presentator Amber Kortzorg (35) met zwangerschapsverlof is, neemt presentator van het eerste uur Felix Meurders (80) de laatste aflevering",
     "datum": "2026-12-05T18:54:31.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=e9ac57f1-140e-47c2-8a10-fdfd69040b7e"
    },
    {
-    "titel": "Steun van oud-K3-collega's blijft uit bij podium terugkeer Josje Huisman",
-    "normalized": "steun van oud k3 collega s blijft uit bij podium terugkeer josje huisman",
-    "link": "https://www.rtl.nl/boulevard/video/video/c21dee91-eebf-4ca0-bba4-beb725f26296/steun-van-oud-k3-collegas-blijft-uit-bij",
+    "titel": "Steun van oud-K3-collega's blijft uit bij podiumterugkeer Josje Huisman",
+    "normalized": "steun van oud k3 collega s blijft uit bij podiumterugkeer josje huisman",
+    "link": "https://www.rtl.nl/boulevard/video/c21dee91-eebf-4ca0-bba4-beb725f26296/steun-van-oud-k3-collegas-blijft-uit-bij",
     "samenvatting": "Het was deze week een flinke trip down memory lane voor Josje Huisman (40). De oud-K3 zangeres mocht na tien jaar haar regenboogjurk weer uit de kast trekken en dat maakte meer emoties los dan ze had verwacht.",
     "datum": "2026-12-05T18:52:18.000Z",
     "bron": "RTL Nieuws",
@@ -42,7 +78,7 @@
    {
     "titel": "Patrick Martens straalt na fysieke metamorfose: 'Resultaat mag er zijn'",
     "normalized": "patrick martens straalt na fysieke metamorfose resultaat mag er zijn",
-    "link": "https://www.rtl.nl/boulevard/video/video/35d5d77d-013b-48d7-9843-8610d682db39/patrick-martens-straalt-na-fysieke",
+    "link": "https://www.rtl.nl/boulevard/video/35d5d77d-013b-48d7-9843-8610d682db39/patrick-martens-straalt-na-fysieke-metamorfose",
     "samenvatting": "Patrick Martens (48) heeft zich de afgelopen 16 maanden flink in het zweet gewerkt en het resultaat mag er zijn. Na het schrijven van zijn boek voelde de presentator zich vanbinnen ijzersterk, maar dat zag hij nog niet terug in de spiegel. Met een voedingsschema en vijf trainingen per week, is Patri",
     "datum": "2026-12-05T18:49:54.000Z",
     "bron": "RTL Nieuws",
@@ -61,7 +97,7 @@
     "titel": "Oranjevrouwen plaatsen zich voor WK in Brazilië na nieuwe zege op Slovenië",
     "normalized": "oranjevrouwen plaatsen zich voor wk in brazilie na nieuwe zege op slovenie",
     "link": "https://www.nu.nl/voetbal/6418905/oranjevrouwen-plaatsen-zich-voor-wk-in-brazilie-na-nieuwe-zege-op-slovenie.html",
-    "samenvatting": "De Oranjevrouwen hebben zich zaterdag geplaatst voor het WK voetbal van 2027 in Brazilië. De ploeg van bondscoach Arjan Veurink won in Stadion Galgenwaard met 3-0 van Slovenië. Het Nederlands elftal gaat zo voor de vierde keer naar het WK.",
+    "samenvatting": "De Oranjevrouwen hebben zich zaterdag geplaatst voor het WK voetbal van 2027 in Brazilië. De ploeg van bondscoach Arjan Veurink won in Stadion Galgenwaard met 3-0 van Slovenië.",
     "datum": "2026-12-05T18:47:52.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/z6yxjzgal00f_sqr256/1872/0/3998/3998/oranjevrouwen-plaatsen-zich-voor-wk-in-brazilie-na-nieuwe-zege-op-slovenie.jpg"
@@ -69,7 +105,7 @@
    {
     "titel": "Paris Jackson wint strijd om miljoenen erfenis van vader Michael Jackson",
     "normalized": "paris jackson wint strijd om miljoenen erfenis van vader michael jackson",
-    "link": "https://www.rtl.nl/boulevard/video/video/af1581d7-7b77-48f1-8aa3-d3c48f4b9c5f/paris-jackson-wint-strijd-om-miljoenen",
+    "link": "https://www.rtl.nl/boulevard/video/af1581d7-7b77-48f1-8aa3-d3c48f4b9c5f/paris-jackson-wint-strijd-om-miljoenen-erfenis",
     "samenvatting": "'Beat It' is wat Paris Jackson (28) kan roepen. De dochter van Michael Jackson heeft namelijk de rechtszaak gewonnen over het beheer van de nalatenschap van haar vader en de financiële gemaakte kosten. Paris krijgt nu bijna 924.000 euro aan juridische kosten vergoed.",
     "datum": "2026-12-05T18:46:55.000Z",
     "bron": "RTL Nieuws",
@@ -78,20 +114,11 @@
    {
     "titel": "Max Verstappen vertelt voor het eerst over overlijden oom",
     "normalized": "max verstappen vertelt voor het eerst over overlijden oom",
-    "link": "https://www.rtl.nl/boulevard/video/video/e02e782f-2c12-43c2-8965-f1c90712497d/max-verstappen-vertelt-voor-het-eerst",
+    "link": "https://www.rtl.nl/boulevard/video/e02e782f-2c12-43c2-8965-f1c90712497d/max-verstappen-vertelt-voor-het-eerst-over",
     "samenvatting": "Het was een emotionele week voor Max Verstappen (29). Hij maakte bekend dat hij en zijn vriendin Kelly voor de tweede keer ouders worden. Naast dat heugelijke nieuws was er ook verdriet. Zijn oom Johan is overleden. Over hoe geluk en verdriet in een week tijd zo dichtbij elkaar kunnen liggen, vertel",
     "datum": "2026-12-05T18:41:04.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=e02e782f-2c12-43c2-8965-f1c90712497d"
-   },
-   {
-    "titel": "Viola Davis stapt uit serie Ascent",
-    "normalized": "viola davis stapt uit serie ascent",
-    "link": "https://www.rtl.nl/boulevard/artikel/5669018/viola-davis-stapt-uit-serie-ascent",
-    "samenvatting": "Viola Davis doet niet meer mee aan de nieuwe serie Ascent. Volgens Variety is de actrice vertrokken vanwege \"een creatief meningsverschil\". Producent Paramount is op zoek naar een nieuwe hoofdrolspeler voor het project.",
-    "datum": "2026-12-05T18:38:02.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP051226109-1.jpg?itok=4N5GI3sm&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Ferri Somogyi ontvangt Testpiet op pakjesavond in eigen huis: 'Echt heel leuk'",
@@ -105,8 +132,8 @@
    {
     "titel": "Sinterklaas krijgt bijzondere rol bij contractverlenging Vandaag Inside: ‘Dik tevreden’",
     "normalized": "sinterklaas krijgt bijzondere rol bij contractverlenging vandaag inside dik tevreden",
-    "link": "https://www.rtl.nl/boulevard/video/video/e683f29b-05f5-4c97-b0cf-9a6458849a81/sinterklaas-krijgt-bijzondere-rol-bij",
-    "samenvatting": "Afgelopen weken leek het al in kannen en kruiken, zeker nadat het zelfs al in het boek van Johan Derksen (77) had gestaan. We hebben het natuurlijk over de contractverlenging van hem, Wilfred Genee (59) en René van der Gijp (65) bij ‘Vandaag Inside’. Met de Sint aan tafel was het vrijdagavond offici",
+    "link": "https://www.rtl.nl/boulevard/video/e683f29b-05f5-4c97-b0cf-9a6458849a81/sinterklaas-krijgt-bijzondere-rol-bij",
+    "samenvatting": "Afgelopen weken leek het al in kannen en kruiken, zeker nadat het zelfs al in het boek van Johan Derksen (77) had gestaan. We hebben het natuurlijk over de contractverlenging van hem, Wilfred Genee (59) en René van der Gijp (65) bij 'Vandaag Inside'. Met de Sint aan tafel was het vrijdagavond offici",
     "datum": "2026-12-05T18:33:06.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=e683f29b-05f5-4c97-b0cf-9a6458849a81"
@@ -137,15 +164,6 @@
     "datum": "2026-12-05T18:15:52.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP051226107-1.jpg?itok=D4muFyKT&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Maluku over Molukse keuken is beste kookboek van het jaar",
-    "normalized": "maluku over molukse keuken is beste kookboek van het jaar",
-    "link": "https://www.rtl.nl/boulevard/artikel/5669012/maluku-over-molukse-keuken-beste-kookboek-van-het-jaar",
-    "samenvatting": "Maluku - De pure keuken van de Molukse eilanden is uitgeroepen tot beste kookboek van het jaar. Het boek van Carl Lemette-Polhaupessy en Mas van Putten kreeg 30 procent van de ongeveer 10.000 stemmen. De winnaars werden zaterdagavond verrast door tv-kok London Loy in RTL Boulevard.",
-    "datum": "2026-12-05T18:15:00.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP041226160-1.jpg?itok=s_M3Db3G&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Feyenoord verliest van hekkensluiter Willem II",
@@ -186,7 +204,7 @@
    {
     "titel": "Man van Rens Kroes wordt na celstraf Nederland uitgezet",
     "normalized": "man van rens kroes wordt na celstraf nederland uitgezet",
-    "link": "https://www.rtl.nl/boulevard/video/video/359e4c1a-1231-4635-ae18-e1cc73f10dec/man-van-rens-kroes-wordt-na-celstraf",
+    "link": "https://www.rtl.nl/boulevard/video/359e4c1a-1231-4635-ae18-e1cc73f10dec/man-van-rens-kroes-wordt-na-celstraf-nederland",
     "samenvatting": "Sid S. de man van Rens Kroes (39), zit nu 2,5 jaar vast voor een brute verkrachting van een vrouw in 2016. De twee hebben een dochter en in oktober beviel Rens van zoon Loïc. Uit onderzoek van de podcast 'Het Misdaadbureau' blijkt nu dat de man van Rens direct na zijn straf Nederland wordt uitgezet.",
     "datum": "2026-12-05T17:59:49.000Z",
     "bron": "RTL Nieuws",
@@ -254,24 +272,6 @@
     "datum": "2026-12-05T17:03:15.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP051226101-1.jpg?itok=oy71br0k&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Van Asten vervangt aanvoerster Janssen bij voetbalsters",
-    "normalized": "van asten vervangt aanvoerster janssen bij voetbalsters",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5669001/van-asten-vervangt-aanvoerster-janssen-bij-voetbalsters",
-    "samenvatting": "Bondscoach Arjan Veurink kiest in het beslissende WK-kwalificatieduel met Slovenië voor Renee van Asten in plaats van aanvoerster Dominique Janssen centraal achterin. Het is de eerste keer dat de 20-jarige Van Asten de voorkeur krijgt boven de 31-jarige routinier. PSV'er Liz Rijsbergen vervangt in d",
-    "datum": "2026-12-05T17:02:09.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP051226100-1.jpg?itok=4pV75y4z&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Konvooi Venezolaanse oppositieleider Machado bekogeld",
-    "normalized": "konvooi venezolaanse oppositieleider machado bekogeld",
-    "link": "https://nos.nl/l/2642437",
-    "samenvatting": "Een konvooi auto's van de Venezolaanse oppositieleider María Corina Machado is aangevallen en bekogeld door aanhangers van oud-president Nicolas Maduro, zo melden Venezolaanse media en persbureau Reuters. Daarbij zou niemand gewond zijn geraakt. Het is de eerste keer dat er fysiek geweld is gebruikt",
-    "datum": "2026-12-05T17:00:58.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/A/2/v/L/g/3PvK5fv5VCtpPPnSPNVZi8eT34o2nv9RNGWrtUd/3x338x3776x2124-1024x576.webp"
    }
   ],
   "binnenland": [
@@ -297,7 +297,7 @@
     "titel": "Is de minimumleeftijd voor fatbikes te laag? '16 jaar is zeker besproken'",
     "normalized": "is de minimumleeftijd voor fatbikes te laag 16 jaar is zeker besproken",
     "link": "https://www.nu.nl/binnenland/6418883/is-de-minimumleeftijd-voor-fatbikes-te-laag-16-jaar-is-zeker-besproken.html",
-    "samenvatting": "De nieuwe minimumleeftijd voor fatbikes deed vrijdag genoeg stof opwaaien. Is veertien jaar niet nog steeds riskant voor de verkeersveiligheid? Gedragswetenschapper Bastiaan Sporrel, betrokken bij het onderbouwende onderzoek, verklaart de conclusie. De groeispurt van het denkvermogen vormt een belan",
+    "samenvatting": "De nieuwe minimumleeftijd voor fatbikes deed vrijdag genoeg stof opwaaien. Is veertien jaar niet nog steeds riskant voor de verkeersveiligheid? Gedragswetenschapper Bastiaan Sporrel, betrokken bij het onderbouwende onderzoek , verklaart de conclusie. De groeispurt van het denkvermogen vormt een bela",
     "datum": "2026-12-05T16:41:34.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/1gnxqcwahixf_sqr256/1132/0/2724/2724/is-de-minimumleeftijd-voor-fatbikes-te-laag-16-jaar-is-zeker-besproken.jpg"
@@ -548,6 +548,24 @@
   ],
   "buitenland": [
    {
+    "titel": "Fort Hood-schutter Nidal Hasan geëxecuteerd door vuurpeloton",
+    "normalized": "fort hood schutter nidal hasan geexecuteerd door vuurpeloton",
+    "link": "https://nos.nl/l/2642466",
+    "samenvatting": "Op de Texaanse legerbasis Fort Hood is de 56-jarige Nidal Hasan geëxecuteerd, de voormalige majoor die in 2009 op diezelfde basis 13 collega's doodschoot. Hij werd om 20.00 uur (Nederlandse tijd) gedood door een vuurpeloton. Het was de eerste keer sinds 1961 dat het Amerikaanse leger de doodstraf ui",
+    "datum": "2026-12-05T19:23:56.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/H/N/9/G/3/b2zkoRxemHZiaHefz7Y7T51VtdicsXmze3v6qcd/8x212x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "India zet lokgeiten en drones in om ontsnapte tijger te vangen",
+    "normalized": "india zet lokgeiten en drones in om ontsnapte tijger te vangen",
+    "link": "https://www.nu.nl/opmerkelijk/6418911/india-zet-lokgeiten-en-drones-in-om-ontsnapte-tijger-te-vangen.html",
+    "samenvatting": "In de Indiase staat Tamil Nadu wordt hard gezocht naar een tijger die is ontsnapt uit zijn kooi in de dierentuin. Het bestuur van de staat heeft politie, drones uitgerust met hittecamera's en lokgeiten ingezet om het dier te vinden.",
+    "datum": "2026-12-05T19:15:13.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/p0lxcdwat1nu_sqr256/1869/0/4000/4000/india-zet-lokgeiten-en-drones-in-om-ontsnapte-tijger-te-vangen.jpg"
+   },
+   {
     "titel": "Japanse rechter erkent voor het eerst huwelijk tussen twee vrouwen",
     "normalized": "japanse rechter erkent voor het eerst huwelijk tussen twee vrouwen",
     "link": "https://www.nu.nl/buitenland/6418901/japanse-rechter-erkent-voor-het-eerst-huwelijk-tussen-twee-vrouwen.html",
@@ -587,7 +605,7 @@
     "titel": "Canadees die 6-jarige zoon neerschoot bij jagen op prairiewolf hoeft niet de gevangenis in",
     "normalized": "canadees die 6 jarige zoon neerschoot bij jagen op prairiewolf hoeft niet de gevangenis in",
     "link": "https://nos.nl/l/2642410",
-    "samenvatting": "Een Canadese man die tijdens het jagen per ongeluk zijn 6-jarige zoon neerschoot, gaat voorwaardelijk vrijuit. Dat meldt de Canadese omroep CBC News , op basis van vrijgegeven rechtbankdocumenten. Het ongeluk gebeurde begin 2024 toen de man en zijn gezin illegaal op jacht waren naar coyotes, een Can",
+    "samenvatting": "Een Canadese man die tijdens het jagen per ongeluk zijn 6-jarige zoon neerschoot, gaat voorwaardelijk vrijuit. Dat meldt de Canadese omroep CBC News , op basis van vrijgegeven rechtbankdocumenten. Het ongeluk gebeurde begin 2024 toen de man en zijn gezin illegaal op jacht waren naar coyotes, Canades",
     "datum": "2026-12-05T14:39:14.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/B/F/3/8/D/qznoJ3y79TYgjCvgeZaVZEA5sDsodrBQx5TP7QD/8x71x3984x2241-1024x576.webp"
@@ -782,15 +800,6 @@
     "foto": "https://images.cdn.nos.nl/5/8/r/G/W/f/ebUiaKvrCtf68Sgd5YRLFpFkxSAsd9q6g9q2xUd/8x150x3984x2241-1024x576.webp"
    },
    {
-    "titel": "23 mensen omgekomen na zinken migrantenboot voor kust Tunesië",
-    "normalized": "23 mensen omgekomen na zinken migrantenboot voor kust tunesie",
-    "link": "https://nos.nl/l/2642338",
-    "samenvatting": "Voor de kust van Tunesië is vandaag een boot met migranten gezonken. Daarbij zijn zeker 23 mensen uit Sub-Sahara-Afrika om het leven gekomen. Onder hen zijn vier kinderen, zegt het hoofd van een Tunesische mensenrechtenorganisatie. Vijftien opvarenden zijn gered. Naar andere slachtoffers wordt nog g",
-    "datum": "2026-12-04T22:49:08.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/E/a/y/z/z/p9GrHGBbqCRsPDU32AY4VuBxXepuT65MqHM9gq4/8x157x3984x2241-1024x576.webp"
-   },
-   {
     "titel": "Arrestaties in onder meer Nederland en Frankrijk voor mensensmokkel op Kanaal",
     "normalized": "arrestaties in onder meer nederland en frankrijk voor mensensmokkel op kanaal",
     "link": "https://www.nu.nl/buitenland/6418847/arrestaties-in-onder-meer-nederland-en-frankrijk-voor-mensensmokkel-op-kanaal.html",
@@ -807,15 +816,6 @@
     "datum": "2026-12-04T20:12:11.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/nsuxlckaowtt_sqr256/193/5/4328/4328/executie-fort-hood-schutter-gaat-definitief-door-hooggerechtshof-grijpt-niet-in.jpg"
-   },
-   {
-    "titel": "Gigantische ruwe diamant uit Botswana gaat voor veiling op wereldtournee",
-    "normalized": "gigantische ruwe diamant uit botswana gaat voor veiling op wereldtournee",
-    "link": "https://www.nu.nl/buitenland/6418835/gigantische-ruwe-diamant-uit-botswana-gaat-voor-veiling-op-wereldtournee.html",
-    "samenvatting": "De Botswana Star, een van de grootste ruwe diamanten ter wereld, gaat op wereldtournee. De steen wordt komende zomer in stukken verdeeld, die vervolgens worden geslepen en gepolijst. Tot die tijd is de diamant in verschillende landen te zien.",
-    "datum": "2026-12-04T19:23:39.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ehpxzf3a6xpv_sqr256/870/0/4138/4138/gigantische-ruwe-diamant-uit-botswana-gaat-voor-veiling-op-wereldtournee.jpg"
    }
   ],
   "politiek": [
@@ -1274,6 +1274,15 @@
   ],
   "sport": [
    {
+    "titel": "Jílek schenkt Thialf een fraai wereldrecord: 'Zelfde wil om te winnen als Kramer'",
+    "normalized": "jilek schenkt thialf een fraai wereldrecord zelfde wil om te winnen als kramer",
+    "link": "https://www.nu.nl/schaatsen/6418910/jilek-schenkt-thialf-een-fraai-wereldrecord-zelfde-wil-om-te-winnen-als-kramer.html",
+    "samenvatting": "Een twintigjarige Tsjech gaf zaterdag een fraai sinterklaascadeau aan Thialf. Metodej Jílek schaatste op indrukwekkende wijze naar een wereldrecord op de 10 kilometer. \"Zijn wil om te winnen doet me denken aan Sven Kramer.\"",
+    "datum": "2026-12-05T19:24:31.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/rn7xsi0am8ap_sqr256/731/2/2360/2360/jilek-schenkt-thialf-een-fraai-wereldrecord-zelfde-wil-om-te-winnen-als-kramer.jpg"
+   },
+   {
     "titel": "Boodschap Van Bronckhorst over urgentie van winnen kwam niet aan: 'Snel omdraaien'",
     "normalized": "boodschap van bronckhorst over urgentie van winnen kwam niet aan snel omdraaien",
     "link": "https://nos.nl/l/2642460",
@@ -1286,7 +1295,7 @@
     "titel": "Oranjevrouwen plaatsen zich voor WK in Brazilië na nieuwe zege op Slovenië",
     "normalized": "oranjevrouwen plaatsen zich voor wk in brazilie na nieuwe zege op slovenie",
     "link": "https://www.nu.nl/voetbal/6418905/oranjevrouwen-plaatsen-zich-voor-wk-in-brazilie-na-nieuwe-zege-op-slovenie.html",
-    "samenvatting": "De Oranjevrouwen hebben zich zaterdag geplaatst voor het WK voetbal van 2027 in Brazilië. De ploeg van bondscoach Arjan Veurink won in Stadion Galgenwaard met 3-0 van Slovenië. Het Nederlands elftal gaat zo voor de vierde keer naar het WK.",
+    "samenvatting": "De Oranjevrouwen hebben zich zaterdag geplaatst voor het WK voetbal van 2027 in Brazilië. De ploeg van bondscoach Arjan Veurink won in Stadion Galgenwaard met 3-0 van Slovenië.",
     "datum": "2026-12-05T18:47:52.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/z6yxjzgal00f_sqr256/1872/0/3998/3998/oranjevrouwen-plaatsen-zich-voor-wk-in-brazilie-na-nieuwe-zege-op-slovenie.jpg"
@@ -1295,7 +1304,7 @@
     "titel": "United boekt eerste competitiezege sinds augustus na uitstel door busblokkade",
     "normalized": "united boekt eerste competitiezege sinds augustus na uitstel door busblokkade",
     "link": "https://www.nu.nl/voetbal/6418913/united-boekt-eerste-competitiezege-sinds-augustus-na-uitstel-door-busblokkade.html",
-    "samenvatting": "Manchester United werd zaterdag lange tijd tegengehouden door boze fans, maar bezorgde de eigen supporters later op de dag alsnog reden tot juichen. Nadat de spelersbus zich een weg door de menigte had gebaand, won United van Coventry City: 3-1.",
+    "samenvatting": "Manchester United werd zaterdag lange tijd tegengehouden door boze fans, maar bezorgde de eigen supporters later op de dag wel reden tot juichen. Nadat de spelersbus zich een weg door de menigte had gebaand, won United van Coventry City: 3-1.",
     "datum": "2026-12-05T18:38:50.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/lpxxeo1aa9ji_sqr256/772/0/4516/4516/united-boekt-eerste-competitiezege-sinds-augustus-na-uitstel-door-busblokkade.jpg"
@@ -1391,13 +1400,13 @@
     "foto": "https://images.cdn.nos.nl/7/F/S/U/X/g/bQYsUtVRSPky9uq8TyeS2TPgbf53jDRjswKQe6x/0x0x4000x2250-1024x576.webp"
    },
    {
-    "titel": "Live | Eredivisie | AZ en PSV warmen op voor kraker, NEC leidt met 0-3 bij Sparta",
-    "normalized": "live eredivisie az en psv warmen op voor kraker nec leidt met 0 3 bij sparta",
-    "link": "https://www.nu.nl/voetbal/6418892/eredivisie-az-en-psv-warmen-op-voor-kraker-nec-leidt-met-0-3-bij-sparta.html",
+    "titel": "Live | Eredivisie | Mijnans zet PSV op voorsprong bij AZ en valt snel uit",
+    "normalized": "live eredivisie mijnans zet psv op voorsprong bij az en valt snel uit",
+    "link": "https://www.nu.nl/voetbal/6418892/eredivisie-mijnans-zet-psv-op-voorsprong-bij-az-en-valt-snel-uit.html",
     "samenvatting": "Goedendag en welkom in dit liveblog! Mijn naam is Nemo Schillemans en hier hou ik je op de hoogte van de vijftiende speelronde van de Eredivisie. Veel plezier!",
     "datum": "2026-12-05T14:54:22.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/vs0xdc9aupsi_sqr256/1182/0/2361/2361/eredivisie-az-en-psv-warmen-op-voor-kraker-nec-leidt-met-0-3-bij-sparta.jpg"
+    "foto": "https://images.nu.nl/m/4flx5cdazgsu_sqr256/688/0/5504/5504/eredivisie-mijnans-zet-psv-op-voorsprong-bij-az-en-valt-snel-uit.jpg"
    },
    {
     "titel": "Tsjech Jílek schaatst op 10 kilometer eerste wereldrecord in Thialf sinds 2021",
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-05T08:31:03.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/qwpx3iza4wec_sqr256/809/2/2360/2360/merel-conijn-gelukkig-in-nieuwe-ploeg-ze-kon-in-nederland-veel-meer-verdienen.jpg"
-   },
-   {
-    "titel": "Jansen op WK naar eindstrijd 400 wissel, ook finale voor gemengde estafetteploeg",
-    "normalized": "jansen op wk naar eindstrijd 400 wissel ook finale voor gemengde estafetteploeg",
-    "link": "https://nos.nl/l/2642362",
-    "samenvatting": "Thomas Jansen heeft zich bij de WK kortebaanzwemmen in Peking als negende geplaatst voor de eindstrijd op de 400 meter wisselslag. Hij zwom een tijd van 4.04,75. De Fransman Léon Marchand was met 3.58,46 het snelst. Op de 50 meter schoolslag plaatste Caspar Corbeau, vrijdag goed voor brons op de 200",
-    "datum": "2026-12-05T08:02:02.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/C/K/6/m/a/wig3ZRzYwtjTXNE4afFNLAMXrLFitt7HL47j18B/8x120x3984x2241-1024x576.webp"
    }
   ],
   "cultuur": [
@@ -2002,7 +2002,7 @@
    {
     "titel": "Hoe nu verder met de Westerschelde? ‘Zeeland delft het onderspit’",
     "normalized": "hoe nu verder met de westerschelde zeeland delft het onderspit",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWFvUTlCaTZDQmhudnRGY01kZFowcmVTandJY19GWFNaTDdnVjRlY1BpcDdiOTRQYWxzV29XRUxmbXdib2xndURPb0NOWDRjRVBvMGNQaGFucTNsZlQzbnc2aWNWUW5VVjRTckVfbkg5eUl0M2tFaEUzZnZfUGpMZ2N2a0l2cEZjNXRaWEdkakdaRzNKNWZITXIwUkV0R3pQSWxj?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT2F6YkRtODdfY1Y3UTA1S1JlcHdSX1N4dmhkQ3YyR1diQll0WXNWNjNlNExxZmdtM2RvRkwxV2hNTnpDcjZxRXVLZDZuREUyYTc4ZFJldktDZ2lWSXZhbW9DX3c0ZlVCaVVyUmJfVkc2V21ESTdZbzJfUHkwWENEVThYLUIxeWhKUmsxQjFaRXk4aUE2cVB0Mjd2cHVrd2RqanU3UEQ2VE1KQVhCVUNxMjlEUTJKX1RNbVhZ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T09:00:40.000Z",
     "bron": "Google Nieuws",
@@ -2045,29 +2045,11 @@
     "foto": ""
    },
    {
-    "titel": "Politie onderzoekt beroving 77-jarige man in Clinge",
-    "normalized": "politie onderzoekt beroving 77 jarige man in clinge",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2NYckNVcjhISHdTeHQtb2MtWGJ0RERnVGdjNmxPSFB1R2VEVEJHRE91OFdkOUljNjJmckI3ellGWXQ4WE16TTlQNHdwSDJrNV9ZcWx4anpvRHNkMUh3MmVkQVVrQjhFVWxxc2pISjZkeHVxVzY5NGNxN192X1VNLXc5aW11M1pLSk1NMm8wZW9vcWN4?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-04T19:52:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Buurtbewoners eisen sluitend geluidsscherm bij padelbanen van tennisvereniging MLTC",
     "normalized": "buurtbewoners eisen sluitend geluidsscherm bij padelbanen van tennisvereniging mltc",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVW96VmYxejlZMndIMWhjMlFIWGZDQXNBSmkxZ0s0QURJRGw4T09MUFFRNlI5cFI3VGNqem4zS292WERna2trX0V0Q0ZaTkJpSHRwU2I3dzR2eGNuY3otVkg5MDJxQk9tXzhiN1JYS2FGeWxLb3hVb2RrcEpkQUlma2JnQzBZWEROcElhNWI0Z1FyWmdGejkza3JhNXVGQ2x3NDBoU0xpdHAxWU5nbXctT1RHVEpuX3R3Y1VGY2l3a2I?oc=5",
     "samenvatting": "",
     "datum": "2026-12-04T18:00:38.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Spandoeken moeten gemeente overtuigen af te zien van asielopvang in hotel De Elderschans Aardenburg",
-    "normalized": "spandoeken moeten gemeente overtuigen af te zien van asielopvang in hotel de elderschans aardenburg",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX2FMMlZqX25pRDJyMmE5ZlA1OVhKSWpZSFp0OWVweE02MnhBM0NHQjZiNjBfbjh2Z09BNGFYMFA4LUpGN2tUb0VlRUNuV3ZBNVhYWmhSQ2tTemtNVUY3bG90VWd6ZTRlMHFFdWZXd1o1WHhNQWQ1QnNudnUxV3AtN0ZUV2E0QUNwNV92NmI1dTVUa0JNZklOdTFrMFJvUzZ1VzI4MVBtUUhDYURmamRFeHViNERacllVa2twTkk4NzExVWc2YUdFNjZpblJoUXE5RU1DMExkS3VVZlJE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-04T17:31:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2099,18 +2081,18 @@
     "foto": ""
    },
    {
-    "titel": "Stroomnet dreigt vast te lopen door kerncentrales: ‘Alleen snel vergroenen industrie voorkomt problemen’",
-    "normalized": "stroomnet dreigt vast te lopen door kerncentrales alleen snel vergroenen industrie voorkomt problemen",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa2JNbXl4UF9mMW9WTU9OVUoyZUFxdnJGblROR0ZmMVJ1UHl0NFJjTHBib1VLUGJMUU9Pbl9KSjkzUm1ySUtrdXJGMTFScGpBQmpITTNNaDk2QTlqX3FxODI5TVpLd1R4Ylc2bTVudWxYenJkWmwtbEdMaUFwUElsWUU3R2RLbUlwU3FXUEUtM1hqTVVwekJ3R3lCLTkwUmdJOEFiUFR5d0ZtUnBvN2E5WlN2VTlNSDVrN0ppbjd6ZjluaFhzMmJuVTI2NjZsc3lHZFpOb0pnWQ?oc=5",
+    "titel": "Niet alleen Vlissingen, ook Goes kampt met groeiend daklozenprobleem",
+    "normalized": "niet alleen vlissingen ook goes kampt met groeiend daklozenprobleem",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZW1oY3EybzE4R0ZEaXhXejc4MzUta0FoYkZRd2tpNGE5cUtOUGtOcDYzWHFoZUxyR1ZicXJtTFRENEJHWDYzTG9sNFdjYnhWU3picUhmQXNBaWhOQlJQUVZKdEJwZXdvNzdNVEFEeEpNbTRHNzR5Rm5fQVg4YkhnSGFaYW53MVRNOUZXVklHZmg2YnRYUFl0Z2FncTViUk9kYlpQMHJjeXozN2VDM1hwY2VB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-04T16:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Niet alleen Vlissingen, ook Goes kampt met groeiend daklozenprobleem",
-    "normalized": "niet alleen vlissingen ook goes kampt met groeiend daklozenprobleem",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZW1oY3EybzE4R0ZEaXhXejc4MzUta0FoYkZRd2tpNGE5cUtOUGtOcDYzWHFoZUxyR1ZicXJtTFRENEJHWDYzTG9sNFdjYnhWU3picUhmQXNBaWhOQlJQUVZKdEJwZXdvNzdNVEFEeEpNbTRHNzR5Rm5fQVg4YkhnSGFaYW53MVRNOUZXVklHZmg2YnRYUFl0Z2FncTViUk9kYlpQMHJjeXozN2VDM1hwY2VB?oc=5",
+    "titel": "Stroomnet dreigt vast te lopen door kerncentrales: ‘Alleen snel vergroenen industrie voorkomt problemen’",
+    "normalized": "stroomnet dreigt vast te lopen door kerncentrales alleen snel vergroenen industrie voorkomt problemen",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa2JNbXl4UF9mMW9WTU9OVUoyZUFxdnJGblROR0ZmMVJ1UHl0NFJjTHBib1VLUGJMUU9Pbl9KSjkzUm1ySUtrdXJGMTFScGpBQmpITTNNaDk2QTlqX3FxODI5TVpLd1R4Ylc2bTVudWxYenJkWmwtbEdMaUFwUElsWUU3R2RLbUlwU3FXUEUtM1hqTVVwekJ3R3lCLTkwUmdJOEFiUFR5d0ZtUnBvN2E5WlN2VTlNSDVrN0ppbjd6ZjluaFhzMmJuVTI2NjZsc3lHZFpOb0pnWQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-04T16:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2171,16 +2153,43 @@
     "foto": ""
    },
    {
-    "titel": "Automobiliste rijdt lantaarnpaal uit de grond in Terneuzen",
-    "normalized": "automobiliste rijdt lantaarnpaal uit de grond in terneuzen",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOODkzdnV4Y0NCb0k0NUNaRjFOWWJyMnRLT29rNF9CRXNYRXdFZk5fQUVZTy1ZVVd5dnZqNk1tT3hkdU9zMmVHNFFicGVGRWN2aG5TcENhTlZTX3hzNU9nNzVsMFR0SGp2TlJoS1ZxNDNKcUdHYmpweXlIckN2NXBWbkVpN29YNEItQW5uUUZjV1h6RU1WM3VodjREdW9MUQ?oc=5",
+    "titel": "Forum voor Democratie in Zeeland vergaderde 78 keer in restaurants en gaat nu ruim over nieuwe norm",
+    "normalized": "forum voor democratie in zeeland vergaderde 78 keer in restaurants en gaat nu ruim over nieuwe norm",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTVNEeHRGcUtvQkp0S2pOdmVSXzU4YjFjSW80WFJmTlVPSGVFaENqck9ncF81RzFtNUFCZDRReF9vekl0bFRWQXY3X09XaVN6WXQ2bGlqblJUUTVkVE1vUVJ3b0NMcXRPWXpwSGdPalJiNHNvNkwtWk9VQXlCVDhyR0x1bktzUGJFaExPNXdvSEtTTzc0Tnk3am9heFlCSzAtWUI3Y3RfVGNfOW1BZE9UZDQzZUVURTVGaUF1NUZIcDlzWkExY0ZvakhDSmpkOTU1YmprekVyWTV5cFhBWkE?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-04T08:39:00.000Z",
+    "datum": "2026-12-04T07:47:38.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Twee voertuigen flink beschadigd bij aanrijding Zaamslag",
+    "normalized": "twee voertuigen flink beschadigd bij aanrijding zaamslag",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbkFwN0RMbENfdUhYbGlSZU5IWDNsUWRQVktRYXRvOTRmTVFmVmtPYmQ3SmFldnltdDg1VUxuaEZ0MlVmRkoyRFdzaXl6dldqN0xjVUZBTXl4YXpKREJ2WUhQT2RuaW1wbE5MMnlpNGk2a1NNbnVnNnpkOXprellsSUl5SnFSX1NQc1JwS1FiSl9RaHNaZlpOUDVocEM2RWNNWVVJ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-04T06:42:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Race tegen de klok in Goes en Middelburg: twee Zeeuwse busstallingen zijn vlak voor de start nog een bouwplaats",
+    "normalized": "race tegen de klok in goes en middelburg twee zeeuwse busstallingen zijn vlak voor de start nog een bouwplaats",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTXBUV0RyQkFDaHRQUC1Rc1JLOXhjdUtvVXEySXl1ZEhub0MzSFlFeFNtS1I5aDg1anpPZjhiYUpsbjNMYTd1emQ4NVJYbWtqWWRfZ3JVRzJWSVFHUkdMMDJIQU0yMG5SUk1kblg4Y2ppS3gzM0Q2SlFEV19vdEs5MmlPSE5kc1JIODNka0pLNE5hVmFlcXRwRHhvMEFwMVdiaF8yT2g4cXZUbFdGTXhxZFkzbFltLWNRRHZkczBJV0djVEdvZEsyNVRHSEwzMUhUR3ZLOTNEcEtQZHpw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-04T05:45:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Streppel gunt Willem II&#39;ers feest na winst: &#39;Maar opa moet rustig aan doen&#39;",
+    "normalized": "streppel gunt willem ii 39 ers feest na winst 39 maar opa moet rustig aan doen 39",
+    "link": "https://www.omroepbrabant.nl/nieuws/6037558/streppel-gunt-willem-iiers-feest-na-winst-maar-opa-moet-rustig-aan-doen",
+    "samenvatting": "Eindelijk is het Willem II gelukt om te winnen in de Eredivisie dit seizoen. Jurgen Streppel is logischerwijs blij met de overwinning tegen Feyenoord (1-0) en geeft zijn spelers vrijheid om het te vieren. Zelf moet hij zondag fit zijn voor het Sinterklaasfeest met zijn familie. Ook keeper Karst de L",
+    "datum": "2026-12-05T19:12:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjIxOTQtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1ReXphZVJjU2Q3RnZZSjViVFp5VUhmbDB2MHNXNXBYb1dvV3RUS2YxNUM4JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
    {
     "titel": "Stroomnet vol: provincie zoekt oplossingen voor extra elektrische bussen",
     "normalized": "stroomnet vol provincie zoekt oplossingen voor extra elektrische bussen",
@@ -2360,15 +2369,6 @@
     "datum": "2026-12-05T05:00:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjA4ODgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0zbjIlMkJ6cGdFZXglMkJmQVE4TU81cHBXTTJNMEI5MEVjTnlsVzF1biUyQmNhNUs0JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Josje Huisman weer op het podium met K3: &#39;Het was huilen, het was lachen&#39;",
-    "normalized": "josje huisman weer op het podium met k3 39 het was huilen het was lachen 39",
-    "link": "https://www.omroepbrabant.nl/nieuws/6037520/josje-huisman-weer-op-het-podium-met-k3-het-was-huilen-het-was-lachen",
-    "samenvatting": "Josje Huisman stond donderdagavond voor het eerst in jaren weer op het podium met K3 tijdens de Studio 100 SingAlong. De in Heusden geboren zangeres vervangt tijdelijk de Vlaamse Hanne Verbruggen die met zwangerschapsverlof is.&nbsp; &#xD;&#xA; &#34;Moeilijk in hapklare brokjes uit te drukken hoe he",
-    "datum": "2026-12-04T21:24:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjE3OTctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1QTEo2JTJGeW14VmhlVWRmeWVpYkZKdGl4ZyUyQmlLSEtkcUEyUkFybWZNM2R4ayUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
    },
    {
     "titel": "Een mijter, pepernoten en blije koppies: Sint bezoekt zieke kinderen",
@@ -2562,11 +2562,11 @@
     "foto": ""
    },
    {
-    "titel": "Hardloopwedstrijd Den Inkelcross keert terug",
-    "normalized": "hardloopwedstrijd den inkelcross keert terug",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFU2OEtoUmRZWmJKRHBLRC1MSVpPd1ZWTmhYY3ExVnVYODNXTEVNWlhIcGZIN0FNMDBMOU8zRkNzS3RweWFkZXV6dUlWdi1LYm9vVXFVSjJIQ0ZCNUhBX0lMUnFjUTZWRmNwNEQ1d1BseGNWTVVDWWcyb1I4QzJEUlJiZnl4b3hWT3E4cmhyUC0yZDV6b19mZWRaaw?oc=5",
+    "titel": "Ongeval met letsel op Goesestraatweg in 's-Gravenpolder",
+    "normalized": "ongeval met letsel op goesestraatweg in s gravenpolder",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOak83Rlh1X1FvS0RkVUVVT3JSaTd4cV9lX1B1Tk1PazEzQjNyMk55QlVaWEJZQlU4cFpqU1VVQVZWU0VSc3VkdU90SlhRakJFbU9ieVFfck1ZLWZLN2JOUHRZMnlSMjNGWWc0cUJIUkhEYzEtb25NaDVmcEY4SUVfeWxweW1FaHdXeVd1Umd2dldJS2o2MEhzbzBVRHNCX2pQSXhZ?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-27T14:04:00.000Z",
+    "datum": "2026-11-27T15:45:52.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2576,15 +2576,6 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmo1UmtFamRCUkI2Z3ludU1yRFNRX0diZnViOU1RTl96X1JNUG5EbThNVXk1WWcwemJMcU9jTy1Cb3o1c2FmWGNib2pIVkQzRTBqZU5wVnN3VHFLaFVVU09BTU1Ja2Z3cHVGWEYwcnR6UmEtTXF3RnFUYzJEbk9HSGY1aFNZblBNTVlxY3pxYWNuQm9rcWQ0S0Z6SzB6SnEwanhLQXk2aDBqbk5ZRXZFek5n?oc=5",
     "samenvatting": "",
     "datum": "2026-11-27T11:10:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Omwonenden horen brom- en fluitgeluiden van hoogspanningsinstallaties in Borssele",
-    "normalized": "omwonenden horen brom en fluitgeluiden van hoogspanningsinstallaties in borssele",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXdLZHdrOVY3TmN6T0czUy03NGJxMDMxU2Z0VFhSRjk3YTBhMkYzcU1QSl9heTFXTk4wS1JEUVI0WkIwdWQ0cjE4VHB2Wkp6LXF0V0RScldibVA4Ulc4cHBaQTJsazRKTk1Gbmxnd0o4c3ppamdUakZFbHFwYWczbzR3cXdQbHJJMFZseUlzNFlVTHVrOTMwN2F5U2VnRXJpa3JSMnhLaUVRNFVNSnhleEFXRkRPaEU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-27T08:16:41.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2665,7 +2656,7 @@
     "normalized": "jeugdzorg in borsele 11 procent van de jongeren krijgt hulp",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRWxtWGpzNG1tRl9YR0I2eDBmT1Z2a1hNd01CcW5yQmZSaXZxRUtCWTFJSk9HTzQ2OTlTTWZ2VW5RbElyQkVFeFBPUkFDYjB6NlI5aGlBMkhwTVNwOFNGVnJXQjFUQkZJcXcwejhvXzU1R2lJR2JMVGdpal95QnMxRXRTdFozYllGZGIzWVlpRTNKR0lzbnFUbU4zLXg?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-20T08:00:00.000Z",
+    "datum": "2026-11-20T16:29:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2675,6 +2666,15 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXRBY3U3Y0x1VjVwRFlOamVVQ1pvUVgzZVU1UDRtcllOZ0xmcUdnSVE5NHpad1M5R3FKWDhiMDZHOGRsUE1Fbk9uU2RVdlcwcDVMZTZTTHBrejdCLVRiUkRib1ZBaVFqTHRJOTNBWllCM0taeWJUQkVLbDJnY2FlS1U2MDJ5dXpUcnhrOXI0Slo5QjVRNldrX1BUWVdMRDJWYlBnenRYZDd1SGdjMUF0YWpURQ?oc=5",
     "samenvatting": "",
     "datum": "2026-11-20T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Politie vindt mogelijk drugslab in schuur waar brand uitbrak in Borssele",
+    "normalized": "politie vindt mogelijk drugslab in schuur waar brand uitbrak in borssele",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2Z6SUlXZG1yb2JFbE5jS2NtWDg3aS1LQWx5Sl81Q1k2U3ZQVzM3MzRNcHNzWWxJVmlhdDhWTjZvUjBUYmx6NFlFQTE4b1h0QTZnNTlvYU9FMmg4eERyLVpvZDJhZmdYcU1kaGNNM1NmZnRpTEZiQVFqVk5GR2thWXlNZ1pZV1dOODZVSElFQS1QZkQtMk1MUTROQUlLS2JsNzZVVTd3clkxYzdWWnc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-19T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2710,7 +2710,7 @@
    {
     "titel": "Eintjeszand en Kwedamme: Borselse plaatsnaamborden worden voorzien van dialect",
     "normalized": "eintjeszand en kwedamme borselse plaatsnaamborden worden voorzien van dialect",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkMyN2ZtdjluakxwVE81N3pHdmFqODM4bG52U19zUnZRRjVyYl9rakMzakllRlh1U2xYcElfTHhVX1o5Z2xLTXh4NlRHUXd3S293YXhfMk95UlFJak50dGRZaHp4bXNfLWxHeFVoNUlHcTJlRllWNUE4aGZ1Ti1FNmRiSVpnQ2VMenFQZEJtcGFHb0s3VXp0ek9jSXNNQjRmbk1TUVlnTVhtUng1YWRqM2FVTTA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeURLTDZEZ29sTHF4cTNZRVFTWTJ2LWpVV25XanA1TlVzSHZ2QXNJS04zS05SdnV4WERFd1FON2M5OWc2TDhCclFIOUVuSGd6ekh3TTdhSHNqOWlZSi11YlVnTlZ3OVFqY2NUSTBYWnJPNUJhZllTNHpLY0xRQVVHakRhQ09ZWUJBQ1FYOWZzczRlTUs4QVNDYUNDcUl1Ukc2NlhaNFgtUW9JYnhQaHVzUEVCMA?oc=5",
     "samenvatting": "",
     "datum": "2026-11-28T20:19:59.000Z",
     "bron": "Google Nieuws",
@@ -2989,15 +2989,6 @@
     "foto": ""
    },
    {
-    "titel": "Column Ewald Sieben: Vicieuze drugs cirkel",
-    "normalized": "column ewald sieben vicieuze drugs cirkel",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNHRDRmhVbFdTYnhTNjFvNGw3c1RGVGVJVzYxSjdFT2JIWmZ5YjMtUllKbEl4b3hnRFB5VEs3Q0lVZTI3UGxMYU5OaGwwZGlTRWZDNDJjcE1CRGgzSkhTZl9QVzJEbDdLSU5sYVFLenhnYkpkZkQtb2MzcnlTRzBSSVI3ejVMMEpfWFp1Y3dnSWNocWR0RHcyTEpR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T07:03:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Brabantse Nathalie (45) gaf haar giftige relatie telkens een nieuwe kans, tot een geweldsexplosie alles veranderde",
     "normalized": "brabantse nathalie 45 gaf haar giftige relatie telkens een nieuwe kans tot een geweldsexplosie alles veranderde",
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ0VUZVpneWk5SlRWRFZmQUg3Z19oUHFWOVlMdzJlNnJfNmpuaF9qWFhBY2hsY19kT19iNGdXcFNrOTR1UXNYUEhvUnBCUVJfMGQ3NWRXNGVKQ0J6VUxfQjl3Qy1ETEV5NnhmZlBVNjUweHdyd1ZNMWtBTWhpbnJBUkxyYl91U3RXX0o0UnJQVU9uMGQ1V1c1WTVNRVZpRWhzYmtHc2F2aDhJM1lBN3ZlcEt3NGpnWm53eGRLMGlLNWpmdWExclpHN0wxbWNneG1BME9ueFZHbEdmcWdtTkMya2V1TWY?oc=5",
@@ -3093,6 +3084,15 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMi1MVVJMTmNxQjRMVUU1U0J1YVN1aWg2TkE1RGktY016QXM2S3Y0SVdKTG41dk0td0hHaGhYM0pEZDNGeEtIckw0Q2tDbXpZZkdteUhzX1FMX0NNVGdaMGc0Smw0bFctS1dTZDEzalpJRHVxN1FzYzk1MG1tQURTc044R2pBbFMzZUZYaTdGMkZqbFQyVXhISV9nVlFWX0RtRjJPRXRDbWR2U3Ro?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T19:22:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Gemeente Roosendaal en HZ University of Applied Sciences stap verder in samenwerking voor de toekomst van Ad-hoger beroepsonderwijs in Roosendaal",
+    "normalized": "gemeente roosendaal en hz university of applied sciences stap verder in samenwerking voor de toekomst van ad hoger beroepsonderwijs in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRV85V1I5VGVCMDFHb2FPUDREcnFTbVFuOXJJWHFONzA3RDNMeXFCdElQSE5aU2poa25TY2lBVldsclZvbEhPVEVqOG1CbHVPbVY1bHl0OWJfZnNZUS1IZHY3NlBYbVM1eVN5Q2gtMXFYT3RObGdDWjhsZ3VSeVJJNWhrT29NanBDdk5OWi1hMG9rNFJNalJ5UGxsV21kSmJmZGF1N1B0a2VnZ0RudXl1a3NkcS1WMjhkdXJmQ1AyTjhENWFnMzFsZVB3ZV9YdGxaTjJMcXo2ZmcxYUQ3RXZQY2JWWC1MR2U2dWQ1Qi01STVZVUE2T0JURWVKQU1qS2sxQ2ZlT183MjFpV00?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-03T16:04:52.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
