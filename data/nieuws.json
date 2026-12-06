@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-06T21:46:59.124Z",
+ "gegenereerd": "2026-12-06T22:12:19.022Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Bij Straat van Hormuz neergestorte Amerikaanse F-16 werd geraakt door eigen vuur",
+    "normalized": "bij straat van hormuz neergestorte amerikaanse f 16 werd geraakt door eigen vuur",
+    "link": "https://nos.nl/l/2642651",
+    "samenvatting": "De Amerikaanse F-16 die twee dagen geleden neerstortte in het Midden-Oosten, is neergeschoten door een ander Amerikaans gevechtsvliegtuig. Dat blijkt uit het voorlopig onderzoek, meldt het Amerikaanse leger. Het leger spreekt van \"incorrect targeting\", het verkeerde doel kiezen. De piloot kon zich m",
+    "datum": "2026-12-06T21:57:13.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/G/U/i/Q/t/SLwbLvzeypVi1FcbBjw5JyPxhXTCLCiALY4zuB4/98x161x2784x1566-1024x576.webp"
+   },
    {
     "titel": "Ophef na executie Fort Hood-schutter: journalisten beschrijven laatste momenten",
     "normalized": "ophef na executie fort hood schutter journalisten beschrijven laatste momenten",
@@ -38,15 +47,6 @@
     "datum": "2026-12-06T21:16:06.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP061226118-1.jpg?itok=SL5MGJMg&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "F-16 die bij Straat van Hormuz crashte werd door eigen troepen neergehaald",
-    "normalized": "f 16 die bij straat van hormuz crashte werd door eigen troepen neergehaald",
-    "link": "https://www.nu.nl/midden-oostenconflict/6419003/f-16-die-bij-straat-van-hormuz-crashte-werd-door-eigen-troepen-neergehaald.html",
-    "samenvatting": "De straaljager die vrijdag bij de Straat van Hormuz neerstortte, werd onterecht aangevallen door een vriendschappelijk vliegtuig. Bij de crash gebruikte de piloot de schietstoel en overleefde daardoor de aanval.",
-    "datum": "2026-12-06T21:00:31.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/krkxizxafbb4_sqr256/906/0/1931/1931/f-16-die-bij-straat-van-hormuz-crashte-werd-door-eigen-troepen-neergehaald.jpg"
    },
    {
     "titel": "Handbalster Malestein maakt achthonderdste doelpunt in Oranje",
@@ -548,13 +548,13 @@
   ],
   "buitenland": [
    {
-    "titel": "F-16 die bij Straat van Hormuz crashte werd door eigen troepen neergehaald",
-    "normalized": "f 16 die bij straat van hormuz crashte werd door eigen troepen neergehaald",
-    "link": "https://www.nu.nl/midden-oostenconflict/6419003/f-16-die-bij-straat-van-hormuz-crashte-werd-door-eigen-troepen-neergehaald.html",
-    "samenvatting": "De straaljager die vrijdag bij de Straat van Hormuz neerstortte, werd onterecht aangevallen door een vriendschappelijk vliegtuig. Bij de crash gebruikte de piloot de schietstoel en overleefde daardoor de aanval.",
-    "datum": "2026-12-06T21:00:31.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/krkxizxafbb4_sqr256/906/0/1931/1931/f-16-die-bij-straat-van-hormuz-crashte-werd-door-eigen-troepen-neergehaald.jpg"
+    "titel": "Bij Straat van Hormuz neergestorte Amerikaanse F-16 werd geraakt door eigen vuur",
+    "normalized": "bij straat van hormuz neergestorte amerikaanse f 16 werd geraakt door eigen vuur",
+    "link": "https://nos.nl/l/2642651",
+    "samenvatting": "De Amerikaanse F-16 die twee dagen geleden neerstortte in het Midden-Oosten, is neergeschoten door een ander Amerikaans gevechtsvliegtuig. Dat blijkt uit het voorlopig onderzoek, meldt het Amerikaanse leger. Het leger spreekt van \"incorrect targeting\", het verkeerde doel kiezen. De piloot kon zich m",
+    "datum": "2026-12-06T21:57:13.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/G/U/i/Q/t/SLwbLvzeypVi1FcbBjw5JyPxhXTCLCiALY4zuB4/98x161x2784x1566-1024x576.webp"
    },
    {
     "titel": "Eisenkot heeft Israëlisch minderheidskabinet rond, einde premierschap Netanyahu dichtbij",
@@ -1002,13 +1002,13 @@
   ],
   "economie": [
    {
-    "titel": "Toeslagenouder wanhopig: 'Mijn kind is thuis, maar voelt alsof ik hem kwijt ben'",
-    "normalized": "toeslagenouder wanhopig mijn kind is thuis maar voelt alsof ik hem kwijt ben",
-    "link": "https://www.nu.nl/economie/6418764/toeslagenouder-wanhopig-mijn-kind-is-thuis-maar-voelt-alsof-ik-hem-kwijt-ben.html",
+    "titel": "Toeslagenouder wanhopig: 'Mijn kind is thuis, maar het voelt alsof ik hem kwijt ben'",
+    "normalized": "toeslagenouder wanhopig mijn kind is thuis maar het voelt alsof ik hem kwijt ben",
+    "link": "https://www.nu.nl/economie/6418764/toeslagenouder-wanhopig-mijn-kind-is-thuis-maar-het-voelt-alsof-ik-hem-kwijt-ben.html",
     "samenvatting": "Het achttienjarige kind van toeslagenouder Yasmin* zit al wekenlang op zijn kamer met de deur op slot. De erkenning van de rechter vorige week over het falen van de Staat verandert daar nog niets aan. \"Het voelt alsof ik hem kwijt ben.\"",
     "datum": "2026-12-06T17:36:54.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/tbrxukuan80s_sqr256/429/0/1080/1080/toeslagenouder-wanhopig-mijn-kind-is-thuis-maar-voelt-alsof-ik-hem-kwijt-ben.jpg"
+    "foto": "https://images.nu.nl/m/tbrxukuan80s_sqr256/429/0/1080/1080/toeslagenouder-wanhopig-mijn-kind-is-thuis-maar-het-voelt-alsof-ik-hem-kwijt-ben.jpg"
    },
    {
     "titel": "Meta verwijdert anderhalf miljoen accounts van Australische kinderen",
@@ -1274,6 +1274,15 @@
   ],
   "sport": [
    {
+    "titel": "Mourinho haalt maar weer eens uit naar VAR: 'Elders was hij koffie blijven drinken'",
+    "normalized": "mourinho haalt maar weer eens uit naar var elders was hij koffie blijven drinken",
+    "link": "https://www.nu.nl/voetbal/6419006/mourinho-haalt-maar-weer-eens-uit-naar-var-elders-was-hij-koffie-blijven-drinken.html",
+    "samenvatting": "José Mourinho heeft zondag opnieuw kritiek geuit op de arbitrage. De coach van Real Madrid vindt dat er met twee maten wordt gemeten. \"Bij een andere club was de VAR lekker koffie blijven drinken.\"",
+    "datum": "2026-12-06T21:57:23.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/tpoxngbaqc1p_sqr256/594/168/1297/1297/mourinho-haalt-maar-weer-eens-uit-naar-var-elders-was-hij-koffie-blijven-drinken.jpg"
+   },
+   {
     "titel": "Handbalsters verliezen tweede groepsduel op EK door dramatische slotfase",
     "normalized": "handbalsters verliezen tweede groepsduel op ek door dramatische slotfase",
     "link": "https://www.nu.nl/sport-overig/6419002/handbalsters-verliezen-tweede-groepsduel-op-ek-door-dramatische-slotfase.html",
@@ -1289,7 +1298,7 @@
     "samenvatting": "De Nederlandse handbalsters hebben zich bij het Europees kampioenschap nog niet geplaatst voor de volgende ronde. De ploeg van de Zweedse bondscoach Henrik Signell had in het Tsjechische Brno genoeg aan een overwinning op het bescheiden Oostenrijk om het hoofdtoernooi te bereiken, maar liep tegen ee",
     "datum": "2026-12-06T21:26:20.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/A/t/j/u/4/gavNuige6ScM1P2u47C54dbJV5cGFwS4xFBYRzR/169x30x3824x2151-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/6/G/U/U/N/q/mWLxBXef8z4AFBMyGDRW6WpwwTgoT2ZBgmm2wg2/5x124x3936x2214-1024x576.webp"
    },
    {
     "titel": "Golfer Luiten overtreft met derde plek Sun City meteen beste prestatie vorig seizoen",
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-06T15:19:22.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/5/Q/o/q/v/C8QAgWBs9cEowWTgEq88qUU11upGJ8jSmJg69Nn/0x417x4000x2250-1024x576.webp"
-   },
-   {
-    "titel": "Verstappen tweede en Red Bull derde: bekijk de eindstanden van F1-jaar 2026",
-    "normalized": "verstappen tweede en red bull derde bekijk de eindstanden van f1 jaar 2026",
-    "link": "https://www.nu.nl/formule-1/6418973/verstappen-tweede-en-red-bull-derde-bekijk-de-eindstanden-van-f1-jaar-2026.html",
-    "samenvatting": "Max Verstappen is dit jaar als tweede geëindigd in het Formule 1-kampioenschap. Bekijk de eindstanden.",
-    "datum": "2026-12-06T15:15:16.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/am1xhc7asl5j_sqr256/1258/0/3644/3644/verstappen-tweede-en-red-bull-derde-bekijk-de-eindstanden-van-f1-jaar-2026.jpg"
    }
   ],
   "cultuur": [
@@ -1919,6 +1919,15 @@
     "foto": ""
    },
    {
+    "titel": "Man (49) nog steeds vermist in Terneuzen; politie deelt foto en familie doet oproep",
+    "normalized": "man 49 nog steeds vermist in terneuzen politie deelt foto en familie doet oproep",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa2gtdkFSMlllYjM1bFZDb3ZUVEJYQ2ZndDk5R3NJWG1mRVhjcVFZTU9hSjVfS2xTeDRfUGdSc3JzLUJ1RmRZc1lMYTRKcHVaNTRkSVR1MGVkMnRTRllfdFVITVNQYWlXa2o0U2d0UUNfNHRzdHhncGNwZGloMTZnS1dtaUQ0djVOU2FSYXZXNV9RdHE4cVA4dTVjcTJPaTFMbUl1MGRkLVVYRThpS2JESlR2bUlrZjhHX1hrZm5NeXB6Qk0?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-06T16:04:02.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Duizenden mensen struinen langs fraaie lichtkunst in Zierikzee, maar er zijn zorgen over de toekomst",
     "normalized": "duizenden mensen struinen langs fraaie lichtkunst in zierikzee maar er zijn zorgen over de toekomst",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeFRXR2lvNFhSVlFDMUxIMHVBa1VnQjl0bVVTOFB2VDVtRnlVX05JWEVSSmx2eHJrdmNWSUxaUDlVT2psLWxuYTFXZjlOc2hVYWhMUjFqM2NGTFYzZzVpSjd5YlQ0c3AzTHBOVmQxb1FnbTh3ZWoyYlV6bzZhemtoMnJMeXRsVHpTUFpiUmU2MnlvdG54TS1xY2o1Rlpvb3piRE1HbTRTUmVvLTRVbnBETFdUY1RQLXpHLVN0akpqOFpDSjFsdlFaaE5ISF90SGJxR0EyRVNNVFFDa3JwREN4UzZR?oc=5",
@@ -2149,15 +2158,6 @@
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeXFKaHV1SndSSzJuU2txdWRGd3NZUDZJR3p0WWFnX3Q5VUYzMkducGs3MFNxb0dhMVRRSE1NQlFYQndoVmVXVWJHbzkyQU1wRHRodEthb3RWeGtqd1RDM2xVRkt4ZHppVC1wS2syT2NFSnFDVTE3NlVxeEVtYzB2aHBqQWJyVkxGS3d4TVpra0diaC1sdTRna0tSZTEtSktyOVRyTVZKa3d4OU1PWGpObjgwcEhneXU5blBLR21FWQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T18:59:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Rookgasexplosie in pelletkachel Cadzand",
-    "normalized": "rookgasexplosie in pelletkachel cadzand",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT0hjbTQ5YjFWX2Nfb0tkZFRBX0wyeEE2cXQtUjg1REFGQ2FFdmpxeHlqUXpDTUN1S2tDQnQtQm1PbVZQV3lTc2NXWW0tRFk0RkR3Zl9hR3V2S3dnTUhOeHladnkyLXBvaEtXVkp5dW5uWGQyQllUTExmZUg0UUFLRlJCMmk?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T18:27:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2474,7 +2474,7 @@
    {
     "titel": "Filmmaker Pien Vroonland wint Zeeland Refinery Cultuurprijs Borsele",
     "normalized": "filmmaker pien vroonland wint zeeland refinery cultuurprijs borsele",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVW5uV3VNN2J6WXJfN0dCN0pGU19xai02NDZmNWVJUHFfTWNSa1ZRMU9sSHZGcXpmWjJOaDhrNFIxbkdJOTFsVTlGc3hsT1dkZVJJYUtONlFrbnR0X2tqaXM1YkdLQ0pPVGJGSUo1WGF1Wlh5UFF5bl9EbFNrcDQ4cnd1REk1R3BaSnR3cTB3ZGNSUkpNYmJnbHRsdHJkdVRZaVVTaWtXQQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2dwYjVfRVoxdThnR09qUEFzZGk1MEkwTlllcThmUmZpN2RFcVJ1MHB3OTM1U0RQVWpkM3VrdXpEejd5ZVBsSWhhR0JYbzVsQ3VlX1AzT1VKeEhReG5lZVU4a2hXVlpuNlN1V3dQRjljR3lLTW9fMjhvYjRjRDRLSkFJblFKMkl3Vy14dVV0X0dmTU5ibzlYczByWEphaUlLemppTHF3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T10:53:29.000Z",
     "bron": "Google Nieuws",
@@ -2519,7 +2519,7 @@
    {
     "titel": "Inwoners gemeente Borsele kunnen zaterdag bestelde boompjes van uitdeelactie ophalen in Heinkenszand",
     "normalized": "inwoners gemeente borsele kunnen zaterdag bestelde boompjes van uitdeelactie ophalen in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0pFOWNGeElLcDdDWmdNZzBCY0VvblZXMklTSlZoXzRfMDRqcFBwa0ZVN0VIQ2RHbmZJelBLcEg5aVFHRFdUeXF5M3Jmd0poWWFFMW1aV2I3dlN1OWFOc3Rzby1FQS1HVjl4M0lFdVEzUWx3R0Jxc2FwdkJzSGF3cjh0RG5kX3ZTV2FEd3NSaVJCalYxenJCUjRsMXFvOU1SUzVWc0hQM2oweDJIa1ZXdEZxTFFKcl9mUWFqYWlQSlJEYmM1U2liSTFTUkxlUFQ0WVE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLUtfbXdqTTl6cVNNX1pnSk41ME5kM1N3VnRyU1pDaEZsYzd3YU9PQWY3enhXMlVFQ1UzYnBUUDBSMEI1czVnNW5WSklRaE4tdEdHZDdnQWQxY09PYnAyRUowaXBJMjhmZGp6Y1VmUWFGbjdlYVdUSmpKTGN0ZV9RSllyX3M0Y1FlUTRuc0ZqN0NjLUl3eFU0NnZmaldXb2dKOUhJTzR1YXo2OE1DdExxdkIyU0dQT2oxUEhxaGg4WXFkbHNwblQyNVI1OXVPa1hLblJV?oc=5",
     "samenvatting": "",
     "datum": "2026-12-01T14:20:58.000Z",
     "bron": "Google Nieuws",
@@ -2598,15 +2598,6 @@
     "foto": ""
    },
    {
-    "titel": "Afgelopen week 14 meldingen van de gemeente over onder meer bouw in Borsele",
-    "normalized": "afgelopen week 14 meldingen van de gemeente over onder meer bouw in borsele",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnhrdHF4QTJORm1ITWJ6MHlxX3J3ZUhsazB2SC1yT1JGbm9ZTGd0R1pCZHE4TGlGaTRyZ296MHJJZENSTUt5LUJ1WDRBX1FSRk1teDVCck9RZE9XaE52VV9uOVJCMHF6SENTMVU3dmVpTGNvb25BMVNZZUphTXF1RDVUemRXNFdxeGU2MGZ4MUtRUXgwaUZjaEw2THJrSGxET1F0cTdwdW9CRm1xX3F6UA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-25T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Afvalcontainers vastgevroren: niet alle containers geleegd in Borsele, gemeente heeft tips",
     "normalized": "afvalcontainers vastgevroren niet alle containers geleegd in borsele gemeente heeft tips",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT3g4OXVJWmx4WlNNMXNjUlhrejRuN183My1CdUpfbEFPVGJFcWJYeVBMUUtEcUJBcFBoZUt3UVN1VmhxX2d2MnNVdDB1ZE5ReUZxRTJ0Mm82M3BRSHlJM1ZkeFNSbkNObF9jaXhKbnJoZUF2LWxuVFczS2VZY2JNZFdURW9uSnpwRmZSUHJZMEt2U3lTVlo5MGpPcmlPb1ZQRzdLU3BzQUZVT1NJblkySzY4OFdNZnZTU0JWc2pNNXdQTDg?oc=5",
@@ -2673,6 +2664,15 @@
     "titel": "Zeeuwse plaatsnamen en dorpswapens op komborden Borsele",
     "normalized": "zeeuwse plaatsnamen en dorpswapens op komborden borsele",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDJfS0o2WFZIWWg5RXRQZk5mcVlGamlzTk52Y1FCSDctSmJPVXNDMjFQYWRNay1ya2pteEdmRFF6MFpOcFUyaGFHSHRDbGg5cF85LUR5UXIxa2ZhcVgyMTN3eXhvbzJ1d28xal9jMGpTQTg4SnI4bXpLbFFnLWFKSFNHbEx1QXdLOGlRaDluZ0lZbGliYlhtWFJHYkpGSXU1N2c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-10T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Borsele onderzoekt verlenging noodopvang asielzoekers én moet op zoek naar plek langdurige opvang",
+    "normalized": "borsele onderzoekt verlenging noodopvang asielzoekers en moet op zoek naar plek langdurige opvang",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUWJLaTRPUDVfYjZSRHV2dF9QWm9mWHZtb1FtR3hDSXl4MHQtMHkwT3l1a0NzYkFPSlI5YW14c05MNnI3MGFPMkkzQWIyN1puSzI2ZE1XVERXMEc2M1JGMHA5c29mOWd5TUFDNmZWbndiVU1GTXJ1SDI2WFlqTjNHQnZIV3FueHpLZ1JBSF9zVGdVNi1Zd2xjWmYxLWpBT0lnY3BudWRrZDZsRmc5bVlmalZEM0drUzA1NEZkRVdXdWR0WEZRQWF5TWNCY3MzM0k?oc=5",
     "samenvatting": "",
     "datum": "2026-11-10T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -3018,7 +3018,7 @@
    {
     "titel": "Tim (9) en Luuk (13) leven de komende weken op de schaatsbaan van Roosendaal on Ice: ‘Leuk om langs alle schaatsbanen te gaan’",
     "normalized": "tim 9 en luuk 13 leven de komende weken op de schaatsbaan van roosendaal on ice leuk om langs alle schaatsbanen te gaan",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNb3p4MVZMYU0tQ1lQT1hnRlVjbWVCSThRLUk2Mmx2S195U1FsSUJJTW5JNlhiczB0S1ZTNU9ObjJQNzJQQzRTSXBqa3FMZGwyMlJuSHJFMm1DMC0zVDBwTFRKVFlQMTdoSE1naEZteWxDSHFxRE5YWjFQTGJpMjNCYVRHVEQxenhXdUxCTmZyTmJqdnMtQ2RtYjNDclJ4dkpjc0dfaXpCZ29vSktJZUJDdFJXNUt1V2Mzdm9YYjF4bjJSZElQUUVQdDdmU09BTHdMRngtWWRNUkFXVWhlZ0RqMURtUGo5VGp0cVBVVEV5RTY5SVRINEFR?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV2d0Q3ZGd0tadU1sWVBYc0MwYlo2MVFET01wV1BROTRmYjJfandXUWxuazhIWHcwOG83cE1XR1FZMzVKMzhLYnFGZC1LOUhNeEo1QkhSYTFYd0VhZTFFS2lMaWpsTXJweUMwbTZXbjQ3QnJ4U19YZ2NwTmpudVoyRlRGdjhDallZTVNFRFVqNDJxYmRpVG5qdDJNN3A4Yi1ZbE5IZ2lBOTJ5LWhHeV9QSURZd2dSVWtPRFowa0xFWUZIeVVidGtBelZGem9iUHhEcW52cHM2cXRkZzRibU5HMDBNa3N5SHZtOHk1bDBkaw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T18:31:09.000Z",
     "bron": "Google Nieuws",
@@ -3045,7 +3045,7 @@
    {
     "titel": "Avans gaat weg en Hogeschool Zeeland neemt Ad-Academie over, maar hoe nu verder? ‘Aan HZ zal zeker huur gevraagd worden’",
     "normalized": "avans gaat weg en hogeschool zeeland neemt ad academie over maar hoe nu verder aan hz zal zeker huur gevraagd worden",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOX05EUzZVUFg5S050ZDlPN01iUkR6SHg3bVNNSnYwbTg3aWlaQ2c1cnpiT0ZCcXZtX1VaTk9OWEVzQWxWcEdab0FHU3NEMy1FS1BQRm1PVFZxTGdDUmNRNzRrOUs1UzRwRUkzb1JxT3NiU1pzY2pPam1HLVFVZ3V1VWFZQ01mMHNVTnl5VkpZVmU3eHlmUnc3a2VzS3dLYktBVUFibklXcHQxcE03R1pjdnctVWFyZ3dQRExxT05iQkpTcU5kSGU5WDd2OTMtd3dvaEsza1RkZmg0cEIwTlBETGhDZ0JUMTV3X0ZWTnJwS25wcnc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOR1o2eVdJeUhUYUNrUTlDUDM0YVI0WTNFSEFQMURyTVZIaVlWcUVHTkhMSWpyQllJQnkzWUFxQmxENi1YZm15VFMzM3ZvTnVpR2pMQXN4R2pNaUtIanhiaktVNFpnaG1ZcHlDVEFLNWtxUElZMXVEelczZXVpWE9UanVnOEVXQU9mNUdtSFJDQ0N6Y0lCaU1nLXp2M1N2cmhVOE5uR0ktc25wUGt0alVVdWFYVkF6Z3Jrdmw3UzRHX3V2RUwxUmpsU2FrUlBLQTdRWXpGbS1XYnBsdTAydzhCaTZ6bU9wdlJ6a0lj?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T08:30:00.000Z",
     "bron": "Google Nieuws",
@@ -3124,15 +3124,6 @@
     "foto": ""
    },
    {
-    "titel": "Vergunning verleend voor woonwagen op Lariksberg in Roosendaal",
-    "normalized": "vergunning verleend voor woonwagen op lariksberg in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHZLU0RoSEVRdkpick05b1l5Ynk3cWNfVTlNTjlwaHhOMC1MMS03Mjk0REkydTZYWTVwSkFVYmhTMkMtTFNZZU9pTDlQS2NVUi16WTh0c25JTW83LWo1bzEzSjYtbHJjMVR2b2tBQ2xuM19UMENQdk53MjBPYjdhSDlkMC12SlRMd3d2Rk8zVDZFc2lYUTYweGk0dUtaWHlnNC11c1ZoR25idw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-04T08:09:05.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Tankstation Gastelseweg Roosendaal na bijna tien jaar BP terug bij Shell",
     "normalized": "tankstation gastelseweg roosendaal na bijna tien jaar bp terug bij shell",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSWlxUEw2LVV5WjNFM3lCRnU4a1p4UTlQclptU08zNDUzVUF5LVFfNWZyNnRJYndSalNFNUdWNlNMYUNvTFFoRkdqSFhKZEFQNm1JcXh6dXpYWXViMDlRRjMxS3NFdTg0bTkxLVhZNlJWemFnZ09vcFgwVmRrUGxxQy1jSVBJd1JIRjItemtkQnlJMWJqejBUTm5qYWplMjNpY3VtN3MzcXl3elBJTXlHVFJoaDZpTWx2b2xhNzljamlMMWhOc3Y4UQ?oc=5",
@@ -3180,7 +3171,7 @@
    {
     "titel": "Achter de kerstcreaties van Karel (76) schuilt een groot verdriet",
     "normalized": "achter de kerstcreaties van karel 76 schuilt een groot verdriet",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ084eHdnM3B5Sk5rZDRjU2J4eWpFSzRYS3VZMmxvTDdXb1R0X3pYU0xSTXB2R3Zhdk1vdGtveHJJMTR2VWRyNGFBMVhJMVhaMnhoOEFEaTZhOGNteE55QmFxSUZLaURrLWdldjQyZlY5YzN1ZFVpNDAzOGtKQzU2enRsREZpOWtKVXZRRlVyTnhyR0owdjlTa0p0Y0hySW8zTWdRcXN5WjRzSHF1?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaEo5VERzTDZOZmhBQUttaVdGbklrYkdBa1V4c0ZRUkljcGFtTjJwVjhjU3AyVHBtazJjUlJVZ283RzhidEpQU2hWSzhrVUFMTG1XMkdiVlJIbVlQRUNwaXlFdjdXRFhRTUNHbmoyVTJlRFBJYlppcEVfQXJyRjhLVXhocFlmODhfSlVuR3JLaXhDZFdGYkVJdTlEV3NGZEk5Vjh1OVpWdHI3YUoyWWkxd2xqT1AyanNuV1ZiejloUXhzQUZWR0hMM2dTSUNYS1dGbnhXX0l3WQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T15:31:00.000Z",
     "bron": "Google Nieuws",
@@ -3219,6 +3210,15 @@
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVVhSS19odHd3S3dNWTBqSjVrdFBaMFJRUzRBTDJXVTVVVU9OWDZvbHVnUDZ3dUtqOEV4OFRXT0VWV1hUNHdRaGNXUUFKczRGQ01MRFVCZ1p0d3BnNU1wX2hsMkJHbG5JOUIxRDdZTXZYYnE3YVU5Wmt6ckhVSXZyVW84SGZ4WFZQeHhIYUhONDV5N2s3SHFxRC1XSTF6SWhNX3VNY0c1VmhRanlmQ1BoMDRfZFlyeUQtYnp0WFVDclpPc0xTbmZ5Q3NJdUdCQlE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T12:52:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Inhaalactie veroorzaakt botsing tussen drie voertuigen bij Nispen, Antwerpseweg dicht",
+    "normalized": "inhaalactie veroorzaakt botsing tussen drie voertuigen bij nispen antwerpseweg dicht",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGI5cXJ0Z3ZBMkVEcDN6QjBUX0wwYnVtZXhSRVBfZDQyNUNsdm9saFFpanlCTHQ0MXd5Q3FQcmhMQWF1cXZqQjBjdmNQdHpCUm9CU0VPSzVQNlItRGdHSHExZFF0UjJNTXNHV2IyQkpUaVR2RVFFNnVJek9uLXM1TE4tRXVaWGM0RmdrZkZzX2syWVpFNHVEVzNWa3ZkQkJaMjdLWWpDeUtCSklEUnpZTVNiQzBDMHBHelRseHA5MA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-03T12:47:20.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
