@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-06T06:33:27.953Z",
+ "gegenereerd": "2026-12-06T06:58:50.363Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Surfer overleden na haaienaanval voor Australische kust",
+    "normalized": "surfer overleden na haaienaanval voor australische kust",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669057/haai-aanval-australie-surfer-narooma",
+    "samenvatting": "Een surfer is om het leven gekomen na een haaienaanval voor de kust van het Australische plaatsje Narooma, in de staat New South Wales. Dat heeft de Australische politie bekendgemaakt.",
+    "datum": "2026-12-06T06:52:05.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/06/ANP-369034462.jpg?itok=RHV-okGi&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1279&amp;cropHeight=719&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
    {
     "titel": "Vier woningen getroffen bij overslaande brand Utrecht, vuur onder controle",
     "normalized": "vier woningen getroffen bij overslaande brand utrecht vuur onder controle",
@@ -263,15 +272,6 @@
     "datum": "2026-12-05T21:10:35.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/le2xbjdaqvak_sqr256/1108/0/3937/3937/psv-wint-kraker-tegen-az-door-eigen-goal-stengs-in-tumultueuze-slotfase.jpg"
-   },
-   {
-    "titel": "Felix Meurders bedankt kijkers in laatste aflevering Kassa: 'Het was een eer'",
-    "normalized": "felix meurders bedankt kijkers in laatste aflevering kassa het was een eer",
-    "link": "https://www.nu.nl/media/6418921/felix-meurders-bedankt-kijkers-in-laatste-aflevering-kassa-het-was-een-eer.html",
-    "samenvatting": "Felix Meurders bedankte kijkers in de laatste aflevering van Kassa zaterdagavond voor het jarenlang afstemmen op het consumentenprogramma. \"Het was een eer, een plezier en een geweldige reis\", zei hij in het programma, dat hij 35 jaar geleden bedacht.",
-    "datum": "2026-12-05T21:07:56.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/k2vxlutag9hg_sqr256/304/0/3648/3648/felix-meurders-bedankt-kijkers-in-laatste-aflevering-kassa-het-was-een-eer.jpg"
    }
   ],
   "binnenland": [
@@ -584,8 +584,8 @@
     "foto": "https://images.nu.nl/m/h0kxizban6q8_sqr256/1055/0/2400/2400/vader-en-zoons-in-vs-martelen-tientallen-zwarte-beren-en-filmen-het-geweld.jpg"
    },
    {
-    "titel": "Explainer | Macron waarschuwt Trump omdat hij ook buiten VS wil bepalen wie wint",
-    "normalized": "explainer macron waarschuwt trump omdat hij ook buiten vs wil bepalen wie wint",
+    "titel": "Explainer | Macron waarschuwt Trump voor beïnvloeden verkiezingen buiten VS",
+    "normalized": "explainer macron waarschuwt trump voor beinvloeden verkiezingen buiten vs",
     "link": "https://www.nu.nl/332917/video/macron-waarschuwt-trump-die-ook-buiten-de-vs-wil-bepalen-wie-wint.html",
     "samenvatting": "",
     "datum": "2026-12-06T05:02:19.000Z",
@@ -1274,6 +1274,15 @@
   ],
   "sport": [
    {
+    "titel": "Velzeboer valt: shorttrackers zijn ongeslagen status kwijt op gemengde aflossing",
+    "normalized": "velzeboer valt shorttrackers zijn ongeslagen status kwijt op gemengde aflossing",
+    "link": "https://nos.nl/l/2642509",
+    "samenvatting": "De Nederlandse shorttrackers zijn hun ongeslagen status kwijt op de gemengde aflossing. Na vier overwinningen op rij in de World Tour ging het mis in Peking. Na een slechte start moesten Xandra Velzeboer, Zoë Deltrap, Kay Huisman en Jens van 't Wout risico nemen om terug te keren in de wedstrijd. Ve",
+    "datum": "2026-12-06T06:34:03.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/7/y/7/H/2/bWvM39NgrU6NXUPoMDfMbH95Ywsv9Ph4RKjziYa/221x124x3616x2034-1024x576.webp"
+   },
+   {
     "titel": "Na tien jaar valt 'getrouwd stel' Verstappen en 'GP' uit elkaar: 'Ga hem missen'",
     "normalized": "na tien jaar valt getrouwd stel verstappen en gp uit elkaar ga hem missen",
     "link": "https://www.nu.nl/formule-1/6418904/na-tien-jaar-valt-getrouwd-stel-verstappen-en-gp-uit-elkaar-ga-hem-missen.html",
@@ -1301,8 +1310,8 @@
     "foto": "https://images.cdn.nos.nl/2/A/n/S/d/u/Q4vBiWB5Qp5ebyq9SrZ1UxXRoTnhmVFCPdqEEci/1260x671x1664x936-1024x576.webp"
    },
    {
-    "titel": "AZ'ers richten pijlen op scheidsrechter na miraculeuze goal: 'We zijn benadeeld'",
-    "normalized": "az ers richten pijlen op scheidsrechter na miraculeuze goal we zijn benadeeld",
+    "titel": "AZ'ers woest na miraculeuze goal PSV: 'Er is ons onrecht aangedaan'",
+    "normalized": "az ers woest na miraculeuze goal psv er is ons onrecht aangedaan",
     "link": "https://nos.nl/l/2642491",
     "samenvatting": "AZ'ers Wouter Goes en Calvin Stengs snappen niet dat het scheidsrechterskorps het late, winnende, doelpunt van PSV heeft toegekend. De Eindhovenaren wonnen met 2-1 door een frommeldoelpunt waar volgens de Alkmaarders veel aan vooraf ging. \"Ik ben nog niet echt bijgekomen\", stelde Goes na afloop. \"He",
     "datum": "2026-12-05T22:31:34.000Z",
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-05T14:55:39.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/7/F/S/U/X/g/bQYsUtVRSPky9uq8TyeS2TPgbf53jDRjswKQe6x/0x0x4000x2250-1024x576.webp"
-   },
-   {
-    "titel": "Live | Eredivisie | PSV viert feest na late zege op gefrustreerd AZ",
-    "normalized": "live eredivisie psv viert feest na late zege op gefrustreerd az",
-    "link": "https://www.nu.nl/voetbal/6418892/eredivisie-psv-viert-feest-na-late-zege-op-gefrustreerd-az.html",
-    "samenvatting": "Goedendag en welkom in dit liveblog! Mijn naam is Nemo Schillemans en hier hou ik je op de hoogte van de vijftiende speelronde van de Eredivisie. Veel plezier!",
-    "datum": "2026-12-05T14:54:22.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/tiaxdboao81t_sqr256/714/0/2855/2855/eredivisie-psv-viert-feest-na-late-zege-op-gefrustreerd-az.jpg"
    }
   ],
   "cultuur": [
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Zeeuws bedrijfsleven trekt aan de bel: Nederland in zwaar weer",
+    "normalized": "zeeuws bedrijfsleven trekt aan de bel nederland in zwaar weer",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVFR6RDJhbGNYSGItRC1aVUx2TlhRTzJudXloRlpPT0RtSF9CV2liVC0zcER0c1NJUWthSWxxQmVYN1hrOFpYdXMyUmdzYWRCZ2FEMTdNZFpkWGtua0R3Y0ZQNWV2b1F3VXNERm0teWM4NFRxUGRIR25DR25SSTA1NkdlOWtFNnpHUE5tVzczUXMzM2ZpandjM0w5OW9IellWMzdJcGt3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-06T05:00:35.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Voetbalsters Oranje opnieuw naar WK na simpele zege op Slovenië",
     "normalized": "voetbalsters oranje opnieuw naar wk na simpele zege op slovenie",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT2JqZDVfak9ycXU1dWhBRHZIMXA2NVlNWWNETmpaN2lOOGhmN3BBd3FaRHlpNU1LbmstLXptZThrWG5memlIVWlXOWtPTlMxcVN0VnNrTG9mQklIcHJYV2pkWTJpTk10cU56Rk4ydmsxN0RjdDBxOVRuOWVob2hHb2l4dkJjazJkeTljMTh2YXpobEhVZnB5bm1xNVg?oc=5",
@@ -2000,11 +2009,11 @@
     "foto": ""
    },
    {
-    "titel": "Vlak voor verhuizing zien nieuwe bewoners hun droomvilla afbranden: ‘Ze waren net klaar...’",
-    "normalized": "vlak voor verhuizing zien nieuwe bewoners hun droomvilla afbranden ze waren net klaar",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV0phY3ZIZkdiNGdFR2hHN1lxcE9DNXhiOHU1Q3B5WWdCb2ZNbGRBM1lzV2w5Q2xPNE9LU2NlN3FyUlhHb0FDejV5cExmbFo2MUNwZHlyZnNYTzRuLTJzak9QcWEyb1RSclVnYzd0SE5EdXVER1paYTYtb0lyZXJXT2s1UVFUQV81Wmo5cjIzZUVFZU5ZR21UQnFGOTcxUXN2aGtUSUljZWlWUHlqMktmVmdCbUh2VExHMnd5VGVoUkpLUQ?oc=5",
+    "titel": "Van monumentaal gemeentehuis naar parkwoning: ‘We wilden een huis dat een verhaal vertelt’",
+    "normalized": "van monumentaal gemeentehuis naar parkwoning we wilden een huis dat een verhaal vertelt",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVFJrMm5nRk53elBIcXlzVmRXOTN2UFFONzBhMURLQ3hoV0VwalV1RXdralVnOWtZeXRGVHFfQTBob0ZoVDhpS0U4Y00wc3NMS0pRRTg4a3ZVb1V3QTJ4NEZQemhQblBfQUs5NUZBYjlZZUJmbnZYMFhJczlkc0M2QUtZWUFpbTJZdDZySENNNkUwYTV2TXo1M0dPZjYzNDMwRVc5YkxNYVJwckZlVlZ5czVkUVBzSXM0S09xcGNFa0pqM0cx?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-05T11:05:00.000Z",
+    "datum": "2026-12-05T12:00:55.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2095,15 +2104,6 @@
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVDBOMWl5ckEtU1FUU245REpYTG9WV3lxXzlrWnlzekNfUW9lcDE2Z1FGdFhiRGdsdzJ2SWc2VUFIR1d1SHVYb3VSNk9TNlVJU2xvS3JaREZpZGFiX2VQY3FpbFNreFVNU0hiWjljMWNVSjVsU2pUd29PT3NMV21LZG9xS0FDUUY2dUFMN1ozRFctay14VTVZV0xObWFPZ3BHTDZ6eWdVNjQ2X3FWYzdpOUczQzByOUx3THlETFRZQVVTcjRDNWRRYk5nbzFWVHdjTUE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-04T20:00:58.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Buschauffeur door passagier mishandeld in Hulst",
-    "normalized": "buschauffeur door passagier mishandeld in hulst",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEZpWWNVS1VCRXdJUTBMakZ4VVpHazlTVEpIM09kcGJRbEJadkJiOEtYdFVTc21hcEVrYTB6THlRYzdBTUpmcUxTZE9QZjZmTVNnWGIzSDhNczlpMHhTMU9jREtPbF9IeG05dzN6REowSmZLM1NpTHFlSy1wdGxLYkNyUjNmVjJfVG4wUk1lbw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-04T19:44:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2221,7 +2221,7 @@
     "titel": "Inval in flatgebouw Breda, agenten hadden schilden en hond bij zich",
     "normalized": "inval in flatgebouw breda agenten hadden schilden en hond bij zich",
     "link": "https://www.omroepbrabant.nl/nieuws/6037571/inval-in-flatgebouw-breda-agenten-hadden-schilden-en-hond-bij-zich",
-    "samenvatting": "Agenten zijn zaterdagavond rond middernacht een appartement op de tiende etage van een flat aan de Jan Darkennisstraat in Breda binnengevallen. Ze deden dit ter ondersteuning van de brandweer.&nbsp; &#xD;&#xA; De politie was met meerdere voertuigen aanwezig. De agenten hadden schilden bij zich en ee",
+    "samenvatting": "Agenten zijn zaterdagavond rond middernacht een appartement op de tiende etage van een flat aan de Jan Darkennisstraat in Breda binnengevallen. Ze deden dit met ondersteuning van de brandweer.&nbsp; &#xD;&#xA; De politie was met meerdere voertuigen aanwezig. De agenten hadden schilden bij zich en ee",
     "datum": "2026-12-06T04:26:38.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjIyNDAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1pZSUyQk5ncGlpajZrbzFUSEU5aTJZWDgzNWIxb3F2RXh5NEhXVHZKQjlaVU0lM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
@@ -2589,15 +2589,6 @@
     "foto": ""
    },
    {
-    "titel": "Omwonenden horen brom- en fluitgeluiden van hoogspanningsinstallaties in Borssele",
-    "normalized": "omwonenden horen brom en fluitgeluiden van hoogspanningsinstallaties in borssele",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXdLZHdrOVY3TmN6T0czUy03NGJxMDMxU2Z0VFhSRjk3YTBhMkYzcU1QSl9heTFXTk4wS1JEUVI0WkIwdWQ0cjE4VHB2Wkp6LXF0V0RScldibVA4Ulc4cHBaQTJsazRKTk1Gbmxnd0o4c3ppamdUakZFbHFwYWczbzR3cXdQbHJJMFZseUlzNFlVTHVrOTMwN2F5U2VnRXJpa3JSMnhLaUVRNFVNSnhleEFXRkRPaEU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-27T08:16:41.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Borstkankeronderzoek: in Borsele lieten zeven op de tien vrouwen een foto maken",
     "normalized": "borstkankeronderzoek in borsele lieten zeven op de tien vrouwen een foto maken",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSncxY2ZxRHhCX29nd1pjZW4wM3gzS3dYeTFkRzlQV0xqdzBkSmlOVTJESDNOcFNuZmhCYjQxMEFUaXlwSjIwei1UaGNZeVRKeEUxSEdlV2MwMEVJcjBoU3hmOG9WM2lPYkVLQVZSeFlhMGVYZy1kRjlqR2kyNURVV2ExX1VjNUw1bDlhTXZNRlFGTFpqQjJ2N2ctZmJSWWh2WFpBWnhndGFraF9IVUdXajlxcFdLdw?oc=5",
@@ -2661,20 +2652,29 @@
     "foto": ""
    },
    {
-    "titel": "Let op: fietsverlichting in donkere maanden",
-    "normalized": "let op fietsverlichting in donkere maanden",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXZRS1VQNHBxSUp0NEw5SHdKZEFoalFWWlI4ZVV4bWxCRE43YVpQLUQ4OFA5WnBVTTlIeTJabGpjaFZXTU8tUF9wU29XNmNaNTIyLXA3NUFoR3NvTnpTdDJSUU42OHVjUi0zZlJPMEc2eXoyRTNSa2NoRl9sbTJMNDJzYldmM3FUeTQ4eWg0NUtiSGYyWW5Obw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-23T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Jeugdzorg in Borsele: 11 procent van de jongeren krijgt hulp",
     "normalized": "jeugdzorg in borsele 11 procent van de jongeren krijgt hulp",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRWxtWGpzNG1tRl9YR0I2eDBmT1Z2a1hNd01CcW5yQmZSaXZxRUtCWTFJSk9HTzQ2OTlTTWZ2VW5RbElyQkVFeFBPUkFDYjB6NlI5aGlBMkhwTVNwOFNGVnJXQjFUQkZJcXcwejhvXzU1R2lJR2JMVGdpal95QnMxRXRTdFozYllGZGIzWVlpRTNKR0lzbnFUbU4zLXg?oc=5",
     "samenvatting": "",
     "datum": "2026-11-20T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Geen vuurwerk, wel carbidschieten: dit zijn de regels in Borsele",
+    "normalized": "geen vuurwerk wel carbidschieten dit zijn de regels in borsele",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXRBY3U3Y0x1VjVwRFlOamVVQ1pvUVgzZVU1UDRtcllOZ0xmcUdnSVE5NHpad1M5R3FKWDhiMDZHOGRsUE1Fbk9uU2RVdlcwcDVMZTZTTHBrejdCLVRiUkRib1ZBaVFqTHRJOTNBWllCM0taeWJUQkVLbDJnY2FlS1U2MDJ5dXpUcnhrOXI0Slo5QjVRNldrX1BUWVdMRDJWYlBnenRYZDd1SGdjMUF0YWpURQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-20T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Politie vindt mogelijk drugslab in schuur waar brand uitbrak in Borssele",
+    "normalized": "politie vindt mogelijk drugslab in schuur waar brand uitbrak in borssele",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2Z6SUlXZG1yb2JFbE5jS2NtWDg3aS1LQWx5Sl81Q1k2U3ZQVzM3MzRNcHNzWWxJVmlhdDhWTjZvUjBUYmx6NFlFQTE4b1h0QTZnNTlvYU9FMmg4eERyLVpvZDJhZmdYcU1kaGNNM1NmZnRpTEZiQVFqVk5GR2thWXlNZ1pZV1dOODZVSElFQS1QZkQtMk1MUTROQUlLS2JsNzZVVTd3clkxYzdWWnc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-19T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2964,7 +2964,7 @@
    {
     "titel": "Tim (9) en Luuk (13) leven de komende weken op de schaatsbaan van Roosendaal on Ice: ‘Leuk om langs alle schaatsbanen te gaan’",
     "normalized": "tim 9 en luuk 13 leven de komende weken op de schaatsbaan van roosendaal on ice leuk om langs alle schaatsbanen te gaan",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM1BGeVpFQXNwbU1ZSV9ha3Z4Tkk2S3RzeVZLQkd5OTBydGZOc3lPOERVNlRneXg3RlEyTnhwX0IzYWcxUFp6NjBEc0YtV0F2dHN6ODExVDI5a05tWTlsbmVtNHZwUlVoc0JVaUhiczQ3MXJRZW9xRnlZNFVLenBlbFdkYlQ1bjNnWm1Iam9ZVWNpbFEtWWllbFByM0dCeVc5MUlYZExaTGRISXNkeGlEVzZLWFloakdzMnBnWTdPeUlxcXYwalZWTHg2aFR1Zm5UUEgyVGVEVXItZzN1b2F0SjFENmozTXdjcWozdlVTTDk?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNb3p4MVZMYU0tQ1lQT1hnRlVjbWVCSThRLUk2Mmx2S195U1FsSUJJTW5JNlhiczB0S1ZTNU9ObjJQNzJQQzRTSXBqa3FMZGwyMlJuSHJFMm1DMC0zVDBwTFRKVFlQMTdoSE1naEZteWxDSHFxRE5YWjFQTGJpMjNCYVRHVEQxenhXdUxCTmZyTmJqdnMtQ2RtYjNDclJ4dkpjc0dfaXpCZ29vSktJZUJDdFJXNUt1V2Mzdm9YYjF4bjJSZElQUUVQdDdmU09BTHdMRngtWWRNUkFXVWhlZ0RqMURtUGo5VGp0cVBVVEV5RTY5SVRINEFR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T18:31:09.000Z",
     "bron": "Google Nieuws",
@@ -3102,15 +3102,6 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHZLU0RoSEVRdkpick05b1l5Ynk3cWNfVTlNTjlwaHhOMC1MMS03Mjk0REkydTZYWTVwSkFVYmhTMkMtTFNZZU9pTDlQS2NVUi16WTh0c25JTW83LWo1bzEzSjYtbHJjMVR2b2tBQ2xuM19UMENQdk53MjBPYjdhSDlkMC12SlRMd3d2Rk8zVDZFc2lYUTYweGk0dUtaWHlnNC11c1ZoR25idw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-04T08:09:05.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Tankstation Gastelseweg Roosendaal na bijna tien jaar BP terug bij Shell",
-    "normalized": "tankstation gastelseweg roosendaal na bijna tien jaar bp terug bij shell",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSWlxUEw2LVV5WjNFM3lCRnU4a1p4UTlQclptU08zNDUzVUF5LVFfNWZyNnRJYndSalNFNUdWNlNMYUNvTFFoRkdqSFhKZEFQNm1JcXh6dXpYWXViMDlRRjMxS3NFdTg0bTkxLVhZNlJWemFnZ09vcFgwVmRrUGxxQy1jSVBJd1JIRjItemtkQnlJMWJqejBUTm5qYWplMjNpY3VtN3MzcXl3elBJTXlHVFJoaDZpTWx2b2xhNzljamlMMWhOc3Y4UQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-04T06:26:04.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
