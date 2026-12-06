@@ -1,16 +1,88 @@
 {
- "gegenereerd": "2026-12-06T12:53:51.501Z",
+ "gegenereerd": "2026-12-06T13:19:15.194Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Politie valt in Den Bosch huis binnen van man die onophoudelijk 112 belt",
-    "normalized": "politie valt in den bosch huis binnen van man die onophoudelijk 112 belt",
-    "link": "https://www.nu.nl/binnenland/6418938/politie-valt-in-den-bosch-huis-binnen-van-man-die-onophoudelijk-112-belt.html",
-    "samenvatting": "Een man uit het Brabantse Den Bosch is dit weekend aangehouden nadat hij tien keer het noodnummer 112 had gebeld. De beller had geen hulp nodig, maar wilde zijn onvrede over de politie uiten.",
+    "titel": "Babynieuws voor Bankzitter Raoul: kindje op komst",
+    "normalized": "babynieuws voor bankzitter raoul kindje op komst",
+    "link": "https://www.rtl.nl/boulevard/artikel/5669099/bankzitter-raoul-en-vriendin-verwachting",
+    "samenvatting": "Het geluk kan niet op voor Raoul de Graaf (32) van de Bankzitters en zijn vrouw Lieke Schreurs. Na hun huwelijk eerder dit jaar verwachten de twee nu een kindje. Dat maakt Raoul bekend op Instagram, waar hij samen met Lieke een foto deelt waarop ze een echo laten zien.",
+    "datum": "2026-12-06T13:18:58.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/06/IMG_3312.jpg?itok=RDXE7sKg&amp;offsetX=0&amp;offsetY=379&amp;cropWidth=1178&amp;cropHeight=662&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Twee doden door ongeluk in Overijssel waarbij auto in brand vloog",
+    "normalized": "twee doden door ongeluk in overijssel waarbij auto in brand vloog",
+    "link": "https://www.nu.nl/binnenland/6418951/twee-doden-door-ongeluk-in-overijssel-waarbij-auto-in-brand-vloog.html",
+    "samenvatting": "Bij een eenzijdig ongeluk zondagochtend in het Overijsselse Diffelen zijn twee mensen omgekomen, meldt de politie. Het voertuig vloog na het ongeval in brand.",
+    "datum": "2026-12-06T13:14:20.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/0ekxgzsaartr_sqr256/1017/4/4653/4653/twee-doden-door-ongeluk-in-overijssel-waarbij-auto-in-brand-vloog.jpg"
+   },
+   {
+    "titel": "Duel Heerenveen - Cambuur in slotfase stilgelegd na vuurwerk",
+    "normalized": "duel heerenveen cambuur in slotfase stilgelegd na vuurwerk",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5669098/duel-heerenveen-cambuur-slotfase-stilgelegd-na-vuurwerk",
+    "samenvatting": "De competitiewedstrijd tussen sc Heerenveen en SC Cambuur in de Eredivisie is zondag in de 85e minuut tijdelijk stilgelegd. Scheidsrechter Danny Makkelie besloot de elftallen van beide clubs naar de kleedkamer te sturen nadat uit het vak van meegereisde fans van Cambuur vuurwerk werd afgestoken en o",
+    "datum": "2026-12-06T13:13:54.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP061226068-1.jpg?itok=6J5Coj2A&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Minstens 72 doden en 1000 huizen verwoest door golf van geweld in Nigeria",
+    "normalized": "minstens 72 doden en 1000 huizen verwoest door golf van geweld in nigeria",
+    "link": "https://nos.nl/l/2642556",
+    "samenvatting": "Bij aanvallen op gemeenschappen in centraal Nigeria afgelopen dagen zijn minstens 72 doden gevallen. Dat melden lokale autoriteiten en Amnesty International Nigeria. De golf van geweld deed zich voor tussen donderdag en zaterdag en trof verschillende gemeenschappen in de deelstaat Plateau, zo'n 250 ",
+    "datum": "2026-12-06T13:11:44.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/u/S/4/2/r/gAyH83UWFPrSMHoVNhV3FWAp2tzF63Ekvuepcn/8x258x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Van 'boobies'-moment tot de top van de mediawereld: het leven en de liefdes van Eva Jinek",
+    "normalized": "van boobies moment tot de top van de mediawereld het leven en de liefdes van eva jinek",
+    "link": "https://www.rtl.nl/boulevard/artikel/5668615/eva-jinek-invloedrijk-carriere-priveleven",
+    "samenvatting": "Van een 11-jarig meisje dat geen woord Nederlands sprak tot de invloedrijkste mediapersoon van Nederland: Eva Jinek (48) heeft een behoorlijke weg afgelegd. De presentator stoot met die benoeming Arjen Lubach (47) na vijf jaar van de troon. Ook buiten de schijnwerpers heeft Eva haar geluk gevonden, ",
+    "datum": "2026-12-06T13:09:26.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/03/ANP-572767856%20%281%29.jpg?itok=zF6Xc2EA&amp;offsetX=0&amp;offsetY=30&amp;cropWidth=1997&amp;cropHeight=1123&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Deense prinses Josephine steekt tweede adventskaars aan",
+    "normalized": "deense prinses josephine steekt tweede adventskaars aan",
+    "link": "https://www.rtl.nl/boulevard/entertainment/artikel/5669096/deense-prinses-josephine-steekt-tweede-adventskaars-aan",
+    "samenvatting": "Het Deense koningshuis heeft zondag foto's gedeeld van prinses Josephine ter gelegenheid van de tweede adventszondag. Op de beelden op Instagram is te zien hoe de 15-jarige prinses een kaars van de adventskrans aansteekt.",
+    "datum": "2026-12-06T13:03:19.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP061226067-1.jpg?itok=GYYqsRFd&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Nino van der Meijde krijgt oude liefde maar niet uit zijn hoofd: 'Die persoon weet precies wie het is'",
+    "normalized": "nino van der meijde krijgt oude liefde maar niet uit zijn hoofd die persoon weet precies wie het is",
+    "link": "https://www.rtl.nl/boulevard/video/032dccf4-886c-4d33-9457-b231d5ca50f2/nino-van-der-meijde-krijgt-oude-liefde-maar",
+    "samenvatting": "In 2 min met vragen we Nino van der Meijde (19) het hemd van het lijf. Welke dromen wil hij nog waarmaken, waar is hij het meest trots op en hoe staat het ervoor met zijn liefdesleven? De realityster blijkt op liefdesgebied nog niet helemaal klaar te zijn met het verleden. Een persoon spookt namelij",
+    "datum": "2026-12-06T13:00:50.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=032dccf4-886c-4d33-9457-b231d5ca50f2"
+   },
+   {
+    "titel": "Meta verwijdert opnieuw 750.000 accounts van minderjarigen uit Australië",
+    "normalized": "meta verwijdert opnieuw 750 000 accounts van minderjarigen uit australie",
+    "link": "https://nos.nl/l/2642554",
+    "samenvatting": "Meta heeft sinds juli 750.000 accounts van minderjarigen uit Australië verwijderd. In totaal heeft het moederbedrijf van onder meer Facebook en Instagram dit jaar 1,5 miljoen accounts verwijderd, als gevolg van de nieuwe socialemediawet in het land. De Australische minister van Communicatie is tevre",
+    "datum": "2026-12-06T13:00:38.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/D/Y/j/V/h/geeg4fyR1jbpjfhDXrHuLrvs9x32LugNaJP2Zyo/8x211x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Bossche politie valt huis binnen van man die onophoudelijk 112 belt",
+    "normalized": "bossche politie valt huis binnen van man die onophoudelijk 112 belt",
+    "link": "https://www.nu.nl/binnenland/6418938/bossche-politie-valt-huis-binnen-van-man-die-onophoudelijk-112-belt.html",
+    "samenvatting": "Een man uit Den Bosch is dit weekend aangehouden nadat hij tien keer het noodnummer 112 had gebeld. De beller had geen hulp nodig, maar wilde zijn onvrede over de politie uiten.",
     "datum": "2026-12-06T12:45:30.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3kfxt9ka5asg_sqr256/1353/0/3990/3990/politie-valt-in-den-bosch-huis-binnen-van-man-die-onophoudelijk-112-belt.jpg"
+    "foto": "https://images.nu.nl/m/3kfxt9ka5asg_sqr256/1353/0/3990/3990/bossche-politie-valt-huis-binnen-van-man-die-onophoudelijk-112-belt.jpg"
    },
    {
     "titel": "Expeditie Robinson zette Wout Bru aan het denken: 'Mijn kinderen zagen me vroeger nauwelijks'",
@@ -22,22 +94,22 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/10/09/woutexp.jpg?itok=h2zAXOvX&amp;offsetX=560&amp;offsetY=92&amp;cropWidth=817&amp;cropHeight=459&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Sinterklaasavond op Urk rustig verlopen na maatregelen door Zwarte Piet-oproep",
-    "normalized": "sinterklaasavond op urk rustig verlopen na maatregelen door zwarte piet oproep",
-    "link": "https://www.nu.nl/binnenland/6418955/sinterklaasavond-op-urk-rustig-verlopen-na-maatregelen-door-zwarte-piet-oproep.html",
-    "samenvatting": "Sinterklaasavond op Urk is rustig verlopen na aangekondigde acties van jongeren en daarop ingestelde maatregelen, concludeert de gemeente. \"Er was sprake van gezichtsbedekking, maar heel minimaal\", laat een woordvoerder weten. De politie laat weten geen aanhoudingen te hebben verricht.",
+    "titel": "Sinterklaasavond op Urk rustig verlopen door maatregelen na Zwarte Piet-oproep",
+    "normalized": "sinterklaasavond op urk rustig verlopen door maatregelen na zwarte piet oproep",
+    "link": "https://www.nu.nl/binnenland/6418955/sinterklaasavond-op-urk-rustig-verlopen-door-maatregelen-na-zwarte-piet-oproep.html",
+    "samenvatting": "Sinterklaasavond op Urk is rustig verlopen. Er waren acties van jongeren aangekondigd, waarop de gemeente maatregelen trof. \"Er was sprake van gezichtsbedekking, maar heel minimaal.\" De politie heeft geen aanhoudingen verricht.",
     "datum": "2026-12-06T12:44:18.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/8mwx92xa5krp_sqr256/236/0/1080/1080/sinterklaasavond-op-urk-rustig-verlopen-na-maatregelen-door-zwarte-piet-oproep.jpg"
+    "foto": "https://images.nu.nl/m/8mwx92xa5krp_sqr256/236/0/1080/1080/sinterklaasavond-op-urk-rustig-verlopen-door-maatregelen-na-zwarte-piet-oproep.jpg"
    },
    {
-    "titel": "Meta verwijdert 1,5 miljoen accounts van Australische kinderen",
-    "normalized": "meta verwijdert 1 5 miljoen accounts van australische kinderen",
-    "link": "https://www.nu.nl/economie/6418956/meta-verwijdert-15-miljoen-accounts-van-australische-kinderen.html",
-    "samenvatting": "Sinds de invoering van het socialemediaverbod in Australië heeft Meta 1,5 miljoen accounts van kinderen verwijderd. Australië was in december vorig jaar het eerste land dat sociale media heeft verboden voor kinderen onder de zestien jaar.",
+    "titel": "Meta verwijdert anderhalf miljoen accounts van Australische kinderen",
+    "normalized": "meta verwijdert anderhalf miljoen accounts van australische kinderen",
+    "link": "https://www.nu.nl/economie/6418956/meta-verwijdert-anderhalf-miljoen-accounts-van-australische-kinderen.html",
+    "samenvatting": "Sinds de invoering van het socialemediaverbod in Australië heeft Meta anderhalf miljoen accounts van kinderen verwijderd. Australië was in december vorig jaar het eerste land dat sociale media verbood voor kinderen onder de zestien jaar.",
     "datum": "2026-12-06T12:42:08.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/xjxxrnxaji4b_sqr256/1665/0/3335/3335/meta-verwijdert-15-miljoen-accounts-van-australische-kinderen.jpg"
+    "foto": "https://images.nu.nl/m/xjxxrnxaji4b_sqr256/1665/0/3335/3335/meta-verwijdert-anderhalf-miljoen-accounts-van-australische-kinderen.jpg"
    },
    {
     "titel": "Patty Brard is haarstukken en extensions beu",
@@ -103,13 +175,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP061226061-1.jpg?itok=bMD1Ahhy&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Live | F1 | GP Abu Dhabi met Verstappen op plek vier op punt van beginnen",
-    "normalized": "live f1 gp abu dhabi met verstappen op plek vier op punt van beginnen",
-    "link": "https://www.nu.nl/formule-1/6418952/f1-gp-abu-dhabi-met-verstappen-op-plek-vier-op-punt-van-beginnen.html",
+    "titel": "Live | F1 | Verstappen tweede in spectaculaire openingsfase GP Abu Dhabi",
+    "normalized": "live f1 verstappen tweede in spectaculaire openingsfase gp abu dhabi",
+    "link": "https://www.nu.nl/formule-1/6418952/f1-verstappen-tweede-in-spectaculaire-openingsfase-gp-abu-dhabi.html",
     "samenvatting": "Goedemiddag en welkom in dit liveblog. Hier houd ik (Thom van de Loosdrecht) je op de hoogte van de laatste race van het seizoen in de Formule 1: de Grand Prix van Abu Dhabi. Veel plezier!",
     "datum": "2026-12-06T11:57:34.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/vsyxx23aags1_sqr256/0/0/3919/3919/f1-gp-abu-dhabi-met-verstappen-op-plek-vier-op-punt-van-beginnen.jpg"
+    "foto": "https://images.nu.nl/m/y2cxuj1a9cih_sqr256/854/0/3429/3429/f1-verstappen-tweede-in-spectaculaire-openingsfase-gp-abu-dhabi.jpg"
    },
    {
     "titel": "Duizenden Australiërs herdenken aanslag op Bondi Beach: 'Onmetelijk verdriet'",
@@ -200,98 +272,35 @@
     "datum": "2026-12-06T10:43:58.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/aprxvkcawc1l_sqr256/43/0/720/720/prinses-margarita-zet-huis-te-koop-voor-35-miljoen-tijd-voor-nieuwe-stap.jpg"
-   },
-   {
-    "titel": "Daan Schuurmans blijkt helemaal niet zo kalm als hij oogt: 'Ik ben enorm hypochondrisch'",
-    "normalized": "daan schuurmans blijkt helemaal niet zo kalm als hij oogt ik ben enorm hypochondrisch",
-    "link": "https://www.rtl.nl/boulevard/artikel/5669079/daan-schuurmans-over-zijn-hypochondrie-en-gezondheidsangsten",
-    "samenvatting": "Daan Schuurmans (54) oogt doorgaans kalm en beheerst, maar vanbinnen kan het er behoorlijk onrustig aan toegaan. De acteur vertelt in een interview met Mezza openhartig over zijn hypochondrie en de angsten die hem soms behoorlijk in hun greep kunnen houden.",
-    "datum": "2026-12-06T10:41:14.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2023/02/16/ANP-459692471.jpg?itok=72QWilkM&amp;offsetX=0&amp;offsetY=1&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Boerderij van Dorst heeft nieuwe bewoner na vertrek van Raven van Dorst",
-    "normalized": "boerderij van dorst heeft nieuwe bewoner na vertrek van raven van dorst",
-    "link": "https://www.rtl.nl/boulevard/artikel/5669076/om-deze-reden-woont-raven-van-dorst-niet-meer-op-boerderij-van-dorst",
-    "samenvatting": "Jarenlang was de boerderij in Apeldoorn niet alleen het decor van het programma 'Boerderij van Dorst', maar ook het thuis van presentator Raven van Dorst (42). Inmiddels heeft Raven het pand verlaten en woont de presentator op een andere boerderij. Toch wordt de televisieboerderij nog altijd bewoond",
-    "datum": "2026-12-06T10:39:18.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2023/03/21/Scherm%C2%ADafbeelding%202023-03-21%20om%2016.52.38.png?itok=cIJ9a0H4&amp;offsetX=73&amp;offsetY=0&amp;cropWidth=1845&amp;cropHeight=1038&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Spelers glijden massaal uit op nieuw veld AZ: 'Je kunt zo je lies scheuren'",
-    "normalized": "spelers glijden massaal uit op nieuw veld az je kunt zo je lies scheuren",
-    "link": "https://www.nu.nl/voetbal/6418929/spelers-glijden-massaal-uit-op-nieuw-veld-az-je-kunt-zo-je-lies-scheuren.html",
-    "samenvatting": "De Eredivisie-topper tussen AZ en PSV (1-2) had zaterdagavond iets weg van een ijshockeywedstrijd. De ene na de andere speler gleed uit op het gloednieuwe veld in het AFAS Stadion. \"Op dit veld kun je niet goed voetballen.\"",
-    "datum": "2026-12-06T10:31:31.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/dnnxvr3a052j_sqr256/293/0/2362/2362/spelers-glijden-massaal-uit-op-nieuw-veld-az-je-kunt-zo-je-lies-scheuren.jpg"
-   },
-   {
-    "titel": "Live | Eredivisie | Cambuur leidt in Friese derby, Ajax-Utrecht met Amrabat-broers",
-    "normalized": "live eredivisie cambuur leidt in friese derby ajax utrecht met amrabat broers",
-    "link": "https://www.nu.nl/voetbal/6418943/eredivisie-cambuur-leidt-in-friese-derby-ajax-utrecht-met-amrabat-broers.html",
-    "samenvatting": "Goedendag en welkom bij dit liveblog! Vandaag hou ik (Bram Schutte) je op de hoogte van al het Eredivisie-voetbal. Veel plezier!",
-    "datum": "2026-12-06T10:30:29.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hnfx85faqtw9_sqr256/812/0/2362/2362/eredivisie-cambuur-leidt-in-friese-derby-ajax-utrecht-met-amrabat-broers.jpg"
-   },
-   {
-    "titel": "Nederlander (60) dood aangetroffen in woning Filipijnen, had meerdere steekwonden",
-    "normalized": "nederlander 60 dood aangetroffen in woning filipijnen had meerdere steekwonden",
-    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669062/nederlander-overleden-steekincident-filipijnen",
-    "samenvatting": "Op de Filipijnen is een 60-jarige Nederlander dood aangetroffen in zijn woning in Olongapo City, ten noordwesten van de hoofdstad Manilla. Hij had meerdere steekwonden. De Filipijnse politie heeft een 18-jarige man aangehouden op verdenking van roofmoord.",
-    "datum": "2026-12-06T10:24:50.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/06/25966.jpg?itok=gYRtLuHT&amp;offsetX=0&amp;offsetY=315&amp;cropWidth=1500&amp;cropHeight=844&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Kijkers willen meer Paul de Leeuw op televisie na 'fantastische' Sint & De Leeuw: 'Mag dit weer elke week?'",
-    "normalized": "kijkers willen meer paul de leeuw op televisie na fantastische sint de leeuw mag dit weer elke week",
-    "link": "https://www.rtl.nl/boulevard/artikel/5669077/kijkers-willen-meer-paul-de-leeuw-op-televisie-na-sint-de-leeuw-mag-dit",
-    "samenvatting": "Paul de Leeuw (64) heeft zaterdagavond samen met Sinterklaas weer de nodige wensen in vervulling laten gaan in 'Sint & De Leeuw'. Toch hebben kijkers zelf ook nog iets op hun verlanglijstje staan: ze willen de presentator vaker op de zaterdagavond zien, zo blijkt uit de reacties op X.",
-    "datum": "2026-12-06T10:11:21.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/06/SINTENDELEEUW.jpg?itok=91JfCOYd&amp;offsetX=128&amp;offsetY=0&amp;cropWidth=1843&amp;cropHeight=1037&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Trijntje Oosterhuis na 14 jaar nog altijd verliefd, maar trouwen hoeft niet",
-    "normalized": "trijntje oosterhuis na 14 jaar nog altijd verliefd maar trouwen hoeft niet",
-    "link": "https://www.rtl.nl/boulevard/artikel/5668411/trijntje-oosterhuis-geen-trouwwens",
-    "samenvatting": "Ook na veertien jaar samen voelt Trijntje Oosterhuis (53) nog altijd vlinders voor haar partner Alvin Lewis (55). Een trouwring hoeft er wat de zangeres betreft niet per se aan te pas te komen. In Beau Monde vertelt ze waarom ze het trouwboekje prima kan missen.",
-    "datum": "2026-12-06T10:01:45.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/02/WhatsApp%20Image%202026-12-02%20at%2015.05.10.jpeg?itok=WkjrH-Jp&amp;offsetX=165&amp;offsetY=119&amp;cropWidth=1833&amp;cropHeight=1031&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Israël doodt leider gewapende tak Hamas bij luchtaanval Gaza",
-    "normalized": "israel doodt leider gewapende tak hamas bij luchtaanval gaza",
-    "link": "https://nos.nl/l/2642534",
-    "samenvatting": "Israël zegt het hoofd van de gewapende tak van Hamas te hebben gedood. Nafez Sabih kwam vannacht om bij een luchtaanval op Gaza-Stad, staat in een gezamenlijke verklaring van het Israëlische leger en de binnenlandse inlichtingendienst, Shin Bet. Sabih had de afgelopen jaren sleutelposities binnen de",
-    "datum": "2026-12-06T10:00:52.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/5/x/K/V/z/bqYvfjfqjsRoZcoGARaP51mBFdyCQ1swoyXbtWQ/8x212x3984x2241-1024x576.webp"
    }
   ],
   "binnenland": [
    {
-    "titel": "Politie valt in Den Bosch huis binnen van man die onophoudelijk 112 belt",
-    "normalized": "politie valt in den bosch huis binnen van man die onophoudelijk 112 belt",
-    "link": "https://www.nu.nl/binnenland/6418938/politie-valt-in-den-bosch-huis-binnen-van-man-die-onophoudelijk-112-belt.html",
-    "samenvatting": "Een man uit het Brabantse Den Bosch is dit weekend aangehouden nadat hij tien keer het noodnummer 112 had gebeld. De beller had geen hulp nodig, maar wilde zijn onvrede over de politie uiten.",
-    "datum": "2026-12-06T12:45:30.000Z",
+    "titel": "Twee doden door ongeluk in Overijssel waarbij auto in brand vloog",
+    "normalized": "twee doden door ongeluk in overijssel waarbij auto in brand vloog",
+    "link": "https://www.nu.nl/binnenland/6418951/twee-doden-door-ongeluk-in-overijssel-waarbij-auto-in-brand-vloog.html",
+    "samenvatting": "Bij een eenzijdig ongeluk zondagochtend in het Overijsselse Diffelen zijn twee mensen omgekomen, meldt de politie. Het voertuig vloog na het ongeval in brand.",
+    "datum": "2026-12-06T13:14:20.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3kfxt9ka5asg_sqr256/1353/0/3990/3990/politie-valt-in-den-bosch-huis-binnen-van-man-die-onophoudelijk-112-belt.jpg"
+    "foto": "https://images.nu.nl/m/0ekxgzsaartr_sqr256/1017/4/4653/4653/twee-doden-door-ongeluk-in-overijssel-waarbij-auto-in-brand-vloog.jpg"
    },
    {
-    "titel": "Sinterklaasavond op Urk rustig verlopen na maatregelen door Zwarte Piet-oproep",
-    "normalized": "sinterklaasavond op urk rustig verlopen na maatregelen door zwarte piet oproep",
-    "link": "https://www.nu.nl/binnenland/6418955/sinterklaasavond-op-urk-rustig-verlopen-na-maatregelen-door-zwarte-piet-oproep.html",
-    "samenvatting": "Sinterklaasavond op Urk is rustig verlopen na aangekondigde acties van jongeren en daarop ingestelde maatregelen, concludeert de gemeente. \"Er was sprake van gezichtsbedekking, maar heel minimaal\", laat een woordvoerder weten. De politie laat weten geen aanhoudingen te hebben verricht.",
+    "titel": "Bossche politie valt huis binnen van man die onophoudelijk 112 belt",
+    "normalized": "bossche politie valt huis binnen van man die onophoudelijk 112 belt",
+    "link": "https://www.nu.nl/binnenland/6418938/bossche-politie-valt-huis-binnen-van-man-die-onophoudelijk-112-belt.html",
+    "samenvatting": "Een man uit Den Bosch is dit weekend aangehouden nadat hij tien keer het noodnummer 112 had gebeld. De beller had geen hulp nodig, maar wilde zijn onvrede over de politie uiten.",
+    "datum": "2026-12-06T12:45:30.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/3kfxt9ka5asg_sqr256/1353/0/3990/3990/bossche-politie-valt-huis-binnen-van-man-die-onophoudelijk-112-belt.jpg"
+   },
+   {
+    "titel": "Sinterklaasavond op Urk rustig verlopen door maatregelen na Zwarte Piet-oproep",
+    "normalized": "sinterklaasavond op urk rustig verlopen door maatregelen na zwarte piet oproep",
+    "link": "https://www.nu.nl/binnenland/6418955/sinterklaasavond-op-urk-rustig-verlopen-door-maatregelen-na-zwarte-piet-oproep.html",
+    "samenvatting": "Sinterklaasavond op Urk is rustig verlopen. Er waren acties van jongeren aangekondigd, waarop de gemeente maatregelen trof. \"Er was sprake van gezichtsbedekking, maar heel minimaal.\" De politie heeft geen aanhoudingen verricht.",
     "datum": "2026-12-06T12:44:18.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/8mwx92xa5krp_sqr256/236/0/1080/1080/sinterklaasavond-op-urk-rustig-verlopen-na-maatregelen-door-zwarte-piet-oproep.jpg"
+    "foto": "https://images.nu.nl/m/8mwx92xa5krp_sqr256/236/0/1080/1080/sinterklaasavond-op-urk-rustig-verlopen-door-maatregelen-na-zwarte-piet-oproep.jpg"
    },
    {
     "titel": "18-jarige voetganger overleden door aanrijding met trein bij station Nijkerk",
@@ -318,7 +327,7 @@
     "samenvatting": "Meer dan veertig verdachten zijn inmiddels aangehouden voor betrokkenheid bij het geweld in Overasselt, afgelopen najaar. Nog steeds worden er mensen gezocht , bleek afgelopen week. Dinsdag start de rechtszaak tegen de groep die het huis van drugscrimineel Jan G. belaagde, daar een beveiliger doodsc",
     "datum": "2026-12-06T09:04:56.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/D/p/f/z/f/HFGtM8mrrbXCS8sEuQUcyJizBhb4TEpePgmKDaK/8x235x3984x2241-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/7/x/h/Z/7/8/Av9ckWuF5dcVCF6aqqCLs3H4zRyrzjuEKKtgrs/76x88x1056x594-1024x576.webp"
    },
    {
     "titel": "Illegale rave in tunnel bij Rosmalen loopt uit op steekpartij, een gewonde",
@@ -535,18 +544,27 @@
     "datum": "2026-12-04T18:01:20.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/8/5/o/g/G/f/JKZxpTD7vmmiKra1hCg1qh115fN2LjzbhmXoVrL/3x359x3536x1989-1024x576.webp"
-   },
-   {
-    "titel": "Drie jaar cel geëist voor fatale ruzie over voordringen bij Amsterdamse supermarkt",
-    "normalized": "drie jaar cel geeist voor fatale ruzie over voordringen bij amsterdamse supermarkt",
-    "link": "https://www.nu.nl/binnenland/6418801/drie-jaar-cel-geeist-voor-fatale-ruzie-over-voordringen-bij-amsterdamse-supermarkt.html",
-    "samenvatting": "Het OM heeft drie jaar cel geëist tegen de 34-jarige Oussama T. Hij wordt verdacht van een dodelijke mishandeling in augustus 2025. Aan de mishandeling ging een ruzie over voordringen bij de kassa van een Amsterdamse supermarkt vooraf.",
-    "datum": "2026-12-04T16:29:29.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ej1xu91agqix_sqr256/124/0/3802/3802/drie-jaar-cel-geeist-voor-fatale-ruzie-over-voordringen-bij-amsterdamse-supermarkt.jpg"
    }
   ],
   "buitenland": [
+   {
+    "titel": "Minstens 72 doden en 1000 huizen verwoest door golf van geweld in Nigeria",
+    "normalized": "minstens 72 doden en 1000 huizen verwoest door golf van geweld in nigeria",
+    "link": "https://nos.nl/l/2642556",
+    "samenvatting": "Bij aanvallen op gemeenschappen in centraal Nigeria afgelopen dagen zijn minstens 72 doden gevallen. Dat melden lokale autoriteiten en Amnesty International Nigeria. De golf van geweld deed zich voor tussen donderdag en zaterdag en trof verschillende gemeenschappen in de deelstaat Plateau, zo'n 250 ",
+    "datum": "2026-12-06T13:11:44.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/u/S/4/2/r/gAyH83UWFPrSMHoVNhV3FWAp2tzF63Ekvuepcn/8x258x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Meta verwijdert opnieuw 750.000 accounts van minderjarigen uit Australië",
+    "normalized": "meta verwijdert opnieuw 750 000 accounts van minderjarigen uit australie",
+    "link": "https://nos.nl/l/2642554",
+    "samenvatting": "Meta heeft sinds juli 750.000 accounts van minderjarigen uit Australië verwijderd. In totaal heeft het moederbedrijf van onder meer Facebook en Instagram dit jaar 1,5 miljoen accounts verwijderd, als gevolg van de nieuwe socialemediawet in het land. De Australische minister van Communicatie is tevre",
+    "datum": "2026-12-06T13:00:38.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/D/Y/j/V/h/geeg4fyR1jbpjfhDXrHuLrvs9x32LugNaJP2Zyo/8x211x3984x2241-1024x576.webp"
+   },
    {
     "titel": "Duizenden Australiërs herdenken aanslag op Bondi Beach: 'Onmetelijk verdriet'",
     "normalized": "duizenden australiers herdenken aanslag op bondi beach onmetelijk verdriet",
@@ -798,24 +816,6 @@
     "datum": "2026-12-05T10:21:34.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/0nhxwe2au3i8_sqr256/0/0/728/728/britse-vrouw-wint-alsnog-14-miljoen-euro-nadat-lot-in-prullenbak-was-beland.jpg"
-   },
-   {
-    "titel": "Voor het eerst een huwelijk tussen twee vrouwen erkend in conservatief Japan",
-    "normalized": "voor het eerst een huwelijk tussen twee vrouwen erkend in conservatief japan",
-    "link": "https://nos.nl/l/2642378",
-    "samenvatting": "In Japan heeft een rechtbank een huwelijk erkend dat in het buitenland werd gesloten tussen twee vrouwen. Het is een unicum, omdat mensen in Japan niet kunnen trouwen met iemand van hetzelfde geslacht. De uitspraak kan verstrekkende gevolgen hebben voor toekomstige rechtszaken. Acht jaar geleden gav",
-    "datum": "2026-12-05T10:17:19.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/4/v/y/z/k/1Pssj39yBCbf7XkEdB8QUBQ4rbq5BZSpZkGjAdH/102x200x3744x2106-1024x576.webp"
-   },
-   {
-    "titel": "John Wayne Airport krijgt andere naam, dus hernoemt Trump bos naar acteur",
-    "normalized": "john wayne airport krijgt andere naam dus hernoemt trump bos naar acteur",
-    "link": "https://nos.nl/l/2642375",
-    "samenvatting": "President Trump hernoemt een bos en een bergtop naar Hollywoodster John Wayne, omdat een vliegveld dat naar de acteur is vernoemd zijn naam verliest. Trump kondigde de naamswijzigingen in de nationale natuurparken per presidentieel decreet aan. \"Ik ben gek op John Wayne\", zei Trump bij bekendmaking ",
-    "datum": "2026-12-05T10:08:43.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/D/d/W/M/h/PJNNcCiGSySfr8zKVSiobnty4kZ6LxAwqPKanap/648x248x2272x1278-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1274,13 +1274,13 @@
   ],
   "sport": [
    {
-    "titel": "Live | F1 | Verstappen heeft problemen met auto voor laatste race van seizoen",
-    "normalized": "live f1 verstappen heeft problemen met auto voor laatste race van seizoen",
-    "link": "https://www.nu.nl/formule-1/6418952/f1-verstappen-heeft-problemen-met-auto-voor-laatste-race-van-seizoen.html",
+    "titel": "Live | F1 | Verstappen tweede in spectaculaire openingsfase GP Abu Dhabi",
+    "normalized": "live f1 verstappen tweede in spectaculaire openingsfase gp abu dhabi",
+    "link": "https://www.nu.nl/formule-1/6418952/f1-verstappen-tweede-in-spectaculaire-openingsfase-gp-abu-dhabi.html",
     "samenvatting": "Goedemiddag en welkom in dit liveblog. Hier houd ik (Thom van de Loosdrecht) je op de hoogte van de laatste race van het seizoen in de Formule 1: de Grand Prix van Abu Dhabi. Veel plezier!",
     "datum": "2026-12-06T11:57:34.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hq8xujya51vq_sqr256/719/0/3287/3287/f1-verstappen-heeft-problemen-met-auto-voor-laatste-race-van-seizoen.jpg"
+    "foto": "https://images.nu.nl/m/y2cxuj1a9cih_sqr256/854/0/3429/3429/f1-verstappen-tweede-in-spectaculaire-openingsfase-gp-abu-dhabi.jpg"
    },
    {
     "titel": "ADO-Excelsior afgelast omdat Excelsior-spelers met besmettelijk virus kampen",
@@ -1301,8 +1301,8 @@
     "foto": "https://images.cdn.nos.nl/8/9/Z/A/4/W/oYSi2SFzk1tqDAcW9pBT2Ad6qdcqS3oEUK2aLXY/224x458x3312x1863-1024x576.webp"
    },
    {
-    "titel": "WK kortebaan in Peking levert 32 wereldrecords op en ook dat is een wereldrecord",
-    "normalized": "wk kortebaan in peking levert 32 wereldrecords op en ook dat is een wereldrecord",
+    "titel": "WK zwemmen in Peking levert 32 wereldrecords op en dat is ook een wereldrecord",
+    "normalized": "wk zwemmen in peking levert 32 wereldrecords op en dat is ook een wereldrecord",
     "link": "https://nos.nl/l/2642543",
     "samenvatting": "De wereldkampioenschappen kortebaanzwemmen in Peking hebben liefst 32 wereldrecords opgeleverd. Op de slotdag doken zwemkoningin Kate Douglass , Claire Curzan, Hubert Kós en de Amerikaanse estafettemannen en -vrouwen onder de snelste tijd ooit gezwommen. Bij de vorige WK in Boedapest (2024) bleef de",
     "datum": "2026-12-06T11:09:19.000Z",
@@ -1337,13 +1337,13 @@
     "foto": "https://images.nu.nl/m/dnnxvr3a052j_sqr256/293/0/2362/2362/spelers-glijden-massaal-uit-op-nieuw-veld-az-je-kunt-zo-je-lies-scheuren.jpg"
    },
    {
-    "titel": "Live | Eredivisie | Cambuur leidt in Friese derby, Ajax-Utrecht met Amrabat-broers",
-    "normalized": "live eredivisie cambuur leidt in friese derby ajax utrecht met amrabat broers",
-    "link": "https://www.nu.nl/voetbal/6418943/eredivisie-cambuur-leidt-in-friese-derby-ajax-utrecht-met-amrabat-broers.html",
+    "titel": "Live | Eredivisie | Friese derby toch verder na vuurwerk, straks Ajax-FC Utrecht",
+    "normalized": "live eredivisie friese derby toch verder na vuurwerk straks ajax fc utrecht",
+    "link": "https://www.nu.nl/voetbal/6418943/eredivisie-friese-derby-toch-verder-na-vuurwerk-straks-ajax-fc-utrecht.html",
     "samenvatting": "Goedendag en welkom bij dit liveblog! Vandaag hou ik (Bram Schutte) je op de hoogte van al het Eredivisie-voetbal. Veel plezier!",
     "datum": "2026-12-06T10:30:29.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/dg8xi2caljf9_sqr256/886/0/2362/2362/eredivisie-cambuur-leidt-in-friese-derby-ajax-utrecht-met-amrabat-broers.jpg"
+    "foto": "https://images.nu.nl/m/qq3xg07a6gfi_sqr256/836/0/3591/3591/eredivisie-friese-derby-toch-verder-na-vuurwerk-straks-ajax-fc-utrecht.jpg"
    },
    {
     "titel": "Debutante wint marathon Valencia bij vrouwen, Tesfu niet in buurt bij olympische limiet",
@@ -1367,7 +1367,7 @@
     "titel": "Aanvoerder Janssen gepasseerd: Veurink wacht meer dilemma's richting WK",
     "normalized": "aanvoerder janssen gepasseerd veurink wacht meer dilemma s richting wk",
     "link": "https://www.nu.nl/voetbal/6418930/aanvoerder-janssen-gepasseerd-veurink-wacht-meer-dilemmas-richting-wk.html",
-    "samenvatting": "De Oranjevrouwen plaatsten zich zaterdag moeiteloos voor het WK van volgend jaar in Brazilië, dus grote zorgen zijn er niet. Maar bondscoach Arjan Veurink moet richting het eindtoernooi aan de Copacabana wel harde keuzes gaan maken, inclusief mogelijk slecht nieuws voor routiniers.",
+    "samenvatting": "De Oranjevrouwen plaatsten zich zaterdag moeiteloos voor het WK van volgend jaar in Brazilië, dus grote zorgen zijn er niet. Maar bondscoach Arjan Veurink moet richting het eindtoernooi aan de Copacabana wel harde keuzes maken, inclusief mogelijk slecht nieuws voor routiniers.",
     "datum": "2026-12-06T09:37:04.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/00rxr78acdp9_sqr256/283/0/4000/4000/aanvoerder-janssen-gepasseerd-veurink-wacht-meer-dilemmas-richting-wk.jpg"
@@ -1546,6 +1546,15 @@
   ],
   "cultuur": [
    {
+    "titel": "Meta verwijdert opnieuw 750.000 accounts van minderjarigen uit Australië",
+    "normalized": "meta verwijdert opnieuw 750 000 accounts van minderjarigen uit australie",
+    "link": "https://nos.nl/l/2642554",
+    "samenvatting": "Meta heeft sinds juli 750.000 accounts van minderjarigen uit Australië verwijderd. In totaal heeft het moederbedrijf van onder meer Facebook en Instagram dit jaar 1,5 miljoen accounts verwijderd, als gevolg van de nieuwe socialemediawet in het land. De Australische minister van Communicatie is tevre",
+    "datum": "2026-12-06T13:00:38.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/D/Y/j/V/h/geeg4fyR1jbpjfhDXrHuLrvs9x32LugNaJP2Zyo/8x211x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Postuum gratie voor Amerikaanse jazzzangeres Billie Holiday",
     "normalized": "postuum gratie voor amerikaanse jazzzangeres billie holiday",
     "link": "https://nos.nl/l/2642349",
@@ -1715,15 +1724,6 @@
     "datum": "2026-11-26T01:02:31.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/E/A/D/k/V/GGkauMUUjNAAQkWTRskMDGpGKAggk1JBgjJuoWy/8x271x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "'Tot alles in beweging komt' van Ester Naomi Perquin wint Boekenbon Literatuurprijs",
-    "normalized": "tot alles in beweging komt van ester naomi perquin wint boekenbon literatuurprijs",
-    "link": "https://nos.nl/l/2641032",
-    "samenvatting": "Ester Naomi Perquin heeft de Boekenbon Literatuurprijs gewonnen met haar boek Tot alles in beweging komt. Dat werd vanavond bekendgemaakt in podium Amare in Den Haag. De 46-jarige Perquin kreeg de prijs uitgereikt door juryvoorzitter Kathleen Ferrier en Sanne Muijser, directeur van de Boekverkopersb",
-    "datum": "2026-11-25T22:02:38.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/G/3/i/r/z/pqot5QkQFWGntjxg6onBPsvY8g74pNgFPPAiTXY/8x4x3984x2241-1024x576.webp"
    }
   ],
   "tech": [
@@ -1919,6 +1919,24 @@
     "foto": ""
    },
    {
+    "titel": "Uitslagen amateurvoetbal zaterdag 5 december",
+    "normalized": "uitslagen amateurvoetbal zaterdag 5 december",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHNkYWlIbEh6ZVJCNHg1VTNMLVhPU3RoVlUzMjVXaWZSejJEUjU4UWFyVTlKdE52V3pFOG44WXBRZTZhLVdiU0lxSkZCZkxVX2VOUDR2M1ljUWI2YVRDM3hjd3RMS3VhTUpYTkJDMEhENkNpTnhNWFNqRlJuMzNlVTN3S25sUC1sZ0I4WUJIT1I4aXM?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-06T11:53:14.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Man uit Terneuzen al ruim 24 uur vermist",
+    "normalized": "man uit terneuzen al ruim 24 uur vermist",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ0tNbHE5dnJrRkdJYTRRSjhxNjkzMmJMbVN3NjRxR3hNdkw3dzZSSlZ2YTlwUXFlRU44XzZLMkZRODcyTC10WTlTR3RnaUpTZGU2N2dDaFM4WW9KbHNoVUhYYnYxakZYTG5Zcm1ySHhjSG8xbjBreUNURVBaVlFZUXFzemV6QQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-06T11:11:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Met zang en spierkracht gaan de palen de grond in: de Wasschappelse Heiploeg heeft het drukker dan ooit",
     "normalized": "met zang en spierkracht gaan de palen de grond in de wasschappelse heiploeg heeft het drukker dan ooit",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZjhKcXhhdExpVUNtb0tMcjQ5c1JheW1HWW1OYUUwNW44ZWxURTJxMXVhLVI1RTBPeUdHOGZfVHA0MmxUeEZKSXBrNE5xVHRIMk83Y1d0amJHeG9SRXZYWTU0OVpYTWVycExFUmhOb1RlOUZjb1NXTmpsYy1rWkRxUm8yN1FSb3FWN3lYclU2aDdaUFllblpiZ1VTOXNDVXBCMmgwS1F0UHNUQVV0T2c0clpEczU1aTdYY3hVbHlfcHRZSUVHME44OVZOZTdhdlJTN2Jn?oc=5",
@@ -1942,15 +1960,6 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb1VmTWl1dS1McmpaUHFKQUFPdGpnZWM0RTRkVWxyVlZ2UFNIQmQ0ZFVTMGFCVVRDUjMtN25GT0xrM3JYSDZMeUxtVEticzVEZnZmZEtZc3haYWlVQmRVX3FGcFJjOTlYWm5zb2ppYVJXS21VTkF6WVNVMnhOejRXZXg4amZQYmI4MWFXU1FiYzdrbFROR0E?oc=5",
     "samenvatting": "",
     "datum": "2026-12-06T09:50:49.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Brandweerauto kapot bij inzet brandje Oostkapelle",
-    "normalized": "brandweerauto kapot bij inzet brandje oostkapelle",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUm5hMlgwWDl5dkhsdjNUcl9wTUZBdHJabjlneEpqVTN4azg4SEpkTFRjN2YyTUU4Y01iSkdLd2RzbUtsSXB2QWdyVF9lTy1NcWJOaFoyQmNwZHVFXzNqVDNxaWt0YVBYTXBQRkptVlU5WV9QM0U2YmtCT3kxNmJRWS1IVVNvWDBUakNldnlyY1laZw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-06T09:43:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2063,6 +2072,15 @@
     "foto": ""
    },
    {
+    "titel": "100.000 euro voor gouden tip in moordzaak Antoinette Bont, die na 31 jaar onopgelost blijft",
+    "normalized": "100 000 euro voor gouden tip in moordzaak antoinette bont die na 31 jaar onopgelost blijft",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZFpaLWJNWVVEakMwZk9FV2gydWV6LTVOZld1emRnOWF4U3FCY2VaczVscExyVm5fRWl4MEUtejFReUNubDVxUUpHQm1DZWtrWEhBZTA5Q2FJSHBkaHN5aUdHeGcyVUxESUJNWGpsUFAtVi1rM3NsNjU2bGl3QlktdXRCeTRZWS1KZFFPd3BoS1VGOWRJN0JiNGdDS2VjLUJwZnAzUzl5Nnl5RmpsREZTcTkwcVF4eTZGaUxjamIxWjhKZHhuazk3eA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-05T21:57:38.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Vincent Karremans lacht Jetten uit met zijn eigen belofte: ‘Ja, Rob’",
     "normalized": "vincent karremans lacht jetten uit met zijn eigen belofte ja rob",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN0hfYzh0QTFHcEx1RnNCVkJnaFRHMTVPRE1ldVVUWnU0UXc0Z2xXM09uWjFBT3lKeEJnUmdNY0lmeDRHQXZDdktrakQ5SmZxMVEzZ1Bsb0NTUko4VmJPUlp4VU1xNE1TVzN4TGZCQTRCZGxmeHlScmtLa2hYRHhETlk2MkJWU2dZYl9xV1hpR2l3ZUtJaktQYnhaM2JTTHc0Nzgxbw?oc=5",
@@ -2095,15 +2113,6 @@
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmhudjIyVTlIZVFPQzBISXhoWUpDeGt1MWMtWm5nclYtVVFBOGtWQlV3SkN2YS1abERrb0Q2TDIycG1wZmNYMm9mUFhwN25TY0tsQ3R2bFhGNlludndKWGtVZEN4T3ZBRmdUX3JjMzZEdXltRnJPY2JLRldhSVRwTldHTFp0aGI1RUpvNF9BV0JfWHdqSllNbVZOVHNGM3NUVy1DQlAwMlZKbjg0eHRicGZsemtyWTVvbU1odDg5WkVCaTFZX09TNQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T18:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Uitslagen amateurvoetbal zaterdag 5 december",
-    "normalized": "uitslagen amateurvoetbal zaterdag 5 december",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHNkYWlIbEh6ZVJCNHg1VTNMLVhPU3RoVlUzMjVXaWZSejJEUjU4UWFyVTlKdE52V3pFOG44WXBRZTZhLVdiU0lxSkZCZkxVX2VOUDR2M1ljUWI2YVRDM3hjd3RMS3VhTUpYTkJDMEhENkNpTnhNWFNqRlJuMzNlVTN3S25sUC1sZ0I4WUJIT1I4aXM?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T17:28:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVFJrMm5nRk53elBIcXlzVmRXOTN2UFFONzBhMURLQ3hoV0VwalV1RXdralVnOWtZeXRGVHFfQTBob0ZoVDhpS0U4Y00wc3NMS0pRRTg4a3ZVb1V3QTJ4NEZQemhQblBfQUs5NUZBYjlZZUJmbnZYMFhJczlkc0M2QUtZWUFpbTJZdDZySENNNkUwYTV2TXo1M0dPZjYzNDMwRVc5YkxNYVJwckZlVlZ5czVkUVBzSXM0S09xcGNFa0pqM0cx?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T12:00:55.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Zeeland biedt bijna 2.500 opvangplekken, maar zoekt nog naar plekken voor minderjarigen",
-    "normalized": "zeeland biedt bijna 2 500 opvangplekken maar zoekt nog naar plekken voor minderjarigen",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVViRWw0ZnU2SkFrS0Q0SGcwOWFsblpJa0RpVU5qMGlfeFQyT24taHM0RWRjeWIydDRRb0dQTHJjZ3AzVmVQMkpTRkpXOXRWZ013OV9ZUXZjdE5tQ2hNTE54ODFYTExMd1JOb2FuVGxCbVJpUExMandjNnNMUGVqaTJaZWxES1BMLS1iOVExa2haRkI3X21vOW1yeU95ZXU0UHA0VGdJZ1RnbkFVa1EySWNYYlpNWTBXZkdPVGVFZjJ5ZHJ0aG1N?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T11:01:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2598,6 +2598,15 @@
     "foto": ""
    },
    {
+    "titel": "Afgelopen week 14 meldingen van de gemeente over onder meer bouw in Borsele",
+    "normalized": "afgelopen week 14 meldingen van de gemeente over onder meer bouw in borsele",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnhrdHF4QTJORm1ITWJ6MHlxX3J3ZUhsazB2SC1yT1JGbm9ZTGd0R1pCZHE4TGlGaTRyZ296MHJJZENSTUt5LUJ1WDRBX1FSRk1teDVCck9RZE9XaE52VV9uOVJCMHF6SENTMVU3dmVpTGNvb25BMVNZZUphTXF1RDVUemRXNFdxeGU2MGZ4MUtRUXgwaUZjaEw2THJrSGxET1F0cTdwdW9CRm1xX3F6UA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-25T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Afvalcontainers vastgevroren: niet alle containers geleegd in Borsele, gemeente heeft tips",
     "normalized": "afvalcontainers vastgevroren niet alle containers geleegd in borsele gemeente heeft tips",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT3g4OXVJWmx4WlNNMXNjUlhrejRuN183My1CdUpfbEFPVGJFcWJYeVBMUUtEcUJBcFBoZUt3UVN1VmhxX2d2MnNVdDB1ZE5ReUZxRTJ0Mm82M3BRSHlJM1ZkeFNSbkNObF9jaXhKbnJoZUF2LWxuVFczS2VZY2JNZFdURW9uSnpwRmZSUHJZMEt2U3lTVlo5MGpPcmlPb1ZQRzdLU3BzQUZVT1NJblkySzY4OFdNZnZTU0JWc2pNNXdQTDg?oc=5",
@@ -2612,15 +2621,6 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLVFabmVUeURpUWNMOTlaNndzeTJZa3Zzb1NoZzBSNF9CY21LMHNqTFRZZFdqaE1KQTBXYXVxUU9RbVpDZlFUNEFRWHlZLS1ZT2hDRUg1ekVOREpfOXVGRFZCS25aM3JqNHFSSGNPcFpiTVNLRXlWelV1RUlSUEREbW9KQnVRRWpRSHlGOGRqYmhfd3dlUThSWm9OUGltaTVfb3prYldtd0pIeFE?oc=5",
     "samenvatting": "",
     "datum": "2026-11-24T07:51:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Let op: fietsverlichting in donkere maanden",
-    "normalized": "let op fietsverlichting in donkere maanden",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXZRS1VQNHBxSUp0NEw5SHdKZEFoalFWWlI4ZVV4bWxCRE43YVpQLUQ4OFA5WnBVTTlIeTJabGpjaFZXTU8tUF9wU29XNmNaNTIyLXA3NUFoR3NvTnpTdDJSUU42OHVjUi0zZlJPMEc2eXoyRTNSa2NoRl9sbTJMNDJzYldmM3FUeTQ4eWg0NUtiSGYyWW5Obw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-23T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3052,6 +3052,15 @@
     "foto": ""
    },
    {
+    "titel": "Sportgala Roosendaal zet lokale sporters in het zonnetje: Julius van den Berg en Silvia Popova in de prijzen",
+    "normalized": "sportgala roosendaal zet lokale sporters in het zonnetje julius van den berg en silvia popova in de prijzen",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeDBGRTBpemFkNVc2cTcxNS1BQ1YwNXl6SDNyTTgwbXRiZGRKNUxZZ3p0NGlVVGZ3dU5DeEhpdVhQc1RxRXhCQkJ2bDdMNG5EZzBuSkJhZDZhM2dOT1V0V2dXSG5yUUl5RnpyZXAwbFJsTXQwVFFJUm5KeEVVSlpOMVB6eS1HamlWQVRKZ3NYamFnSGg0R0xsY042RTR4M0U1Y0FPVUFKQ3NvMzMtc3J6N3ZHakg3RnZvancxbTFhRkxpQThNMGFwRzREQ0QzcFMzdGF1NjJMTDhHc2JqTmFGRGRoeDc4RjNPVzFhMnBlSUdRTHNvNWg0?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-04T18:05:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Verslaafdenopvang van Leger des Heils moet weg van Vrederust en vindt nieuwe plek in Roosendaal",
     "normalized": "verslaafdenopvang van leger des heils moet weg van vrederust en vindt nieuwe plek in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRFNjSWVkbDhLNFVrckJXUjZUOU5pd2lvQWItYlJkbXM0ZzkzLWYwT2MyQ1FBdGhiWUR2SFpIc3JQOER2SGZINE9DeFRfb29lY1lCVXgxay1tRUNueklkdDUtOUZKdHpqTExWNGZQempQYUQtOC1fZXh2NFNGRWtjSFBsaVFGaW1BOUd2RjBWNW1zSXVpWGlnSGp4QnF6QmpBeG5OQmdrRW5lVnBDcW52OXhTNnE0M0FsY0QyVndab2thbWZ4ZVBEemNXYw?oc=5",
@@ -3126,7 +3135,7 @@
    {
     "titel": "Burgemeester van Essen praat openhartig over mentale strijd van zoon Thomas (25): “In mijn hoofd zie ik hem met Kerstmis bij ons. Maar hij mag zelf kiezen”",
     "normalized": "burgemeester van essen praat openhartig over mentale strijd van zoon thomas 25 in mijn hoofd zie ik hem met kerstmis bij ons maar hij mag zelf kiezen",
-    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUDdPekNEWTZncmRGSFZTbk02c0w0VWU2OS1ld2x5UUd0emlIdUlJSzVQYzZfNGxGUzlnVU1TSEI1S3k1ZHd1akFKU29PbVV6UGFRU1JHdWw3OW5mOFZXeXhjNEpMUE1LLVdTb0xINktNeXFBV3hWeFVoNVJlNm9CeXVid0VYWHluU2ZsaVZsQU11a20xM1NyYjVOSm53UG1UTGlFQ2RwcHV5MHJ4Zm82TERZTnBEb2JKSlBBSHZHZXVMZXhneDFzVm1RWUhOcmZTeXBLX0Y1NVBTQ3RjZFVUQ2FwaUtxTlMteUszNHhEdUNPa3hRR0FRWHY5VTQ1cnA4REkzdjV3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQMnVVWXljUmtidWhWXzZKZHBiRWZiRnJmdVZWbTNHZGJreU94VV9HbzczZDhKbTh3TW51ZkNEbDJwazFEVXVMdjM1M2RKOGpfUVhFaWVPRVA2UWZUbDQzMGhjTUxuU1BhQTFPcHRYMk56VWxFYUFYbV9XQ1J2cG9TY0tGRldLeGlrWXI5Nl9KMXF2NmFRZzY5NTJ1MUVKaFBSZmI5RFBEa21TblFkaFNoSUs1ZnJ5TW1YVl95LUxiWlBLZk9yb05NVTY1dFdJMldmWnZFZ1U4QWNMZ2ZXWWZpdXIzdkhpQ1pDaUgyd0dHdEFydV9SeV9sSzlNVHk1bGY0NWlPTlJBeW5mWHpQRkFReUg0bC1EQzRGTWwzWWQtU0o?oc=5",
     "samenvatting": "",
     "datum": "2026-12-04T04:35:00.000Z",
     "bron": "Google Nieuws",
@@ -3171,7 +3180,7 @@
    {
     "titel": "Nieuw leven voor Villa Vrouwenhof in Roosendaal: komst van kantoren en horeca kan doorgaan",
     "normalized": "nieuw leven voor villa vrouwenhof in roosendaal komst van kantoren en horeca kan doorgaan",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUjBiUVlHOHdVc1lhcGJSdHgwN3F1dVNnUEVsSXhfQVpXa0dqYUlWaFhkNlZ1MjZ1RkgzMW1ERko2XzFwSDBCQkZSaEpSQ01zTHZ5U0kwemg4QVFJSEFuRVI1cE5Sa2RmbVR5Y0RNd0JVc2NwdndWVlg4dTJlSGkxWFNnRnhuTnJxcVg5Y3pLSllWVTFCdmtSZDF1Z1Ntb0xibjFKZWQ1WHREMUxWMXVlVGpQRllIMFZ5dlRvWmdWSW8wcVdJM0k2eg?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVVhSS19odHd3S3dNWTBqSjVrdFBaMFJRUzRBTDJXVTVVVU9OWDZvbHVnUDZ3dUtqOEV4OFRXT0VWV1hUNHdRaGNXUUFKczRGQ01MRFVCZ1p0d3BnNU1wX2hsMkJHbG5JOUIxRDdZTXZYYnE3YVU5Wmt6ckhVSXZyVW84SGZ4WFZQeHhIYUhONDV5N2s3SHFxRC1XSTF6SWhNX3VNY0c1VmhRanlmQ1BoMDRfZFlyeUQtYnp0WFVDclpPc0xTbmZ5Q3NJdUdCQlE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T12:52:00.000Z",
     "bron": "Google Nieuws",
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU2tGbjE1R25vZUE2TjBnS3RyOGVMUjU0TDlRYWU0YVZBamhfalg2cWtJS056SEM4NEVHNTEtY3lIdHQ2UzVFX1hyVXFMWDFzYVFIanlGN3VJQ2hyVjltSEdPSElNcTdtaTBqRDZKVURSbVdHQ0tIa21mclN1ZzU0STRDMWVSc2tjM3ZaRk1hcGF1aWIwVmdjTTF2bmhDc3FiWk9DVXBLQkpZdG1mUHFSS2lDRGswWlhycEhKNl9ETy0yZExRSU1kSlUtUVdwdw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T10:16:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Ongeval met letsel op Antwerpseweg in Nispen",
-    "normalized": "ongeval met letsel op antwerpseweg in nispen",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYmpZbnZONzI2LWFNVVROQkJqWEFhZ3NyNUlTdmJLZkhDb3I1TjhBSFgzNmdEd3dkYmNsSy1wZElqZ1F1NHRwelAxZDkwaVVNUEZ1WkhCTEhQQll3Qi1sOHRHSEIzckpHNENabzRQWUJKcEtENUNzUVlxOHNlOHI3NUdXMkJCZDNHUDFuOXNieTc3VXBSRTI3NUFpMV9nNlBGMGc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-03T10:11:48.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
