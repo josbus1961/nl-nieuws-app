@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-06T02:43:10.407Z",
+ "gegenereerd": "2026-12-06T03:08:38.315Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Braziliaanse oud-president Bolsonaro ontslagen uit ziekenhuis, terug in huisarrest",
+    "normalized": "braziliaanse oud president bolsonaro ontslagen uit ziekenhuis terug in huisarrest",
+    "link": "https://nos.nl/l/2642500",
+    "samenvatting": "De oud-president van Brazilië, Jair Bolsonaro, is gisteren ontslagen uit het ziekenhuis, meldt persbureau Reuters op basis van een medische verklaring. Hij werd daar ruim twee weken geleden opgenomen. Bolsonaro (71) zal thuis verder herstellen. De oud-president heeft huisarrest. Zo zit hij een gevan",
+    "datum": "2026-12-06T02:48:29.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/2/5/W/j/m/NtXya7pATBcSp82YTsJT4eMGk4SriHVGE7jyk52/0x417x4000x2250-1024x576.webp"
+   },
    {
     "titel": "Gewapende man en vrouw aangehouden na dreiging met vuurwapen bij tankstation",
     "normalized": "gewapende man en vrouw aangehouden na dreiging met vuurwapen bij tankstation",
@@ -25,7 +34,7 @@
     "titel": "Pakistan beëindigt gijzeling in kopermijn, alle militanten doodgeschoten",
     "normalized": "pakistan beeindigt gijzeling in kopermijn alle militanten doodgeschoten",
     "link": "https://www.nu.nl/buitenland/6418926/pakistan-beeindigt-gijzeling-in-kopermijn-alle-militanten-doodgeschoten.html",
-    "samenvatting": "Het Pakistaanse leger heeft de gijzeling in de kopermijn in de provincie Beloetsjistan zaterdag beëindigd. Alle zeven gijzelnemers zijn daarbij gedood. De gijzelnemers vermoorden acht medewerkers.",
+    "samenvatting": "Het Pakistaanse leger heeft de gijzeling in de kopermijn in de provincie Beloetsjistan zaterdag beëindigd. Alle zeven gijzelnemers zijn daarbij gedood. De gijzelnemers vermoordden acht medewerkers.",
     "datum": "2026-12-05T22:54:52.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/c8jxusha7x95_sqr256/691/136/2445/2445/pakistan-beeindigt-gijzeling-in-kopermijn-alle-militanten-doodgeschoten.jpg"
@@ -263,15 +272,6 @@
     "datum": "2026-12-05T19:24:20.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/05/ANP-576715898.jpg?itok=aPDzIetV&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1022&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Kijkers ontroerd door terugkeer Felix Meurders in laatste uitzending Kassa",
-    "normalized": "kijkers ontroerd door terugkeer felix meurders in laatste uitzending kassa",
-    "link": "https://www.rtl.nl/boulevard/artikel/5669035/kijkers-ontroerd-terugkeer-felix-meurders-kassa",
-    "samenvatting": "Een bijzonder moment voor de trouwe kijkers van 'Kassa'. Na 37 jaar valt het doek voor het consumentenprogramma op televisie, maar voor de allerlaatste uitzending keert een vertrouwd gezicht terug: Felix Meurders (80). De presentator van het eerste uur neemt nog één keer plaats achter de desk en dat",
-    "datum": "2026-12-05T19:21:35.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/05/felix.jpg?itok=21FbZNBQ&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Braziliaanse oud-president Bolsonaro ontslagen uit ziekenhuis, terug in huisarrest",
+    "normalized": "braziliaanse oud president bolsonaro ontslagen uit ziekenhuis terug in huisarrest",
+    "link": "https://nos.nl/l/2642500",
+    "samenvatting": "De oud-president van Brazilië, Jair Bolsonaro, is gisteren ontslagen uit het ziekenhuis, meldt persbureau Reuters op basis van een medische verklaring. Hij werd daar ruim twee weken geleden opgenomen. Bolsonaro (71) zal thuis verder herstellen. De oud-president heeft huisarrest. Zo zit hij een gevan",
+    "datum": "2026-12-06T02:48:29.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/2/5/W/j/m/NtXya7pATBcSp82YTsJT4eMGk4SriHVGE7jyk52/0x417x4000x2250-1024x576.webp"
+   },
+   {
     "titel": "Pakistan beëindigt gijzeling in kopermijn, alle militanten doodgeschoten",
     "normalized": "pakistan beeindigt gijzeling in kopermijn alle militanten doodgeschoten",
     "link": "https://www.nu.nl/buitenland/6418926/pakistan-beeindigt-gijzeling-in-kopermijn-alle-militanten-doodgeschoten.html",
@@ -798,15 +807,6 @@
     "datum": "2026-12-05T04:51:32.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/7/8/R/h/c/z/EYbqtazFQxnC7sYQgECk8kM6TZ929Ghxmm6BQH6/8x132x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "26 doden bij brand waarbij automobilisten in Chinese tunnel ingesloten zaten",
-    "normalized": "26 doden bij brand waarbij automobilisten in chinese tunnel ingesloten zaten",
-    "link": "https://nos.nl/l/2642342",
-    "samenvatting": "Bij een brand in een verkeerstunnel in de Chinese provincie Fujian in het zuidoosten van het land zijn 26 mensen om het leven gekomen. Volgens persbureau AP werden 22 doden in de tunnel gevonden en zijn vier gewonden in het ziekenhuis bezweken. Het ongeluk gebeurde rond middernacht lokale tijd in de",
-    "datum": "2026-12-05T03:06:08.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/B/w/L/g/u/dqcpmnEL3KjdPJDMtpvdbfeAK8XLQTsEqZZFhjG/1138x766x2400x1350-1024x576.webp"
    },
    {
     "titel": "Arrestaties in onder meer Nederland en Frankrijk voor mensensmokkel op Kanaal",
@@ -1319,13 +1319,13 @@
     "foto": "https://images.nu.nl/m/8cpx8dsaorwq_sqr256/1026/0/3457/3457/fc-barcelona-wint-zonder-frenkie-de-jong-en-lamine-yamal-eenvoudig-van-celta.jpg"
    },
    {
-    "titel": "Vreugde en pijn bij Oranjevrouwen na WK-ticket: 'Wij zijn heel erg fout geweest'",
-    "normalized": "vreugde en pijn bij oranjevrouwen na wk ticket wij zijn heel erg fout geweest",
-    "link": "https://www.nu.nl/voetbal/6418923/vreugde-en-pijn-bij-oranjevrouwen-na-wk-ticket-wij-zijn-heel-erg-fout-geweest.html",
+    "titel": "WK-ticket voelt als 'opluchting' na roerige week Oranjevrouwen: 'Het deed pijn'",
+    "normalized": "wk ticket voelt als opluchting na roerige week oranjevrouwen het deed pijn",
+    "link": "https://www.nu.nl/voetbal/6418923/wk-ticket-voelt-als-opluchting-na-roerige-week-oranjevrouwen-het-deed-pijn.html",
     "samenvatting": "Na roerige dagen zijn de Oranjevrouwen vooral opgelucht dat ze zich geplaatst hebben voor het WK van 2027 in Brazilië. In Stadion Galgenwaard lagen vreugde en pijn dicht bij elkaar, vanwege het racisme-incident uit 2017. \"Ik was bang, maar ook heel blij dat ik mocht spelen.\"",
     "datum": "2026-12-05T21:36:09.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/og3xgddakd8j_sqr256/1183/105/2630/2630/vreugde-en-pijn-bij-oranjevrouwen-na-wk-ticket-wij-zijn-heel-erg-fout-geweest.jpg"
+    "foto": "https://images.nu.nl/m/og3xgddakd8j_sqr256/1183/105/2630/2630/wk-ticket-voelt-als-opluchting-na-roerige-week-oranjevrouwen-het-deed-pijn.jpg"
    },
    {
     "titel": "AZ lijkt laat punt te pakken tegen PSV, maar frommeldoelpunt helpt koploper aan winst",
@@ -2018,15 +2018,6 @@
     "foto": ""
    },
    {
-    "titel": "Geen sokken en panty’s meer op de weekmarkt: Zeeuwse marktkoopman Pim Tilroe stopt",
-    "normalized": "geen sokken en panty s meer op de weekmarkt zeeuwse marktkoopman pim tilroe stopt",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPckM2S3dwcXRyZWhQV1UzU1AyLWxsVmI2LUFZaVVNWkQtdUJURmwtZFVmX2J4akQ1dEV0RlBjeEFQYTdNeHlDTVBXWWFsdnBEZnZDVEQ0ZmZOSnZ3SmZ4NDhXRkY0Vm9xc2M2Z3ZWNVg3dk04d09MQzVERkg5Tko5OEFhRUxUTnN6OWRUZWhiRk83bWROeHVMek5vcGlfUUIxWUhiaUQyVDVqRWdoRGx4aGp0SnB0ck13UE9iZzV4d2t5LXlYWUpv?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T11:00:12.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Sinterklaas slaat in Goes ook de zieke kinderen niet over: ‘Wat een mooie glimlach zie ik daar!’",
     "normalized": "sinterklaas slaat in goes ook de zieke kinderen niet over wat een mooie glimlach zie ik daar",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPem83YmNrZjQ3S1Fkejd2MU9OVDBidWdObC1wa1NLQllOTmd1VmhCVUdJU3RGc09FeTVTa0RzWHEwUi1CNm1CRTl6cm1lcVBaSGtzUUkwREMyQzNsNFhUZDRYQmNwR2dxcXRGMl9TRnVoTTMyaW5ITnlMWXlwOEV1Vy1PUjVSa29ZUlgwZXFSTHh6aXo3MkxOYTNCZkVwVDluYzlScG5XSHJnTnhsX2hhY2FGSGtMMk5ENjZNUC1lSDV5Yzk2?oc=5",
@@ -2050,6 +2041,15 @@
     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU0licDUxVEE1bzZXOGh4eVFldTRLb3g5V1pCUEh2bjFENDlxVGhvUkRwWEFydFRSTVlibUN5ZmNwdl9ZMWdtZ0RudFMyZWNmVF9NSHh5eXlibk5QOUI0dURTcEdpdi1VLXNqV1hDc29TYUZxR0JNUFVZSXVTdC1aQ25aczdLbm0yTzV6YnRXbUFka0x2YjlRVkdyTUdzU01nbEhJVGFMcC05UVlrUFZGck5TLUk4U0xpeEh2OThTb0RROUE0T1ROdFE2WG5Ybl9RNlJDSWsxT1g4ZGdiZjJqMEhlNC1yVExwTTdjLU9iTGhVQmRB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T08:30:20.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Zijn vader maakte goals, Ralph dicht de gaten: ‘Ik scoor nooit een 9, maar ook nooit een 3’",
+    "normalized": "zijn vader maakte goals ralph dicht de gaten ik scoor nooit een 9 maar ook nooit een 3",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3RZS2dFcXpzZTNqUzEzTWUwWDMteHAwMDdBQWFheWxzdEZSN2Q1dDlWS1pvcjN4bTg1UjRTQi1OZngxX3ltajQxQVppUURZOFhybmlGS1VtM254Tl9jV0d1OUwtQUJYZTNSMnZpUGcyX1d1Wk9KLUFKQ1p3RTFhZ1VWWndHYzNtbWczb1Zmczhoa2JPaEF2SEcwS0QtWUhjNDdCbk1jbVdjMXFhU3pqWmR3ZHd5OUh4ZkhWUlUySk1ReGFuVnU5eGlR?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-05T08:30:19.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2454,6 +2454,15 @@
     "foto": ""
    },
    {
+    "titel": "Lewedorp krijgt subsidie voor woningbouw op vervuilde grond",
+    "normalized": "lewedorp krijgt subsidie voor woningbouw op vervuilde grond",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjN1TVJtMVl6Y0JGVnJncmtqOWRsaEpGUDA4ZTg2ejMzQWxVcnlWcE45b3IxZkNQdy1kaTFiZk9jM0dvUkQ3Uk0zdHhGa0J3NlkzakJMRW5IVE5sYjB1Vi00LVBERVh6YVlGaGJqWTR6Q2pxdUFhbEtWXzhUZjVfSDQ2SlQ3ODNtYURPSHctN2FFWVVvNGF1cmU3Q0M?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-02T16:38:14.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "‘Groene sint’ deelt ruim 33.000 boompjes uit",
     "normalized": "groene sint deelt ruim 33 000 boompjes uit",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMU1rTVE2TVJjdl9OdGxSQ3FnanZGSWZ3VHdaeFU3VUd5c0pVX2NrRVVxZlUwX2EtLW5zUW1pYVQ4aGQyaXVmRDJDLVVLN0FocUxHZy1zZUtMTVFDaGZQRWRISnV6eVhCVzlIeGF3Mncwd3daSGlVYk1fWXdmbUQ3alNnaFJuT2Q1OENQVk43Qmhicl9YSXJYcQ?oc=5",
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVjZCUWV5MnJITUI1QmxWdkVSSkV0UGthM0Q3RXVzWDk1ZGhCclpCVlQ2NHh1d1ZoWEh2X2MxR0twZDJXS3JSNVJZY3M3a25NZUgtUXZMOXgzX3RXQWdsdGdIdGM5ZGJSaVJNeHVGSEJsTzlDT01oclZKX3Rtak5Ib2I3NlFuV0diQWdtVVZpQ0lkWlQ3RG5Wa1dmdw?oc=5",
     "samenvatting": "",
     "datum": "2026-11-23T15:04:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Let op: fietsverlichting in donkere maanden",
-    "normalized": "let op fietsverlichting in donkere maanden",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXZRS1VQNHBxSUp0NEw5SHdKZEFoalFWWlI4ZVV4bWxCRE43YVpQLUQ4OFA5WnBVTTlIeTJabGpjaFZXTU8tUF9wU29XNmNaNTIyLXA3NUFoR3NvTnpTdDJSUU42OHVjUi0zZlJPMEc2eXoyRTNSa2NoRl9sbTJMNDJzYldmM3FUeTQ4eWg0NUtiSGYyWW5Obw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-23T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2980,6 +2980,15 @@
     "foto": ""
    },
    {
+    "titel": "RBC verliest uit met 2-1 van Poortugaal",
+    "normalized": "rbc verliest uit met 2 1 van poortugaal",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSWhvc3dIcXRlbE9yaVhlRHZjYXBaMWhjdnVMQVE1cU11MGdsNk85dGxfdVZ3Z3dTQXduWVU1WVVBcUZ2ZEM1TW5CakM0Y2tXeW9NUHBMV2t3RTVDTFhBUUJuNkE2cTkxYkRfMERqY0d0R1UweU1VdXQtNUFBS2Q5M0o5ZkZhVGdQclZpMlVUZ1dtT2pPRWc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-05T16:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Roosendaal ON ICE weer van start: ‘We willen elk jaar graag iets nieuws’",
     "normalized": "roosendaal on ice weer van start we willen elk jaar graag iets nieuws",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWXl6anpqcUpXY3RvNWdkZ013NDVTQjJUbU5vSW0xek5EalNOMGZYQXNjS3JOa2ltemJSMjdxUXlyQkljVzRpb25kbkZkc1lOc2pzTngxek1tMFZ1NDV5dEFjQ1pjNVIwaHhIQzJpZFJNalZ6NWhWNVBYekNBNTlCZS1teFg2clJPdTUyekF0QTFRQlFxTzNVZmM5M0VSanRTOWp6cjRzX0RXS1piVmVHaFNJcWNYQQ?oc=5",
@@ -3048,6 +3057,15 @@
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaXhSZzI1S2s5MENFZHR6SFk5Nm9ZVGd4dkRhNXVXVmZpUGJGSTZjYUY4eWtXY3B2VHYtSWh3dDlrVkNKM0ZyZFR0UWxwWUoyX2RTYmhOeUNfU2lBZFdaLUwwR0duWDJicVZvdVNDZmNuX1U2U3RpeDNid2VmaXUzZmVuemRQeFBmaEdPMS0weXRmZkl3QVlsT0J5WHFhOE5HT0dkSVp2c094d25oTUxQbUJmdDVfUHp5MnRaV2NjU0tQbExCYWNUdzFBZzF3VERHZVE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-04T13:04:09.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Roosendaalse componist Henk van der Vliet (98) overleden: zijn grootste wens ging nog in vervulling",
+    "normalized": "roosendaalse componist henk van der vliet 98 overleden zijn grootste wens ging nog in vervulling",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWHRJOVFRWXlpSGVpUHF5M0d3TmE5b2dLUjkyaktaeFJET3JaWnNXdU11b0VnNmxqQjVEU1lmdC1rWC0yMV9ScUd4QlowZnVyd0k3SDdIazZaZ3pmTlhsVFJabHZDbVVoQkhMS040NmF4ek1lR0dON1Y0dDlSTEN6ODRjTmhEVzRjVkFoQnFCakVkbE9Wa2hsR0dHRkwwdjZNYXdVVDNWWWZRNUVLaDRtbTQtMllqMGZ6c2N1OFRJTDRwRzgydnFGdGVXUFhuRGc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-04T11:04:21.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3201,24 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRmpFN3RMZWZneGJCc3BZbVRJMlpMZjgxTzFJSmNMMkl0dV94ZUNvUWtHSmxfWTVJNllpZ0FMdDdWc1pBSlg3c0hFa1VMX2FCbFcyNjl5VzB2bER6OGE1cVhJdUV3N2RETkFhdUh3Uzd3eDRjdDlfZ3hjS0w3aWdWTjRFblp0OTRVa2R4dzBZakF4YjVzSGl5MXdWVHdYdlFfRjZDUEpvT18zOGJuXy01Q3RKRnY1R3ZzTFVnazdOdGloTkRucmNCM1lPdzFaRUE4T2kw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T18:19:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Er klinkt toekomstmuziek voor Villa Vrouwenhof, nu gemeente vergunning verleent voor herontwikkeling",
-    "normalized": "er klinkt toekomstmuziek voor villa vrouwenhof nu gemeente vergunning verleent voor herontwikkeling",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnZGam9CaUUxakNTdkRockhidlc0YmVEc2VoUDNnY3pZS3lFWDNMLTVvSGVwM3ZNQUpLMmJFUWJHdTlxNUhBdThicEhSWXM1Y25PVGk1d3NPMzJpYk1uZnltamZCc2JmbVZKX20zUTNndUl5UkdjYXVIYWowZTE1WlZjbzJCNlRtc2dWUi1ab0RONVUzRnAyRzhTb1ZON0R6VmNNNkRlaElQdGRJYThfcE9GOXBXckUwWjZYYUduaTVNUnA2ZXJudWg3dUhoVlRLeTdv?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T16:09:06.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "In Roosendaal opgepakte man (36) gooit met eigen ontlasting in cellencomplex Breda en vernielt celdeur",
-    "normalized": "in roosendaal opgepakte man 36 gooit met eigen ontlasting in cellencomplex breda en vernielt celdeur",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd1VtUXMzeUxXeHduelBiRThwQjZOOVZwbUhuQmhwSzloekpsS1NYN0YyUVU5cW0xNjZTMmR3WDAxR284eGxJajIteGoxbHA5bmVCOVZUYXJkd2lfbzRlblU4YkwtSHhDUEZDTkcwYzQ0cm95Z3Mta3dmSkJXZk9TdlVaeEFSX1UzamRrWjNRcnNqM29JTTQteHlYcnUwRnU2OENab2ozRTFZS0hyZGRsYVduTm1fN3hHd2Q3Y2JFaFVtSTdmRlJzenNhT2x1MUVBeFY1cVA0MWZBQlY5MVNv?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T11:43:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
