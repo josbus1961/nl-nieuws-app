@@ -1,8 +1,53 @@
 {
- "gegenereerd": "2026-12-06T12:28:32.062Z",
+ "gegenereerd": "2026-12-06T12:53:51.501Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Politie valt in Den Bosch huis binnen van man die onophoudelijk 112 belt",
+    "normalized": "politie valt in den bosch huis binnen van man die onophoudelijk 112 belt",
+    "link": "https://www.nu.nl/binnenland/6418938/politie-valt-in-den-bosch-huis-binnen-van-man-die-onophoudelijk-112-belt.html",
+    "samenvatting": "Een man uit het Brabantse Den Bosch is dit weekend aangehouden nadat hij tien keer het noodnummer 112 had gebeld. De beller had geen hulp nodig, maar wilde zijn onvrede over de politie uiten.",
+    "datum": "2026-12-06T12:45:30.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/3kfxt9ka5asg_sqr256/1353/0/3990/3990/politie-valt-in-den-bosch-huis-binnen-van-man-die-onophoudelijk-112-belt.jpg"
+   },
+   {
+    "titel": "Expeditie Robinson zette Wout Bru aan het denken: 'Mijn kinderen zagen me vroeger nauwelijks'",
+    "normalized": "expeditie robinson zette wout bru aan het denken mijn kinderen zagen me vroeger nauwelijks",
+    "link": "https://www.rtl.nl/boulevard/artikel/5669092/wout-bru-blikt-terug-op-pittig-expeditie-robinson-avontuur",
+    "samenvatting": "Een verblijf op een onbewoond eiland zet je aan het denken, zeker als je wekenlang niet naar huis kunt. Dat merkte ook Wout Bru (57), de partner van Natassia Van Kerkvoorde van 'The Real Housewives of Antwerp'. Zijn deelname aan 'Expeditie Robinson' bracht niet alleen fysieke uitdagingen met zich me",
+    "datum": "2026-12-06T12:44:34.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/10/09/woutexp.jpg?itok=h2zAXOvX&amp;offsetX=560&amp;offsetY=92&amp;cropWidth=817&amp;cropHeight=459&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Sinterklaasavond op Urk rustig verlopen na maatregelen door Zwarte Piet-oproep",
+    "normalized": "sinterklaasavond op urk rustig verlopen na maatregelen door zwarte piet oproep",
+    "link": "https://www.nu.nl/binnenland/6418955/sinterklaasavond-op-urk-rustig-verlopen-na-maatregelen-door-zwarte-piet-oproep.html",
+    "samenvatting": "Sinterklaasavond op Urk is rustig verlopen na aangekondigde acties van jongeren en daarop ingestelde maatregelen, concludeert de gemeente. \"Er was sprake van gezichtsbedekking, maar heel minimaal\", laat een woordvoerder weten. De politie laat weten geen aanhoudingen te hebben verricht.",
+    "datum": "2026-12-06T12:44:18.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/8mwx92xa5krp_sqr256/236/0/1080/1080/sinterklaasavond-op-urk-rustig-verlopen-na-maatregelen-door-zwarte-piet-oproep.jpg"
+   },
+   {
+    "titel": "Meta verwijdert 1,5 miljoen accounts van Australische kinderen",
+    "normalized": "meta verwijdert 1 5 miljoen accounts van australische kinderen",
+    "link": "https://www.nu.nl/economie/6418956/meta-verwijdert-15-miljoen-accounts-van-australische-kinderen.html",
+    "samenvatting": "Sinds de invoering van het socialemediaverbod in Australië heeft Meta 1,5 miljoen accounts van kinderen verwijderd. Australië was in december vorig jaar het eerste land dat sociale media heeft verboden voor kinderen onder de zestien jaar.",
+    "datum": "2026-12-06T12:42:08.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/xjxxrnxaji4b_sqr256/1665/0/3335/3335/meta-verwijdert-15-miljoen-accounts-van-australische-kinderen.jpg"
+   },
+   {
+    "titel": "Patty Brard is haarstukken en extensions beu",
+    "normalized": "patty brard is haarstukken en extensions beu",
+    "link": "https://www.rtl.nl/boulevard/artikel/5669093/patty-brard-haarstukken-en-extensions-beu",
+    "samenvatting": "Patty Brard is het dragen van haarstukken en extensions beu. De presentatrice wil zich de komende tijd richten op het herstel van haar eigen haar, schrijft ze zondag op Instagram.",
+    "datum": "2026-12-06T12:41:22.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP061226065-1.jpg?itok=pbvBnoG-&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Nasleep kanker valt moeder Bridget Maasland zwaar: 'Je lacht de hele dag en bent aan het huilen'",
     "normalized": "nasleep kanker valt moeder bridget maasland zwaar je lacht de hele dag en bent aan het huilen",
@@ -58,31 +103,31 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP061226061-1.jpg?itok=bMD1Ahhy&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "F1 | Verstappen begint vanaf plek vier aan laatste race van het seizoen",
-    "normalized": "f1 verstappen begint vanaf plek vier aan laatste race van het seizoen",
-    "link": "https://www.nu.nl/formule-1/6418952/f1-verstappen-begint-vanaf-plek-vier-aan-laatste-race-van-het-seizoen.html",
+    "titel": "Live | F1 | GP Abu Dhabi met Verstappen op plek vier op punt van beginnen",
+    "normalized": "live f1 gp abu dhabi met verstappen op plek vier op punt van beginnen",
+    "link": "https://www.nu.nl/formule-1/6418952/f1-gp-abu-dhabi-met-verstappen-op-plek-vier-op-punt-van-beginnen.html",
     "samenvatting": "Goedemiddag en welkom in dit liveblog. Hier houd ik (Thom van de Loosdrecht) je op de hoogte van de laatste race van het seizoen in de Formule 1: de Grand Prix van Abu Dhabi. Veel plezier!",
     "datum": "2026-12-06T11:57:34.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hq8xujya51vq_sqr256/719/0/3287/3287/f1-verstappen-begint-vanaf-plek-vier-aan-laatste-race-van-het-seizoen.jpg"
+    "foto": "https://images.nu.nl/m/vsyxx23aags1_sqr256/0/0/3919/3919/f1-gp-abu-dhabi-met-verstappen-op-plek-vier-op-punt-van-beginnen.jpg"
    },
    {
     "titel": "Duizenden Australiërs herdenken aanslag op Bondi Beach: 'Onmetelijk verdriet'",
     "normalized": "duizenden australiers herdenken aanslag op bondi beach onmetelijk verdriet",
     "link": "https://www.nu.nl/buitenland/6418949/duizenden-australiers-herdenken-aanslag-op-bondi-beach-onmetelijk-verdriet.html",
-    "samenvatting": "Duizenden Australiërs zijn zondag samengekomen op het Australische Bondi Beach om stil te staan bij de dodelijke aanslag van vorig jaar. Een vader en zoon schoten toen vijftien mensen dood tijdens een Chanoeka-viering.",
+    "samenvatting": "Duizenden Australiërs zijn zondag samengekomen op het Australische Bondi Beach om stil te staan bij de dodelijke aanslag van vorig jaar. Een vader en zoon schoten toen vijftien mensen dood tijdens een chanoekaviering.",
     "datum": "2026-12-06T11:48:09.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/28cx8jra2fuw_sqr256/653/4/3996/3996/duizenden-australiers-herdenken-aanslag-op-bondi-beach-onmetelijk-verdriet.jpg"
    },
    {
-    "titel": "ADO-Excelsior afgelast: Excelsior-spelers kampen met besmettelijk virus",
-    "normalized": "ado excelsior afgelast excelsior spelers kampen met besmettelijk virus",
-    "link": "https://www.nu.nl/voetbal/6418950/ado-excelsior-afgelast-excelsior-spelers-kampen-met-besmettelijk-virus.html",
-    "samenvatting": "De Eredivisie-wedstrijd van zondag tussen ADO Den Haag en Excelsior is afgelast. Bij Excelsior is een virus uitgebroken, waar de nodige spelers van de Kralingers niet kunnen spelen.",
+    "titel": "ADO-Excelsior afgelast omdat Excelsior-spelers met besmettelijk virus kampen",
+    "normalized": "ado excelsior afgelast omdat excelsior spelers met besmettelijk virus kampen",
+    "link": "https://www.nu.nl/voetbal/6418950/ado-excelsior-afgelast-omdat-excelsior-spelers-met-besmettelijk-virus-kampen.html",
+    "samenvatting": "De Eredivisie-wedstrijd van zondag tussen ADO Den Haag en Excelsior Rotterdam is afgelast. Bij Excelsior is een virus uitgebroken, waardoor de nodige spelers van de Kralingers niet kunnen spelen.",
     "datum": "2026-12-06T11:40:49.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/y0axc0sarh7o_sqr256/920/322/2945/2945/ado-excelsior-afgelast-excelsior-spelers-kampen-met-besmettelijk-virus.jpg"
+    "foto": "https://images.nu.nl/m/y0axc0sarh7o_sqr256/920/322/2945/2945/ado-excelsior-afgelast-omdat-excelsior-spelers-met-besmettelijk-virus-kampen.jpg"
    },
    {
     "titel": "Succes STUKTV brengt ook flinke prestatiedruk met zich mee",
@@ -184,13 +229,13 @@
     "foto": "https://images.nu.nl/m/dnnxvr3a052j_sqr256/293/0/2362/2362/spelers-glijden-massaal-uit-op-nieuw-veld-az-je-kunt-zo-je-lies-scheuren.jpg"
    },
    {
-    "titel": "Live | Eredivisie | Cambuur mist grote kansen in Friese derby, later Ajax-Utrecht",
-    "normalized": "live eredivisie cambuur mist grote kansen in friese derby later ajax utrecht",
-    "link": "https://www.nu.nl/voetbal/6418943/eredivisie-cambuur-mist-grote-kansen-in-friese-derby-later-ajax-utrecht.html",
+    "titel": "Live | Eredivisie | Cambuur leidt in Friese derby, Ajax-Utrecht met Amrabat-broers",
+    "normalized": "live eredivisie cambuur leidt in friese derby ajax utrecht met amrabat broers",
+    "link": "https://www.nu.nl/voetbal/6418943/eredivisie-cambuur-leidt-in-friese-derby-ajax-utrecht-met-amrabat-broers.html",
     "samenvatting": "Goedendag en welkom bij dit liveblog! Vandaag hou ik (Bram Schutte) je op de hoogte van al het Eredivisie-voetbal. Veel plezier!",
     "datum": "2026-12-06T10:30:29.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/dg8xi2caljf9_sqr256/886/0/2362/2362/eredivisie-cambuur-mist-grote-kansen-in-friese-derby-later-ajax-utrecht.jpg"
+    "foto": "https://images.nu.nl/m/hnfx85faqtw9_sqr256/812/0/2362/2362/eredivisie-cambuur-leidt-in-friese-derby-ajax-utrecht-met-amrabat-broers.jpg"
    },
    {
     "titel": "Nederlander (60) dood aangetroffen in woning Filipijnen, had meerdere steekwonden",
@@ -211,15 +256,6 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/06/SINTENDELEEUW.jpg?itok=91JfCOYd&amp;offsetX=128&amp;offsetY=0&amp;cropWidth=1843&amp;cropHeight=1037&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Agenten vallen huis binnen van man in Den Bosch die 112 bleef bellen",
-    "normalized": "agenten vallen huis binnen van man in den bosch die 112 bleef bellen",
-    "link": "https://nos.nl/l/2642536",
-    "samenvatting": "De politie heeft een man in Den Bosch aangehouden nadat hij herhaaldelijk alarmnummer 112 had gebeld. Het gebeurde in de nacht van vrijdag op zaterdag. Volgens de politie had de man al tien keer 112 gebeld. De beller had geen hulp nodig, maar wilde vooral zijn onvrede over de politie uiten. \"Dit gin",
-    "datum": "2026-12-06T10:07:10.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/A/D/R/b/K/gmV8jiUw1ahQP8Fgk3mcWVkXbLyLpLXXqAuHxCD/6x3x4768x2682-1024x576.webp"
-   },
-   {
     "titel": "Trijntje Oosterhuis na 14 jaar nog altijd verliefd, maar trouwen hoeft niet",
     "normalized": "trijntje oosterhuis na 14 jaar nog altijd verliefd maar trouwen hoeft niet",
     "link": "https://www.rtl.nl/boulevard/artikel/5668411/trijntje-oosterhuis-geen-trouwwens",
@@ -236,45 +272,27 @@
     "datum": "2026-12-06T10:00:52.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/5/x/K/V/z/bqYvfjfqjsRoZcoGARaP51mBFdyCQ1swoyXbtWQ/8x212x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Fietsers vormen grootste groep verkeersslachtoffers: 'Fatbike niet de oorzaak'",
-    "normalized": "fietsers vormen grootste groep verkeersslachtoffers fatbike niet de oorzaak",
-    "link": "https://www.nu.nl/binnenland/6418680/fietsers-vormen-grootste-groep-verkeersslachtoffers-fatbike-niet-de-oorzaak.html",
-    "samenvatting": "Fietsers vormden ook in 2025 de grootste groep verkeersslachtoffers, blijkt uit onderzoek van het SWOV. NU.nl-lezers vroegen zich af hoe dit te verklaren is en wat we ertegen kunnen doen. Experts zien het somber in: \"Vraag mij af of dit het tij gaat keren.\"",
-    "datum": "2026-12-06T09:43:39.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/19mxdc5ai197_sqr256/1685/5/5170/5170/fietsers-vormen-grootste-groep-verkeersslachtoffers-fatbike-niet-de-oorzaak.jpg"
-   },
-   {
-    "titel": "Van de hoofdredactie | Ons moderatiebeleid kost veel tijd, maar is de moeite waard",
-    "normalized": "van de hoofdredactie ons moderatiebeleid kost veel tijd maar is de moeite waard",
-    "link": "https://www.nu.nl/blog/6418804/ons-moderatiebeleid-kost-veel-tijd-maar-is-de-moeite-waard.html",
-    "samenvatting": "Regelmatig beantwoordt de hoofdredactie van NU.nl jullie belangrijkste vragen. Deze week onder meer over onze redactionele onafhankelijkheid en ons moderatiebeleid.",
-    "datum": "2026-12-06T09:42:06.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/7ftxri7agmm2_sqr256/433/0/1080/1080/ons-moderatiebeleid-kost-veel-tijd-maar-is-de-moeite-waard.jpg"
-   },
-   {
-    "titel": "Nominaties Van 't Wout en Velzeboer voor beste sporter dit jaar",
-    "normalized": "nominaties van t wout en velzeboer voor beste sporter dit jaar",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5669075/nominaties-van-t-wout-en-velzeboer-voor-beste-sporter-dit-jaar",
-    "samenvatting": "Jens van 't Wout en Xandra Velzeboer maken kans om uitgeroepen te worden tot beste sportman en beste sportvrouw van het jaar. Beide shorttrackers behoren tot de genomineerden, meldt sportkoepel NOC*NSF.",
-    "datum": "2026-12-06T09:40:03.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP061226048-1.jpg?itok=OftlR00r&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Aanvoerder Janssen gepasseerd: Veurink wacht meer dilemma's richting WK",
-    "normalized": "aanvoerder janssen gepasseerd veurink wacht meer dilemma s richting wk",
-    "link": "https://www.nu.nl/voetbal/6418930/aanvoerder-janssen-gepasseerd-veurink-wacht-meer-dilemmas-richting-wk.html",
-    "samenvatting": "De Oranjevrouwen plaatsten zich zaterdag moeiteloos voor het WK van volgend jaar in Brazilië, dus grote zorgen zijn er niet. Maar bondscoach Arjan Veurink moet richting het eindtoernooi aan de Copacabana wel harde keuzes gaan maken, inclusief mogelijk slecht nieuws voor routiniers.",
-    "datum": "2026-12-06T09:37:04.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/00rxr78acdp9_sqr256/283/0/4000/4000/aanvoerder-janssen-gepasseerd-veurink-wacht-meer-dilemmas-richting-wk.jpg"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Politie valt in Den Bosch huis binnen van man die onophoudelijk 112 belt",
+    "normalized": "politie valt in den bosch huis binnen van man die onophoudelijk 112 belt",
+    "link": "https://www.nu.nl/binnenland/6418938/politie-valt-in-den-bosch-huis-binnen-van-man-die-onophoudelijk-112-belt.html",
+    "samenvatting": "Een man uit het Brabantse Den Bosch is dit weekend aangehouden nadat hij tien keer het noodnummer 112 had gebeld. De beller had geen hulp nodig, maar wilde zijn onvrede over de politie uiten.",
+    "datum": "2026-12-06T12:45:30.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/3kfxt9ka5asg_sqr256/1353/0/3990/3990/politie-valt-in-den-bosch-huis-binnen-van-man-die-onophoudelijk-112-belt.jpg"
+   },
+   {
+    "titel": "Sinterklaasavond op Urk rustig verlopen na maatregelen door Zwarte Piet-oproep",
+    "normalized": "sinterklaasavond op urk rustig verlopen na maatregelen door zwarte piet oproep",
+    "link": "https://www.nu.nl/binnenland/6418955/sinterklaasavond-op-urk-rustig-verlopen-na-maatregelen-door-zwarte-piet-oproep.html",
+    "samenvatting": "Sinterklaasavond op Urk is rustig verlopen na aangekondigde acties van jongeren en daarop ingestelde maatregelen, concludeert de gemeente. \"Er was sprake van gezichtsbedekking, maar heel minimaal\", laat een woordvoerder weten. De politie laat weten geen aanhoudingen te hebben verricht.",
+    "datum": "2026-12-06T12:44:18.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/8mwx92xa5krp_sqr256/236/0/1080/1080/sinterklaasavond-op-urk-rustig-verlopen-na-maatregelen-door-zwarte-piet-oproep.jpg"
+   },
    {
     "titel": "18-jarige voetganger overleden door aanrijding met trein bij station Nijkerk",
     "normalized": "18 jarige voetganger overleden door aanrijding met trein bij station nijkerk",
@@ -291,7 +309,7 @@
     "samenvatting": "Fietsers vormden ook in 2025 de grootste groep verkeersslachtoffers, blijkt uit onderzoek van het SWOV. NU.nl-lezers vroegen zich af hoe dit te verklaren is en wat we ertegen kunnen doen. Experts zien het somber in: \"Vraag mij af of dit het tij gaat keren.\"",
     "datum": "2026-12-06T09:43:39.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/gm1x8zxa3k7g_sqr256/1081/0/3462/3462/fietsers-vormen-grootste-groep-verkeersslachtoffers-fatbike-niet-de-oorzaak.jpg"
+    "foto": "https://images.nu.nl/m/19mxdc5ai197_sqr256/1685/5/5170/5170/fietsers-vormen-grootste-groep-verkeersslachtoffers-fatbike-niet-de-oorzaak.jpg"
    },
    {
     "titel": "Wie zijn de gemaskerde mannen die op de stoep stonden bij Jan G. in Overasselt?",
@@ -378,7 +396,7 @@
     "titel": "Is de minimumleeftijd voor fatbikes te laag? '16 jaar is zeker besproken'",
     "normalized": "is de minimumleeftijd voor fatbikes te laag 16 jaar is zeker besproken",
     "link": "https://www.nu.nl/binnenland/6418883/is-de-minimumleeftijd-voor-fatbikes-te-laag-16-jaar-is-zeker-besproken.html",
-    "samenvatting": "De nieuwe minimumleeftijd voor fatbikes deed vrijdag genoeg stof opwaaien. Is veertien jaar niet nog steeds riskant voor de verkeersveiligheid? Gedragswetenschapper Bastiaan Sporrel, betrokken bij het onderbouwende onderzoek , verklaart de conclusie. De groeispurt van het denkvermogen vormt een bela",
+    "samenvatting": "De nieuwe minimumleeftijd voor fatbikebestuurders deed vrijdag stof opwaaien. Is veertien jaar niet nog steeds riskant voor de verkeersveiligheid? Gedragswetenschapper Bastiaan Sporrel, betrokken bij het onderbouwende onderzoek , vertelt aan NU.nl dat de groeispurt van het denkvermogen een belangrij",
     "datum": "2026-12-05T16:41:34.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/1gnxqcwahixf_sqr256/1132/0/2724/2724/is-de-minimumleeftijd-voor-fatbikes-te-laag-16-jaar-is-zeker-besproken.jpg"
@@ -526,24 +544,6 @@
     "datum": "2026-12-04T16:29:29.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/ej1xu91agqix_sqr256/124/0/3802/3802/drie-jaar-cel-geeist-voor-fatale-ruzie-over-voordringen-bij-amsterdamse-supermarkt.jpg"
-   },
-   {
-    "titel": "Groot deel Urk risicogebied op Sinterklaasavond door Zwarte Piet-oproep",
-    "normalized": "groot deel urk risicogebied op sinterklaasavond door zwarte piet oproep",
-    "link": "https://www.nu.nl/binnenland/6418803/groot-deel-urk-risicogebied-op-sinterklaasavond-door-zwarte-piet-oproep.html",
-    "samenvatting": "De gemeente Urk heeft een groot deel van het dorp voor zaterdagavond aangewezen als veiligheidsrisicogebied. De aanleiding is een oproep op sociale media om verkleed als Zwarte Piet en met gezichtsbedekking samen te komen op een rotonde.",
-    "datum": "2026-12-04T15:16:43.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/8mwx92xa5krp_sqr256/234/0/1080/1080/groot-deel-urk-risicogebied-op-sinterklaasavond-door-zwarte-piet-oproep.jpg"
-   },
-   {
-    "titel": "'Mattie van mij is dood': politie zoekt nog zeker twee verdachten Overasselt",
-    "normalized": "mattie van mij is dood politie zoekt nog zeker twee verdachten overasselt",
-    "link": "https://nos.nl/l/2642258",
-    "samenvatting": "De politie zoekt nog zeker twee verdachten die betrokken waren bij de schietpartij in Overasselt. Ze zijn te zien op beelden van het geweldsincident, maar de politie denkt dat ze nog niet zijn aangehouden. Ook is er een bestelbusje teruggevonden met daarin bloed dat niet afkomstig is van de 40 verda",
-    "datum": "2026-12-04T15:16:13.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/A/u/q/t/F/6YVawuG9KmgZggdAChb2NVdsZrriAuF9Gn7J6hQ/8x299x3984x2241-1024x576.webp"
    }
   ],
   "buitenland": [
@@ -1002,6 +1002,15 @@
   ],
   "economie": [
    {
+    "titel": "Meta verwijdert anderhalf miljoen accounts van Australische kinderen",
+    "normalized": "meta verwijdert anderhalf miljoen accounts van australische kinderen",
+    "link": "https://www.nu.nl/economie/6418956/meta-verwijdert-anderhalf-miljoen-accounts-van-australische-kinderen.html",
+    "samenvatting": "Sinds de invoering van het socialemediaverbod in Australië heeft Meta anderhalf miljoen accounts van kinderen verwijderd. Australië was in december vorig jaar het eerste land dat sociale media verbood voor kinderen onder de zestien jaar.",
+    "datum": "2026-12-06T12:42:08.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/xjxxrnxaji4b_sqr256/1665/0/3335/3335/meta-verwijdert-anderhalf-miljoen-accounts-van-australische-kinderen.jpg"
+   },
+   {
     "titel": "Werknemers Mercedes-Benz gaan langer werken zonder loonsverhoging",
     "normalized": "werknemers mercedes benz gaan langer werken zonder loonsverhoging",
     "link": "https://www.nu.nl/economie/6418953/werknemers-mercedes-benz-gaan-langer-werken-zonder-loonsverhoging.html",
@@ -1261,53 +1270,44 @@
     "datum": "2026-12-04T08:25:48.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/3bpx3u1a4okt_sqr256/0/1/3495/3495/minder-uitstoot-broeikasgassen-door-energiezuinigere-nederlandse-economie.jpg"
-   },
-   {
-    "titel": "Huishoudens op warmtenet zijn volgend jaar honderden euro's meer kwijt",
-    "normalized": "huishoudens op warmtenet zijn volgend jaar honderden euro s meer kwijt",
-    "link": "https://www.nu.nl/economie/6418734/huishoudens-op-warmtenet-zijn-volgend-jaar-honderden-euros-meer-kwijt.html",
-    "samenvatting": "Huishoudens met een warmtenetaansluiting zijn volgend jaar mogelijk honderden euro's meer kwijt aan verwarming en warm water. Bij een gemiddeld verbruik van 25 gigajoule stijgt de jaarrekening met 534 euro tot 2.386 euro, heeft toezichthouder ACM vrijdag bekendgemaakt.",
-    "datum": "2026-12-04T08:13:03.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/qeax7nbab7me_sqr256/800/0/3327/3327/huishoudens-op-warmtenet-zijn-volgend-jaar-honderden-euros-meer-kwijt.jpg"
    }
   ],
   "sport": [
    {
-    "titel": "Live | F1 | Verstappen begint vanaf plek vier aan laatste race van het seizoen",
-    "normalized": "live f1 verstappen begint vanaf plek vier aan laatste race van het seizoen",
-    "link": "https://www.nu.nl/formule-1/6418952/f1-verstappen-begint-vanaf-plek-vier-aan-laatste-race-van-het-seizoen.html",
+    "titel": "Live | F1 | Verstappen heeft problemen met auto voor laatste race van seizoen",
+    "normalized": "live f1 verstappen heeft problemen met auto voor laatste race van seizoen",
+    "link": "https://www.nu.nl/formule-1/6418952/f1-verstappen-heeft-problemen-met-auto-voor-laatste-race-van-seizoen.html",
     "samenvatting": "Goedemiddag en welkom in dit liveblog. Hier houd ik (Thom van de Loosdrecht) je op de hoogte van de laatste race van het seizoen in de Formule 1: de Grand Prix van Abu Dhabi. Veel plezier!",
     "datum": "2026-12-06T11:57:34.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hq8xujya51vq_sqr256/719/0/3287/3287/f1-verstappen-begint-vanaf-plek-vier-aan-laatste-race-van-het-seizoen.jpg"
+    "foto": "https://images.nu.nl/m/hq8xujya51vq_sqr256/719/0/3287/3287/f1-verstappen-heeft-problemen-met-auto-voor-laatste-race-van-seizoen.jpg"
    },
    {
-    "titel": "ADO-Excelsior afgelast: Excelsior-spelers kampen met besmettelijk virus",
-    "normalized": "ado excelsior afgelast excelsior spelers kampen met besmettelijk virus",
-    "link": "https://www.nu.nl/voetbal/6418950/ado-excelsior-afgelast-excelsior-spelers-kampen-met-besmettelijk-virus.html",
-    "samenvatting": "De Eredivisie-wedstrijd van zondag tussen ADO Den Haag en Excelsior is afgelast. Bij Excelsior is een virus uitgebroken, waar de nodige spelers van de Kralingers niet kunnen spelen.",
+    "titel": "ADO-Excelsior afgelast omdat Excelsior-spelers met besmettelijk virus kampen",
+    "normalized": "ado excelsior afgelast omdat excelsior spelers met besmettelijk virus kampen",
+    "link": "https://www.nu.nl/voetbal/6418950/ado-excelsior-afgelast-omdat-excelsior-spelers-met-besmettelijk-virus-kampen.html",
+    "samenvatting": "De Eredivisie-wedstrijd van zondag tussen ADO Den Haag en Excelsior Rotterdam is afgelast. Bij Excelsior is een virus uitgebroken, waardoor de nodige spelers van de Kralingers niet kunnen spelen.",
     "datum": "2026-12-06T11:40:49.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/y0axc0sarh7o_sqr256/920/322/2945/2945/ado-excelsior-afgelast-excelsior-spelers-kampen-met-besmettelijk-virus.jpg"
+    "foto": "https://images.nu.nl/m/y0axc0sarh7o_sqr256/920/322/2945/2945/ado-excelsior-afgelast-omdat-excelsior-spelers-met-besmettelijk-virus-kampen.jpg"
    },
    {
     "titel": "ADO-Excelsior afgelast, te veel ziektegevallen bij ploeg uit Rotterdam",
     "normalized": "ado excelsior afgelast te veel ziektegevallen bij ploeg uit rotterdam",
     "link": "https://nos.nl/l/2642548",
-    "samenvatting": "De wedstrijd ADO Den Haag - Excelsior Rotterdam gaat niet door omdat Excelsior te veel zieken in de selectie heeft. Het is nog onduidelijk waardoor de spelers ziek zijn geworden. De KNVB maakt later bekend wanneer deze wedstrijd gaat worden ingehaald. Excelsior speelde afgelopen week nog wel in de K",
+    "samenvatting": "De wedstrijd ADO Den Haag - Excelsior Rotterdam gaat niet door omdat Excelsior te veel zieken in de selectie heeft. Het is nog onduidelijk waardoor de spelers ziek zijn geworden. De wedstrijd stond gepland op zondag 16.45 uur. De KNVB maakt later bekend wanneer deze wedstrijd gaat worden ingehaald. ",
     "datum": "2026-12-06T11:38:47.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/8/9/Z/A/4/W/oYSi2SFzk1tqDAcW9pBT2Ad6qdcqS3oEUK2aLXY/224x458x3312x1863-1024x576.webp"
    },
    {
-    "titel": "Turk Sakçi verrast op 50 meter schoolslag, De Groot knap vierde",
-    "normalized": "turk sakci verrast op 50 meter schoolslag de groot knap vierde",
+    "titel": "WK kortebaan in Peking levert 32 wereldrecords op en ook dat is een wereldrecord",
+    "normalized": "wk kortebaan in peking levert 32 wereldrecords op en ook dat is een wereldrecord",
     "link": "https://nos.nl/l/2642543",
-    "samenvatting": "Emre Sakçi is op de WK kortebaan in Peking wereldkampioen op de 50 meter schoolslag geworden. De 29-jarige Turk troefde verrassend Van Mathias af. De 22-jarige Koen de Groot eindigde op een knappe vijfde plaats. Caspar Corbeau, eerder dit WK derde op de 200 meter schoolslag en zesde op de 100 meter ",
+    "samenvatting": "De wereldkampioenschappen kortebaanzwemmen in Peking hebben liefst 32 wereldrecords opgeleverd. Op de slotdag doken zwemkoningin Kate Douglass , Claire Curzan, Hubert Kós en de Amerikaanse estafettemannen en -vrouwen onder de snelste tijd ooit gezwommen. Bij de vorige WK in Boedapest (2024) bleef de",
     "datum": "2026-12-06T11:09:19.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/5/a/Z/2/y/hTUieFD5xtBKANUBWSfoVGa3vAtZZWNwMGekg56/8x121x3856x2169-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/6/B/3/q/k/H/1PWpQzpuJJyYQyTChEjFm8Fhsk9f1ni4UhcJVEJ/8x125x3984x2241-1024x576.webp"
    },
    {
     "titel": "GP Abu Dhabi blijft tot 2040 in Formule 1: 'Uitgegroeid tot iconisch evenement'",
@@ -1337,17 +1337,17 @@
     "foto": "https://images.nu.nl/m/dnnxvr3a052j_sqr256/293/0/2362/2362/spelers-glijden-massaal-uit-op-nieuw-veld-az-je-kunt-zo-je-lies-scheuren.jpg"
    },
    {
-    "titel": "Live | Eredivisie | Cambuur mist grote kansen in Friese derby, later Ajax-Utrecht",
-    "normalized": "live eredivisie cambuur mist grote kansen in friese derby later ajax utrecht",
-    "link": "https://www.nu.nl/voetbal/6418943/eredivisie-cambuur-mist-grote-kansen-in-friese-derby-later-ajax-utrecht.html",
+    "titel": "Live | Eredivisie | Cambuur leidt in Friese derby, Ajax-Utrecht met Amrabat-broers",
+    "normalized": "live eredivisie cambuur leidt in friese derby ajax utrecht met amrabat broers",
+    "link": "https://www.nu.nl/voetbal/6418943/eredivisie-cambuur-leidt-in-friese-derby-ajax-utrecht-met-amrabat-broers.html",
     "samenvatting": "Goedendag en welkom bij dit liveblog! Vandaag hou ik (Bram Schutte) je op de hoogte van al het Eredivisie-voetbal. Veel plezier!",
     "datum": "2026-12-06T10:30:29.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/dg8xi2caljf9_sqr256/886/0/2362/2362/eredivisie-cambuur-mist-grote-kansen-in-friese-derby-later-ajax-utrecht.jpg"
+    "foto": "https://images.nu.nl/m/dg8xi2caljf9_sqr256/886/0/2362/2362/eredivisie-cambuur-leidt-in-friese-derby-ajax-utrecht-met-amrabat-broers.jpg"
    },
    {
-    "titel": "Debutante wint marathon Valencia bij vrouwen, Tesfu niet in buurt bij olympisch marathonlimiet",
-    "normalized": "debutante wint marathon valencia bij vrouwen tesfu niet in buurt bij olympisch marathonlimiet",
+    "titel": "Debutante wint marathon Valencia bij vrouwen, Tesfu niet in buurt bij olympische limiet",
+    "normalized": "debutante wint marathon valencia bij vrouwen tesfu niet in buurt bij olympische limiet",
     "link": "https://nos.nl/l/2642537",
     "samenvatting": "De Keniaanse Agnes Ngetich heeft bij haar marathondebuut direct de 46ste editie van de marathon van Valencia op haar naam geschreven (2.15.31). Bij de mannen won de Ethiopische Tesfaye Deriba (2.03.11). De Nederlander Filmon Tesfu mikte vooraf op een verbetering van zijn PR (2.06.40) met als bonus e",
     "datum": "2026-12-06T10:24:10.000Z",
@@ -1358,7 +1358,7 @@
     "titel": "Jutta Leerdam en Femke Kok strijden ook bij laatste Sportgala om prijs",
     "normalized": "jutta leerdam en femke kok strijden ook bij laatste sportgala om prijs",
     "link": "https://www.nu.nl/sport-overig/6418941/jutta-leerdam-en-femke-kok-strijden-ook-bij-laatste-sportgala-om-prijs.html",
-    "samenvatting": "Jorrit Bergsma, Harrie Lavreysen, Jens van 't Wout, Femke Kok, Jutta Leerdam, Xandra Velzeboer en Demi Vollering zijn genomineerd voor de titel Sportman en Sportvrouw van het Jaar 2026. Vorig jaar gingen die titels naar Lavreysen en Jessica Schilder.",
+    "samenvatting": "Jorrit Bergsma, Harrie Lavreysen, Jens van 't Wout, Femke Kok, Jutta Leerdam, Xandra Velzeboer en Demi Vollering zijn genomineerd voor de titels Sportman en Sportvrouw van het Jaar 2026. Vorig jaar gingen die titels naar Lavreysen en Jessica Schilder.",
     "datum": "2026-12-06T09:38:32.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/iv3xbuua2wcr_sqr256/577/0/2767/2767/jutta-leerdam-en-femke-kok-strijden-ook-bij-laatste-sportgala-om-prijs.jpg"
@@ -1910,11 +1910,11 @@
   ],
   "zeeland": [
    {
-    "titel": "Man uit Terneuzen al ruim 24 uur vermist",
-    "normalized": "man uit terneuzen al ruim 24 uur vermist",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ0tNbHE5dnJrRkdJYTRRSjhxNjkzMmJMbVN3NjRxR3hNdkw3dzZSSlZ2YTlwUXFlRU44XzZLMkZRODcyTC10WTlTR3RnaUpTZGU2N2dDaFM4WW9KbHNoVUhYYnYxakZYTG5Zcm1ySHhjSG8xbjBreUNURVBaVlFZUXFzemV6QQ?oc=5",
+    "titel": "Korfballers Oost-Arnhem keren met zege terug uit Zeeland",
+    "normalized": "korfballers oost arnhem keren met zege terug uit zeeland",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRWRDNWhvZ2U1WFIzSm5fYnVCaTFJWnBoa2ZJMmFaM0t6YVZlSDVIQ1ZQZjk3bGtWUFV0cFNjV0NiZXNYTnVmRDd4UEZYUnN6RkhrUjZSb01VMlM1UjNvdjlFemZfTWhjVnRaQ1pwc3lvRTRIc1MyWHlzZF9zVGN1N2Q3SFhJTHZCeTRzRFI3U3JwTUJmZUJiZ0gzdUVGZldFLVp0Qnk2cGppUnM?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-06T11:11:00.000Z",
+    "datum": "2026-12-06T12:28:38.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2045,6 +2045,15 @@
     "foto": ""
    },
    {
+    "titel": "Schietpartij in uitgaansgebied Middelburg, geen gewonden",
+    "normalized": "schietpartij in uitgaansgebied middelburg geen gewonden",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPalNqemN5dHBFaHdBektZR1Z6V1hzU3JZN3hwV0h6emdnMkt0aUFBeVJRVUhVS3pudnptc2pZT2wyZklEM3ZOMGZUbDVxeVNFOXVBbzB3RjhwRFk5UU1Gd1RBbVgxRjBrVl9rc0lTald6ZzY0aTBON1VtdXdYMlhiTW54MTJSSFMyS2w1VnFsSjllLWItcUFucnNB?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-06T04:05:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Lees terug: Kloetinge treurt na late gelijkmaker, Hoek pakt drie felbegeerde punten",
     "normalized": "lees terug kloetinge treurt na late gelijkmaker hoek pakt drie felbegeerde punten",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVk9NMWVSTld5TjBDZzl3QnJLbVdIMGg4b1M2dkdkWEU2VnRMY2Y0S1BnNTJIZzhrY2hmdm9XVnRHYkc5VG85clJBSGtDdGFzMElaZ1NIc09GQjNSUUVreXUyb2ZyM3F5S3VkcmJrRFBwUDY1RUZuaW8xTlQyeGtFQ1lzQ2doRW9Xc1dqNWdweGU4WVV0LXp2bUtIcDlaYnJRRFdnM2FBbm5DUzJnbndfTG1SRXhGamxDenlpc1VtNHZmNlRj?oc=5",
@@ -2077,15 +2086,6 @@
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObVRmMEM2al9aazI3anhQV3NLTUFJQ09FVE5VdFZkSVcyNUlXb2gyLVp1T21fSkVUVnZmeWhNdC1vN3h2SjJUdlN5cjdfbGZuRXdxNTI3bGJ1THR5U1VidWttaDl5NlRJVUNDVk9aeVZvOHdNR1JVakQ0WHRGSWc2Tmxwd2dSbEUtc3BxNnBrZDJZUkowc1J4NUZETTlsVFFCMjBpZTEtWk8xNkxUUEN2UVlJWWNhOFRTYTMwSXJuYmRlQ1lHM21TY0pqUU4?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T18:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Rookgasexplosie in pelletkachel Cadzand",
-    "normalized": "rookgasexplosie in pelletkachel cadzand",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT0hjbTQ5YjFWX2Nfb0tkZFRBX0wyeEE2cXQtUjg1REFGQ2FFdmpxeHlqUXpDTUN1S2tDQnQtQm1PbVZQV3lTc2NXWW0tRFk0RkR3Zl9hR3V2S3dnTUhOeHladnkyLXBvaEtXVkp5dW5uWGQyQllUTExmZUg0UUFLRlJCMmk?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T18:27:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3126,7 +3126,7 @@
    {
     "titel": "Burgemeester van Essen praat openhartig over mentale strijd van zoon Thomas (25): “In mijn hoofd zie ik hem met Kerstmis bij ons. Maar hij mag zelf kiezen”",
     "normalized": "burgemeester van essen praat openhartig over mentale strijd van zoon thomas 25 in mijn hoofd zie ik hem met kerstmis bij ons maar hij mag zelf kiezen",
-    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQMnVVWXljUmtidWhWXzZKZHBiRWZiRnJmdVZWbTNHZGJreU94VV9HbzczZDhKbTh3TW51ZkNEbDJwazFEVXVMdjM1M2RKOGpfUVhFaWVPRVA2UWZUbDQzMGhjTUxuU1BhQTFPcHRYMk56VWxFYUFYbV9XQ1J2cG9TY0tGRldLeGlrWXI5Nl9KMXF2NmFRZzY5NTJ1MUVKaFBSZmI5RFBEa21TblFkaFNoSUs1ZnJ5TW1YVl95LUxiWlBLZk9yb05NVTY1dFdJMldmWnZFZ1U4QWNMZ2ZXWWZpdXIzdkhpQ1pDaUgyd0dHdEFydV9SeV9sSzlNVHk1bGY0NWlPTlJBeW5mWHpQRkFReUg0bC1EQzRGTWwzWWQtU0o?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUDdPekNEWTZncmRGSFZTbk02c0w0VWU2OS1ld2x5UUd0emlIdUlJSzVQYzZfNGxGUzlnVU1TSEI1S3k1ZHd1akFKU29PbVV6UGFRU1JHdWw3OW5mOFZXeXhjNEpMUE1LLVdTb0xINktNeXFBV3hWeFVoNVJlNm9CeXVid0VYWHluU2ZsaVZsQU11a20xM1NyYjVOSm53UG1UTGlFQ2RwcHV5MHJ4Zm82TERZTnBEb2JKSlBBSHZHZXVMZXhneDFzVm1RWUhOcmZTeXBLX0Y1NVBTQ3RjZFVUQ2FwaUtxTlMteUszNHhEdUNPa3hRR0FRWHY5VTQ1cnA4REkzdjV3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-04T04:35:00.000Z",
     "bron": "Google Nieuws",
