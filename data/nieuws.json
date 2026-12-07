@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-07T00:19:07.008Z",
+ "gegenereerd": "2026-12-07T00:44:28.805Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
@@ -623,7 +623,7 @@
     "titel": "Twee vrouwen strijden om toppositie VN, maar het kan ook nog zomaar iemand anders worden",
     "normalized": "twee vrouwen strijden om toppositie vn maar het kan ook nog zomaar iemand anders worden",
     "link": "https://nos.nl/l/2642594",
-    "samenvatting": "Het kiezen van de nieuwe secretaris-generaal van de VN verloopt zacht gezegd nogal moeizaam. Er zijn al tien stemrondes geweest. Misschien komen ze er morgen wel uit. Dan is de elfde stemronde: een record. De tijd dringt, want op 1 januari stopt secretaris-generaal António Guterres ermee. Dan heeft ",
+    "samenvatting": "Het kiezen van de nieuwe secretaris-generaal van de VN verloopt op zijn zachts gezegd nogal moeizaam. Er zijn al tien stemrondes geweest. Misschien komen ze er morgen wel uit. Dan is de elfde stemronde: een record. De tijd dringt, want op 1 januari stopt secretaris-generaal António Guterres ermee. D",
     "datum": "2026-12-06T15:57:48.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/7/4/9/h/7/v/UVfgksJTDYTuboVaumo7QEmhX3gWikCK24xBHZ9/41x34x1856x1044-1024x576.webp"
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Woningbrand Dolfijnstraat Middelburg eist leven",
+    "normalized": "woningbrand dolfijnstraat middelburg eist leven",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObm9ZaUg3Rk5NR0lVa2JkRzVBcmF0RW1ZdkdGWW5ZSkZhVHdYTXBDU2tMbWJJRDhQSmRnY0QyVV9Gdkt0aWVZTDA3ZTFoTnlBU2otZlJwbUNVa3dud1BKVGxVOWNOVnZxNjhaZC1BVlFIVkRGZEt1cjF6bnRFY090TDJjOURWTEJiMHZzWEtGVQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-06T23:14:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Neergestorte Amerikaanse F-16 werd door eigen troepen neergehaald",
     "normalized": "neergestorte amerikaanse f 16 werd door eigen troepen neergehaald",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcndCbGFMeG5wSkhYYXl3aGZPeVdFTFNSWk9zTFRhUWtWYndULXlXMEVSYTRTNG1BcEw5OGF2ampsOUhJZnlJNTFWQVJ1bEtLWlNwVjBVZXFYWm1fSDMtLUliN2o2c29ndjRHUDU5MG45WmRJdXZOUkNTWXp6NDVtNW1LYkxsbFF2WUxfMHlsWWRPUE9zZDlKVjhDb05xSzA?oc=5",
@@ -2009,15 +2018,6 @@
     "foto": ""
    },
    {
-    "titel": "Anke krijgt het mooiste sinterklaascadeau: kater Joris komt na 15 maanden weer thuis",
-    "normalized": "anke krijgt het mooiste sinterklaascadeau kater joris komt na 15 maanden weer thuis",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLWlzY19UQU5UUm1JREVIc0xMVV9Mdjg2bk5HVnhLc1owVFdLU2YwMDM1WGtqZ200ZWU1cGdQRm9iOHlPUzNtcDlhNmQtUUlQcEdMSlFSWHFMaGdqaXR6M09fX3Y5SXg3NkNfM0dDVDFXYWNPdXdhU3Q4ZE5IQkhlUGFUQVdIeFVVRDFxbEhvcDliX1gzMXp4NUVlNFNMdnJNX3NPNXVMeWdnUTJHZnFDSVU0Ny1RcXVMSDMwLTM2Uk0?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-06T12:40:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Korfballers Oost-Arnhem keren met zege terug uit Zeeland",
     "normalized": "korfballers oost arnhem keren met zege terug uit zeeland",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRWRDNWhvZ2U1WFIzSm5fYnVCaTFJWnBoa2ZJMmFaM0t6YVZlSDVIQ1ZQZjk3bGtWUFV0cFNjV0NiZXNYTnVmRDd4UEZYUnN6RkhrUjZSb01VMlM1UjNvdjlFemZfTWhjVnRaQ1pwc3lvRTRIc1MyWHlzZF9zVGN1N2Q3SFhJTHZCeTRzRFI3U3JwTUJmZUJiZ0gzdUVGZldFLVp0Qnk2cGppUnM?oc=5",
@@ -2068,6 +2068,15 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZjhKcXhhdExpVUNtb0tMcjQ5c1JheW1HWW1OYUUwNW44ZWxURTJxMXVhLVI1RTBPeUdHOGZfVHA0MmxUeEZKSXBrNE5xVHRIMk83Y1d0amJHeG9SRXZYWTU0OVpYTWVycExFUmhOb1RlOUZjb1NXTmpsYy1rWkRxUm8yN1FSb3FWN3lYclU2aDdaUFllblpiZ1VTOXNDVXBCMmgwS1F0UHNUQVV0T2c0clpEczU1aTdYY3hVbHlfcHRZSUVHME44OVZOZTdhdlJTN2Jn?oc=5",
     "samenvatting": "",
     "datum": "2026-12-06T11:00:41.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Groener Zeeuws-Vlaanderen: inwoners halen gratis boompjes op in Groede",
+    "normalized": "groener zeeuws vlaanderen inwoners halen gratis boompjes op in groede",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDVTelJFLV95MjFsUFZhcUFJcDVlbldhbEVaeGZfZTBtVWlPUldtd2N5dTlnaGU0OXBBWlRrRkxMTkVHUjZNMzJZbzRfYmFyTTZKWVZFalZtbjE3cU90c3REQS1SVzZmVnp3SEtiRGlKLUdsYzNNb0xiZ1o3dnN1UExkb3ZrbXY5OUVxdFNvc25QU2ZKRjFsQVBlRGQ1YnRCcFVB?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-06T10:32:01.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT0hjbTQ5YjFWX2Nfb0tkZFRBX0wyeEE2cXQtUjg1REFGQ2FFdmpxeHlqUXpDTUN1S2tDQnQtQm1PbVZQV3lTc2NXWW0tRFk0RkR3Zl9hR3V2S3dnTUhOeHladnkyLXBvaEtXVkp5dW5uWGQyQllUTExmZUg0UUFLRlJCMmk?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T18:27:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Na ongeluk op de N59 kwam Jolein nooit meer thuis: ‘Het is zó bizar dat iemand ineens weg is’",
-    "normalized": "na ongeluk op de n59 kwam jolein nooit meer thuis het is zo bizar dat iemand ineens weg is",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdEstNGhLM1BDQk9rdUJvMWU5Z0xXQkt6WW5HR2dDWHc5eFlXQUV0bEZ1U0w5eW9MSC1DdS1wY3pjeHRldzJBOFMyVlVQMmVxM0NJaG1kRE5YdmZBTmp3WE85aXB1aGtyODcxbVc1V0lLNDZGcTA0NjBteS1WN2lKeWNETDF0eXFzZnF6OFlGUmZLTVZtdDdYb2JJNFRrS3A5Q2dkc0dDQ1RaTS1rLVZsdkt1WnBfcVRfMjBPWnVUV092TDhlX2NFUEV2QndzZ2R5MTNxeQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T17:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2535,15 +2535,6 @@
     "foto": ""
    },
    {
-    "titel": "Jacob Boer ontvangt Predicaat Hofleverancier",
-    "normalized": "jacob boer ontvangt predicaat hofleverancier",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWRhT3IwZGR0Zm1pZWZaVEJjaldwTjhkb0FGZHZxd0tXZmg1bE54N0oyTm1TRERvQTVjMVZCVTdIX2xHWlRxc0NlWkZ5dFprMGdJM2VpQ2NxQXc5bU03Sk9DT0drcFhRSVRqNzdXQjd5UUhHRUZVZnN1WVo0OExGeTVQRnJMaUxlNmNZYUdady1LSHMwRURuelMxbw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-30T15:45:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Stedin verhoogt netbeheertarieven",
     "normalized": "stedin verhoogt netbeheertarieven",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNkFra3RVRTBaU0FVU0FxUENldEF6ZE9IRzNKeElfd1l3enJQdFF2NWJlalJIQThvQjU0b2lYX2I2a1gyTWhXMjgtc2J6MXVlOU1sVUhJN01mNTE0TnVYcGR2cWRJbGJxVVFRSE01RG1nc241eU5Ka3RiNWlFcnh6VWxMeVVOV1RqbnJITQ?oc=5",
@@ -2673,6 +2664,15 @@
     "titel": "Zeeuwse plaatsnamen en dorpswapens op komborden Borsele",
     "normalized": "zeeuwse plaatsnamen en dorpswapens op komborden borsele",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDJfS0o2WFZIWWg5RXRQZk5mcVlGamlzTk52Y1FCSDctSmJPVXNDMjFQYWRNay1ya2pteEdmRFF6MFpOcFUyaGFHSHRDbGg5cF85LUR5UXIxa2ZhcVgyMTN3eXhvbzJ1d28xal9jMGpTQTg4SnI4bXpLbFFnLWFKSFNHbEx1QXdLOGlRaDluZ0lZbGliYlhtWFJHYkpGSXU1N2c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-10T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Borsele onderzoekt verlenging noodopvang asielzoekers én moet op zoek naar plek langdurige opvang",
+    "normalized": "borsele onderzoekt verlenging noodopvang asielzoekers en moet op zoek naar plek langdurige opvang",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUWJLaTRPUDVfYjZSRHV2dF9QWm9mWHZtb1FtR3hDSXl4MHQtMHkwT3l1a0NzYkFPSlI5YW14c05MNnI3MGFPMkkzQWIyN1puSzI2ZE1XVERXMEc2M1JGMHA5c29mOWd5TUFDNmZWbndiVU1GTXJ1SDI2WFlqTjNHQnZIV3FueHpLZ1JBSF9zVGdVNi1Zd2xjWmYxLWpBT0lnY3BudWRrZDZsRmc5bVlmalZEM0drUzA1NEZkRVdXdWR0WEZRQWF5TWNCY3MzM0k?oc=5",
     "samenvatting": "",
     "datum": "2026-11-10T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -3043,15 +3043,6 @@
     "foto": ""
    },
    {
-    "titel": "Vuurwerktoerisme in Essen nu al volop op gang ondanks vuurwerkverbod in Nederland: “Dat gaat hen echt niet tegenhouden”",
-    "normalized": "vuurwerktoerisme in essen nu al volop op gang ondanks vuurwerkverbod in nederland dat gaat hen echt niet tegenhouden",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNGwzT01JR2xoa3VGY2plMzMtUHpSMEJMOW1UckVVUkFsLWtIMXlSRGhkVEJJUUE2TG9oOWNDYk5uTmpTYUdfVzdUekRpYTRvNklQQzIzX1ZUNWdhRWJlZzlZWUhKV1RvUVo1UDVYUm9ZY3FpYmZXS2tlbXctRm5DLTZHelJJUXFlRWJDV09Salk5Q0x3TFF3VE96bGQ5bEI3S2dKX1lJb2pUckszUVlTT24ydUd3WUplQjJRMzlYdDZEMXpWZ1hIck55WHVsbXcwdWdwLWc4bTJsS25rVDFrWE5vV0pPazRUbE1WaHdWem5vVnc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T12:58:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Nachtmis of All You Need Is Love: wat doet u op deze kerstavond?",
     "normalized": "nachtmis of all you need is love wat doet u op deze kerstavond",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON2lhMEpEV1h4aXhXYXFIeWdvbEp2SWRHLVJPRVE1Y1pZbHF1N0xXTnY2NmJJNTNjbzhuV01BVXdXdERLa2F5Sjg3ekJzc0xHQVpaREpQUFdJdi1MMGJjY1cwYkNyYVNJVENlVVBadHY3T3Zzbk5ibEN0b0hydF8yakV1Q28zVVpyUTFFNW5pbU5YQXN2aXpNLVdkcjY0Q3NEeUVueDhlQmlUN2lBWUE?oc=5",
@@ -3162,7 +3153,7 @@
    {
     "titel": "Burgemeester van Essen praat openhartig over mentale strijd van zoon Thomas (25): “In mijn hoofd zie ik hem met Kerstmis bij ons. Maar hij mag zelf kiezen”",
     "normalized": "burgemeester van essen praat openhartig over mentale strijd van zoon thomas 25 in mijn hoofd zie ik hem met kerstmis bij ons maar hij mag zelf kiezen",
-    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQMnVVWXljUmtidWhWXzZKZHBiRWZiRnJmdVZWbTNHZGJreU94VV9HbzczZDhKbTh3TW51ZkNEbDJwazFEVXVMdjM1M2RKOGpfUVhFaWVPRVA2UWZUbDQzMGhjTUxuU1BhQTFPcHRYMk56VWxFYUFYbV9XQ1J2cG9TY0tGRldLeGlrWXI5Nl9KMXF2NmFRZzY5NTJ1MUVKaFBSZmI5RFBEa21TblFkaFNoSUs1ZnJ5TW1YVl95LUxiWlBLZk9yb05NVTY1dFdJMldmWnZFZ1U4QWNMZ2ZXWWZpdXIzdkhpQ1pDaUgyd0dHdEFydV9SeV9sSzlNVHk1bGY0NWlPTlJBeW5mWHpQRkFReUg0bC1EQzRGTWwzWWQtU0o?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUDdPekNEWTZncmRGSFZTbk02c0w0VWU2OS1ld2x5UUd0emlIdUlJSzVQYzZfNGxGUzlnVU1TSEI1S3k1ZHd1akFKU29PbVV6UGFRU1JHdWw3OW5mOFZXeXhjNEpMUE1LLVdTb0xINktNeXFBV3hWeFVoNVJlNm9CeXVid0VYWHluU2ZsaVZsQU11a20xM1NyYjVOSm53UG1UTGlFQ2RwcHV5MHJ4Zm82TERZTnBEb2JKSlBBSHZHZXVMZXhneDFzVm1RWUhOcmZTeXBLX0Y1NVBTQ3RjZFVUQ2FwaUtxTlMteUszNHhEdUNPa3hRR0FRWHY5VTQ1cnA4REkzdjV3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-04T04:35:00.000Z",
     "bron": "Google Nieuws",
@@ -3219,6 +3210,15 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUFKMTNzQ3V6cHR4YkxYQnVLMzNLMnFDR0JwYmgxeW5Vdm5uS3JJNF9yckhNS0tXT3BqenpHUDJzM1lvOEpUMm84d2NQUFJ4aGxqY0VLUF9hMEpFWUhFMHR6dngyWE1UMS10Y2xaXzJVUnFjcFhSY2xxQ1JRdUxTQWl1alk2MXpPVHZ3MHVtd0JEdTg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T12:52:47.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Nieuw leven voor Villa Vrouwenhof in Roosendaal: komst van kantoren en horeca kan doorgaan",
+    "normalized": "nieuw leven voor villa vrouwenhof in roosendaal komst van kantoren en horeca kan doorgaan",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVVhSS19odHd3S3dNWTBqSjVrdFBaMFJRUzRBTDJXVTVVVU9OWDZvbHVnUDZ3dUtqOEV4OFRXT0VWV1hUNHdRaGNXUUFKczRGQ01MRFVCZ1p0d3BnNU1wX2hsMkJHbG5JOUIxRDdZTXZYYnE3YVU5Wmt6ckhVSXZyVW84SGZ4WFZQeHhIYUhONDV5N2s3SHFxRC1XSTF6SWhNX3VNY0c1VmhRanlmQ1BoMDRfZFlyeUQtYnp0WFVDclpPc0xTbmZ5Q3NJdUdCQlE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-03T12:52:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
