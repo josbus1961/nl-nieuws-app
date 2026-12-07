@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-07T01:09:48.582Z",
+ "gegenereerd": "2026-12-07T01:35:11.048Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Bij Iran neergestorte Amerikaanse F-16 door eigen troepen neergehaald",
+    "normalized": "bij iran neergestorte amerikaanse f 16 door eigen troepen neergehaald",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669170/iran-amerikaanse-f-16-neergestort",
+    "samenvatting": "Het was niet het Iraanse leger dat afgelopen vrijdag een Amerikaanse F-16 neerhaalde. Het toestel, dat neerstortte nabij de Straat van Hormuz, werd geraakt door een ander Amerikaans vliegtuig. Dat schrijft het Amerikaanse militaire commando voor het Midden-Oosten, Centcom, op X.",
+    "datum": "2026-12-07T01:16:21.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/07/ANP-577641428.jpg?itok=7Ae7DGOn&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "500 tips binnengekomen in cold case over vermoorde Antoinette Bont",
     "normalized": "500 tips binnengekomen in cold case over vermoorde antoinette bont",
@@ -263,15 +272,6 @@
     "datum": "2026-12-06T19:08:14.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/4/z/5/U/g/V1SmtXM8AbxZJnK2BmcFWAM1zesXVj1oeQ9xNZk/2x131x2496x1404-1024x576.webp"
-   },
-   {
-    "titel": "Dolly Parton krijgt bijzonder eerbetoon: zelfs diep in zee is nieuw leven naar haar vernoemd",
-    "normalized": "dolly parton krijgt bijzonder eerbetoon zelfs diep in zee is nieuw leven naar haar vernoemd",
-    "link": "https://www.rtl.nl/boulevard/video/ea900a46-d824-47bb-880c-f308bdc0efea/dolly-parton-krijgt-bijzonder-eerbetoon-zelfs",
-    "samenvatting": "Dolly Parton is geëerd met de CNN Heroes Legacy Award. De overleden zangeres kreeg de prijs voor haar jarenlange inzet voor goede doelen. Petekind Miley Cyrus (34) nam de prijs namens haar in ontvangst. En ook diep in de zee wordt Dolly Parton herdacht. Er is namelijk nieuw leven ontdekt en vernoemd",
-    "datum": "2026-12-06T19:05:21.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=ea900a46-d824-47bb-880c-f308bdc0efea"
    }
   ],
   "binnenland": [
@@ -557,15 +557,6 @@
     "foto": "https://images.cdn.nos.nl/6/G/U/i/Q/t/SLwbLvzeypVi1FcbBjw5JyPxhXTCLCiALY4zuB4/98x161x2784x1566-1024x576.webp"
    },
    {
-    "titel": "F-16 die bij Straat van Hormuz crashte werd door geallieerd toestel aangevallen",
-    "normalized": "f 16 die bij straat van hormuz crashte werd door geallieerd toestel aangevallen",
-    "link": "https://www.nu.nl/midden-oostenconflict/6419003/f-16-die-bij-straat-van-hormuz-crashte-werd-door-geallieerd-toestel-aangevallen.html",
-    "samenvatting": "De straaljager die vrijdag bij de Straat van Hormuz neerstortte, werd onterecht aangevallen door een vriendschappelijk vliegtuig. Bij de crash gebruikte de piloot de schietstoel en overleefde daardoor de aanval.",
-    "datum": "2026-12-06T21:00:31.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/krkxizxafbb4_sqr256/906/0/1931/1931/f-16-die-bij-straat-van-hormuz-crashte-werd-door-geallieerd-toestel-aangevallen.jpg"
-   },
-   {
     "titel": "Eisenkot heeft Israëlisch minderheidskabinet rond, einde premierschap Netanyahu dichtbij",
     "normalized": "eisenkot heeft israelisch minderheidskabinet rond einde premierschap netanyahu dichtbij",
     "link": "https://nos.nl/l/2642642",
@@ -816,6 +807,15 @@
     "datum": "2026-12-06T02:48:29.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/2/5/W/j/m/NtXya7pATBcSp82YTsJT4eMGk4SriHVGE7jyk52/0x417x4000x2250-1024x576.webp"
+   },
+   {
+    "titel": "Pakistan beëindigt gijzeling in kopermijn, alle militanten doodgeschoten",
+    "normalized": "pakistan beeindigt gijzeling in kopermijn alle militanten doodgeschoten",
+    "link": "https://www.nu.nl/buitenland/6418926/pakistan-beeindigt-gijzeling-in-kopermijn-alle-militanten-doodgeschoten.html",
+    "samenvatting": "Het Pakistaanse leger heeft de gijzeling in de kopermijn in de provincie Beloetsjistan zaterdag beëindigd. Alle zeven gijzelnemers zijn daarbij gedood. De gijzelnemers vermoordden acht medewerkers.",
+    "datum": "2026-12-05T22:54:52.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/c8jxusha7x95_sqr256/691/136/2445/2445/pakistan-beeindigt-gijzeling-in-kopermijn-alle-militanten-doodgeschoten.jpg"
    }
   ],
   "politiek": [
@@ -1002,13 +1002,13 @@
   ],
   "economie": [
    {
-    "titel": "Toeslagenouder wanhopig: 'Mijn kind is thuis, maar voelt alsof ik hem kwijt ben'",
-    "normalized": "toeslagenouder wanhopig mijn kind is thuis maar voelt alsof ik hem kwijt ben",
-    "link": "https://www.nu.nl/economie/6418764/toeslagenouder-wanhopig-mijn-kind-is-thuis-maar-voelt-alsof-ik-hem-kwijt-ben.html",
+    "titel": "Toeslagenouder wanhopig: 'Mijn kind is thuis, maar het voelt alsof ik hem kwijt ben'",
+    "normalized": "toeslagenouder wanhopig mijn kind is thuis maar het voelt alsof ik hem kwijt ben",
+    "link": "https://www.nu.nl/economie/6418764/toeslagenouder-wanhopig-mijn-kind-is-thuis-maar-het-voelt-alsof-ik-hem-kwijt-ben.html",
     "samenvatting": "Het achttienjarige kind van toeslagenouder Yasmin* zit al wekenlang op zijn kamer met de deur op slot. De erkenning van de rechter vorige week over het falen van de Staat verandert daar nog niets aan. \"Het voelt alsof ik hem kwijt ben.\"",
     "datum": "2026-12-06T17:36:54.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/tbrxukuan80s_sqr256/429/0/1080/1080/toeslagenouder-wanhopig-mijn-kind-is-thuis-maar-voelt-alsof-ik-hem-kwijt-ben.jpg"
+    "foto": "https://images.nu.nl/m/tbrxukuan80s_sqr256/429/0/1080/1080/toeslagenouder-wanhopig-mijn-kind-is-thuis-maar-het-voelt-alsof-ik-hem-kwijt-ben.jpg"
    },
    {
     "titel": "Meta verwijdert anderhalf miljoen accounts van Australische kinderen",
@@ -1280,7 +1280,7 @@
     "samenvatting": "José Mourinho heeft zondag opnieuw kritiek geuit op de arbitrage. De coach van Real Madrid vindt dat er met twee maten wordt gemeten. \"Bij een andere club was de VAR lekker koffie blijven drinken.\"",
     "datum": "2026-12-06T21:57:23.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/tpoxngbaqc1p_sqr256/594/168/1297/1297/mourinho-haalt-maar-weer-eens-uit-naar-var-elders-was-hij-koffie-blijven-drinken.jpg"
+    "foto": "https://images.nu.nl/m/2m1xbeoaegpt_sqr256/0/0/3684/3684/mourinho-haalt-maar-weer-eens-uit-naar-var-elders-was-hij-koffie-blijven-drinken.jpg"
    },
    {
     "titel": "Handbalsters verliezen tweede groepsduel op EK door dramatische slotfase",
@@ -1910,15 +1910,6 @@
   ],
   "zeeland": [
    {
-    "titel": "Dode bij woningbrand Middelburg",
-    "normalized": "dode bij woningbrand middelburg",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOSE1fWGxKUmktX2xIRlVETzZ5WXU2Wmhzczc0Rmd5MHJGQ0lGRnY3M0RTeHA1bkVacEhzOVJEQnBDd1BzV3Rpc1Ywa3JrQUp1WUp4MExRLWRkQlRjWU1LNWdwRDJLWkJWX2w4OHNHZ1ZPd19EVTlDYldvcw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-06T23:32:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Woningbrand Dolfijnstraat Middelburg eist leven",
     "normalized": "woningbrand dolfijnstraat middelburg eist leven",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObm9ZaUg3Rk5NR0lVa2JkRzVBcmF0RW1ZdkdGWW5ZSkZhVHdYTXBDU2tMbWJJRDhQSmRnY0QyVV9Gdkt0aWVZTDA3ZTFoTnlBU2otZlJwbUNVa3dud1BKVGxVOWNOVnZxNjhaZC1BVlFIVkRGZEt1cjF6bnRFY090TDJjOURWTEJiMHZzWEtGVQ?oc=5",
@@ -1933,6 +1924,15 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcndCbGFMeG5wSkhYYXl3aGZPeVdFTFNSWk9zTFRhUWtWYndULXlXMEVSYTRTNG1BcEw5OGF2ampsOUhJZnlJNTFWQVJ1bEtLWlNwVjBVZXFYWm1fSDMtLUliN2o2c29ndjRHUDU5MG45WmRJdXZOUkNTWXp6NDVtNW1LYkxsbFF2WUxfMHlsWWRPUE9zZDlKVjhDb05xSzA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-06T21:28:21.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Feyenoord-icoon Peter Houtman openhartig over ziekte van alzheimer: ‘Je maakt er maar het beste van’",
+    "normalized": "feyenoord icoon peter houtman openhartig over ziekte van alzheimer je maakt er maar het beste van",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdUYxVEtzZVdLWk9uZ1NkS0dxZjgxYVVPM1Q2SGd5NG9kak9oNzRVdlBkQ0UwTXBvdGVGZ1V1WS1UdVNlUjJhaGxDLUw5ODhaREJndEoxXzdlTHJxZHV6b01CODVnSVhDMWRnMWcyZUJFbDAyX2hCOWt3VlFoOTRrdldOSEhOS0lMRTZxbGwzZEhkOG1ZRGV5NThfbUdwazRuQ09hWms4VDZDWVZPNTVTZk9SVzRVU1BoZVZ2MVQyeDFnaUk1Ukkyb2VSdHhkcm8tRnc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-06T19:54:14.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2014,6 +2014,15 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdzVXNFdyRVVVZnRWeFg1cmpYTjBVSW91UFFHYW1wNTBRajlyU21iX09TYUxXQVpMczU0dm9LWGxydnlub3BGcy1WOHRDX3pLRWN6NE85bXczMTZmcWVKbVoySlFKUHBDcTRJQjBhZUQwYU9QbFI4RUNpQnZtYVpqVENmV0ttMURxV28wMGFteVRQWEg5d2FxOGt3UlZNOWlSRy1rWklWZGYtS09T?oc=5",
     "samenvatting": "",
     "datum": "2026-12-06T12:49:02.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Anke krijgt het mooiste sinterklaascadeau: kater Joris komt na 15 maanden weer thuis",
+    "normalized": "anke krijgt het mooiste sinterklaascadeau kater joris komt na 15 maanden weer thuis",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLWlzY19UQU5UUm1JREVIc0xMVV9Mdjg2bk5HVnhLc1owVFdLU2YwMDM1WGtqZ200ZWU1cGdQRm9iOHlPUzNtcDlhNmQtUUlQcEdMSlFSWHFMaGdqaXR6M09fX3Y5SXg3NkNfM0dDVDFXYWNPdXdhU3Q4ZE5IQkhlUGFUQVdIeFVVRDFxbEhvcDliX1gzMXp4NUVlNFNMdnJNX3NPNXVMeWdnUTJHZnFDSVU0Ny1RcXVMSDMwLTM2Uk0?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-06T12:40:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUGp5MFBoRXRjamFjejZNVDA2YUlCcXpESVBKUFhFaUpCZXlsYXdGVW5tdTRUdUxuSXN2c0VlUWFnbklqZE8tRDEyVEREUkdfVzc5YUNoN0FFam1NR3ZiTUZ1cnBpUDZGVGdpM1NWcXB1c2dtX0hwZWNPV2RmVDVSOExpaXVITXRrcUVROUZpaDJGZ1U3MHdxcG1oWm82VUhCVnNaeFVWa0tpY2RmZkMzUXN5YW9UU1FpQ2NMcmkwNng?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T20:59:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Souburgse Jacky leerde alle kneepjes van het vak in het trainingscentrum van Jackie Chan: ‘Kungfu is een kunstvorm’",
-    "normalized": "souburgse jacky leerde alle kneepjes van het vak in het trainingscentrum van jackie chan kungfu is een kunstvorm",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX0s4NDVXNkJ2WkhtWWZkZ25rVzdWdmVRenNaUE5FTVhyc01xRDVFMGFGV3ZlaWpwQUhJNVVQUkxodnBTZU5uYTNjV2lIY2dLcEU0UFV0cEFTTzZKVEY3bTZ2YmVyQml0ek01aGdsTnBKSENhSkFtaUJJWTdUdFU0ZmxQbXZtd1hMd1haa25LVXpnV3o0T3EtaWQ3YlAwRkVQVTgwUGVMSVdLcm9xbDVuZ1h4MG9tRkNZTEFNZ1VGMkF0N0NNTXRqMDRrcWJvMkNzMmVtS0RFRVB1VmhFX1Ita1VVbzVkS1E?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T19:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2971,15 +2971,6 @@
     "foto": ""
    },
    {
-    "titel": "Talent Milan (19) volgde vader Charlie naar kelder van het amateurvoetbal: ‘Ik zei nog: dat moet je niet doen’",
-    "normalized": "talent milan 19 volgde vader charlie naar kelder van het amateurvoetbal ik zei nog dat moet je niet doen",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbVFuNzlmM1l5TnVMTDhjdjc0b24zeGdldGd1VFZmbUtRSEE3WEFRVnB5VEFwR3F1NDdrSUdjWG5mTzFWYjR0Z2pmN1ZpTjdLWnhFMUd1TzY3ZnFnV1lNNmctaXpmVzRHNmczTVdicWZGLVo1bEdjaUxUZ0p1RC1tb0hVMTZ4QklJVFEzZnVaRkNZWVhpeHZRMmNLS2gtM0wxUm9PWFZaTnFXNTRURzM0b29ReUNSekdKekV6RVRxWkdrdFVVcXlOcWFMSU96MGF1UHVyMHVvYkVMbTk1c1ppTFdkY3JHTGtkcUZR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-06T17:44:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Gaslekkage op Radarstraat in Roosendaal",
     "normalized": "gaslekkage op radarstraat in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMVRkb3hvS3E1Sk0wY2hTRW5QdzFMSEtZeVpjUktJYzQzd3I5MTA3U2QtbEw3bVZ1dXVnM25hbkdHWHVXU1duOUVUeTlFMEduU0M5OGI3LVE4MVl4S3hkSEFMLS1xRFU2UXVCMW0yRFlKODFnQ2luWFBGWWN5XzF3TTJrb2MtR056ejFwR2NQdVJBYUFVUlRZVnJ6TmE?oc=5",
@@ -3219,6 +3210,15 @@
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVVhSS19odHd3S3dNWTBqSjVrdFBaMFJRUzRBTDJXVTVVVU9OWDZvbHVnUDZ3dUtqOEV4OFRXT0VWV1hUNHdRaGNXUUFKczRGQ01MRFVCZ1p0d3BnNU1wX2hsMkJHbG5JOUIxRDdZTXZYYnE3YVU5Wmt6ckhVSXZyVW84SGZ4WFZQeHhIYUhONDV5N2s3SHFxRC1XSTF6SWhNX3VNY0c1VmhRanlmQ1BoMDRfZFlyeUQtYnp0WFVDclpPc0xTbmZ5Q3NJdUdCQlE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T12:52:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Drie voertuigen botsen bij inhaalactie op N262, twee bestuurders naar het ziekenhuis",
+    "normalized": "drie voertuigen botsen bij inhaalactie op n262 twee bestuurders naar het ziekenhuis",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV3pOczFyRHlyT1J5d0lkeTA0TlMtQXFhWGdaV25HSEV1NkZNSmFOYnRLVGl3dm9RNS1yZDhUdkNCbFZfdU5FajN6U1pBYUkwbVRVR3hfVDYzSk9fOFNBb1BEdTFXZW5wbzVSN29uNzB2S0NhTWRINVZBZXhFczVDbGsySGhNa3FKbGJvRHdhbm94b3VJNUdsZlltcXdTQ0RRUUgxWUhHVTlmbXRVZXRtOFkwWkdHUVZXTEFLOHdxSGxUdEs4WWdrbHVXcU84Q0RSeUJCUVE1MA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-03T12:06:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
