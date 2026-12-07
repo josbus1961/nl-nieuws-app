@@ -1,25 +1,52 @@
 {
- "gegenereerd": "2026-12-07T10:02:30.914Z",
+ "gegenereerd": "2026-12-07T10:27:49.810Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Danny Froger heeft zijn handen vol aan Sinterklaas-cadeau",
-    "normalized": "danny froger heeft zijn handen vol aan sinterklaas cadeau",
+    "titel": "OM looft beloning van 20.000 euro uit na dood van man (45) in Delfgauw in 2024",
+    "normalized": "om looft beloning van 20 000 euro uit na dood van man 45 in delfgauw in 2024",
+    "link": "https://nos.nl/l/2642696",
+    "samenvatting": "In het onderzoek naar de dood van een 45-jarige man in Delfgauw twee jaar geleden, looft het Openbaar Ministerie een beloning van 20.000 euro uit voor de gouden tip. Het slachtoffer overleed in december 2024 in een brandende bestelbus die op een parkeerplaats langs de A13 stond. Een voorbijganger za",
+    "datum": "2026-12-07T10:24:12.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/G/U/U/v/R/ncyhoMwAaLiEBhPHo3FFySmQbBeLqZxBnGsrDfo/0x259x4000x2250-1024x576.webp"
+   },
+   {
+    "titel": "Jeroen Kramer twijfelde over afscheid Sinterklaasjournaal: 'Dieuwertje had me kunnen overhalen'",
+    "normalized": "jeroen kramer twijfelde over afscheid sinterklaasjournaal dieuwertje had me kunnen overhalen",
+    "link": "https://www.rtl.nl/boulevard/artikel/5669224/jeroen-kramer",
+    "samenvatting": "Afgelopen vrijdag maakte Jeroen Kramer (70) bekend dat hij na 21 jaar afscheid neemt van 'Het Sinterklaasjournaal'. Hij wil zich weer richten op zijn werk als singer-songwriter. Toch was hij misschien nog wel langer bij het programma gebleven als zijn collega Dieuwertje Blok nog in leven was geweest",
+    "datum": "2026-12-07T10:18:12.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2025/11/10/jeroen.jpg?itok=1YhJ6r5v&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Waterstofleiding Maasvlakte raakte beschadigd bij graafwerkzaamheden",
+    "normalized": "waterstofleiding maasvlakte raakte beschadigd bij graafwerkzaamheden",
+    "link": "https://www.nu.nl/binnenland/6419042/waterstofleiding-maasvlakte-raakte-beschadigd-bij-graafwerkzaamheden.html",
+    "samenvatting": "De waterstofleiding op de Maasvlakte is beschadigd geraakt door graafwerkzaamheden, meldt Hynetwork, een dochteronderneming van Gasunie. Hoe de brand die daarop volgde precies is ontstaan, wordt nog onderzocht.",
+    "datum": "2026-12-07T10:14:38.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/sd4xrd5a3ym5_sqr256/1920/0/3378/3378/waterstofleiding-maasvlakte-raakte-beschadigd-bij-graafwerkzaamheden.jpg"
+   },
+   {
+    "titel": "Veiligheid voetgangers neemt de laatste jaren af, dagelijks bijna honderd gewonden",
+    "normalized": "veiligheid voetgangers neemt de laatste jaren af dagelijks bijna honderd gewonden",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5669222/veiligheid-voetgangers-neemt-af",
+    "samenvatting": "De veiligheid van voetgangers in Nederland neemt de laatste jaren af. Dat concluderen onderzoekers van verschillende instanties. Dagelijks raken gemiddeld bijna honderd voetgangers gewond. Elke twee dagen overlijdt een wandelaar op straat, door een val, een verkeersongeluk of door geweld.",
+    "datum": "2026-12-07T10:13:01.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/07/ANP-574669621.jpg?itok=RqMisY0z&amp;offsetX=0&amp;offsetY=67&amp;cropWidth=1277&amp;cropHeight=718&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Danny Froger heeft zijn handen vol aan Sinterklaascadeau",
+    "normalized": "danny froger heeft zijn handen vol aan sinterklaascadeau",
     "link": "https://www.rtl.nl/boulevard/video/video/05bd8f3e-47a8-4dae-8c72-ca7916ac94a7/danny-froger-heeft-zijn-handen-vol-aan",
     "samenvatting": "De kinderen van Danny Froger (38) kunnen hun geluk niet op met hun sinterklaascadeau. Of papa daar net zo blij mee is, valt nog te bezien. Hij is namelijk druk met een bouwpakket waar maar liefst tweehonderd schroefjes in verdwijnen.",
     "datum": "2026-12-07T10:01:13.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=05bd8f3e-47a8-4dae-8c72-ca7916ac94a7"
-   },
-   {
-    "titel": "Muziek Suzan & Freek maakt sprong in uitvaartlijst",
-    "normalized": "muziek suzan freek maakt sprong in uitvaartlijst",
-    "link": "https://www.rtl.nl/boulevard/artikel/5669226/muziek-suzan-freek-maakt-sprong-uitvaartlijst",
-    "samenvatting": "Muziek van Suzan & Freek werd dit jaar vaker afgespeeld tijdens uitvaarten. Het nummer Lichtje Branden is de opvallendste stijger in de top 100 van meest gedraaide nummers bij begrafenissen en crematies, meldt uitvaartverzorger DELA maandag. Het nummer uit 2021 maakt een sprong van 24 naar 6 en komt",
-    "datum": "2026-12-07T10:00:57.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP071226101-1.jpg?itok=y0h8eU1E&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Oproep | Ben jij niet religieus opgevoed, maar ga je uit jezelf naar de kerk?",
@@ -29,15 +56,6 @@
     "datum": "2026-12-07T09:58:56.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/2rwxh3ha2enj_sqr256/588/0/3800/3800/ben-jij-niet-religieus-opgevoed-maar-ga-je-uit-jezelf-naar-de-kerk.jpg"
-   },
-   {
-    "titel": "Jeroen Kramer: Dieuwertje Blok had me misschien kunnen overhalen",
-    "normalized": "jeroen kramer dieuwertje blok had me misschien kunnen overhalen",
-    "link": "https://www.rtl.nl/boulevard/artikel/5669225/jeroen-kramer-dieuwertje-blok-had-me-misschien-kunnen-overhalen",
-    "samenvatting": "Jeroen Kramer weet niet of hij ook afscheid van het Sinterklaasjournaal zou hebben genomen als Dieuwertje Blok er nog was. Hij denkt dat de vorig jaar overleden presentatrice hem misschien had kunnen overhalen om te blijven.",
-    "datum": "2026-12-07T09:51:07.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP071226099-1.jpg?itok=apyyrK9y&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Goed nieuws voor thuisbatterijbezitters: geen dubbele energiebelasting in 2027",
@@ -51,7 +69,7 @@
    {
     "titel": "Verslaggever laat chaos op de Maasvlakte zien",
     "normalized": "verslaggever laat chaos op de maasvlakte zien",
-    "link": "https://www.rtl.nl/nieuws/binnenland/video/a2ae252b-2453-48cf-abd0-06d31a41cb48/verslaggever-laat-chaos-op-de",
+    "link": "https://www.rtl.nl/nieuws/binnenland/video/676d8a7a-4343-4895-abf8-49706066aa62/verslaggever-laat-chaos-op-de",
     "samenvatting": "Verslaggever Eelco Hiltermann is ter plaatse op de Maasvlakte. Hij laat zien hoe de brandweer zich er verzamelt en vertelt hoe moeilijk het is om de brand te blussen.",
     "datum": "2026-12-07T09:44:50.000Z",
     "bron": "RTL Nieuws",
@@ -94,13 +112,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP071226094-1.jpg?itok=VuDX5FKr&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "In beeld | Prinses Amalia is vandaag 23 jaar geworden: zo zag haar 2026 eruit",
-    "normalized": "in beeld prinses amalia is vandaag 23 jaar geworden zo zag haar 2026 eruit",
-    "link": "https://www.nu.nl/koningshuis/6419035/prinses-amalia-is-vandaag-23-jaar-geworden-zo-zag-haar-2026-eruit.html",
+    "titel": "In beeld | Prinses Amalia viert 23e verjaardag: zo zag haar 2026 eruit",
+    "normalized": "in beeld prinses amalia viert 23e verjaardag zo zag haar 2026 eruit",
+    "link": "https://www.nu.nl/koningshuis/6419035/prinses-amalia-viert-23e-verjaardag-zo-zag-haar-2026-eruit.html",
     "samenvatting": "Prinses Amalia blaast vandaag 23 kaarsjes uit. Het is niet bekend hoe ze haar verjaardag viert. De prinses heeft een druk jaar achter de rug, vol officiële bezoeken, bijzondere benoemingen en andere hoogtepunten die haar veelzijdigheid goed illustreren.",
     "datum": "2026-12-07T09:27:32.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ev0xlaja2bfs_sqr256/582/0/3129/3129/prinses-amalia-is-vandaag-23-jaar-geworden-zo-zag-haar-2026-eruit.jpg"
+    "foto": "https://images.nu.nl/m/ev0xlaja2bfs_sqr256/582/0/3129/3129/prinses-amalia-viert-23e-verjaardag-zo-zag-haar-2026-eruit.jpg"
    },
    {
     "titel": "Excelsior-spelers kampen met norovirus, stadion uit voorzorg twee dagen dicht",
@@ -119,15 +137,6 @@
     "datum": "2026-12-07T09:12:43.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/H/V/Z/k/Q/iZoLVvJdEyz1Ca9Z69kAwY2wxSFsr2XcBBm2Q4A/8x58x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Affakkelen waterstof op Maasvlakte duurt mogelijk dagen, nachtploegen kunnen niet weg",
-    "normalized": "affakkelen waterstof op maasvlakte duurt mogelijk dagen nachtploegen kunnen niet weg",
-    "link": "https://nos.nl/l/2642689",
-    "samenvatting": "Het affakkelen van de waterstof in een leiding op de Maasvlakte in Rotterdam kan nog enkele uren duren, maar mogelijk ook nog dagen, zegt de woordvoerder van de veiligheidsregio Rotterdam-Rijnmond. De brandweer controleert de situatie ter plaatse met onder meer een drone met warmtebeeldcamera. Op de",
-    "datum": "2026-12-07T09:11:40.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/8/4/E/w/7/NvruXMXd15nkyKiDZisDuoeRJX3oaPMTeEnoqD1/8x144x3984x2241-1024x576.webp"
    },
    {
     "titel": "Miley Cyrus onthult waarover ze Dolly Parton voor het laatst sprak",
@@ -263,18 +272,18 @@
     "datum": "2026-12-07T08:06:35.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/07/ANP-577884910.jpg?itok=oYe5iyeR&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Antwerp ontslaat trainer Compper na nederlaag tegen Kuijt",
-    "normalized": "antwerp ontslaat trainer compper na nederlaag tegen kuijt",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5669203/antwerp-ontslaat-trainer-compper-na-nederlaag-tegen-kuijt",
-    "samenvatting": "ANTWERPEN (ANP/BELGA) - Marvin Compper is niet langer de trainer van Antwerp FC. De leiding van de Belgische club besloot de Duitser te ontslaan na de nederlaag van zondag in het bekertoernooi tegen Leuven, waar Dirk Kuijt sinds kort de eindverantwoordelijke is: 1-2.",
-    "datum": "2026-12-07T08:03:31.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP071226066-1.jpg?itok=FgmHCq2X&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Waterstofleiding Maasvlakte raakte beschadigd bij graafwerkzaamheden",
+    "normalized": "waterstofleiding maasvlakte raakte beschadigd bij graafwerkzaamheden",
+    "link": "https://www.nu.nl/binnenland/6419042/waterstofleiding-maasvlakte-raakte-beschadigd-bij-graafwerkzaamheden.html",
+    "samenvatting": "De waterstofleiding op de Maasvlakte is beschadigd geraakt door graafwerkzaamheden, meldt Hynetwork, een dochteronderneming van Gasunie. Hoe de brand die daarop volgde precies is ontstaan, wordt nog onderzocht.",
+    "datum": "2026-12-07T10:14:38.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/sd4xrd5a3ym5_sqr256/1920/0/3378/3378/waterstofleiding-maasvlakte-raakte-beschadigd-bij-graafwerkzaamheden.jpg"
+   },
    {
     "titel": "Aandeel vrouwelijke hoogleraren gestegen, vooral door pensionering mannelijke collega's",
     "normalized": "aandeel vrouwelijke hoogleraren gestegen vooral door pensionering mannelijke collega s",
@@ -283,15 +292,6 @@
     "datum": "2026-12-07T09:12:43.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/H/V/Z/k/Q/iZoLVvJdEyz1Ca9Z69kAwY2wxSFsr2XcBBm2Q4A/8x58x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Affakkelen waterstof op Maasvlakte duurt mogelijk dagen, nachtploegen kunnen niet weg",
-    "normalized": "affakkelen waterstof op maasvlakte duurt mogelijk dagen nachtploegen kunnen niet weg",
-    "link": "https://nos.nl/l/2642689",
-    "samenvatting": "Het affakkelen van de waterstof in een leiding op de Maasvlakte in Rotterdam kan nog enkele uren duren, maar mogelijk ook nog dagen, zegt de woordvoerder van de veiligheidsregio Rotterdam-Rijnmond. De brandweer controleert de situatie ter plaatse met onder meer een drone met warmtebeeldcamera. Op de",
-    "datum": "2026-12-07T09:11:40.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/8/4/E/w/7/NvruXMXd15nkyKiDZisDuoeRJX3oaPMTeEnoqD1/8x144x3984x2241-1024x576.webp"
    },
    {
     "titel": "Deel van leraren worstelt met opkomst van AI: 'Nooit van Claude gehoord'",
@@ -312,13 +312,13 @@
     "foto": "https://images.nu.nl/m/973xvioa8gsq_sqr256/661/7/5198/5198/20000-euro-voor-gouden-tip-over-man-die-overleed-in-brandende-bestelbus.jpg"
    },
    {
-    "titel": "Live | Maasvlakte | Situatie waterstofbrand is stabiel, 'maar nog niet veilig'",
-    "normalized": "live maasvlakte situatie waterstofbrand is stabiel maar nog niet veilig",
-    "link": "https://www.nu.nl/live/6419014/maasvlakte-situatie-waterstofbrand-is-stabiel-maar-nog-niet-veilig.html",
+    "titel": "Live | Maasvlakte | Ontploffingsgevaar nog niet geweken, heropening wordt voorbereid",
+    "normalized": "live maasvlakte ontploffingsgevaar nog niet geweken heropening wordt voorbereid",
+    "link": "https://www.nu.nl/live/6419014/maasvlakte-ontploffingsgevaar-nog-niet-geweken-heropening-wordt-voorbereid.html",
     "samenvatting": "Goedemorgen en welkom in dit liveblog. Hier houden we je op de hoogte van de waterstofbrand op de Maasvlakte. Heb je vragen? Mail die naar redactie@nu.nl.",
     "datum": "2026-12-07T05:51:11.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ao9xdo7algr4_sqr256/2238/2/4700/4700/maasvlakte-situatie-waterstofbrand-is-stabiel-maar-nog-niet-veilig.jpg"
+    "foto": "https://images.nu.nl/m/rl2x97da3gff_sqr256/619/1/4846/4846/maasvlakte-ontploffingsgevaar-nog-niet-geweken-heropening-wordt-voorbereid.jpg"
    },
    {
     "titel": "Wekdienst 7/12: Laatste onthulling na renovatie Notre Dame • Mona Keijzer lanceert partij",
@@ -444,7 +444,7 @@
     "samenvatting": "Een man uit Den Bosch is dit weekend aangehouden nadat hij tien keer het noodnummer 112 had gebeld. De beller had geen hulp nodig, maar wilde zijn onvrede over de politie uiten.",
     "datum": "2026-12-06T12:45:30.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3kfxt9ka5asg_sqr256/1353/0/3990/3990/bossche-politie-valt-huis-binnen-van-man-die-onophoudelijk-112-belt.jpg"
+    "foto": "https://images.nu.nl/m/8wtx5cyappw7_sqr256/508/3/1999/1999/bossche-politie-valt-huis-binnen-van-man-die-onophoudelijk-112-belt.jpg"
    },
    {
     "titel": "Sinterklaasavond op Urk rustig verlopen door maatregelen na Zwarte Piet-oproep",
@@ -1002,6 +1002,15 @@
   ],
   "economie": [
    {
+    "titel": "Schoencadeaus van Lidl moeten retour omdat ze onveilig zijn",
+    "normalized": "schoencadeaus van lidl moeten retour omdat ze onveilig zijn",
+    "link": "https://www.nu.nl/economie/6419033/schoencadeaus-van-lidl-moeten-retour-omdat-ze-onveilig-zijn.html",
+    "samenvatting": "Kinderen die een schoencadeautje hebben gekregen bij supermarktketen Lidl moeten het speelgoed terugbrengen. Het product blijkt niet veilig te zijn. Wie het cadeautje terugbrengt, krijgt er wat lekkers voor in de plaats.",
+    "datum": "2026-12-07T10:08:47.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/s06xv9taoude_sqr256/206/0/1125/1125/schoencadeaus-van-lidl-moeten-retour-omdat-ze-onveilig-zijn.jpg"
+   },
+   {
     "titel": "Diesel is goedkoper dan benzine, adviesprijs duikt onder 2,40 euro",
     "normalized": "diesel is goedkoper dan benzine adviesprijs duikt onder 2 40 euro",
     "link": "https://www.nu.nl/economie/6419036/diesel-is-goedkoper-dan-benzine-adviesprijs-duikt-onder-240-euro.html",
@@ -1261,15 +1270,6 @@
     "datum": "2026-12-04T10:58:34.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/7ugxthpa8yr1_sqr256/0/0/4000/4000/voedselprijzen-dalen-wereldwijd-opnieuw-vanwege-goedkopere-granen-en-suiker.jpg"
-   },
-   {
-    "titel": "Gerechtshof moet tariefverhogingen van Vattenfall opnieuw beoordelen",
-    "normalized": "gerechtshof moet tariefverhogingen van vattenfall opnieuw beoordelen",
-    "link": "https://nos.nl/l/2642215",
-    "samenvatting": "Het gerechtshof moet opnieuw beoordelen of de tussentijdse tariefswijzigingen van Vattenfall voor een klant met een variabel contract tijdens de energiecrisis oneerlijk waren. Dat heeft de Hoge Raad besloten. Ruim een jaar geleden won een klant van het energiebedrijf voor de tweede keer een zaak ove",
-    "datum": "2026-12-04T10:18:33.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/G/r/Q/7/D/haUfkeKZUD5qiyC3BZSH3pRLUcfuh3HKUtR16a6/8x73x3984x2241-1024x576.webp"
    }
   ],
   "sport": [
@@ -1910,15 +1910,6 @@
   ],
   "zeeland": [
    {
-    "titel": "TOGB onderuit in Zeeland |",
-    "normalized": "togb onderuit in zeeland",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOamxsYmF1eFRvdE5meFMycE5BQ0ZQbTNyeHlpYU9JdTNkRDhNYWVwR0xIVkp3TDFrYXpwUjhpUkpPdFlYd3ZheUl2UFZfQnN2bDRHSGVxM2pjTUhwQkliUXZldF9aYVFMUWdNSjk2VS1OUXM?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-07T09:07:47.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Dodelijk slachtoffer bij woningbrand in Middelburg",
     "normalized": "dodelijk slachtoffer bij woningbrand in middelburg",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxsbUUwSUZNNnRMNVFxdjBLajB4TkcyWFV5SnVvdUo1WXZYamh0RDlabTVJbGp2Y21mSzcwWXE0ZThieDFVNk9Pa0l3NGdSai1QR3NGbG80c0ZyanNMbF91dTBJc0ViaG1ZSFUxdzlOTWJlUkQ5ODVGdGlJQVhZVDhncW02ZUZpVnFtaFhydnJFNUdRalp0em53UQ?oc=5",
@@ -1973,6 +1964,24 @@
     "foto": ""
    },
    {
+    "titel": "Atlético Madrid verliest vlak voor PSV-uit knotsgek duel met 11 (!) goals: 'Dit mag ons niet overkomen'",
+    "normalized": "atletico madrid verliest vlak voor psv uit knotsgek duel met 11 goals dit mag ons niet overkomen",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdVJ3VVEwQlI0bHFaT0dxMnJ4YUhiUUVJSy1NaHp1OE43d1ZsaEI4Tkd0N29NLW50VlZ6ZTJXdGw2ZENqYWUzWWVaMThJamN0NXN3TTFkb3lCOHBPM05vbnBUYVF5ZndOWTUtUDczVHpqYUJ0ajE3aG5jWWhMN3B0WUtwVHczaEJ2WUcxTTFYQkowdV90bkREZEZqZHZSVTA4UXROekFSZ1UzMFdwYm03RXVWYXJoUHNwcHhSUXRja1huUlBORmhUdFY0YUlDUQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-07T06:20:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Staatsloterij levert opnieuw beste kerstcommercial af: dit scoren de andere reclames",
+    "normalized": "staatsloterij levert opnieuw beste kerstcommercial af dit scoren de andere reclames",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV3lGTWlLclZtazk5alpvSXZzaEZ6ZTNOc0N4R19PN05zc2tqcmRrQXdQMlE4T2FDcFJET29rYWhKMC1JajM2N0c2eEJham9GcExydVlPTE1PcFVQQ3V5bHZtUjlKNFN5WjhjUlNQeGdGeDZyZ3hSZEQ1TUl5bWo4X3pXajV2bl9OeFJ3TTV1N1ZqblViYVRXV2c4WnlWcmxNNkFFNGtXMGFkMXZlZnpvbWdDWlNpVWpvR2c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-07T06:15:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Goedemorgen! Opening Werkcentrum Zeeland, Zeeuwse vrijwilligersdag en stemmen voor Kerst Top 30",
     "normalized": "goedemorgen opening werkcentrum zeeland zeeuwse vrijwilligersdag en stemmen voor kerst top 30",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWkEydGthTlNxaTFDTkpnZnpob0thMlNNNG1LOHpHdTZsd0ZSMUkzdnNycER0WHJhYnR5b1AtUm9mbHFCSUFYaVUwNk5rRUpmNUpucUg0azBrbVh2RmFGSTdENjVYQVBwWlpfdjlzZjJrSW1VVUNwSXBEeVlsUDBwT0JRMW1rbmRnYWdfM29xNXBNNTlEUW5KWXh0Sk1hNEZsSEphSUdIVEdkcXNCeEtoNDk4OWtyaVFJeF9QY010ek4wdC13Q1BtNDZMaWV4akxhWERzUQ?oc=5",
@@ -2009,11 +2018,11 @@
     "foto": ""
    },
    {
-    "titel": "Vrouw ontsnapt uit gevangenis Belgische Haren tijdens bezoek",
-    "normalized": "vrouw ontsnapt uit gevangenis belgische haren tijdens bezoek",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmRlUmdKeFZiM2U1UGQxSnZBb1UtOW9weW5TbHZiNExDcHVWeVMwWURSY2M0SHB2RjRyQlFxRVhodXJudWt3OERibUl0b3czQWV4eDRQV253NWNIanlLd3RUamRtc0tIc1JOYWROYUZvRTIxVWs1WU5QNXlpcTNHUFVWQlhCN2luTkZwV21RSUhURF83bVVIaQ?oc=5",
+    "titel": "Middelburgse kunstenaars staan over maand op straat: pand zou 'constructieve gebreken' hebben",
+    "normalized": "middelburgse kunstenaars staan over maand op straat pand zou constructieve gebreken hebben",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNHJHdWRBLWFYblNTdXcxd2VPTEVHRWRubkk3eUhnQTZBNkdTc1kzclpHYTJCQ2xHRUZMSEVMQmxiNEV2RU5JbGdoalZfdDJFUzhDdmtrd2VLZU1LV1JOR19kaFVoYUR6ZzRZZEdhNUNDVFZ2Nm5nTzc1RjgzMVE3S0NldzJ3YXgyUHZZX0txY3RnZXB0djB3VnNxOWRGMllzSUt1eWlRUDBpenI0S2NpYXdqLV9aYW1BWFcybnhnOHg0d3JMRHBvVTNXMG5DTFJL?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-06T18:49:24.000Z",
+    "datum": "2026-12-06T18:02:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2068,15 +2077,6 @@
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbFVvVnNhVGhTNWU3MGVCdzliejRmZVVmT2RlbThUTUVDS1JwOUpUOEhuN1BrZ2k4MGFXVXduT0J2N1JzWno3Q3ZzdF9CUmtneW5SWGNCZFlReFRyQXI0ZW5iR3dRY1ZYZWV2Q3FldkpDX2xhdmNRUktieW9zeUpTYTdaRm9BU1h3ZVZweFZocTBvMkQ5WjdGamZELXd5NURCZXZJYUxkS3c?oc=5",
     "samenvatting": "",
     "datum": "2026-12-06T13:35:24.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Politie deelt foto van vermiste Teun uit Terneuzen",
-    "normalized": "politie deelt foto van vermiste teun uit terneuzen",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT3c5clNVVlIyT0diYzkzeDFNbFpFaVU3R2VCOUVtcElrZ1Fub3NXb0o5ZEllVmhrRWdQcTlKWnhRZE50TDRmYUY5VWNwajE1WlhYb0dPcFhTLU9lb3hIQ0QzenA5bmdiUkptNjJvYnFYZlJWcjZBYVlYaXVfMHF3cUVuOUtRbzI4Sy1UcjlNV0JGcEk?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-06T13:29:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2164,7 +2164,7 @@
    {
     "titel": "Explosieve stijging aantal interieurontwerpers in Zeeland: de inrichting van ons huis is belangrijk geworden",
     "normalized": "explosieve stijging aantal interieurontwerpers in zeeland de inrichting van ons huis is belangrijk geworden",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVlliWmRCbng4NDlvS19VaWJGaE1vcE55a2o0S0t1SDhoTUpFcEZqQ1gyZ2Q1aEtaZEQ1Vmg1enN1bEFZby00WURwT2F5ZGVWYS1YcUY0dW1YdFF1NTdqU21PX1p2RWJZOFk5VWx6Q0ludTJ0SzFmRDFQV0k1Mm54dTduMnZlaWxfMjdsRk9kQ19CRE5USHlJYkV5Y0otYXd4VHc0US1kVnlMUzNLVzQ4TGxCM1VCbUFUSTVfVUYtejE5c1pKUkI0QjI4cnltZGFmTk5mUzlTSG9nRTVaWkIyTw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQM1U1OGpDa1Vncjgtb2JaTG9IMDJGVmkwMmd2cEZQemxVMWdTTlB1S3BIbWdVRkhqMm13MkQ5Ynpjd2lQbWowWk1KcE9DdGJFZUQ2S3hZUnlIVVBRQnZnZTdIMEZ5ZGZNcUNmQ2t1YW5HZm0wMDR0d2JuN3hwNjRZX0Z2aGN5c3ZKdDlnZXZrVkVWTnJYVnNvdmRsTVQ0d3RJNkdsZDhRbFRyakx5MzZsZGV1bXFwdlE0LVV5dXh2Qkg0YVV4cDRQMmE4aUd5UkVsZ1drWlR1Xzg5SEd5cllRbmpxMjBYQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-06T09:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2517,11 +2517,11 @@
     "foto": ""
    },
    {
-    "titel": "Jacob Boer ontvangt Predicaat Hofleverancier",
-    "normalized": "jacob boer ontvangt predicaat hofleverancier",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWRhT3IwZGR0Zm1pZWZaVEJjaldwTjhkb0FGZHZxd0tXZmg1bE54N0oyTm1TRERvQTVjMVZCVTdIX2xHWlRxc0NlWkZ5dFprMGdJM2VpQ2NxQXc5bU03Sk9DT0drcFhRSVRqNzdXQjd5UUhHRUZVZnN1WVo0OExGeTVQRnJMaUxlNmNZYUdady1LSHMwRURuelMxbw?oc=5",
+    "titel": "Stedin verhoogt netbeheertarieven",
+    "normalized": "stedin verhoogt netbeheertarieven",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNkFra3RVRTBaU0FVU0FxUENldEF6ZE9IRzNKeElfd1l3enJQdFF2NWJlalJIQThvQjU0b2lYX2I2a1gyTWhXMjgtc2J6MXVlOU1sVUhJN01mNTE0TnVYcGR2cWRJbGJxVVFRSE01RG1nc241eU5Ka3RiNWlFcnh6VWxMeVVOV1RqbnJITQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-30T15:45:00.000Z",
+    "datum": "2026-11-30T08:01:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2971,6 +2971,15 @@
     "foto": ""
    },
    {
+    "titel": "Slimme oplossingen nodig in zoektocht naar meer bedrijventerreinen: ‘Parkeren op dak en meer vervoer over water’",
+    "normalized": "slimme oplossingen nodig in zoektocht naar meer bedrijventerreinen parkeren op dak en meer vervoer over water",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV2pLdDQ2Mzc5X3lXXzRGVFVoUW5EOTA4TGJmNjRlMUhhaXE1djNDeTZ6ZUZHR01qU3pRNF8xQ3FaQ1lfSXN5SkFINlh2b1MzMVhocTVrUkNYd2pxTkt2NVRsc0tKSlNwMWZOUnpOMU9PcThFTXVycWRWb2ZjN29mOVd0cGJ4eVNsSk52clpLaldXQlVKSkF4Z0I3UTNVOElIMzVIWUFZZGhLSW1EMFYxLWtDcnpQeEZFTV9CQjFuUm5ZVnQ3MGt2OWhmUlJrYmZ4bnZtYmpsaXNvZTBhZEdQWWpTd3ZYZw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-07T06:56:51.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "‘Die laatste kerstbal weten ze altijd wel te vinden’; kerstmarkt in Kringloop Heerle lokt liefhebbers en verzamelaars",
     "normalized": "die laatste kerstbal weten ze altijd wel te vinden kerstmarkt in kringloop heerle lokt liefhebbers en verzamelaars",
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSk85NzRVWTc4X0JOQVVNaU1sMkVZS0swaG5ld2drUTUwQThwTzVOMmg2a1ZuUzdYeWYtZEJIeFNmUm42SHdXZWg0Q0lUU0RqRUs3bXdjNWlDdmRUVW1MTWtfRXBJallSWWsyNWQ5Q1FBdVloX29BT0MzYWVkWmdkODZzZVJmcmtGd0hJT0J2aG5LV29RTFY1c3o4RWJLMTNzbVBGUVJkcGNoRy02Y3F2NFRBZlUtS1RObk03ZmxrTTlMZ3VLT1hHZDlqbHVIbmpXQ2FKcXk3YXNta25oQTVhU2NFak9tT29iRHZMbHFvWEc?oc=5",
@@ -2991,7 +3000,7 @@
    {
     "titel": "Ongeval met letsel op Stationsplein in Roosendaal",
     "normalized": "ongeval met letsel op stationsplein in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVVGcHNYdGUxNXViM1htSjIxbDdDaklteVpxUnRfeDlhRzBwR0MzUl9zMzFrMEpSaW1XWFlyOXpTYlZoVFJaNXBOZXpMMjEtNlkxN29YdUgwWl93Y2lBcDZPOXJ0ZUJHY2NSMDJFSWkyV2lyd19aSm9xQVNxaEgxQmV3bWo1YnhmeG1SYjlYQkFpVzBCMk1ZMjktUFpKLUNm?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXpmY29tbDRNM29wNGJlVndKcHZjc25NS0lzendmcXZubTROQkkzNWFpeEpMVkZobE8xVm5aVnhjZl9zRjVmU0t6QS1TaDdKeHExejMyT2VsNS1RQkU0NVBERzNWb1FDc2NyMGY0Z19seXUwdFBXVGxyMjh6SnlFOVBVa2RjTVpnTUcxQ1BzQjlFZTg0dE1PbHlacjdCa1hBSUZPZFZSMVQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-06T23:28:00.000Z",
     "bron": "Google Nieuws",
@@ -3066,6 +3075,15 @@
     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV2d0Q3ZGd0tadU1sWVBYc0MwYlo2MVFET01wV1BROTRmYjJfandXUWxuazhIWHcwOG83cE1XR1FZMzVKMzhLYnFGZC1LOUhNeEo1QkhSYTFYd0VhZTFFS2lMaWpsTXJweUMwbTZXbjQ3QnJ4U19YZ2NwTmpudVoyRlRGdjhDallZTVNFRFVqNDJxYmRpVG5qdDJNN3A4Yi1ZbE5IZ2lBOTJ5LWhHeV9QSURZd2dSVWtPRFowa0xFWUZIeVVidGtBelZGem9iUHhEcW52cHM2cXRkZzRibU5HMDBNa3N5SHZtOHk1bDBkaw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T18:31:09.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Tiental RBC kent ‘middag om snel te vergeten’ bij Poortugaal: ‘Vreemde en vervelende wedstrijd’",
+    "normalized": "tiental rbc kent middag om snel te vergeten bij poortugaal vreemde en vervelende wedstrijd",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdWNkMEVmeThtNkN3Z3BFQnNfc1lVQkw0UzBtbUxKQW5YaGNlNFlQZUtvNElPcHEwLUFWVWxYRjVMeGVkSHVxTV9zZ1dGcmNzU3hlWXhlWFpVRjlvanVKaVJVVy16b1ZieTlHdE1LWTd0RVJfVFhmRkRHOGd1TXgwZkpQRU81NWxUdTcxVHhGTjZuZUU1RDlwZ2NJRlBPZ3hJU1o0eTRfdzZ5OC1ZdzYtckg1UGlRaTBhVDhBajVYZTdOLXNZT0hUS05wNTZ1SjM5cnBrSmZmdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-05T17:20:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3178,15 +3196,6 @@
     "foto": ""
    },
    {
-    "titel": "Waterstoring rond de Vondellaan in Roosendaal",
-    "normalized": "waterstoring rond de vondellaan in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcjJmV1pUNVdGdkNzRXp1VFhfRGlBZXNOVFB0QUl2YUtabEZjekZvQlQzSkxRVEtfNWNTNFpaY1BfSTFHTXB2VW1LVHZoektIbjI0M19iM1VLTHBKLWFtSlE0RWVrQXBvV25lZVRwREpuc3FVUjdHbGdKMFpWTXFZVzRBYUpzSGowN2lUSVBjcFQzTTQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-04T08:57:02.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Tankstation Gastelseweg Roosendaal na bijna tien jaar BP terug bij Shell",
     "normalized": "tankstation gastelseweg roosendaal na bijna tien jaar bp terug bij shell",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSWlxUEw2LVV5WjNFM3lCRnU4a1p4UTlQclptU08zNDUzVUF5LVFfNWZyNnRJYndSalNFNUdWNlNMYUNvTFFoRkdqSFhKZEFQNm1JcXh6dXpYWXViMDlRRjMxS3NFdTg0bTkxLVhZNlJWemFnZ09vcFgwVmRrUGxxQy1jSVBJd1JIRjItemtkQnlJMWJqejBUTm5qYWplMjNpY3VtN3MzcXl3elBJTXlHVFJoaDZpTWx2b2xhNzljamlMMWhOc3Y4UQ?oc=5",
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMi1MVVJMTmNxQjRMVUU1U0J1YVN1aWg2TkE1RGktY016QXM2S3Y0SVdKTG41dk0td0hHaGhYM0pEZDNGeEtIckw0Q2tDbXpZZkdteUhzX1FMX0NNVGdaMGc0Smw0bFctS1dTZDEzalpJRHVxN1FzYzk1MG1tQURTc044R2pBbFMzZUZYaTdGMkZqbFQyVXhISV9nVlFWX0RtRjJPRXRDbWR2U3Ro?oc=5",
     "samenvatting": "",
     "datum": "2026-12-03T19:22:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Achter de kerstcreaties van Karel (76) schuilt een groot verdriet",
-    "normalized": "achter de kerstcreaties van karel 76 schuilt een groot verdriet",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ084eHdnM3B5Sk5rZDRjU2J4eWpFSzRYS3VZMmxvTDdXb1R0X3pYU0xSTXB2R3Zhdk1vdGtveHJJMTR2VWRyNGFBMVhJMVhaMnhoOEFEaTZhOGNteE55QmFxSUZLaURrLWdldjQyZlY5YzN1ZFVpNDAzOGtKQzU2enRsREZpOWtKVXZRRlVyTnhyR0owdjlTa0p0Y0hySW8zTWdRcXN5WjRzSHF1?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-03T15:31:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
