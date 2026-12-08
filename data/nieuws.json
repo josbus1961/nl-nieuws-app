@@ -1,8 +1,35 @@
 {
- "gegenereerd": "2026-12-08T04:13:24.405Z",
+ "gegenereerd": "2026-12-08T04:38:49.059Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "NASA deelt eerste foto's van nieuwe ruimtetelescoop: 300 miljoen sterren op één beeld",
+    "normalized": "nasa deelt eerste foto s van nieuwe ruimtetelescoop 300 miljoen sterren op een beeld",
+    "link": "https://nos.nl/l/2642803",
+    "samenvatting": "De Amerikaanse ruimtevaartorganisatie NASA heeft voor het eerst foto's gedeeld die gemaakt zijn met een nieuwe ruimtetelescoop. De telescoop werd eind augustus gelanceerd en moet grote delen van het heelal in kaart brengen. De zes foto's geven een indruk van wat de Nancy Grace Roman-telescoop kan. Z",
+    "datum": "2026-12-08T04:37:18.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/5/S/p/S/v/XFRqnqHysaPXk1b7wTYJhA18aH68G3iDNKaNkSy/6x703x1664x936-1024x576.webp"
+   },
+   {
+    "titel": "Nog nooit viel er zoveel regen in de Japanse hoofdstad Tokio",
+    "normalized": "nog nooit viel er zoveel regen in de japanse hoofdstad tokio",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669389/japanse-hoofdstad-tokio-ziet-recordhoeveelheid-neerslag",
+    "samenvatting": "2230 millimeter, oftewel: 223 centimeter. Zoveel regen viel er dit jaar al in het centrum van Tokio. Voor zover bekend regende het nog nooit eerder zoveel in de hoofdstad van Japan. Dat meldt het Meteorologisch Agentschap van Japan.",
+    "datum": "2026-12-08T04:31:21.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/ANP-577877438.jpg?itok=1o2F_LT1&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Stemming in Saksen-Anhalt: krijgt Duitsland vandaag eerste AfD-deelstaatpremier?",
+    "normalized": "stemming in saksen anhalt krijgt duitsland vandaag eerste afd deelstaatpremier",
+    "link": "https://nos.nl/l/2642802",
+    "samenvatting": "Alle ogen in Duitsland zijn vandaag gericht op Maagdenburg: krijgt Saksen-Anhalt een AfD-regering? Het zou voor het eerst sinds 1945 zijn dat een partij die als extreemrechts is bestempeld een deelstaat in handen krijgt. Vandaag kiest het parlement een premier. De uitkomst is nog ongewis. De AfD haa",
+    "datum": "2026-12-08T04:31:18.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/B/g/s/8/d/Zv1FgvsvESqgue2BaqQgEYfrY8Ea1EwL4js3ibx/0x195x3744x2106-1024x576.webp"
+   },
    {
     "titel": "Tijd dringt voor Nederland om Amerikaans offensief tegen ASML te vertragen",
     "normalized": "tijd dringt voor nederland om amerikaans offensief tegen asml te vertragen",
@@ -94,13 +121,13 @@
     "foto": "https://images.cdn.nos.nl/7/F/w/z/2/k/HrV1WnUVfU2NTPufMNBXntAc8NoFCFfkb2MhCL2/0x207x1104x621-1024x576.webp"
    },
    {
-    "titel": "Meerdere woningen ontruimd vanwege brand in Rotterdam, vuur breidt zich uit",
-    "normalized": "meerdere woningen ontruimd vanwege brand in rotterdam vuur breidt zich uit",
-    "link": "https://www.nu.nl/binnenland/6419121/meerdere-woningen-ontruimd-vanwege-brand-in-rotterdam-vuur-breidt-zich-uit.html",
-    "samenvatting": "In Rotterdam zijn maandagavond meerdere woningen ontruimd vanwege een zeer grote brand. Het vuur breidt zich uit en er komt veel rook vrij.",
+    "titel": "Meerdere woningen ontruimd vanwege brand in Rotterdam",
+    "normalized": "meerdere woningen ontruimd vanwege brand in rotterdam",
+    "link": "https://www.nu.nl/binnenland/6419121/meerdere-woningen-ontruimd-vanwege-brand-in-rotterdam.html",
+    "samenvatting": "In Rotterdam zijn maandagavond meerdere woningen ontruimd vanwege een zeer grote brand. Drie panden zijn ontruimd, waardoor in totaal tien mensen hun woning moesten verlaten. Voor hen is opvang geregeld. Voor zover bekend raakte niemand gewond.",
     "datum": "2026-12-07T23:57:39.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/7lmxi5aalmqy_sqr256/3022/1021/2980/2980/meerdere-woningen-ontruimd-vanwege-brand-in-rotterdam-vuur-breidt-zich-uit.jpg"
+    "foto": "https://images.nu.nl/m/7lmxi5aalmqy_sqr256/3022/1021/2980/2980/meerdere-woningen-ontruimd-vanwege-brand-in-rotterdam.jpg"
    },
    {
     "titel": "Poetin is volgens Rutte niet bereid om over vrede in Oekraïne te praten",
@@ -245,33 +272,6 @@
     "datum": "2026-12-07T20:35:28.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=10cf1058-7fb9-40ef-897d-362e66903ae2"
-   },
-   {
-    "titel": "Cadeaukaarten ook morgen nog niet in te wisselen na hack",
-    "normalized": "cadeaukaarten ook morgen nog niet in te wisselen na hack",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5669353/cadeaukaarten-ook-morgen-nog-niet-te-wisselen-na-hack",
-    "samenvatting": "Wie een cadeaukaart van Albert Heijn, HEMA, Coolblue, Rituals of Bol.com heeft, kan die ook morgen nog niet inwisselen. Volgens cadeaukaartbedrijf Intersolve is dat nog niet veilig en verantwoord.",
-    "datum": "2026-12-07T20:32:31.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/03/ANP-496260297.jpg?itok=N1cH_IZM&amp;offsetX=0&amp;offsetY=65&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Herman Brusselmans verblijft op schuiladres na doodsbedreigingen om column",
-    "normalized": "herman brusselmans verblijft op schuiladres na doodsbedreigingen om column",
-    "link": "https://www.nu.nl/entertainment/6419113/herman-brusselmans-verblijft-op-schuiladres-na-doodsbedreigingen-om-column.html",
-    "samenvatting": "Herman Brusselmans verblijft op een schuiladres vanwege aanhoudende doodsbedreigingen. De Belgische schrijver wordt bedreigd vanwege een omstreden column in het Vlaamse blad HUMO .",
-    "datum": "2026-12-07T20:29:52.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/clkxh1aaxory_sqr256/1321/0/5285/5285/herman-brusselmans-verblijft-op-schuiladres-na-doodsbedreigingen-om-column.jpg"
-   },
-   {
-    "titel": "B&B Vol Liefde uitgeroepen tot beste realityprogramma van 2026",
-    "normalized": "b b vol liefde uitgeroepen tot beste realityprogramma van 2026",
-    "link": "https://www.rtl.nl/boulevard/video/7f211893-0f4e-427c-9f81-b7fd11491588/bb-vol-liefde-uitgeroepen-tot-beste",
-    "samenvatting": "'B&B Vol Liefde' sleept maandagavond bij de Dutch Reality Awards de prijs voor beste realityprogramma van 2026 in de wacht. Voor Ceciel is het rauwe ei dat Fred haar voorschotelde daarmee officieel vergeven.",
-    "datum": "2026-12-07T20:27:28.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/07/BBVOLLIEFDE%20%281%29.jpg?itok=z86hL9aK&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1920&amp;cropHeight=1080&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
@@ -285,13 +285,13 @@
     "foto": "https://images.cdn.nos.nl/7/F/w/z/2/k/HrV1WnUVfU2NTPufMNBXntAc8NoFCFfkb2MhCL2/0x207x1104x621-1024x576.webp"
    },
    {
-    "titel": "Meerdere woningen ontruimd vanwege brand in Rotterdam, vuur breidt zich uit",
-    "normalized": "meerdere woningen ontruimd vanwege brand in rotterdam vuur breidt zich uit",
-    "link": "https://www.nu.nl/binnenland/6419121/meerdere-woningen-ontruimd-vanwege-brand-in-rotterdam-vuur-breidt-zich-uit.html",
-    "samenvatting": "In Rotterdam zijn maandagavond meerdere woningen ontruimd vanwege een zeer grote brand. Het vuur breidt zich uit en er komt veel rook vrij.",
+    "titel": "Meerdere woningen ontruimd vanwege brand in Rotterdam",
+    "normalized": "meerdere woningen ontruimd vanwege brand in rotterdam",
+    "link": "https://www.nu.nl/binnenland/6419121/meerdere-woningen-ontruimd-vanwege-brand-in-rotterdam.html",
+    "samenvatting": "In Rotterdam zijn maandagavond meerdere woningen ontruimd vanwege een zeer grote brand. Drie panden zijn ontruimd, waardoor in totaal tien mensen hun woning moesten verlaten. Voor hen is opvang geregeld. Voor zover bekend raakte niemand gewond.",
     "datum": "2026-12-07T23:57:39.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/7lmxi5aalmqy_sqr256/3022/1021/2980/2980/meerdere-woningen-ontruimd-vanwege-brand-in-rotterdam-vuur-breidt-zich-uit.jpg"
+    "foto": "https://images.nu.nl/m/7lmxi5aalmqy_sqr256/3022/1021/2980/2980/meerdere-woningen-ontruimd-vanwege-brand-in-rotterdam.jpg"
    },
    {
     "titel": "Politie zoekt mogelijk overleden verdachte Overasselt en deelt nieuwe beelden",
@@ -510,13 +510,13 @@
     "foto": "https://images.nu.nl/m/973xvioa8gsq_sqr256/661/7/5198/5198/20000-euro-voor-gouden-tip-over-man-die-overleed-in-brandende-bestelbus.jpg"
    },
    {
-    "titel": "Live | Teruglezen | Lees hier hoe de waterstofbrand op de Maasvlakte werd geblust",
-    "normalized": "live teruglezen lees hier hoe de waterstofbrand op de maasvlakte werd geblust",
-    "link": "https://www.nu.nl/algemeen/6419014/teruglezen-lees-hier-hoe-de-waterstofbrand-op-de-maasvlakte-werd-geblust.html",
+    "titel": "Teruglezen | Lees hier hoe de waterstofbrand op de Maasvlakte werd geblust",
+    "normalized": "teruglezen lees hier hoe de waterstofbrand op de maasvlakte werd geblust",
+    "link": "https://www.nu.nl/binnenland/6419014/lees-hier-hoe-de-waterstofbrand-op-de-maasvlakte-werd-geblust.html",
     "samenvatting": "Hallo en welkom in dit liveblog. Hier houden we je op de hoogte van de waterstofbrand op de Maasvlakte. Heb je vragen? Mail die naar redactie@nu.nl.",
     "datum": "2026-12-07T05:51:11.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/vpnxpuaa31h4_sqr256/963/0/3845/3845/teruglezen-lees-hier-hoe-de-waterstofbrand-op-de-maasvlakte-werd-geblust.jpg"
+    "foto": "https://images.nu.nl/m/vpnxpuaa31h4_sqr256/963/0/3845/3845/lees-hier-hoe-de-waterstofbrand-op-de-maasvlakte-werd-geblust.jpg"
    },
    {
     "titel": "Wekdienst 7/12: Laatste onthulling na renovatie Notre Dame • Mona Keijzer lanceert partij",
@@ -547,6 +547,24 @@
    }
   ],
   "buitenland": [
+   {
+    "titel": "NASA deelt eerste foto's van nieuwe ruimtetelescoop: 300 miljoen sterren op één beeld",
+    "normalized": "nasa deelt eerste foto s van nieuwe ruimtetelescoop 300 miljoen sterren op een beeld",
+    "link": "https://nos.nl/l/2642803",
+    "samenvatting": "De Amerikaanse ruimtevaartorganisatie NASA heeft voor het eerst foto's gedeeld die gemaakt zijn met een nieuwe ruimtetelescoop. De telescoop werd eind augustus gelanceerd en moet grote delen van het heelal in kaart brengen. De zes foto's geven een indruk van wat de Nancy Grace Roman-telescoop kan. Z",
+    "datum": "2026-12-08T04:37:18.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/5/S/p/S/v/XFRqnqHysaPXk1b7wTYJhA18aH68G3iDNKaNkSy/6x703x1664x936-1024x576.webp"
+   },
+   {
+    "titel": "Stemming in Saksen-Anhalt: krijgt Duitsland vandaag eerste AfD-deelstaatpremier?",
+    "normalized": "stemming in saksen anhalt krijgt duitsland vandaag eerste afd deelstaatpremier",
+    "link": "https://nos.nl/l/2642802",
+    "samenvatting": "Alle ogen in Duitsland zijn vandaag gericht op Maagdenburg: krijgt Saksen-Anhalt een AfD-regering? Het zou voor het eerst sinds 1945 zijn dat een partij die als extreemrechts is bestempeld een deelstaat in handen krijgt. Vandaag kiest het parlement een premier. De uitkomst is nog ongewis. De AfD haa",
+    "datum": "2026-12-08T04:31:18.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/B/g/s/8/d/Zv1FgvsvESqgue2BaqQgEYfrY8Ea1EwL4js3ibx/0x195x3744x2106-1024x576.webp"
+   },
    {
     "titel": "Tijd dringt voor Nederland om Amerikaans offensief tegen ASML te vertragen",
     "normalized": "tijd dringt voor nederland om amerikaans offensief tegen asml te vertragen",
@@ -798,24 +816,6 @@
     "datum": "2026-12-07T08:36:09.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/5/8/z/w/s/2vEubQ1bBhRFNNWMxyWvjp5KgE21UysuKPi23eN/40x24x3952x2223-1024x576.webp"
-   },
-   {
-    "titel": "Vliegtuigje dat flyers boven Cuba uitstrooide vermist na noodlanding in Florida",
-    "normalized": "vliegtuigje dat flyers boven cuba uitstrooide vermist na noodlanding in florida",
-    "link": "https://nos.nl/l/2642671",
-    "samenvatting": "Een vliegtuigje dat vorige week flyers uitstrooide boven Cuba is vermist na een mogelijke noodlanding in Florida. De piloot zegt op sociale media dat hij het heeft overleefd, maar de autoriteiten hebben hem nog niet kunnen spreken en weten niet waar zijn toestel is. Piloot Steven Mylrea gooide afgel",
-    "datum": "2026-12-07T07:52:40.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/A/w/c/P/x/t8XYt3x5S4HaMpBwLDWS2A57aiiUhy6jTTNARum/2x804x2128x1197-1024x576.webp"
-   },
-   {
-    "titel": "Zoektocht naar op mysterieuze wijze verdwenen vlucht MH370 weer hervat",
-    "normalized": "zoektocht naar op mysterieuze wijze verdwenen vlucht mh370 weer hervat",
-    "link": "https://www.nu.nl/buitenland/6419024/zoektocht-naar-op-mysterieuze-wijze-verdwenen-vlucht-mh370-weer-hervat.html",
-    "samenvatting": "De zoektocht naar de vermiste Malaysia Airlines-vlucht MH370 is hervat. De Maleisische autoriteiten bevestigen dat een onderzoekschip gaat zoeken in het deel van de Indische Oceaan waar de kans op succes het grootst is. Het vliegtuig verdween in 2014.",
-    "datum": "2026-12-07T07:42:14.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/blnxhrsa4jpk_sqr256/889/3/3038/3038/zoektocht-naar-op-mysterieuze-wijze-verdwenen-vlucht-mh370-weer-hervat.jpg"
    }
   ],
   "politiek": [
@@ -1546,6 +1546,15 @@
   ],
   "cultuur": [
    {
+    "titel": "NASA deelt eerste foto's van nieuwe ruimtetelescoop: 300 miljoen sterren op één beeld",
+    "normalized": "nasa deelt eerste foto s van nieuwe ruimtetelescoop 300 miljoen sterren op een beeld",
+    "link": "https://nos.nl/l/2642803",
+    "samenvatting": "De Amerikaanse ruimtevaartorganisatie NASA heeft voor het eerst foto's gedeeld die gemaakt zijn met een nieuwe ruimtetelescoop. De telescoop werd eind augustus gelanceerd en moet grote delen van het heelal in kaart brengen. De zes foto's geven een indruk van wat de Nancy Grace Roman-telescoop kan. Z",
+    "datum": "2026-12-08T04:37:18.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/5/S/p/S/v/XFRqnqHysaPXk1b7wTYJhA18aH68G3iDNKaNkSy/6x703x1664x936-1024x576.webp"
+   },
+   {
     "titel": "Banksy eert overleden acteur Michael Caine (93) met nieuw kunstwerk",
     "normalized": "banksy eert overleden acteur michael caine 93 met nieuw kunstwerk",
     "link": "https://nos.nl/l/2642801",
@@ -1715,15 +1724,6 @@
     "datum": "2026-12-01T15:41:00.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/7/8/x/c/x/Y/EeY5iCYz9hrKWAY8NVwBMWvPtaov5CwYbjbqPub/839x679x3152x1773-1024x576.webp"
-   },
-   {
-    "titel": "NOS Journaal van 20 uur neemt afscheid van Rob Trip: presentator gaat met pensioen",
-    "normalized": "nos journaal van 20 uur neemt afscheid van rob trip presentator gaat met pensioen",
-    "link": "https://nos.nl/l/2641791",
-    "samenvatting": "In een wereld waarin alles verandert, zijn er ook een paar zekerheden. Een daarvan is dat Rob Trip om de week het NOS Journaal van 20 uur presenteert en NOS Met het Oog op Morgen . Hij deed dat al toen Jan Peter Balkenende premier was. Maar deze maand komt er na zeventien jaar een eind aan, want Rob",
-    "datum": "2026-12-01T12:21:48.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/4/9/R/E/X/tDB87C4VpB9EGrReDAmqdZ7dQBNAeqdwVkscsFP/8x379x3984x2241-1024x576.webp"
    }
   ],
   "tech": [
@@ -2029,7 +2029,7 @@
    {
     "titel": "Werkcentrum Zeeland opent hoofdlocatie in Goes",
     "normalized": "werkcentrum zeeland opent hoofdlocatie in goes",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUVhuZkFTRE1mV09GYlpxWERvUmtFLXF5UFg5RkR4a0h2UVFORWhhbVR6VzExVkU5cXBHR2JBb0dGeFlHVkFzQXE1cFh0bmNVc3piVFFjc3BMNlc0WGtrT01XM09aNFA1RW4ySmFWZFNDbjJtSEVQaGJqTkMxTk1LdWVlcjNrMUU?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLVJ2OU82T3daRTEtMVBTc0FoWEJhSEdaTmpWblZkWE9FVTkwQlFFWnJjWVEtNHJYS0Z4RkkzVUI1WjhEN05yUGlMYUViY3lRQ1dQTHpJQ0RMeE5iWUxHcEZrelAwUDJMalBRa3lxSXdrTzliY3Y3OEVqeHR6ZThqVXFQOEJhdw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-07T12:42:00.000Z",
     "bron": "Google Nieuws",
@@ -2171,11 +2171,11 @@
     "foto": ""
    },
    {
-    "titel": "Brussel erkent nu problemen voor Zeeuwse brandweervrijwilligers door Europese regels",
-    "normalized": "brussel erkent nu problemen voor zeeuwse brandweervrijwilligers door europese regels",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSkhieTd1MGgyM1gtYXBlUzBhb2RSbFIwZVJLTlNuRkpSR2o1Y0l0VWFLMUVXQTlpTm5hVzN4Rzg3akEya1pDMm5GLVg5TndHZS1PbnBEaTlheGw3QXZJNV9faHlXQXduVC1PVFZMNDJZVzZaRnVwQ20tR3ZqSnByOVR4RmxLcEJmOGhYejVZUE9oMDNzUGRSVEd2T3RsZm5zcmMzZXZuYmhKSTlBLXlyWkRRT0FyX0pBbkUyZ1JFMEY?oc=5",
+    "titel": "Familie Daniël van Vliet hoopt alsnog op ontbrekend puzzelstukje in zoektocht naar waarheid achter zijn dood",
+    "normalized": "familie daniel van vliet hoopt alsnog op ontbrekend puzzelstukje in zoektocht naar waarheid achter zijn dood",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcVZzWV9ROHREZFVZVmZWVDJSNDdQSkp4akE1dkhUeGh0WElKWHBnYWxnQTBmbzl0em83VExnZ0NBbHhTWmNZaEV6MmppSXNLcUIxUm1kWXROQWtRV2dvdzQ3WF9RekM5eVVWSXFBMFJJSUJJMVVlUXg4d1JiNERKR25Jc2JYajRTY2RlQjRWamN2QkVDNWQ5bGJnUmh0MTRxdm5weThLYk9qc3NrSndvcEdLaVBpaTdXSDBrZE1UYzZpbDFfdU8tRWtDbTFiQ2RTZ2hvM24xaktSVTBxcXVkR1pLSUhUX2dT?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-06T15:11:00.000Z",
+    "datum": "2026-12-06T14:36:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3142,6 +3142,15 @@
     "foto": ""
    },
    {
+    "titel": "Tiental RBC kent ‘middag om snel te vergeten’ bij Poortugaal: ‘Vreemde en vervelende wedstrijd’",
+    "normalized": "tiental rbc kent middag om snel te vergeten bij poortugaal vreemde en vervelende wedstrijd",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdWNkMEVmeThtNkN3Z3BFQnNfc1lVQkw0UzBtbUxKQW5YaGNlNFlQZUtvNElPcHEwLUFWVWxYRjVMeGVkSHVxTV9zZ1dGcmNzU3hlWXhlWFpVRjlvanVKaVJVVy16b1ZieTlHdE1LWTd0RVJfVFhmRkRHOGd1TXgwZkpQRU81NWxUdTcxVHhGTjZuZUU1RDlwZ2NJRlBPZ3hJU1o0eTRfdzZ5OC1ZdzYtckg1UGlRaTBhVDhBajVYZTdOLXNZT0hUS05wNTZ1SjM5cnBrSmZmdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-05T17:20:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Roosendaal ON ICE weer van start: ‘We willen elk jaar graag iets nieuws’",
     "normalized": "roosendaal on ice weer van start we willen elk jaar graag iets nieuws",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWXl6anpqcUpXY3RvNWdkZ013NDVTQjJUbU5vSW0xek5EalNOMGZYQXNjS3JOa2ltemJSMjdxUXlyQkljVzRpb25kbkZkc1lOc2pzTngxek1tMFZ1NDV5dEFjQ1pjNVIwaHhIQzJpZFJNalZ6NWhWNVBYekNBNTlCZS1teFg2clJPdTUyekF0QTFRQlFxTzNVZmM5M0VSanRTOWp6cjRzX0RXS1piVmVHaFNJcWNYQQ?oc=5",
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOODh1TkZyanhvTVo0TmRIRzFfWEtKcm1MYkYwMXI3MU92cDR0ZEJiQlVqN0U5dHZPbmtSa25SQWN4SmMwSkNXRmM4SXBIaWQ0TjhjOVplX01kWmk2cjAyNC11U1dlcXpTbk9aaEw4dEVVU3VZdHd6SWtSb0c0cVJBaDBsdjhjajF2MXdxd0Q1N1NyaE5tMHZDMXVNMTllVFRjbW9xNVptcXl2d2RBWUQyQjZ5Q3BPLTlW?oc=5",
     "samenvatting": "",
     "datum": "2026-12-04T13:54:03.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Josse De Maesschalck blikt met eindejaarsvoorstelling terug op 2026 in Essen",
-    "normalized": "josse de maesschalck blikt met eindejaarsvoorstelling terug op 2026 in essen",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaWdqRWR1aHdrcXBqQkRrWUVJZFhhZ3REYzNqVy1sNjE5bGlEZ1prdXpVTlZZMlByMHA0ZWl2SkxYN290bFl2YzVHZ1NhaHBfWmlIZTNaOVBVbjJkb3M4UzdTcWVSSWIyak5uZEFVMW5rR2JWTEJ1bWF6OHZ6YVRKanViX0lMcmozOHhmUnI0Q0d3YW5NTWlOZ0poTGpkODA3Z1BWREVSYnRhdlRYc1VFajhuOUhoV1ZxeVUtX3B3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-04T13:06:32.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
