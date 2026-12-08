@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-08T23:16:50.250Z",
+ "gegenereerd": "2026-12-08T23:42:13.166Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Netanyahu roept aanhangers op tot protesten tegen oppositieleider Eisenkot",
+    "normalized": "netanyahu roept aanhangers op tot protesten tegen oppositieleider eisenkot",
+    "link": "https://www.nu.nl/buitenland/6419245/netanyahu-roept-aanhangers-op-tot-protesten-tegen-oppositieleider-eisenkot.html",
+    "samenvatting": "De Israëlische premier Benjamin Netanyahu roept zijn aanhangers op om woensdag te demonstreren tegen oppositieleider Gadi Eisenkot, die hem mogelijk gaat vervangen. Eisenkot maakte zondag bekend dat hij een coalitie kan vormen.",
+    "datum": "2026-12-08T23:32:21.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/4bmx8k9a7d09_sqr256/43/8/5297/5297/netanyahu-roept-aanhangers-op-tot-protesten-tegen-oppositieleider-eisenkot.jpg"
+   },
    {
     "titel": "Militair wedde op oppakken Maduro vanaf marineschip, won 400.000 dollar",
     "normalized": "militair wedde op oppakken maduro vanaf marineschip won 400 000 dollar",
@@ -263,15 +272,6 @@
     "datum": "2026-12-08T19:39:57.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/kkvx0qsa1nrw_sqr256/996/0/2854/2854/feyenoord-verliest-ook-van-viking-in-cl-en-beleeft-slechtste-reeks-in-37-jaar.jpg"
-   },
-   {
-    "titel": "Ombudsman wil dat kabinet Afghaanse beveiligers alsnog naar Nederland haalt",
-    "normalized": "ombudsman wil dat kabinet afghaanse beveiligers alsnog naar nederland haalt",
-    "link": "https://www.nu.nl/binnenland/6419230/ombudsman-wil-dat-kabinet-afghaanse-beveiligers-alsnog-naar-nederland-haalt.html",
-    "samenvatting": "De Nationale ombudsman roept het kabinet op Afghaanse beveiligers van de Nederlandse missie in Afghanistan en hun familieleden alsnog naar Nederland te halen. Ombudsman Reinier van Zutphen benadrukt dat Nederland in 2024 verwachtingen heeft gewekt en die niet is nagekomen.",
-    "datum": "2026-12-08T19:34:11.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/pbqxgn1afz7j_sqr256/0/0/3000/3000/ombudsman-wil-dat-kabinet-afghaanse-beveiligers-alsnog-naar-nederland-haalt.jpg"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Netanyahu roept aanhangers op tot protesten tegen oppositieleider Eisenkot",
+    "normalized": "netanyahu roept aanhangers op tot protesten tegen oppositieleider eisenkot",
+    "link": "https://www.nu.nl/buitenland/6419245/netanyahu-roept-aanhangers-op-tot-protesten-tegen-oppositieleider-eisenkot.html",
+    "samenvatting": "De Israëlische premier Benjamin Netanyahu roept zijn aanhangers op om woensdag te demonstreren tegen oppositieleider Gadi Eisenkot, die hem mogelijk gaat vervangen. Eisenkot maakte zondag bekend dat hij een coalitie kan vormen.",
+    "datum": "2026-12-08T23:32:21.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/4bmx8k9a7d09_sqr256/43/8/5297/5297/netanyahu-roept-aanhangers-op-tot-protesten-tegen-oppositieleider-eisenkot.jpg"
+   },
+   {
     "titel": "Veelgeprezen stripicoon Frank Miller overleden, 'bracht karakters tot leven'",
     "normalized": "veelgeprezen stripicoon frank miller overleden bracht karakters tot leven",
     "link": "https://nos.nl/l/2642949",
@@ -807,15 +816,6 @@
     "datum": "2026-12-08T08:06:00.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/5/Y/Z/K/E/Ebq1we35cHXHY8BAKuBKheX92EENJcj3Le1JgVD/2x80x1616x909-1024x576.webp"
-   },
-   {
-    "titel": "The New York Times klaagt Elon Musks SpaceXSI aan wegens auteursrechtschending Grok",
-    "normalized": "the new york times klaagt elon musks spacexsi aan wegens auteursrechtschending grok",
-    "link": "https://nos.nl/l/2642821",
-    "samenvatting": "The New York Times heeft SpaceXSI, het bedrijf achter socialemediaplatform X en AI-chatbot Grok, voor de federale rechtbank in San Francisco aangeklaagd. De krant zegt dat het bedrijf van Elon Musk miljoenen artikelen van de krant zonder toestemming heeft gebruikt om de chatbot Grok te trainen. De k",
-    "datum": "2026-12-08T07:37:09.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/B/9/u/H/8/aWwYB8o1CFGsVCoZea24fwQb6i1GnhdvhpQwNkA/8x107x3984x2241-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1919,15 +1919,6 @@
     "foto": ""
    },
    {
-    "titel": "LIVE: Raadsleden bespreken een plan voor 180 opvangplekken • 120 betogers laten zich horen bij lawaaiprotest",
-    "normalized": "live raadsleden bespreken een plan voor 180 opvangplekken 120 betogers laten zich horen bij lawaaiprotest",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaXB3OFd6RVJoemxFTDg3VlhmdUJpblpyTFdtRGZSbXprOTlTeF9vamdhSmhuZUJCbk9UeG9GN3gyTWswRWxZZ0g3eXVqbFZGc3FNOHlYdEc4Tm5PalVGNkRaWkZoX0F2eExQbTEwYWVoYVk0N3RBVjM4bUFwQTVNdld4TzU3OFJQT2FKT0FUN2w5aThuVzZRenhnRHRsZ014TXhGcmdDVnZabXJNak9vNUZsRUJlMF8xZE51SjFKbTNNZlMzUUlQUTFkUEdDeThRV2NySUxkazBBTE9VTVBLbTBoeDM?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T21:34:08.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "LEES TERUG: Sluis hakt volgende week knoop door over noodopvang • Luid protest van tegenstanders opvang",
     "normalized": "lees terug sluis hakt volgende week knoop door over noodopvang luid protest van tegenstanders opvang",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQk1PRkZxUERubFRGQ1JRSENhNkFJX2tQWnVhRkFyajdnNGtmcmw1X0FmTmpSS2hIT1R6M0FRQmlvYXBBYTJUdHk2S2VUdEhxRURDM2syRnkycDNyYnh3UGRycnpjb1VZYkRPWHg3cXhkSVpONnNMTzgwTDl1bG1Fc2ZHVk1NTnVzYjFrQ3Z4cFl4OXkzR1QtbWY3ajRoa05sQURpdWt3RUxpODdzY0Jyck1KLVB2MGl4X0F4ZHREeFVpSjlCdEREenNIVW9MYzhEakRDSTZRZldGcjNtbnc?oc=5",
@@ -1996,6 +1987,15 @@
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUmVBVXNDbVM0c3hOVnNuMHFydzdNeTlPN3VoVzZoX0Q2NDR2SnNDRFJ6SExVcUtlamViYTV1N1VLYkItZ0VhWG43QjRXZmxGNUQwMXcwOG9OZFBiX0lyVEp2NFJjanl2VFloelBFOU4xRHRnb2ZsdUlKcTZWUXNRdW9EbFBqaTRNSDN5RnM0WHZRSFpuSW1JcjNMYkRXZUxjQklkUXlVM3hmU0pYZzUzd3ItSFZCMmtWVnlfVG5sb3FRQzFJVzZESnJXWkhJMTNMenVQRVJEVjZPODFMMVdQQmtYbkwxUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T18:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Mogelijk weerbaarheidstrainingen Defensie in Axel en Vlissingen",
+    "normalized": "mogelijk weerbaarheidstrainingen defensie in axel en vlissingen",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlQydTVVODVjSE9kR0FKeTNmWUpqSDVleFh4clVCcERZX19FZ3JmTTAzOWpDNnR6M3Fqc1ZGOEhYTXpNeU52Vzk3dnpYWnBYZ3l4RjEyaHdSWEdHcEdFNjBUWlZUQjlKRU5pMmNQOXRjVnN3UnFPb0pzUkxfZnNwbTc5c1VPc3EzQnYxTE5GX2R5NkFWeVhmNDkzenR0SnhLUmdSNUZ4X0lzSzFu?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T18:29:53.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2108,15 +2108,6 @@
     "foto": ""
    },
    {
-    "titel": "Zeeland in beeld voor Nationale Weerbaarheidstraining",
-    "normalized": "zeeland in beeld voor nationale weerbaarheidstraining",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU2F3UTJpTV8wWFppTXp4bzdwbHl3ZTdlNXFqVUJEVnpqU3RKMnQzcmx4WUNrZmtWQ3lnREdJZFJZejdtNmh3RnJrLVdpOXM3Q01SdVY3SG9VTXlRcXJFLURWeUNkZkhXTTNBZHNhcUNpSUhReE5oR0d0ZEt5X0tmUjZBMUJGZS14?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T14:35:33.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Bekneld slachtoffer bevrijd na instorten schuurgevel door botsing met bietenrooier in Lewedorp",
     "normalized": "bekneld slachtoffer bevrijd na instorten schuurgevel door botsing met bietenrooier in lewedorp",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMkIxWGFUWGF6U244UlkyYzlJZi1hNW9mZVBFQ0laYU0tcTZTWmQ1Z08tRXByUkdLOHA5N2UwWlY3VXRMNmtCRUdicENRNjJXaXRPNkpSS3Jmc1pOVk5CYXdvNmNLaTlVOUF5MUF3Yjc3N0pTUlVQTlJVTzRGdENyWGJHYVJYQ1M2bC1reUdSVGpBdXQxNUdxdFp3SXlfM01Hck1EZEZCNGg5X2duRDVBV09WN2hFTlZoLTRmelF2T0N4VlVMZEhTUUJNbm1IMmpHTEZnbVNBdnFCQQ?oc=5",
@@ -2131,6 +2122,15 @@
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTFEwcWVJUmh4T2VKQzQwNUgwZ3N1eWVNcnlNVE1PY2doVTkwYkVsYnRqUlBlR3liX3dqcXRBUjdBRTFHdXV1SWtBbXd0V0J6eW5Hd00wR1A3QzAtT2MxZWpGUTcwSWF0QXlvWmY4R3ZnYkVkN2ZHRVhBRmhONl9tUGVBdXVxN0ZSNjNZRmNHSEtvcTc1NmViVFNTeUQzOVA4LWcwUVJLTGU2N1F6YlUzSkhabWVFZG4tM1dLTnZoWjUtNXBpSWVzUGh0ZVQzVmh5YzhQU3RQVEhTVTlsZkpPWFV3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T12:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Vrij Nederland overweegt stappen tegen Mona Keijzer om nieuwe partijnaam: ‘Waren de andere namen op?’",
+    "normalized": "vrij nederland overweegt stappen tegen mona keijzer om nieuwe partijnaam waren de andere namen op",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdll3Vjd6Wjg5OUxOQTJVYlR6Y2sya2NpNUYyY1hJZ1pER0M4dElQSFBvX21UczI0N0Q2SktaWFh4NElNOE1XeFpEM2FFSFI3LW9XR2tVb1hibFpRcnJ6ZGJjQlpTZHJjTUpEc29LVTk0VTJmT0h5MGItcEFTS1pORnR0MkxjLXM0WHNxOU95cWpPeGptRUtUbG0xRmZDdHJ2d18wT3dxemdjcnMtRDlCY24xZmROYndEZFNFR0xPNE1GSnhGYzN5V0NGUHMxS0ZLQ3c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T11:38:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2162,20 +2162,20 @@
     "foto": ""
    },
    {
-    "titel": "Accountant (40) in Australië opgepakt op verdenking van spionage voor China",
-    "normalized": "accountant 40 in australie opgepakt op verdenking van spionage voor china",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQWNhWlpzck5RcXZFdDIxbHZsbGJ0SldXaGhWQWNZMXBoZmdFTnJEemJDcXVyREg1RXdQY05HcktEWks5TXZiZGRsamR1UzhabFlYVE1MRXdrbkh1cEhSNXNabEFaWHQ4Q285bDFpbE9xYm5mdWRiaGZVQTR0eHZ5dThpZlNWV0VqSjdyTEFkVldGVmh5REFvWDJ6b2JNbFVXX2VDX3plSjJoU1pnVk1NVW9LVQ?oc=5",
+    "titel": "Gewonde brandweerlieden benoemd tot Heer van Borsele",
+    "normalized": "gewonde brandweerlieden benoemd tot heer van borsele",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSjJQRGtOM1MwN29NNWljeDJXdUlfWDI2WWh1bzZKbFZ0N01wMVNkc01FLWhXeUVPS0g0QURBcWhjVmpNLUQ4VXdRT0N3VnJNT2hoSGVYOWxvc21lYVRIRHdlUjkxX3RxSG1aN2xPV1A4V0NtdVlTMFlRZXJPWTlXdEctNTdRR08yTWoyTVdTRW5wZ2o2TUE?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-08T07:03:00.000Z",
+    "datum": "2026-12-08T09:35:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Goese college wil bijna 4 ton uitgeven voor 19 parkeerplaatsen, maar krijgt felle kritiek",
-    "normalized": "goese college wil bijna 4 ton uitgeven voor 19 parkeerplaatsen maar krijgt felle kritiek",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQclFmR3dJN1RWbUprMjFDUUtfYnJSVmFwUzNBc0k1UlJXb18wMkI1Ym00NXlwRHltREZqTFhvMFBFUlBqZkdQN2h0aWJGcURfcy1RSVBJaWRZWFRMWDdyYlZ1d2tfZWd2c0JpOElTdmUxV3hhVUVJczAtbThvOGpRUEN3aFU5ZExJMEktSVh3eU9hSWNzUlBtU3BURWlJSG0yeVJnUURrX2c0em5FdkpaX1ZPY292aGlLdnBjeW1MOA?oc=5",
+    "titel": "Glimmende foodtruck valt op, maar mensen hebben door lange looproute te weinig tijd voor koffie en kroket",
+    "normalized": "glimmende foodtruck valt op maar mensen hebben door lange looproute te weinig tijd voor koffie en kroket",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSmFJWHpBNmlvaW1ncGVQbEhaZjl3SUEzeVdzbkJ0SzJWWTJJcTNmTnIxRmFWN0RucTJURTFhaGM4MlhXMHoyOXJBZHI0bmJvOEMzUjhCcGlrY2xsQzI0eE5DOEpDZ2dTYmhHX3NQZE1HR3BCVkphNzlaelZpaDB3czdyQXNjN2NoRkQtSFRka1JheFM3Um1nTlExRVNrR09PVENEZzBZOTZaejc4LXdQLTZPaHhZeDlYNk1PMWlHeUxWdVRQckROTlBkUnlYWExZdjZjQVd6UzZ1OC12?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-08T05:45:00.000Z",
+    "datum": "2026-12-08T09:00:45.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2957,7 +2957,7 @@
     "normalized": "gemeente roosendaal vraagt inwoners waar zij zich onveilig voelen",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeU9Vczc4cTBCeGFXRXJiTVR4azhna2thMnN0anQzXzI3aHVEeUxmemlOeTE2M2dVVTFWR0ZZSmNOcFpRR1Z1dzYxT0l5SUlNQ0NZcm9TUW5wcXp3cEFWTUo2bjV2SklNYnFJblBSS2dZMWRBYk1BSGtiLXFLRU9pd2pKRXkzTVRFLXpTQzBkczllVXpIU2JHcDZMU19WaDRHVi1rckJn?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-08T17:33:54.000Z",
+    "datum": "2026-12-08T17:34:59.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3054,7 +3054,7 @@
    {
     "titel": "Kritiek op milieuonderzoek nieuwe commandokazerne in Nispen: geluid helikopters ontbreekt",
     "normalized": "kritiek op milieuonderzoek nieuwe commandokazerne in nispen geluid helikopters ontbreekt",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObWNidkJFbXVnVFdhaFg4ZEdKQTFYUEtuQ1BBa2tEVmJpeng4dWRDWkNSczVHTmFnLS1DbmZ6RUNwYlU5c0dNZ0xFajJxZnhSd3R4NGVtZFFSN1VFNEpyTzFDeGFTRy1xVUljUXRGZzZ1dW85VjBMZjctRHAyYWdmc1k3UkJRanZyTTdSM0NkdzZULWR2dkN4MXNYUWl0am5vbGNFMDhrWmM2Z1UyeHpxalNVb3VobFd3cTBGdnhEQVIwZFhjWVY4?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcGtHWG9NZ25ZaFo1bE5rakpWX19acTFBcGxHS1RCYUMxanlsR0NqSU1tNnc3S2xFQkFXbi1nYWVvZ3JBMWhlSnZCRXljeTdGdlI2Y24tV2gzMHhXMTZHZTFNU3IwTUZwaFp3YVNGWGlfZ3FvbHhKaFF0aC15bDEwWnk0RjBodGVBLUVwa25RMUtsTGlIZzNjV3JqRXdSbzVJWGQ1b3czaWNkd3FNcVhUUUZGSWVjbUdVRWlCOFhpRHdMYk1KMmpPeFd4dmg4QQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T11:56:00.000Z",
     "bron": "Google Nieuws",
