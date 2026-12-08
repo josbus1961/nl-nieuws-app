@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-08T22:51:22.129Z",
+ "gegenereerd": "2026-12-08T23:16:50.250Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Militair wedde op oppakken Maduro vanaf marineschip, won 400.000 dollar",
+    "normalized": "militair wedde op oppakken maduro vanaf marineschip won 400 000 dollar",
+    "link": "https://www.rtl.nl/nieuws/opmerkelijk/artikel/5669584/marineschip-richting-venezuela-militair-weddenschap-arrestatie",
+    "samenvatting": "Een commando die geld inzette op de arrestatie van de Venezolaanse president Nicolás Maduro, zat aan boord van een marineschip toen hij meedeed aan de illegale weddenschap. \"Terwijl de rest van de wereld zich afvroeg wat er te gebeuren stond, wist hij precies wat zijn eenheid van plan was te doen\", ",
+    "datum": "2026-12-08T23:06:05.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/ANP-564579053.jpg?itok=IrVAv1Zf&amp;offsetX=149&amp;offsetY=254&amp;cropWidth=761&amp;cropHeight=428&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
    {
     "titel": "ChatGPT zou Canadese vrouw hebben aangemoedigd tot schietpartij op school",
     "normalized": "chatgpt zou canadese vrouw hebben aangemoedigd tot schietpartij op school",
@@ -263,15 +272,6 @@
     "datum": "2026-12-08T19:34:11.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/pbqxgn1afz7j_sqr256/0/0/3000/3000/ombudsman-wil-dat-kabinet-afghaanse-beveiligers-alsnog-naar-nederland-haalt.jpg"
-   },
-   {
-    "titel": "Duitse zangeres en actrice Cornelia Froboess (Zwei Kleine Italiener) overleden",
-    "normalized": "duitse zangeres en actrice cornelia froboess zwei kleine italiener overleden",
-    "link": "https://nos.nl/l/2642937",
-    "samenvatting": "De Duitse zangeres en actrice Cornelia Froboess (83) is overleden. In Nederland was ze vooral bekend door haar deelname aan het Eurovisie Songfestival in 1962. In Duitsland brak ze elf jaar eerder al door met een liedje dat haar vader schreef. Dat bleek het startsein voor carrière als zangeres, film",
-    "datum": "2026-12-08T19:32:22.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/A/S/B/f/F/PLjYajxePgYTvTFJxRRQQYs5Z7F6XF9BqT6ftyH/5x499x1456x819-1024x576.webp"
    }
   ],
   "binnenland": [
@@ -575,13 +575,13 @@
     "foto": "https://images.cdn.nos.nl/8/7/y/6/3/i/GL7futRRR3Rpc5BprxrcnL5SRQpT1Xeks3wAwKT/8x192x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Belgische ex-politiepsycholoog krijgt 30 jaar voor in brand steken partner",
-    "normalized": "belgische ex politiepsycholoog krijgt 30 jaar voor in brand steken partner",
-    "link": "https://www.nu.nl/buitenland/6419238/belgische-ex-politiepsycholoog-krijgt-30-jaar-voor-in-brand-steken-partner.html",
-    "samenvatting": "Een Belgische voormalige politiepsycholoog is dinsdag door de rechtbank in Luik veroordeeld tot dertig jaar cel voor het in brand steken van zijn partner. Zij bezweek later aan haar verwondingen.",
+    "titel": "Belgische ex-politiepsycholoog krijgt dertig jaar cel voor in brand steken partner",
+    "normalized": "belgische ex politiepsycholoog krijgt dertig jaar cel voor in brand steken partner",
+    "link": "https://www.nu.nl/buitenland/6419238/belgische-ex-politiepsycholoog-krijgt-dertig-jaar-cel-voor-in-brand-steken-partner.html",
+    "samenvatting": "De rechtbank in Luik heeft een Belgische voormalige politiepsycholoog dinsdag veroordeeld tot dertig jaar cel voor het in brand steken van zijn partner. De vrouw bezweek later aan haar verwondingen.",
     "datum": "2026-12-08T21:03:32.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/5ykx5aba7wvn_sqr256/42/0/339/339/belgische-ex-politiepsycholoog-krijgt-30-jaar-voor-in-brand-steken-partner.jpg"
+    "foto": "https://images.nu.nl/m/5ykx5aba7wvn_sqr256/42/0/339/339/belgische-ex-politiepsycholoog-krijgt-dertig-jaar-cel-voor-in-brand-steken-partner.jpg"
    },
    {
     "titel": "Duitse zangeres en actrice Cornelia Froboess (Zwei Kleine Italiener) overleden",
@@ -1919,6 +1919,15 @@
     "foto": ""
    },
    {
+    "titel": "LIVE: Raadsleden bespreken een plan voor 180 opvangplekken • 120 betogers laten zich horen bij lawaaiprotest",
+    "normalized": "live raadsleden bespreken een plan voor 180 opvangplekken 120 betogers laten zich horen bij lawaaiprotest",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaXB3OFd6RVJoemxFTDg3VlhmdUJpblpyTFdtRGZSbXprOTlTeF9vamdhSmhuZUJCbk9UeG9GN3gyTWswRWxZZ0g3eXVqbFZGc3FNOHlYdEc4Tm5PalVGNkRaWkZoX0F2eExQbTEwYWVoYVk0N3RBVjM4bUFwQTVNdld4TzU3OFJQT2FKT0FUN2w5aThuVzZRenhnRHRsZ014TXhGcmdDVnZabXJNak9vNUZsRUJlMF8xZE51SjFKbTNNZlMzUUlQUTFkUEdDeThRV2NySUxkazBBTE9VTVBLbTBoeDM?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T21:34:08.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "LEES TERUG: Sluis hakt volgende week knoop door over noodopvang • Luid protest van tegenstanders opvang",
     "normalized": "lees terug sluis hakt volgende week knoop door over noodopvang luid protest van tegenstanders opvang",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQk1PRkZxUERubFRGQ1JRSENhNkFJX2tQWnVhRkFyajdnNGtmcmw1X0FmTmpSS2hIT1R6M0FRQmlvYXBBYTJUdHk2S2VUdEhxRURDM2syRnkycDNyYnh3UGRycnpjb1VZYkRPWHg3cXhkSVpONnNMTzgwTDl1bG1Fc2ZHVk1NTnVzYjFrQ3Z4cFl4OXkzR1QtbWY3ajRoa05sQURpdWt3RUxpODdzY0Jyck1KLVB2MGl4X0F4ZHREeFVpSjlCdEREenNIVW9MYzhEakRDSTZRZldGcjNtbnc?oc=5",
@@ -1933,6 +1942,15 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTERsUFlIRTM1T3pYbWRnSGNRZXBhODgydUVGdkJNQ2pPLTJOZUwwZ25hU0NQWEQzMGlodWU0clpIYTU2SjFaemQ2TXBnQ29oUzRGLTBmTXhpeW9hRkRkMXVqaGgyZERoWlgzS2dTQlIwVDR5MzVwTk04XzR1bHhvQU45X09ZY3RoZXNTMmQyVUw5dkp4Snc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T19:36:33.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "ProRail erkent misser met tunnel bij station Middelburg maar is blij met omleidingsroute en taxiservice",
+    "normalized": "prorail erkent misser met tunnel bij station middelburg maar is blij met omleidingsroute en taxiservice",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZmNhbGFiQ0pqSXZzUWxQQk9QQkxvV0ExMFBad25zUlczdW1nREIwWnExS3JnVmFMTjE3ZlpQN3NqNVFOMlExU0NqZERfYXZXWGt1ZjVULWFwOHBkcE1JN3UxdWdHS0llY1pCMl9VZWxyOExHNkdic2pjcnl1LTRNZjk3NzdXczN4b09odFlpTkRpQjVqWThfOFZXdERka3VFbUtWSWxKeFM0TExmVXRxRzV0T0kxWXRkcy0yb2kwWjBzR3duZXo1NHMxTi01OHp4N3AtanFGMl9PMkE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T19:35:41.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2144,15 +2162,6 @@
     "foto": ""
    },
    {
-    "titel": "Gewonde brandweerlieden benoemd tot Heer van Borsele",
-    "normalized": "gewonde brandweerlieden benoemd tot heer van borsele",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSjJQRGtOM1MwN29NNWljeDJXdUlfWDI2WWh1bzZKbFZ0N01wMVNkc01FLWhXeUVPS0g0QURBcWhjVmpNLUQ4VXdRT0N3VnJNT2hoSGVYOWxvc21lYVRIRHdlUjkxX3RxSG1aN2xPV1A4V0NtdVlTMFlRZXJPWTlXdEctNTdRR08yTWoyTVdTRW5wZ2o2TUE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T09:35:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Accountant (40) in Australië opgepakt op verdenking van spionage voor China",
     "normalized": "accountant 40 in australie opgepakt op verdenking van spionage voor china",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQWNhWlpzck5RcXZFdDIxbHZsbGJ0SldXaGhWQWNZMXBoZmdFTnJEemJDcXVyREg1RXdQY05HcktEWks5TXZiZGRsamR1UzhabFlYVE1MRXdrbkh1cEhSNXNabEFaWHQ4Q285bDFpbE9xYm5mdWRiaGZVQTR0eHZ5dThpZlNWV0VqSjdyTEFkVldGVmh5REFvWDJ6b2JNbFVXX2VDX3plSjJoU1pnVk1NVW9LVQ?oc=5",
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQclFmR3dJN1RWbUprMjFDUUtfYnJSVmFwUzNBc0k1UlJXb18wMkI1Ym00NXlwRHltREZqTFhvMFBFUlBqZkdQN2h0aWJGcURfcy1RSVBJaWRZWFRMWDdyYlZ1d2tfZWd2c0JpOElTdmUxV3hhVUVJczAtbThvOGpRUEN3aFU5ZExJMEktSVh3eU9hSWNzUlBtU3BURWlJSG0yeVJnUURrX2c0em5FdkpaX1ZPY292aGlLdnBjeW1MOA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T05:45:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Goedemorgen! Nieuwe reling boulevard Vlissingen, onthulling plaquette treinramp en actie voor Oekraïne",
-    "normalized": "goedemorgen nieuwe reling boulevard vlissingen onthulling plaquette treinramp en actie voor oekraine",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTEVQQjhyX2hBNmdpcFZqcDl2MThrSkRsVjZETEM3U1lPVWJRYWt1VjBwcmdLMEZIaEMwdGVSZERUa2gzMFdrcDB1cWNzejQtMm5za2hKUFpkMGpfVml0bUFtQ3ZBZGFxLWJHWWpNWTVaRG96SVhBUnZSZVFDTFhUNlU5bjYzM2FPX2NwRENXeGV4ZjJEX1pkRzk0QnhkZzEtcTREQUlyZUh5RzdDRzBwRUZOZTlFZlpvZG9SMU94SmJDanE5eFJ2ODJNZXAxd2pzUG1LUUI0SldIczhTS2c?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T05:09:03.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2411,9 +2411,9 @@
    {
     "titel": "Brandweerlieden onderscheiden als Heer van Borsele na ingrijpend ongeval",
     "normalized": "brandweerlieden onderscheiden als heer van borsele na ingrijpend ongeval",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXd1ZmZtdDQxZ3A2MGRNMHZwM2NQWm1MWWZwQ3ZURUE4Z0thclZXdnN0OVk1T3lRVkVYMWs5NTFWbjRpeDNQZmYzR29FVlBqRUxveVcxakJrMVd0TkxqX3Fsbmxtd3FQaHNNak9iYVlPMUVFSjYzb1FjVnE5VkY5WVgza2VUVThwUUctTnowc2xDYUlzakR5QkNFVFRRcF9pbHdCU1B4NWhxMkdWYkE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUFXV2I4ekNIcGdDVU1VaElvOFJtUnhQUDJNbkg2bEFhREtjZzFKT1ByU0xPU3BuaHN0b3h5M2JZQm84YmxWUVlWSkFIcXdmX2t4cXhodTZlNzAzeW0yMngwMkgyWU1TZjd5TlZaNW5XbDNRTndXMTJoY01zTnFZZlQ3bFpia0RRZ2dYLUVXUS1ySldBTDhWamJSblNqTVhBMDZadmNTM3huUVE4?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-08T19:00:00.000Z",
+    "datum": "2026-12-08T19:00:58.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2447,7 +2447,7 @@
    {
     "titel": "Borsele houdt informatieavonden over nieuw subsidieportaal in Heinkenszand",
     "normalized": "borsele houdt informatieavonden over nieuw subsidieportaal in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObFR2Q0lBN2l1S1M5OXh3T2VxYTM2QURnNEdCWUxmbklacGczMWtEWl91UHRKUWZ6bHh2Z1VVeEcxd0NDRzZBdWViS0dhTnlkYUEyZm9HVUZHay1mRXNwSjdZbVFsdXJDdE5SOVI2Y0dYSURtZWxiQ0hlZGc4Z0F5NjFFWjhXR2RsajFZUFVqVHA4cklCekNEdVRHTmgxTWVGUGM5SkM5NGhQY1lNVHlr?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUZEWWFPbWtOcHp5T1BNbEV2bFdxeTF2NV9LN0k4T25tS2VPbzFYcGFJV1RVeWhtZEU3MmYyNy11Y2ticE1sU3NuaWZyRGNyUlhqUDlaVjhicVVEWWg1YUZVUHRGSnZOYXZ0MUJJejdiWlpUNUpvVmhuU1NxZnNpMVFBNGtOSk1URmlHbzNzVDJsNVpURUpCNHVfT2Q3NXQxanpWMDZ4OU1LUGxuMHJMSA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T14:14:56.000Z",
     "bron": "Google Nieuws",
@@ -2573,7 +2573,7 @@
    {
     "titel": "Inwoners gemeente Borsele kunnen zaterdag bestelde boompjes van uitdeelactie ophalen in Heinkenszand",
     "normalized": "inwoners gemeente borsele kunnen zaterdag bestelde boompjes van uitdeelactie ophalen in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0pFOWNGeElLcDdDWmdNZzBCY0VvblZXMklTSlZoXzRfMDRqcFBwa0ZVN0VIQ2RHbmZJelBLcEg5aVFHRFdUeXF5M3Jmd0poWWFFMW1aV2I3dlN1OWFOc3Rzby1FQS1HVjl4M0lFdVEzUWx3R0Jxc2FwdkJzSGF3cjh0RG5kX3ZTV2FEd3NSaVJCalYxenJCUjRsMXFvOU1SUzVWc0hQM2oweDJIa1ZXdEZxTFFKcl9mUWFqYWlQSlJEYmM1U2liSTFTUkxlUFQ0WVE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLUtfbXdqTTl6cVNNX1pnSk41ME5kM1N3VnRyU1pDaEZsYzd3YU9PQWY3enhXMlVFQ1UzYnBUUDBSMEI1czVnNW5WSklRaE4tdEdHZDdnQWQxY09PYnAyRUowaXBJMjhmZGp6Y1VmUWFGbjdlYVdUSmpKTGN0ZV9RSllyX3M0Y1FlUTRuc0ZqN0NjLUl3eFU0NnZmaldXb2dKOUhJTzR1YXo2OE1DdExxdkIyU0dQT2oxUEhxaGg4WXFkbHNwblQyNVI1OXVPa1hLblJV?oc=5",
     "samenvatting": "",
     "datum": "2026-12-01T14:20:58.000Z",
     "bron": "Google Nieuws",
@@ -2670,11 +2670,11 @@
     "foto": ""
    },
    {
-    "titel": "Borsele verleent geen vuurwerkontheffingen tijdens eerste jaarwisseling met landelijk verbod",
-    "normalized": "borsele verleent geen vuurwerkontheffingen tijdens eerste jaarwisseling met landelijk verbod",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRDVzb2dJWUJYaUZ1LXdFN2xOWlJTZ3FLdFFLSGU2cVBaMmVzM3l1OVhwY1ZpazVsQS1BRElDaVFqSlVxY1RSc0MtaDRYRE1mWXBXVkhSQnRIVXI0VUIxNVJOb09BX3ZXQjQ1WmwwcUxkUHJnUEdUTF80YlZ1YlVobTVlaDREa1k5VW1SaUZkZHg5VDRHa0t5RlZlZ2dobUE4YTNxYll5TjdKaW9CeWpWV1R6TVEzcGdCelc3S01vWkM2QV9LU2ZvZA?oc=5",
+    "titel": "Winterfair in Kattendijke",
+    "normalized": "winterfair in kattendijke",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeEV2RmhRU1Q0SXlRVHRoWk1nWlo2V1JkdXFzN3RWSGgzajhHd1JWQVhnMzdwaTQ1cWJiN1UwcVpqNXpyZkZjbTEzRG1TQzZ6akluSmhZVjFoRHBGRGJHRm10RTFQQVVLWlA1SDNPTDA2cUV6d1V2TFpWR0RFa2J6R1VKZw?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-25T08:00:00.000Z",
+    "datum": "2026-11-25T17:05:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3036,7 +3036,7 @@
    {
     "titel": "Roosendaalse buurt komt bijeen om te praten over mogelijke komst verslaafdenopvang naar Haiinksestraat",
     "normalized": "roosendaalse buurt komt bijeen om te praten over mogelijke komst verslaafdenopvang naar haiinksestraat",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPalJSckNfMFFDZ0ZiWWRuNVhiSkJicndCLXBRVVdVaXFVMFYwQUNab0EtM3JWMzlpdGdyZ1J4aTdyZ2g0Z01UbnROMkdwd012SkhIUVhqRjJpOHdaVm9RNkliN1hxZjNES2Y5LTVZajNIcGU3ak9MNzdlX1YzcVhieG9PQjUtSGhEaFJSV0V3aUJHSGNtLXZSemhqdE8wUEpwNzNGS3NxYnJfSWUwUFhSTG5aakJ2LWNkUGg3X0gxdHdVaklqcklaU252aG52Y25NQlZzVV9jSElHRjlscDMxNg?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUkJrNlE3Z1d1bkZ2eEQ3a0pDeVJlNG53OHJWaGtoZGg0Y29kSDlwcGJob1ZlWGgtU0pXT0kwZDZscUNZYnM1NUVtWXNtbGVzd3MxVTVfNzVTRl9NbEpVTlpDWlkyZDJQb3JwQmNONnZLVUwyd2ZOM0hZV2dscGtrdmhmaG1IcWNFMHUtdzV6WXRQUVRzbnZFQjEyWnRPOEtvVmtPVG1nblhobVdpSkdzb2dfcGV6SW5udU1JQjVKeW8xSFVBVmJQTg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T12:32:08.000Z",
     "bron": "Google Nieuws",
