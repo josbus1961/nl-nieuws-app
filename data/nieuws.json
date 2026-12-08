@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-08T03:48:01.028Z",
+ "gegenereerd": "2026-12-08T04:13:24.405Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Tijd dringt voor Nederland om Amerikaans offensief tegen ASML te vertragen",
+    "normalized": "tijd dringt voor nederland om amerikaans offensief tegen asml te vertragen",
+    "link": "https://www.nu.nl/economie/6419084/tijd-dringt-voor-nederland-om-amerikaans-offensief-tegen-asml-te-vertragen.html",
+    "samenvatting": "Nederland lobbyt al maanden in Washington tegen een wetsvoorstel dat de handel tussen chipmaker ASML en China verder aan banden dreigt te leggen en de Nederlandse soevereiniteit zou aantasten. De tijd dringt, maar uitstel is nog mogelijk.",
+    "datum": "2026-12-08T04:04:39.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/008x8fdajcjc_sqr256/534/0/1080/1080/tijd-dringt-voor-nederland-om-amerikaans-offensief-tegen-asml-te-vertragen.jpg"
+   },
+   {
+    "titel": "34 jaar cel voor aanstichter grote bosbrand in Californië",
+    "normalized": "34 jaar cel voor aanstichter grote bosbrand in californie",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669388/34-jaar-cel-voor-aanstichter-grote-bosbrand-californie",
+    "samenvatting": "Een man die in juli 2024 brand stichtte in Californië, is veroordeeld tot een gevangenisstraf van zeker 34 jaar. Hij duwde zijn brandende auto in een geul in de buurt van de stad Chico. Als gevolg daarvan ontstond de Park Fire, waarbij zo'n 1740 vierkante kilometer in vlammen opging en meer dan 700 ",
+    "datum": "2026-12-08T03:52:38.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/ANP-508665618.jpg?itok=ldXZqlXA&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Australische accountant gearresteerd op verdenking van spionage voor China",
     "normalized": "australische accountant gearresteerd op verdenking van spionage voor china",
@@ -254,24 +272,6 @@
     "datum": "2026-12-07T20:27:28.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/07/BBVOLLIEFDE%20%281%29.jpg?itok=z86hL9aK&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1920&amp;cropHeight=1080&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Vrouw die na wisseltruc uit Belgische cel ontsnapte op Most Wanted-lijst Europa",
-    "normalized": "vrouw die na wisseltruc uit belgische cel ontsnapte op most wanted lijst europa",
-    "link": "https://www.nu.nl/buitenland/6419107/vrouw-die-na-wisseltruc-uit-belgische-cel-ontsnapte-op-most-wanted-lijst-europa.html",
-    "samenvatting": "De vrouw die zondag uit een gevangenis in het Belgische Haren ontsnapte, is op de Europese opsporingslijst EU Most Wanted geplaatst. De vrouw wisselde tijdens een bezoekmoment van plek met haar minderjarige dochter.",
-    "datum": "2026-12-07T20:26:53.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/wsqxwveabxw3_sqr256/288/0/585/585/vrouw-die-na-wisseltruc-uit-belgische-cel-ontsnapte-op-most-wanted-lijst-europa.jpg"
-   },
-   {
-    "titel": "Politie zoekt mogelijk overleden verdachte Overasselt en deelt nieuwe beelden",
-    "normalized": "politie zoekt mogelijk overleden verdachte overasselt en deelt nieuwe beelden",
-    "link": "https://www.nu.nl/misdaad/6419110/politie-zoekt-mogelijk-overleden-verdachte-overasselt-en-deelt-nieuwe-beelden.html",
-    "samenvatting": "De politie is nog op zoek naar vijf verdachten van betrokkenheid bij de geweldsexplosie in Overasselt. Een van hen raakte zo gewond dat hij mogelijk is overleden. Zijn bloed lag in een witte bus die op 1 september met draaiende motor is gevonden.",
-    "datum": "2026-12-07T20:24:07.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/rxjx26cam4z0_sqr256/854/5/2827/2827/politie-zoekt-mogelijk-overleden-verdachte-overasselt-en-deelt-nieuwe-beelden.jpg"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Tijd dringt voor Nederland om Amerikaans offensief tegen ASML te vertragen",
+    "normalized": "tijd dringt voor nederland om amerikaans offensief tegen asml te vertragen",
+    "link": "https://www.nu.nl/economie/6419084/tijd-dringt-voor-nederland-om-amerikaans-offensief-tegen-asml-te-vertragen.html",
+    "samenvatting": "Nederland lobbyt al maanden in Washington tegen een wetsvoorstel dat de handel tussen chipmaker ASML en China verder aan banden dreigt te leggen en de Nederlandse soevereiniteit zou aantasten. De tijd dringt, maar uitstel is nog mogelijk.",
+    "datum": "2026-12-08T04:04:39.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/008x8fdajcjc_sqr256/534/0/1080/1080/tijd-dringt-voor-nederland-om-amerikaans-offensief-tegen-asml-te-vertragen.jpg"
+   },
+   {
     "titel": "Banksy eert overleden acteur Michael Caine (93) met nieuw kunstwerk",
     "normalized": "banksy eert overleden acteur michael caine 93 met nieuw kunstwerk",
     "link": "https://nos.nl/l/2642801",
@@ -807,15 +816,6 @@
     "datum": "2026-12-07T07:42:14.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/blnxhrsa4jpk_sqr256/889/3/3038/3038/zoektocht-naar-op-mysterieuze-wijze-verdwenen-vlucht-mh370-weer-hervat.jpg"
-   },
-   {
-    "titel": "10cc-zanger en baanbrekend videoclipmaker Kevin Godley (81) overleden",
-    "normalized": "10cc zanger en baanbrekend videoclipmaker kevin godley 81 overleden",
-    "link": "https://nos.nl/l/2642667",
-    "samenvatting": "Brits multitalent Kevin Godley is op 81-jarige leeftijd overleden. De band 10cc werd met hem als zanger en drummer wereldberoemd en hij scoorde later ook hits met het duo Godley & Creme. Daarnaast was hij met zijn vernieuwende blik verantwoordelijk voor toonaangevende videoclips uit de popmuziek, vo",
-    "datum": "2026-12-07T06:58:21.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/F/f/y/N/q/obbkdGPvbGw2cn2cQ8JS4wntfvXi1aKEQ6FB4Jk/987x658x1808x1017-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1001,6 +1001,15 @@
    }
   ],
   "economie": [
+   {
+    "titel": "Tijd dringt voor Nederland om Amerikaans offensief tegen ASML te vertragen",
+    "normalized": "tijd dringt voor nederland om amerikaans offensief tegen asml te vertragen",
+    "link": "https://www.nu.nl/economie/6419084/tijd-dringt-voor-nederland-om-amerikaans-offensief-tegen-asml-te-vertragen.html",
+    "samenvatting": "Nederland lobbyt al maanden in Washington tegen een wetsvoorstel dat de handel tussen chipmaker ASML en China verder aan banden dreigt te leggen en de Nederlandse soevereiniteit zou aantasten. De tijd dringt, maar uitstel is nog mogelijk.",
+    "datum": "2026-12-08T04:04:39.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/008x8fdajcjc_sqr256/534/0/1080/1080/tijd-dringt-voor-nederland-om-amerikaans-offensief-tegen-asml-te-vertragen.jpg"
+   },
    {
     "titel": "Frankrijk kondigt nieuwe onderwijsinvesteringen aan na gewelddadige protesten",
     "normalized": "frankrijk kondigt nieuwe onderwijsinvesteringen aan na gewelddadige protesten",
@@ -1261,15 +1270,6 @@
     "datum": "2026-12-04T19:42:23.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/5/g/i/m/v/YNVfPbqtFnQSQeyLnVsmunTTZXJ9HctjTNKDHyz/8x34x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Gegronde redenen voor twijfel aan Audax-beleid, rechtbank stelt onderzoek in",
-    "normalized": "gegronde redenen voor twijfel aan audax beleid rechtbank stelt onderzoek in",
-    "link": "https://nos.nl/l/2642307",
-    "samenvatting": "Er komt een onderzoek naar het beleid en de gang van zaken bij Audax. Dat heeft de Ondernemingskamer, de rechtbank voor het bedrijfsleven, besloten. Het onderzoek wordt ingesteld, omdat er \"gegronde redenen\" zijn om te twijfelen aan een juist beleid. De beslissing van de rechtbank komt nadat er een ",
-    "datum": "2026-12-04T19:33:46.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/2/i/t/7/t/taYXuWHT8hq9WMzaRfY8pRzokSb6Hf1ZiNovAtT/496x25x1120x630-1024x576.webp"
    }
   ],
   "sport": [
@@ -2029,7 +2029,7 @@
    {
     "titel": "Werkcentrum Zeeland opent hoofdlocatie in Goes",
     "normalized": "werkcentrum zeeland opent hoofdlocatie in goes",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLVJ2OU82T3daRTEtMVBTc0FoWEJhSEdaTmpWblZkWE9FVTkwQlFFWnJjWVEtNHJYS0Z4RkkzVUI1WjhEN05yUGlMYUViY3lRQ1dQTHpJQ0RMeE5iWUxHcEZrelAwUDJMalBRa3lxSXdrTzliY3Y3OEVqeHR6ZThqVXFQOEJhdw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUVhuZkFTRE1mV09GYlpxWERvUmtFLXF5UFg5RkR4a0h2UVFORWhhbVR6VzExVkU5cXBHR2JBb0dGeFlHVkFzQXE1cFh0bmNVc3piVFFjc3BMNlc0WGtrT01XM09aNFA1RW4ySmFWZFNDbjJtSEVQaGJqTkMxTk1LdWVlcjNrMUU?oc=5",
     "samenvatting": "",
     "datum": "2026-12-07T12:42:00.000Z",
     "bron": "Google Nieuws",
@@ -2589,15 +2589,6 @@
     "foto": ""
    },
    {
-    "titel": "Bijna 1300 corporatiewoningen in Borsele matig of onvoldoende geïsoleerd",
-    "normalized": "bijna 1300 corporatiewoningen in borsele matig of onvoldoende geisoleerd",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVDVqYXRlczBvaWJQV0psODAxb3Z3OXAtRFBMV21wQkdoLXBqaG5KcEZxZi1fc0xqQ2ZqNDQ5Qk9xWmswNlVjQXRqZzR3QXdwV3VTcjZ1LVVvem1QSEFxTmJtSGRVTG9rTWxmSm1BQm9POWVtOUxRNnp6NUhUOE5lMG50U0U4dW9tZ083TDdWRHp4Rk13ZjJld0oycVh6aWVCc0EtYzZLWXhkSjE1MkE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-28T14:04:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Hardloopwedstrijd Den Inkelcross keert terug",
     "normalized": "hardloopwedstrijd den inkelcross keert terug",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFU2OEtoUmRZWmJKRHBLRC1MSVpPd1ZWTmhYY3ExVnVYODNXTEVNWlhIcGZIN0FNMDBMOU8zRkNzS3RweWFkZXV6dUlWdi1LYm9vVXFVSjJIQ0ZCNUhBX0lMUnFjUTZWRmNwNEQ1d1BseGNWTVVDWWcyb1I4QzJEUlJiZnl4b3hWT3E4cmhyUC0yZDV6b19mZWRaaw?oc=5",
@@ -2619,6 +2610,15 @@
     "titel": "“Het schrijven helpt mij om met verdriet om te gaan”",
     "normalized": "het schrijven helpt mij om met verdriet om te gaan",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRWF1Ynh5dUJTc3A1dVRSTWx3YU9uSmVNalZidDRkbERYUHM3NGd4UHlzNG83bDVfMnVKeGszRGVfMEVoVmtRQVlzemtYak9Sb1AwUER6ZUtDMVJUdTAyWm5qc1FlOHZJWjZEUXZ4MWtrR1Y3cGh0TXdrN3pPTkhsbWQxeF9QcGpjZ3BiaEFlaUVvTHpSczU3VXpNb0diN0MxaTROZzF3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-27T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Ongeval met letsel op Goesestraatweg in 's-Gravenpolder",
+    "normalized": "ongeval met letsel op goesestraatweg in s gravenpolder",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOak83Rlh1X1FvS0RkVUVVT3JSaTd4cV9lX1B1Tk1PazEzQjNyMk55QlVaWEJZQlU4cFpqU1VVQVZWU0VSc3VkdU90SlhRakJFbU9ieVFfck1ZLWZLN2JOUHRZMnlSMjNGWWc0cUJIUkhEYzEtb25NaDVmcEY4SUVfeWxweW1FaHdXeVd1Umd2dldJS2o2MEhzbzBVRHNCX2pQSXhZ?oc=5",
     "samenvatting": "",
     "datum": "2026-11-27T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2652,15 +2652,6 @@
     "foto": ""
    },
    {
-    "titel": "Koeien en schapen terug op Zeeuwse bloemdijken",
-    "normalized": "koeien en schapen terug op zeeuwse bloemdijken",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONC1NbENOenBDblBXSE5oY2ZnaVM0Wk1tNkFGR0NEcVluZFdKTW11WGFYR3JKTlQ4d2ozdHMxclluRzBsTW90M2NyQk5WVGVxbl9tbFNySDYwWXRSMlVNU1BKQkV6UldER0trTi1oN2lzVDFxUHJaakhxdlgtaUlGM1lnNXNYVWRMa2p4RERpLWZHUVFCTXZrbmNRQlBlUQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-25T07:50:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Kwadendamme verwelkomt Wereldvredesvlam",
     "normalized": "kwadendamme verwelkomt wereldvredesvlam",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcS03RjRjelpIRkx2LVhnanU3alE4bWtTczRmZ2hyaC1hN3ZkMzlqOEphRmIyUU55T05ZN1J4dmYtWldqRWUybHZGTWFxU29tbEhRR284aGV0UXllNG43d21GbEpfX0FTX2dLcEVIVFk3NkQ4WXZpdkl4X1BQaGVhLU1LU1lGaFlvZGxGZHgtTnl0UmNx?oc=5",
@@ -2672,9 +2663,18 @@
    {
     "titel": "Afvalcontainers vastgevroren: niet alle containers geleegd in Borsele, gemeente heeft tips",
     "normalized": "afvalcontainers vastgevroren niet alle containers geleegd in borsele gemeente heeft tips",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT3g4OXVJWmx4WlNNMXNjUlhrejRuN183My1CdUpfbEFPVGJFcWJYeVBMUUtEcUJBcFBoZUt3UVN1VmhxX2d2MnNVdDB1ZE5ReUZxRTJ0Mm82M3BRSHlJM1ZkeFNSbkNObF9jaXhKbnJoZUF2LWxuVFczS2VZY2JNZFdURW9uSnpwRmZSUHJZMEt2U3lTVlo5MGpPcmlPb1ZQRzdLU3BzQUZVT1NJblkySzY4OFdNZnZTU0JWc2pNNXdQTDg?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY0pHSEdZY0dxdzl2bVNkWFgwbl9sY1I4dDhfZ2UyazdJSlJQMjFlQ1R2U3pQd1Z0c1p0d3dvU0Jud2EyRm9JcjVTaGtSbXAzNWxHOW9qTExLY0RtXzhLNTl3LXhGQjVLRmoyVEoxWFF2Z0VCVWp3ZUxuQnFTMGVacjdfTTMtT3ZQdnQ1cmRqd0xLcmkzSE5xbjBXTUdBNk5DaVNpMUJZRHhhRkVIdEwybjhJSUplQkhMYlAtUC1fYjdSUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-11-24T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Jeugdzorg in Borsele: 11 procent van de jongeren krijgt hulp",
+    "normalized": "jeugdzorg in borsele 11 procent van de jongeren krijgt hulp",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRWxtWGpzNG1tRl9YR0I2eDBmT1Z2a1hNd01CcW5yQmZSaXZxRUtCWTFJSk9HTzQ2OTlTTWZ2VW5RbElyQkVFeFBPUkFDYjB6NlI5aGlBMkhwTVNwOFNGVnJXQjFUQkZJcXcwejhvXzU1R2lJR2JMVGdpal95QnMxRXRTdFozYllGZGIzWVlpRTNKR0lzbnFUbU4zLXg?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-20T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
