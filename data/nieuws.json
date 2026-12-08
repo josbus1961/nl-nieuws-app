@@ -1,16 +1,43 @@
 {
- "gegenereerd": "2026-12-08T07:36:31.370Z",
+ "gegenereerd": "2026-12-08T08:02:03.395Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Van der Meijde kondigt derde seizoen Andy & Melisa aan",
-    "normalized": "van der meijde kondigt derde seizoen andy melisa aan",
+    "titel": "Grote politie-inzet bij protest rond stemming eerste AfD-deelstaatspremier",
+    "normalized": "grote politie inzet bij protest rond stemming eerste afd deelstaatspremier",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669412/demonstraties-en-grote-politie-inzet-voor-stemming-saksen-anhalt",
+    "samenvatting": "Het Duitse Maagdenburg maakt zich op voor een gespannen dag. Er zijn grote demonstraties aangekondigd omdat het parlement daar mogelijk de eerste deelstaatspremier van de radicaal-rechtse Alternative für Deutschland kiest.",
+    "datum": "2026-12-08T07:45:40.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/ANP-577975452.jpg?itok=XH1DAtko&amp;offsetX=0&amp;offsetY=33&amp;cropWidth=1024&amp;cropHeight=576&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Drie Overijsselse BBB'ers stappen over naar nieuwe partij van Keijzer",
+    "normalized": "drie overijsselse bbb ers stappen over naar nieuwe partij van keijzer",
+    "link": "https://www.nu.nl/politiek/6419134/drie-overijsselse-bbbers-stappen-over-naar-nieuwe-partij-van-keijzer.html",
+    "samenvatting": "Drie BBB'ers in de provincie Overijssel hebben besloten over te stappen naar Vooruit CVN, de nieuwe partij van Mona Keijzer. Fractievoorzitter Tjalle Morsink, Hans Dekker en Alwin Pleijter verlaten de BBB-fractie.",
+    "datum": "2026-12-08T07:38:01.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/0pixe42a576j_sqr256/545/923/3350/3350/drie-overijsselse-bbbers-stappen-over-naar-nieuwe-partij-van-keijzer.jpg"
+   },
+   {
+    "titel": "The New York Times klaagt Elon Musks SpaceXSI aan wegens auteursrechtschending Grok",
+    "normalized": "the new york times klaagt elon musks spacexsi aan wegens auteursrechtschending grok",
+    "link": "https://nos.nl/l/2642821",
+    "samenvatting": "The New York Times heeft SpaceXSI, het bedrijf achter socialemediaplatform X en AI-chatbot Grok, voor de federale rechtbank in San Francisco aangeklaagd. De krant zegt dat het bedrijf van Elon Musk miljoenen artikelen van de krant zonder toestemming heeft gebruikt om de chatbot Grok te trainen. De k",
+    "datum": "2026-12-08T07:37:09.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/B/9/u/H/8/aWwYB8o1CFGsVCoZea24fwQb6i1GnhdvhpQwNkA/8x107x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Andy van der Meijde onthult komst derde seizoen Andy & Melisa",
+    "normalized": "andy van der meijde onthult komst derde seizoen andy melisa",
     "link": "https://www.rtl.nl/boulevard/artikel/5669411/van-der-meijde-kondigt-derde-seizoen-andy-melisa-aan",
-    "samenvatting": "De realityserie Andy & Melisa krijgt een nieuw seizoen. Dat heeft Andy van der Meijde dinsdagochtend in de 538 Ochtendshow aangekondigd. Het programma werd maandagavond bij de Dutch Reality Awards 2026 bekroond met de publieksprijs voor Reality Real Life-programma.",
+    "samenvatting": "De realityserie 'Andy & Melisa' krijgt een nieuw seizoen. Dat heeft Andy van der Meijde (47) dinsdagochtend in de '538 Ochtendshow' aangekondigd. Het programma werd maandagavond tijdens de Dutch Reality Awards 2026 bekroond met de publieksprijs in de categorie Reality Real Life-programma.",
     "datum": "2026-12-08T07:27:11.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP081226052-1.jpg?itok=VZFftsvQ&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2025/11/24/ANP-539422746.jpg?itok=nRkbRw1T&amp;offsetX=0&amp;offsetY=49&amp;cropWidth=1997&amp;cropHeight=1123&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
     "titel": "Kettingbotsing met tien voertuigen op A28 bij Zwolle, flinke vertragingen",
@@ -22,10 +49,10 @@
     "foto": "https://images.cdn.nos.nl/4/F/F/d/u/f/18Dx2q4QDyJdecDp8pPtkKf3Sx6JdgbQd8xkzeX/0x103x1104x621-1024x576.webp"
    },
    {
-    "titel": "Harry hoopt dat verzoening met familie niet jaren duurt",
-    "normalized": "harry hoopt dat verzoening met familie niet jaren duurt",
-    "link": "https://www.rtl.nl/boulevard/entertainment/artikel/5669410/harry-hoopt-dat-verzoening-met-familie-niet-jaren-duurt",
-    "samenvatting": "Prins Harry heeft opnieuw zijn hoop op verzoening met zijn familie uitgesproken. De zoon van koning Charles sprak maandagavond als gast bij een evenement bij Georgetown University in Washington, waar hij de vraag kreeg waar hij zichzelf in tien jaar ziet.",
+    "titel": "Prins Harry hoopt op snelle verzoening met familie: 'Ik wil dat we als gezin gelukkig en veilig zijn'",
+    "normalized": "prins harry hoopt op snelle verzoening met familie ik wil dat we als gezin gelukkig en veilig zijn",
+    "link": "https://www.rtl.nl/boulevard/artikel/5669410/harry-hoopt-dat-verzoening-met-familie-niet-jaren-duurt",
+    "samenvatting": "Prins Harry (42) heeft opnieuw zijn hoop uitgesproken op een verzoening met zijn familie. De zoon van koning Charles (78) was maandagavond te gast bij een evenement aan de Georgetown University in Washington, waar hem werd gevraagd waar hij zichzelf over tien jaar ziet.",
     "datum": "2026-12-08T07:25:23.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP081226050-1.jpg?itok=n0bA2bop&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
@@ -52,7 +79,7 @@
     "titel": "Grote kettingbotsing op A28, veel vertraging",
     "normalized": "grote kettingbotsing op a28 veel vertraging",
     "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5669405/kettingbotsing-a28-vertraging-file",
-    "samenvatting": "Op de A28 ter hoogte van Hattem heeft een grote kettingbotsing plaatsgevonden. Meerdere auto's raakten daarbij zwaar beschadigd. Het is niet bekend of er slachtoffers zijn gevallen. De vertraging loopt inmiddels op tot meer dan een uur.",
+    "samenvatting": "Op de A28 ter hoogte van het Gelderse Hattem heeft een grote kettingbotsing plaatsgevonden. Meerdere auto's raakten daarbij zwaar beschadigd. Het is niet bekend of er slachtoffers zijn gevallen. De vertraging loopt inmiddels op tot meer dan een uur.",
     "datum": "2026-12-08T06:54:45.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/2ohNeReCqNCj-XResize_20261208072917072.jpg?itok=LQtr5Yx6&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
@@ -85,22 +112,31 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2025/02/17/Tom_Cruise_hdr.jpg?itok=593fKMHR&amp;offsetX=0&amp;offsetY=47&amp;cropWidth=1997&amp;cropHeight=1123&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Regenrecord in Japanse hoofdstad Tokio: niet eerder viel er zoveel neerslag",
-    "normalized": "regenrecord in japanse hoofdstad tokio niet eerder viel er zoveel neerslag",
-    "link": "https://www.nu.nl/buitenland/6419129/regenrecord-in-japanse-hoofdstad-tokio-niet-eerder-viel-er-zoveel-neerslag.html",
-    "samenvatting": "In het centrum van Tokio viel in 2026 een recordhoeveelheid aan regen, meldt het Japanse meteorologische instituut (JMA) dinsdag. Daarmee viel er meer regen dan bij het vorige record uit 1938.",
+    "titel": "Recordhoeveelheid regen in Tokio: natste jaar ooit gemeten in Japanse hoofdstad",
+    "normalized": "recordhoeveelheid regen in tokio natste jaar ooit gemeten in japanse hoofdstad",
+    "link": "https://www.nu.nl/buitenland/6419129/recordhoeveelheid-regen-in-tokio-natste-jaar-ooit-gemeten-in-japanse-hoofdstad.html",
+    "samenvatting": "In het centrum van Tokio is in 2026 een recordhoeveelheid regen gevallen, meldt het Japanse meteorologische instituut (JMA) dinsdag. Het vorige record stamde uit 1938.",
     "datum": "2026-12-08T06:42:42.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/jvjxeraaevnz_sqr256/1273/0/3075/3075/regenrecord-in-japanse-hoofdstad-tokio-niet-eerder-viel-er-zoveel-neerslag.jpg"
+    "foto": "https://images.nu.nl/m/jvjxeraaevnz_sqr256/1273/0/3075/3075/recordhoeveelheid-regen-in-tokio-natste-jaar-ooit-gemeten-in-japanse-hoofdstad.jpg"
    },
    {
-    "titel": "Enorme vertraging op A28 na kettingbotsing met meerdere voertuigen",
-    "normalized": "enorme vertraging op a28 na kettingbotsing met meerdere voertuigen",
-    "link": "https://www.nu.nl/binnenland/6419128/enorme-vertraging-op-a28-na-kettingbotsing-met-meerdere-voertuigen.html",
-    "samenvatting": "Op de A28 bij Hattem vond dinsdagochtend een grote kettingbotsing plaats met mogelijk tien voertuigen. Er is nog niets bekend over eventuele gewonden. Inmiddels is de vertraging opgelopen tot twee uur.",
+    "titel": "Megavertraging op A28 na kettingbotsing met zes voertuigen: 2,5 uur stilstaan",
+    "normalized": "megavertraging op a28 na kettingbotsing met zes voertuigen 2 5 uur stilstaan",
+    "link": "https://www.nu.nl/binnenland/6419128/megavertraging-op-a28-na-kettingbotsing-met-zes-voertuigen-25-uur-stilstaan.html",
+    "samenvatting": "Op de A28 bij Hattem heeft dinsdagochtend een grote kettingbotsing met zeker zes voertuigen plaatsgevonden. Er is nog niets bekend over eventuele gewonden. De vertraging is inmiddels opgelopen tot 2,5 uur.",
     "datum": "2026-12-08T06:40:39.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/kulxf7tawq5t_sqr256/277/129/373/373/enorme-vertraging-op-a28-na-kettingbotsing-met-meerdere-voertuigen.jpg"
+    "foto": "https://images.nu.nl/m/qmexuuuab6rc_sqr256/637/5/2619/2619/megavertraging-op-a28-na-kettingbotsing-met-zes-voertuigen-25-uur-stilstaan.jpg"
+   },
+   {
+    "titel": "Ruby Rose weerspreekt sluiting onderzoek naar misbruik door Katy Perry",
+    "normalized": "ruby rose weerspreekt sluiting onderzoek naar misbruik door katy perry",
+    "link": "https://www.nu.nl/achterklap/6419127/ruby-rose-weerspreekt-sluiting-onderzoek-naar-misbruik-door-katy-perry.html",
+    "samenvatting": "Ruby Rose weerspreekt op haar sociale media de berichten dat het onderzoek naar vermeend seksueel misbruik door Katy Perry is gesloten. De actrice beschuldigt de zangeres van seksueel misbruik in een nachtclub in Melbourne in 2010.",
+    "datum": "2026-12-08T06:35:05.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/bdax0g6adgpd_sqr256/150/0/533/533/ruby-rose-weerspreekt-sluiting-onderzoek-naar-misbruik-door-katy-perry.jpg"
    },
    {
     "titel": "Wayne Rooney dankbaar voor winst I'm A Celebrity… Get Me Out Of Here!",
@@ -236,42 +272,6 @@
     "datum": "2026-12-08T04:54:36.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/jokxdtfa2xmy_sqr256/1674/9/3326/3326/34-jaar-cel-voor-man-die-een-van-grootste-branden-in-californie-ooit-stichtte.jpg"
-   },
-   {
-    "titel": "Start rechtszaak over geweld in Overasselt: 'Opvallend en uniek'",
-    "normalized": "start rechtszaak over geweld in overasselt opvallend en uniek",
-    "link": "https://nos.nl/l/2642804",
-    "samenvatting": "De rechtszaak tegen 34 van de inmiddels 40 verdachten die betrokken zouden zijn geweest bij het geweld in Overasselt begint vandaag. Drie dagen lang zijn er in de rechtbank in Arnhem voorbereidende zittingen. De 34 verdachten bestaan uit losse groepen Fransen, Nederlanders en Belgen. Zij kwamen op 1",
-    "datum": "2026-12-08T04:44:19.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/7/T/4/5/C/jLnfB8Ef8HN3m8LzYDinr3X9Y7gtnfXZjWBCooc/8x212x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "NASA deelt eerste (gigantische) foto's van nieuwe ruimtetelescoop",
-    "normalized": "nasa deelt eerste gigantische foto s van nieuwe ruimtetelescoop",
-    "link": "https://nos.nl/l/2642803",
-    "samenvatting": "De Amerikaanse ruimtevaartorganisatie NASA heeft voor het eerst foto's gedeeld die gemaakt zijn met een nieuwe ruimtetelescoop. De telescoop werd eind augustus gelanceerd en moet grote delen van het heelal in kaart brengen. De zes foto's geven een indruk van wat de Nancy Grace Roman-telescoop kan. Z",
-    "datum": "2026-12-08T04:37:18.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/5/S/p/S/v/XFRqnqHysaPXk1b7wTYJhA18aH68G3iDNKaNkSy/6x703x1664x936-1024x576.webp"
-   },
-   {
-    "titel": "Nog nooit viel er zoveel regen in de Japanse hoofdstad Tokio",
-    "normalized": "nog nooit viel er zoveel regen in de japanse hoofdstad tokio",
-    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669389/japanse-hoofdstad-tokio-recordhoeveelheid-neerslag",
-    "samenvatting": "2230 millimeter, oftewel: 223 centimeter. Zoveel regen viel er dit jaar al in het centrum van Tokio. Voor zover bekend regende het nog nooit eerder zoveel in de hoofdstad van Japan. Dat meldt het Meteorologisch Agentschap van Japan.",
-    "datum": "2026-12-08T04:31:21.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/ANP-577877438.jpg?itok=1o2F_LT1&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Stemming in Saksen-Anhalt: krijgt Duitsland vandaag eerste AfD-deelstaatpremier?",
-    "normalized": "stemming in saksen anhalt krijgt duitsland vandaag eerste afd deelstaatpremier",
-    "link": "https://nos.nl/l/2642802",
-    "samenvatting": "Alle ogen in Duitsland zijn vandaag gericht op Maagdenburg: krijgt Saksen-Anhalt een AfD-regering? Het zou voor het eerst sinds 1945 zijn dat een partij die als extreemrechts is bestempeld een deelstaat in handen krijgt. Vandaag kiest het parlement een premier. De uitkomst is nog ongewis. De AfD haa",
-    "datum": "2026-12-08T04:31:18.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/B/g/s/8/d/Zv1FgvsvESqgue2BaqQgEYfrY8Ea1EwL4js3ibx/0x195x3744x2106-1024x576.webp"
    }
   ],
   "binnenland": [
@@ -285,13 +285,13 @@
     "foto": "https://images.cdn.nos.nl/1/B/n/8/C/2/FBsZyBVL62YBmousrvPUJ2f4Bh4rU62MYp9cG97/8x102x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Enorme vertraging op A28 na kettingbotsing met zeker zes voertuigen",
-    "normalized": "enorme vertraging op a28 na kettingbotsing met zeker zes voertuigen",
-    "link": "https://www.nu.nl/binnenland/6419128/enorme-vertraging-op-a28-na-kettingbotsing-met-zeker-zes-voertuigen.html",
-    "samenvatting": "Op de A28 bij Hattem heeft dinsdagochtend een grote kettingbotsing met zeker voertuigen plaatsgevonden. Er is nog niets bekend over eventuele gewonden. De vertraging is inmiddels opgelopen tot 2,5 uur.",
+    "titel": "Enorme vertraging op A28 na kettingbotsing met meerdere voertuigen",
+    "normalized": "enorme vertraging op a28 na kettingbotsing met meerdere voertuigen",
+    "link": "https://www.nu.nl/binnenland/6419128/enorme-vertraging-op-a28-na-kettingbotsing-met-meerdere-voertuigen.html",
+    "samenvatting": "Op de A28 bij Hattem heeft dinsdagochtend een grote kettingbotsing met mogelijk tien voertuigen plaatsgevonden. Er is nog niets bekend over eventuele gewonden. De vertraging is inmiddels opgelopen tot twee uur.",
     "datum": "2026-12-08T06:40:39.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/qmexuuuab6rc_sqr256/637/5/2619/2619/enorme-vertraging-op-a28-na-kettingbotsing-met-zeker-zes-voertuigen.jpg"
+    "foto": "https://images.nu.nl/m/kulxf7tawq5t_sqr256/277/129/373/373/enorme-vertraging-op-a28-na-kettingbotsing-met-meerdere-voertuigen.jpg"
    },
    {
     "titel": "Brand in waterstofleiding op Maasvlakte is gedoofd",
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "The New York Times klaagt Elon Musks SpaceXSI aan wegens auteursrechtschending Grok",
+    "normalized": "the new york times klaagt elon musks spacexsi aan wegens auteursrechtschending grok",
+    "link": "https://nos.nl/l/2642821",
+    "samenvatting": "The New York Times heeft SpaceXSI, het bedrijf achter socialemediaplatform X en AI-chatbot Grok, voor de federale rechtbank in San Francisco aangeklaagd. De krant zegt dat het bedrijf van Elon Musk miljoenen artikelen van de krant zonder toestemming heeft gebruikt om de chatbot Grok te trainen. De k",
+    "datum": "2026-12-08T07:37:09.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/B/9/u/H/8/aWwYB8o1CFGsVCoZea24fwQb6i1GnhdvhpQwNkA/8x107x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Regenrecord in Japanse hoofdstad Tokio: niet eerder viel er zoveel neerslag",
     "normalized": "regenrecord in japanse hoofdstad tokio niet eerder viel er zoveel neerslag",
     "link": "https://www.nu.nl/buitenland/6419129/regenrecord-in-japanse-hoofdstad-tokio-niet-eerder-viel-er-zoveel-neerslag.html",
@@ -590,7 +599,7 @@
     "samenvatting": "De Amerikaanse ruimtevaartorganisatie NASA heeft voor het eerst foto's gedeeld die gemaakt zijn met een nieuwe ruimtetelescoop. De telescoop werd eind augustus gelanceerd en moet grote delen van het heelal in kaart brengen. De zes foto's geven een indruk van wat de Nancy Grace Roman-telescoop kan. Z",
     "datum": "2026-12-08T04:37:18.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/5/S/p/S/v/XFRqnqHysaPXk1b7wTYJhA18aH68G3iDNKaNkSy/6x703x1664x936-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/5/H/V/2/g/4/8m1VtrAMebaSdGPsxs2u2qvWiNstCTnxg72PZSU/0x144x2000x1125-1024x576.webp"
    },
    {
     "titel": "Stemming in Saksen-Anhalt: krijgt Duitsland vandaag eerste AfD-deelstaatpremier?",
@@ -807,15 +816,6 @@
     "datum": "2026-12-07T12:10:30.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/7/8/S/N/4/S/NfNkmxy6SuDL5Vb9gweBChQdtXpxYzAFTAfQkHN/814x505x1808x1017-1024x576.webp"
-   },
-   {
-    "titel": "Liftende Franse seriemoordenaar overleden in gevangenschap",
-    "normalized": "liftende franse seriemoordenaar overleden in gevangenschap",
-    "link": "https://www.nu.nl/buitenland/6419045/liftende-franse-seriemoordenaar-overleden-in-gevangenschap.html",
-    "samenvatting": "Een Franse seriemoordenaar die vastzat voor elf moorden, waaronder op twee kinderen, is maandag overleden in gevangenschap. Hij doodde zijn slachtoffers met onder meer stenen en stond bekend als de 'liftende crimineel': hij trok jarenlang door Frankrijk zonder rijbewijs of baan.",
-    "datum": "2026-12-07T11:41:40.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/awsxurhaibka_sqr256/434/0/1992/1992/liftende-franse-seriemoordenaar-overleden-in-gevangenschap.jpg"
    }
   ],
   "politiek": [
@@ -1002,13 +1002,13 @@
   ],
   "economie": [
    {
-    "titel": "Bijna 2.500 kledingarbeiders verliezen baan na loonprotesten in Bangladesh",
-    "normalized": "bijna 2 500 kledingarbeiders verliezen baan na loonprotesten in bangladesh",
-    "link": "https://www.nu.nl/economie/6419133/bijna-2500-kledingarbeiders-verliezen-baan-na-loonprotesten-in-bangladesh.html",
+    "titel": "Bijna 2.500 kledingarbeiders verliezen baan na loonprotesten Bangladesh",
+    "normalized": "bijna 2 500 kledingarbeiders verliezen baan na loonprotesten bangladesh",
+    "link": "https://www.nu.nl/economie/6419133/bijna-2500-kledingarbeiders-verliezen-baan-na-loonprotesten-bangladesh.html",
     "samenvatting": "Bijna 2.500 kledingarbeiders in Bangladesh zijn ontslagen of geschorst na protesten voor hogere lonen en betere arbeidsomstandigheden. Werknemersorganisaties beschuldigen fabrieken ervan arbeiders te straffen voor hun deelname aan de demonstraties.",
     "datum": "2026-12-08T07:16:19.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/u44xmxeatdyg_sqr256/858/0/3744/3744/bijna-2500-kledingarbeiders-verliezen-baan-na-loonprotesten-in-bangladesh.jpg"
+    "foto": "https://images.nu.nl/m/u44xmxeatdyg_sqr256/858/0/3744/3744/bijna-2500-kledingarbeiders-verliezen-baan-na-loonprotesten-bangladesh.jpg"
    },
    {
     "titel": "Tijd dringt voor Nederland om Amerikaans offensief tegen ASML te vertragen",
@@ -1274,10 +1274,19 @@
   ],
   "sport": [
    {
+    "titel": "Groot gokschandaal in MLB: honkballer riskeert celstraf van maximaal 65 jaar",
+    "normalized": "groot gokschandaal in mlb honkballer riskeert celstraf van maximaal 65 jaar",
+    "link": "https://www.nu.nl/sport-overig/6419135/groot-gokschandaal-in-mlb-honkballer-riskeert-celstraf-van-maximaal-65-jaar.html",
+    "samenvatting": "Tophonkballer Emmanuel Clase hangt een jarenlange gevangenisstraf boven het hoofd. De voormalig pitcher van de Cleveland Guardians is maandag door een Amerikaanse jury schuldig bevonden aan samenzwering met sportgokkers.",
+    "datum": "2026-12-08T07:53:28.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/66pxva2a2pvm_sqr256/113/0/1591/1591/groot-gokschandaal-in-mlb-honkballer-riskeert-celstraf-van-maximaal-65-jaar.jpg"
+   },
+   {
     "titel": "Messi wil na 'moeilijk half jaar' plezier terugvinden en blijft voorlopig bij Inter Miami",
     "normalized": "messi wil na moeilijk half jaar plezier terugvinden en blijft voorlopig bij inter miami",
     "link": "https://nos.nl/l/2642818",
-    "samenvatting": "Stervoetballer Lionel Messi heeft in een gesprek met ESPN laten weten dat hij zijn motivatie op het veld terug wil vinden na een emotioneel zware periode. \"Ik voelde me de eerste helft van het jaar heel goed, tot aan het WK\", zei de 39-jarige 39-jarige Argentijnse vedette tegen de sportzender. Door ",
+    "samenvatting": "Stervoetballer Lionel Messi heeft in een gesprek met ESPN laten weten dat hij zijn motivatie op het veld terug wil vinden na een emotioneel zware periode. \"Ik voelde me de eerste helft van het jaar heel goed, tot aan het WK\", zei de 39-jarige Argentijnse vedette tegen de sportzender. Door persoonlij",
     "datum": "2026-12-08T07:07:27.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/D/T/L/i/k/G9YZzUE8wzJ3pMCkvhmw6YfZjqaZrERJzQoSTfz/0x73x4000x2250-1024x576.webp"
@@ -1286,7 +1295,7 @@
     "titel": "Voormalig WK-darter Jason Heaver op 51-jarige leeftijd overleden",
     "normalized": "voormalig wk darter jason heaver op 51 jarige leeftijd overleden",
     "link": "https://www.nu.nl/darts/6419130/voormalig-wk-darter-jason-heaver-op-51-jarige-leeftijd-overleden.html",
-    "samenvatting": "Voormalig darter Jason Heaver is maandag op 51-jarige leeftijd overleden. 'The Tsunami', zoals zijn bijnaam luidde, speelde in 2021 nog op het WK tegen Danny Noppert.",
+    "samenvatting": "Voormalig darter Jason Heaver is maandag op 51-jarige leeftijd overleden. 'The Tsunami' speelde in 2021 nog op het WK tegen Danny Noppert.",
     "datum": "2026-12-08T06:49:03.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/8y4xohfag68r_sqr256/1797/0/5463/5463/voormalig-wk-darter-jason-heaver-op-51-jarige-leeftijd-overleden.jpg"
@@ -1295,7 +1304,7 @@
     "titel": "Dordrecht-speler trekt shirt uit na winnende goal, krijgt rood en moet trakteren",
     "normalized": "dordrecht speler trekt shirt uit na winnende goal krijgt rood en moet trakteren",
     "link": "https://www.nu.nl/voetbal/6419120/dordrecht-speler-trekt-shirt-uit-na-winnende-goal-krijgt-rood-en-moet-trakteren.html",
-    "samenvatting": "FC Dordrecht-speler Lorenzo Riccio pakte maandag een opmerkelijke rode kaart in de Keuken Kampioen Divisie-wedstrijd tegen Vitesse. De Italiaan kopte vlak voor tijd de winnende goal binnen, trok zijn shirt uit en kreeg zijn tweede gele kaart. Riccio moet nu voor straf trakteren.",
+    "samenvatting": "FC Dordrecht-speler Lorenzo Riccio heeft maandag een opmerkelijke rode kaart in de Keuken Kampioen Divisie-wedstrijd tegen Vitesse gepakt. De Italiaan kopte vlak voor tijd de winnende goal binnen, trok zijn shirt uit en kreeg zijn tweede gele kaart. Riccio moet nu voor straf trakteren.",
     "datum": "2026-12-08T06:09:38.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/df9x0vwalw2j_sqr256/691/246/2915/2915/dordrecht-speler-trekt-shirt-uit-na-winnende-goal-krijgt-rood-en-moet-trakteren.jpg"
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-07T06:01:43.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/tqgxs2oabyrv_sqr256/132/0/4000/4000/nk-tennis-experimenteert-met-nieuwe-regels-sets-tot-de-vier-en-minder-rust.jpg"
-   },
-   {
-    "titel": "Amrabat-broers voor het eerst tégen elkaar: 'Moeder zal boos zijn over die duw'",
-    "normalized": "amrabat broers voor het eerst tegen elkaar moeder zal boos zijn over die duw",
-    "link": "https://www.nu.nl/voetbal/6419008/amrabat-broers-voor-het-eerst-tegen-elkaar-moeder-zal-boos-zijn-over-die-duw.html",
-    "samenvatting": "Voor Nordin en Sofyan Amrabat was Ajax-FC Utrecht zondag een hoogtepunt. En ook voor de rest van de familie. De twee broers speelden eindelijk een keer tegen elkaar. \"Het was een mooie verrassing voor mijn neefje.\"",
-    "datum": "2026-12-07T05:56:29.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/gjvxohnaww5r_sqr256/1015/2/3896/3896/amrabat-broers-voor-het-eerst-tegen-elkaar-moeder-zal-boos-zijn-over-die-duw.jpg"
    }
   ],
   "cultuur": [
@@ -1552,7 +1552,7 @@
     "samenvatting": "De Amerikaanse ruimtevaartorganisatie NASA heeft voor het eerst foto's gedeeld die gemaakt zijn met een nieuwe ruimtetelescoop. De telescoop werd eind augustus gelanceerd en moet grote delen van het heelal in kaart brengen. De zes foto's geven een indruk van wat de Nancy Grace Roman-telescoop kan. Z",
     "datum": "2026-12-08T04:37:18.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/5/S/p/S/v/XFRqnqHysaPXk1b7wTYJhA18aH68G3iDNKaNkSy/6x703x1664x936-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/5/H/V/2/g/4/8m1VtrAMebaSdGPsxs2u2qvWiNstCTnxg72PZSU/0x144x2000x1125-1024x576.webp"
    },
    {
     "titel": "Banksy eert overleden acteur Michael Caine (93) met nieuw kunstwerk",
@@ -1910,6 +1910,24 @@
   ],
   "zeeland": [
    {
+    "titel": "Bietenrooier botst tegen boerenschuur",
+    "normalized": "bietenrooier botst tegen boerenschuur",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ1k1NXJTd1FxV0pKczkxQTB5NG9uTUhYSWowOXRuVmxtZU13ZlQwYWxTdmllVTg5MUI1Q1VGNW9lbS0zRU1Cei02LTFYbVN4djRNcUNOaFMwc19hRWpuNHF6RGN1YUtrckVtOGFhN1JpMVdmcTJ3NGJxZlU0RU9EaU9LU0FqVjFl?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T05:57:27.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Goese college wil bijna 4 ton uitgeven voor 19 parkeerplaatsen, maar krijgt felle kritiek",
+    "normalized": "goese college wil bijna 4 ton uitgeven voor 19 parkeerplaatsen maar krijgt felle kritiek",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQclFmR3dJN1RWbUprMjFDUUtfYnJSVmFwUzNBc0k1UlJXb18wMkI1Ym00NXlwRHltREZqTFhvMFBFUlBqZkdQN2h0aWJGcURfcy1RSVBJaWRZWFRMWDdyYlZ1d2tfZWd2c0JpOElTdmUxV3hhVUVJczAtbThvOGpRUEN3aFU5ZExJMEktSVh3eU9hSWNzUlBtU3BURWlJSG0yeVJnUURrX2c0em5FdkpaX1ZPY292aGlLdnBjeW1MOA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T05:45:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Goedemorgen! Nieuwe reling boulevard Vlissingen, onthulling plaquette treinramp en actie voor Oekraïne",
     "normalized": "goedemorgen nieuwe reling boulevard vlissingen onthulling plaquette treinramp en actie voor oekraine",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTEVQQjhyX2hBNmdpcFZqcDl2MThrSkRsVjZETEM3U1lPVWJRYWt1VjBwcmdLMEZIaEMwdGVSZERUa2gzMFdrcDB1cWNzejQtMm5za2hKUFpkMGpfVml0bUFtQ3ZBZGFxLWJHWWpNWTVaRG96SVhBUnZSZVFDTFhUNlU5bjYzM2FPX2NwRENXeGV4ZjJEX1pkRzk0QnhkZzEtcTREQUlyZUh5RzdDRzBwRUZOZTlFZlpvZG9SMU94SmJDanE5eFJ2ODJNZXAxd2pzUG1LUUI0SldIczhTS2c?oc=5",
@@ -1973,20 +1991,20 @@
     "foto": ""
    },
    {
+    "titel": "Hij strooide met Latijnse namen, ergens tussen het Walchers door",
+    "normalized": "hij strooide met latijnse namen ergens tussen het walchers door",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX241azk0bGxuOVFOMXF6RUFOc2hmal95UXpVUG9TTXEtRDVnX052TXl3YjM3NDFDMGRNcU9ERDdqT1A5c1oyMFN3UVJFYV9hUDh1TDZmSzhqWEphZ1BqejlXSFJNWnBnZmZ2MGxFOFNsa2pWZlZJenV5UGdWUkFjQnhfcVdlc1VuLURiaGRVcjZQQmV5a05kTEFhUnIwVFFiWVduUVR5cWN0bjF2?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-07T18:00:50.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Bekneld slachtoffer bevrijd na instorten schuurgevel door botsing met bietenrooier in Lewedorp",
     "normalized": "bekneld slachtoffer bevrijd na instorten schuurgevel door botsing met bietenrooier in lewedorp",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMkIxWGFUWGF6U244UlkyYzlJZi1hNW9mZVBFQ0laYU0tcTZTWmQ1Z08tRXByUkdLOHA5N2UwWlY3VXRMNmtCRUdicENRNjJXaXRPNkpSS3Jmc1pOVk5CYXdvNmNLaTlVOUF5MUF3Yjc3N0pTUlVQTlJVTzRGdENyWGJHYVJYQ1M2bC1reUdSVGpBdXQxNUdxdFp3SXlfM01Hck1EZEZCNGg5X2duRDVBV09WN2hFTlZoLTRmelF2T0N4VlVMZEhTUUJNbm1IMmpHTEZnbVNBdnFCQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-07T16:37:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Illegaal vuurwerk aangetroffen in gemeente Reimerswaal",
-    "normalized": "illegaal vuurwerk aangetroffen in gemeente reimerswaal",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc3JoOUN0cnloLUhzTU4tdFRJWWR6enRSWUNlWGNmVC1VMFJwZXJDNC02NnJMWml4akVtZ3FKTEY3d2J4MGJzdVZsWF81aUZGM3p0WHlQT1M1NTBHUUgxR1BIWGhsUGxheUFobVRLdUpXLTBmLUk4SFZzaTFUWGV0aDd0Rnp2WTNyZ2VZdVhKaUg1ZkcwQTJXbA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-07T16:31:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2014,15 +2032,6 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFVndlNKMjdzVG9STFBGeFNfTzZtbzFicVdvT0NnWUVtQmhhYXlvSUg4QzNZUVlsTlQzZ2FOR0NRTUxBU19DODB0cTRXT3dIbEQ5ZHAwLUl6NUNrZURVWkxNcm01S3pDNUNlLW5pbnNPeEF1V3RlVGFlSGFnTm9pOVU2TTFxOTRpWTVGMWJrMlJHRTdqc2xVeg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-07T16:06:36.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Westerscheldetunnel richting Borssele afgesloten na ongeval",
-    "normalized": "westerscheldetunnel richting borssele afgesloten na ongeval",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdE9WU3cyVXdlUThpVmlKYTZlOWttcjJvR25mTmp3Q3RLR05ER293NmRUb1MxdUxJUWhtMnhXT19VQlRkX05Sdm05UHY1clVUMjRaN3V3aGFhM3JvN2xhX1gxVzgwaVptdUp2cFp1R1Z5MGtMV1IxNTNhY3I2SmtKZERPLUdQTFViU0ZreTRYZDRMQlVaV3Axc3dEVUF4dkE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-07T16:01:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2169,15 +2178,6 @@
     "datum": "2026-12-06T23:44:47.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Bewoner overleden bij woningbrand Middelburg",
-    "normalized": "bewoner overleden bij woningbrand middelburg",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUxidXc2cFNKQ3l2bmxnUXZkV1hIQWczR3pPWXpPaGp1bzJNQzdUekgybGFpUjJZVk5zak1JaS01WmlrRnFCU3Q2TGo2MXVicEN3UXNWZ09QekJGZDVuWGNOWUx0MnlQNGdXbzVYYjVyMEVaclR6dnU4YlpibjY1LVplTFBiWFM3U3NITA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-06T23:32:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
@@ -2203,7 +2203,7 @@
     "titel": "Flinke files op Brabantse snelwegen door ongelukken: uur vertraging op A58",
     "normalized": "flinke files op brabantse snelwegen door ongelukken uur vertraging op a58",
     "link": "https://www.omroepbrabant.nl/nieuws/6037760/flinke-files-op-brabantse-snelwegen-door-ongelukken-uur-vertraging-op-a58",
-    "samenvatting": "Ongelukken zorgen dinsdagochtend voor flinke files op de Brabantse snelwegen. Op de A58 richting Tilburg moet verkeer rekening houden met ongeveer een uur file. Ook op de A2 van Maastricht richting Eindhoven is de vertraging door een ongeluk een half uur.&nbsp; &#xD;&#xA; Op de A58 is een ongeluk ge",
+    "samenvatting": "Ongelukken zorgen dinsdagochtend voor flinke files op de Brabantse snelwegen. Op de A58 richting Tilburg moet verkeer rekening houden met ongeveer een uur vertraging. Ook op de A2 van Maastricht richting Eindhoven was er vertraging door een ongeluk.&nbsp; &#xD;&#xA; Op de A58 is een ongeluk gebeurd,",
     "datum": "2026-12-08T06:20:51.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMTM5MDktMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0wNWhVRGVKTmFUY3V4OWJMZ1BjUWlVcVNZa0dSOWxwOVllTlR2dmVFRHFnJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
@@ -2580,6 +2580,15 @@
     "foto": ""
    },
    {
+    "titel": "Afgelopen week 14 meldingen van de gemeente over onder meer bouw in Borsele",
+    "normalized": "afgelopen week 14 meldingen van de gemeente over onder meer bouw in borsele",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnhrdHF4QTJORm1ITWJ6MHlxX3J3ZUhsazB2SC1yT1JGbm9ZTGd0R1pCZHE4TGlGaTRyZ296MHJJZENSTUt5LUJ1WDRBX1FSRk1teDVCck9RZE9XaE52VV9uOVJCMHF6SENTMVU3dmVpTGNvb25BMVNZZUphTXF1RDVUemRXNFdxeGU2MGZ4MUtRUXgwaUZjaEw2THJrSGxET1F0cTdwdW9CRm1xX3F6UA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-25T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Afvalcontainers vastgevroren: niet alle containers geleegd in Borsele, gemeente heeft tips",
     "normalized": "afvalcontainers vastgevroren niet alle containers geleegd in borsele gemeente heeft tips",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY0pHSEdZY0dxdzl2bVNkWFgwbl9sY1I4dDhfZ2UyazdJSlJQMjFlQ1R2U3pQd1Z0c1p0d3dvU0Jud2EyRm9JcjVTaGtSbXAzNWxHOW9qTExLY0RtXzhLNTl3LXhGQjVLRmoyVEoxWFF2Z0VCVWp3ZUxuQnFTMGVacjdfTTMtT3ZQdnQ1cmRqd0xLcmkzSE5xbjBXTUdBNk5DaVNpMUJZRHhhRkVIdEwybjhJSUplQkhMYlAtUC1fYjdSUQ?oc=5",
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMjc2bElyMFZ4dFAxd004bGR3QXpTVENqN1NkWVlIZE1Pell1WXBqaWhNTVVvZldtbW5SMHJHcWtodWpzYTR1MjBDdHk3UG9BX1dwckRvci1qeGhheDlTVVdYNkJrSFREM0M0Z3BEbzBhSEVlWk5Udk9id0ZJWlY1Rmo5MEhHbk15YV83aGNGSGQ2Y2ZNSmVyLVlrbm9nNkpHR3I2dHppcFJRTzRtRFdUU2h3X3B5cHN4MkswekZDODI?oc=5",
     "samenvatting": "",
     "datum": "2026-11-05T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "PRO Borsele niet blij met burgemeester: 'Raad hoort dit niet via de media te vernemen'",
-    "normalized": "pro borsele niet blij met burgemeester raad hoort dit niet via de media te vernemen",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXE2UHRrNFh1Um1mX085MVRpRVZfTk5HRHhxX2VzaVpHdFpucDNYdVllNkJVSmVMRlNMRHI3QjA2TG0xWDA4Q0tySTY0c3Z3ZjBVeFZrM2dycmVOTUpoV2ktdWZQVWg5UDVYVjRLb3ozWF9JN1RFb3BJSmVjblZwVGYyMzZtcEs3cEI3TFctOWtyQ3Bxb19mc3kwSnJBX2pkR3JBcG5uUEhGU0pmcVNuR0tKRDdYc2NnMFZnb1NYU0QyUnE3UDA0?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-02T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2953,6 +2953,15 @@
   ],
   "roosendaal": [
    {
+    "titel": "Ongeval met letsel op Borchwerf in Roosendaal",
+    "normalized": "ongeval met letsel op borchwerf in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHNKenlvMFctSHZseUVkOWxHWHhmalBLWHJDTTBHeG50eHAzTXRWdmFvVTNESHl4R0lrVFNxX3pjZlQ2bHJmaUF5MngtUEZOaTI2VTF4enVLaDhidkRTd3Bvb21wX3ZDRU9HbVRIaGlidUhuUDZCZUpsNDBaQzgyVUJmZFk2VDZVd3dyRzltYWsxM2xra0RDbE9vb1pUYVVZVFQw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T07:39:20.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Informatiepunt Digitale Overheid",
     "normalized": "informatiepunt digitale overheid",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQczRGRVUtUFcyaXo3blRHMmMxMG0wOE1pd2FLRTRoTEhqMkxiOWdpbUJuV2VJN0lJc0VoOExPZ0wwOFZsNFNqY0Q4Y3AycTdBcXlJdXFkbnJzY0xTWXR1WUNVcnFidF82VVYycDJxbXM5OExfSGNyS3RzUE80ZS1rWC1OZkpualJ0RUNsLVpzSHBXV0VDS3U4YzhxSQ?oc=5",
@@ -2994,15 +3003,6 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMGRyZE4zX01PYkJmRGkyRTNHakMxSmF0S1d6d3llai1lQkhUV1NIdXZkMEZsMTRKenUxTVhxS2NtaVNPc1lSU2ZIT3QyUmFyLWdfbHMzRmFvQ2ItWGFNRlROVjdQcWVlay1vTkFYd2ZKdENLZER4ejBHSlFzYUlaLWZSOXdfcWpseUhvdXl6QzEteUwzMEktblFVd3pvQW9CQzBHcVRXcnNkN3lRRXV4dEJiVTR5dw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-07T16:16:24.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Ongeval met letsel op A58 in Roosendaal",
-    "normalized": "ongeval met letsel op a58 in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWDVEYjNRZHAydmVpNzcyc1dHUEdnSW5GSElYaU5VR0FZQTVEUnpZT3VBdTdEX2NSc090LTBKemVfQi0yZWVxOEthVVJ0akpwbUQzODFhLXlKamVubWs2MkhhZThydkdJbmZBMjdvZUl2dkVOa2JTbTR1ZGhzcHBUWC1VVWNXMjVYVThBRjBrWGk0UExfUGJXUTVNNA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-07T16:01:34.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3135,7 +3135,7 @@
    {
     "titel": "Tim (9) en Luuk (13) leven de komende weken op de schaatsbaan van Roosendaal on Ice: ‘Leuk om langs alle schaatsbanen te gaan’",
     "normalized": "tim 9 en luuk 13 leven de komende weken op de schaatsbaan van roosendaal on ice leuk om langs alle schaatsbanen te gaan",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV2d0Q3ZGd0tadU1sWVBYc0MwYlo2MVFET01wV1BROTRmYjJfandXUWxuazhIWHcwOG83cE1XR1FZMzVKMzhLYnFGZC1LOUhNeEo1QkhSYTFYd0VhZTFFS2lMaWpsTXJweUMwbTZXbjQ3QnJ4U19YZ2NwTmpudVoyRlRGdjhDallZTVNFRFVqNDJxYmRpVG5qdDJNN3A4Yi1ZbE5IZ2lBOTJ5LWhHeV9QSURZd2dSVWtPRFowa0xFWUZIeVVidGtBelZGem9iUHhEcW52cHM2cXRkZzRibU5HMDBNa3N5SHZtOHk1bDBkaw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNb3p4MVZMYU0tQ1lQT1hnRlVjbWVCSThRLUk2Mmx2S195U1FsSUJJTW5JNlhiczB0S1ZTNU9ObjJQNzJQQzRTSXBqa3FMZGwyMlJuSHJFMm1DMC0zVDBwTFRKVFlQMTdoSE1naEZteWxDSHFxRE5YWjFQTGJpMjNCYVRHVEQxenhXdUxCTmZyTmJqdnMtQ2RtYjNDclJ4dkpjc0dfaXpCZ29vSktJZUJDdFJXNUt1V2Mzdm9YYjF4bjJSZElQUUVQdDdmU09BTHdMRngtWWRNUkFXVWhlZ0RqMURtUGo5VGp0cVBVVEV5RTY5SVRINEFR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T18:31:09.000Z",
     "bron": "Google Nieuws",
@@ -3162,18 +3162,9 @@
    {
     "titel": "Avans gaat weg en Hogeschool Zeeland neemt Ad-Academie over, maar hoe nu verder? ‘Aan HZ zal zeker huur gevraagd worden’",
     "normalized": "avans gaat weg en hogeschool zeeland neemt ad academie over maar hoe nu verder aan hz zal zeker huur gevraagd worden",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOR1o2eVdJeUhUYUNrUTlDUDM0YVI0WTNFSEFQMURyTVZIaVlWcUVHTkhMSWpyQllJQnkzWUFxQmxENi1YZm15VFMzM3ZvTnVpR2pMQXN4R2pNaUtIanhiaktVNFpnaG1ZcHlDVEFLNWtxUElZMXVEelczZXVpWE9UanVnOEVXQU9mNUdtSFJDQ0N6Y0lCaU1nLXp2M1N2cmhVOE5uR0ktc25wUGt0alVVdWFYVkF6Z3Jrdmw3UzRHX3V2RUwxUmpsU2FrUlBLQTdRWXpGbS1XYnBsdTAydzhCaTZ6bU9wdlJ6a0lj?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOX05EUzZVUFg5S050ZDlPN01iUkR6SHg3bVNNSnYwbTg3aWlaQ2c1cnpiT0ZCcXZtX1VaTk9OWEVzQWxWcEdab0FHU3NEMy1FS1BQRm1PVFZxTGdDUmNRNzRrOUs1UzRwRUkzb1JxT3NiU1pzY2pPam1HLVFVZ3V1VWFZQ01mMHNVTnl5VkpZVmU3eHlmUnc3a2VzS3dLYktBVUFibklXcHQxcE03R1pjdnctVWFyZ3dQRExxT05iQkpTcU5kSGU5WDd2OTMtd3dvaEsza1RkZmg0cEIwTlBETGhDZ0JUMTV3X0ZWTnJwS25wcnc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T08:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Richard wil na het concert gezellig naborrelen, maar het café is dicht: dan grijpt hij de telefoon",
-    "normalized": "richard wil na het concert gezellig naborrelen maar het cafe is dicht dan grijpt hij de telefoon",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZ0pVNUMwM21WMnR4QkpRR3RNWnF0YkFrR2wxV1hMamFvV21GSjBVem1YRTZGdmxpNVBheENuTGdVdmNreHVnT0ZPODFzSG05bXRNQWJDbXd4UkJqc1pKN2o4anZnWFNkaEVkZnU3TEJPeHh4OHk3NzVUdFNhajFxc2hlcU1ocUNPQXp6ellabE5mX3ZhUFBRS0g1YXJIeDVzY0F0SE5fbUJEbW5rMWdmWmFrS252SWVCMjBTSjlJRkVtektLN0hNalNWZG53VmVPaWZOSmZiY2Z6QQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3219,6 +3210,15 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOODh1TkZyanhvTVo0TmRIRzFfWEtKcm1MYkYwMXI3MU92cDR0ZEJiQlVqN0U5dHZPbmtSa25SQWN4SmMwSkNXRmM4SXBIaWQ0TjhjOVplX01kWmk2cjAyNC11U1dlcXpTbk9aaEw4dEVVU3VZdHd6SWtSb0c0cVJBaDBsdjhjajF2MXdxd0Q1N1NyaE5tMHZDMXVNMTllVFRjbW9xNVptcXl2d2RBWUQyQjZ5Q3BPLTlW?oc=5",
     "samenvatting": "",
     "datum": "2026-12-04T13:54:03.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Josse De Maesschalck blikt met eindejaarsvoorstelling terug op 2026 in Essen",
+    "normalized": "josse de maesschalck blikt met eindejaarsvoorstelling terug op 2026 in essen",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaWdqRWR1aHdrcXBqQkRrWUVJZFhhZ3REYzNqVy1sNjE5bGlEZ1prdXpVTlZZMlByMHA0ZWl2SkxYN290bFl2YzVHZ1NhaHBfWmlIZTNaOVBVbjJkb3M4UzdTcWVSSWIyak5uZEFVMW5rR2JWTEJ1bWF6OHZ6YVRKanViX0lMcmozOHhmUnI0Q0d3YW5NTWlOZ0poTGpkODA3Z1BWREVSYnRhdlRYc1VFajhuOUhoV1ZxeVUtX3B3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-04T13:06:32.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
