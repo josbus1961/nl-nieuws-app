@@ -1,8 +1,53 @@
 {
- "gegenereerd": "2026-12-08T12:15:50.787Z",
+ "gegenereerd": "2026-12-08T12:41:15.809Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Kinderen van beruchte mommy-influencer Ruby Franke spreken voor het eerst over hun angst",
+    "normalized": "kinderen van beruchte mommy influencer ruby franke spreken voor het eerst over hun angst",
+    "link": "https://www.rtl.nl/boulevard/artikel/5669451/kinderen-ruby-franke-vrezen-vrijlating-moeder",
+    "samenvatting": "Ruim drie jaar na de arrestatie van de Amerikaanse mommy-influencer Ruby Franke (44) spraken haar twee jongste kinderen zich voor het eerst publiekelijk uit. Tijdens een hoorzitting in de Amerikaanse staat Utah pleitten Eve (13) en Russell (15) maandag tegen de vervroegde vrijlating van hun moeder e",
+    "datum": "2026-12-08T12:40:18.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/ANP-577938958.jpg?itok=EJp11UoV&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Transportvliegtuig terug naar Eindhoven na mislukte landingspoging Soesterberg",
+    "normalized": "transportvliegtuig terug naar eindhoven na mislukte landingspoging soesterberg",
+    "link": "https://www.nu.nl/binnenland/6419182/transportvliegtuig-terug-naar-eindhoven-na-mislukte-landingspoging-soesterberg.html",
+    "samenvatting": "Een transportvliegtuig van het type C-130 Hercules heeft dinsdag vanwege dichte mist niet kunnen landen op het voormalige militaire vliegveld Soesterberg. De landing was voor later op de middag gepland, maar was vanwege de weersverwachting vervroegd.",
+    "datum": "2026-12-08T12:29:09.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/tv6xyxka86me_sqr256/494/0/784/784/transportvliegtuig-terug-naar-eindhoven-na-mislukte-landingspoging-soesterberg.jpg"
+   },
+   {
+    "titel": "Podcast De Dag: de mannen die in Overasselt op moordmissie waren",
+    "normalized": "podcast de dag de mannen die in overasselt op moordmissie waren",
+    "link": "https://nos.nl/l/2642877",
+    "samenvatting": "In Arnhem is de rechtszaak gestart tegen de grote groep gewapende mannen die op 1 september door Overasselt trok. Justitie-redacteur Remco Andringa maakte op basis van stukken uit het strafdossier een grote reconstructie van wat er die dag is gebeurd én wat daaraan voorafging. Luisteren? Deze afleve",
+    "datum": "2026-12-08T12:26:21.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/H/F/N/8/9/yjC7m9huYPv6Nv1sECj4qgZjG4UjzKjKthopBHv/0x0x1920x1080-1024x576.webp"
+   },
+   {
+    "titel": "Oproep | Hoe ga jij om met een strenger thuiswerkbeleid?",
+    "normalized": "oproep hoe ga jij om met een strenger thuiswerkbeleid",
+    "link": "https://www.nu.nl/nujij/6419176/hoe-ga-jij-om-met-een-strenger-thuiswerkbeleid.html",
+    "samenvatting": "VodafoneZiggo, Booking.com, ABN AMRO: steeds meer bedrijven verplichten hun werknemers een aantal dagen per week op kantoor te werken. Wie vaker op kantoor werkt, zou productiever zijn. Heeft jouw werkgever de regels ook aangescherpt? Hoe ga jij daarmee om? Voor een artikel horen we graag je verhaal",
+    "datum": "2026-12-08T12:20:36.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/owbxtbxa5ufs_sqr256/875/0/4001/4001/hoe-ga-jij-om-met-een-strenger-thuiswerkbeleid.jpg"
+   },
+   {
+    "titel": "Politie doorzoekt opnieuw woning Jan G. op eerste dag rechtszaak Overasselt",
+    "normalized": "politie doorzoekt opnieuw woning jan g op eerste dag rechtszaak overasselt",
+    "link": "https://nos.nl/l/2642870",
+    "samenvatting": "De politie doet opnieuw onderzoek in de woning van Jan G. Die woning werd in de nacht van maandag op dinsdag 1 september belaagd door een groep gemaskerde mannen. Een beveiliger die voor het pand stond, werd doodgeschoten. Vervolgens opende de groep het vuur op politie, die was toegesneld. De politi",
+    "datum": "2026-12-08T12:17:28.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/9/k/C/V/G/vMPd8SW8DcMCVHQCuxGjAjMGyNMjcgMAEUrdQgD/8x110x2032x1143-1024x576.webp"
+   },
    {
     "titel": "Danny Froger zocht hulp bij hypnotherapeut vanwege mentale klachten: 'Ik stond te huilen voor de deur'",
     "normalized": "danny froger zocht hulp bij hypnotherapeut vanwege mentale klachten ik stond te huilen voor de deur",
@@ -33,11 +78,11 @@
    {
     "titel": "Krokodil bijt toerist en laat niet meer los: omstanders grijpen in",
     "normalized": "krokodil bijt toerist en laat niet meer los omstanders grijpen in",
-    "link": "https://www.rtl.nl/nieuws/buitenland/video/9e0fcd4b-bbd1-4b94-9fcb-f92f4783da59/krokodil-bijt-toerist-en-laat-niet",
+    "link": "https://www.rtl.nl/nieuws/buitenland/video/5073837a-a6f8-4cc6-b491-44872f00219c/krokodil-bijt-toerist-en-laat-niet",
     "samenvatting": "Een Canadese toerist kwam in de zee bij zijn hotel in Mexico een angstaanjagende verrassing tegen. Hij werd aangevallen door een krokodil, en raakte verzeild in een heftige worsteling.",
     "datum": "2026-12-08T12:08:15.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=9e0fcd4b-bbd1-4b94-9fcb-f92f4783da59"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/crocgiffinal-ezgif.com-optimize.gif?itok=faJICPn5&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Extreemrechts AfD levert eerste deelstaatspremier: Saksen-Anhalt heeft primeur",
@@ -58,13 +103,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/ING_leeuw.jpg?itok=fX-Oefbd&amp;offsetX=20&amp;offsetY=87&amp;cropWidth=1003&amp;cropHeight=564&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Ophef in Frankrijk na dood vrouw die uur in de wacht stond tijdens noodoproep",
-    "normalized": "ophef in frankrijk na dood vrouw die uur in de wacht stond tijdens noodoproep",
-    "link": "https://www.nu.nl/buitenland/6419173/ophef-in-frankrijk-na-dood-vrouw-die-uur-in-de-wacht-stond-tijdens-noodoproep.html",
+    "titel": "Franse student overleden na uur in wacht tijdens noodoproep: 'Help mij alsjeblieft'",
+    "normalized": "franse student overleden na uur in wacht tijdens noodoproep help mij alsjeblieft",
+    "link": "https://www.nu.nl/buitenland/6419173/franse-student-overleden-na-uur-in-wacht-tijdens-noodoproep-help-mij-alsjeblieft.html",
     "samenvatting": "Een 28-jarige Franse student is overleden nadat ze een uur in de wacht was gezet toen ze belde naar het medische noodnummer. Justitie heeft een onderzoek geopend naar het incident na een klacht van haar ouders.",
     "datum": "2026-12-08T12:02:30.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hj0xhyeaa77l_sqr256/156/0/2835/2835/ophef-in-frankrijk-na-dood-vrouw-die-uur-in-de-wacht-stond-tijdens-noodoproep.jpg"
+    "foto": "https://images.nu.nl/m/hj0xhyeaa77l_sqr256/156/0/2835/2835/franse-student-overleden-na-uur-in-wacht-tijdens-noodoproep-help-mij-alsjeblieft.jpg"
    },
    {
     "titel": "Belgische politie mag zelf rijbewijs innemen bij telefoongebruik achter het stuur",
@@ -85,13 +130,13 @@
     "foto": "https://images.cdn.nos.nl/5/p/V/S/5/C/zmMmYn5SyZWUsn3e52MDdh8nQocnKVfMyVgtiT/0x50x960x540-960x540.webp"
    },
    {
-    "titel": "Herman van der Zandt komt met dagelijkse taalquiz",
-    "normalized": "herman van der zandt komt met dagelijkse taalquiz",
-    "link": "https://www.rtl.nl/boulevard/artikel/5669461/herman-van-der-zandt-komt-met-dagelijkse-taalquiz",
-    "samenvatting": "Herman van der Zandt gaat vanaf 4 januari een dagelijkse taalquiz presenteren op NPO 1. In De taalmeesters stellen bekende Nederlanders samen met een familielid of vriend hun taalgevoel op de proef. Onder meer Froukje, Dione de Graaff, Roel Maalderink, Coen Verbraak en Orgel Joke komen langs.",
+    "titel": "Herman van der Zandt presenteert nieuwe dagelijkse taalquiz",
+    "normalized": "herman van der zandt presenteert nieuwe dagelijkse taalquiz",
+    "link": "https://www.rtl.nl/boulevard/artikel/5669461/herman-van-der-zandt-presenteert-nieuwe-dagelijkse-taalquiz",
+    "samenvatting": "Herman van der Zandt (52) gaat vanaf 4 januari een dagelijkse taalquiz presenteren op NPO 1. In 'De taalmeesters' stellen bekende Nederlanders samen met een familielid of vriend hun taalgevoel op de proef. Onder meer Froukje (25), Dione de Graaff (57), Coen Verbraak (61) en Orgel Joke (77) komen lan",
     "datum": "2026-12-08T12:00:00.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP081226086-1.jpg?itok=0F6BiQnu&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/11/19/ANP-543285707.jpg?itok=D1UMo8Pc&amp;offsetX=0&amp;offsetY=78&amp;cropWidth=1997&amp;cropHeight=1123&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
     "titel": "Gemeenten, provincies en waterschappen vragen om landelijke aanpak pfas",
@@ -124,7 +169,7 @@
     "titel": "UEFA geeft Twente 73.000 euro boete voor bekergooien en vuurwerk",
     "normalized": "uefa geeft twente 73 000 euro boete voor bekergooien en vuurwerk",
     "link": "https://www.rtl.nl/nieuws/sport/artikel/5669458/uefa-geeft-twente-73000-euro-boete-voor-bekergooien-en-vuurwerk",
-    "samenvatting": "De Europese voetbalbond UEFA heeft FC Twente twee boetes van in totaal 73.000 euro opgelegd vanwege wangedrag van de supporters. Dat heeft de club uit Enschede dinsdag bekendgemaakt. Het gaat om een boete van 45.000 euro voor het gooien van bekers en 28.000 euro voor het afsteken van vuurwerk.",
+    "samenvatting": "De Europese voetbalbond UEFA heeft FC Twente twee boetes van in totaal 73.000 euro opgelegd vanwege wangedrag van de supporters. Dat heeft de club uit Enschede dinsdag bekendgemaakt. Supporters gooiden bekers vanuit het uitvak en staken vuurwerk af.",
     "datum": "2026-12-08T11:56:35.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP081226089-1.jpg?itok=85gIhcWM&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
@@ -227,54 +272,36 @@
     "datum": "2026-12-08T11:03:30.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP081226078-1.jpg?itok=Z0vMfWKL&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Artsen zonder Grenzen: voedselcrisis in Sudan verslechtert, 'er is niets te eten'",
-    "normalized": "artsen zonder grenzen voedselcrisis in sudan verslechtert er is niets te eten",
-    "link": "https://nos.nl/l/2642856",
-    "samenvatting": "Vanaf half mei tot eind oktober zijn in een ziekenhuis in Zuid-Darfur in Sudan 149 kinderen gestorven aan ondervoeding. In augustus waren dat er alleen al 45, schrijft Artsen zonder Grenzen (AzG) in een persbericht. Kinderen die herstellen van ondervoeding, keren volgens AzG vaak alsnog ernstig onde",
-    "datum": "2026-12-08T11:02:57.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/F/u/L/d/i/5ZYRFeeXQrm6bxMpxBaJad7xJBQL8NaRdP9rgxt/8x170x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Sjoerd van Ramshorst kijkt positief terug op thuisbevalling van vrouw Jasmijn: 'Het ging allemaal zo snel'",
-    "normalized": "sjoerd van ramshorst kijkt positief terug op thuisbevalling van vrouw jasmijn het ging allemaal zo snel",
-    "link": "https://www.rtl.nl/boulevard/video/video/55c344a1-4de9-453e-9081-28d02c15b66f/sjoerd-van-ramshorst-kijkt-positief",
-    "samenvatting": "Sjoerd van Ramshorst (40) kijkt met een goed gevoel terug op de thuisbevalling van zijn vrouw Jasmijn. Hoewel hij het vooraf spannender vond dan de eerste bevalling in het ziekenhuis, ging alles zo snel dat hij nauwelijks tijd had om erover na te denken.",
-    "datum": "2026-12-08T10:57:15.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=55c344a1-4de9-453e-9081-28d02c15b66f"
-   },
-   {
-    "titel": "Op deze datum maakt Martine van Os haar opvolger bij Tijd voor MAX bekend",
-    "normalized": "op deze datum maakt martine van os haar opvolger bij tijd voor max bekend",
-    "link": "https://www.rtl.nl/boulevard/artikel/5669439/deze-datum-opvolger-martine-van-os-tijd-voor-max",
-    "samenvatting": "Na ruim 2900 uitzendingen zwaait Martine van Os (69) op 17 december af als presentator van 'Tijd voor MAX'. Het is tijd voor iets nieuws, vindt de presentator. Wie het stokje van Martine overneemt, blijft nog heel even geheim.",
-    "datum": "2026-12-08T10:55:38.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2025/07/13/WhatsApp%20Image%202025-07-13%20at%2013.50.43.jpeg?itok=FARn5Qs2&amp;offsetX=0&amp;offsetY=83&amp;cropWidth=1598&amp;cropHeight=899&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Nieuwe functie WhatsApp: gesprek op pauze bij verdenking scam",
-    "normalized": "nieuwe functie whatsapp gesprek op pauze bij verdenking scam",
-    "link": "https://www.rtl.nl/nieuws/economie/artikel/5669434/whatsapp-scam-waarschuwing-ai-model-opletten",
-    "samenvatting": "Berichtendienst WhatsApp gaat met behulp van AI berichtjes van oplichters opsporen. Eenmaal gedetecteerd, wordt de chat gepauzeerd en de ontvanger gewaarschuwd. Die heeft dan de tijd om rustig te checken of het inderdaad om een poging tot oplichting gaat of toch een echte Nigeriaanse prins.",
-    "datum": "2026-12-08T10:51:00.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/ANP-576850164.jpg?itok=wkqFsXrZ&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "OM verdenkt man (22) van verkrachten en doden vrouw uit Venlo",
-    "normalized": "om verdenkt man 22 van verkrachten en doden vrouw uit venlo",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5669438/om-verdenking-verkrachting-doodslag-vrouw-venlo",
-    "samenvatting": "Het Openbaar Ministerie verdenkt de 22-jarige Garsel D. uit het Limburgse Tegelen ervan dat hij een 40-jarige vrouw uit Venlo niet alleen om het leven heeft gebracht, maar ook heeft verkracht. Haar lichaam werd eind augustus gevonden langs de Maas.",
-    "datum": "2026-12-08T10:49:41.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/maas%20%281%29.jpg?itok=Ulg0xT6v&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Transportvliegtuig terug naar Eindhoven na mislukte landingspoging Soesterberg",
+    "normalized": "transportvliegtuig terug naar eindhoven na mislukte landingspoging soesterberg",
+    "link": "https://www.nu.nl/binnenland/6419182/transportvliegtuig-terug-naar-eindhoven-na-mislukte-landingspoging-soesterberg.html",
+    "samenvatting": "Een transportvliegtuig van het type C-130 Hercules heeft dinsdag vanwege dichte mist niet kunnen landen op het voormalige militaire vliegveld Soesterberg. De landing was voor later op de middag gepland, maar was vanwege de weersverwachting vervroegd.",
+    "datum": "2026-12-08T12:29:09.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/tv6xyxka86me_sqr256/494/0/784/784/transportvliegtuig-terug-naar-eindhoven-na-mislukte-landingspoging-soesterberg.jpg"
+   },
+   {
+    "titel": "Podcast De Dag: de mannen die in Overasselt op moordmissie waren",
+    "normalized": "podcast de dag de mannen die in overasselt op moordmissie waren",
+    "link": "https://nos.nl/l/2642877",
+    "samenvatting": "In Arnhem is de rechtszaak gestart tegen de grote groep gewapende mannen die op 1 september door Overasselt trok. Justitie-redacteur Remco Andringa maakte op basis van stukken uit het strafdossier een grote reconstructie van wat er die dag is gebeurd én wat daaraan voorafging. Luisteren? Deze afleve",
+    "datum": "2026-12-08T12:26:21.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/H/F/N/8/9/yjC7m9huYPv6Nv1sECj4qgZjG4UjzKjKthopBHv/0x0x1920x1080-1024x576.webp"
+   },
+   {
+    "titel": "Politie doorzoekt opnieuw woning Jan G. op eerste dag rechtszaak Overasselt",
+    "normalized": "politie doorzoekt opnieuw woning jan g op eerste dag rechtszaak overasselt",
+    "link": "https://nos.nl/l/2642870",
+    "samenvatting": "De politie doet opnieuw onderzoek in de woning van Jan G. Die woning werd in de nacht van maandag op dinsdag 1 september belaagd door een groep gemaskerde mannen. Een beveiliger die voor het pand stond, werd doodgeschoten. Vervolgens opende de groep het vuur op politie, die was toegesneld. De politi",
+    "datum": "2026-12-08T12:17:28.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/9/k/C/V/G/vMPd8SW8DcMCVHQCuxGjAjMGyNMjcgMAEUrdQgD/8x110x2032x1143-1024x576.webp"
+   },
    {
     "titel": "Hercules-toestel landt toch niet op vliegveld Soesterberg door slecht zicht",
     "normalized": "hercules toestel landt toch niet op vliegveld soesterberg door slecht zicht",
@@ -517,33 +544,6 @@
     "datum": "2026-12-07T14:47:22.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/6kzxamka7rct_sqr256/369/0/2634/2634/om-gelooft-verhaal-dat-bolle-jos-met-verdachte-belde-na-geweld-in-overasselt.jpg"
-   },
-   {
-    "titel": "Podcast De Dag: een politieke partij verbieden?",
-    "normalized": "podcast de dag een politieke partij verbieden",
-    "link": "https://nos.nl/l/2642744",
-    "samenvatting": "Wordt de AfD verboden? Die vraag ligt deze week op tafel in Duitsland, nu de partij voor het eerst een deelstaatpremier zou kunnen gaan leveren in Saksen-Anhalt. De binnenlandse veiligheidsdienst houdt de AfD al langer in de gaten als mogelijk extreemrechtse partij. De partij zou een bedreiging vorm",
-    "datum": "2026-12-07T14:25:50.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/5/3/G/Y/v/LmUsBJ7mJnCqjnjhZ1PE2oC32ycUxu2geQvjshy/0x0x1920x1080-1024x576.webp"
-   },
-   {
-    "titel": "Auto rijdt winkel tankstation binnen langs de A32, twee doden",
-    "normalized": "auto rijdt winkel tankstation binnen langs de a32 twee doden",
-    "link": "https://nos.nl/l/2642743",
-    "samenvatting": "Bij een tankstation langs de A32 bij Oldeholtwolde (Friesland) is een auto de winkel in gereden. Twee mensen zijn omgekomen. Het gaat om de bestuurder van het voertuig en een bezoeker van de winkel, meldt de politie. Rond 14.10 uur kreeg de politie een melding van het incident. De politie meldde eer",
-    "datum": "2026-12-07T14:22:37.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/7/N/v/M/e/m1AUxKqS6NhxiVkBTpmwFVueRwzMVh5wRbMZd7L/6x245x1296x729-1024x576.webp"
-   },
-   {
-    "titel": "Ontwerptekeningen Efteling in doos overgedragen aan historisch centrum",
-    "normalized": "ontwerptekeningen efteling in doos overgedragen aan historisch centrum",
-    "link": "https://www.nu.nl/binnenland/6419072/ontwerptekeningen-efteling-in-doos-overgedragen-aan-historisch-centrum.html",
-    "samenvatting": "Architectuurtekeningen van onder meer het Efteling Hotel zijn overgedragen aan het Brabants Historisch Informatie Centrum (BHIC) in Den Bosch. Ontwerper Wilco Meeuwis stuurde de tekeningen van zowel gerealiseerde als nooit uitgevoerde ontwerpen op in een houten doos.",
-    "datum": "2026-12-07T14:12:50.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/u0oxjfxaz1w4_sqr256/1071/0/7086/7086/ontwerptekeningen-efteling-in-doos-overgedragen-aan-historisch-centrum.jpg"
    }
   ],
   "buitenland": [
@@ -1002,6 +1002,15 @@
   ],
   "economie": [
    {
+    "titel": "Dieselprijs zakt naar 2,35 euro, terwijl gasprijs weer oploopt",
+    "normalized": "dieselprijs zakt naar 2 35 euro terwijl gasprijs weer oploopt",
+    "link": "https://www.nu.nl/economie/6419174/dieselprijs-zakt-naar-235-euro-terwijl-gasprijs-weer-oploopt.html",
+    "samenvatting": "De landelijke adviesprijs voor een liter diesel is verder gedaald naar 2,350 euro, meldt consumentencollectief UnitedConsumers dinsdag. Maandag zakte de prijs voor het eerst sinds half juli al onder de grens van 2,40 euro.",
+    "datum": "2026-12-08T12:38:52.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/a23xbtcavm29_sqr256/1542/0/3524/3524/dieselprijs-zakt-naar-235-euro-terwijl-gasprijs-weer-oploopt.jpg"
+   },
+   {
     "titel": "Luchtvaartmaatschappijen zien winst teruglopen door dure kerosine",
     "normalized": "luchtvaartmaatschappijen zien winst teruglopen door dure kerosine",
     "link": "https://www.nu.nl/economie/6419167/luchtvaartmaatschappijen-zien-winst-teruglopen-door-dure-kerosine.html",
@@ -1261,18 +1270,36 @@
     "datum": "2026-12-06T12:42:08.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/xjxxrnxaji4b_sqr256/1665/0/3335/3335/meta-verwijdert-anderhalf-miljoen-accounts-van-australische-kinderen.jpg"
-   },
-   {
-    "titel": "Werknemers Mercedes-Benz gaan langer werken zonder loonsverhoging",
-    "normalized": "werknemers mercedes benz gaan langer werken zonder loonsverhoging",
-    "link": "https://www.nu.nl/economie/6418953/werknemers-mercedes-benz-gaan-langer-werken-zonder-loonsverhoging.html",
-    "samenvatting": "Werknemers van Mercedes-Benz gaan 2,5 uur per week extra werken zonder daarvoor extra loon te krijgen. In ruil daarvoor houdt het concern alle Duitse productielocaties open en heeft het investeringen in fabrieken toegezegd.",
-    "datum": "2026-12-06T12:08:12.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/46mxhliahh1w_sqr256/1154/5/5465/5465/werknemers-mercedes-benz-gaan-langer-werken-zonder-loonsverhoging.jpg"
    }
   ],
   "sport": [
+   {
+    "titel": "NEC reist zonder Schreuder af naar Armenië: trainer ontbreekt om privéredenen",
+    "normalized": "nec reist zonder schreuder af naar armenie trainer ontbreekt om priveredenen",
+    "link": "https://www.nu.nl/voetbal/6419179/nec-reist-zonder-schreuder-af-naar-armenie-trainer-ontbreekt-om-priveredenen.html",
+    "samenvatting": "NEC reist dinsdag zonder Dick Schreuder naar Armenië voor het Europa League-duel met Ararat-Armenia. De trainer ontbreekt vanwege privéomstandigheden.",
+    "datum": "2026-12-08T12:28:50.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/8pqx385aac9y_sqr256/419/0/2358/2358/nec-reist-zonder-schreuder-af-naar-armenie-trainer-ontbreekt-om-priveredenen.jpg"
+   },
+   {
+    "titel": "Weghorst, Van Rooij en Adelgaard tot de winterstop uitgeschakeld bij FC Twente",
+    "normalized": "weghorst van rooij en adelgaard tot de winterstop uitgeschakeld bij fc twente",
+    "link": "https://www.nu.nl/voetbal/6419183/weghorst-van-rooij-en-adelgaard-tot-de-winterstop-uitgeschakeld-bij-fc-twente.html",
+    "samenvatting": "Wout Weghorst, Bart van Rooij en Aske Adelgaard komen tot de winterstop niet in actie voor FC Twente. De drie spelers kampen met blessures.",
+    "datum": "2026-12-08T12:25:28.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/dgqx5r3awe5u_sqr256/1284/57/3401/3401/weghorst-van-rooij-en-adelgaard-tot-de-winterstop-uitgeschakeld-bij-fc-twente.jpg"
+   },
+   {
+    "titel": "Bosz zou weren uitpubliek in Nederland snappen: 'Moeten maatregelen komen'",
+    "normalized": "bosz zou weren uitpubliek in nederland snappen moeten maatregelen komen",
+    "link": "https://nos.nl/l/2642872",
+    "samenvatting": "PSV-trainer Peter Bosz staat niet direct onwelwillend tegenover het voorstel van minister van Weel van Justitie en Veiligheid om bij wedstrijden in het betaald voetbal uitsupporters te weren vanwege de vele vuurwerkincidenten. \"Het mooiste is wanneer er in een stadion ook uitfans bij kunnen zijn, ma",
+    "datum": "2026-12-08T12:17:36.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/p/P/s/F/h/5db24JbNsxSQQKpV2hK35FQ9XWsjTbS6iSsC97/1x1x3216x1809-1024x576.webp"
+   },
    {
     "titel": "De Ligt beleefde zwaarste periode uit zijn leven door blessure: 'Ik kon niet slapen'",
     "normalized": "de ligt beleefde zwaarste periode uit zijn leven door blessure ik kon niet slapen",
@@ -1515,33 +1542,6 @@
     "datum": "2026-12-07T11:39:53.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/H/r/m/7/G/MZSPN4FHrMZC4n6uCL9fVwDrnX4JZncqpEoUo2/1164x87x2736x1539-1024x576.webp"
-   },
-   {
-    "titel": "Oud-Eredivisie-speler Haye neergeslagen in spelerstunnel na duel in Indonesië",
-    "normalized": "oud eredivisie speler haye neergeslagen in spelerstunnel na duel in indonesie",
-    "link": "https://www.nu.nl/voetbal/6419048/oud-eredivisie-speler-haye-neergeslagen-in-spelerstunnel-na-duel-in-indonesie.html",
-    "samenvatting": "Voormalig Eredivisie-speler Thom Haye is zondag na een wedstrijd van zijn Indonesische club Persib Bandung neergeslagen in de spelerstunnel. De middenvelder zegt dat hij van achteren is aangevallen door een speler van tegenstander Persebaya Surabaya.",
-    "datum": "2026-12-07T11:03:12.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/btixsx7aqncm_sqr256/446/0/1079/1079/oud-eredivisie-speler-haye-neergeslagen-in-spelerstunnel-na-duel-in-indonesie.jpg"
-   },
-   {
-    "titel": "Oranjevrouwen vallen bij loting net buiten pot 1 en treffen topland op WK",
-    "normalized": "oranjevrouwen vallen bij loting net buiten pot 1 en treffen topland op wk",
-    "link": "https://www.nu.nl/voetbal/6419044/oranjevrouwen-vallen-bij-loting-net-buiten-pot-1-en-treffen-topland-op-wk.html",
-    "samenvatting": "De Oranjevrouwen zijn terug in de top tien van de FIFA-wereldranglijst. Na het veiligstellen van een WK-ticket steeg het Nederlands elftal naar de negende plaats.",
-    "datum": "2026-12-07T10:48:31.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/5ahxyc8a0oms_sqr256/622/0/4000/4000/oranjevrouwen-vallen-bij-loting-net-buiten-pot-1-en-treffen-topland-op-wk.jpg"
-   },
-   {
-    "titel": "Femke Kok herstelt orde op 500 meter: 'Einde aan zegereeks was opluchting'",
-    "normalized": "femke kok herstelt orde op 500 meter einde aan zegereeks was opluchting",
-    "link": "https://www.nu.nl/schaatsen/6418994/femke-kok-herstelt-orde-op-500-meter-einde-aan-zegereeks-was-opluchting.html",
-    "samenvatting": "Femke Kok herstelde zondag ondanks een rugblessure de orde op de 500 meter. De olympisch kampioene boekte in Heerenveen haar eerste wereldbekerzege van het seizoen. \"Het is onmenselijk dat alleen winnen de afgelopen jaren goed genoeg was voor mij.\"",
-    "datum": "2026-12-07T10:41:40.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/wdvxsdhan92x_sqr256/732/4/3996/3996/femke-kok-herstelt-orde-op-500-meter-einde-aan-zegereeks-was-opluchting.jpg"
    }
   ],
   "cultuur": [
@@ -1928,6 +1928,15 @@
     "foto": ""
    },
    {
+    "titel": "Een perfecte schuimkraag, schoon glas en geen foutje aan de tap: Zeeuwse biertappers gaan de strijd met elkaar aan",
+    "normalized": "een perfecte schuimkraag schoon glas en geen foutje aan de tap zeeuwse biertappers gaan de strijd met elkaar aan",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORkFzMjh4cDNyVHBtSVlqUEl2MElKWGQ1cVc2Y0JIRHpHNkFmbU1YeElwZHR4YmJTbnRQMTVpTzhwbTJwcG1FOHh1X3hfcUJ4djJlZ3hYQWRrWUY4Unp4YzVhUTBvNWNHZGhsSEJMT3FiOVdLNHNQMk43UU40Sm9uWVY3RHlDMkdfUnlScXRFOGZGNnYyV2FLVWJfREpQVmZOdU1CeUZtQmRhdDlTcDJ6eE1nMHBIVkZGMHdyZGRnY2szRzQwdmFhVW9JR0VQQTNPTEp3RWhQcXFxYzdzdzFNcEJHNFBCZw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T11:00:07.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "VVD Zeeland kiest voor mix van ervaring en nieuwkomers; twee Statenleden keren niet terug",
     "normalized": "vvd zeeland kiest voor mix van ervaring en nieuwkomers twee statenleden keren niet terug",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcXdsRFdjeTluR05mWG5iYUdjaExFTUJPZGk1ZVE2UWh0bVZud243b1dDMnhQaWEtZ3FqZmJYYzZjMUx6NUpVN3dteXJYSHY5VWlTLVpvczEzWHdjOWNoNzdSYUZPdVo3SjhDNTBjZWwzTXdURjVMTTFsanRzMWh4ZG1POXhTQTZmQ2otbnV4dGhKSmZMcWVxXzB2QjE3ejFHMWF1RVFjLTF5eVdLMm94aUU2MGtxZndlbUVTaXRBNzQ1U3pRMFdB?oc=5",
@@ -1946,20 +1955,20 @@
     "foto": ""
    },
    {
+    "titel": "Gaat zwembad op Port Greve ooit nog open? Huisjeseigenaren staan lijnrecht tegenover elkaar in de rechtbank",
+    "normalized": "gaat zwembad op port greve ooit nog open huisjeseigenaren staan lijnrecht tegenover elkaar in de rechtbank",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTnJoVUR4U3Z5cWppTUY0ZE94UzFGRUZ2Tm53ZHBDWkh0Qmh3M2JRVXpYOG1GR3hsS1BiYllyRU5LNjc5NEdHLVJWeGtEVmFyTDZqVkpxMUNteWRlSzB5aHRnT3Qta3ZMTXB3OWVQRFhHVGpURnRBZkJDcUZMd0p1V25YYVZVQmtZcm5nclVCVW9tYmdnUzVadWF5NExIMDd3dTVvNjRSMlFSUTRQcXA1MlFDYVR5eDRYd2RQUjRUSGMzcFNHVldycXVZMV8wdVdLSkpxcDlkRWQyVXFtUDJuc1cxLU1iYmUyNFE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T10:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Juridisch topman spreekt Nvidia-baas Huang tegen over Megaspeed",
     "normalized": "juridisch topman spreekt nvidia baas huang tegen over megaspeed",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaC1JNFItbHNad294RnZZcDNsUk10ZVBUX0VUdGZ1VHhYcG1QVnZyNTRPWXhXTFJ0c244X3VlRUJKRkhYc3g3ZjBTME1sWWRwWk8xMTkwbFBiZnhXMmYtOG9WcGg3bG5ydHpITVF3Wlh2NERpVFV6NklLazl5dTd4MDktbmdOXzdHMFBObE9TUVRBU1VQMVhIbDVMRVU?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T09:30:09.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Peter schiet ‘als hobby’ in achtertuin, plots staat arrestatieteam in zijn huis: ‘Je schaamt je kapot’",
-    "normalized": "peter schiet als hobby in achtertuin plots staat arrestatieteam in zijn huis je schaamt je kapot",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNEpMTU9POGNrb283a0RnZDJNY1pDV2tBME1pdEhkZFZvVnRtb2p1WWN1VTQxR3BmY2xMcHpMYWdOVkpyOU1QbEF4aF85eDZCeUlRYnBSYm01cDJBc29meGY5Njh6aUVLNzJNTUprZWhpNU83QmdCZDZHcUptRlBubno0TU8yY2lJcTMwb05MVWlHcEtYSTM0ZXg4aEh4aEhmc19FY1BNZnVvWUxlT0s5Z0FCRXU2ZG15aXhCNHdrVkhLR2lJaTZ6T19iODdUek94OWRWTFI4Z1hFYUNK?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T09:00:47.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2050,33 +2059,6 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0ZxMDVIZlZwbTRxWUc2MHJKZkJtc0hlRDRNX3FHTUZJNHNSUzlRQ08waUZ2ZF95T0pjVUtCYTJaZ1RiZzVCRXIzZlVydXVKY3FiWUNQdXZwZ1VkNUlYWXVvU3QxN1g0TW02a3pHUllWWlc2UGIxU0cwVUNzdFkxbUhSR3BWazRSUTkyNUkteTk0LVZkdHFMSUhUVmxLeDlIaEE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-07T23:05:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Pi de Bruijn (84) maakt band met Vlissingen tastbaar in stoere balustrade: ‘Het past bij de boulevard als geheel’",
-    "normalized": "pi de bruijn 84 maakt band met vlissingen tastbaar in stoere balustrade het past bij de boulevard als geheel",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVzRhOElqMHhmQi0wamN5LU1GMzlWRWEwU0d2VW5LTFhFT2VsRnpvOWVpVXJaT2JBekx3UEo0b0lQandwVHl2SlhIZzM0SjJjLU8yQjN0WTI4UDFZNDI0bE9RRGNXcnBLeUNFNF82Z0xaV2pmS192cGNobVRIa0dkeWNqd2JnMmJ5WlNFNzhCbEZHY0RTbkZaaTVEUUdqZkJ6YTQ3M1RnR0Zuc2Q3SlBtWXVCN0F2ZmNqNGFVTWFYMXJPWS1vczB6VUdoeENsLTlSVEpJLThUaUdxdXZRN2hVVDRR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-07T21:12:42.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Nieuwe boulevardreling Vlissingen moet beleving van de zee versterken",
-    "normalized": "nieuwe boulevardreling vlissingen moet beleving van de zee versterken",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcGdsVVV3YmRJbWFZTnhOOEZ2ZnN6ZnJ2cG9EY2NERy10eFhfQnl5bXZYRllWN2FpRlM5NG1TRDQzbFF2eTNqNkZjVWUxUld2eFBfNU9uLTdLTnVJdVVjWEZGSWl5RmVMTkpnelZ2NThmYTJTSFdJOGFMUmc4aXRBYVNDUkRmNE1wOTNtM0NiVWk5OGNTSk1pcnhiSnJpWEZOYzJlY1FKZjdfUUp1UDh2bmFVT1k?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-07T20:24:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Zeeuws-Vlaanderen zet zich schrap voor besluit over kerncentrales: ’We gunnen ze jullie in Groningen ook niet’",
-    "normalized": "zeeuws vlaanderen zet zich schrap voor besluit over kerncentrales we gunnen ze jullie in groningen ook niet",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNd3V5ckhEcXJqZ2RTRGNsTUw3alVBS0Ftc09jWE9ZMmRsRzAyT1ljUXB5dWpTeThPNndkZ3ItZzVrdjEzejNoMzBTTmVONjN3SnV6OURtR1hudDBYRXhQTWJfa0NwSTdMNlRIemZuY0VSemFFUGdXdENkdDAwanI1aTI0ZGgtNHRZWHNuOXd0T1lFNDNCMnRTQXNPMDVhLWZrYm9NazA5QnlaWEtuUGhqSkN1MmVSRmMtQlpMSnV4cnlKNHh6ZzFQS0dYU2pfVEgwQzU2TXR5Rk1STzNuZG5NYjRoaFJrckRFSHdLQmFDOA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-07T18:51:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2178,14 +2160,41 @@
     "datum": "2026-12-07T15:00:34.000Z",
     "bron": "Google Nieuws",
     "foto": ""
+   },
+   {
+    "titel": "Provinciebestuur over vertrek Omoda: 'Spijtig dat ze weggaan'",
+    "normalized": "provinciebestuur over vertrek omoda spijtig dat ze weggaan",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUHl1U2didUlVanpNSUN1RVJIdGEtSnY4NXFEa1BDYzVYQ3VkN194UkQ3aVY0VzdMaEJEOEZUZjlKd3NxSTRvbjFpc1NfRldlcUw1d2N6UzJCOHpsXzBrSFVQV0dzM3V3Q01sT2hiN3JUQ0tDZ2tHcDUwZ3F4TWx3TzlYZXVISzd3X0o1MzREbzlyeU94V3Naa0Zhb09LUHFjRG84TTFn?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-07T14:53:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Klanten worden stil van kerstboom vol oesterschelpen in Bruinisse: ‘Trots dat we zo onze sector laten zien’",
+    "normalized": "klanten worden stil van kerstboom vol oesterschelpen in bruinisse trots dat we zo onze sector laten zien",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVEphb3dsa1g4XzJKVGE1YVo0OFZaOHJSVnliZDNIdUFPMzUwb2NxUkI3dVk4S0NFT2d2VFk1ZnludXJUby1HZUZKUlJJeW1obG12WVR1aDdGSmZHUTgwaXVEUFBlN3VqS2VkQjJDb3lTOHRudF9TUUljbjFVX212NXNmUFZJZmNud2lvYnVTaUhmRkowa3hGQVZaaTVJOHVOTmJvZzlaN0pyR1gwRHkzOU5EX292cC1xY0xZb1RPcjJaYzZFQkdsRzh4czJJYk5iOFRRelNrbHZSaWZ4bURqVHBOVXNqNG8y?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-07T14:00:46.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
    }
   ],
   "brabant": [
    {
+    "titel": "Eerbetoon aan Vader Abraham dichterbij: zoon gaat in gesprek met gemeente",
+    "normalized": "eerbetoon aan vader abraham dichterbij zoon gaat in gesprek met gemeente",
+    "link": "https://www.omroepbrabant.nl/nieuws/6037846/eerbetoon-aan-vader-abraham-dichterbij-zoon-gaat-in-gesprek-met-gemeente",
+    "samenvatting": "Het lijkt eindelijk te gebeuren: een blijvend eerbetoon aan zanger Pierre Kartner in Breda. Zijn zoon Walter laat aan Omroep Brabant weten dat hij op korte termijn contact opneemt met de gemeente om het proces in gang te zetten. &#34;Enkele weken, denk ik&#34;, zegt hij. Of het een standbeeld van de",
+    "datum": "2026-12-08T12:01:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjQxMDYtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1ZaG5pT3BoR3JyemZRZFlPakRrTHZsYWdPNTBJZjVUaWh5QWdxcDB1VVpzJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
+   {
     "titel": "Pizzeria in Tilburg overvallen: dader slaat met hamer op toonbank",
     "normalized": "pizzeria in tilburg overvallen dader slaat met hamer op toonbank",
     "link": "https://www.omroepbrabant.nl/nieuws/6037851/pizzeria-in-tilburg-overvallen-dader-slaat-met-hamer-op-toonbank",
-    "samenvatting": "Een pizzeria aan het Wagnerplein in Tilburg is maandagavond overvallen. De overvaller bedreigde het personeel met een hamer. De man ging er met een klein geldbedrag vandoor, meldt de politie dinsdag.&nbsp; &#xD;&#xA; Het was rond 22.15 uur toen de man de pizzeria binnenkwam. Hij droeg een donker mas",
+    "samenvatting": "Een pizzeria aan het Wagnerplein in Tilburg is maandagavond overvallen. De overvaller bedreigde het personeel met een hamer. De man ging er met een klein geldbedrag vandoor, meldt de politie dinsdag.&nbsp; &#xD;&#xA; Het was maandagavond rond kwart over tien toen de man de pizzeria binnenkwam. Hij d",
     "datum": "2026-12-08T11:51:22.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.61/0.48/cmV2aXNpb25zLzMwNTE1NzQtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1USmJac253cEpIQWUxWXNTWG5zc25nUWZMR0ZWcnp5NG1WTTBURHU1UXJ3JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
@@ -2396,15 +2405,6 @@
     "datum": "2026-12-07T13:28:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjM0OTEtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1tYmR4SXdpUmFiZm16YkczMkt0UktPeURKamdSSURLUnhQZDI2dDlSZXR3JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Ramenwassers vast in lift op hoogte, mannen sturen brandweer weg",
-    "normalized": "ramenwassers vast in lift op hoogte mannen sturen brandweer weg",
-    "link": "https://www.omroepbrabant.nl/nieuws/6037700/ramenwassers-vast-in-lift-op-hoogte-mannen-sturen-brandweer-weg",
-    "samenvatting": "Twee glazenwassers zijn maandagmiddag vast komen te zitten in hun lift, terwijl ze op een paar meter hoogte aan het werk waren bij een kantoorgebouw aan het Kennedyplein in Eindhoven. Van paniek was geen sprake, de mannen wachtten op het gemak tot een monteur arriveerde. &#xD;&#xA; De mannen waren r",
-    "datum": "2026-12-07T11:58:34.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjM0MjAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1hOGJ2N29wVmVMUjhCNkV3UE9xcVhoYjI5MDVHQ2o3Q1hvQ1FCOGxOclpzJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    }
   ],
   "borsele": [
@@ -2477,6 +2477,15 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUY5VnJmenZZV3RoUGNJSEJ2c3ZmVmE0MU9NQkRIM3g1TW5xNVRtQlhMak1zRUM4SHd1cTR2b2NzMzQ2cjZDVjFFTE5oWE8xUmxjanNqSFo5VzlCbDdVb0txOG1vbWRLcFdIT3ZlQ1V6dGNQbW5RQmxrNmZ0Tl9KRjlMemdZS1pMRkkxT2otdGswTV9zeUpoNDFwdw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T17:07:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Lewedorp krijgt subsidie voor woningbouw op vervuilde grond",
+    "normalized": "lewedorp krijgt subsidie voor woningbouw op vervuilde grond",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjN1TVJtMVl6Y0JGVnJncmtqOWRsaEpGUDA4ZTg2ejMzQWxVcnlWcE45b3IxZkNQdy1kaTFiZk9jM0dvUkQ3Uk0zdHhGa0J3NlkzakJMRW5IVE5sYjB1Vi00LVBERVh6YVlGaGJqWTR6Q2pxdUFhbEtWXzhUZjVfSDQ2SlQ3ODNtYURPSHctN2FFWVVvNGF1cmU3Q0M?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-02T16:38:14.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMjc2bElyMFZ4dFAxd004bGR3QXpTVENqN1NkWVlIZE1Pell1WXBqaWhNTVVvZldtbW5SMHJHcWtodWpzYTR1MjBDdHk3UG9BX1dwckRvci1qeGhheDlTVVdYNkJrSFREM0M0Z3BEbzBhSEVlWk5Udk9id0ZJWlY1Rmo5MEhHbk15YV83aGNGSGQ2Y2ZNSmVyLVlrbm9nNkpHR3I2dHppcFJRTzRtRFdUU2h3X3B5cHN4MkswekZDODI?oc=5",
     "samenvatting": "",
     "datum": "2026-11-05T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "PRO Borsele niet blij met burgemeester: 'Raad hoort dit niet via de media te vernemen'",
-    "normalized": "pro borsele niet blij met burgemeester raad hoort dit niet via de media te vernemen",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXE2UHRrNFh1Um1mX085MVRpRVZfTk5HRHhxX2VzaVpHdFpucDNYdVllNkJVSmVMRlNMRHI3QjA2TG0xWDA4Q0tySTY0c3Z3ZjBVeFZrM2dycmVOTUpoV2ktdWZQVWg5UDVYVjRLb3ozWF9JN1RFb3BJSmVjblZwVGYyMzZtcEs3cEI3TFctOWtyQ3Bxb19mc3kwSnJBX2pkR3JBcG5uUEhGU0pmcVNuR0tKRDdYc2NnMFZnb1NYU0QyUnE3UDA0?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-02T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2953,6 +2953,24 @@
   ],
   "roosendaal": [
    {
+    "titel": "Na zeven jaar neemt Marco Schillemans afscheid van Roosendaalse gemeenteraad: 'Het was een mooie periode'",
+    "normalized": "na zeven jaar neemt marco schillemans afscheid van roosendaalse gemeenteraad het was een mooie periode",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFpWaDJENTNhOGEtTEJ5ZlZNRkhRZjM2ODZ1eDR6WXZDNzU2UWZtdTh4OUZVd3BOSm9renJPeHJLWmozRm1ZVVdlU3YtTE1UT2UzOHN4N2ZJSjZZVEtTNTN4VHhTY2VmR1l2VGtIbU9CdFAwTmgwQm5KMnBlLVprcUNCWVVRN2pKWFpISGVXQUZKVEcySzFzWVdkZEtqMmJwdTlpY1Z1OVlHQkh2Q1R3WkhhUFlqeU91S3luUnp1bl9PbmdvMEk4OU80M180Z2NtTXNhbV9B?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T12:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Roosendaal campagne: 'Afval in de stad is een feest voor een rat",
+    "normalized": "roosendaal campagne afval in de stad is een feest voor een rat",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWc0OG1hT1Y0RHhzRVhqYktLSmFyQ3FYck1nOEpKMFJndXhrUjZ1UEMxRFFzdFBfRDZHRTZzd1g2OGJSTG5GZ25yZk53T2JvT0dFNGh2OW1VUUZfU25YV3NPSFNhVTZPeUdhaUZ5UHhIX1I5NjJyWVhLY09lQjJ3OFBEYU4tOXR6ZmRCcWpHU251cmh2S2FGMWFHZ2JLUFlzT05LRW43YjZ3X0tRNloxc3UtUF9hQ2JRdFE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T12:24:03.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Kritiek op milieuonderzoek nieuwe commandokazerne in Nispen: geluid helikopters ontbreekt",
     "normalized": "kritiek op milieuonderzoek nieuwe commandokazerne in nispen geluid helikopters ontbreekt",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcGtHWG9NZ25ZaFo1bE5rakpWX19acTFBcGxHS1RCYUMxanlsR0NqSU1tNnc3S2xFQkFXbi1nYWVvZ3JBMWhlSnZCRXljeTdGdlI2Y24tV2gzMHhXMTZHZTFNU3IwTUZwaFp3YVNGWGlfZ3FvbHhKaFF0aC15bDEwWnk0RjBodGVBLUVwa25RMUtsTGlIZzNjV3JqRXdSbzVJWGQ1b3czaWNkd3FNcVhUUUZGSWVjbUdVRWlCOFhpRHdMYk1KMmpPeFd4dmg4QQ?oc=5",
@@ -3030,15 +3048,6 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQczRGRVUtUFcyaXo3blRHMmMxMG0wOE1pd2FLRTRoTEhqMkxiOWdpbUJuV2VJN0lJc0VoOExPZ0wwOFZsNFNqY0Q4Y3AycTdBcXlJdXFkbnJzY0xTWXR1WUNVcnFidF82VVYycDJxbXM5OExfSGNyS3RzUE80ZS1rWC1OZkpualJ0RUNsLVpzSHBXV0VDS3U4YzhxSQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T00:00:46.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Wie zorgt er straks voor onze ouderen?",
-    "normalized": "wie zorgt er straks voor onze ouderen",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWUR5NmtoeHpqcHJrN3JDOHc3d1NWYi10SDM2RC1QVEZfSVZveldSUU8wSURSWDJ0TGZWU0JXSk0tT1hnZm9lRHRSdVJTcFpYenpPNTdyaTRkMFZNZUtEQWg2LVMzWEhpV1pjMUNjY1ZNX0ZaNjd1am5rRjFHWlZwcUZuOVJzdw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-07T19:39:23.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQS1tcENsOUVfM0hLVDFDRUNkZVN0V295Z295cldrQTdSUHlFVWdSQnBKSGh3emZMOFVDS2tKN01yMXBIdzdxempNYTJzQjY0REZKVjNPSUZnZFdQVC1HazFkWlJ1c3ZWaEtvWjlYelJNYTB5Qm9Bc1JlRmpsU1RzSWpjaW5QaFpfVFk1RGV2Q19RRUgxemcwUHBZaE1EYUk0ZmtCVzhrVTBvMTI1QnhpcDJUNGhMWHc2d3VSYnhjS1oybTNmaVZTZEZQcVljWXgyeVZ5NkViNlkybkh1?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T19:48:27.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Tim (9) en Luuk (13) leven de komende weken op de schaatsbaan van Roosendaal on Ice: ‘Leuk om langs alle schaatsbanen te gaan’",
-    "normalized": "tim 9 en luuk 13 leven de komende weken op de schaatsbaan van roosendaal on ice leuk om langs alle schaatsbanen te gaan",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV2d0Q3ZGd0tadU1sWVBYc0MwYlo2MVFET01wV1BROTRmYjJfandXUWxuazhIWHcwOG83cE1XR1FZMzVKMzhLYnFGZC1LOUhNeEo1QkhSYTFYd0VhZTFFS2lMaWpsTXJweUMwbTZXbjQ3QnJ4U19YZ2NwTmpudVoyRlRGdjhDallZTVNFRFVqNDJxYmRpVG5qdDJNN3A4Yi1ZbE5IZ2lBOTJ5LWhHeV9QSURZd2dSVWtPRFowa0xFWUZIeVVidGtBelZGem9iUHhEcW52cHM2cXRkZzRibU5HMDBNa3N5SHZtOHk1bDBkaw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T18:31:09.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
