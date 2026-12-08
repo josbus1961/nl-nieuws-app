@@ -1,8 +1,53 @@
 {
- "gegenereerd": "2026-12-08T11:25:01.761Z",
+ "gegenereerd": "2026-12-08T11:50:24.645Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Voor het eerst in Duitsland deelstaatspremier verkozen namens extreemrechtse AfD",
+    "normalized": "voor het eerst in duitsland deelstaatspremier verkozen namens extreemrechtse afd",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669452/voor-het-eerst-deelstaatspremier-verkozen-namens-afd",
+    "samenvatting": "Ulrich Siegmund is verkozen tot leider van de Duitse deelstaat Saksen-Anhalt. Hij is de eerste deelstaatpremier namens de extreemrechtse partij Alternative für Deutschland in heel Duitsland.",
+    "datum": "2026-12-08T11:37:19.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/ANP-577989368.jpg?itok=3-f3nNqv&amp;offsetX=0&amp;offsetY=62&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "AfD levert voor het eerst een Duitse deelstaatpremier, partij geldt in Saksen-Anhalt als extreemrechts",
+    "normalized": "afd levert voor het eerst een duitse deelstaatpremier partij geldt in saksen anhalt als extreemrechts",
+    "link": "https://nos.nl/l/2642860",
+    "samenvatting": "Voor het eerst sinds de Tweede Wereldoorlog krijgt een Duitse deelstaat een premier van een partij die als extreemrechts is bestempeld. Dankzij Ulrich Siegmund gaat de AfD in Saksen-Anhalt voor het eerst in zijn 13-jarig bestaan een regering leiden. De verkiezing kan ronduit historisch worden genoem",
+    "datum": "2026-12-08T11:35:21.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/5/k/i/V/5/f1Pqm4hV6BYL1DvN17wf5rKptncE6heTFoTgkrE/6x70x2640x1485-1024x576.webp"
+   },
+   {
+    "titel": "Oud-Bondgenoot Robert hoopt ondanks nieuwe liefde op terugkeer in de loods: 'Zou mij heel leuk lijken'",
+    "normalized": "oud bondgenoot robert hoopt ondanks nieuwe liefde op terugkeer in de loods zou mij heel leuk lijken",
+    "link": "https://www.rtl.nl/boulevard/video/ce82f216-e1e3-47a5-9179-506d91a8f2ac/oud-bondgenoot-robert-hoopt-ondanks-nieuwe",
+    "samenvatting": "Robert (25) is nog niet klaar met 'De Bondgenoten'. De oud-deelnemer zou het liefst opnieuw zijn intrek nemen in de loods en kijkt uit naar een eventuele tweede kans.",
+    "datum": "2026-12-08T11:30:29.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=ce82f216-e1e3-47a5-9179-506d91a8f2ac"
+   },
+   {
+    "titel": "Beelden: huis Jan G. in Overasselt opnieuw doorzocht",
+    "normalized": "beelden huis jan g in overasselt opnieuw doorzocht",
+    "link": "https://www.rtl.nl/nieuws/binnenland/video/4014700d-cf2e-4954-a165-e802b7f52095/huis-jan-g-overasselt-doorzocht",
+    "samenvatting": "Beelden laten zien hoe het huis van Jan G. in Overasselt opnieuw wordt doorzocht. Op 1 september vond er bij die woning een enorme geweldsexplosie plaats. Vandaag is de eerste zitting rond de zaak.",
+    "datum": "2026-12-08T11:29:17.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=4014700d-cf2e-4954-a165-e802b7f52095"
+   },
+   {
+    "titel": "Mariah Carey krijgt 600.000 dollar aan advocaatkosten terug na zaak over kersthit",
+    "normalized": "mariah carey krijgt 600 000 dollar aan advocaatkosten terug na zaak over kersthit",
+    "link": "https://www.nu.nl/muziek/6419169/mariah-carey-krijgt-600000-dollar-aan-advocaatkosten-terug-na-zaak-over-kersthit.html",
+    "samenvatting": "Mariah Carey heeft een vergoeding van bijna 600.000 dollar (zo'n 553.000 euro) toegewezen gekregen in een rechtszaak rond haar kersthit All I Want for Christmas Is You . De Amerikaanse zangeres was aangeklaagd door countryzanger Andy Stone, die beweerde dat Carey plagiaat had gepleegd.",
+    "datum": "2026-12-08T11:26:44.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ymaxmcwapcry_sqr256/167/0/667/667/mariah-carey-krijgt-600000-dollar-aan-advocaatkosten-terug-na-zaak-over-kersthit.jpg"
+   },
    {
     "titel": "Man verdacht van doden, verkrachten en achterlaten van vrouw in bosjes Venlo",
     "normalized": "man verdacht van doden verkrachten en achterlaten van vrouw in bosjes venlo",
@@ -92,15 +137,6 @@
     "datum": "2026-12-08T10:49:41.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/maas%20%281%29.jpg?itok=Ulg0xT6v&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Mariah Carey krijgt 600.000 dollar na rechtszaak over kersthit",
-    "normalized": "mariah carey krijgt 600 000 dollar na rechtszaak over kersthit",
-    "link": "https://www.rtl.nl/boulevard/artikel/5669441/mariah-carey-krijgt-600000-dollar-na-rechtszaak-over-kersthit",
-    "samenvatting": "Mariah Carey heeft een vergoeding van 600.000 dollar toegewezen gekregen in een rechtszaak over haar kerstknaller All I Want For Christmas Is You, schrijft onder meer Billboard.",
-    "datum": "2026-12-08T10:47:21.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP081226076-1.jpg?itok=pxBDcS4g&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Oproep | Vier jij Oud en Nieuw als vuurwerkliefhebber anders door het verbod?",
@@ -236,42 +272,6 @@
     "datum": "2026-12-08T09:30:14.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/10/03/overasselt%20cctv.jpeg?itok=yJIdZXod&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "The New York Times klaagt AI-bedrijf Elon Musk aan voor inbreuk op auteursrecht",
-    "normalized": "the new york times klaagt ai bedrijf elon musk aan voor inbreuk op auteursrecht",
-    "link": "https://www.nu.nl/economie/6419150/the-new-york-times-klaagt-ai-bedrijf-elon-musk-aan-voor-inbreuk-op-auteursrecht.html",
-    "samenvatting": "The New York Times sleept het AI-bedrijf van Elon Musk voor de rechter. De Amerikaanse krant beschuldigt SpaceXSI ervan miljoenen artikelen zonder toestemming te hebben gebruikt om chatbot Grok te trainen. The New York Times eist miljarden dollars aan schadevergoeding.",
-    "datum": "2026-12-08T09:29:01.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hb9x8mwa5ly1_sqr256/886/0/2819/2819/the-new-york-times-klaagt-ai-bedrijf-elon-musk-aan-voor-inbreuk-op-auteursrecht.jpg"
-   },
-   {
-    "titel": "Compositietekeningen van twee verdachten leiden tot hilariteit in Duitsland",
-    "normalized": "compositietekeningen van twee verdachten leiden tot hilariteit in duitsland",
-    "link": "https://www.nu.nl/buitenland/6419149/compositietekeningen-van-twee-verdachten-leiden-tot-hilariteit-in-duitsland.html",
-    "samenvatting": "De compositietekeningen van twee vrouwen die worden verdacht van inbraak in het Duitse Dresden trekken veel aandacht op sociale media. Het tweetal wordt onder meer vergeleken met Bert en Ernie.",
-    "datum": "2026-12-08T09:26:46.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/7zlxlt5axwz7_sqr256/0/0/1058/1058/compositietekeningen-van-twee-verdachten-leiden-tot-hilariteit-in-duitsland.jpg"
-   },
-   {
-    "titel": "Waterstofbrand Maasvlakte leidt mogelijk tot miljoenenschade bij havenbedrijven",
-    "normalized": "waterstofbrand maasvlakte leidt mogelijk tot miljoenenschade bij havenbedrijven",
-    "link": "https://www.nu.nl/economie/6419147/waterstofbrand-maasvlakte-leidt-mogelijk-tot-miljoenenschade-bij-havenbedrijven.html",
-    "samenvatting": "De waterstofbrand op de Maasvlakte heeft containerterminals, transportbedrijven en fabrieken tijdelijk stilgelegd. De economische schade loopt mogelijk in de miljoenen euro's, schat ondernemersorganisatie Deltalinqs. Inmiddels draait de haven weer normaal, maar bedrijven moeten verloren werktijd inh",
-    "datum": "2026-12-08T09:22:22.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ylexyesav6b4_sqr256/344/0/5504/5504/waterstofbrand-maasvlakte-leidt-mogelijk-tot-miljoenenschade-bij-havenbedrijven.jpg"
-   },
-   {
-    "titel": "Live | Overasselt | Verdachte Marwan R.: 'We hadden geen keuze'",
-    "normalized": "live overasselt verdachte marwan r we hadden geen keuze",
-    "link": "https://www.nu.nl/binnenland/6419144/overasselt-verdachte-marwan-r-we-hadden-geen-keuze.html",
-    "samenvatting": "Hallo en welkom in dit liveblog. Hier houden we je op de hoogte van het megaproces rond de geweldsexplosie in Overasselt. Vandaag vinden de eerste inleidende zittingen plaats in Arnhem.",
-    "datum": "2026-12-08T09:20:49.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/rutxzodanbdq_sqr256/1760/0/4335/4335/overasselt-verdachte-marwan-r-we-hadden-geen-keuze.jpg"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "AfD levert voor het eerst een Duitse deelstaatpremier, partij geldt in Saksen-Anhalt als extreemrechts",
+    "normalized": "afd levert voor het eerst een duitse deelstaatpremier partij geldt in saksen anhalt als extreemrechts",
+    "link": "https://nos.nl/l/2642860",
+    "samenvatting": "Voor het eerst sinds de Tweede Wereldoorlog krijgt een Duitse deelstaat een premier van een partij die als extreemrechts is bestempeld. Dankzij Ulrich Siegmund gaat de AfD in Saksen-Anhalt voor het eerst in zijn 13-jarig bestaan een regering leiden. De verkiezing kan ronduit historisch worden genoem",
+    "datum": "2026-12-08T11:35:21.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/5/k/i/V/5/f1Pqm4hV6BYL1DvN17wf5rKptncE6heTFoTgkrE/6x70x2640x1485-1024x576.webp"
+   },
+   {
     "titel": "Twee jaar na de val van Assad weer hoop in Syrië, maar armoede is groot",
     "normalized": "twee jaar na de val van assad weer hoop in syrie maar armoede is groot",
     "link": "https://nos.nl/l/2642858",
@@ -575,13 +584,13 @@
     "foto": "https://images.cdn.nos.nl/6/F/u/L/d/i/5ZYRFeeXQrm6bxMpxBaJad7xJBQL8NaRdP9rgxt/8x170x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Britten maken het makkelijker om verkrachting van minderjarige te straffen",
-    "normalized": "britten maken het makkelijker om verkrachting van minderjarige te straffen",
-    "link": "https://www.nu.nl/buitenland/6419159/britten-maken-het-makkelijker-om-verkrachting-van-minderjarige-te-straffen.html",
+    "titel": "Britten maken het makkelijker om verkrachting van minderjarige te bestraffen",
+    "normalized": "britten maken het makkelijker om verkrachting van minderjarige te bestraffen",
+    "link": "https://www.nu.nl/buitenland/6419159/britten-maken-het-makkelijker-om-verkrachting-van-minderjarige-te-bestraffen.html",
     "samenvatting": "Volwassenen die seks hebben met kinderen onder de zestien jaar riskeren vervolging voor verkrachting, zelfs als er sprake is van toestemming. Dat staat in nieuwe wetten die in Engeland en Wales worden ingevoerd. Daders riskeren een levenslange straf.",
     "datum": "2026-12-08T10:25:14.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/18uxi6kavzih_sqr256/976/6/3994/3994/britten-maken-het-makkelijker-om-verkrachting-van-minderjarige-te-straffen.jpg"
+    "foto": "https://images.nu.nl/m/18uxi6kavzih_sqr256/976/6/3994/3994/britten-maken-het-makkelijker-om-verkrachting-van-minderjarige-te-bestraffen.jpg"
    },
    {
     "titel": "Brits verbod op sociale media voor jongeren gaat eind mei in",
@@ -807,15 +816,6 @@
     "datum": "2026-12-07T14:31:29.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/G/X/A/h/V/SD16ERYuRA1MRwrfY65Yqe8KcFPtdV4UqeZy6F/8x218x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Podcast De Dag: een politieke partij verbieden?",
-    "normalized": "podcast de dag een politieke partij verbieden",
-    "link": "https://nos.nl/l/2642744",
-    "samenvatting": "Wordt de AfD verboden? Die vraag ligt deze week op tafel in Duitsland, nu de partij voor het eerst een deelstaatpremier zou kunnen gaan leveren in Saksen-Anhalt. De binnenlandse veiligheidsdienst houdt de AfD al langer in de gaten als mogelijk extreemrechtse partij. De partij zou een bedreiging vorm",
-    "datum": "2026-12-07T14:25:50.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/5/3/G/Y/v/LmUsBJ7mJnCqjnjhZ1PE2oC32ycUxu2geQvjshy/0x0x1920x1080-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1274,10 +1274,19 @@
   ],
   "sport": [
    {
+    "titel": "IOC-voorzitter Coventry pleit voor neutraliteit en toelating Russische sporters",
+    "normalized": "ioc voorzitter coventry pleit voor neutraliteit en toelating russische sporters",
+    "link": "https://nos.nl/l/2642859",
+    "samenvatting": "Kirsty Coventry, voorzitter van het Internationaal Olympisch Comité (IOC), pleit ervoor dat de sport zich neutraal opstelt. Ze vindt dat atleten deel moeten kunnen nemen aan sportwedstrijden, zelfs als ze uit een land komen dat een oorlog is begonnen, zoals Rusland. Coventry zei dat in een toespraak",
+    "datum": "2026-12-08T11:29:32.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/3/9/G/X/3/K5SGXjYrb8trfUxakd2RvCwkSASoogjZ8DkAMfw/748x211x1840x1035-1024x576.webp"
+   },
+   {
     "titel": "Handbalsters niet in paniek om dreigende EK-exit: 'Klinkt gek, maar gevoel is goed'",
     "normalized": "handbalsters niet in paniek om dreigende ek exit klinkt gek maar gevoel is goed",
     "link": "https://nos.nl/l/2642854",
-    "samenvatting": "\"Ik heb betere dagen gehad\", is het eerste wat aanvoerster Yara ten Holte zegt ze telefonisch vanuit Tsjechië. Uitschakeling dreigt voor de Nederlandse handbalsters, nog voordat het EK echt begonnen is. Na de onverwachte nederlaag tegen Oostenrijk (28-29) staat Oranje dinsdagavond ineens voor een fl",
+    "samenvatting": "\"Ik heb betere dagen gehad\", is het eerste wat aanvoerster Yara ten Holte telefonisch zegt vanuit Tsjechië. Uitschakeling dreigt voor de Nederlandse handbalsters, nog voordat het EK echt begonnen is. Na de onverwachte nederlaag tegen Oostenrijk (28-29) staat Oranje dinsdagavond ineens voor een flink",
     "datum": "2026-12-08T10:57:26.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/5/2/m/U/v/rXLB76HXaZAxi4K3ptsM8Vmurxai3vzQHZ2sNs7/399x203x3296x1854-1024x576.webp"
@@ -1295,7 +1304,7 @@
     "titel": "Oost-Azië steunt herverkiezing FIFA-baas Infantino ondanks Japanse kandidaat",
     "normalized": "oost azie steunt herverkiezing fifa baas infantino ondanks japanse kandidaat",
     "link": "https://www.nu.nl/voetbal/6419156/oost-azie-steunt-herverkiezing-fifa-baas-infantino-ondanks-japanse-kandidaat.html",
-    "samenvatting": "Acht Oost-Aziatische voetbalbonden hebben hun steun uitgesproken voor de herverkiezing van FIFA-voorzitter Gianni Infantino. Japan, dat met Kozo Tashima een tegenkandidaat heeft, sprak de steun niet uit.",
+    "samenvatting": "Acht Oost-Aziatische voetbalbonden hebben hun steun uitgesproken voor de herverkiezing van FIFA-voorzitter Gianni Infantino. Japan, dat met Kozo Tashima een tegenkandidaat heeft, heeft zich niet achter Infantino geschaard.",
     "datum": "2026-12-08T09:58:26.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/yejxec9a2zw6_sqr256/1436/122/3256/3256/oost-azie-steunt-herverkiezing-fifa-baas-infantino-ondanks-japanse-kandidaat.jpg"
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-07T09:16:43.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/zwbxervavbaw_sqr256/88/497/4359/4359/excelsior-spelers-kampen-met-norovirus-stadion-uit-voorzorg-twee-dagen-dicht.jpg"
-   },
-   {
-    "titel": "Excelsior houdt stadion twee dagen dicht vanwege norovirus",
-    "normalized": "excelsior houdt stadion twee dagen dicht vanwege norovirus",
-    "link": "https://nos.nl/l/2642688",
-    "samenvatting": "Het stadion van Excelsior blijft de komende twee dagen dicht. Bij Excelsior is het norovirus uitgebroken en de club wil daarmee verdere verspreiding van het virus voorkomen. Meerdere spelers en stafleden hebben het norovirus onder de leden, waardoor het competitieduel met ADO Den Haag zondagmiddag w",
-    "datum": "2026-12-07T09:10:18.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/A/f/H/6/b/9fDAp8KnRGFa6mivTctMia6D7s2fE4j2i4aGdfQ/245x459x3296x1854-1024x576.webp"
    }
   ],
   "cultuur": [
@@ -1910,6 +1910,24 @@
   ],
   "zeeland": [
    {
+    "titel": "Zelensky: F-16's halen grootste deel Russische kruisraketten neer",
+    "normalized": "zelensky f 16 s halen grootste deel russische kruisraketten neer",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMDMzTWUydmgzeHZ1NGx3alZPWEhHOTUtSG5fcklrbF94eGo3akxJdmtVTkJsdTNiYkZ0QkVDTnF3S2tuVVYtWWJJNGY3UXMxUF9iRGQ4X1RZNFlBWnBnZG1zQkJIREVDbWo2T3NBX2JySDJFX1VoR19qZXg2N0IxU3lTNTduX1pDTXp0dEY1aC1neHlqNlJycXpkUy0?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T11:21:09.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "VVD Zeeland kiest voor mix van ervaring en nieuwkomers; twee Statenleden keren niet terug",
+    "normalized": "vvd zeeland kiest voor mix van ervaring en nieuwkomers twee statenleden keren niet terug",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcXdsRFdjeTluR05mWG5iYUdjaExFTUJPZGk1ZVE2UWh0bVZud243b1dDMnhQaWEtZ3FqZmJYYzZjMUx6NUpVN3dteXJYSHY5VWlTLVpvczEzWHdjOWNoNzdSYUZPdVo3SjhDNTBjZWwzTXdURjVMTTFsanRzMWh4ZG1POXhTQTZmQ2otbnV4dGhKSmZMcWVxXzB2QjE3ejFHMWF1RVFjLTF5eVdLMm94aUU2MGtxZndlbUVTaXRBNzQ1U3pRMFdB?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T10:35:35.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Ruzie om geld houdt zwembad Port Greve op slot: deel huisjeseigenaren weigert ‘blanco cheque’",
     "normalized": "ruzie om geld houdt zwembad port greve op slot deel huisjeseigenaren weigert blanco cheque",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWTlDaVFnby1pSE05aWg1bHlFVjRzaHBMeEtvWXNwSjk5UVlOSWNOVHFkdDdCblo4LWR3OHVxZ2Y5MDBLQUN3YUZRWFU1VV9CTVdnZHJ1RWxabDlHMmRySVo4VEVPOWpPQ0VQbWJWTGN2VkRCTmd0WmtkQ0VVMEVrMmxpdmNqRGY4bjlNc3NLckYyVVp4S1NQTHY5eWZDaTlkcmZxMW56V0tQQllMSFJqZ2JQUmlGS25UcmJPZVhlV0pXbDNWSlhmLWk2TXQxaVRodGJacg?oc=5",
@@ -1919,11 +1937,20 @@
     "foto": ""
    },
    {
-    "titel": "Dochter (15) vond de weg naar haar cel niet, buitendeur stond open: nieuwe details over ontsnapping Jessica Lancini (44)",
-    "normalized": "dochter 15 vond de weg naar haar cel niet buitendeur stond open nieuwe details over ontsnapping jessica lancini 44",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ2x1aTBMckJ2Y1hpb0J6bUFXY0QxYXZlOFc5ZnhUVEFWQzJsNEFWTGtScVR2SHBYOE55ZnZUb1RVTGZPSnJXaHhLcGR6NWZtV0w1WWxKY3E0WjlITlJnZ1dPT1Q1YU1CZkpYTm1oTDJ4UEhhSU5pZ05VNDlvZWJUc3BZNWh2Qy1pbktGalVxTnlPNldqRE9SbWYzN3RCUnNyQ1BLN0s5amVDanhCNHJVOFJfZVJlM1RONnNMa0MzcFFEV203bnBWOTRQMk1OcjN4ZWhVVGNCOEFWZEFQamlfT19SVzRPbzNFekE?oc=5",
+    "titel": "Juridisch topman spreekt Nvidia-baas Huang tegen over Megaspeed",
+    "normalized": "juridisch topman spreekt nvidia baas huang tegen over megaspeed",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaC1JNFItbHNad294RnZZcDNsUk10ZVBUX0VUdGZ1VHhYcG1QVnZyNTRPWXhXTFJ0c244X3VlRUJKRkhYc3g3ZjBTME1sWWRwWk8xMTkwbFBiZnhXMmYtOG9WcGg3bG5ydHpITVF3Wlh2NERpVFV6NklLazl5dTd4MDktbmdOXzdHMFBObE9TUVRBU1VQMVhIbDVMRVU?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-08T09:23:37.000Z",
+    "datum": "2026-12-08T09:30:09.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Peter schiet ‘als hobby’ in achtertuin, plots staat arrestatieteam in zijn huis: ‘Je schaamt je kapot’",
+    "normalized": "peter schiet als hobby in achtertuin plots staat arrestatieteam in zijn huis je schaamt je kapot",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNEpMTU9POGNrb283a0RnZDJNY1pDV2tBME1pdEhkZFZvVnRtb2p1WWN1VTQxR3BmY2xMcHpMYWdOVkpyOU1QbEF4aF85eDZCeUlRYnBSYm01cDJBc29meGY5Njh6aUVLNzJNTUprZWhpNU83QmdCZDZHcUptRlBubno0TU8yY2lJcTMwb05MVWlHcEtYSTM0ZXg4aEh4aEhmc19FY1BNZnVvWUxlT0s5Z0FCRXU2ZG15aXhCNHdrVkhLR2lJaTZ6T19iODdUek94OWRWTFI4Z1hFYUNK?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T09:00:47.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1951,15 +1978,6 @@
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcFc3Wl9yUE9mdHI4ZXJ6QnhSdXFsVk5ySUdleXlRZ243eFh3dEdkNm9aRUtSOXQ0U0lWTnNrN2RSbnRCTGE1ZG9ZMFU4ZXRzZWZJOTJEeVItQk1QUzNnVmN2U3lMU2pHUXpMOW9mN25CcWJuSGJCYWRJREpxdDhjbTI0U2lLREJjaTE3TGxkaVh6TVpHeGxXTzlOZjFNOU44cTE3SDMzc1B2akd2WEtoWmhjNDctbkQ5T185V2pGZjk3clUzMk1PN1lOV0E5aXhsbXZjOVBHSmE2aHhQdmlKS2Ntdk1EUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T07:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Juridisch topman spreekt Nvidia-baas Huang tegen over Megaspeed",
-    "normalized": "juridisch topman spreekt nvidia baas huang tegen over megaspeed",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaC1JNFItbHNad294RnZZcDNsUk10ZVBUX0VUdGZ1VHhYcG1QVnZyNTRPWXhXTFJ0c244X3VlRUJKRkhYc3g3ZjBTME1sWWRwWk8xMTkwbFBiZnhXMmYtOG9WcGg3bG5ydHpITVF3Wlh2NERpVFV6NklLazl5dTd4MDktbmdOXzdHMFBObE9TUVRBU1VQMVhIbDVMRVU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T07:16:17.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2041,15 +2059,6 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcGdsVVV3YmRJbWFZTnhOOEZ2ZnN6ZnJ2cG9EY2NERy10eFhfQnl5bXZYRllWN2FpRlM5NG1TRDQzbFF2eTNqNkZjVWUxUld2eFBfNU9uLTdLTnVJdVVjWEZGSWl5RmVMTkpnelZ2NThmYTJTSFdJOGFMUmc4aXRBYVNDUkRmNE1wOTNtM0NiVWk5OGNTSk1pcnhiSnJpWEZOYzJlY1FKZjdfUUp1UDh2bmFVT1k?oc=5",
     "samenvatting": "",
     "datum": "2026-12-07T20:24:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "VVD Zeeland kiest voor mix van ervaring en nieuwkomers; twee Statenleden keren niet terug",
-    "normalized": "vvd zeeland kiest voor mix van ervaring en nieuwkomers twee statenleden keren niet terug",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcEZPUldHby01RU5UZlJuY280X2EyajdYbkVTSXRWZVJZd2JaWnFqVzVqSWNCaUlfN3BfQzVNVDFOWVVOeDE2eDhfSS1JeE1zMWk1a3p2dWRwSURDT0RNYzFHY0ZNNzJVenhkc1p3MklvaS1DNy03Y0lCclBCTjlMZGFrVVZJbm9RQlhXNFVjWFc1eTJEUEVScTVyd0F0aE5QMEtVR0t3MGhKVThrR00xc3pka2VKNHhVU2lCckU4Wm0wdFBwbHc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-07T19:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2144,6 +2153,15 @@
     "foto": ""
    },
    {
+    "titel": "Strijd om livemuziek in Middelburg krijgt een vervolg",
+    "normalized": "strijd om livemuziek in middelburg krijgt een vervolg",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0x5Q2dUYXhiX2ozN2hDVmZPb3lJLVo4WXZrR0JiTUkxbnV0ZTVOZlJLRzNvM1ZkTzRlb3p2dElkSVFHM0hqY2NqbHFmdmJVem1RSDBuN2JUc1RfNnp0eWVVcGIyQnNHc2tpZmVKOXhickFFdG94eUpuZ2pQQnMwSkxyYVFhYlNuLTB0THBsaElFZThFUWU4Mg?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-07T15:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Speldje voor opruimers zwerfafval: ‘Jullie geven het goede voorbeeld’",
     "normalized": "speldje voor opruimers zwerfafval jullie geven het goede voorbeeld",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2hEZ2JjMWRoR2dmcHotdWk1SnRsOGlMV0tGVE01SjhQdzgwZXItdVJtLS1IYjZQckwzV3ZoZGJIVGJDR0N4aFlRVkU3WDB2N09HOEludjJFeDV4QnpROEU1VGdfaUZEX0VkdjRsUUxYUUxkbGwtOWtWdFZtVFhGVE1kNlhJMkpXbFNweHVZOFBVTkZSR3FHRGlZeTBDb1J2bXc?oc=5",
@@ -2158,24 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUHl1U2didUlVanpNSUN1RVJIdGEtSnY4NXFEa1BDYzVYQ3VkN194UkQ3aVY0VzdMaEJEOEZUZjlKd3NxSTRvbjFpc1NfRldlcUw1d2N6UzJCOHpsXzBrSFVQV0dzM3V3Q01sT2hiN3JUQ0tDZ2tHcDUwZ3F4TWx3TzlYZXVISzd3X0o1MzREbzlyeU94V3Naa0Zhb09LUHFjRG84TTFn?oc=5",
     "samenvatting": "",
     "datum": "2026-12-07T14:53:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Klanten worden stil van kerstboom vol oesterschelpen in Bruinisse: ‘Trots dat we zo onze sector laten zien’",
-    "normalized": "klanten worden stil van kerstboom vol oesterschelpen in bruinisse trots dat we zo onze sector laten zien",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVEphb3dsa1g4XzJKVGE1YVo0OFZaOHJSVnliZDNIdUFPMzUwb2NxUkI3dVk4S0NFT2d2VFk1ZnludXJUby1HZUZKUlJJeW1obG12WVR1aDdGSmZHUTgwaXVEUFBlN3VqS2VkQjJDb3lTOHRudF9TUUljbjFVX212NXNmUFZJZmNud2lvYnVTaUhmRkowa3hGQVZaaTVJOHVOTmJvZzlaN0pyR1gwRHkzOU5EX292cC1xY0xZb1RPcjJaYzZFQkdsRzh4czJJYk5iOFRRelNrbHZSaWZ4bURqVHBOVXNqNG8y?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-07T14:00:46.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Archiefstukken gemeente Sluis tijdelijk niet beschikbaar vanwege verhuizing naar Zeeuws Archief",
-    "normalized": "archiefstukken gemeente sluis tijdelijk niet beschikbaar vanwege verhuizing naar zeeuws archief",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMUdTdk5kaDhKWmxuVWxpZ1pvY09xZjM4MEVaWl9tSGlaNmo5WXRFa0J3VV9DNnpXblpULVo3bGxEOUJmc2UzX2xqbjRyNHE3R2ZxcUFTeTl3YjdYcmthOEJDc0xKd09LT012NUVheGhSdWRTSU1CMXNIaHBiSlB5cWZ5Zk5QTm95aFNUWDNweDBGclVVZUtadWMzNTBTT2s1M0puNmFsalQ3WmNNRDFtN05MYUZJeHRSWTVob05kZm5wN3Qxd2VkZ2R3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-07T12:59:07.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2203,7 +2203,7 @@
     "titel": "Bijzondere wending laatste vlucht Hercules: toestel landt weer in Eindhoven",
     "normalized": "bijzondere wending laatste vlucht hercules toestel landt weer in eindhoven",
     "link": "https://www.omroepbrabant.nl/nieuws/6037817/bijzondere-wending-laatste-vlucht-hercules-toestel-landt-weer-in-eindhoven",
-    "samenvatting": "De laatste vlucht van de Hercules G-781 verloopt dinsdagochtend anders dan verwacht. Het vliegtuig kan niet, zoals gepland, landen bij het Nationaal Militair Museum in Soesterberg. Door de dichte mist is het zicht te slecht. Bij het museum horen ze het vliegtuig wel, maar kunnen ze het niet zien. He",
+    "samenvatting": "De laatste vlucht van de Hercules G-781 is dinsdagochtend anders dan verwacht verlopen. Het vliegtuig kon niet, zoals gepland, landen bij het Nationaal Militair Museum in Soesterberg. Door de dichte mist was het zicht te slecht. Bij het museum hoorden ze het vliegtuig wel, maar konden ze het niet zi",
     "datum": "2026-12-08T09:20:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzQ5NjU5NzQtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1sUTJvVUJVWDhxUFFPWHB6Vk00NVVPNkZxbE82ZUY2b01STW56RU9aNWR3JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
@@ -2683,7 +2683,7 @@
    {
     "titel": "Oppas (38) uit Kwadendamme die jongen misbruikte hoeft niet terug de cel in: wel taakstraf en strenge voorwaarden",
     "normalized": "oppas 38 uit kwadendamme die jongen misbruikte hoeft niet terug de cel in wel taakstraf en strenge voorwaarden",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcWRRMWFBT0FXSWZZcHVrUUYzWFZVVFItM2hfd0ppLWE0eFZnN2hiV1FKU3dQNjgtU2hwcWxBNmZRb0dKMFFVOW9jdlJiVVd0R2o1MGVmbTQxamExakx1NmtiOWNmS3NyaFdWNFp2Q0VzNFRUOWVkeEdQYWFaaXN2NjZqaDZISDQ1SHJLbnFXNW11bjBPQjlFNW11aVhuVEo0X3RQSUUtWGgxMVJ4a2dHTldjRENNTWtsQ2lnZjZhOVZLSDl4U3dILXpkeFNrSmM3RFJWTVFMVWwxVVU?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbDZJbXgwcUl4SnFaQmpMN1BoWnROaDR4SU0tLWpyQWhTWXg2Y2NvSjlGcFBzb1B6RGhraVVFek5jUGFTNHM2ZUFmV1oydUkxSmRiTU45Q3ozTDZJM1hqV2tQcUhhSDkwazNkMXNBSkFnR2kwTkVxX0NXTmc3RjIybFpuZnF4LXcyUHEybGhEUE1TRzhqeHVaQ3c1bUxLeV92UzZfeFR3eUhFWm9UZVNkSFNOUVZzbGFqYVJiWHBwb1dzam1kOTlPWS1VVlQ0Wi1lWklNN3VZd0Z1dThzMzU1NVF2TzRIU1E?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T14:44:41.000Z",
     "bron": "Google Nieuws",
@@ -2964,7 +2964,16 @@
    {
     "titel": "Buurtbijeenkomst over opvang verslaafden Domus gaat niet door: ‘wellicht te veel bezoekers’",
     "normalized": "buurtbijeenkomst over opvang verslaafden domus gaat niet door wellicht te veel bezoekers",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVG41Q1dZQXU5MnhWdFRSTkdTZlFzMHhwQlljWXZJemlIZ2N0eTdvZmR2YTFhaDA5S0ZzbUNLb1drUURiT1BkUjA0VjUxQ1JUenZPYXI3VUpPRVBWb2pEbWVTbjBkMGVwNElSdkhMdm93OGlkOVB1UG5mRzlfRlZ4MnRkeTV2UktSc0dHbE5oZzlWSXcxcExPWWo3d25tSjNzajBLR1FEZFhuNlduZGhWdVlVb25hVmJHX2k0WllOZ1NiS28?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQjkxLXI4QXRIVTVVTW45bFV5ak9rZHdSWFVDMlg1TDhWQ0hLdzJKZ3ZyVVdNRlBFczJBX1BXNGVHSC1rWW5zaE5aQkI1QVB3VDhXeUd5dUI1eEx0emlrZkpLNGpOS1RVWUlXb01WYzQyLWg2aUJ3UkJnQS1JYVVSN3BLbjdfY2JzLXJJcWlfYWw0TDBPS0hvbkhvdHJvdHpvV21HMzZ2LVlEcGNFZEs0WEFkYy1FWXBGMDNaNExIVnFfR0hsazFVSVNLUDJqTHc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T10:21:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Omwonenden vrezen te grote toeloop naar café Brembos en skippen bijeenkomst over verslaafdenopvang",
+    "normalized": "omwonenden vrezen te grote toeloop naar cafe brembos en skippen bijeenkomst over verslaafdenopvang",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcE5ka3JBOXFHRk5fZGFPRkxMMmE4VUJndmJhNFJ3bE83T2YwcFBjTEw4RlhiSXBVMzliNldzeFQ2N3cxZ1hzTTdMX093Y3I5MlBNYUM4N2YxbUtlbzVOR003ZFhmdTdTWFppaGpGakg4MDFUYl9GdDZpemxWRlN0V3lZQ3dLcUdwRXRNeHdVb2lHUXdJSUVhYzhVcGxEY003LTlfX2x1YzB5NHgxd1BJa19Qb0ltMmN2dUxfSm1SV3hFMlh5YzZmVjZqZE5LSFpvVkdZSmxZeTE5dFJ1?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T10:21:00.000Z",
     "bron": "Google Nieuws",
@@ -3198,7 +3207,7 @@
    {
     "titel": "Tim (9) en Luuk (13) leven de komende weken op de schaatsbaan van Roosendaal on Ice: ‘Leuk om langs alle schaatsbanen te gaan’",
     "normalized": "tim 9 en luuk 13 leven de komende weken op de schaatsbaan van roosendaal on ice leuk om langs alle schaatsbanen te gaan",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV2d0Q3ZGd0tadU1sWVBYc0MwYlo2MVFET01wV1BROTRmYjJfandXUWxuazhIWHcwOG83cE1XR1FZMzVKMzhLYnFGZC1LOUhNeEo1QkhSYTFYd0VhZTFFS2lMaWpsTXJweUMwbTZXbjQ3QnJ4U19YZ2NwTmpudVoyRlRGdjhDallZTVNFRFVqNDJxYmRpVG5qdDJNN3A4Yi1ZbE5IZ2lBOTJ5LWhHeV9QSURZd2dSVWtPRFowa0xFWUZIeVVidGtBelZGem9iUHhEcW52cHM2cXRkZzRibU5HMDBNa3N5SHZtOHk1bDBkaw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNb3p4MVZMYU0tQ1lQT1hnRlVjbWVCSThRLUk2Mmx2S195U1FsSUJJTW5JNlhiczB0S1ZTNU9ObjJQNzJQQzRTSXBqa3FMZGwyMlJuSHJFMm1DMC0zVDBwTFRKVFlQMTdoSE1naEZteWxDSHFxRE5YWjFQTGJpMjNCYVRHVEQxenhXdUxCTmZyTmJqdnMtQ2RtYjNDclJ4dkpjc0dfaXpCZ29vSktJZUJDdFJXNUt1V2Mzdm9YYjF4bjJSZElQUUVQdDdmU09BTHdMRngtWWRNUkFXVWhlZ0RqMURtUGo5VGp0cVBVVEV5RTY5SVRINEFR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T18:31:09.000Z",
     "bron": "Google Nieuws",
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdWNkMEVmeThtNkN3Z3BFQnNfc1lVQkw0UzBtbUxKQW5YaGNlNFlQZUtvNElPcHEwLUFWVWxYRjVMeGVkSHVxTV9zZ1dGcmNzU3hlWXhlWFpVRjlvanVKaVJVVy16b1ZieTlHdE1LWTd0RVJfVFhmRkRHOGd1TXgwZkpQRU81NWxUdTcxVHhGTjZuZUU1RDlwZ2NJRlBPZ3hJU1o0eTRfdzZ5OC1ZdzYtckg1UGlRaTBhVDhBajVYZTdOLXNZT0hUS05wNTZ1SjM5cnBrSmZmdw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-05T17:20:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Roosendaal ON ICE weer van start: ‘We willen elk jaar graag iets nieuws’",
-    "normalized": "roosendaal on ice weer van start we willen elk jaar graag iets nieuws",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWXl6anpqcUpXY3RvNWdkZ013NDVTQjJUbU5vSW0xek5EalNOMGZYQXNjS3JOa2ltemJSMjdxUXlyQkljVzRpb25kbkZkc1lOc2pzTngxek1tMFZ1NDV5dEFjQ1pjNVIwaHhIQzJpZFJNalZ6NWhWNVBYekNBNTlCZS1teFg2clJPdTUyekF0QTFRQlFxTzNVZmM5M0VSanRTOWp6cjRzX0RXS1piVmVHaFNJcWNYQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-05T09:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
