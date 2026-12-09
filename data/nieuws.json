@@ -1,13 +1,40 @@
 {
- "gegenereerd": "2026-12-09T04:21:27.702Z",
+ "gegenereerd": "2026-12-09T04:46:51.505Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Indonesisch leger evacueert 5100 mensen uit door rellen getroffen provincie",
-    "normalized": "indonesisch leger evacueert 5100 mensen uit door rellen getroffen provincie",
+    "titel": "Franse jager die man in plaats van zwijn doodschoot moet de cel in",
+    "normalized": "franse jager die man in plaats van zwijn doodschoot moet de cel in",
+    "link": "https://www.nu.nl/buitenland/6419248/franse-jager-die-man-in-plaats-van-zwijn-doodschoot-moet-de-cel-in.html",
+    "samenvatting": "Een Franse jager is dinsdag veroordeeld voor het doodschieten van een man tijdens het jagen op wilde zwijnen, melden Franse media. Hij kreeg een twee jaar celstraf, waarvan een jaar voorwaardelijk.",
+    "datum": "2026-12-09T04:42:16.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/kxix595aqawc_sqr256/965/812/2644/2644/franse-jager-die-man-in-plaats-van-zwijn-doodschoot-moet-de-cel-in.jpg"
+   },
+   {
+    "titel": "Grote brand op industrieterrein in Nederweert onder controle",
+    "normalized": "grote brand op industrieterrein in nederweert onder controle",
+    "link": "https://nos.nl/l/2642963",
+    "samenvatting": "Op het industrieterrein in Nederweert, in Limburg, heeft een grote brand gewoed. Iets na 04.00 uur werd het sein brandmeester gegeven. Het pand moet als verloren worden beschouwd, zegt een woordvoerder van Veiligheidsregio Limburg-Noord. Het gaat om een bedrijf dat fietsen produceert, waaronder e-bi",
+    "datum": "2026-12-09T04:32:46.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/7/j/Z/v/C/jCDeyhg93zLgxPdhnbHSbpeWxqCrRwq4MjUM2m6/8x104x1904x1071-1024x576.webp"
+   },
+   {
+    "titel": "Zes maanden cel voor man die deed alsof hij piloot was en zo 245 keer gratis vloog",
+    "normalized": "zes maanden cel voor man die deed alsof hij piloot was en zo 245 keer gratis vloog",
+    "link": "https://www.rtl.nl/nieuws/opmerkelijk/artikel/5669590/celstraf-man-deed-zich-voor-als-piloot-om-gratis-te-vliegen",
+    "samenvatting": "Een Canadees die net deed alsof hij piloot was en zo jarenlang gratis de wereld rondvloog, is veroordeeld tot een celstraf van zes maanden. Hij werkte in het verleden als steward en had een vervalste identiteitskaart. Ook 'kleedde hij zich als een piloot'.",
+    "datum": "2026-12-09T04:21:49.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/09/ANP-560589756.jpg?itok=pl-XgAv4&amp;offsetX=0&amp;offsetY=78&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Indonesische luchtmacht evacueert duizenden mensen om geweldsgolf",
+    "normalized": "indonesische luchtmacht evacueert duizenden mensen om geweldsgolf",
     "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669589/indonesisch-leger-evacuaties-papoea-rellen-studenten-doden",
-    "samenvatting": "De Indonesische luchtmacht heeft in de afgelopen dagen meer dan 5100 mensen geëvacueerd uit de provincie Papoea. Ruim een week geleden braken er rellen uit in de regio die naar onafhankelijkheid streeft. Daar kwamen zeker 64 mensen bij om het leven.",
+    "samenvatting": "De Indonesische luchtmacht heeft in de afgelopen dagen meer dan 5100 mensen geëvacueerd uit de provincie Papoea. Bij rellen vorige week kwamen daar zeker 64 mensen om het leven. Papoea was ooit een Nederlandse kolonie, maar strijdt nu al jaren voor onafhankelijkheid.",
     "datum": "2026-12-09T03:47:40.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/09/ANP-577881509.jpg?itok=bb6hpIR6&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
@@ -52,7 +79,7 @@
     "titel": "Netanyahu roept aanhangers op tot protesten tegen oppositieleider Eisenkot",
     "normalized": "netanyahu roept aanhangers op tot protesten tegen oppositieleider eisenkot",
     "link": "https://www.nu.nl/buitenland/6419245/netanyahu-roept-aanhangers-op-tot-protesten-tegen-oppositieleider-eisenkot.html",
-    "samenvatting": "De Israëlische premier Benjamin Netanyahu roept zijn aanhangers op om woensdag te demonstreren tegen oppositieleider Gadi Eisenkot, die hem mogelijk gaat vervangen. Eisenkot maakte zondag bekend dat hij een coalitie kan vormen.",
+    "samenvatting": "De Israëlische premier Benjamin Netanyahu roept zijn aanhangers op om woensdag te demonstreren tegen Gadi Eisenkot. De oppositieleider maakte zondag bekend dat hij een coalitie kan vormen.",
     "datum": "2026-12-08T23:32:21.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/4bmx8k9a7d09_sqr256/43/8/5297/5297/netanyahu-roept-aanhangers-op-tot-protesten-tegen-oppositieleider-eisenkot.jpg"
@@ -103,13 +130,13 @@
     "foto": "https://images.cdn.nos.nl/7/C/i/Y/P/G/4Cwv2taWTvmTBJhvKvaddHE7Eg7R5pdjJf6hhyi/8x212x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Tweede Kamer wil gewelddadige neonaziclubs en hun symbolen kunnen verbieden",
-    "normalized": "tweede kamer wil gewelddadige neonaziclubs en hun symbolen kunnen verbieden",
-    "link": "https://www.nu.nl/politiek/6419240/tweede-kamer-wil-gewelddadige-neonaziclubs-en-hun-symbolen-kunnen-verbieden.html",
+    "titel": "Tweede Kamer wil gewelddadige neonazigroepen kunnen verbieden",
+    "normalized": "tweede kamer wil gewelddadige neonazigroepen kunnen verbieden",
+    "link": "https://www.nu.nl/politiek/6419240/tweede-kamer-wil-gewelddadige-neonazigroepen-kunnen-verbieden.html",
     "samenvatting": "De Tweede Kamer wil dat het kabinet gewelddadige neonazistische groepen makkelijker kan verbieden. Daarnaast wil de Kamer ook laten onderzoeken of het gebruik van hun symbolen, zoals hakenkruizen of de Hitlergroet, strafbaar kan worden gesteld.",
     "datum": "2026-12-08T21:50:47.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/z1bxfqzal8bj_sqr256/1433/0/4018/4018/tweede-kamer-wil-gewelddadige-neonaziclubs-en-hun-symbolen-kunnen-verbieden.jpg"
+    "foto": "https://images.nu.nl/m/z1bxfqzal8bj_sqr256/1433/0/4018/4018/tweede-kamer-wil-gewelddadige-neonazigroepen-kunnen-verbieden.jpg"
    },
    {
     "titel": "Tweede Kamer wil sneller verbod op neonazistische groeperingen",
@@ -245,36 +272,18 @@
     "datum": "2026-12-08T20:27:13.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/11/10/ANP-82302410.jpg?itok=IqqGtRbG&amp;offsetX=0&amp;offsetY=243&amp;cropWidth=2000&amp;cropHeight=1125&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Aanvoerder Valente noemt optreden Feyenoord 'onacceptabel'",
-    "normalized": "aanvoerder valente noemt optreden feyenoord onacceptabel",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5669570/aanvoerder-valente-noemt-optreden-feyenoord-onacceptabel",
-    "samenvatting": "Aanvoerder Luciano Valente noemde het optreden van Feyenoord in de uitwedstrijd tegen Viking FK in de Champions League (3-2) \"onacceptabel\". De Rotterdammers wachten nu al tien duels op rij op een overwinning.",
-    "datum": "2026-12-08T20:21:41.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP081226158-1.jpg?itok=K7tJLDVc&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Paarden gebruiken gassen die scheten laten stinken als extra energiebron",
-    "normalized": "paarden gebruiken gassen die scheten laten stinken als extra energiebron",
-    "link": "https://www.nu.nl/wetenschap/6419232/paarden-gebruiken-gassen-die-scheten-laten-stinken-als-extra-energiebron.html",
-    "samenvatting": "Paarden kunnen zwavelhoudende gassen omzetten in meer energie, blijkt uit onderzoek van de Amerikaanse Vanderbilt University. Het lichaam van de dieren kan gassen als waterstofsulfide goed omzetten in extra spierkracht. Dat is de chemische samenstelling die scheten laat stinken.",
-    "datum": "2026-12-08T20:18:17.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/8dixlt8aeakc_sqr256/583/1/2992/2992/paarden-gebruiken-gassen-die-scheten-laten-stinken-als-extra-energiebron.jpg"
-   },
-   {
-    "titel": "Chantal Janzen betaalt lichamelijke tol voor haar succes: 'Dan heb ik daarna maar even migraine'",
-    "normalized": "chantal janzen betaalt lichamelijke tol voor haar succes dan heb ik daarna maar even migraine",
-    "link": "https://www.rtl.nl/boulevard/artikel/5669483/chantal-janzen-betaalt-lichamelijke-tol-voor-haar-succes",
-    "samenvatting": "Chantal Janzen (47) staat zelden stil. De presentator rijgt de ene productie aan de andere, maar dat gaat niet altijd zonder slag of stoot. In 'Volle Zalen' vertelt ze aan Cornald Maas (64) dat haar lichaam de spanning soms pas maanden later verwerkt.",
-    "datum": "2026-12-08T20:13:09.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/Scherm%C2%ADafbeelding%202026-12-08%20om%2013.25.24.png?itok=1vwpuMkl&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Grote brand op industrieterrein in Nederweert onder controle",
+    "normalized": "grote brand op industrieterrein in nederweert onder controle",
+    "link": "https://nos.nl/l/2642963",
+    "samenvatting": "Op het industrieterrein in Nederweert, in Limburg, heeft een grote brand gewoed. Iets na 04.00 uur werd het sein brandmeester gegeven. Het pand moet als verloren worden beschouwd, zegt een woordvoerder van Veiligheidsregio Limburg-Noord. Het gaat om een bedrijf dat fietsen produceert, waaronder e-bi",
+    "datum": "2026-12-09T04:32:46.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/7/j/Z/v/C/jCDeyhg93zLgxPdhnbHSbpeWxqCrRwq4MjUM2m6/8x104x1904x1071-1024x576.webp"
+   },
    {
     "titel": "Tweede Kamer wil gewelddadige neonaziclubs en hun symbolen kunnen verbieden",
     "normalized": "tweede kamer wil gewelddadige neonaziclubs en hun symbolen kunnen verbieden",
@@ -535,18 +544,18 @@
     "datum": "2026-12-08T05:20:43.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/4/2/Y/x/b/AX1KznFQX8t8YMxFG3tDk6ma4vVVeZN7tngtJtz/0x0x1920x1080-1024x576.webp"
-   },
-   {
-    "titel": "Start rechtszaak over geweld in Overasselt: 'Opvallend en uniek'",
-    "normalized": "start rechtszaak over geweld in overasselt opvallend en uniek",
-    "link": "https://nos.nl/l/2642804",
-    "samenvatting": "De rechtszaak tegen 34 van de inmiddels 40 verdachten die betrokken zouden zijn geweest bij het geweld in Overasselt begint vandaag. Drie dagen lang zijn er in de rechtbank in Arnhem voorbereidende zittingen. De 34 verdachten bestaan uit losse groepen Fransen, Nederlanders en Belgen. Zij kwamen op 1",
-    "datum": "2026-12-08T04:44:19.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/7/T/4/5/C/jLnfB8Ef8HN3m8LzYDinr3X9Y7gtnfXZjWBCooc/8x212x3984x2241-1024x576.webp"
    }
   ],
   "buitenland": [
+   {
+    "titel": "Franse jager die man in plaats van zwijn doodschoot moet de cel in",
+    "normalized": "franse jager die man in plaats van zwijn doodschoot moet de cel in",
+    "link": "https://www.nu.nl/buitenland/6419248/franse-jager-die-man-in-plaats-van-zwijn-doodschoot-moet-de-cel-in.html",
+    "samenvatting": "Een Franse jager is dinsdag veroordeeld voor het doodschieten van een man tijdens het jagen op wilde zwijnen, melden Franse media. Hij kreeg een twee jaar celstraf, waarvan een jaar voorwaardelijk.",
+    "datum": "2026-12-09T04:42:16.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/kxix595aqawc_sqr256/965/812/2644/2644/franse-jager-die-man-in-plaats-van-zwijn-doodschoot-moet-de-cel-in.jpg"
+   },
    {
     "titel": "Opnieuw wolkenkrabber in Riyad doelwit van Houthi-aanval, 13 gewonden",
     "normalized": "opnieuw wolkenkrabber in riyad doelwit van houthi aanval 13 gewonden",
@@ -807,15 +816,6 @@
     "datum": "2026-12-08T10:25:14.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/18uxi6kavzih_sqr256/976/6/3994/3994/britten-maken-het-makkelijker-om-verkrachting-van-minderjarige-te-bestraffen.jpg"
-   },
-   {
-    "titel": "Brits verbod op sociale media voor jongeren gaat eind mei in",
-    "normalized": "brits verbod op sociale media voor jongeren gaat eind mei in",
-    "link": "https://www.nu.nl/tech/6419152/brits-verbod-op-sociale-media-voor-jongeren-gaat-eind-mei-in.html",
-    "samenvatting": "Het Britse socialemediaverbod voor jongeren onder de zestien jaar gaat in mei 2027 in. Het verbod richt zich op platforms met functies zoals oneindig scrollen en verslavende algoritmen. De platforms zullen hun ontwerp moeten aanpassen of leeftijdscontroles moeten invoeren.",
-    "datum": "2026-12-08T09:34:59.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/oqhxcuya4jnb_sqr256/1569/6/4154/4154/brits-verbod-op-sociale-media-voor-jongeren-gaat-eind-mei-in.jpg"
    }
   ],
   "politiek": [
@@ -1910,24 +1910,6 @@
   ],
   "zeeland": [
    {
-    "titel": "Defensie wil weerbaarheidstrainingen voor burgers geven in Zeeland",
-    "normalized": "defensie wil weerbaarheidstrainingen voor burgers geven in zeeland",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUI0TXh6NnFEYjgzNDJpa1lQYmh0N1RwaE5rRlJmQUpBclBVRkFEUHY3TGkydmZncjNjZHFMRkJtbGxYd3FOX2x2SlJpQ0E1NjVZS0d4VXdVMm1hbnBzZDhwYl9NLXZFSXZrY0xtZEhDcHFrNTFwOVVFdElUVmVaNHJVLVpfTXc3QkNBajZPU0kxSm9mWnQzdGIyd28xdm5kbS1SZFRYaTdBT0ZKLU5hSg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T22:38:27.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Straf voor Norris kost McLaren 8 miljoen euro: renstal legt zich niet neer bij verlies derde plek en gaat in beroep",
-    "normalized": "straf voor norris kost mclaren 8 miljoen euro renstal legt zich niet neer bij verlies derde plek en gaat in beroep",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNR016SnRENzZITHF6RHowdzM2UHRwOHlLMWJtOVhzOGZzeUJkUlFUVVBVUFQ4ZF9FYXV0TUNjZlZtY2JSbzNEdTRidS1fTUZZb0pGaTVrbDg5SXQtQXp4bFd6MjBTMUJpUEpKVG1PdDk3ZGQtUXRWS1QtVTB5VHZiVlFpNlY3Zlc3dlotVm9rcDdieHZsNHhpbkpfaElwUUI0SE12TXVlRklqVDlfN1VXN3VCTVBnZTdZbTdqQkRGLUotSHp5bWhoTTZNMy1SWTNLWGRNYnNJZHA4VWd1TEYwVFA0Qy0wcHZP?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T21:09:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Zeeland blijft inzetten op waterstof ondanks incident op Maa",
     "normalized": "zeeland blijft inzetten op waterstof ondanks incident op maa",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTERsUFlIRTM1T3pYbWRnSGNRZXBhODgydUVGdkJNQ2pPLTJOZUwwZ25hU0NQWEQzMGlodWU0clpIYTU2SjFaemQ2TXBnQ29oUzRGLTBmTXhpeW9hRkRkMXVqaGgyZERoWlgzS2dTQlIwVDR5MzVwTk04XzR1bHhvQU45X09ZY3RoZXNTMmQyVUw5dkp4Snc?oc=5",
@@ -1982,6 +1964,15 @@
     "foto": ""
    },
    {
+    "titel": "Mogelijk weerbaarheidstrainingen Defensie in Axel en Vlissingen",
+    "normalized": "mogelijk weerbaarheidstrainingen defensie in axel en vlissingen",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlQydTVVODVjSE9kR0FKeTNmWUpqSDVleFh4clVCcERZX19FZ3JmTTAzOWpDNnR6M3Fqc1ZGOEhYTXpNeU52Vzk3dnpYWnBYZ3l4RjEyaHdSWEdHcEdFNjBUWlZUQjlKRU5pMmNQOXRjVnN3UnFPb0pzUkxfZnNwbTc5c1VPc3EzQnYxTE5GX2R5NkFWeVhmNDkzenR0SnhLUmdSNUZ4X0lzSzFu?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T18:29:53.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Honderdduizenden Oekraïners zonder stroom na Russische aanvallen",
     "normalized": "honderdduizenden oekrainers zonder stroom na russische aanvallen",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT1FmSEJobG9QVG9XT1NTMWZ2UmgtbmFPN2Uzb0l1UHNLVjJ3VWdpN2VpTU9rSnRxc1htd2RmV3IxcjBnb3h0Y19ab0UyQnh5MW5jVXpvODZmMk1DbklMd0dTY1phZ0ZiOWhpa2hTMTkybVE5ODJXcWdBTVp5R05uQWZlYlE2OUM3U0FYZjdIQ0FyWEtCUUMxTjFyR0Vxdw?oc=5",
@@ -2014,15 +2005,6 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTgzSHl4UnRWSF9YalNma2tIUnNaZ3JUQjZCS2oxSk8zUkxESW9RNndiM1pnekpOUWtsM1FOV1BuRUUwY1Q1X2pGdnlsNzFGVEhnTmhsV2IzSGpXSGgwY1g5VGprRXo3a0lUU3EwMUl1cDZZczhXM2FUN0oyUGhGTFQ4Z2FfUm51VjhsNzh4U1FPOGwyOWc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T16:06:04.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Defensie wil vanaf 2027 militairen opleiden in Vlissingen en Axel",
-    "normalized": "defensie wil vanaf 2027 militairen opleiden in vlissingen en axel",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQREl0emJFQ2cwMC1XQmZ1T0VRR3FMbkpubG5jNlNlVFFORVd1aFRXaTlLdkRwWEdfUHc2aEpGLXZJcTR2RFoxLVlkR0VCTV9wWTJNVEk2N3lTT2xva00yS2dvemVCbG1NVWpFeGxlN0lRd2stUzVTRVcxZHVDTUVqVW1zdEZsRGxmaEdsekdqbnV4MkF3aE8taEFkYTNjR2hOTnd0NTA3RQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T15:45:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2081,11 +2063,29 @@
     "foto": ""
    },
    {
+    "titel": "Cadeaubonbedrijf werkt dag en nacht aan herstel na hack: kaarten zitten ook in kerstpakketten",
+    "normalized": "cadeaubonbedrijf werkt dag en nacht aan herstel na hack kaarten zitten ook in kerstpakketten",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPM29RRE55ZThzME9RNU9TTXFQX2trRkIzNWxtQkRQLXdIcDRJallKeFptYS1ESGh4S19PcmE0a3BNS0tUNUU3dEZfQmxwRXNaYmxOejJmNUtzTlRqdUVHTzZqVXRBLTVvMXN5cVRGTkNucGdiS2dHbmllZktORGpKWkR3Y3hmMGVtcXExeWpYT2Z5NVNGMW5GSnMwMkk4eFVQV1hreko1MmY2UFhSYkFic3dyZ1ZGZGJSRHd0YWdMN0V2WmlCTEdqU1lWVQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T13:13:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Gemeente Middelburg dwingt kunstenaars uit oud schoolgebouw te vertrekken na nieuw oordeel over de vloer",
     "normalized": "gemeente middelburg dwingt kunstenaars uit oud schoolgebouw te vertrekken na nieuw oordeel over de vloer",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWENvYlVmal93bmotaEhFSFB2TUdKVkdxLURncXhTajdTUF9QTzR5cGZydHU3SkpIVk01b2RFLUVBRWlnbndnR1phMnJERmRyWUFKMDJOSDJaeGlsTktZaXlYSE1BMEp0cW45clVfc2hGWV9wQkE2TzYweEVnMDFyVzVtcWZJbmJMYkNtQ3FjaGswWW9Qd1VDUzJEaWIyMVlqUnRpRk10cGxENXJ6dFQyNDJ3bFhVR0JqNUdQcTd2bGhmZXcwYjRxSTlfcnZuZnpnVTFNU245QU04NTdu?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T13:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Vier oud-zusters van Sluiskil speuren naar iedereen die tussen 1977 en 1980 in het Elisabethziekenhuis werkte",
+    "normalized": "vier oud zusters van sluiskil speuren naar iedereen die tussen 1977 en 1980 in het elisabethziekenhuis werkte",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTFEwcWVJUmh4T2VKQzQwNUgwZ3N1eWVNcnlNVE1PY2doVTkwYkVsYnRqUlBlR3liX3dqcXRBUjdBRTFHdXV1SWtBbXd0V0J6eW5Hd00wR1A3QzAtT2MxZWpGUTcwSWF0QXlvWmY4R3ZnYkVkN2ZHRVhBRmhONl9tUGVBdXVxN0ZSNjNZRmNHSEtvcTc1NmViVFNTeUQzOVA4LWcwUVJLTGU2N1F6YlUzSkhabWVFZG4tM1dLTnZoWjUtNXBpSWVzUGh0ZVQzVmh5YzhQU3RQVEhTVTlsZkpPWFV3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T12:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2113,15 +2113,6 @@
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcXdsRFdjeTluR05mWG5iYUdjaExFTUJPZGk1ZVE2UWh0bVZud243b1dDMnhQaWEtZ3FqZmJYYzZjMUx6NUpVN3dteXJYSHY5VWlTLVpvczEzWHdjOWNoNzdSYUZPdVo3SjhDNTBjZWwzTXdURjVMTTFsanRzMWh4ZG1POXhTQTZmQ2otbnV4dGhKSmZMcWVxXzB2QjE3ejFHMWF1RVFjLTF5eVdLMm94aUU2MGtxZndlbUVTaXRBNzQ1U3pRMFdB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T10:35:35.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Gewonde brandweerlieden benoemd tot Heer van Borsele",
-    "normalized": "gewonde brandweerlieden benoemd tot heer van borsele",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSjJQRGtOM1MwN29NNWljeDJXdUlfWDI2WWh1bzZKbFZ0N01wMVNkc01FLWhXeUVPS0g0QURBcWhjVmpNLUQ4VXdRT0N3VnJNT2hoSGVYOWxvc21lYVRIRHdlUjkxX3RxSG1aN2xPV1A4V0NtdVlTMFlRZXJPWTlXdEctNTdRR08yTWoyTVdTRW5wZ2o2TUE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T09:35:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLVlnQUVxVHpaYmVqZTJnZWUzVTlmZlFNdmc4YmlWVFV2Rkl2eFdXOVpMdzRvTndLLVRjYXJVQUpDU01IX0M5d2d0YU0wdVE4QmtqSkdWbFVmdWQ0d1NuNmY4NDZtdW1QNEZkU2h1OHhQSUdiQmZzOTRNNEtoZnNsUWJ6V016YlFJVWdqcWhXTUdMcnNZSHlsWWs3eGs1czZlUjBRbXhxNl9qbTVfUDdKcHE0akhWbjNvOE1pbzZtYUVLRHVIZF9GelJkRjFRS3BQTm51TUNfX2Y0dw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-07T18:56:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Juliette en Kimberley zijn hun nieuwbouwhuis in Vlissingen zat: ‘l’escaut heeft schijt aan haar huurders’",
+    "normalized": "juliette en kimberley zijn hun nieuwbouwhuis in vlissingen zat l escaut heeft schijt aan haar huurders",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdm5DMG5JNnFTS3lsUHFmOGgzZjQzNEp4alZ1UFNSVmI0RngwYVJ2N0duSWR3RVpCZGstS3VfVUJvZ2t5bk9wZ3JlU04wQ3ZPX0RydTllYzlVX0lGMFpNY2hVd00weWZvMFFwaWJnVGhYdXRNNTN3bm5hd2VoU0JlOXlTZ0VkMlFKbzB5WS1Id1lpX05hQ2ViX013MzQweGFNQkVQN2EzN1NOeE1iMElHeGNLbElXRkswUTI0QV9CS3ZpQ2VKVFI5Q1NHQXZidEhNcWQwV1puWHo?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-07T18:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
