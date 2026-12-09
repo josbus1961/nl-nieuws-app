@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-09T01:23:50.991Z",
+ "gegenereerd": "2026-12-09T01:49:10.389Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Anthropic verbiedt gebruik AI-modellen voor kraken van versleutelde data",
+    "normalized": "anthropic verbiedt gebruik ai modellen voor kraken van versleutelde data",
+    "link": "https://nos.nl/l/2642961",
+    "samenvatting": "Het Amerikaanse AI-bedrijf Anthropic verbiedt het gebruik van hun AI-modellen voor het kraken van versleutelde data. Het besluit komt een week nadat de Amerikaanse inlichtingendienst NSA waarschuwde dat versleutelde informatie dringend beter beveiligd moet worden, omdat AI-systemen in de nabije toek",
+    "datum": "2026-12-09T01:27:21.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/3/u/p/U/s/arrohPRuetqwZzkpkFKbwkCcavrHFpPMYfRz3gA/8x420x3984x2241-1024x576.webp"
+   },
    {
     "titel": "Celstraf voor Franse jager die dacht op wild zwijn te mikken, maar man doodschoot",
     "normalized": "celstraf voor franse jager die dacht op wild zwijn te mikken maar man doodschoot",
@@ -16,7 +25,7 @@
     "titel": "Netanyahu roept aanhangers op tot protesten tegen oppositieleider Eisenkot",
     "normalized": "netanyahu roept aanhangers op tot protesten tegen oppositieleider eisenkot",
     "link": "https://www.nu.nl/buitenland/6419245/netanyahu-roept-aanhangers-op-tot-protesten-tegen-oppositieleider-eisenkot.html",
-    "samenvatting": "De Israëlische premier Benjamin Netanyahu roept zijn aanhangers op om woensdag te demonstreren tegen Gadi Eisenkot. De oppositieleider maakte zondag bekend dat hij een coalitie kan vormen.",
+    "samenvatting": "De Israëlische premier Benjamin Netanyahu roept zijn aanhangers op om woensdag te demonstreren tegen oppositieleider Gadi Eisenkot, die hem mogelijk gaat vervangen. Eisenkot maakte zondag bekend dat hij een coalitie kan vormen.",
     "datum": "2026-12-08T23:32:21.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/4bmx8k9a7d09_sqr256/43/8/5297/5297/netanyahu-roept-aanhangers-op-tot-protesten-tegen-oppositieleider-eisenkot.jpg"
@@ -34,7 +43,7 @@
     "titel": "ChatGPT zou Canadese vrouw hebben aangemoedigd tot schietpartij op school",
     "normalized": "chatgpt zou canadese vrouw hebben aangemoedigd tot schietpartij op school",
     "link": "https://www.nu.nl/tech/6419243/chatgpt-zou-canadese-vrouw-hebben-aangemoedigd-tot-schietpartij-op-school.html",
-    "samenvatting": "De achttienjarige vrouw die in februari acht mensen doodde op een school in Canada werd daartoe aangemoedigd door ChatGPT, blijkt uit rechtbankdocumenten die dinsdag zijn vrijgegeven. In de stukken staan gedetailleerde fragmenten uit de gesprekken die ze had met de chatbot.",
+    "samenvatting": "De achttienjarige vrouw die in februari acht mensen doodde op een school in Canada werd daartoe aangemoedigd door ChatGPT, blijkt uit rechtbankdocumenten die dinsdag zijn vrijgegreven. In de stukken staan gedetailleerde fragmenten uit de gesprekken die ze had met de chatbot.",
     "datum": "2026-12-08T22:39:53.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/1fpx1q3a9903_sqr256/85/0/1665/1665/chatgpt-zou-canadese-vrouw-hebben-aangemoedigd-tot-schietpartij-op-school.jpg"
@@ -263,15 +272,6 @@
     "datum": "2026-12-08T20:02:55.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/ANP-577999661.jpg?itok=GmKHe1nW&amp;offsetX=0&amp;offsetY=58&amp;cropWidth=1279&amp;cropHeight=719&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Feyenoord verliest ook bij Viking en is dicht bij uitschakeling",
-    "normalized": "feyenoord verliest ook bij viking en is dicht bij uitschakeling",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5669568/feyenoord-verliest-ook-bij-viking-en-dicht-bij-uitschakeling",
-    "samenvatting": "De crisis bij Feyenoord begint steeds grotere vormen aan te nemen. De Rotterdammers gingen dinsdag in het hoofdtoernooi van de Champions League met 3-2 onderuit bij Viking FK uit Noorwegen. Met 3 punten uit zes duels kan Feyenoord uitschakeling nauwelijks nog voorkomen.",
-    "datum": "2026-12-08T19:50:35.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP081226151-1.jpg?itok=0eM1dacX&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Anthropic verbiedt gebruik AI-modellen voor kraken van versleutelde data",
+    "normalized": "anthropic verbiedt gebruik ai modellen voor kraken van versleutelde data",
+    "link": "https://nos.nl/l/2642961",
+    "samenvatting": "Het Amerikaanse AI-bedrijf Anthropic verbiedt het gebruik van hun AI-modellen voor het kraken van versleutelde data. Het besluit komt een week nadat de Amerikaanse inlichtingendienst NSA waarschuwde dat versleutelde informatie dringend beter beveiligd moet worden, omdat AI-systemen in de nabije toek",
+    "datum": "2026-12-09T01:27:21.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/3/u/p/U/s/arrohPRuetqwZzkpkFKbwkCcavrHFpPMYfRz3gA/8x420x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Celstraf voor Franse jager die dacht op wild zwijn te mikken, maar man doodschoot",
     "normalized": "celstraf voor franse jager die dacht op wild zwijn te mikken maar man doodschoot",
     "link": "https://nos.nl/l/2642960",
@@ -560,7 +569,7 @@
     "titel": "Netanyahu roept aanhangers op tot protesten tegen oppositieleider Eisenkot",
     "normalized": "netanyahu roept aanhangers op tot protesten tegen oppositieleider eisenkot",
     "link": "https://www.nu.nl/buitenland/6419245/netanyahu-roept-aanhangers-op-tot-protesten-tegen-oppositieleider-eisenkot.html",
-    "samenvatting": "De Israëlische premier Benjamin Netanyahu roept zijn aanhangers op om woensdag te demonstreren tegen Gadi Eisenkot. De oppositieleider maakte zondag bekend dat hij een coalitie kan vormen.",
+    "samenvatting": "De Israëlische premier Benjamin Netanyahu roept zijn aanhangers op om woensdag te demonstreren tegen oppositieleider Gadi Eisenkot, die hem mogelijk gaat vervangen. Eisenkot maakte zondag bekend dat hij een coalitie kan vormen.",
     "datum": "2026-12-08T23:32:21.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/4bmx8k9a7d09_sqr256/43/8/5297/5297/netanyahu-roept-aanhangers-op-tot-protesten-tegen-oppositieleider-eisenkot.jpg"
@@ -807,15 +816,6 @@
     "datum": "2026-12-08T09:26:46.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/7zlxlt5axwz7_sqr256/0/0/1058/1058/compositietekeningen-van-twee-verdachten-leiden-tot-hilariteit-in-duitsland.jpg"
-   },
-   {
-    "titel": "Israëlische 'apartheidsapp' verwerkt data in Nederlands datacenter, zeggen ngo's",
-    "normalized": "israelische apartheidsapp verwerkt data in nederlands datacenter zeggen ngo s",
-    "link": "https://nos.nl/l/2642835",
-    "samenvatting": "Mensenrechtenorganisaties hebben bij de Autoriteit Persoonsgegevens (AP) een handhavingsverzoek ingediend tegen Microsoft. Volgens ngo's The Rights Forum en het in de VS gevestigde Eko worden data van een controversiële Israëlische app verwerkt in een in Nederland gevestigd datacenter van het techbe",
-    "datum": "2026-12-08T09:13:11.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/A/p/8/V/h/abP93BU8HSKiL2rc4pcyp1wf7Ar8NzrBwKawu2h/8x212x3984x2241-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1005,7 +1005,7 @@
     "titel": "ChatGPT zou Canadese vrouw hebben aangemoedigd tot schietpartij op school",
     "normalized": "chatgpt zou canadese vrouw hebben aangemoedigd tot schietpartij op school",
     "link": "https://www.nu.nl/tech/6419243/chatgpt-zou-canadese-vrouw-hebben-aangemoedigd-tot-schietpartij-op-school.html",
-    "samenvatting": "De achttienjarige vrouw die in februari acht mensen doodde op een school in Canada werd daartoe aangemoedigd door ChatGPT, blijkt uit rechtbankdocumenten die dinsdag zijn vrijgegeven. In de stukken staan gedetailleerde fragmenten uit de gesprekken die ze had met de chatbot.",
+    "samenvatting": "De achttienjarige vrouw die in februari acht mensen doodde op een school in Canada werd daartoe aangemoedigd door ChatGPT, blijkt uit rechtbankdocumenten die dinsdag zijn vrijgegreven. In de stukken staan gedetailleerde fragmenten uit de gesprekken die ze had met de chatbot.",
     "datum": "2026-12-08T22:39:53.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/1fpx1q3a9903_sqr256/85/0/1665/1665/chatgpt-zou-canadese-vrouw-hebben-aangemoedigd-tot-schietpartij-op-school.jpg"
@@ -1319,13 +1319,13 @@
     "foto": "https://images.cdn.nos.nl/4/A/x/X/1/z/GVR9feFTwCxXFXv2pEmV5gpYEjgxBnD2eP3XVhs/8x45x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Feyenoord-coach Van Bronckhorst wisselde Kraaijeveld om fout: 'Was niet best'",
-    "normalized": "feyenoord coach van bronckhorst wisselde kraaijeveld om fout was niet best",
-    "link": "https://www.nu.nl/voetbal/6419239/feyenoord-coach-van-bronckhorst-wisselde-kraaijeveld-om-fout-was-niet-best.html",
+    "titel": "Van Bronckhorst wisselde Kraaijeveld wegens blunder: 'Het was niet best'",
+    "normalized": "van bronckhorst wisselde kraaijeveld wegens blunder het was niet best",
+    "link": "https://www.nu.nl/voetbal/6419239/van-bronckhorst-wisselde-kraaijeveld-wegens-blunder-het-was-niet-best.html",
     "samenvatting": "Feyenoord-verdediger Thijs Kraaijeveld beleefde dinsdag een pijnlijke avond in de Champions League. De jongeling leidde met een blunder de 3-2-nederlaag tegen Viking FK in en werd halverwege de eerste helft al naar de kant gehaald door Giovanni van Bronckhorst.",
     "datum": "2026-12-08T21:09:56.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/2ncxrt7a4k7v_sqr256/1130/198/1723/1723/feyenoord-coach-van-bronckhorst-wisselde-kraaijeveld-om-fout-was-niet-best.jpg"
+    "foto": "https://images.nu.nl/m/2ncxrt7a4k7v_sqr256/1130/198/1723/1723/van-bronckhorst-wisselde-kraaijeveld-wegens-blunder-het-was-niet-best.jpg"
    },
    {
     "titel": "McLaren tekent protest aan tegen tijdstraf Norris, derde plek Red Bull nog in gevaar",
@@ -1418,13 +1418,13 @@
     "foto": "https://images.nu.nl/m/ee4xua0a4b11_sqr256/1322/730/2680/2680/schaatsers-strijken-neer-in-stavanger-voor-wereldbeker-bekijk-het-programma.jpg"
    },
    {
-    "titel": "Teruglezen | Champions League | Afgang Bayern, Barça wint na goal Haaland",
-    "normalized": "teruglezen champions league afgang bayern barca wint na goal haaland",
-    "link": "https://www.nu.nl/voetbal/6419217/champions-league-afgang-bayern-barca-wint-na-goal-haaland.html",
+    "titel": "Live | Champions League | Afgang Bayern, Barça wint ondanks goal Haaland",
+    "normalized": "live champions league afgang bayern barca wint ondanks goal haaland",
+    "link": "https://www.nu.nl/voetbal/6419217/champions-league-afgang-bayern-barca-wint-ondanks-goal-haaland.html",
     "samenvatting": "Welkom in dit liveblog! Mijn naam is Hein Nooijens en ik begeleid je bij deze Champions League-avond, met onder meer Viking FK-Feyenoord en FC Barcelona-Manchester City. Veel plezier!",
     "datum": "2026-12-08T16:34:48.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/8e9xofmab61s_sqr256/875/0/4000/4000/champions-league-afgang-bayern-barca-wint-na-goal-haaland.jpg"
+    "foto": "https://images.nu.nl/m/qpqx6o3al2rp_sqr256/1046/0/4293/4293/champions-league-afgang-bayern-barca-wint-ondanks-goal-haaland.jpg"
    },
    {
     "titel": "Spelers en werknemers Excelsior nog altijd thuis vanwege norovirus, grote schoonmaak bezig",
@@ -1973,15 +1973,6 @@
     "foto": ""
    },
    {
-    "titel": "Toltunnel Blankenburgverbinding levert veel minder geld op dan verwacht, terugbetaling gaat decennia duren",
-    "normalized": "toltunnel blankenburgverbinding levert veel minder geld op dan verwacht terugbetaling gaat decennia duren",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSzBGcWNDd0p2aThtSVFoMGFuOEZvNTMyQUFGRE5vaEVqLS1FTzFJU2twb0dYYnYzT3lzbV9Bd0YxV0NpNzJPLXYtV2tvWjQzcXVtaTVhNTJOMU9tUkNoMDFRdUVGaHNBMnpvQ3pPVWxIM2wxN2ZhVFU1TmFRbm9GbjFPcXY0TDBkVkhJS2xfanFlVmowbWEwZjJ4Ym5jbXYzUmsxN0VwalhHeHdBWDhhSmNHbTlLbWtQTGUwc3NHZTBCV25UelgwTWNmTVN1NjZSQXJIcERBQU0taGlt?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T18:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Honderdduizenden Oekraïners zonder stroom na Russische aanvallen",
     "normalized": "honderdduizenden oekrainers zonder stroom na russische aanvallen",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT1FmSEJobG9QVG9XT1NTMWZ2UmgtbmFPN2Uzb0l1UHNLVjJ3VWdpN2VpTU9rSnRxc1htd2RmV3IxcjBnb3h0Y19ab0UyQnh5MW5jVXpvODZmMk1DbklMd0dTY1phZ0ZiOWhpa2hTMTkybVE5ODJXcWdBTVp5R05uQWZlYlE2OUM3U0FYZjdIQ0FyWEtCUUMxTjFyR0Vxdw?oc=5",
@@ -2018,6 +2009,15 @@
     "foto": ""
    },
    {
+    "titel": "Defensie wil vanaf 2027 militairen opleiden in Vlissingen en Axel",
+    "normalized": "defensie wil vanaf 2027 militairen opleiden in vlissingen en axel",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQREl0emJFQ2cwMC1XQmZ1T0VRR3FMbkpubG5jNlNlVFFORVd1aFRXaTlLdkRwWEdfUHc2aEpGLXZJcTR2RFoxLVlkR0VCTV9wWTJNVEk2N3lTT2xva00yS2dvemVCbG1NVWpFeGxlN0lRd2stUzVTRVcxZHVDTUVqVW1zdEZsRGxmaEdsekdqbnV4MkF3aE8taEFkYTNjR2hOTnd0NTA3RQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T15:45:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Huis van zanger James Taylor volledig verwoest door brand",
     "normalized": "huis van zanger james taylor volledig verwoest door brand",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVWI2enZ4a1dINlhtbTZqNFFSdEZVTUFSYzk5UVpzMlJsMFBVeFFlOUdEZURNME1JaTZ0WEhXZWtIR2RpVFVpcUhJUjZNRWRfOXV1UWJ2ZUtHbC1DdldVT0FxNDQzVDljTnNwNzNJZFRMLTRiNW9rMFBQYWNYTm52NTNJckJMSk9vdVpzS3hEQUtyZVFiS0E?oc=5",
@@ -2045,18 +2045,18 @@
     "foto": ""
    },
    {
-    "titel": "Na Groningse verzet valt keuze kerncentrales definitief op Zeeland: wel miljarden nodig voor extra stroomnet",
-    "normalized": "na groningse verzet valt keuze kerncentrales definitief op zeeland wel miljarden nodig voor extra stroomnet",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbEFDT2VFcVhRYjNwLWw2bzdjMEp6NU9QSElKVXZUTmxubS1hU2VoQ2Q4cHdyd3R2bWNXNURtYUtOTHpWMzRoYXhzRGZ3OEdIc2Y0ZVdnUzJmMW9ueE1qX2VzcGhFbzAxMUZPOHVxZGg2ZmdURzk1TC1lYVNPdmVsaVBLeTkwRzdxMzRYQktFZFcyY0IxeDdVVFJkNXJ3cVdlVkN2Qi04TVdpSkdjVTR0Z19XemFMUFZyYW5vNUFQR3cyODhoekpnQ0NZRnhxR2J5QWpCNThkQTRXekZFb3Zj?oc=5",
+    "titel": "Regering gaat voor kerncentrales bij Terneuzen",
+    "normalized": "regering gaat voor kerncentrales bij terneuzen",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQakw5UmpEZFRSeGctY09FazRXQWtIT3huX1dUcC1fMVFvd2N0Q0xfd0RyN0lkcEw5eGVFd0VzV2thMkFXQk1tRlpQWVRVOU14NDh2T0ZjcWI2VkNMdHFrN1BsVi00cFRTNUpGRmF4NHhiZHFRMFN1R1AyM2JlVV9xend0U0ZmZWduNGotMzJn?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T15:01:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Regering gaat voor kerncentrales bij Terneuzen",
-    "normalized": "regering gaat voor kerncentrales bij terneuzen",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQakw5UmpEZFRSeGctY09FazRXQWtIT3huX1dUcC1fMVFvd2N0Q0xfd0RyN0lkcEw5eGVFd0VzV2thMkFXQk1tRlpQWVRVOU14NDh2T0ZjcWI2VkNMdHFrN1BsVi00cFRTNUpGRmF4NHhiZHFRMFN1R1AyM2JlVV9xend0U0ZmZWduNGotMzJn?oc=5",
+    "titel": "Na Groningse verzet valt keuze kerncentrales definitief op Zeeland: wel miljarden nodig voor extra stroomnet",
+    "normalized": "na groningse verzet valt keuze kerncentrales definitief op zeeland wel miljarden nodig voor extra stroomnet",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOXJNeDJiOXc1SnRxUUJjQlZTelZ0TjBVSmItbkRmT29JN2lMYm5BdFZBVEIzOHQ0VFAwa295Y0tyOTZOUFFjQllrUlJucEwxd2c2YnhhNmZ2eTRIalFMSkR5aWN1b1RVaEo0bzNUU0Z6cVJxangtZ2FyOEtuVWJqWm1GT0ZHM2JmZnRGQXpLSlNheWozb0dXa2FFNHVzZ2xmQ3lxbDd5dmx5czVUQkRsX0lxZDQ2TENJMnJpU1g4TWJvRDBEM0Y0ZWt1RGp5bnl2djNuRlBpdnpJa2xhd2doQTVCODB1UWc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T15:01:00.000Z",
     "bron": "Google Nieuws",
@@ -2081,6 +2081,15 @@
     "foto": ""
    },
    {
+    "titel": "Gemeente Middelburg dwingt kunstenaars uit oud schoolgebouw te vertrekken na nieuw oordeel over de vloer",
+    "normalized": "gemeente middelburg dwingt kunstenaars uit oud schoolgebouw te vertrekken na nieuw oordeel over de vloer",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWENvYlVmal93bmotaEhFSFB2TUdKVkdxLURncXhTajdTUF9QTzR5cGZydHU3SkpIVk01b2RFLUVBRWlnbndnR1phMnJERmRyWUFKMDJOSDJaeGlsTktZaXlYSE1BMEp0cW45clVfc2hGWV9wQkE2TzYweEVnMDFyVzVtcWZJbmJMYkNtQ3FjaGswWW9Qd1VDUzJEaWIyMVlqUnRpRk10cGxENXJ6dFQyNDJ3bFhVR0JqNUdQcTd2bGhmZXcwYjRxSTlfcnZuZnpnVTFNU245QU04NTdu?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T13:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Vrij Nederland overweegt stappen tegen Mona Keijzer om nieuwe partijnaam: ‘Waren de andere namen op?’",
     "normalized": "vrij nederland overweegt stappen tegen mona keijzer om nieuwe partijnaam waren de andere namen op",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdll3Vjd6Wjg5OUxOQTJVYlR6Y2sya2NpNUYyY1hJZ1pER0M4dElQSFBvX21UczI0N0Q2SktaWFh4NElNOE1XeFpEM2FFSFI3LW9XR2tVb1hibFpRcnJ6ZGJjQlpTZHJjTUpEc29LVTk0VTJmT0h5MGItcEFTS1pORnR0MkxjLXM0WHNxOU95cWpPeGptRUtUbG0xRmZDdHJ2d18wT3dxemdjcnMtRDlCY24xZmROYndEZFNFR0xPNE1GSnhGYzN5V0NGUHMxS0ZLQ3c?oc=5",
@@ -2095,6 +2104,15 @@
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd0xSblFrSFFvYmV1UFNwdnBrZkNsMmhRUkVTdzY0dDktZG1DekJHZEJJVzlNUE1SU1ZtRmk5ay01QjVZdXJkN0tmSFBkZkd3QkxXLWlSVkxOcW1kLVRJeTIwRHpZRlViUjdOTElMaG00TW9NUTNSSUF4M0NENU9RTGxGNjRJS0NFeGFEME4yYw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T11:30:08.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Deze vrouw zou de grootste haatzaaier van de Tweede Kamer zijn",
+    "normalized": "deze vrouw zou de grootste haatzaaier van de tweede kamer zijn",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWGF5YjRray0yZzcyTTI0Tllnd1pGdzh4QVNfNGFLZi1EVUI0ejU4dDlKVl80MkEtUTJBallYZ2Rra2t0TlBQY1RWOS1nZjBFeFktZVM5VWptbnZHWTJXTWlEUnZ1M3hKWkV4cjdsMWxVTUFUTWF4R0JUczRFX20ySElsRUk4X2xTREVHeUtJb3dIQ2lkZnRtZW40SWh0NVVVa3ZXbQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T11:16:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2158,24 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVHlaeUVEMWtVUGNqVVlWSXBIMFFXczk5Z2VmTlhKZ0RrWVZWZVVSRFg2bEpOSW9NRUpqNGV1NFlpelFob096X1pYUUxKNE9RSWZHRzA0blg1c3ExazRtaEVabmdqYTZpaTExZjBycGJhaWstTHdyeHJtLXl6RDFJQ3dhWTZYcjlQZC0zQkxYUXB4czkyS1VENlhPMVJCUDUwRUpqOXhveVpQREhoUlR6NXhJcnEzY3Nh?oc=5",
     "samenvatting": "",
     "datum": "2026-12-07T20:24:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Waterleidingbreuk verwoest tuin van Han in Zuidzande: 'Het was allemaal heel mooi, nu is alles kapot'",
-    "normalized": "waterleidingbreuk verwoest tuin van han in zuidzande het was allemaal heel mooi nu is alles kapot",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLVlnQUVxVHpaYmVqZTJnZWUzVTlmZlFNdmc4YmlWVFV2Rkl2eFdXOVpMdzRvTndLLVRjYXJVQUpDU01IX0M5d2d0YU0wdVE4QmtqSkdWbFVmdWQ0d1NuNmY4NDZtdW1QNEZkU2h1OHhQSUdiQmZzOTRNNEtoZnNsUWJ6V016YlFJVWdqcWhXTUdMcnNZSHlsWWs3eGs1czZlUjBRbXhxNl9qbTVfUDdKcHE0akhWbjNvOE1pbzZtYUVLRHVIZF9GelJkRjFRS3BQTm51TUNfX2Y0dw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-07T18:56:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Daklozen toch nog niet weg van de Belt, nog hard op zoek naar een nieuwe plek",
-    "normalized": "daklozen toch nog niet weg van de belt nog hard op zoek naar een nieuwe plek",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHYxUWlXYzRGdVJ5am9kV0JRTmtSdWRuNm9iWXFRRnpkQzBRYXBLcE0tSFBBRjJiSmZHRGdlUGdadGhHR2xKM3JmYU5HVlFHRDd2SHhEUWZIN1ZISjRMLU9MVEo3V18tek1ESWVNS0luQUx0enJEa2EzT1RfZVVFd2RIZWNtNGhNeHpfTkNuUmpGTmpUaFNGMmlWekpySlJpemN4bE9lMDJlblNJdzBuRHhybVVhMlZoLUF5ZTlR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-07T17:42:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2420,7 +2420,7 @@
    {
     "titel": "Waarderingsspeld voor twee vrijwillige brandweerlieden na instorting in Driewegen",
     "normalized": "waarderingsspeld voor twee vrijwillige brandweerlieden na instorting in driewegen",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXd1ZmZtdDQxZ3A2MGRNMHZwM2NQWm1MWWZwQ3ZURUE4Z0thclZXdnN0OVk1T3lRVkVYMWs5NTFWbjRpeDNQZmYzR29FVlBqRUxveVcxakJrMVd0TkxqX3Fsbmxtd3FQaHNNak9iYVlPMUVFSjYzb1FjVnE5VkY5WVgza2VUVThwUUctTnowc2xDYUlzakR5QkNFVFRRcF9pbHdCU1B4NWhxMkdWYkE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdWx1dlZBN0xJWXI4M2xDeTRESmZsTXAwRGF3WHZDWnlyT1owLUw2bjBEc3o1NERiZjNDWk5wVTR1VkFZUFVrd1hGSk5admZRYmxoM2wxWTloRmxSMmt1MmhMMG10bFZ4NmRfME9NMFZOdFc5a280YzIzX0xDYzdGU1dyLWVxN1Q5QlZOZlFuZUtpWFJnU3BndGV3dC1pM1dDVUdnWE9GSzlkRE1QY1p1NGZhSDlKSmF5OGc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T19:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2468,15 +2468,6 @@
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLXZBWkFpMW9BUWtiLWMzeEV2aGEwdWZrdUVoVGlpQ3hSZnF6bzBSWE1rekt6MXlNbC1GMWlsNGZuR3FRc3p6QkhTN1JYaGphdkxhaUo0M00wYmtocFQ4VmtrQkhyN0xsamR3RUFnempsLUYyNWl6YUZ3NTZrTVZlbmhxNVVwTXFMcHB3dWFSNkJtVkV1REJIWkE2WE5hMGZoZkg3NmZwOVpoX1pRMVhHbWdyUy1JY1c4TnhUYm11U3duNFk?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T10:44:46.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Warmtepompverplichting komt dichterbij",
-    "normalized": "warmtepompverplichting komt dichterbij",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3JtWmxBN1hnUmpUR2dHYkNMWEVMRTg5bllvZmM4eW9MWWdZUm1qcHNEYkFZQXhtQkVJSzVNSUpEam8wWUpQS29LbFBVbkNWV0Z4b09zVVZ4QTRlMlhvZ21IMGpGUmNPWThrbXY4TWs0c0VfRng2NWZHSExtZWpTWEt5ZGUwaG9uY3d1bU80X3BPcTQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T10:41:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2582,7 +2573,7 @@
    {
     "titel": "Inwoners gemeente Borsele kunnen zaterdag bestelde boompjes van uitdeelactie ophalen in Heinkenszand",
     "normalized": "inwoners gemeente borsele kunnen zaterdag bestelde boompjes van uitdeelactie ophalen in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLUtfbXdqTTl6cVNNX1pnSk41ME5kM1N3VnRyU1pDaEZsYzd3YU9PQWY3enhXMlVFQ1UzYnBUUDBSMEI1czVnNW5WSklRaE4tdEdHZDdnQWQxY09PYnAyRUowaXBJMjhmZGp6Y1VmUWFGbjdlYVdUSmpKTGN0ZV9RSllyX3M0Y1FlUTRuc0ZqN0NjLUl3eFU0NnZmaldXb2dKOUhJTzR1YXo2OE1DdExxdkIyU0dQT2oxUEhxaGg4WXFkbHNwblQyNVI1OXVPa1hLblJV?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0pFOWNGeElLcDdDWmdNZzBCY0VvblZXMklTSlZoXzRfMDRqcFBwa0ZVN0VIQ2RHbmZJelBLcEg5aVFHRFdUeXF5M3Jmd0poWWFFMW1aV2I3dlN1OWFOc3Rzby1FQS1HVjl4M0lFdVEzUWx3R0Jxc2FwdkJzSGF3cjh0RG5kX3ZTV2FEd3NSaVJCalYxenJCUjRsMXFvOU1SUzVWc0hQM2oweDJIa1ZXdEZxTFFKcl9mUWFqYWlQSlJEYmM1U2liSTFTUkxlUFQ0WVE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-01T14:20:58.000Z",
     "bron": "Google Nieuws",
@@ -2677,6 +2668,15 @@
     "datum": "2026-11-26T09:37:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
+   },
+   {
+    "titel": "Borsele verleent geen vuurwerkontheffingen tijdens eerste jaarwisseling met landelijk verbod",
+    "normalized": "borsele verleent geen vuurwerkontheffingen tijdens eerste jaarwisseling met landelijk verbod",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRDVzb2dJWUJYaUZ1LXdFN2xOWlJTZ3FLdFFLSGU2cVBaMmVzM3l1OVhwY1ZpazVsQS1BRElDaVFqSlVxY1RSc0MtaDRYRE1mWXBXVkhSQnRIVXI0VUIxNVJOb09BX3ZXQjQ1WmwwcUxkUHJnUEdUTF80YlZ1YlVobTVlaDREa1k5VW1SaUZkZHg5VDRHa0t5RlZlZ2dobUE4YTNxYll5TjdKaW9CeWpWV1R6TVEzcGdCelc3S01vWkM2QV9LU2ZvZA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-25T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
    }
   ],
   "kwadendamme": [
@@ -2712,7 +2712,7 @@
     "normalized": "eintjeszand en kwedamme borselse plaatsnaamborden worden voorzien van dialect",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeURLTDZEZ29sTHF4cTNZRVFTWTJ2LWpVV25XanA1TlVzSHZ2QXNJS04zS05SdnV4WERFd1FON2M5OWc2TDhCclFIOUVuSGd6ekh3TTdhSHNqOWlZSi11YlVnTlZ3OVFqY2NUSTBYWnJPNUJhZllTNHpLY0xRQVVHakRhQ09ZWUJBQ1FYOWZzczRlTUs4QVNDYUNDcUl1Ukc2NlhaNFgtUW9JYnhQaHVzUEVCMA?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-28T20:19:59.000Z",
+    "datum": "2026-11-28T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3063,7 +3063,7 @@
    {
     "titel": "Vijf rijbewijzen onmiddellijk ingetrokken bij WODCA-controle: politie vindt ook flakka en neemt fatbike in beslag",
     "normalized": "vijf rijbewijzen onmiddellijk ingetrokken bij wodca controle politie vindt ook flakka en neemt fatbike in beslag",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONEdjNl9xM244TGJzM3JkYnF1eHlCeTE3QVFKc2w1SE8wNDVpZExXV3h6MFRmSFc3NHQ4Nl84eDk4RWI4Rm1IZEVrV2ItR1pHc0tUQXp0N0toR0RxMEoyMk5oRFFxU0xLSnc0UzZBWVMwaEF6aVdOdHNCVWpjaG8xZmkyTDl4RmE2bE9DOG1XU0QzcVlDY2hOVURyMXozT1VFMzl1M1kwcFBuNDFta3JwTFE2VFNvWjdCa2VaMGZWdHY1YlRPMFVqWUVwSFhvNXlyTkl1dWhleVVHa2owTC1FQk5TY3hfb0k?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPb20waExLSWxKUlFZcDZaeHlTWURLWURvZGJHWGNYNzdtVUtLcHcxTVVxR2FJQmlQc0ZETlRxSkVmRFFsY1MwbUFfR3VWWjEtclhDb1lodkoyY1hVVTExU25hZGZxUmY3OVNmV0w2akFzTmU3cG9PTmFKVGhoT29FM2dCeEtjLWV5OS1vaGZ4WkRpTUxQNXFtbmQ2WVFRSzl6MjlreFBPOEotdW9mVWdGXzl1YnE1S2pnVUdJMUxvT05PZkRpRzlVWTlHeGxXWHFNNTVzNVlEN1pNWkx5OXFhZG8wM09qZVJPT0xwd3dR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T11:39:17.000Z",
     "bron": "Google Nieuws",
