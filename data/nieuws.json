@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-09T03:30:45.072Z",
+ "gegenereerd": "2026-12-09T03:56:06.010Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Indonesisch leger evacueert 5100 mensen uit door rellen getroffen provincie",
+    "normalized": "indonesisch leger evacueert 5100 mensen uit door rellen getroffen provincie",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669589/indonesisch-leger-evacuaties-papoea-rellen-studenten-doden",
+    "samenvatting": "De Indonesische luchtmacht heeft in de afgelopen dagen meer dan 5100 mensen geëvacueerd uit de provincie Papoea. Ruim een week geleden braken er rellen uit in de regio die naar onafhankelijkheid streeft. Daar kwamen zeker 64 mensen bij om het leven.",
+    "datum": "2026-12-09T03:47:40.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/09/ANP-577881509.jpg?itok=bb6hpIR6&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Opnieuw wolkenkrabber in Riyad doelwit van Houthi-aanval, 13 gewonden",
+    "normalized": "opnieuw wolkenkrabber in riyad doelwit van houthi aanval 13 gewonden",
+    "link": "https://nos.nl/l/2642962",
+    "samenvatting": "Bij een aanval van de Houthi's is een wolkenkrabber in de Saudische hoofdstad Riyad beschadigd geraakt. Het gaat om de iconische Kingdom Tower, meldt de eigenaar van het gebouw. Volgens de Saudische civiele bescherming zijn dertien mensen gewond geraakt. Onder de gewonden zijn zes buitenlandse slach",
+    "datum": "2026-12-09T03:40:57.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/5/s/S/j/f/EN4RJPsyntHRwnAtmR4ha4NVZu96bWQUqAJsSfu/5x2x2192x1233-1024x576.webp"
+   },
    {
     "titel": "Duitsers de straat op om eerste extreemrechtse deelstaatpremier sinds 1945",
     "normalized": "duitsers de straat op om eerste extreemrechtse deelstaatpremier sinds 1945",
@@ -254,24 +272,6 @@
     "datum": "2026-12-08T20:13:09.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/Scherm%C2%ADafbeelding%202026-12-08%20om%2013.25.24.png?itok=1vwpuMkl&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Koop tweedehands auto komt koper duur te staan: auto blijkt gestolen",
-    "normalized": "koop tweedehands auto komt koper duur te staan auto blijkt gestolen",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5669567/koop-tweedehands-volkswagen-tiguan-komt-koper-duur-te-staan",
-    "samenvatting": "Een mooie tweedehands Volkswagen Tiguan op een Duitse verkoopsite leek een goede aankoop, maar kwam een man duur te staan. Hij kocht de auto naar eigen zeggen volledig te goeder trouw. Toch bleek de wagen gestolen. En dus oordeelt de rechtbank in Amsterdam dat hij kan fluiten naar zijn geld én zijn ",
-    "datum": "2026-12-08T20:11:28.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/ANP-493993388.jpg?itok=7zlKGeyY&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Politie stuit op grote partijen vuurwerk in garageboxen, woningen en ov",
-    "normalized": "politie stuit op grote partijen vuurwerk in garageboxen woningen en ov",
-    "link": "https://nos.nl/l/2642939",
-    "samenvatting": "Vanwege de naderende jaarwisseling zet de politie volop in op de opsporing van zwaar vuurwerk. Agenten deden de afgelopen tijd een aantal bijzondere vondsten. Zo werden drie jongens gepakt die met 22 kilo vuurwerk in het openbaar vervoer zaten. De drie waren vanuit Baarle-Hertog met het openbaar ver",
-    "datum": "2026-12-08T20:04:52.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/8/Y/P/A/J/iUYYEs88F67pgVd6cf8iqxeZX6hxFosrxZE3W2K/8x4x784x441-784x441.webp"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Opnieuw wolkenkrabber in Riyad doelwit van Houthi-aanval, 13 gewonden",
+    "normalized": "opnieuw wolkenkrabber in riyad doelwit van houthi aanval 13 gewonden",
+    "link": "https://nos.nl/l/2642962",
+    "samenvatting": "Bij een aanval van de Houthi's is een wolkenkrabber in de Saudische hoofdstad Riyad beschadigd geraakt. Het gaat om de iconische Kingdom Tower, meldt de eigenaar van het gebouw. Volgens de Saudische civiele bescherming zijn dertien mensen gewond geraakt. Onder de gewonden zijn zes buitenlandse slach",
+    "datum": "2026-12-09T03:40:57.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/5/s/S/j/f/EN4RJPsyntHRwnAtmR4ha4NVZu96bWQUqAJsSfu/5x2x2192x1233-1024x576.webp"
+   },
+   {
     "titel": "Anthropic verbiedt gebruik AI-modellen voor kraken van versleutelde data",
     "normalized": "anthropic verbiedt gebruik ai modellen voor kraken van versleutelde data",
     "link": "https://nos.nl/l/2642961",
@@ -807,15 +816,6 @@
     "datum": "2026-12-08T09:34:59.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/oqhxcuya4jnb_sqr256/1569/6/4154/4154/brits-verbod-op-sociale-media-voor-jongeren-gaat-eind-mei-in.jpg"
-   },
-   {
-    "titel": "Compositietekeningen van twee verdachten leiden tot hilariteit in Duitsland",
-    "normalized": "compositietekeningen van twee verdachten leiden tot hilariteit in duitsland",
-    "link": "https://www.nu.nl/buitenland/6419149/compositietekeningen-van-twee-verdachten-leiden-tot-hilariteit-in-duitsland.html",
-    "samenvatting": "De compositietekeningen van twee vrouwen die worden verdacht van inbraak in het Duitse Dresden trekken veel aandacht op sociale media. Het tweetal wordt onder meer vergeleken met Bert en Ernie.",
-    "datum": "2026-12-08T09:26:46.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/7zlxlt5axwz7_sqr256/0/0/1058/1058/compositietekeningen-van-twee-verdachten-leiden-tot-hilariteit-in-duitsland.jpg"
    }
   ],
   "politiek": [
@@ -2027,6 +2027,15 @@
     "foto": ""
    },
    {
+    "titel": "Huis van zanger James Taylor volledig verwoest door brand",
+    "normalized": "huis van zanger james taylor volledig verwoest door brand",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVWI2enZ4a1dINlhtbTZqNFFSdEZVTUFSYzk5UVpzMlJsMFBVeFFlOUdEZURNME1JaTZ0WEhXZWtIR2RpVFVpcUhJUjZNRWRfOXV1UWJ2ZUtHbC1DdldVT0FxNDQzVDljTnNwNzNJZFRMLTRiNW9rMFBQYWNYTm52NTNJckJMSk9vdVpzS3hEQUtyZVFiS0E?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T15:12:01.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Waterstoflek Rotterdam kwam door open afsluiter, gevaar geweken",
     "normalized": "waterstoflek rotterdam kwam door open afsluiter gevaar geweken",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORUd5QnpUREV2NWkwYkVrN2taRDgxbmFreTFSOXNMZjE2X0ZMZGZtYWEtYnRzUGxvaW1WTGZWV2hTSmxjeWJPMDMyZldjbDlsMGJyLVh6am5QQmVrb3plRE5KZ29MdjZBanJTZWZQdzc3RkEwbEU2NWl2UVNwdXIzRFkyUE1xa0E1bXV6M1VubXIyU1U2R2l0SXAtMA?oc=5",
@@ -2059,15 +2068,6 @@
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQakw5UmpEZFRSeGctY09FazRXQWtIT3huX1dUcC1fMVFvd2N0Q0xfd0RyN0lkcEw5eGVFd0VzV2thMkFXQk1tRlpQWVRVOU14NDh2T0ZjcWI2VkNMdHFrN1BsVi00cFRTNUpGRmF4NHhiZHFRMFN1R1AyM2JlVV9xend0U0ZmZWduNGotMzJn?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T15:01:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Muziekschool Zeeland houdt kerstconcert in Kapelle",
-    "normalized": "muziekschool zeeland houdt kerstconcert in kapelle",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWUdkSndmdVRITi1WODRUTFVXendJT2NUVVRKSE5XM2ZlbnZ6TnE0WkJFMnIzbHFUV0wwUGE1YTY0YUlqdlR4Yy1qazNmcmtNanN3dlJPZ1pRVkJlLWxvUEZrdkxTdlktYWJEc0dhVG5xN25jQm5ySXVUV29vcHpUcE5nVHBKbjZ5U3JaMDFJSHhJRXI1Zk80?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T14:57:21.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2420,7 +2420,7 @@
    {
     "titel": "Waarderingsspeld voor twee vrijwillige brandweerlieden na instorting in Driewegen",
     "normalized": "waarderingsspeld voor twee vrijwillige brandweerlieden na instorting in driewegen",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdWx1dlZBN0xJWXI4M2xDeTRESmZsTXAwRGF3WHZDWnlyT1owLUw2bjBEc3o1NERiZjNDWk5wVTR1VkFZUFVrd1hGSk5admZRYmxoM2wxWTloRmxSMmt1MmhMMG10bFZ4NmRfME9NMFZOdFc5a280YzIzX0xDYzdGU1dyLWVxN1Q5QlZOZlFuZUtpWFJnU3BndGV3dC1pM1dDVUdnWE9GSzlkRE1QY1p1NGZhSDlKSmF5OGc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXd1ZmZtdDQxZ3A2MGRNMHZwM2NQWm1MWWZwQ3ZURUE4Z0thclZXdnN0OVk1T3lRVkVYMWs5NTFWbjRpeDNQZmYzR29FVlBqRUxveVcxakJrMVd0TkxqX3Fsbmxtd3FQaHNNak9iYVlPMUVFSjYzb1FjVnE5VkY5WVgza2VUVThwUUctTnowc2xDYUlzakR5QkNFVFRRcF9pbHdCU1B4NWhxMkdWYkE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T19:00:00.000Z",
     "bron": "Google Nieuws",
@@ -3036,7 +3036,7 @@
    {
     "titel": "Roosendaalse buurt komt bijeen om te praten over mogelijke komst verslaafdenopvang naar Haiinksestraat",
     "normalized": "roosendaalse buurt komt bijeen om te praten over mogelijke komst verslaafdenopvang naar haiinksestraat",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQjVSTHNJdzI2LUZ4R3lFU2xXR2VjNUFGX3BYanhTbHhEbmo5eUN5TDY5TWh3dFh5VE9wRDBieDRWWEtKRFZabTcxWWpSWmVfcjJGMFRDeFNoczNrcTB1NWc1RW5CcWRZYUUtZTEwd3R0LVhUSUxibFVqSkZHR1N3c0NiYXZtMExFWUJTMlRqRXpEcmZnRmFpUm9HV3Ffdm95ZEU2VVpDdm5UdFJCTFctVWh0OVZJTWhBNFVRdUl4SkxJOGNFVW1IaldVUjFON2ZBX3BLMEhUdnQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUkJrNlE3Z1d1bkZ2eEQ3a0pDeVJlNG53OHJWaGtoZGg0Y29kSDlwcGJob1ZlWGgtU0pXT0kwZDZscUNZYnM1NUVtWXNtbGVzd3MxVTVfNzVTRl9NbEpVTlpDWlkyZDJQb3JwQmNONnZLVUwyd2ZOM0hZV2dscGtrdmhmaG1IcWNFMHUtdzV6WXRQUVRzbnZFQjEyWnRPOEtvVmtPVG1nblhobVdpSkdzb2dfcGV6SW5udU1JQjVKeW8xSFVBVmJQTg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T12:32:08.000Z",
     "bron": "Google Nieuws",
