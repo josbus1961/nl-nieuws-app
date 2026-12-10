@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-10T04:33:31.270Z",
+ "gegenereerd": "2026-12-10T04:58:51.121Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Huang gaat 1 dollar verdienen, NVIDIA vreest boetes om leveringen naar Taiwan",
+    "normalized": "huang gaat 1 dollar verdienen nvidia vreest boetes om leveringen naar taiwan",
+    "link": "https://www.nu.nl/tech/6419376/huang-gaat-1-dollar-verdienen-nvidia-vreest-boetes-om-leveringen-naar-taiwan.html",
+    "samenvatting": "Chipmaker NVIDIA heeft het salaris van topman Jensen Huang verlaagd naar 1 dollar (92 eurocent) per jaar. Het bedrijf maakt verder bekend onderzoek te doen naar mogelijke schendingen van exportbeperkingen bij leveringen van producten aan een klant in Taiwan.",
+    "datum": "2026-12-10T04:37:50.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/6pvxag6ao6ge_sqr256/565/0/5504/5504/huang-gaat-1-dollar-verdienen-nvidia-vreest-boetes-om-leveringen-naar-taiwan.jpg"
+   },
    {
     "titel": "Ook vandaag is het weer bewolkt met zo nu en dan regen",
     "normalized": "ook vandaag is het weer bewolkt met zo nu en dan regen",
@@ -83,15 +92,6 @@
     "datum": "2026-12-10T02:09:00.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP091226227-1.jpg?itok=My1J_9Im&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Nvidia verlaagt salaris Huang naar 1 dollar en vreest boetes om leveringen naar Taiwan",
-    "normalized": "nvidia verlaagt salaris huang naar 1 dollar en vreest boetes om leveringen naar taiwan",
-    "link": "https://nos.nl/l/2643125",
-    "samenvatting": "De Amerikaanse chipgigant Nvidia heeft het jaarlijkse salaris van topman Jensen Huang verlaagd naar 1 dollar naar aanleiding van alle commotie rond zijn buitenechtelijke escapades. Huang zou dit jaar 1,5 miljoen dollar aan salaris krijgen, bonussen niet meegerekend. Het korten van zijn inkomen is vo",
-    "datum": "2026-12-10T01:25:45.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/9/K/t/o/u/qgPzPbs4XVBFdaZKsy3jGL36KUemHAFEeaiEjR8/8x342x3984x2241-1024x576.webp"
    },
    {
     "titel": "Nvidia-topman Huang krijgt volgend jaar 1 dollar salaris (en geen bonussen)",
@@ -1002,6 +1002,15 @@
   ],
   "economie": [
    {
+    "titel": "Huang gaat 1 dollar verdienen, NVIDIA vreest boetes om leveringen naar Taiwan",
+    "normalized": "huang gaat 1 dollar verdienen nvidia vreest boetes om leveringen naar taiwan",
+    "link": "https://www.nu.nl/tech/6419376/huang-gaat-1-dollar-verdienen-nvidia-vreest-boetes-om-leveringen-naar-taiwan.html",
+    "samenvatting": "Chipmaker NVIDIA heeft het salaris van topman Jensen Huang verlaagd naar 1 dollar (92 eurocent) per jaar. Het bedrijf maakt verder bekend onderzoek te doen naar mogelijke schendingen van exportbeperkingen bij leveringen van producten aan een klant in Taiwan.",
+    "datum": "2026-12-10T04:37:50.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/6pvxag6ao6ge_sqr256/565/0/5504/5504/huang-gaat-1-dollar-verdienen-nvidia-vreest-boetes-om-leveringen-naar-taiwan.jpg"
+   },
+   {
     "titel": "Steeds meer vrijgekomen koopwoningen door vergrijzing: 'Grote invloed op huizenmarkt'",
     "normalized": "steeds meer vrijgekomen koopwoningen door vergrijzing grote invloed op huizenmarkt",
     "link": "https://nos.nl/l/2643122",
@@ -1261,15 +1270,6 @@
     "datum": "2026-12-08T13:45:22.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/pd9xtf7amebd_sqr256/458/0/4090/4090/energieleveranciers-moeten-vanaf-januari-meer-groen-gas-leveren.jpg"
-   },
-   {
-    "titel": "Geplaagde chipmaker Nvidia worstelt met eigen cijfers, deadline nadert",
-    "normalized": "geplaagde chipmaker nvidia worstelt met eigen cijfers deadline nadert",
-    "link": "https://nos.nl/l/2642883",
-    "samenvatting": "Op de financiële markten zijn opnieuw alle ogen gericht op chipmaker Nvidia. Het bedrijf en topman Jensen Huang worden geplaagd door schandalen. Aan de voortdurende onrust wordt een hoofdstuk toegevoegd. Afgelopen vrijdag vroeg Nvidia uitstel aan voor het inleveren van de kwartaalcijfers, wegens zor",
-    "datum": "2026-12-08T13:04:29.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/3/e/E/N/h/ugSAQwD9jFcvBqSiLp8abSHw59ebbexpLEeLBeX/8x276x3984x2241-1024x576.webp"
    }
   ],
   "sport": [
@@ -1957,7 +1957,7 @@
    {
     "titel": "Het grootste nieuws kwam deze week uit Terneuzen, maar ook in de rest van Zeeland leeft men mee",
     "normalized": "het grootste nieuws kwam deze week uit terneuzen maar ook in de rest van zeeland leeft men mee",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMDJkMzNDQU9Fd2tsdEZyN2hZd2FCRDNBNUdFcHp0X0NKRnFGSEhHcm4wbDV3MkNPNld6aHBrZmR5Z3lqT2pBc0szUEZ1cWx1Y1JWZTZ6enNvaFQ0NzJ3SGI4cnRRRnVvaHRkRGpCVl91VVU3dm1MbTRpOERieVhpRlNYN2s3dlFRMmJ2dlpkZ19wTEVVT2NQaXltN1ptclp3bGJlM1dRZkcwcTBpa0RCNkZoWXAtMVBHZ2tHVVJWS2ZiVElHYjdZMWJ1M3Q0UQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd0lkX3pBUWRsZzU4Qk9uT0RfNEwxX0NsSjdsdk5QRVVQNGZjYU1nNGtkTVVBZERhYm8yMDZ6U09KSXZzbGR4cC1NMFhNRmhqbjZoTjdiVFpQQVBBU0E5cEFHd1JPcW81QmdDYk9vMDZyX0NYSVJNZGc5REc1eEVnNGhJaFRUTlR1WkFYZlpRaXVPR0xzWHljMDd2VEtTVjRNRFd2cTRDaGdvVDRWOGVhRlo3NElUZThnTWVESnFFTkVSeGpYMVpmdkRFNXEwalpnUy1QRg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T18:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2081,6 +2081,15 @@
     "foto": ""
    },
    {
+    "titel": "'Zeeland kan uiteindelijk heel weinig doen', dit is wat je moet weten over de mogelijke komst van de kerncentrales bij Terneuzen",
+    "normalized": "zeeland kan uiteindelijk heel weinig doen dit is wat je moet weten over de mogelijke komst van de kerncentrales bij terneuzen",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNWGRJcHRBMnJsb1ozY0JMNzI4WHNEcWplUnVZMWpBUVM4UEoyS0xtZjJUc251aVNEVlVBVVp3REVqVklwaGxBWlhBcU5BNU9aeFVKczEwQ29TbmZzd0RiVXFRaG16bDBOUnpTYS1Hb1d2RWNDX3p4ckdmc1BMeWFvSnBpcUhhY09hc3JpZjdqbjdfa3FiRXhCNVJOejcwSG5veEdSU1ZDRlhudHBwQlp3ek5LVGNDOERpZENEZXFrX195aGx2YkN0eHJuZjJnaFJzdFowaGlsWi0zU2ktaEVhNzN2Vi0xa0l0NHNqbWlQQ1NXZ1cyMUVtUk9xeU5jZUU?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-09T11:24:15.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Van succesvol havenbedrijf naar drugssmokkelzaak: nieuwe podcast over Bulk Terminal Zeeland",
     "normalized": "van succesvol havenbedrijf naar drugssmokkelzaak nieuwe podcast over bulk terminal zeeland",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMWhiRTEtZ2RvU29kcGVNeDJKM3JhVm53N2UzWlprNHc4RTUtcVdELTFpV0xRMWgwQThtTzM3U2xpM2c0dkkxamFDVEZNcmJDLWRseGZZdTlnbEtjR240QzVxRE81ZWVoVl9hTFlad3lMWVJVcWVDX09sNEJNWnpveTRYbmpzMzBBVzQxcnpmVjVvSGViQzNxOHJjVUw3bC1DVHRjMHhMYUhvTGNXXzVma2FsS25sYXk2N09UMXQwVnhjdk9aM3Nxdjl3?oc=5",
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSW5icUNUQi1zSmc5UUtXOWFsZi1mR3g0VGZYbVJWUEdGVXM1WlB4NVlXT0JkQ3djUU9PZmZWUUd2TTEzZmZ5MHZmalM0clNReVNuTHd3dmw5VFVKVlRBaWMwbzIzUXZ5N21FZ0FHTWczMGZMb3dadEhkemNRa2dKdHB3akRXcFp1THZveXRvSnJFREZlaWt3amROdEo5RVFJb05ibTJYQm9TM0Yya3hRY25VczBTbFVmRzlRSE5ZdDNmeThsQjdabGFGbXcwZUo1VTdlcXB3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Middelburgse politiek kritisch op felle toon bij protest tegen zwarte piet: ‘Kan het gesprek ook anders en milder?’",
-    "normalized": "middelburgse politiek kritisch op felle toon bij protest tegen zwarte piet kan het gesprek ook anders en milder",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSjE4YzNIQ09UcHlzMkJHOG5xNkpxdnA4bnROQ0d6ckdjcjFJSFpvbUl4VDh5QlpsaDU3VW5PbDNrd3JJS2hDd09hNEV3NjU3SzhKeEVfVzIyRzhFM2c1eXVoQnY1TklRWWprZTZsazRQTFlYV3pUTmhyNVdBLWZSVEx1ZFhzcFlPOEx5cTRERE1QMGxqYmFtY1pPcVVkX0JUOUVFLUpsRDl5R0xYX1JTTTdETnFCRklFeXk2d19WSnpuNWpzYXdWbm13eDNkY2lwano2SUFVRzNla1QzVG50YVFOMzJRNjg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-09T07:00:37.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2562,24 +2562,6 @@
     "foto": ""
    },
    {
-    "titel": "ZMf zoekt vrijwilligers tegen lichtvervuiling",
-    "normalized": "zmf zoekt vrijwilligers tegen lichtvervuiling",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeDNURmlwMVlYdEJkVEdpX0JQUWg0eWQtQzY0d1c2M21BaE9td29XRy1tU0hMU3FmUlRDTEJDMEpVbTVQVG0tQkswdDVfVERfd1hrekFZMzVicVJIRXFkQkJ0Nl9kWjd0OFFha0h6VFdQdE90V1RnYlZieUF0YXZCZHhRVzVJZTFVNHJOOTFGYU5hZVVmcC1sMjNHNGs?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-03T12:01:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Defensie oefent vanavond met helikopters",
-    "normalized": "defensie oefent vanavond met helikopters",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTnkwTkRmSzJZT19zNmppVE1iMTVCOUJ2RmFLRUVreGpTVHpiYXZhc1BHejJuaEJRSGZfZ3VfcXZGazd4X092TTdGaVhMOU9VNUNfY1p3TTZVQW9Dd0dYZFpiUXluNXI0QmJRZHl4cGlQSVYyWVRESDN4OVZVS0JjOUVmZ1k0dw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T19:17:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "PFAS rond Westerschelde blijft punt van zorg",
     "normalized": "pfas rond westerschelde blijft punt van zorg",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUY5VnJmenZZV3RoUGNJSEJ2c3ZmVmE0MU9NQkRIM3g1TW5xNVRtQlhMak1zRUM4SHd1cTR2b2NzMzQ2cjZDVjFFTE5oWE8xUmxjanNqSFo5VzlCbDdVb0txOG1vbWRLcFdIT3ZlQ1V6dGNQbW5RQmxrNmZ0Tl9KRjlMemdZS1pMRkkxT2otdGswTV9zeUpoNDFwdw?oc=5",
@@ -2675,6 +2657,24 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFU2OEtoUmRZWmJKRHBLRC1MSVpPd1ZWTmhYY3ExVnVYODNXTEVNWlhIcGZIN0FNMDBMOU8zRkNzS3RweWFkZXV6dUlWdi1LYm9vVXFVSjJIQ0ZCNUhBX0lMUnFjUTZWRmNwNEQ1d1BseGNWTVVDWWcyb1I4QzJEUlJiZnl4b3hWT3E4cmhyUC0yZDV6b19mZWRaaw?oc=5",
     "samenvatting": "",
     "datum": "2026-11-27T14:04:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Vrijwilligers in Borsele krijgen chocoladereep als blijk van waardering",
+    "normalized": "vrijwilligers in borsele krijgen chocoladereep als blijk van waardering",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmo1UmtFamRCUkI2Z3ludU1yRFNRX0diZnViOU1RTl96X1JNUG5EbThNVXk1WWcwemJMcU9jTy1Cb3o1c2FmWGNib2pIVkQzRTBqZU5wVnN3VHFLaFVVU09BTU1Ja2Z3cHVGWEYwcnR6UmEtTXF3RnFUYzJEbk9HSGY1aFNZblBNTVlxY3pxYWNuQm9rcWQ0S0Z6SzB6SnEwanhLQXk2aDBqbk5ZRXZFek5n?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-27T11:10:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Omwonenden horen brom- en fluitgeluiden van hoogspanningsinstallaties in Borssele",
+    "normalized": "omwonenden horen brom en fluitgeluiden van hoogspanningsinstallaties in borssele",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXdLZHdrOVY3TmN6T0czUy03NGJxMDMxU2Z0VFhSRjk3YTBhMkYzcU1QSl9heTFXTk4wS1JEUVI0WkIwdWQ0cjE4VHB2Wkp6LXF0V0RScldibVA4Ulc4cHBaQTJsazRKTk1Gbmxnd0o4c3ppamdUakZFbHFwYWczbzR3cXdQbHJJMFZseUlzNFlVTHVrOTMwN2F5U2VnRXJpa3JSMnhLaUVRNFVNSnhleEFXRkRPaEU?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-27T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3007,6 +3007,15 @@
     "foto": ""
    },
    {
+    "titel": "Gemeente ziet geen mogelijkheden voor woningbouw op voormalig scoutingterrein in Wouw",
+    "normalized": "gemeente ziet geen mogelijkheden voor woningbouw op voormalig scoutingterrein in wouw",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN05DNFNsYjRtYWJpb1NCbzBvd0libkktN2dNYmV2ZG1LZDZvc2QtTkJhcVp3UHNyRERVcHVlcjdZNkR2U1BvZXF4ZHpJX0Z6TkFEQy1mVGJneFRyb3VaSHJDalFITDZqanRybDEtZzdVVTl6U2R6U25DU3h1NlF4djVzVnA0VXZEcnpjZDFtaWtlYjFNOGpqNThZVFFDWVQ3VE1lSGFYbmhvV1dtUEpuNHpnXzhMcldjZGhueE40SXA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-09T16:04:54.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Winterplein met live-muziek en mini-kerstmarkt op Nieuwe Markt in Roosendaal",
     "normalized": "winterplein met live muziek en mini kerstmarkt op nieuwe markt in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN19vSHBPd1pvSUlQTmIwWUFDd21DN0J0WC1jMW1hVUNnSGl1VHVQSXNLdjBTOXlXMkNZRXhmOG1EYk92VWZQbGlYOFYwWU1hbkppS0JOU2toRU50Q212OHFsQ2ZLcGtUd0tJNmZ6TkNBT3JTQ3VSaWRhUVoycTU2ZzJBallLWGhscHZONGJlNXdHU1B1VmYzUk41UjF2ZVY1VWM5bVFJeUY1bEUzM2VYdElsMUdUZw?oc=5",
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdFJLc1gwRGRpQ3hNWDZLNWg5REZyZ2U4TGN4TmkzYTJhU0FLcHc0V2lRYUEydnJ5eTlvalNHTmdwdFlzSFYtMEFodFpCS0pmTDZ6ZUt5NVBIMmJNR3hUUWNZUnhENFZhUmdMUWZxT2lNM05yMDZRYkZpWEJFM0pfY1RDXzNUZjRFUERxR0FKaEd3UXVLUGZ2MEN0SkUwdVVBZDk1RG5sa1RkUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T08:22:21.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Nispense voetbalclub NSV en Dorpshuis Nisipa onderzoeken gezamenlijke toekomst",
-    "normalized": "nispense voetbalclub nsv en dorpshuis nisipa onderzoeken gezamenlijke toekomst",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFVoRWtMRlZaOE9Tei1iVWttT05ncnNfZzl1UUExRnJWcnR1NkJaNldKeF9DREhmT2dBSnI1ZUoweWpkeHFUMHhCYUhzdWd1TWxTaDF2Q0tVcDJwS19aLXktMXdCYjFOZ0RsWHhXUGxQeDVNbmExcE50ZzNvMXBWVXM4VFJnYmlCTFJJbnR3MURhM1JuODd4UmZmQVNNUnR0aWxSN2lqTENRa2g0bXlqdWRSS09iLXc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T08:03:25.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
