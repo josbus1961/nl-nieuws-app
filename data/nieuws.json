@@ -1,13 +1,22 @@
 {
- "gegenereerd": "2026-12-10T01:10:35.437Z",
+ "gegenereerd": "2026-12-10T01:35:56.316Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
+    "titel": "Nvidia verlaagt salaris Huang naar 1 dollar en vreest boetes om leveringen naar Taiwan",
+    "normalized": "nvidia verlaagt salaris huang naar 1 dollar en vreest boetes om leveringen naar taiwan",
+    "link": "https://nos.nl/l/2643125",
+    "samenvatting": "De Amerikaanse chipgigant Nvidia heeft het jaarlijkse salaris van topman Jensen Huang verlaagd naar 1 dollar naar aanleiding van alle commotie rond zijn buitenechtelijke escapades. Huang zou dit jaar 1,5 miljoen dollar aan salaris krijgen, bonussen niet meegerekend. Het korten van zijn inkomen is vo",
+    "datum": "2026-12-10T01:25:45.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/9/K/t/o/u/qgPzPbs4XVBFdaZKsy3jGL36KUemHAFEeaiEjR8/8x342x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Nvidia-topman Huang krijgt volgend jaar 1 dollar salaris (en geen bonussen)",
     "normalized": "nvidia topman huang krijgt volgend jaar 1 dollar salaris en geen bonussen",
     "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669792/nvidia-topman-jensen-huang-jaarsalaris-1-dollar-miljardair",
-    "samenvatting": "De baas van Nvidia gaat er in salaris flink op achteruit. Hij verdient volgend jaar nog maar 1 dollar en krijgt ook geen bonussen, heeft het techbedrijf bekendgemaakt. Jensen Huang keerde kortgeleden terug als topman, nadat hij was opgestapt om een schandaal.",
+    "samenvatting": "De baas van Nvidia gaat er in salaris flink op achteruit. Hij verdient volgend jaar nog maar 1 dollar (92 eurocent) en krijgt ook geen bonussen, heeft het techbedrijf bekendgemaakt. Jensen Huang keerde kortgeleden terug als topman, nadat hij was opgestapt om een schandaal.",
     "datum": "2026-12-10T01:07:00.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/10/ANP-577483760.jpg?itok=WG-HVgPL&amp;offsetX=159&amp;offsetY=74&amp;cropWidth=696&amp;cropHeight=391&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
@@ -263,15 +272,6 @@
     "datum": "2026-12-09T20:05:13.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/H/y/7/B/s/E4iUseVzZAt2VMsNyVN1Wbt4HdHgSnLGZdk7GUS/8x95x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Mogelijk sprake van opzet bij waterstofbrand Maasvlakte, sporen gevonden",
-    "normalized": "mogelijk sprake van opzet bij waterstofbrand maasvlakte sporen gevonden",
-    "link": "https://www.nu.nl/binnenland/6419363/mogelijk-sprake-van-opzet-bij-waterstofbrand-maasvlakte-sporen-gevonden.html",
-    "samenvatting": "De politie heeft in het onderzoek naar de waterstofbrand op de Maasvlakte sporen gevonden die mogelijk wijzen op opzet. De politie en het Openbaar Ministerie (OM) onderzoeken of de schade aan de waterstofleiding inderdaad opzettelijk is aangebracht.",
-    "datum": "2026-12-09T20:05:08.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/fjlxc7fat3a6_sqr256/1609/706/4798/4798/mogelijk-sprake-van-opzet-bij-waterstofbrand-maasvlakte-sporen-gevonden.jpg"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Nvidia verlaagt salaris Huang naar 1 dollar en vreest boetes om leveringen naar Taiwan",
+    "normalized": "nvidia verlaagt salaris huang naar 1 dollar en vreest boetes om leveringen naar taiwan",
+    "link": "https://nos.nl/l/2643125",
+    "samenvatting": "De Amerikaanse chipgigant Nvidia heeft het jaarlijkse salaris van topman Jensen Huang verlaagd naar 1 dollar naar aanleiding van alle commotie rond zijn buitenechtelijke escapades. Huang zou dit jaar 1,5 miljoen dollar aan salaris krijgen, bonussen niet meegerekend. Het korten van zijn inkomen is vo",
+    "datum": "2026-12-10T01:25:45.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/9/K/t/o/u/qgPzPbs4XVBFdaZKsy3jGL36KUemHAFEeaiEjR8/8x342x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Nieuwe aanvallen Rusland en Oekraïne, VS-minister Rubio beklaagt zich over Zelensky",
     "normalized": "nieuwe aanvallen rusland en oekraine vs minister rubio beklaagt zich over zelensky",
     "link": "https://nos.nl/l/2643116",
@@ -807,15 +816,6 @@
     "datum": "2026-12-09T07:00:47.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/8/4/m/E/x/G/eFGdFUv2hT6uu1jzAT2U5UDCvXjyQD8WhS7xdZC/8x358x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "ASML zit gevangen in Amerikaanse politieke storm over export naar China",
-    "normalized": "asml zit gevangen in amerikaanse politieke storm over export naar china",
-    "link": "https://nos.nl/l/2642975",
-    "samenvatting": "Het is een wetsvoorstel dat grote consequenties kan hebben voor de Nederlandse chipmachinemaker ASML. De zogeheten Match Act legt de export van geavanceerde chipmachines naar China verder aan banden. Beide kamers van het Congres moeten nog stemmen over de defensiewet waarin het voorstel is opgenomen",
-    "datum": "2026-12-09T06:14:01.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/8/s/c/f/u/yqShBjUra2vsoevxPJv3EBYbSWcix8SXAHMqJEt/0x260x4000x2250-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1023,7 +1023,7 @@
     "titel": "Minister Sjoerdsma vreest dat Amerikaanse beperking ASML niet te stoppen is",
     "normalized": "minister sjoerdsma vreest dat amerikaanse beperking asml niet te stoppen is",
     "link": "https://www.nu.nl/economie/6419362/minister-sjoerdsma-vreest-dat-amerikaanse-beperking-asml-niet-te-stoppen-is.html",
-    "samenvatting": "Minister Sjoerd Sjoerdsma verwacht dat het Amerikaanse Congres het wetsvoorstel met exportbeperkingen voor ASML zal aannemen. \"Ik denk dat die kans meer dan 90 procent is\", zei Sjoerdsma, die in Washington een laatste poging doet het voorstel te stoppen.",
+    "samenvatting": "Minister Sjoerd Sjoerdsma verwacht dat het Amerikaanse Congres het wetsvoorstel met exportbeperkingen voor ASML zal aannemen. \"Ik denk dat die kans meer dan 90 procent is\", zegt Sjoerdsma, die in Washington een laatste poging doet om het voorstel te stoppen.",
     "datum": "2026-12-09T20:34:07.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/bt5xknbaysam_sqr256/875/0/4708/4708/minister-sjoerdsma-vreest-dat-amerikaanse-beperking-asml-niet-te-stoppen-is.jpg"
@@ -1919,6 +1919,15 @@
     "foto": ""
    },
    {
+    "titel": "Reserveringssysteem campings en vakantieparken gehackt",
+    "normalized": "reserveringssysteem campings en vakantieparken gehackt",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDJmSm4wVXQzaGhLQ0poYlVWNEVjMTFyYnMyeTFhNmlKWF9IX2dmVHV1UkpCZXZvZE1KdzlfOWpwOWpZck9WYzktUXg4TEhDQlhQZlpTTHFmdzdwcWFrTGhhSEM4UzZDY25KbHp3NWU3cG04R08wNkJmWGhOUGNkWUhiMVV3Q01sWS1kRWREc2o?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-09T20:11:58.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Agent Mark (48) schoot een man neer in Zoetermeer, negen maanden later werd hij zelf verdachte",
     "normalized": "agent mark 48 schoot een man neer in zoetermeer negen maanden later werd hij zelf verdachte",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN3RvVmpxWDRfUnVpNXlFLWx2TldZWV9PMjNneDdqTFZvMzVZU3BUX3F3QXZ2QTc0aGZwdE1ibExvUVlMMlp2ZUQ2dk9LUjdoZE0zZFpzMFZZNTZLSUtNWGhFbWZXZ09YV2puTDlBWW50N21SNjBKcmtxX3dCaHczcW44ZG82Q3d5N3U2aGVleFh4MFo2UUNzUVYyT0hNbzJnc0w5eWpUVmNjZEtzVmg1UWRmTmVBOF85UzMwVElBOUNhWW1rcUU0dXYzMGs?oc=5",
@@ -1930,7 +1939,7 @@
    {
     "titel": "BBB’er Van der Plas maakt zich grote zorgen om ERTMS-proef in Zeeland: ‘Er gaan nu al basale dingen mis’",
     "normalized": "bbb er van der plas maakt zich grote zorgen om ertms proef in zeeland er gaan nu al basale dingen mis",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSTNaT3QxUUw5VmlkUm9JbmVlSjl0ejM1UEhPd3kyVzd1d0tzVXE5Vl83MVBVVThyaVk5dkhMc0dWQ0lSbnJ1RFNEeWRrOW5VbTdrUG51M0g5eEgtcUcxUDk0ZzkxQjloTlhfRk42clhodU9LYlE2RGR0c2QzN0dMdDVhSUtNMW5OTVltOFg1T2lWaFozVUtWa1ZmTHFVVzlKa1g3WU40U1dHQU4yQzB2ems4aEVGZUx5c3Y5cWxKMVJDUzAxd2NmaVdDZE9Ja3poQlo3b0JyUQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUlJrWUxLOUs5WUNfaHlJVlhhNVNBQmNfR3J4VGFGMDBNNkM0SUlpbGRmbG5LdFYyaGY3bUVYRml0bk9zbWVITnh1T2U1ZVoyazBfcG1kekdYeEw3Y0Qyd3lfX29RVjFhN1B2ZEFncTlkTHN2YUIydjktcG4yS1NyVTluUWQ2ZlJyeHpmeHhoYTdHOXl4a01TN0xVdGx2cWFiV0llcExqZG0xZ29iMlZHOGZ2TWRQU2tfZld4dnIzaEFrU21xQS1XNk5RcHJ4VjY3RG5wemdR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T19:00:58.000Z",
     "bron": "Google Nieuws",
@@ -1939,7 +1948,7 @@
    {
     "titel": "Het grootste nieuws kwam deze week uit Terneuzen, maar ook in de rest van Zeeland leeft men mee",
     "normalized": "het grootste nieuws kwam deze week uit terneuzen maar ook in de rest van zeeland leeft men mee",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd0lkX3pBUWRsZzU4Qk9uT0RfNEwxX0NsSjdsdk5QRVVQNGZjYU1nNGtkTVVBZERhYm8yMDZ6U09KSXZzbGR4cC1NMFhNRmhqbjZoTjdiVFpQQVBBU0E5cEFHd1JPcW81QmdDYk9vMDZyX0NYSVJNZGc5REc1eEVnNGhJaFRUTlR1WkFYZlpRaXVPR0xzWHljMDd2VEtTVjRNRFd2cTRDaGdvVDRWOGVhRlo3NElUZThnTWVESnFFTkVSeGpYMVpmdkRFNXEwalpnUy1QRg?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdFlfalJTbWQ1Q3N0Qm1WZXdGWE1XaGtxQ1hFVDBzYmlnbE5oRVgwMENWcnVEMVNtb2NkeGZLTGlIQTZxa1RvV1dHU3lqbzZ1VjNuQVFReHFOVTlUcjVBX3pYLWVsVHBIak9fcnZnUjI2Q1lqOW1DbWpXS0FRNjloZjJ4aDZGTzVQb0xWOHhPY0d6UmZZa0xWRjVPTEV3dlY1SGQ2dktBSFQ4Y25yb1JqYndoWkt4dGI2ZFBGaHhxWG9VdjRLOUk4M1IyMW9CUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T18:00:00.000Z",
     "bron": "Google Nieuws",
@@ -1987,6 +1996,24 @@
     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTWowMWlVVFFxc2pWcHhzV3ZEVEZQWmFaU1F2ejZhaWJIYXlOS2Y5Z2x6OWFfb2ZSOEVxWERBdDNubnhWblhnMWVpUnBJdnpNNHZiMkZTejVYbHozT1JqaDNuNzZTVERSeVJnaElodFhFM0hfTUc2Zk1LN2duV04zNFh3Ri1pOTdkYlhtY0NreUI2U3ZWZThoeTV5UFhsUENIblpidDJzWk5aU3JWblhKQTJkc192ZW0zbGppZ0c2dTF6RVhEa0Q2OHYzeVUwR3JuMTNzSF9XTkhRTkhfQXozV0psbHFKend6RGdCNGt5dw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T16:00:26.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Golf van luchtweginfecties in Nederland: griep en corona zorgen voor veel zieken",
+    "normalized": "golf van luchtweginfecties in nederland griep en corona zorgen voor veel zieken",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc2VPek5jcHZCTDEtMkFoSEQyaWpQcjNxeDJuaW9oN3hSVzl0cXZoYmNEVGFHeUhtLUFGZ1RINzZyX0ozVmNudDVhd2dxbzFZekk4TVYwb0ZqMnlBNWYyeXlZODNFVEdMZy11ekhETGFndHFtVE1PQkdqVHVPcXZ4UWVDSGRRTzhTbFdXVFhDM1RPVGlSYkQzc0tiRXRULXdkd0ptdjFzek16Um5DcVQ3N3hKMjczX0laN3c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-09T15:46:36.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Artsen komen met medicijn tegen ‘consultitis’ om onnodig overleg met collega’s te verminderen",
+    "normalized": "artsen komen met medicijn tegen consultitis om onnodig overleg met collega s te verminderen",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLWpWc08xbFpHUHNjbzJsckpSSVoxcmhPY1dxeHlhVzdwZ2J5eklRcHdPT3ZuNWdBQm5HMkJCVHFwNlFXbFA0anFWNUdubm40c01iOWFJSVdqcms2cng2RF9YdXBsamVab2RtbnZBV0lhMDdEeXVjQ3l5RzBkYXBFbk9ObkJRVnlmcTFiaG1TZUlzdG95SUJDamF1MUJZdFRFU0NRdm1aV1E1TC01ZG1EbkR0dlhQVTB2LXZsb1NBY2Z0WjRWc0FsTA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-09T15:30:30.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2101,7 +2128,7 @@
    {
     "titel": "Karremans wijst BBB-verzoek af: geen geld voor Westerscheldetunnel en bereikbaarheid Zeeland",
     "normalized": "karremans wijst bbb verzoek af geen geld voor westerscheldetunnel en bereikbaarheid zeeland",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYjgxc1lSenVMQU5hNVBRckp4YXNsTlVKTWU0ZUItdEJvdGgtVWJHbGg5eF9YU2tDRlA2VEtLc0FOcWd3MXF2S216TVo3T0NCd0d6ZVJSME03VUJ1VU9aZ2hkUFVjNFFVSU91RWVnVGZzQ0IwMmJIeDhSNHBjQjZzR1dkRU9vWHFMMlZ3UDdQWkdlUlZ6Q0FoU3dSSV9aSkxZYXd6NzBUTXFFLTI0ZG5oVGpEZHVZdnhzQXUtTnVJZEdFczFFQWM1Zmd3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWV9OZWVkRHVtNlBrUXpvRGQ3M2QtaXdsZk1naWdjTHZWR0pMZm5EOTBvMWNfTU40bTRMazZiYVpHdVU4aWpiUUpGNXA5MUJDeVdDdmhUZ2RTQnRqc0Y2REtrZmVmcmtrRy00Vmh0UVlDM21iRXZoT21lbjFyaGhuX3M1V1dMZkdYLXVuODRFVW11cWJTTm1oc2d0QzhiY0xjWC1TOVBvQVhxdFRlYnBrdzJ2WWdJOHc0RkdQTG5kRGx5UUVESWp4QlFaMA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T06:30:00.000Z",
     "bron": "Google Nieuws",
@@ -2135,15 +2162,6 @@
     "foto": ""
    },
    {
-    "titel": "Forse kritiek op college Sluis over plan voor asielzoekersopvang in Aardenburg",
-    "normalized": "forse kritiek op college sluis over plan voor asielzoekersopvang in aardenburg",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbEtRVV9xYUVwdXFZNFdMb3FNMEZYVzB2THgwRXNuN0VOM291MFB6SzA5QUhzQjRwR21IMUZ0dmt3dFZUaDNka1NYd1ZaZGlRZU5qSXdDTmZZYjBCNEx6Zzh4NldCMjBEMXBRNjl1TWxhTV9jcmpsR2pmRlZRSEtsTmM0Z090OTMxNjQwbWN1TmctWVFXN1BZQk9IRzNzTVdXQndob1gzVGE3bklsT2V3UUg3MA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-09T01:47:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Uitslagen beker- en competitievoetbal dinsdag 8 december",
     "normalized": "uitslagen beker en competitievoetbal dinsdag 8 december",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdmF2UEl2MG4zRnQ0aElfa3FzbGhOcm1jY1AyUlFMdUFNTGp2S0xDX0xmZTNwZXFPYnZueDBhMGg4NjYwV0NtODhsOWVTN0lTbWlWSkQzUlB6ZEthVUZVbTJ0Skc4X1lnLXh6dmNvYkdsdEhHZTlGZGlwOFoyUkRybm9raWp3M1UtT1BaQ3hQOWs5Ql9RSU5MQzYwR2JyVTlLbnc?oc=5",
@@ -2158,24 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUI0TXh6NnFEYjgzNDJpa1lQYmh0N1RwaE5rRlJmQUpBclBVRkFEUHY3TGkydmZncjNjZHFMRkJtbGxYd3FOX2x2SlJpQ0E1NjVZS0d4VXdVMm1hbnBzZDhwYl9NLXZFSXZrY0xtZEhDcHFrNTFwOVVFdElUVmVaNHJVLVpfTXc3QkNBajZPU0kxSm9mWnQzdGIyd28xdm5kbS1SZFRYaTdBT0ZKLU5hSg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T22:38:27.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "ProRail erkent fouten rond afsluiting reizigerstunnel Middelburg: 'Hinder uit het oog verloren'",
-    "normalized": "prorail erkent fouten rond afsluiting reizigerstunnel middelburg hinder uit het oog verloren",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYldMTldEY2h2QUpDc24wamo3WlBqdl9adTN3bzkzaTdsTDhZM2RuSmsxSEUtNjYyd0pYMFpGWk9MWm82RTdBb0pBc09XeVBaa3JGZExoMXF6TVFPMElBb1liemRZSUhYd2NvdnliR3JLMkJOYWVLLWFhdU4tYXhrMTRyNS1ZS1RwbTN6NVpqdEFLZXRDX1NPTE9KcUVrZnBtMHBwX0RpeE5CN0hrLW5nZVk1dFBJQmRyR3QzRXZJT0dnLXJZMFA1LWoybFlIOUFIYURz?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T20:01:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "BBB wil lijst met 50 kandidaten • Lijst CDA kent veel nieuwe namen",
-    "normalized": "bbb wil lijst met 50 kandidaten lijst cda kent veel nieuwe namen",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTENBOWxLRk1ha2FhTmlsZm5hVktHNjVPMjFzWGJ2VHktZnRVbmpyR1pBTnRkWERfaVVQYi1aVEtuYV9JZF9ld1BOMkxWTzRBVkhTUjIwOThlOGFJV1otMzZLazBMN1dXVy1hZTBDdnFwZmNtMXpvMnBtWlRHem15VXV3U1luTE03bHFZTWN0YlpSUk9uMGdjOHVuQkIxbmpnM2M4YU1qVXVYNGJQV0E?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T19:54:08.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2427,15 +2427,6 @@
     "foto": ""
    },
    {
-    "titel": "Gemeente Borsele verlengt noodopvang asielzoekers Heinkenszand",
-    "normalized": "gemeente borsele verlengt noodopvang asielzoekers heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTENYcloxZnh5dHVjQTRJZGRCOWdORHczRVFkWUJwN3BCcWhKSWpaRjlrbWlja3pVNnB5dmx1X1N2WFFKTmNYWlJDOXh2cW56dUYtMXZncHZIa2lqblhjUERNajZ1eE9GT24zT21TczZWb1dYVFpYeU9OREpSQmN4bHNEQk9GcWhjdnpralpBS21qOG8?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-09T15:46:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Borsele wil noodopvang langer openhouden, buurtbewoners kritisch over communicatie",
     "normalized": "borsele wil noodopvang langer openhouden buurtbewoners kritisch over communicatie",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFhZNjV1bUlYSE1rbVlIUmVVMXNaLVBESEFTQWg1d1VDVkdDMFQyT1BPWDJoNjlNck9zSEJ6Z1dndkd0VndyMVhzd2s3MkV3bGJZNGd1Zm05ZGhSXzZvSTZFSDRfemlTN0R3aW9yUmUwSk1hVXBaclQ1aGlzelN1RmNGSllpV0ROU2Z3TXhuUVJ6OWNybjg2d3VLSE9qdmVaNlhaejFocnpWLWJkeWt6WnpoT2c1bXpxTjdDanFxUmIydnQ4?oc=5",
@@ -2465,7 +2456,7 @@
    {
     "titel": "Waarderingsspeld voor twee vrijwillige brandweerlieden na instorting in Driewegen",
     "normalized": "waarderingsspeld voor twee vrijwillige brandweerlieden na instorting in driewegen",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnlLVkpKOUQ2bjZtYWp1SW9wX2drWkVRN3VsQWRHTXBTc1ZHc3JGcFBaUkJxNnJjazU1bmJaYTdGUW1XOEJrWWJ0bUt1VmVOdVY4TjFVd2w1SE05SzJzMHF1cHlRR1VCRUdwRWE2TEcxUExDaS1oRkxDa2lldVUzMEZrZ1ZqRi01ZzUwQjI5LVpUZ1gwbENIYk8tT25NQ3BHUVpfWGpkODRZaHpmOWFKMDMtbnVBNEpv?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdWx1dlZBN0xJWXI4M2xDeTRESmZsTXAwRGF3WHZDWnlyT1owLUw2bjBEc3o1NERiZjNDWk5wVTR1VkFZUFVrd1hGSk5admZRYmxoM2wxWTloRmxSMmt1MmhMMG10bFZ4NmRfME9NMFZOdFc5a280YzIzX0xDYzdGU1dyLWVxN1Q5QlZOZlFuZUtpWFJnU3BndGV3dC1pM1dDVUdnWE9GSzlkRE1QY1p1NGZhSDlKSmF5OGc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T19:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2571,15 +2562,6 @@
     "foto": ""
    },
    {
-    "titel": "ZMf zoekt vrijwilligers tegen lichtvervuiling",
-    "normalized": "zmf zoekt vrijwilligers tegen lichtvervuiling",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeDNURmlwMVlYdEJkVEdpX0JQUWg0eWQtQzY0d1c2M21BaE9td29XRy1tU0hMU3FmUlRDTEJDMEpVbTVQVG0tQkswdDVfVERfd1hrekFZMzVicVJIRXFkQkJ0Nl9kWjd0OFFha0h6VFdQdE90V1RnYlZieUF0YXZCZHhRVzVJZTFVNHJOOTFGYU5hZVVmcC1sMjNHNGs?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-03T12:01:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "EBS neemt Zeeuwse buslijnen over, reizigers krijgen ook Flex in avond en weekend",
     "normalized": "ebs neemt zeeuwse buslijnen over reizigers krijgen ook flex in avond en weekend",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYjlFWUY2VDJjVWhONkxzbFRxR1UxMERIbTh5NWFqN0EwUXJFdUpQS2tPdnFpVTdDY01fUUtUZC1xN2FkZ2puVlA2Rl9DM1MzZ3N4N2UwRGhqQnZFdWNzaTFKLXVmQVJmS1FtcmlmcU9jeUQxNXphaDF6MTZMdnplQy1oS0MzdXdwZ0lvNUs1Z3lIYXlBS0ZVaFJPRU80bmpLNXpYNzdUNXRDT2V5aGRTalNIRmRtRTA?oc=5",
@@ -2675,6 +2657,24 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVDVqYXRlczBvaWJQV0psODAxb3Z3OXAtRFBMV21wQkdoLXBqaG5KcEZxZi1fc0xqQ2ZqNDQ5Qk9xWmswNlVjQXRqZzR3QXdwV3VTcjZ1LVVvem1QSEFxTmJtSGRVTG9rTWxmSm1BQm9POWVtOUxRNnp6NUhUOE5lMG50U0U4dW9tZ083TDdWRHp4Rk13ZjJld0oycVh6aWVCc0EtYzZLWXhkSjE1MkE?oc=5",
     "samenvatting": "",
     "datum": "2026-11-28T14:04:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Hardloopwedstrijd Den Inkelcross keert terug",
+    "normalized": "hardloopwedstrijd den inkelcross keert terug",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFU2OEtoUmRZWmJKRHBLRC1MSVpPd1ZWTmhYY3ExVnVYODNXTEVNWlhIcGZIN0FNMDBMOU8zRkNzS3RweWFkZXV6dUlWdi1LYm9vVXFVSjJIQ0ZCNUhBX0lMUnFjUTZWRmNwNEQ1d1BseGNWTVVDWWcyb1I4QzJEUlJiZnl4b3hWT3E4cmhyUC0yZDV6b19mZWRaaw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-27T14:04:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Vrijwilligers in Borsele krijgen chocoladereep als blijk van waardering",
+    "normalized": "vrijwilligers in borsele krijgen chocoladereep als blijk van waardering",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmo1UmtFamRCUkI2Z3ludU1yRFNRX0diZnViOU1RTl96X1JNUG5EbThNVXk1WWcwemJMcU9jTy1Cb3o1c2FmWGNib2pIVkQzRTBqZU5wVnN3VHFLaFVVU09BTU1Ja2Z3cHVGWEYwcnR6UmEtTXF3RnFUYzJEbk9HSGY1aFNZblBNTVlxY3pxYWNuQm9rcWQ0S0Z6SzB6SnEwanhLQXk2aDBqbk5ZRXZFek5n?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-27T11:10:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2980,8 +2980,8 @@
     "foto": ""
    },
    {
-    "titel": "Rucphen kiest Evelien van der Star (39) als nieuwe burgemeester na 10 sollicitaties",
-    "normalized": "rucphen kiest evelien van der star 39 als nieuwe burgemeester na 10 sollicitaties",
+    "titel": "Rucphen kiest Roosendaalse wethouder Evelien van der Star (39) als nieuwe burgemeester uit 10 sollicitaties",
+    "normalized": "rucphen kiest roosendaalse wethouder evelien van der star 39 als nieuwe burgemeester uit 10 sollicitaties",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUS16dG5MeTV4ZldLQVRRSkhISkxyVEpWYXhRT1Ezb1hVTVdFYnJVbGVGSkp0V29NcFRnaXM4akRMLWJXM002SE1CUEVYaVkzdzU0VTdycnRnVWdDVXBqeDVtak1jVHNsZGZFY0RKSlVSejJPLWFYTXdwM3RpMHRDTGs2T2xXRWVnRWVLaGJaSHdjMmY1X1NpMWp6b1VweFAySFhGbGZEN2paeTlVdWZHTmFzY2l6TVVGY05FMmV3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T18:58:00.000Z",
