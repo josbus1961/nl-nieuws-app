@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-10T04:08:09.327Z",
+ "gegenereerd": "2026-12-10T04:33:31.270Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Ook vandaag is het weer bewolkt met zo nu en dan regen",
+    "normalized": "ook vandaag is het weer bewolkt met zo nu en dan regen",
+    "link": "https://www.rtl.nl/nieuws/weer/artikel/5669797/bewolking-regen-frontensysteem-weerbericht-10-december",
+    "samenvatting": "Een frontensysteem met regen trekt in de ochtend via het oosten het land uit. Daarna blijft het in het algemeen bewolkt en vallen nog enkele buien. Het wordt hierbij tussen 10 en 12 graden.",
+    "datum": "2026-12-10T04:28:12.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/10/ANP-84950332.jpg?itok=AjqR1mf0&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "FBI-directeur bezocht Moskou, voor het eerst sinds 2013",
+    "normalized": "fbi directeur bezocht moskou voor het eerst sinds 2013",
+    "link": "https://nos.nl/l/2643129",
+    "samenvatting": "De directeur van de Amerikaanse inlichtingendienst FBI, Kash Patel, heeft begin deze week een bezoek gebracht aan Moskou. De reis was niet vooraf bekendgemaakt. Patel is de eerste FBI-baas in dertien jaar die naar Rusland is gegaan. Uit vluchtgegevens blijkt dat een vliegtuig van de Amerikaanse over",
+    "datum": "2026-12-10T04:28:03.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/T/K/V/T/o/VLBHzsugqnG65BJYZPS3kciPzAPYomxTZKXKyA/8x361x3984x2241-1024x576.webp"
+   },
    {
     "titel": "Israëlisch parlement staat op punt einde te maken aan tijdperk-Netanyahu",
     "normalized": "israelisch parlement staat op punt einde te maken aan tijdperk netanyahu",
@@ -37,7 +55,7 @@
     "samenvatting": "Het Duitse parlement heeft ingestemd met een nieuwe wet voor orgaandonatie. Daarmee worden alle volwassenen na hun overlijden in principe orgaandonor, tenzij ze hebben laten vastleggen dat ze dat niet willen. In Nederland is zo'n wet al sinds 2020 van kracht. Nu mogen in Duitsland alleen organen geb",
     "datum": "2026-12-10T03:13:00.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/A/w/1/7/p/SkR1mya45qHuLQ78t86ZbkdyNH6X5vTH5jRY9xh/8x194x3984x2241-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/4/A/w/1/7/p/SkR1mya45qHuLQ78t86ZbkdyNH6X5vTH5jRY9xh/3x192x3888x2187-1024x576.webp"
    },
    {
     "titel": "Koude november in Nederland was wereldwijd juist 'verbijsterend' warm",
@@ -254,24 +272,6 @@
     "datum": "2026-12-09T21:26:24.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/E/9/i/U/p/WZ82bZ9We1donFHeq7ZSSpGHT3c8Eoxen8Hgo1u/6x101x3792x2133-1024x576.webp"
-   },
-   {
-    "titel": "Burgemeester Rotterdam over waterstofbrand Maasvlakte: 'We moeten alert zijn'",
-    "normalized": "burgemeester rotterdam over waterstofbrand maasvlakte we moeten alert zijn",
-    "link": "https://www.rtl.nl/nieuws/video/video/b7512936-78f0-4186-9781-815d3a973284/burgemeester-rotterdam-waterstofbrand",
-    "samenvatting": "Burgemeester Carola Schouten zegt dat er vermoedelijk sprake is van opzet bij de brand op de Maasvlakte. De politie onderzoekt de oorzaak van de brand.",
-    "datum": "2026-12-09T21:02:11.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=b7512936-78f0-4186-9781-815d3a973284"
-   },
-   {
-    "titel": "Jury fileert foto van Merel Ek in Het Perfecte Plaatje: 'Een gruwel van een foto'",
-    "normalized": "jury fileert foto van merel ek in het perfecte plaatje een gruwel van een foto",
-    "link": "https://www.rtl.nl/boulevard/artikel/5669490/cynthia-boll-spaart-merel-niet-het-perfecte-plaatje",
-    "samenvatting": "Van een liefdevol portret naar een 'gruwel van een foto': de opdracht in 'Het Perfecte Plaatje' pakt voor Merel Ek (33) heel anders uit dan gehoopt. Hoewel ze een bijzonder moment tussen twee aanstaande moeders probeert vast te leggen, laat jurylid Cynthia Boll (53) weinig heel van het eindresultaat",
-    "datum": "2026-12-09T21:01:49.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/08/Splitscreen%202025%20%281%29_0.jpg?itok=Ltu3mMrf&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1200&amp;cropHeight=675&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "FBI-directeur bezocht Moskou, voor het eerst sinds 2013",
+    "normalized": "fbi directeur bezocht moskou voor het eerst sinds 2013",
+    "link": "https://nos.nl/l/2643129",
+    "samenvatting": "De directeur van de Amerikaanse inlichtingendienst FBI, Kash Patel, heeft begin deze week een bezoek gebracht aan Moskou. De reis was niet vooraf bekendgemaakt. Patel is de eerste FBI-baas in dertien jaar die naar Rusland is gegaan. Uit vluchtgegevens blijkt dat een vliegtuig van de Amerikaanse over",
+    "datum": "2026-12-10T04:28:03.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/T/K/V/T/o/VLBHzsugqnG65BJYZPS3kciPzAPYomxTZKXKyA/8x361x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Israëlisch parlement staat op punt einde te maken aan tijdperk-Netanyahu",
     "normalized": "israelisch parlement staat op punt einde te maken aan tijdperk netanyahu",
     "link": "https://www.nu.nl/buitenland/6419351/israelisch-parlement-staat-op-punt-einde-te-maken-aan-tijdperk-netanyahu.html",
@@ -572,7 +581,7 @@
     "samenvatting": "Het Duitse parlement heeft ingestemd met een nieuwe wet voor orgaandonatie. Daarmee worden alle volwassenen na hun overlijden in principe orgaandonor, tenzij ze hebben laten vastleggen dat ze dat niet willen. In Nederland is zo'n wet al sinds 2020 van kracht. Nu mogen in Duitsland alleen organen geb",
     "datum": "2026-12-10T03:13:00.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/A/w/1/7/p/SkR1mya45qHuLQ78t86ZbkdyNH6X5vTH5jRY9xh/8x194x3984x2241-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/4/A/w/1/7/p/SkR1mya45qHuLQ78t86ZbkdyNH6X5vTH5jRY9xh/3x192x3888x2187-1024x576.webp"
    },
    {
     "titel": "Koude november in Nederland was wereldwijd juist 'verbijsterend' warm",
@@ -807,15 +816,6 @@
     "datum": "2026-12-09T10:45:09.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/wu5x6hvahvnf_sqr256/0/8/5456/5456/israelisch-parlement-maakt-controversiele-maatregel-van-netanyahu-ongedaan.jpg"
-   },
-   {
-    "titel": "Wereldwijd minder journalisten gedood dan in voorgaande jaren",
-    "normalized": "wereldwijd minder journalisten gedood dan in voorgaande jaren",
-    "link": "https://nos.nl/l/2643010",
-    "samenvatting": "De afgelopen twaalf maanden zijn wereldwijd 35 journalisten gedood. Dat is het laagste aantal in twintig jaar en bijna een halvering in vergelijking met vorig jaar, toen 67 journalisten werden gedood, blijkt uit cijfers van Reporters sans frontières (RSF), de belangenorganisatie die wereldwijd opkom",
-    "datum": "2026-12-09T10:17:44.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/E/B/z/8/1/2is74zNNkP34fVZVeH3PphyhNiA1Vr68hvaFBsS/0x208x4000x2250-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1919,20 +1919,20 @@
     "foto": ""
    },
    {
+    "titel": "Reserveringssysteem campings en vakantieparken gehackt",
+    "normalized": "reserveringssysteem campings en vakantieparken gehackt",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDJmSm4wVXQzaGhLQ0poYlVWNEVjMTFyYnMyeTFhNmlKWF9IX2dmVHV1UkpCZXZvZE1KdzlfOWpwOWpZck9WYzktUXg4TEhDQlhQZlpTTHFmdzdwcWFrTGhhSEM4UzZDY25KbHp3NWU3cG04R08wNkJmWGhOUGNkWUhiMVV3Q01sWS1kRWREc2o?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-09T20:11:58.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Waterzuiveraar Hydraloop failliet verklaard",
     "normalized": "waterzuiveraar hydraloop failliet verklaard",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTHpyVmtaYVNHdENfa1JyTFQ2dHo1Vk13M3N6UWNsMEIxekVSaWpJT0JJcDZTX01qSlJUYzZ0VnpIZ2lkUU5Rc1phdEM1UDBvYktjOUlKcVh3SW5lc1FhUHF0bDVLQXJqaUJtbnBIN3I0dll2bVpEcTdHaHJYUEZ1M3R3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T19:17:57.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Agent Mark (48) schoot een man neer in Zoetermeer, negen maanden later werd hij zelf verdachte",
-    "normalized": "agent mark 48 schoot een man neer in zoetermeer negen maanden later werd hij zelf verdachte",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN3RvVmpxWDRfUnVpNXlFLWx2TldZWV9PMjNneDdqTFZvMzVZU3BUX3F3QXZ2QTc0aGZwdE1ibExvUVlMMlp2ZUQ2dk9LUjdoZE0zZFpzMFZZNTZLSUtNWGhFbWZXZ09YV2puTDlBWW50N21SNjBKcmtxX3dCaHczcW44ZG82Q3d5N3U2aGVleFh4MFo2UUNzUVYyT0hNbzJnc0w5eWpUVmNjZEtzVmg1UWRmTmVBOF85UzMwVElBOUNhWW1rcUU0dXYzMGs?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-09T19:01:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1946,9 +1946,18 @@
     "foto": ""
    },
    {
+    "titel": "Tegen de trend in maakt Zeeland kaartje voor de bus goedkoper",
+    "normalized": "tegen de trend in maakt zeeland kaartje voor de bus goedkoper",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPemptQU0ya0ZqNlMzOVRvSkJDWGdRUTRvNDQyZHg3bjBuaUxBS0ZuVmQ2dHBOZ0YzUDZ6a3ZSUFNtTzgtc2F2NWdrN1JQUUYtazhJbVZqbXR3N0J0UGNUZWFaTjZuTUJUcTlvcWdPRWM3bjlSYWp5eDR6MldqY0NjUl9kdWs3c1VRbTdHbVZpeVJfWlVhU1hr?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-09T18:24:08.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Het grootste nieuws kwam deze week uit Terneuzen, maar ook in de rest van Zeeland leeft men mee",
     "normalized": "het grootste nieuws kwam deze week uit terneuzen maar ook in de rest van zeeland leeft men mee",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd0lkX3pBUWRsZzU4Qk9uT0RfNEwxX0NsSjdsdk5QRVVQNGZjYU1nNGtkTVVBZERhYm8yMDZ6U09KSXZzbGR4cC1NMFhNRmhqbjZoTjdiVFpQQVBBU0E5cEFHd1JPcW81QmdDYk9vMDZyX0NYSVJNZGc5REc1eEVnNGhJaFRUTlR1WkFYZlpRaXVPR0xzWHljMDd2VEtTVjRNRFd2cTRDaGdvVDRWOGVhRlo3NElUZThnTWVESnFFTkVSeGpYMVpmdkRFNXEwalpnUy1QRg?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMDJkMzNDQU9Fd2tsdEZyN2hZd2FCRDNBNUdFcHp0X0NKRnFGSEhHcm4wbDV3MkNPNld6aHBrZmR5Z3lqT2pBc0szUEZ1cWx1Y1JWZTZ6enNvaFQ0NzJ3SGI4cnRRRnVvaHRkRGpCVl91VVU3dm1MbTRpOERieVhpRlNYN2s3dlFRMmJ2dlpkZ19wTEVVT2NQaXltN1ptclp3bGJlM1dRZkcwcTBpa0RCNkZoWXAtMVBHZ2tHVVJWS2ZiVElHYjdZMWJ1M3Q0UQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T18:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2009,6 +2018,15 @@
     "foto": ""
    },
    {
+    "titel": "Oppositiepartijen in Terneuzen: draagvlak voor nog meer asielopvang is op",
+    "normalized": "oppositiepartijen in terneuzen draagvlak voor nog meer asielopvang is op",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGpFLTQ1OHlHdmVkNnloV1UxTXIyWThTajN1TmJmd0dTZC1uUXcwWF9jR1NqS1NkWHo0UmVBODRFZ05PTEdValRSY1VQRlpELXQtVjFDQ0ExOWtaa3ZvY3dtUGxkYzdlVDFQcjRRVTBXSllRZGFwNEhmTXh4RmtrSDEwbkduWm91UHNKUURHWGtYeGFfcUx6OFBweXBDTXpJUVdzRGFlaVc4MDNSeTRrYg?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-09T15:00:58.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Geen Koningsdag in Burgh-Haamstede volgend jaar: ‘Zonder mensen houdt het gewoon op’",
     "normalized": "geen koningsdag in burgh haamstede volgend jaar zonder mensen houdt het gewoon op",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVXY4OVV4aWhJNGVTNk9tZmJyUGVKYTFJNXNjQ1ZxeGp6OWtzM1VWTzlMZjFrcXQyMmxEZDZxOXQ2T2lCamF0ZmVUUWJjeFdsZkJoUXBFRjZBbEJBek1qV3ZXcUQ4Tk9pOGxiNU40ODZsOHpycl9GQmMyMDhhcGdta0JBQUVmSUNoX2dwd1dmSHA1S1ZzbFY2ME14LXd1RlFGU0ZJMDZsWExQREZFZVU1VEVRamZqelMyLUdGY2oyQUp1U1FoUWh3cA?oc=5",
@@ -2023,6 +2041,15 @@
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeVdFZHJhbXBpbl9wblFiTmliZ195S21BREo4WUZJLUdTbXhuRWxiQWU4ZFYzSDZ3a2FSRGJxZk5aQm1XcmJmTkhhZnZvQW9zSmR5dVNKMGpUYnBUdmlOYTVIbl81SkdWa0lYOEE5djFWR2NQd215LV96MnA4RXZPWGM3UEFfZXNBQlNhWnVqX0dfNFVjRXc1SlV2MXJSbXZwZjZ0N1RSa2t4RkJzanFLd1ltM3hZRERwaTZDQTBPZ3lkZkNjSC14M1l4ZTN5bkJIOGQ5Q1BaUUxyWTZv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T14:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Omoda verkoopt panden in Zierikzee: dit krijg je allemaal voor 12,5 miljoen euro (kosten koper)",
+    "normalized": "omoda verkoopt panden in zierikzee dit krijg je allemaal voor 12 5 miljoen euro kosten koper",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZFpUbUxCT2JHNXBQRUMza05EVG13VkFzOGgwelZnQnBUOHlidmZjbXJnaXROaFZrbVNRVFY0d093bElTYVNmRjBUbDlBS1lPQXpLbldPYVNSXzFCU29pSjdwRHVHVHFRLVJaenN3SnJGc0RneldxOGFkb0lmLTBOT056UTJtZXlXWGdXWk1qNC1ISlpCTGlENHNhMnV2bl9ZV1ZvSlNxbW5pOXBBWDJHQU13UzFTTnJqX19UX3htbDM1d1VsMGZEMjE4Rm05WnJzQXNCOFVPYw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-09T13:55:01.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2117,6 +2144,15 @@
     "foto": ""
    },
    {
+    "titel": "Slachtoffers grootste Zeeuwse treinramp krijgen na 50 jaar gedenkplek op oude school",
+    "normalized": "slachtoffers grootste zeeuwse treinramp krijgen na 50 jaar gedenkplek op oude school",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZzdMR0hpUVFlbFhNeEtaeTlLcXRFUzFTREFCRG9ObkEyeGRqMHV2MGNCNUg0X29aVU5VaHp5QmNnX2ZaUHdNMjhVUHNOYldPdDA0TTh5Nm01SEtCLTNkc1RvYU5faVNtUGdnYURGQnMwbHBuTjFTYkZPU1R1Mm1ybHh3WGc0bTlKYzk2S0IzT2F6NVBCQ2xESGllQlh5eHBHYy1FYnN3U0tnaUEyR24yLVNaeGpudw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-09T08:35:57.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Veel groter dan Borssele: ‘Er is keuze uit een Amerikaans en een Frans type, die kerncentrales zijn gigantisch’",
     "normalized": "veel groter dan borssele er is keuze uit een amerikaans en een frans type die kerncentrales zijn gigantisch",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOS1piTzlWWU40ZjE0YW53bnRkLVliaC1GMER3UUVEcDVWVTIyYlVqNlZFaFpqUkhwOWx2cUdOMDNINTBkS2NtQWpfd2NYNHlUaVh5N0N3T0hJbjBoTmxSMEZCVWZ2NHdlNDlNRmtpVVZFODE1WWk2Y0lZMzZQYUNqUUxnZ3YxcXJvRXFNb1NUQW5pRVRXY3FmREpTYUVRMmJEZVU0SlZzeUFGVFFhcUJNTDk5eU15UkFEdVMzRlQ0Ymwwc09XZ3Z0Z01UVDJkVnRYaWFzcWp0a0wxSTI4S3dv?oc=5",
@@ -2140,42 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSjE4YzNIQ09UcHlzMkJHOG5xNkpxdnA4bnROQ0d6ckdjcjFJSFpvbUl4VDh5QlpsaDU3VW5PbDNrd3JJS2hDd09hNEV3NjU3SzhKeEVfVzIyRzhFM2c1eXVoQnY1TklRWWprZTZsazRQTFlYV3pUTmhyNVdBLWZSVEx1ZFhzcFlPOEx5cTRERE1QMGxqYmFtY1pPcVVkX0JUOUVFLUpsRDl5R0xYX1JTTTdETnFCRklFeXk2d19WSnpuNWpzYXdWbm13eDNkY2lwano2SUFVRzNla1QzVG50YVFOMzJRNjg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T07:00:37.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Karremans wijst BBB-verzoek af: geen geld voor Westerscheldetunnel en bereikbaarheid Zeeland",
-    "normalized": "karremans wijst bbb verzoek af geen geld voor westerscheldetunnel en bereikbaarheid zeeland",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWV9OZWVkRHVtNlBrUXpvRGQ3M2QtaXdsZk1naWdjTHZWR0pMZm5EOTBvMWNfTU40bTRMazZiYVpHdVU4aWpiUUpGNXA5MUJDeVdDdmhUZ2RTQnRqc0Y2REtrZmVmcmtrRy00Vmh0UVlDM21iRXZoT21lbjFyaGhuX3M1V1dMZkdYLXVuODRFVW11cWJTTm1oc2d0QzhiY0xjWC1TOVBvQVhxdFRlYnBrdzJ2WWdJOHc0RkdQTG5kRGx5UUVESWp4QlFaMA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-09T06:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Geen verrassingen in top van BBB-lijst voor Statenverkiezingen",
-    "normalized": "geen verrassingen in top van bbb lijst voor statenverkiezingen",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMmdCRG9pck1zYmItWk1yQzE3c09COVd0N2lZVXprdEJBTFdVd3dNQjhVaEJPeFJ6UzE4dFhZVUpDYjFzSFBwU1l4MzQ1MG9sU0p2YVBPZEFrN25MdjhDa2VSV2xlMWJLaXI3cGpwS1NIVmM0N1BXSzFVNjF4TDZBRF9ST1U4WHQ3SlRNSlU0d05aWEJtQXFqX1VXWTlPZUpaSXZhZQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-09T05:45:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Goedemorgen! Demonstratie opvang, hoornaar in Tholen en poli in Oostburg",
-    "normalized": "goedemorgen demonstratie opvang hoornaar in tholen en poli in oostburg",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVnFQZG1OeVZXSUxvVkViT0h4YjJvdzFXSmhkS091dEFQSEdkc3FHZEZIRkw1UHU1UkFFWjAyUmo1YTNqRUl2VGttT0ROdVJ1aXMycjJjQlJKNkxhRGtXSHcxMnNsRV9JeENPcGlmcjNoUmVieXVnczI3QjJjcU9qZzN2WjZrRHZmOWluY01CbzhiQXV0cTVidFU4MF96akVFQmN5NkhYaEpaMWlnMmg1VS0tUzE0Zw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-09T05:24:11.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Omwonenden Deltaweg doen ultieme poging om ‘megalomaan’ plan te stoppen: ‘We staan sterk bij de rechter’",
-    "normalized": "omwonenden deltaweg doen ultieme poging om megalomaan plan te stoppen we staan sterk bij de rechter",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbUJVbFRvUThVNmtyRUJsVFpvd1VjdEp1UGNvNUhmODl6NUxIakkwUzIyVUhVZ0N4M3lTczRyalhYYnZtM3lUZUxhNDR3dzhydXVFdTdyTU9mTDRhSzd4NnBiVkVHVVBYWFZERi0wNi1USEVVeXhTUi1HTk05ZXRHZHdpZFpUa0w0cWJ3ZUZyZVlsc0FyMkN4OEdlbEU2NG1WRUZVdUN0b05zOW9XUjk5XzEyVGlaWjNXYXlEWExzbk1KeThpV1pUZE1vZGlPdw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-09T05:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2562,6 +2562,24 @@
     "foto": ""
    },
    {
+    "titel": "ZMf zoekt vrijwilligers tegen lichtvervuiling",
+    "normalized": "zmf zoekt vrijwilligers tegen lichtvervuiling",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeDNURmlwMVlYdEJkVEdpX0JQUWg0eWQtQzY0d1c2M21BaE9td29XRy1tU0hMU3FmUlRDTEJDMEpVbTVQVG0tQkswdDVfVERfd1hrekFZMzVicVJIRXFkQkJ0Nl9kWjd0OFFha0h6VFdQdE90V1RnYlZieUF0YXZCZHhRVzVJZTFVNHJOOTFGYU5hZVVmcC1sMjNHNGs?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-03T12:01:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Defensie oefent vanavond met helikopters",
+    "normalized": "defensie oefent vanavond met helikopters",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTnkwTkRmSzJZT19zNmppVE1iMTVCOUJ2RmFLRUVreGpTVHpiYXZhc1BHejJuaEJRSGZfZ3VfcXZGazd4X092TTdGaVhMOU9VNUNfY1p3TTZVQW9Dd0dYZFpiUXluNXI0QmJRZHl4cGlQSVYyWVRESDN4OVZVS0JjOUVmZ1k0dw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-02T19:17:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "PFAS rond Westerschelde blijft punt van zorg",
     "normalized": "pfas rond westerschelde blijft punt van zorg",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUY5VnJmenZZV3RoUGNJSEJ2c3ZmVmE0MU9NQkRIM3g1TW5xNVRtQlhMak1zRUM4SHd1cTR2b2NzMzQ2cjZDVjFFTE5oWE8xUmxjanNqSFo5VzlCbDdVb0txOG1vbWRLcFdIT3ZlQ1V6dGNQbW5RQmxrNmZ0Tl9KRjlMemdZS1pMRkkxT2otdGswTV9zeUpoNDFwdw?oc=5",
@@ -2657,24 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFU2OEtoUmRZWmJKRHBLRC1MSVpPd1ZWTmhYY3ExVnVYODNXTEVNWlhIcGZIN0FNMDBMOU8zRkNzS3RweWFkZXV6dUlWdi1LYm9vVXFVSjJIQ0ZCNUhBX0lMUnFjUTZWRmNwNEQ1d1BseGNWTVVDWWcyb1I4QzJEUlJiZnl4b3hWT3E4cmhyUC0yZDV6b19mZWRaaw?oc=5",
     "samenvatting": "",
     "datum": "2026-11-27T14:04:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Vrijwilligers in Borsele krijgen chocoladereep als blijk van waardering",
-    "normalized": "vrijwilligers in borsele krijgen chocoladereep als blijk van waardering",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmo1UmtFamRCUkI2Z3ludU1yRFNRX0diZnViOU1RTl96X1JNUG5EbThNVXk1WWcwemJMcU9jTy1Cb3o1c2FmWGNib2pIVkQzRTBqZU5wVnN3VHFLaFVVU09BTU1Ja2Z3cHVGWEYwcnR6UmEtTXF3RnFUYzJEbk9HSGY1aFNZblBNTVlxY3pxYWNuQm9rcWQ0S0Z6SzB6SnEwanhLQXk2aDBqbk5ZRXZFek5n?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-27T11:10:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Omwonenden horen brom- en fluitgeluiden van hoogspanningsinstallaties in Borssele",
-    "normalized": "omwonenden horen brom en fluitgeluiden van hoogspanningsinstallaties in borssele",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXdLZHdrOVY3TmN6T0czUy03NGJxMDMxU2Z0VFhSRjk3YTBhMkYzcU1QSl9heTFXTk4wS1JEUVI0WkIwdWQ0cjE4VHB2Wkp6LXF0V0RScldibVA4Ulc4cHBaQTJsazRKTk1Gbmxnd0o4c3ppamdUakZFbHFwYWczbzR3cXdQbHJJMFZseUlzNFlVTHVrOTMwN2F5U2VnRXJpa3JSMnhLaUVRNFVNSnhleEFXRkRPaEU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-27T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
