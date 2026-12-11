@@ -1,16 +1,34 @@
 {
- "gegenereerd": "2026-12-11T06:00:05.773Z",
+ "gegenereerd": "2026-12-11T06:25:31.967Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Koningspaar niet naar Qatarese mangroven door weersomstandigheden",
-    "normalized": "koningspaar niet naar qatarese mangroven door weersomstandigheden",
-    "link": "https://www.rtl.nl/boulevard/entertainment/artikel/5670008/koningspaar-niet-naar-qatarese-mangroven-door",
-    "samenvatting": "Koning Willem-Alexander en koningin Máxima brengen vrijdag geen fysiek bezoek aan de mangroven in Qatar vanwege de verwachte weersomstandigheden. Het koningspaar is op staatsbezoek in het West-Aziatische land en kreeg al eerder te maken met harde wind, die ook vrijdag wordt voorspeld.",
+    "titel": "Omwonenden bezorgd over komst kerncentrale in Terneuzen",
+    "normalized": "omwonenden bezorgd over komst kerncentrale in terneuzen",
+    "link": "https://www.rtl.nl/nieuws/video/video/01ad5eec-e1a7-4ebf-9439-589812566f8b/omwonenden-bezorgd-over-komst-kerncentrale",
+    "samenvatting": "Het kabinet zal later vandaag officieel bekendmaken dat Terneuzen de beoogde locatie is voor een nieuwe kerncentrale. De provincie is enthousiast over een nieuwe reactor, maar direct omwonenden zijn bezorgd: \"We maken echt iets kapot.\"",
+    "datum": "2026-12-11T06:15:46.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=01ad5eec-e1a7-4ebf-9439-589812566f8b"
+   },
+   {
+    "titel": "Vrouwen halen achterstand op mannen op arbeidsmarkt bijna in, behalve bij lonen",
+    "normalized": "vrouwen halen achterstand op mannen op arbeidsmarkt bijna in behalve bij lonen",
+    "link": "https://www.rtl.nl/nieuws/economie/artikel/5669913/vrouwen-mannen-arbeidsmarkt-loonkloof",
+    "samenvatting": "De achterstand van vrouwen op de arbeidsmarkt is voor een flink deel verdwenen. Zo is de werkloosheid onder hen nu vrijwel gelijk aan die onder mannen.",
+    "datum": "2026-12-11T06:06:44.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/10/arbeidsmarktvrouw.jpg?itok=taesqIXL&amp;offsetX=2&amp;offsetY=41&amp;cropWidth=937&amp;cropHeight=527&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Koningspaar schrapt bezoek aan mangroven in Qatar vanwege slecht weer",
+    "normalized": "koningspaar schrapt bezoek aan mangroven in qatar vanwege slecht weer",
+    "link": "https://www.rtl.nl/boulevard/artikel/5670008/koningspaar-niet-naar-qatarese-mangroven-door-weersomstandigheden",
+    "samenvatting": "Koning Willem-Alexander (59) en koningin Máxima (55) brengen vrijdag geen fysiek bezoek aan de mangroven in Qatar vanwege de verwachte weersomstandigheden. Het koningspaar is op staatsbezoek in het West-Aziatische land en kreeg al eerder te maken met harde wind, die ook vrijdag wordt voorspeld.",
     "datum": "2026-12-11T05:54:41.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP111226036-1.jpg?itok=l30F3Hbp&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/10/ANP-578219928.jpg?itok=izmwc7Js&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1500&amp;cropHeight=844&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
     "titel": "Wekdienst 11/12: Uitspraak MDMA-vergiftiging Utrecht • Beslissing over meerderheidsbelang luchthaven Maastricht",
@@ -254,27 +272,18 @@
     "datum": "2026-12-10T21:37:06.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/8/A/g/z/p/3/KrsT74cixmKhiNp5r2is4Rmbq99FLpTEijh5yrT/8x5x672x378-672x378.webp"
-   },
-   {
-    "titel": "American Pie-zanger Don McLean op 81-jarige leeftijd overleden",
-    "normalized": "american pie zanger don mclean op 81 jarige leeftijd overleden",
-    "link": "https://www.nu.nl/muziek/6419489/american-pie-zanger-don-mclean-op-81-jarige-leeftijd-overleden.html",
-    "samenvatting": "De Amerikaanse zanger Don McLean is op 81-jarige leeftijd overleden. Zijn bekendste nummer American Pie groeide uit tot een klassieker.",
-    "datum": "2026-12-10T21:36:30.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/y4gxaqoa1328_sqr256/408/0/2252/2252/american-pie-zanger-don-mclean-op-81-jarige-leeftijd-overleden.jpg"
-   },
-   {
-    "titel": "Johan Derksen maakt zich niet druk om mogelijke vervolgstappen DENK",
-    "normalized": "johan derksen maakt zich niet druk om mogelijke vervolgstappen denk",
-    "link": "https://www.rtl.nl/boulevard/artikel/5669982/derksen-luchtig-over-eventuele-vervolgstappen-denk-kamerlid",
-    "samenvatting": "Johan Derksen (77) ligt niet wakker van de vraag of DENK-Kamerlid Doğukan Ergin (34) eventuele vervolgstappen zet nu de tv-analist niet wordt vervolgd voor uitspraken die hij deed over de politicus. \"Ze willen nu geloof ik een hoger beroep gaan doen, ik vind het allemaal prima\", reageerde Johan dond",
-    "datum": "2026-12-10T21:29:39.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2023/10/15/ANP-469927103.jpg?itok=Urer-gmo&amp;offsetX=0&amp;offsetY=54&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Enorme vondst in illegale sigarettenfabriek, 'ze werkten hier dag en nacht'",
+    "normalized": "enorme vondst in illegale sigarettenfabriek ze werkten hier dag en nacht",
+    "link": "https://nos.nl/l/2643272",
+    "samenvatting": "De FIOD heeft afgelopen dinsdag een grote inval gedaan bij een illegale sigarettenfabriek in Emmen. Daarbij werden ruim zes miljoen sigaretten in beslag genomen. In een opslaglocatie in Oldenzaal werd nog eens 9000 kilo ruwe tabak gevonden. Elf mensen zijn aangehouden. Zij werkten er dag en nacht en",
+    "datum": "2026-12-11T06:00:01.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/6/b/6/8/H/S2SzKSBV4ws5g5Y14NVqCLsaqstjBUppWj3WtWe/8x4x1904x1071-1024x576.webp"
+   },
    {
     "titel": "Wekdienst 11/12: Uitspraak MDMA-vergiftiging Utrecht • Beslissing over meerderheidsbelang luchthaven Maastricht",
     "normalized": "wekdienst 11 12 uitspraak mdma vergiftiging utrecht beslissing over meerderheidsbelang luchthaven maastricht",
@@ -501,15 +510,6 @@
     "foto": "https://images.cdn.nos.nl/4/G/S/V/S/p/wi9C9mpv6Yp45Pyak8yRNWKmLxnZ87uj725JQU/0x0x1600x900-1024x576.webp"
    },
    {
-    "titel": "Gemeente Utrecht bleef na misstanden omstreden gezinshuis betalen voor cliënt",
-    "normalized": "gemeente utrecht bleef na misstanden omstreden gezinshuis betalen voor client",
-    "link": "https://nos.nl/l/2643130",
-    "samenvatting": "Ondanks misstanden in gezinshuis Huize Soria in Spanje heeft de gemeente Utrecht tot vorige week honderden euro's per dag betaald voor de zorg aan een cliënt daar. De gemeente sloot zelfs een nieuw contract met het gezinshuis. Uit onderzoek van Nieuwsuur bleek dit najaar dat de instelling een omstre",
-    "datum": "2026-12-10T05:00:01.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/E/o/H/s/W/apeRwyymV6FPuSUJZfJfMpK2yWx8bDAY7q3pR6u/0x0x1920x1080-1024x576.webp"
-   },
-   {
     "titel": "Onderzoekers ontkrachten beeld van vooruitgestuurde minderjarige vluchtelingen",
     "normalized": "onderzoekers ontkrachten beeld van vooruitgestuurde minderjarige vluchtelingen",
     "link": "https://www.nu.nl/asielcrisis/6419374/onderzoekers-ontkrachten-beeld-van-vooruitgestuurde-minderjarige-vluchtelingen.html",
@@ -557,8 +557,8 @@
     "foto": "https://images.cdn.nos.nl/2/G/i/a/S/V/Rh4ecnKRZbeoegG3coiosiHyZY4hnZNAsK9y619/0x0x1920x1080-1024x576.webp"
    },
    {
-    "titel": "Video | Met tanks door het front: Oekraïne boekt succes met nieuwe tactiek",
-    "normalized": "video met tanks door het front oekraine boekt succes met nieuwe tactiek",
+    "titel": "Explainer | Met tanks door het front: Oekraïne boekt succes met nieuwe tactiek",
+    "normalized": "explainer met tanks door het front oekraine boekt succes met nieuwe tactiek",
     "link": "https://www.nu.nl/333089/video/met-tanks-door-het-front-oekraine-boekt-succes-met-nieuwe-tactiek.html",
     "samenvatting": "",
     "datum": "2026-12-11T05:08:53.000Z",
@@ -1002,6 +1002,15 @@
   ],
   "economie": [
    {
+    "titel": "GTA VI grote winnaar bij The Game Awards met acht prijzen",
+    "normalized": "gta vi grote winnaar bij the game awards met acht prijzen",
+    "link": "https://www.nu.nl/economie/6419495/gta-vi-grote-winnaar-bij-the-game-awards-met-acht-prijzen.html",
+    "samenvatting": "De game Grand Theft Auto VI won donderdag de belangrijkste prijs in de game-industrie. Het zesde deel van de immens populaire reeks werd uitgeroepen tot Game van het Jaar en won in totaal acht prijzen, waaronder die voor beste verhaal en spelregie.",
+    "datum": "2026-12-11T06:20:15.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/gefxpe1alwh8_sqr256/494/0/1696/1696/gta-vi-grote-winnaar-bij-the-game-awards-met-acht-prijzen.jpg"
+   },
+   {
     "titel": "Kloof tussen mannen en vrouwen op arbeidsmarkt in veertig jaar flink gekrompen",
     "normalized": "kloof tussen mannen en vrouwen op arbeidsmarkt in veertig jaar flink gekrompen",
     "link": "https://www.nu.nl/economie/6419463/kloof-tussen-mannen-en-vrouwen-op-arbeidsmarkt-in-veertig-jaar-flink-gekrompen.html",
@@ -1011,13 +1020,13 @@
     "foto": "https://images.nu.nl/m/xq1x868afl3c_sqr256/1469/0/5460/5460/kloof-tussen-mannen-en-vrouwen-op-arbeidsmarkt-in-veertig-jaar-flink-gekrompen.jpg"
    },
    {
-    "titel": "EU komt met nieuw plan tegen Chinese druk, bedrijven zien nog valkuilen",
-    "normalized": "eu komt met nieuw plan tegen chinese druk bedrijven zien nog valkuilen",
-    "link": "https://www.nu.nl/economie/6419440/eu-komt-met-nieuw-plan-tegen-chinese-druk-bedrijven-zien-nog-valkuilen.html",
+    "titel": "EU wil af van Chinese afhankelijkheid en trekt nieuwe gereedschapskist open",
+    "normalized": "eu wil af van chinese afhankelijkheid en trekt nieuwe gereedschapskist open",
+    "link": "https://www.nu.nl/economie/6419440/eu-wil-af-van-chinese-afhankelijkheid-en-trekt-nieuwe-gereedschapskist-open.html",
     "samenvatting": "De EU wil met nieuwe regels voorkomen dat landen als China Europese bedrijven onder druk zetten. Het Nederlandse bedrijfsleven is blij met het plan, maar houdt een slag om de arm. \"We moeten eerst weten waar de echte problemen zitten.\"",
     "datum": "2026-12-11T05:03:13.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/heyx0ihaj6v4_sqr256/1593/0/3401/3401/eu-komt-met-nieuw-plan-tegen-chinese-druk-bedrijven-zien-nog-valkuilen.jpg"
+    "foto": "https://images.nu.nl/m/heyx0ihaj6v4_sqr256/1593/0/3401/3401/eu-wil-af-van-chinese-afhankelijkheid-en-trekt-nieuwe-gereedschapskist-open.jpg"
    },
    {
     "titel": "Waarschuwing: hackers misbruiken ernstig lek in Microsoft-software voor bedrijven",
@@ -1261,18 +1270,18 @@
     "datum": "2026-12-09T16:31:01.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/cffxg4ea1iuv_sqr256/0/0/3996/3996/gegevens-van-kampeerders-buitgemaakt-bij-hack-van-boekingssysteem.jpg"
-   },
-   {
-    "titel": "Megaspeed ontkent dat Chinese verdachte van chipssmokkel bij het bedrijf werkte",
-    "normalized": "megaspeed ontkent dat chinese verdachte van chipssmokkel bij het bedrijf werkte",
-    "link": "https://www.nu.nl/economie/6419334/megaspeed-ontkent-dat-chinese-verdachte-van-chipssmokkel-bij-het-bedrijf-werkte.html",
-    "samenvatting": "De Chinese zakenman Shuwei Shao, die verdacht wordt van het wegsluizen van krachtige chips, heeft nooit voor Megaspeed gewerkt, beweert het bedrijf. Megaspeed zou hem ook niet hebben opgedragen NVIDIA-technologie van de Verenigde Staten naar China te sluizen.",
-    "datum": "2026-12-09T16:21:08.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/v9rxkb3at1hm_sqr256/685/0/4993/4993/megaspeed-ontkent-dat-chinese-verdachte-van-chipssmokkel-bij-het-bedrijf-werkte.jpg"
    }
   ],
   "sport": [
+   {
+    "titel": "Oranjevrouwen kunnen Wiegman treffen op WK: dit zijn de mogelijke tegenstanders",
+    "normalized": "oranjevrouwen kunnen wiegman treffen op wk dit zijn de mogelijke tegenstanders",
+    "link": "https://www.nu.nl/voetbal/6419220/oranjevrouwen-kunnen-wiegman-treffen-op-wk-dit-zijn-de-mogelijke-tegenstanders.html",
+    "samenvatting": "De Oranjevrouwen gaan vrijdag om 17.30 uur de koker in voor de loting voor het WK van volgend jaar in Brazilië. Het Engeland van bondscoach Sarina Wiegman is een van de mogelijke tegenstanders van Nederland. Dit moet je weten over de WK-loting in Rio de Janeiro.",
+    "datum": "2026-12-11T06:00:57.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/g8zxhhca9bzr_sqr256/908/2/2853/2853/oranjevrouwen-kunnen-wiegman-treffen-op-wk-dit-zijn-de-mogelijke-tegenstanders.jpg"
+   },
    {
     "titel": "Nederland ziet België steeds meer uit zicht verdwijnen op coëfficiëntenranglijst",
     "normalized": "nederland ziet belgie steeds meer uit zicht verdwijnen op coefficientenranglijst",
@@ -1301,13 +1310,13 @@
     "foto": "https://images.cdn.nos.nl/7/6/G/S/F/2/fecupapfsG8MtDJM8v2qoB6WSqzXusNnwkTfkE1/73x50x1824x1026-1024x576.webp"
    },
    {
-    "titel": "Van Veen worstelde na WK-finale: 'Dacht soms tijdens een partij aan de reacties'",
-    "normalized": "van veen worstelde na wk finale dacht soms tijdens een partij aan de reacties",
-    "link": "https://www.nu.nl/darts/6418957/van-veen-worstelde-na-wk-finale-dacht-soms-tijdens-een-partij-aan-de-reacties.html",
+    "titel": "De worsteling van darter Van Veen: 'Geen X, Facebook en Insta meer op telefoon'",
+    "normalized": "de worsteling van darter van veen geen x facebook en insta meer op telefoon",
+    "link": "https://www.nu.nl/darts/6418957/de-worsteling-van-darter-van-veen-geen-x-facebook-en-insta-meer-op-telefoon.html",
     "samenvatting": "Het uitblijven van succes na zijn finaleplaats op het WK zorgde voor onzekerheid bij Gian van Veen. De beste darter van Nederland worstelde, maar heeft richting het aanstaande WK weer rust gevonden. \"Als vijftig mensen zeggen dat je een eendagsvlieg bent, ga je erin geloven.\"",
     "datum": "2026-12-11T04:53:07.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/p4gxhuwaljy7_sqr256/143/0/2359/2359/van-veen-worstelde-na-wk-finale-dacht-soms-tijdens-een-partij-aan-de-reacties.jpg"
+    "foto": "https://images.nu.nl/m/p4gxhuwaljy7_sqr256/143/0/2359/2359/de-worsteling-van-darter-van-veen-geen-x-facebook-en-insta-meer-op-telefoon.jpg"
    },
    {
     "titel": "Wielerploeg Picnic-PostNL krijgt geen WorldTour-licentie voor 2027",
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-10T09:40:35.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/7/C/i/J/W/i/zyaSYNzq2acBMGE9VsHLao1c97Jv3GQooYHbVBi/4x223x2864x1611-1024x576.webp"
-   },
-   {
-    "titel": "PSV wacht zware taak in restant competitiefase CL: 'Moeten twee keer winnen'",
-    "normalized": "psv wacht zware taak in restant competitiefase cl moeten twee keer winnen",
-    "link": "https://www.nu.nl/voetbal/6419402/psv-wacht-zware-taak-in-restant-competitiefase-cl-moeten-twee-keer-winnen.html",
-    "samenvatting": "De late gelijkmaker van PSV tegen Atlético Madrid woensdag maakt de opdracht voor de Eindhovenaren in het restant van de competitiefase van de Champions League niet anders. Trainer Peter Bosz beseft dat zijn ploeg zich geen puntenverlies meer kan veroorloven.",
-    "datum": "2026-12-10T09:32:16.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/i1px19na44l8_sqr256/747/7/3217/3217/psv-wacht-zware-taak-in-restant-competitiefase-cl-moeten-twee-keer-winnen.jpg"
    }
   ],
   "cultuur": [
@@ -1946,6 +1946,15 @@
     "foto": ""
    },
    {
+    "titel": "‘Enorme klap voor Picnic-PostNL: Nederlandse wielerploeg raak WorldTour-licentie kwijt’",
+    "normalized": "enorme klap voor picnic postnl nederlandse wielerploeg raak worldtour licentie kwijt",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUzN0aHlQN0VDUlF5T3F3YVlnZE8tZzA2X1hBbjktLV9kenRiWHp0alNlTkZVTHlZbkFTS0RuOHZxd25pQkEzU1hMUzBGZThCd0dmREpObVZyc2t6ZkdlSGVrTksxOEtsUXFsazJ5Y2hsNldqd1B5ajhzV2VidUw1VGx3MmlrbWlqWEtGdkkya241NlpfcTdRekJ5ZnZRQjhWSXQ1SzVKU0RiVWIwYXZEck9CVlNKMzFSNk5vQ0dMdnlwZw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-10T22:08:51.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Sharmila Lommerse-Algoe overleden: ‘Het is prima, ik ben op’",
     "normalized": "sharmila lommerse algoe overleden het is prima ik ben op",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGdzNlpSRVRCVUo2ZUFlTXp6c3VRbzBCQWJOVmR3NGRRdHVqTUFhei1qSnNxM21JY2FHdnpaenFJUXRSRHFEcUZCX0l4el8zcERXaG1GMXN1RDVRbnZzeTdKNGpIVWJpRDQxbHhRemRnLVNXbC1IalJwQmMzRHNkSTlSU1o3Wkx1NWJhT1Yzc0lvR1Qwa3AyQWM1TDdHb1pNaERhUDVzbw?oc=5",
@@ -1960,6 +1969,15 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9mVXdDbkRkSUxqU0ZwQnduclhqcENjbzRHTHFRbkN0LWVzVDlMSHUtVjh0Um9lY2JVVGpXQ2FTdDF3SXc1SmN0S2tDd3JzU3ZNSEU3T3NwcEE1N2dTWExEXzhzNjVoc1VqRVVzYmlHV0ZqLVQ1X05mY3c2cEpER3lBdXlLQWpvMTQ3VWduSXI5X1V5MzlwRmV1NFQyQmhMX3hLdTlvT05jNXVqaldxR293?oc=5",
     "samenvatting": "",
     "datum": "2026-12-10T20:27:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Eisenkot wordt nieuwe premier van Israël, einde aan tijdperk Netanyahu",
+    "normalized": "eisenkot wordt nieuwe premier van israel einde aan tijdperk netanyahu",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbEJZbmlHdkxwZmpINmJDN3N0Y25VTVlMQ2EwejVCYURHNzZBNHVTbFRMSGRpVE8wcktvQ2RXOVlZV0NiMlFGNHZncGJOZFFfd25VQlNnaHZRbS1SOHNULVNUdXNCQ0pENFFJU2UwbkN4MmZCYk14WFIxUkdveE4tQkxwaUkxS1plSUFCZkxtQ0QwQ2h3WlhYR0tGV2VPSTRqcTlLTHVScEJ1ZXppTUE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-10T20:22:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2117,11 +2135,11 @@
     "foto": ""
    },
    {
-    "titel": "Regionaal Expertisecentrum Korsakov Zeeland brengt podcast over syndroom van Korsakov uit",
-    "normalized": "regionaal expertisecentrum korsakov zeeland brengt podcast over syndroom van korsakov uit",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ3RnVWlnd2JLTndIRGRUMDh5LWg1TWQ3MzM5VW5YMkc2LXk1NEFqZjRFYU1DWUc1RG1pRVJqcEtHc2hOOGl5QlY0UkdXcDhvQ2duSzh4MjRtZ2xlZ0IwN3VuSFAyckVuMjVMOENpbUxBTEdkV2ltWUpDMmJGeHhja0xjbjZubXFDUFl4TmJqNlQyR3JiWFFLMXhhYTlka1dkazh6azdmNWtMbEdIaFRORm43QWNtUk9qQTdtQkhEbEZ6UQ?oc=5",
+    "titel": "Arend Jan Boekestijn getroffen door herseninfarct",
+    "normalized": "arend jan boekestijn getroffen door herseninfarct",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUkxRREcwcm00dFJSS3hyMjRKT3ZEUEM2WWZQNFFjem1pZW51TFU1MVB3UFN0T1hORDJ1cHVINUllMUZjTWNrWk0zekVGQW1OQnB1ODVhMnp6WGQ2SXFHUU10WnFrNHJSV2lta0hGMThaZkNjU1pobjNJR1BpMWtfT2wyT3hZQ01CbWxJ?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-10T11:14:00.000Z",
+    "datum": "2026-12-10T10:13:12.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2131,15 +2149,6 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVjJyLTVSaWhSbWRRc0xLeWZfb1VnaXVtdGZPZFRQR1JxQjBQWHZKUXZWZVVwZE1ObHJ1VDVVMjBjVUVfdURISFFsUGx3QjBqZVpyLWxTY05EMHNyU3dZbXo4bU5WT00zRmNsMUlXaU54Z2NTQ1p0YU1sV3NEOVp4eTc1UXJNb2ZYdS1HaWFMV0w4aURtc0F2UVZtRllGb1JSWVhIMTlB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-10T09:00:42.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Huur en koop zij-aan-zij: ‘Goed voor de vitaliteit van de wijk’",
-    "normalized": "huur en koop zij aan zij goed voor de vitaliteit van de wijk",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcEYyVlFJelJGOGFfV3JmcXFwb2o5SVd2eFB0TEhCemVsMzA3c1R0OHJIZ2UwbS1vQkY0cXlVYWpCV3cxd2poRnVXN2hhWnVaSVU2Y0JMQmF3dXA5LTNNanpIZEJEaG5MUUhvVjFHajZQTlVtdXpGNWJMUnRoNlJWM0dTNmtFbnNpdjRKQTlUemxRTU1kVXppSjkzekk?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-10T07:30:36.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQnd6LU5sYlVLVGxpQnhndm80eEZybGlzNU9WOVkxajZyWm90Ml9udk5sTUc2WTQwZkk4d0dJd2hJb0s2SG10NlkzMUpfc1pCc1puVGI3S01wODJkSThIRFIyYXdkX0E5QlNTLUVxRjBWZFdyMmRFa0tQdEJiOU0wbl9aQUJhYVVTWG1nZThxNm41eGhCSUNvWGwzNkY2TnYzMlVoV3ZQMlNxT1BfcUdNU2tWamlyVURmY1k2ZHdwRE1EZTVRMXRqRHZwLXRBd0MtcWwwUE50eVhjSU0?oc=5",
     "samenvatting": "",
     "datum": "2026-12-10T05:15:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "372 Tesla-batterijen worden in haven van Vlissingen geïnstalleerd",
-    "normalized": "372 tesla batterijen worden in haven van vlissingen geinstalleerd",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPek4wZlBkY1o4aVVuQW9XakZwT2VFb0ljRjgxVkh4M2xoZzNLWEFFQzVRRkZPcjNkN2U1dzE4QmxUN3ZLeW9kdmhFQTR3MzlkdW5jQ2QxMW5RNjdSZmFmbzlqMFFNOWw4aDVwY3l2bThDd0s2YmFVTjZVWEpZN0EyTmM4eDlzNTNuQTNFZVZFLV9TbXFpTHZCUjR2bmVUZUFfRTNMTG5BRlVDXzg1X3lB?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-09T20:05:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2409,6 +2409,24 @@
   ],
   "borsele": [
    {
+    "titel": "Ongeval met letsel op Westerscheldetunnelweg in Borssele",
+    "normalized": "ongeval met letsel op westerscheldetunnelweg in borssele",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZFpNOXBPdENlY0NZVmxQbFJhdnVXTXZ1STZxV2ZDV1RORlJRSG9sanVNNm0yVTE3ejZzc3lpTlNIR2NIZk96RVBQSFcwOW5NT2EyV1Fac2s5MnFxa0VYWWdmaHM2NzhwR3RyRzdFbEl4cGZRWVY1d29YVkxSM2V2QXNlYjZELUdYOE0yWXlQcHNRT1R5RThvdENsTTMyb0xTbTVjanFLbw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T06:17:52.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Licht op groen voor verlenging van noodopvang voor asielzoekers in Heinkenszand",
+    "normalized": "licht op groen voor verlenging van noodopvang voor asielzoekers in heinkenszand",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTno1TWhtQVlxejJuZldwbFMyYUgxSzBULXh6YVNPQy1QcFhOVmRPZ1BGdUJDclFmb0ZCdm5zSnlHX09mUUhFNGlCOEllVVFpSFQ5d2VqY2dQVFp5N1hFRmNSNG1wbC1yaW9jem1sRDY2QXNMd3p1dUlrWVBsV2V6M25SMG5IR3V1TTF2QnJWRUFka0ZHYzFzbWE3VHg4QTY5QXE4V18yWEdxUVc4NUMyREVPUmRCQQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T06:01:06.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Zorgkosten in Borsele flink gestegen",
     "normalized": "zorgkosten in borsele flink gestegen",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0huOXp0Qzl1MUFvWmllOV9VMkt3MkVRODVfNDZDLUJoUzVXczU5VFpmUFp0dHRaNzNENFB4WjY2akJlVkFuTE0xVVhFU1FDS09yb3VHaXlNbDd1UUpqNnZLRWZ6R091cHAzXy14VllrUzMxU3RoRGp6MEV4Vlg5NG8zYlJVZ0VPUU55c3lKTEY?oc=5",
@@ -2546,7 +2564,7 @@
    {
     "titel": "Borsele houdt informatieavonden over nieuw subsidieportaal in Heinkenszand",
     "normalized": "borsele houdt informatieavonden over nieuw subsidieportaal in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObFR2Q0lBN2l1S1M5OXh3T2VxYTM2QURnNEdCWUxmbklacGczMWtEWl91UHRKUWZ6bHh2Z1VVeEcxd0NDRzZBdWViS0dhTnlkYUEyZm9HVUZHay1mRXNwSjdZbVFsdXJDdE5SOVI2Y0dYSURtZWxiQ0hlZGc4Z0F5NjFFWjhXR2RsajFZUFVqVHA4cklCekNEdVRHTmgxTWVGUGM5SkM5NGhQY1lNVHlr?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUZEWWFPbWtOcHp5T1BNbEV2bFdxeTF2NV9LN0k4T25tS2VPbzFYcGFJV1RVeWhtZEU3MmYyNy11Y2ticE1sU3NuaWZyRGNyUlhqUDlaVjhicVVEWWg1YUZVUHRGSnZOYXZ0MUJJejdiWlpUNUpvVmhuU1NxZnNpMVFBNGtOSk1URmlHbzNzVDJsNVpURUpCNHVfT2Q3NXQxanpWMDZ4OU1LUGxuMHJMSA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T14:14:56.000Z",
     "bron": "Google Nieuws",
@@ -2659,24 +2677,6 @@
     "datum": "2026-12-01T07:57:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Stedin verhoogt netbeheertarieven",
-    "normalized": "stedin verhoogt netbeheertarieven",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNkFra3RVRTBaU0FVU0FxUENldEF6ZE9IRzNKeElfd1l3enJQdFF2NWJlalJIQThvQjU0b2lYX2I2a1gyTWhXMjgtc2J6MXVlOU1sVUhJN01mNTE0TnVYcGR2cWRJbGJxVVFRSE01RG1nc241eU5Ka3RiNWlFcnh6VWxMeVVOV1RqbnJITQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-30T08:01:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Natuurbelevenis met Goudhaantjes in het bos",
-    "normalized": "natuurbelevenis met goudhaantjes in het bos",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQWs0NjhBYkJvOGg1dkl0U3QwbDF2WGtBMmNlTFhLS3hMVkpVck5FYWJWN3laYjZncjhLdmNuNzZ3NmRVaW5YYkNTSXVnX3duRVQ4UlFrZkJTa0xoa3VqaDhCWlZyWVlpbDBjQXFMa3VhbXBrcS1meVBhUnVDVEFpT1dqWlhyOWtmajdmajdYSnAtUHZCSTlSc0ln?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-29T11:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "kwadendamme": [
@@ -2731,15 +2731,6 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTE44WjROR1dnNWEwczM5RXZQSWpoODlKaGszR2R3SzBxQjktZ253UFJnTS1hNGhhZFJhTnU4RUJFR0ljLTFveXRndjVMNHpBdWE3eDE1Rk14aTVEdjFvRmtlY0hjM08tZE1zNm1PTzdVVV9hUjJTUDQzZTdScFFNVm1SaXhGalA1TTQwcHdWSDVibndURkx1bkZxVTcyR3JBejJpZ0hZWVNqUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-11-20T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Stroomstoring op Sportweg in Kwadendamme opgelost",
-    "normalized": "stroomstoring op sportweg in kwadendamme opgelost",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNXdBWm9IWjdsaDhmQW9WVUdXMTh5a0JXa2ZFZ3ctUkoyRkhLa0cwUkE2dUU3WWN4MmNUa2VaVzQ1c19WVVl6Q3ZOR2JtaUg4elJoeUVYM09GNnRHUFRXV2pobWNRdWREVmNwUG1EMG85WUhwMVJka3h2NkdSMkx1WE1OYmZpME5Cb01XemZjRQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-05T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2949,6 +2940,15 @@
     "datum": "2026-04-19T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
+   },
+   {
+    "titel": "Motorrijder omgekomen door botsing bij Kwadendamme",
+    "normalized": "motorrijder omgekomen door botsing bij kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNGtLZTdsVkxORlk3ZHlCcjRHNW9xT0xFSWpvOUtRUG5vR0RPSldTaXdUTTF0WGlUT1RzdHV3X3RTR3ZSZWpTaFNDdDJvbjVISXNxMzVSRTRDY2pzd1NLbUt2QmY5RVRQclNtT1VYVjFnREpGbXRiYUV3ei00Ny1Ud1hBV25RekQ4UmhGcDQ1TDY5UzU4Z2VHeUVkbnJhU2tZZXlr?oc=5",
+    "samenvatting": "",
+    "datum": "2026-04-19T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
    }
   ],
   "roosendaal": [
@@ -2967,15 +2967,6 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN3hqd0xxV1hwdEpNNjNualJtODdMV19KWUVNUFBrTTQzVHV5eXVPcU4xcndxNVBFeW9Zd3oza1BwRmFvMVhPdjdKb3RrVWJZT2NQYXZuSkZKS1hQSjVSZVRHYzUxMThTeE9xWlJDWDJnT1BTcmZEN1JVLWFqanBOeUkzYU9Ec0tlM205ZUhDbE03MU1seTdGTUFkR3BpRnlOSDNKNWRHV1V2b2xtcVBDV19UcWdxcTVE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-10T20:05:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Essen bespreekt aangepaste meerjarenplanning: minder lenen en investeringen herbekijken",
-    "normalized": "essen bespreekt aangepaste meerjarenplanning minder lenen en investeringen herbekijken",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObDhOMmFHZXM2c215bXFJVk9ndTl0WmV3LXF2SnFjWjdyX2ZoQkRwY3dNNFE5d3ByRWVaaEVSdXF3MVZWbmg4ZlFfQ1d4V1RiWmFERmMwRDhQbFg1aUVyZFU5SzVLZURuN3hxbGRlUWNEbEhMYW5uRkpvTHVLVEYtZUhvSEVzOVhGcmg2eHJseS1SM0FyUVJLUDJ3RGpRLU9qUWRrWlotZXBYRWdDZ1IzUzM4dlBPU1pCbFVKMzlGMjN2bzg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-10T18:19:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3219,6 +3210,15 @@
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN05DNFNsYjRtYWJpb1NCbzBvd0libkktN2dNYmV2ZG1LZDZvc2QtTkJhcVp3UHNyRERVcHVlcjdZNkR2U1BvZXF4ZHpJX0Z6TkFEQy1mVGJneFRyb3VaSHJDalFITDZqanRybDEtZzdVVTl6U2R6U25DU3h1NlF4djVzVnA0VXZEcnpjZDFtaWtlYjFNOGpqNThZVFFDWVQ3VE1lSGFYbmhvV1dtUEpuNHpnXzhMcldjZGhueE40SXA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T16:04:54.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Winterplein met live-muziek en mini-kerstmarkt op Nieuwe Markt in Roosendaal",
+    "normalized": "winterplein met live muziek en mini kerstmarkt op nieuwe markt in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN19vSHBPd1pvSUlQTmIwWUFDd21DN0J0WC1jMW1hVUNnSGl1VHVQSXNLdjBTOXlXMkNZRXhmOG1EYk92VWZQbGlYOFYwWU1hbkppS0JOU2toRU50Q212OHFsQ2ZLcGtUd0tJNmZ6TkNBT3JTQ3VSaWRhUVoycTU2ZzJBallLWGhscHZONGJlNXdHU1B1VmYzUk41UjF2ZVY1VWM5bVFJeUY1bEUzM2VYdElsMUdUZw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-09T12:20:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
