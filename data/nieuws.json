@@ -1,12 +1,39 @@
 {
- "gegenereerd": "2026-12-11T06:25:31.967Z",
+ "gegenereerd": "2026-12-11T06:50:54.509Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
+    "titel": "Duizenden huishoudens zonder stroom in Overijssel door brand in elektrakast",
+    "normalized": "duizenden huishoudens zonder stroom in overijssel door brand in elektrakast",
+    "link": "https://nos.nl/l/2643278",
+    "samenvatting": "In Overijssel zitten zo'n 22.000 huishoudens sinds vannacht zonder stroom door een brand in een elektriciteitskast in Raalte. De brand is inmiddels geblust, maar de stroomproblemen duren nog uren. De brand brak rond 04.00 uur uit in een elektrakast bij een hoogspanningsstation. Dat gebeurde na korts",
+    "datum": "2026-12-11T06:47:48.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/A/p/u/z/q/TunxwXRQTVVm59dcqX3Q7x4LMyrp9LYFXVhqUKz/0x208x4000x2250-1024x576.webp"
+   },
+   {
+    "titel": "Wetsvoorstel VS met grote gevolgen voor ASML onverwacht nog niet aangenomen",
+    "normalized": "wetsvoorstel vs met grote gevolgen voor asml onverwacht nog niet aangenomen",
+    "link": "https://nos.nl/l/2643277",
+    "samenvatting": "Het Amerikaanse Congres heeft tegen de verwachtingen in nog niet ingestemd met de Match Act, die grote gevolgen heeft voor het Nederlandse ASML. De jaarlijkse defensiebegroting waar de wet onder valt werd door opstandige Republikeinen tegengehouden. De kans is echter groot dat de wet later alsnog wo",
+    "datum": "2026-12-11T06:40:04.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/6/s/3/1/N/X5yR2ifPKpaeCihw8DiWTwMrPDht2o8moHvZnww/0x96x4000x2250-1024x576.webp"
+   },
+   {
+    "titel": "Peter Heerschop vond nieuw herseninfarct Viggo Waas even slikken",
+    "normalized": "peter heerschop vond nieuw herseninfarct viggo waas even slikken",
+    "link": "https://www.rtl.nl/boulevard/artikel/5670012/peter-heerschop-vond-nieuw-herseninfarct-viggo-waas-even-slikken",
+    "samenvatting": "Peter Heerschop vond het \"even slikken\" dat zijn goede vriend en collega Viggo Waas begin december weer was getroffen door een herseninfarct. Dat zegt de cabaretier vrijdag in De Telegraaf. Donderdag werd bekend dat Waas was getroffen door een herseninfarct, en dat hij met succes was geopereerd.",
+    "datum": "2026-12-11T06:34:42.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP111226040-1.jpg?itok=8eGfgZX2&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
     "titel": "Omwonenden bezorgd over komst kerncentrale in Terneuzen",
     "normalized": "omwonenden bezorgd over komst kerncentrale in terneuzen",
-    "link": "https://www.rtl.nl/nieuws/video/video/01ad5eec-e1a7-4ebf-9439-589812566f8b/omwonenden-bezorgd-over-komst-kerncentrale",
+    "link": "https://www.rtl.nl/nieuws/binnenland/video/01ad5eec-e1a7-4ebf-9439-589812566f8b/omwonenden-bezorgd-over-komst",
     "samenvatting": "Het kabinet zal later vandaag officieel bekendmaken dat Terneuzen de beoogde locatie is voor een nieuwe kerncentrale. De provincie is enthousiast over een nieuwe reactor, maar direct omwonenden zijn bezorgd: \"We maken echt iets kapot.\"",
     "datum": "2026-12-11T06:15:46.000Z",
     "bron": "RTL Nieuws",
@@ -76,8 +103,8 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/11/02/Expeditie_Robinson_Portrait_Logo_Maxime.jpg?itok=35sIWvcx&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1080&amp;cropHeight=608&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Video | Met tanks door het front: Oekraïne boekt succes met nieuwe tactiek",
-    "normalized": "video met tanks door het front oekraine boekt succes met nieuwe tactiek",
+    "titel": "Explainer | Met tanks door het front: Oekraïne boekt succes met nieuwe tactiek",
+    "normalized": "explainer met tanks door het front oekraine boekt succes met nieuwe tactiek",
     "link": "https://www.nu.nl/333089/video/met-tanks-door-het-front-oekraine-boekt-succes-met-nieuwe-tactiek.html",
     "samenvatting": "",
     "datum": "2026-12-11T05:08:53.000Z",
@@ -85,22 +112,22 @@
     "foto": "https://images.nu.nl/m/0rnxy7ia7ktu_sqr256/270/0/1439/1439/met-tanks-door-het-front-oekraine-boekt-succes-met-nieuwe-tactiek.jpg"
    },
    {
-    "titel": "EU komt met nieuw plan tegen Chinese druk, bedrijven zien nog valkuilen",
-    "normalized": "eu komt met nieuw plan tegen chinese druk bedrijven zien nog valkuilen",
-    "link": "https://www.nu.nl/economie/6419440/eu-komt-met-nieuw-plan-tegen-chinese-druk-bedrijven-zien-nog-valkuilen.html",
+    "titel": "EU wil af van Chinese afhankelijkheid en trekt nieuwe gereedschapskist open",
+    "normalized": "eu wil af van chinese afhankelijkheid en trekt nieuwe gereedschapskist open",
+    "link": "https://www.nu.nl/economie/6419440/eu-wil-af-van-chinese-afhankelijkheid-en-trekt-nieuwe-gereedschapskist-open.html",
     "samenvatting": "De EU wil met nieuwe regels voorkomen dat landen als China Europese bedrijven onder druk zetten. Het Nederlandse bedrijfsleven is blij met het plan, maar houdt een slag om de arm. \"We moeten eerst weten waar de echte problemen zitten.\"",
     "datum": "2026-12-11T05:03:13.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/heyx0ihaj6v4_sqr256/1593/0/3401/3401/eu-komt-met-nieuw-plan-tegen-chinese-druk-bedrijven-zien-nog-valkuilen.jpg"
+    "foto": "https://images.nu.nl/m/heyx0ihaj6v4_sqr256/1593/0/3401/3401/eu-wil-af-van-chinese-afhankelijkheid-en-trekt-nieuwe-gereedschapskist-open.jpg"
    },
    {
-    "titel": "Van Veen worstelde na WK-finale: 'Dacht soms tijdens een partij aan de reacties'",
-    "normalized": "van veen worstelde na wk finale dacht soms tijdens een partij aan de reacties",
-    "link": "https://www.nu.nl/darts/6418957/van-veen-worstelde-na-wk-finale-dacht-soms-tijdens-een-partij-aan-de-reacties.html",
+    "titel": "De worsteling van darter Van Veen: 'Geen X, Facebook en Insta meer op telefoon'",
+    "normalized": "de worsteling van darter van veen geen x facebook en insta meer op telefoon",
+    "link": "https://www.nu.nl/darts/6418957/de-worsteling-van-darter-van-veen-geen-x-facebook-en-insta-meer-op-telefoon.html",
     "samenvatting": "Het uitblijven van succes na zijn finaleplaats op het WK zorgde voor onzekerheid bij Gian van Veen. De beste darter van Nederland worstelde, maar heeft richting het aanstaande WK weer rust gevonden. \"Als vijftig mensen zeggen dat je een eendagsvlieg bent, ga je erin geloven.\"",
     "datum": "2026-12-11T04:53:07.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/p4gxhuwaljy7_sqr256/143/0/2359/2359/van-veen-worstelde-na-wk-finale-dacht-soms-tijdens-een-partij-aan-de-reacties.jpg"
+    "foto": "https://images.nu.nl/m/p4gxhuwaljy7_sqr256/143/0/2359/2359/de-worsteling-van-darter-van-veen-geen-x-facebook-en-insta-meer-op-telefoon.jpg"
    },
    {
     "titel": "Ruim 20.000 mensen in Overijssel zonder stroom door brand in hoogspanningsstation",
@@ -196,7 +223,7 @@
     "titel": "Deense komiek is kwaad omdat hij voor gek is gehouden in eigen 'Truman Show'",
     "normalized": "deense komiek is kwaad omdat hij voor gek is gehouden in eigen truman show",
     "link": "https://www.nu.nl/media/6419492/deense-komiek-is-kwaad-omdat-hij-voor-gek-is-gehouden-in-eigen-truman-show.html",
-    "samenvatting": "De Deense komiek Rasmus Wallbridge is woedend omdat hij zonder het te weten een rol had in een televisieprogramma dat op de film The Truman Show leek. Hij vindt het vernederend dat hij zo voor de gek is gehouden.",
+    "samenvatting": "De Deense komiek Rasmus Wallbridge is woedend omdat hij zonder dat hij het wist een rol had in een televisieprogramma dat op de film The Truman Show leek. Hij vindt het vernederend dat hij zo voor de gek is gehouden.",
     "datum": "2026-12-11T00:05:45.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/cfkxatga1y7g_sqr256/88/0/653/653/deense-komiek-is-kwaad-omdat-hij-voor-gek-is-gehouden-in-eigen-truman-show.jpg"
@@ -245,33 +272,6 @@
     "datum": "2026-12-10T21:58:44.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/0yjxo8waksb1_sqr256/95/0/709/709/ajax-pijnlijk-onderuit-in-conference-league-ook-fc-twente-verliest.jpg"
-   },
-   {
-    "titel": "Singer-songwriter Don McLean overleden, bekend van hit American Pie",
-    "normalized": "singer songwriter don mclean overleden bekend van hit american pie",
-    "link": "https://nos.nl/l/2643255",
-    "samenvatting": "De Amerikaanse muzikant Don McLean is overleden op 81-jarige leeftijd. Dat heeft zijn management bekendgemaakt. De singer-songwriter schreef meerdere hits, maar is vooral bekend van het nummer American Pie uit 1971. De artiest is in een ziekenhuis in Californië overleden aan de gevolgen van een hart",
-    "datum": "2026-12-10T21:57:49.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/4/A/c/U/q/icn4odELwbV3oKUuY7QD8cjc6M8fLCcCCW82uXo/8x4x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Ajax verliest van STVV, de huidige nummer 13 van België",
-    "normalized": "ajax verliest van stvv de huidige nummer 13 van belgie",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5669989/ajax-verliest-van-stvv-de-huidige-nummer-13-van-belgie",
-    "samenvatting": "Ajax heeft voor de tweede keer dit seizoen een pijnlijke nederlaag geleden in de Conference League. De club ging zonder veel afwezigen in de stromende regen onderuit bij STVV uit Sint-Truiden, de huidige nummer 13 van de Belgische competitie.",
-    "datum": "2026-12-10T21:56:06.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP101226201-1.jpg?itok=1GDVnZb3&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Ondanks felle protesten gaat Tholen 150 asielzoekers opvangen",
-    "normalized": "ondanks felle protesten gaat tholen 150 asielzoekers opvangen",
-    "link": "https://nos.nl/l/2643249",
-    "samenvatting": "Ondanks felle protesten eerder dit jaar heeft de gemeenteraad van Tholen besloten om vanaf april volgend jaar maximaal 150 asielzoekers op te vangen. Er werd met spanning naar de stemming vanavond uitgekeken, maar uiteindelijk stemde een ruime meerderheid van de raad voor de noodopvang, meldt Omroep",
-    "datum": "2026-12-10T21:37:06.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/A/g/z/p/3/KrsT74cixmKhiNp5r2is4Rmbq99FLpTEijh5yrT/8x5x672x378-672x378.webp"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Wetsvoorstel VS met grote gevolgen voor ASML onverwacht nog niet aangenomen",
+    "normalized": "wetsvoorstel vs met grote gevolgen voor asml onverwacht nog niet aangenomen",
+    "link": "https://nos.nl/l/2643277",
+    "samenvatting": "Het Amerikaanse Congres heeft tegen de verwachtingen in nog niet ingestemd met de Match Act, die grote gevolgen heeft voor het Nederlandse ASML. De jaarlijkse defensiebegroting waar de wet onder valt werd door opstandige Republikeinen tegengehouden. De kans is echter groot dat de wet later alsnog wo",
+    "datum": "2026-12-11T06:40:04.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/6/s/3/1/N/X5yR2ifPKpaeCihw8DiWTwMrPDht2o8moHvZnww/0x96x4000x2250-1024x576.webp"
+   },
+   {
     "titel": "Wekdienst 11/12: Uitspraak MDMA-vergiftiging Utrecht • Beslissing over meerderheidsbelang luchthaven Maastricht",
     "normalized": "wekdienst 11 12 uitspraak mdma vergiftiging utrecht beslissing over meerderheidsbelang luchthaven maastricht",
     "link": "https://nos.nl/l/2643269",
@@ -807,15 +816,6 @@
     "datum": "2026-12-10T10:50:17.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/atoxon6a7slt_sqr256/1248/0/3662/3662/extreemrechtse-duitse-deelstaatpremier-opent-aanval-op-brandmauer-rond-afd.jpg"
-   },
-   {
-    "titel": "Nobelprijzen bestaan 125 jaar: feest met galadiner en studentenborrel",
-    "normalized": "nobelprijzen bestaan 125 jaar feest met galadiner en studentenborrel",
-    "link": "https://nos.nl/l/2643167",
-    "samenvatting": "Slechts één alinea wijdde Alfred Nobel in zijn testament aan zijn plan om jaarlijks prijzen uit te reiken. Minimale instructies, geen spelregels en nauwelijks voorwaarden waaraan laureaten precies moesten voldoen. In de 125 jaar dat de Nobelprijzen worden uitgereikt zijn de vier zinnetjes omgezet in",
-    "datum": "2026-12-10T10:35:01.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/A/5/u/8/x/togqZJEEC14STYPtSnDixz2ZGaxu4YcmoEJdugh/8x212x3984x2241-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1001,6 +1001,15 @@
    }
   ],
   "economie": [
+   {
+    "titel": "Minder faillissementen in november, horeca blijft kwetsbaar",
+    "normalized": "minder faillissementen in november horeca blijft kwetsbaar",
+    "link": "https://www.nu.nl/economie/6419496/minder-faillissementen-in-november-horeca-blijft-kwetsbaar.html",
+    "samenvatting": "Het aantal faillissementen in Nederland is in november met 6 procent afgenomen, meldt statistiekbureau CBS. In totaal gingen vorige maand 289 bedrijven failliet, en dat zijn 19 faillissementen minder dan in dezelfde maand een jaar eerder.",
+    "datum": "2026-12-11T06:30:23.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/y9tx4diayzo0_sqr256/156/0/3904/3904/minder-faillissementen-in-november-horeca-blijft-kwetsbaar.jpg"
+   },
    {
     "titel": "GTA VI grote winnaar bij The Game Awards met acht prijzen",
     "normalized": "gta vi grote winnaar bij the game awards met acht prijzen",
@@ -1261,15 +1270,6 @@
     "datum": "2026-12-09T19:40:19.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/w0zxfkma8lkp_sqr256/250/0/4000/4000/centrale-bank-vs-gaat-met-nieuwe-renteverhoging-weer-in-tegen-wens-trump.jpg"
-   },
-   {
-    "titel": "Gegevens van kampeerders buitgemaakt bij hack van boekingssysteem",
-    "normalized": "gegevens van kampeerders buitgemaakt bij hack van boekingssysteem",
-    "link": "https://www.nu.nl/economie/6419337/gegevens-van-kampeerders-buitgemaakt-bij-hack-van-boekingssysteem.html",
-    "samenvatting": "Een reserveringssysteem voor Nederlandse recreatiebedrijven zoals campings, vakantieparken en camperparken is gehackt. De hackers hebben de gegevens buitgemaakt van ongeveer 90.000 reserveringen van 81.000 gasten bij 864 aangesloten parken, maakte Tommy Booking Support woensdag bekend.",
-    "datum": "2026-12-09T16:31:01.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/cffxg4ea1iuv_sqr256/0/0/3996/3996/gegevens-van-kampeerders-buitgemaakt-bij-hack-van-boekingssysteem.jpg"
    }
   ],
   "sport": [
@@ -1921,9 +1921,18 @@
    {
     "titel": "Zeeland krijgt onderwaterarcheoloog om verdronken dorpen en wrakken in kaart te brengen",
     "normalized": "zeeland krijgt onderwaterarcheoloog om verdronken dorpen en wrakken in kaart te brengen",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWtEd1VReW9JcXA1OHpRSVZvZlZMOE1qbjZrek5CbTNMMEZTQjV4czBqdGZuaVhrcnNVRTVMb0E5WGl6RUtyTlJxU2pfMWJWQVhxVzBEc09UcENDdjc2MzV3U1ZGUVR5N3hzNURKNEZma0lCaEFFZ2NuMmMxR09mWDhuLUJqdmp6SzRjOERYaUVoSDR5bU1vbmQzN0RxV2o3RU9lZ2VIeVFKUC1aeVVCTXZGRW9NM2lRSjloQmFiaEM5WW1T?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUQzTjgzcy0wMFQwd01CUEcteUp6SVhfZkZKSnJpRnVmTHNlWGpNbnhjYWplSFNJbTJvNnFCRzdHcXZjVjY2ZnEtNUtVbUhYMDYwMmk1eFctS3pyT3YzeWlPYXVFRG80aWZtTzNKN0xFZU1zdEtXc25BeXhNcFN3Z1RqZjNSN20wWHpSZ2dpclR0LUMycElIaHJkZWFCWlp0bGZRaTliNGRUV203bUNGaFdXS0lodEdxdTNhX1lRNm1GOTktQXc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T05:00:03.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Schatten op zeebodem bedreigd; Zeeland trekt speciale archeoloog aan",
+    "normalized": "schatten op zeebodem bedreigd zeeland trekt speciale archeoloog aan",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaFQ1NlhpUUJyMTZCdU5mV0hyblF0eUFCeC1yZkxDV2RIZ2R2T0c0SUw0QjlsQktIRk5oR1VaRHNFMlFQY0l5LWNrV3h0eVVsMUhNR01BeXQxR2FiMTZycEVDRzkxSTNpbTlGVkk4U1RYT2JoQXVRZjhGVC1rZndpNjV0M0xzdmdQYlczdm52dF9xalZlY2VqSFZvZEJkYTFLM3FhSXF1SmtGRExwN1pOQw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T05:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2135,11 +2144,11 @@
     "foto": ""
    },
    {
-    "titel": "Arend Jan Boekestijn getroffen door herseninfarct",
-    "normalized": "arend jan boekestijn getroffen door herseninfarct",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUkxRREcwcm00dFJSS3hyMjRKT3ZEUEM2WWZQNFFjem1pZW51TFU1MVB3UFN0T1hORDJ1cHVINUllMUZjTWNrWk0zekVGQW1OQnB1ODVhMnp6WGQ2SXFHUU10WnFrNHJSV2lta0hGMThaZkNjU1pobjNJR1BpMWtfT2wyT3hZQ01CbWxJ?oc=5",
+    "titel": "Regionaal Expertisecentrum Korsakov Zeeland brengt podcast over syndroom van Korsakov uit",
+    "normalized": "regionaal expertisecentrum korsakov zeeland brengt podcast over syndroom van korsakov uit",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ3RnVWlnd2JLTndIRGRUMDh5LWg1TWQ3MzM5VW5YMkc2LXk1NEFqZjRFYU1DWUc1RG1pRVJqcEtHc2hOOGl5QlY0UkdXcDhvQ2duSzh4MjRtZ2xlZ0IwN3VuSFAyckVuMjVMOENpbUxBTEdkV2ltWUpDMmJGeHhja0xjbjZubXFDUFl4TmJqNlQyR3JiWFFLMXhhYTlka1dkazh6azdmNWtMbEdIaFRORm43QWNtUk9qQTdtQkhEbEZ6UQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-10T10:13:12.000Z",
+    "datum": "2026-12-10T11:14:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWhnSGE5N0hjdkdKc0F1bTdyQWJqbmpMVmcybTZXZzFWemlvZTdfdG9QMld6R1p6ZmpnTnpQNTd2ajFTM01TeXRVbS1LLW13S2l6azE1UXpqaHFFMmlNLVhicGlpU05fMkRCWlhIUGJMNDhpaGFoX0lVcElDOXAxZWZ1UmlmYk5hSnhjcTNkcnJiSUVqTWwzX21LaHhtREVINU1LcnNvVUh0ZVF5SWNzeVVmMnBlaDZYZ0VpcFpDY2dSUHdvSzVkbU5BOA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-10T06:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Waarom Zeeland veel meer dak- en thuislozen heeft dan je op straat ziet: de meesten verblijven bij familie",
-    "normalized": "waarom zeeland veel meer dak en thuislozen heeft dan je op straat ziet de meesten verblijven bij familie",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQnd6LU5sYlVLVGxpQnhndm80eEZybGlzNU9WOVkxajZyWm90Ml9udk5sTUc2WTQwZkk4d0dJd2hJb0s2SG10NlkzMUpfc1pCc1puVGI3S01wODJkSThIRFIyYXdkX0E5QlNTLUVxRjBWZFdyMmRFa0tQdEJiOU0wbl9aQUJhYVVTWG1nZThxNm41eGhCSUNvWGwzNkY2TnYzMlVoV3ZQMlNxT1BfcUdNU2tWamlyVURmY1k2ZHdwRE1EZTVRMXRqRHZwLXRBd0MtcWwwUE50eVhjSU0?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-10T05:15:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2825,18 +2825,18 @@
     "foto": ""
    },
    {
-    "titel": "Grote brand Kerkeboomgaardstraat Kwadendamme",
-    "normalized": "grote brand kerkeboomgaardstraat kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTktTN0FnOUhEeWRiR2Z0aEIzVE5tYzdyd1lyMlJjNTBxVkJzSXc3VjBMLUc3dlFYbktlQ01FZVdzdjdYX3pQd1Q5bzZpWTE2c01aZEpMQVRobHpFUlh1U1NrS0Y0X0l4MWNkcFBBc1JGUkkwbThFcTRYckV1eEFodWZOV19RRmc1eExV?oc=5",
+    "titel": "Grote brand in schuur aan Kerkeboomgaardstraat in Kwadendamme, heg vat ook vlam",
+    "normalized": "grote brand in schuur aan kerkeboomgaardstraat in kwadendamme heg vat ook vlam",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmFlTTlkNWtLWUVNaE5pdlhfa2JhcnRwLVk3alZHMEQySkdMNzFfZ2haYVlfQnZSZ3QyVFFmXzhrVksxSXNic0dDUDdGcktXeGwwNmFoWDJ1RV8tZ2xWMzEwYV9iYzl5VTFRcVAzbVpXSHZSMFM5TkR5WnN3bzF6aXI0RG9kbVJ2ek0xU0R6YkhSQzJKelJGRjBkZTlrbjlYOWc0am84U2NQQ2gwRG9pbkpoanVvWFlSN0NINFRoMVdzLW9Z?oc=5",
     "samenvatting": "",
     "datum": "2026-06-16T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Grote brand in schuur aan Kerkeboomgaardstraat in Kwadendamme, heg vat ook vlam",
-    "normalized": "grote brand in schuur aan kerkeboomgaardstraat in kwadendamme heg vat ook vlam",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmFlTTlkNWtLWUVNaE5pdlhfa2JhcnRwLVk3alZHMEQySkdMNzFfZ2haYVlfQnZSZ3QyVFFmXzhrVksxSXNic0dDUDdGcktXeGwwNmFoWDJ1RV8tZ2xWMzEwYV9iYzl5VTFRcVAzbVpXSHZSMFM5TkR5WnN3bzF6aXI0RG9kbVJ2ek0xU0R6YkhSQzJKelJGRjBkZTlrbjlYOWc0am84U2NQQ2gwRG9pbkpoanVvWFlSN0NINFRoMVdzLW9Z?oc=5",
+    "titel": "Grote brand Kerkeboomgaardstraat Kwadendamme",
+    "normalized": "grote brand kerkeboomgaardstraat kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTktTN0FnOUhEeWRiR2Z0aEIzVE5tYzdyd1lyMlJjNTBxVkJzSXc3VjBMLUc3dlFYbktlQ01FZVdzdjdYX3pQd1Q5bzZpWTE2c01aZEpMQVRobHpFUlh1U1NrS0Y0X0l4MWNkcFBBc1JGUkkwbThFcTRYckV1eEFodWZOV19RRmc1eExV?oc=5",
     "samenvatting": "",
     "datum": "2026-06-16T07:00:00.000Z",
     "bron": "Google Nieuws",
