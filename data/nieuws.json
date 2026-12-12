@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-12T12:29:25.625Z",
+ "gegenereerd": "2026-12-12T12:54:43.834Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Enorme ravage in wijde omtrek na explosie Servische munitiefabriek, 7 doden en 1300 gewonden",
+    "normalized": "enorme ravage in wijde omtrek na explosie servische munitiefabriek 7 doden en 1300 gewonden",
+    "link": "https://nos.nl/l/2643483",
+    "samenvatting": "Bij de explosie van de munitiefabriek in Servië zijn zeven doden gevallen. Dat meldt een hoge politiefunctionaris. Onder de doden is ook een brandweerman. Zeker 1300 mensen raakten gewond, zegt de functionaris. Zij zijn behandeld in ziekenhuizen in de Servische hoofdstad Belgrado. Volgens het Servis",
+    "datum": "2026-12-12T12:53:48.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/8/q/k/b/L/fGUmR83oeP837rgkkXAv5D4Pa12dgoU9Ly1WZcp/8x352x3984x2241-1024x576.webp"
+   },
    {
     "titel": "Vertraging in herstel stroomvoorziening, dorp Heino zit nog de hele dag zonder",
     "normalized": "vertraging in herstel stroomvoorziening dorp heino zit nog de hele dag zonder",
@@ -40,10 +49,10 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/12/robgoss.jpg?itok=lda0yde6&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1200&amp;cropHeight=675&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Meerdere personen door auto geraakt bij parkeergarage Utrecht",
-    "normalized": "meerdere personen door auto geraakt bij parkeergarage utrecht",
+    "titel": "Meerdere gewonden door botsing bij parkeergarage Utrecht",
+    "normalized": "meerdere gewonden door botsing bij parkeergarage utrecht",
     "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5670258/utrecht-vaartsche-rijn-parkeergarage-aanrijding",
-    "samenvatting": "Meerdere personen zijn vandaag door een auto aangereden bij een parkeergarage in Utrecht. Dat gebeurde bij parkeergarage Vaartsche Rijn. De politie meldt dat drie personen gewond zijn geraakt.",
+    "samenvatting": "Meerdere personen zijn vandaag gewond geraakt door een botsing bij een parkeergarage in Utrecht. Dat gebeurde bij parkeergarage Vaartsche Rijn. Vijf mensen zijn door ambulancepersoneel nagekeken, twee van hen zijn uiteindelijk naar het ziekenhuis gebracht.",
     "datum": "2026-12-12T11:47:03.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/12/WhatsApp%20Image%202026-12-12%20at%2012.17.41.jpeg?itok=B7cJNLgW&amp;offsetX=0&amp;offsetY=90&amp;cropWidth=893&amp;cropHeight=502&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
@@ -263,15 +272,6 @@
     "datum": "2026-12-12T09:37:02.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=6338e79f-9f9a-40aa-9732-49a8fc37ceee"
-   },
-   {
-    "titel": "Netflix stopt serie The Perfect Couple al na één seizoen",
-    "normalized": "netflix stopt serie the perfect couple al na een seizoen",
-    "link": "https://www.nu.nl/film/6419633/netflix-stopt-serie-the-perfect-couple-al-na-een-seizoen.html",
-    "samenvatting": "Netflix is al na één seizoen gestopt met de serie The Perfect Couple. Dat meldden verschillende Amerikaanse vakbladen vrijdag. Er komt dus toch geen tweede seizoen, zoals eerder werd gemeld.",
-    "datum": "2026-12-12T09:33:50.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/8t8x7qua9974_sqr256/462/0/4854/4854/netflix-stopt-serie-the-perfect-couple-al-na-een-seizoen.jpg"
    }
   ],
   "binnenland": [
@@ -1910,6 +1910,24 @@
   ],
   "zeeland": [
    {
+    "titel": "Geheime informatie over beveiliging Oosterscheldekering was door iedereen te bekijken",
+    "normalized": "geheime informatie over beveiliging oosterscheldekering was door iedereen te bekijken",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMVN2MGIydVowVUw1cmNrVHJUZmdsbGNDVzBJYTk4eGZ5SmFreEIyMGowb3RGYVBjVmVPWW5JTU9YNkFienZsZ2J5NzlWaWxGcTlHT0dRcFhWNjJORnFzZ3lvQkdvRWpfdjBIbFp5R21Kc0djemljMjA1OVNzNThELV9FdWpTU2h4V2s2dmZYSUpSa25XNDM5anp0a3l0MVNiWlk0d3VGT21lRkR0aVRaZXRjVVhlVTVqeXhRVg?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-12T11:31:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Premier België vraagt ontslag na vruchteloze begrotingsgesprekken",
+    "normalized": "premier belgie vraagt ontslag na vruchteloze begrotingsgesprekken",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa3lVMGR4WnNFYUNyR0VSbnRybkhxRjZma3BRT1dLazVrcS05VWczajMwcGlzYzEzVXV2dU9US2NYdDNVNlpvbjRYOUFUM05HN1EyblNZTWk4WmtGM1FjM1hsbUJSbXA1cVpJblJoWGFJbmpPV1RhN1BraWI1Z3hTVzhvNVBCTzRvMjRaTXR0X1dIUDN6R3UwUkk4UUkyVEE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-12T10:55:51.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Rotterdamse ambtenaar woont in de grootste villa van de straat in Middelburg - nu is hij verdachte in een fraudezaak",
     "normalized": "rotterdamse ambtenaar woont in de grootste villa van de straat in middelburg nu is hij verdachte in een fraudezaak",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdUVIb1hCVlpFeWg0NnVyNUktd0tSODBpeVMyX0ZrRGxQM180ZndrNTVSNHRHNVF1aFFScWhsZkxTUXZiaHRDc1JLTFJOdFlEaS1oWXRON2tlQzZjMm1RTGFVYUFEXzAyenhnSmdFRnExakxTWlBBLURoY0h5cFplbGRwdzZKRnJqRGZMZGVMZzVFeFAtOGM3bVVCQ0djbDZPalp5Y0J3T2ZubXJraDZQNFllSTVLaXdsR21ON0Y0QXp5bGV5LVFhb19veC16N05yYVZENUp3NlVzUjQ1bF9LbHRWWlJCRWFfd1E?oc=5",
@@ -1933,6 +1951,15 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcUxnYllRVjltcTRqcWJhRVJXZzZRSzlQSTNCMlhzOUVqSXlBVGlxa01mOWRVdXhKbV9aZ25HakF6bEdYRHNiRWZWRDZKX0wteUZYMnVlZEtEZmJEZWUwdjZzeHFVc0FfTXg2RlUzNnZVNFY2NVlaSnoycHQ5Znc3T2tZdWE1cktGclVXYjZDMy1aSTlTT2k5aHdJVy1tMkFiOXo2ZHE2Yw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-12T08:00:10.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Provinciale Staten draaien besluit terug: windmolens bij boerderijen toch niet hoger dan 21 meter",
+    "normalized": "provinciale staten draaien besluit terug windmolens bij boerderijen toch niet hoger dan 21 meter",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeWFqVHMxMnFzT2d4M01zS3gybDllX1RRR2xMM0lZd3NVR254M2FfbDZzdXEweGNGNHZ0Y3dreWlYSXZCel9JTE1QQ3FLbTJqdnhTZzFLWUJlaEx6eFh4d2dsanczckJTOS1va0lPXzk2Sl9lbVpQd0g3bXNkTFBQRVZ2eFpmMEkyZGhWQjU5X0tTWnlPdURTN09UVlJLQVJnU05nWkVPNWNQdHhvRzV3YU9ia3Z3SmtJN2Jfb1A2a3pJZy1Va3pnOE1XcGpXR1dKbmc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-12T06:30:04.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1969,6 +1996,15 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTUtMzNCN1I2cVQxVGhKbDk1XzVFRFMwTjgzWVkxejNTQ1FXQ3Z5dl95eXVLRzVxTVRabWZXUjE1anFKUzZONGJqVmZ0M09lUjF6TVRRekRlX1NfeElLN1JYLXVNbHdySnhWZlJYRzFfd0xxTmxGRmQxbFJYWUhHbVBETUc2UnRzUlp3UmJ5d0pRMmZkZEE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T22:36:09.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Zeeland krijgt twee kerncentrales",
+    "normalized": "zeeland krijgt twee kerncentrales",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pbGFQZ1dyYVZFYURMeHpTamZVOVNLUXgySzhHaGh4MVd6XzVNSDRocnRsNFdUY3JvdXNNajU2OVBkTXRQa3lScm5iUUpaYXFtZWE1MHp4enZhM3B5bmRpa1N1Y0V3emxVak9Rd3M2c2RzcWF0NW1STGZnU2c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T21:47:12.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2090,6 +2126,15 @@
     "foto": ""
    },
    {
+    "titel": "Enzo Knol in ziekenhuis na snowboardongeluk: ‘Pijnlijke, spannende en onzekere dagen’",
+    "normalized": "enzo knol in ziekenhuis na snowboardongeluk pijnlijke spannende en onzekere dagen",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUxXd0hDZjM1SzJxX1hOdlR6MWVicUE3UjFWeU00M3Jqb1NiMEk3NHJzc245czBEVTJzc2ctMTNSY2dNQ2lXMEpYVUt2RW1mdWxsejNaODVvWElJYlJpZFBjUm1mai1lZ1BaOHlxYkItM0tvcFp0OUFCT1h5cEdIYVE4cElCdlJ2RzRYVHBJUm9zNVVZUjhKZDlNMk55T0tQcll1VGdySkZ5bkg0WlBMMjdJbjVudw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T16:21:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Video | Zeeland krijgt nieuwe kerncentrales: hierom kan het miljarden kosten",
     "normalized": "video zeeland krijgt nieuwe kerncentrales hierom kan het miljarden kosten",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEMycHBTUGlWTkZvdk04UVNrdUY1eVR3blVwY3FvdTJSdWNmRkxSVExSWEhQQVdDWWFPMFl2cEYzUmNKM25rSVk5anlvSFdMVHFXdlJlTXZ6UTRzSnpVc04wU3hSaVJYaHJYRnZNYUhWM29IN2RLc05keGNqYVRSUTBnTnJmb1BfYkdrZzBkWEJCU2tiaXY4Z0xnVVZVeHZrSjg1SnpR?oc=5",
@@ -2133,54 +2178,18 @@
     "datum": "2026-12-11T13:56:22.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Ministerraad hakt knoop door: twee grote kerncentrales in Zeeland",
-    "normalized": "ministerraad hakt knoop door twee grote kerncentrales in zeeland",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY21fekVGRVh3MEVrb2tSWkNDX1dqNC1qdHYzZjF6NXVKN1gxeERHVmk0c1hzWW5OR3dNdmZVMXRXRkstRm1JVVRPblkwZzZaejY2UmF4LUp4NDM2di1fY3d3OWZPa1gxNjBIazRvU2hfNGxvWDJfMmVYWllydmhYSllDdWNEUm5HSk1ub0loZktDN3JaVU5WMC15UQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T13:55:02.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Terneuzen blijft als laatste zoeklocatie over voor nieuwe kerncentrales",
-    "normalized": "terneuzen blijft als laatste zoeklocatie over voor nieuwe kerncentrales",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT1pSUlFVaXdCT1BrbWUtQ3RiVmdmQktQSFJkQkdkU09NN1FxNTdaRFdkdUVMSjFyRHRCX2hOVVVTMWFEZkc2UVZBWW9fSzd2aVNyRmdxalBPcnZZalBuQ0d6djJfaVlNUEF3NUlEVTR4bkxPVHY4UW1HSE9GcFdQN1JXQkxmRFllWXhQN0cxVGpUaDRpdnRlQnNHZUZKbUlfQ1E1VA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T13:45:58.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Zeeland: nu afspraken maken om impact voor inwoners te beperken",
-    "normalized": "zeeland nu afspraken maken om impact voor inwoners te beperken",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPenJjVGhhTzllZzFpSG5WT1M4LVVMV016MlBYUVNRbmJGX0VJVmJRdzRFX18tUTkwUjhRMi04QTZIbmVoemtIZnpOOEVqUjdFbXFQbnB2djZpcnVsaHIyQ0p1aERVallBa0kxRHNBU3Z4UllsOHZuLXA2TTRyMTBNQ2Q2UW1ieFN2bmkwTk1jQllFVWRTX0NRYUlKVmVGY1NLLUk3c3FDQnMxMWRlTnYw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T13:24:21.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Rijksmonument Mijnenmagazijn in Veere krijgt grote opknapbeurt, nieuwe bestemming is nog niet gevonden",
-    "normalized": "rijksmonument mijnenmagazijn in veere krijgt grote opknapbeurt nieuwe bestemming is nog niet gevonden",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbkpsd0JUQTF6U21kNGYzdlA0cXYwRHVDbEx5c3A3Xzd2aGphVlZJWW9hWmNFY2JqUE1rampRcldJaTlzckxYb3BOREE4aVk3bEtsM3BtWjVlUlJlX29XSnYtbzdhd3FVTmVjblIzVXE2c2dOblpRWm4zRUdhUzFmc21FaXhDMC1wdXNUSkdtMFBva0o0VENLQmFfWXM2Q21sc2ZHUFRqOHdnbFVZeTVjUVpMR2ZuaXBOSEJHWEtHQ1J4N1p2RWRIR1RkRmdXekU4V1E?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T13:11:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Een Zeeuws Guggenheim of goedkoop boodschappen doen? Strijd om toekomst IK-eiland barst los",
-    "normalized": "een zeeuws guggenheim of goedkoop boodschappen doen strijd om toekomst ik eiland barst los",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZTZ4bDRHQWFiMjRuTU1CbVlXWEx4YnpFM0I2RFBEVjZhUnFKck1UeXVSQklranVZV0IzVGxtRThXcmp1ZlRXZWR0dzVnNW0xR0g5MjQzTnVETkFFQXhiVFY5NFRlUzIwSlNqamtzZkdRcmsycFdCaXp0WUQyanpmcTBsWXpReFBFTzdDVkgyc1g4LWt2TS1CMF9WVzNXemp1YkhIanFmT09sdGtmMGtuZWNESTgxblo1Ql9BVDgyR28waFR0cDFHazhn?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T11:00:10.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Motorrijder raakt zwaargewond bij inhaalactie in Someren",
+    "normalized": "motorrijder raakt zwaargewond bij inhaalactie in someren",
+    "link": "https://www.omroepbrabant.nl/nieuws/6038566/motorrijder-raakt-zwaargewond-bij-inhaalactie-in-someren",
+    "samenvatting": "Een motorrijder is zaterdagmiddag zwaargewond geraakt bij een inhaalactie op de Hugterweg in Someren. Hij raakte van de weg en kwam in een grasveld langs de weg terecht. &#xD;&#xA; Het ging mis toen de motorrijder een auto inhaalde op hetzelfde moment als de auto voor hem dat wilde doen. Ze botsten,",
+    "datum": "2026-12-12T12:39:31.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjY5MjQtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1WTEZhY29tMVVOdCUyRmNvM2k2N2hIMnU2Tk1OZnFwM1ZBbjQ5OXZhOEpSQjQlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
    {
     "titel": "Willem II heeft weer hoop: Streppel kiest voor resultaat boven mooi voetbal",
     "normalized": "willem ii heeft weer hoop streppel kiest voor resultaat boven mooi voetbal",
@@ -2396,15 +2405,6 @@
     "datum": "2026-12-11T15:30:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.42/cmV2aXNpb25zLzUwMjY0NDEtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz16TEx3cXpBS2NORU9odG40NkdSTCUyQmVNVkw0cURyJTJGR3BvU2I4ZWIlMkIwRnBnJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "OM eist celstraf voor Bosschenaar die oor afbeet bij voetbalruzie",
-    "normalized": "om eist celstraf voor bosschenaar die oor afbeet bij voetbalruzie",
-    "link": "https://www.omroepbrabant.nl/nieuws/6038509/om-eist-celstraf-voor-bosschenaar-die-oor-afbeet-bij-voetbalruzie",
-    "samenvatting": "Justitie wil dat de 47-jarige Bosschenaar, die op 29 maart een stuk van iemands oor afbeet, zeker negen maanden de cel in gaat. Dat eiste het Openbaar Ministerie (OM) vrijdag in de rechtbank in Den Bosch. Het bijtincident gebeurde tijdens een uit de hand gelopen ruzie bij een voetbalwedstrijd.&nbsp;",
-    "datum": "2026-12-11T14:59:33.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjY2MTUtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1YWHBIQkF5NnZ3c005SGIwS083eGtseHA5aXJUV20lMkJ3NFJNSiUyRlJyMm1OcyUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
    }
   ],
   "borsele": [
@@ -2459,15 +2459,6 @@
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFBnX0FyZWNRYVZHbzRaSThsaHB1Mi14c2xsa3Bnb3QwOTUta3RXTFlXcG1DWV9KS3FKcWJuenRKYnJyWnA3bTVDdkh4X1RBRGxaMm9MblpVYjcwOTVnNmtpZjM3S1RXd1BubTBGUzh4VlVSZlg4cGg4WlVkX3Fub2NFTnA3ZnkxWnNTcjdB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T13:34:48.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Actiegroep ziet kerncentrales nog niet snel in Zeeland staan",
-    "normalized": "actiegroep ziet kerncentrales nog niet snel in zeeland staan",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZFI4T09CNEF2alItS0pad0JMVnFkd0p6VGI5bWpMNUxHQ1RtcUhfUDZQUWlTb25TS2x3b1lDRldWMGlXSUtvYnhrQjZVN2RhNFFlV25DNDY5Mm1aa2NTODkteUpLbldGbzZLU1B5cDJwTWdWdjVxUllGa19GblZVNkxhMllHaEJDRVJQU29RTmRQWmhPZzFZWjFDTWhFQ0oxZXkyZjZDM2V3OThY?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T12:53:30.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2549,15 +2540,6 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWhnSGE5N0hjdkdKc0F1bTdyQWJqbmpMVmcybTZXZzFWemlvZTdfdG9QMld6R1p6ZmpnTnpQNTd2ajFTM01TeXRVbS1LLW13S2l6azE1UXpqaHFFMmlNLVhicGlpU05fMkRCWlhIUGJMNDhpaGFoX0lVcElDOXAxZWZ1UmlmYk5hSnhjcTNkcnJiSUVqTWwzX21LaHhtREVINU1LcnNvVUh0ZVF5SWNzeVVmMnBlaDZYZ0VpcFpDY2dSUHdvSzVkbU5BOA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-10T06:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "'Waarom moet het weer Zeeland zijn?', reacties over kerncentrales in Biervliet",
-    "normalized": "waarom moet het weer zeeland zijn reacties over kerncentrales in biervliet",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTXN1SjJSWnZaOHpZcmJJbDlqR2VfZWNlR1Ffb3F2N1hVNEFTTmNYbzE4N0ZJRDBNMV80UVp0MVMycmxqQ2FpNFFRZUhHc3pFY0hnVU9fV2gtbnFOaVRYYnRDbTdLU0J5eGtVYlBzcEsybExoZXlKQkl6d1dmQXFXRE1iNFdjR3d5THRRbzhSWkNrd1BsRFFkSjV1UlNkcjNVRC1oUF9LQ0tWWjVneF9PRExPLXV6ZkloTFNN?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-09T17:29:54.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2670,11 +2652,29 @@
     "foto": ""
    },
    {
-    "titel": "Rubriek Bevelands Heem: Molen Nooit Gedacht",
-    "normalized": "rubriek bevelands heem molen nooit gedacht",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUV9rbG1wYlBHekVKNDJTOGJZenRqcTliMlVmTzdWLW43dXBUMjNmYV82SElMVFR3YWdHMWdVWDB0TU5zQU9TakpMZFBlLVBkQjBndWVzR1Y4OWRCSDh3WEJ3QkRWc1ZDQVJ6bTUydHNQN2hpZkFJZUdEQkJiTkM3WDBVYk1Gdmt1UjhFY0JoNGo3Rmd1d19zbg?oc=5",
+    "titel": "Afgelopen week 15 meldingen van de gemeente over bouw, bomenkap en horeca in Borsele",
+    "normalized": "afgelopen week 15 meldingen van de gemeente over bouw bomenkap en horeca in borsele",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX3lUMUlwOGFpTC15NmtrLTdwRF9TN0plbjcyUDRRU3RBam5KVVgyTGxSc0owV056WnVzOU1LVlNVWWFqLUZ4M3kyNFU3Tl9ET0w2N0UyLXFnMWk2Vmw1YUxhdE00U1pfUTNuS2U2eHFTbzh5MEFMN3phZmdoQ1pxU05CNnhpVE9LZmg3dmJoLUpEMTdUblUwMFd3enlFNTRtV3FZNFRnWHVURHFqN3IxbHBOcS1oNEk4NnRwZTd3?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-06T11:00:00.000Z",
+    "datum": "2026-12-02T10:01:51.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Pien Vroonland ontvangt Zeeland Refinery Cultuurprijs",
+    "normalized": "pien vroonland ontvangt zeeland refinery cultuurprijs",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWlZ1X3NUV2puQmhHUTZDN19rZGdwLVBwUm9MUVlRNEtSWnVLTlJhMUNvcWlGMXF1U1h6djM4UFhIdzVBVnpNWUZkSXlGaVFzZFZSSWlJYmZDSW5zenhWOG9jSGJqbEowZ0VENUFUazM0dUNOVExYaUhGX19MMW16Y0w2QkVVaVpoS1lKRWtBeTB0b2RYMndCbWVhTl9kbEVXZWd0cFNQTQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-02T09:19:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Filmmaker Pien Vroonland wint Zeeland Refinery Cultuurprijs Borsele",
+    "normalized": "filmmaker pien vroonland wint zeeland refinery cultuurprijs borsele",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2dwYjVfRVoxdThnR09qUEFzZGk1MEkwTlllcThmUmZpN2RFcVJ1MHB3OTM1U0RQVWpkM3VrdXpEejd5ZVBsSWhhR0JYbzVsQ3VlX1AzT1VKeEhReG5lZVU4a2hXVlpuNlN1V3dQRjljR3lLTW9fMjhvYjRjRDRLSkFJblFKMkl3Vy14dVV0X0dmTU5ibzlYczByWEphaUlLemppTHF3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-02T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2962,29 +2962,11 @@
     "foto": ""
    },
    {
-    "titel": "Sfeervolle foto’s: Lichtjestocht brengt Roosendaal samen",
-    "normalized": "sfeervolle foto s lichtjestocht brengt roosendaal samen",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjZuRVk0cVI1eU0yMXJMYmhfWmdXQzBJSEhGSFNNOG9KblROUzAwQW1tRFdpRmRtZnRiakRzRmp0SmY1WkVLV3lUSkZnRTNoR1l5WDB3NngzVFl5dDFwQ19DeXU2Y0hCZWY3U25FeG94OUZwd0d1SURBQlZIOThmM2hLYUtnX1BCTGpEM0lSQkJmem1jSDdXenh0eXVTeHFSV3c?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-12T11:06:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Roosendaalse kermis als cultureel erfgoed belangrijk, maar niet ten koste van kermis Wouw",
     "normalized": "roosendaalse kermis als cultureel erfgoed belangrijk maar niet ten koste van kermis wouw",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd25ieTBzdFM0TnJYd1J6YXllRVdDNTAzZnlHZHN0MG5QeFVTS1ZTY3dScU1BQ0hlaHVXT3dUQk5XSEpQcVphZmFvYjh2a0JpX182akNHZ1dodFl1YndyYlFSeEtoOXpUQVQweGRxc3lHQ0dwT3ZuNHJ2c3dCQUxTZm1TQUVaaDUtVHA1VkdZVGJoSkF6clJHSURIYUlLYXFuR1NYemp6LWJuNjN5ckVuZGEzaXZhQ2tnaUhOZHpkclFBR1dm?oc=5",
     "samenvatting": "",
     "datum": "2026-12-12T11:00:59.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Opvallend: loting beslist wie carnavalstent op Gastelse Markt mag plaatsen",
-    "normalized": "opvallend loting beslist wie carnavalstent op gastelse markt mag plaatsen",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzE2dkN0M0FXWGt6SjdjUXhpZDdhR3pDaWcxRGE3V2U1ZjV5dHBGZ0xrcWtlVXN6Q1pJR29XNFp3TGZULU56akhVTXJIdTlOb3BKMDU0V3RMTXdkVzNoakN4WlZXWlFkY2NTd0c3LVBybHZWTnJaczgzckUtLVMzeTJDckVWM1VvVGcxVlJqTlZDWlhkVUpmakttTVdrOUxVX2xQWEQtd0hfYkUyeTBMY3BaYw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-12T09:33:10.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3099,7 +3081,7 @@
    {
     "titel": "Met pijn in het hart verlaat Evelien van der Star Roosendaal voor Rucphen: ‘Ik kan niet wachten om de vijf dorpen te leren kennen’",
     "normalized": "met pijn in het hart verlaat evelien van der star roosendaal voor rucphen ik kan niet wachten om de vijf dorpen te leren kennen",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZDFZcWpwa1VjTmVtYUwwMVBobkF2Ukoxc2lWanRMbHkxU2hTV3hPMjItT1h2c0pXNW1ZdTVtNHhteGYxVmxIUmY4cmFneTNOUC1hY3lpb2VBN3hnQ19VbmJZSVZLSnp5Z1NicVNGX1FVWWt6MHk0WUNGTHJBMUhXTHoxcUpsQ3lZd3V5d0RHRnZ3UGZsY2tHeUQ3MHNSeE5tb1Yyb3VPWnpfNFBZc1FXSzk4aGtmbFhrbGZEUmhZblZxRldrT0lmN01CNi13V0R4d0FiUi1sNkItTkV0M2FxdHFlUXVESGE4QXhfQURIVlJYbWtuTmhMTmVR?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbncwcFdKdlVBZURINmNyR0NBazREWUpfU0RtRFcwVnFheU0wNFlsNk1KZDNyanIzR2ljaU14aXhzZHFIYVkzdEpXQ2JoNzZucGRYeTh0dG5TODFEV1RVbERhOUhyZm40S2pmbWU2Y29uODNZY2h4SnhmSFVsTkVEWHdfUUdBc0IzazJjRE5PWXBtQS1uZFNJTzhsU2M4WEhNN0dubGFDVzh0NXpYbTRKTm1HeTNtZ1RWSHYzQ1VOTHVLWFFibUV3Q2NwWTZ3cTllWmhnV01zb1Rxb0Y1aUpjejEyRVV0Qy1VcmFpUWhLbzRNYUZObWc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T07:02:00.000Z",
     "bron": "Google Nieuws",
@@ -3126,7 +3108,7 @@
    {
     "titel": "Zelfs eigen partij wist van niets: vertrek wethouder Van der Star verrast Roosendaalse politiek",
     "normalized": "zelfs eigen partij wist van niets vertrek wethouder van der star verrast roosendaalse politiek",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOak9HclhJYUNZZ2pBYV9OZm5jQlBjVEZMNERBdjVrblJiUXFPUVN6U3NpOExzUGdyLUgtcTdROHJ3cHJDY3JUOFpTTXFuN3JrcTFWaWJkSmNMalFRWXFCTGxlZFd6a3pmRDhYcnRGaXRvN25EODh1WnVlQXlMcDZ2ejUyN1NKRlFKTFJkN1NLaGlMNFJCbjBDeEctYU84WFc1eHJ1TmtMOVRCMEhvTEVUdkhhN293d3FzY1htOEFpNE11T0FIWjdfZkJudFlRUEk?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNmlCRXdWazl5d0Frblc3SDZBZEllSXc0VTEydDNHZExKVzRKd01mbGlGdkEwYjJDS1hGRHJqTTdsempDTndjOXhOSWJUeDJSckd3RDJmczRvcGtTZGN2THJiY3hWMm02b3U1UnJKQWw4elBQZC1Sd3lXdVNkMkpBZTB0Ni1pV1dySHNhek9rQ01ScEVGSVQzQmNWTEpTM2NFRDE0amI1RVNZLTRQaG1UMHFNSml5amxKRTVRUGwxaFRZTk9UV1Vrc1lZWVpfeXdkSVFuRmZTRQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-10T17:02:17.000Z",
     "bron": "Google Nieuws",
@@ -3219,6 +3201,24 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNHk1VmhxeUxfRWhwdVIzWjNBZVF5emVtc0VyVFZHVEFLaGZFSnRsTkFrOHlNWk41emNkcEZRQVJoYWJlM2E0THJnV1pWSmd4c0hPMTRzUGItdXk5cXBYOGZfR2lWNklneGkzNndxeG96UlFBVjhQQ1VhYjlfTGdoSXp0cDd0T1NHMTBIM1NNY1VQNzhLcjB3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-10T13:40:47.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Ruim duizend dak- en thuislozen in West-Brabant West",
+    "normalized": "ruim duizend dak en thuislozen in west brabant west",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM3Vsa0hnY0VDQmxJUGJNem9sOFBFWDhuTlFLUVpIbS1pdXBlMHVMM00wSG9ZZ05DSzkxTnlfTFBseURVZC0tekhtMjk4RmN1anZhNFMxRlVkNVlRc0k3WDg2WWFwTlNNZ2NfYzU3NEJ5dEtfQ2pOVFBlYXJJLTlOcEFzYS05bTJ6V3VtUHJDS0p0Szh3QnlHclJhUTdUYVJXcEJsSlZDWQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-10T12:34:50.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Na de BOOS-onthulling neemt awardorganisatie afstand van Charlotte Labee uit Roosendaal vanwege leugens over kanker",
+    "normalized": "na de boos onthulling neemt awardorganisatie afstand van charlotte labee uit roosendaal vanwege leugens over kanker",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPX0NQWERNOHJvRlZjVFcwSjNqV29IRzNZTGVuVUdWOUE0VjRKajJGQlpsLTBKRmZPU3VRUUFRNzNQcWsyaExRUDV4Qm9qSFd3enVoSmR0cWlKNEUzZklQMU1neXU2amNpT1NuMHBNQUFCbzBLekVlMjNaYjZDaDAtdUM5ZWpVdVhQU0JsRC01M1ByM2NubjJtQUJCT1N3M0JvV0pkUHBQOXZDZzUtMWYtbkdxSFRIVDcxaXoyenpBRkI0YV9LRVllQW41QlFYS2ZnRElEcXBRX2xwV3NqNkVxZXZ1M3ZZbTlHWVBDT1dJQUtvQQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-10T11:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
