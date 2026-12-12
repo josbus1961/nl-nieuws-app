@@ -1,16 +1,25 @@
 {
- "gegenereerd": "2026-12-11T23:47:51.134Z",
+ "gegenereerd": "2026-12-12T00:13:14.827Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Doden bij aanval op islamitisch centrum in VS, schutter droeg hakenkruis op vest",
-    "normalized": "doden bij aanval op islamitisch centrum in vs schutter droeg hakenkruis op vest",
-    "link": "https://www.nu.nl/buitenland/6419619/doden-bij-aanval-op-islamitisch-centrum-in-vs-schutter-droeg-hakenkruis-op-vest.html",
-    "samenvatting": "Bij een schietpartij bij een islamitisch centrum in Milwaukee in de Amerikaanse staat Wisconsin zijn twee personen omgekomen, waaronder de dader. De schutter was een negentienjarige man met een kogelwerend vest met een hakenkruis erop.",
+    "titel": "Dode na schietpartij moskee in VS, schutter (19) droeg hakenkruis op kleding",
+    "normalized": "dode na schietpartij moskee in vs schutter 19 droeg hakenkruis op kleding",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5670199/schietpartij-moskee-milwaukee-wisconsin",
+    "samenvatting": "Bij een schietpartij in een moskee in de Amerikaanse stad Milwaukee is zeker één iemand om het leven gekomen. De Amerikaanse politie meldt dat de schutter een 19-jarige man was, die zelf ook om het leven kwam. Op de plaats delict werden meerdere vuurwapens, magazijnen en een kogelwerend vest met een",
+    "datum": "2026-12-12T00:00:07.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/12/ANP-578408012.jpg?itok=k3hYOq8S&amp;offsetX=0&amp;offsetY=134&amp;cropWidth=1277&amp;cropHeight=718&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Twee doden door gelivestreamde schietpartij bij islamitisch centrum in VS",
+    "normalized": "twee doden door gelivestreamde schietpartij bij islamitisch centrum in vs",
+    "link": "https://www.nu.nl/buitenland/6419619/twee-doden-door-gelivestreamde-schietpartij-bij-islamitisch-centrum-in-vs.html",
+    "samenvatting": "Bij een schietpartij bij een islamitisch centrum in Milwaukee in de Amerikaanse staat Wisconsin zijn twee personen omgekomen. De schutter, een negentienjarige man, is een van de dodelijke slachtoffers. Volgens de politie heeft de dader het incident ook gelivestreamd.",
     "datum": "2026-12-11T23:27:02.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/906xyn1agss2_sqr256/280/0/2251/2251/doden-bij-aanval-op-islamitisch-centrum-in-vs-schutter-droeg-hakenkruis-op-vest.jpg"
+    "foto": "https://images.nu.nl/m/906xyn1agss2_sqr256/280/0/2251/2251/twee-doden-door-gelivestreamde-schietpartij-bij-islamitisch-centrum-in-vs.jpg"
    },
    {
     "titel": "Friends-acteurs sloegen NBC-feestje over vanwege drukke agenda's",
@@ -263,15 +272,6 @@
     "datum": "2026-12-11T19:16:58.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=63cf3fd4-cb48-4549-9bdf-df01af090992"
-   },
-   {
-    "titel": "Gegevens van 500.000 passagiers van Ryanair gestolen bij datalek",
-    "normalized": "gegevens van 500 000 passagiers van ryanair gestolen bij datalek",
-    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5670185/gegevens-passagiers-ryanair-datalek",
-    "samenvatting": "Ryanair meldt dat persoonsgegevens van ongeveer 500.000 passagiers zijn buitgemaakt bij een datalek bij een externe betaaldienstverlener. Het gaat om namen, contactgegevens en boekingsnummers van passagiers. De Ierse prijsvechter benadrukt dat er geen betaalgegevens zijn gestolen.",
-    "datum": "2026-12-11T19:08:59.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/11/ANP-569559927.jpg?itok=EDA_g9Et&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -548,13 +548,13 @@
   ],
   "buitenland": [
    {
-    "titel": "Doden bij aanval op islamitisch centrum in VS, schutter droeg hakenkruis op vest",
-    "normalized": "doden bij aanval op islamitisch centrum in vs schutter droeg hakenkruis op vest",
-    "link": "https://www.nu.nl/buitenland/6419619/doden-bij-aanval-op-islamitisch-centrum-in-vs-schutter-droeg-hakenkruis-op-vest.html",
-    "samenvatting": "Bij een schietpartij bij een islamitisch centrum in Milwaukee in de Amerikaanse staat Wisconsin zijn twee personen omgekomen, waaronder de dader. De schutter was een negentienjarige man met een kogelwerend vest met een hakenkruis erop.",
+    "titel": "Twee doden door gelivestreamde schietpartij bij islamitisch centrum in VS",
+    "normalized": "twee doden door gelivestreamde schietpartij bij islamitisch centrum in vs",
+    "link": "https://www.nu.nl/buitenland/6419619/twee-doden-door-gelivestreamde-schietpartij-bij-islamitisch-centrum-in-vs.html",
+    "samenvatting": "Bij een schietpartij bij een islamitisch centrum in de Amerikaanse stad Milwaukee zijn twee personen omgekomen. De schutter, een negentienjarige man, is een van de dodelijke slachtoffers. Volgens de politie heeft de dader het incident ook gelivestreamd.",
     "datum": "2026-12-11T23:27:02.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/906xyn1agss2_sqr256/280/0/2251/2251/doden-bij-aanval-op-islamitisch-centrum-in-vs-schutter-droeg-hakenkruis-op-vest.jpg"
+    "foto": "https://images.nu.nl/m/906xyn1agss2_sqr256/280/0/2251/2251/twee-doden-door-gelivestreamde-schietpartij-bij-islamitisch-centrum-in-vs.jpg"
    },
    {
     "titel": "Studentenprotesten in Iran na sluiting universiteiten om energietekort",
@@ -1005,7 +1005,7 @@
     "titel": "Gegevens van half miljoen Ryanair-passagiers gestolen bij datalek",
     "normalized": "gegevens van half miljoen ryanair passagiers gestolen bij datalek",
     "link": "https://www.nu.nl/economie/6419611/gegevens-van-half-miljoen-ryanair-passagiers-gestolen-bij-datalek.html",
-    "samenvatting": "De Ierse luchtvaartmaatschappij Ryanair meldt dat persoonsgegevens van ongeveer 500.000 passagiers zijn buitgemaakt door een datalek bij een externe betaaldienstverlener. Het bedrijf zegt dat er geen betaalgegevens zijn gestolen, maar wel namen, contactgegevens en boekingsnummers.",
+    "samenvatting": "Persoonsgegevens van ongeveer 500.000 Ryanair-passagiers zijn buitgemaakt door een datalek bij een externe betaaldienstverlener. De Ierse luchtvaartmaatschappij zegt dat er geen betaalgegevens zijn gestolen, maar wel namen, contactgegevens en boekingsnummers.",
     "datum": "2026-12-11T20:41:06.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/gg2x2haastcu_sqr256/176/0/5464/5464/gegevens-van-half-miljoen-ryanair-passagiers-gestolen-bij-datalek.jpg"
@@ -1313,7 +1313,7 @@
     "titel": "Littler begint jacht op derde wereldtitel darts met probleemloze zege op Kist",
     "normalized": "littler begint jacht op derde wereldtitel darts met probleemloze zege op kist",
     "link": "https://www.nu.nl/darts/6419613/littler-begint-jacht-op-derde-wereldtitel-darts-met-probleemloze-zege-op-kist.html",
-    "samenvatting": "Luke Littler is de jacht op zijn derde wereldtitel darts op rij vrijdag begonnen met een overtuigende zege op Christian Kist. De Engelse topfavoriet liet zijn Nederlandse opponent kansloos in Alexandra Palace in Londen: 3-0.",
+    "samenvatting": "Luke Littler is de jacht op zijn derde wereldtitel op rij vrijdag begonnen met een overtuigende zege op Christian Kist. Het Engelse wonderkind liet zijn Nederlandse opponent kansloos.",
     "datum": "2026-12-11T21:49:35.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/exvxo2dakpo0_sqr256/1006/0/2926/2926/littler-begint-jacht-op-derde-wereldtitel-darts-met-probleemloze-zege-op-kist.jpg"
@@ -1325,7 +1325,7 @@
     "samenvatting": "De Nederlandse handbalsters hebben vrijdag verloren van Frankrijk in de hoofdronde van het EK handbal in Polen. De ploeg van bondscoach Henrik Signell was in Katowice een maatje te klein voor de titelfavoriet: 41-31.",
     "datum": "2026-12-11T21:13:14.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/m0jxq2vajxdn_sqr256/497/0/2131/2131/handbalsters-hard-onderuit-tegen-titelfavoriet-frankrijk-in-hoofdronde-ek.jpg"
+    "foto": "https://images.nu.nl/m/thvxkt5andu9_sqr256/343/0/2185/2185/handbalsters-hard-onderuit-tegen-titelfavoriet-frankrijk-in-hoofdronde-ek.jpg"
    },
    {
     "titel": "IJzersterk Heracles wint opnieuw periodetitel, nummer twee NAC pakt play-offticket",
@@ -1400,13 +1400,13 @@
     "foto": "https://images.cdn.nos.nl/3/B/R/4/s/c/njko6EYoQry7DbL3cY5QZBvLvSauX7ggkoEtft/109x0x912x513-912x513.webp"
    },
    {
-    "titel": "Oranje treft Japan op WK in Maracanã: 'Stiekem blij dat we Sarina ontlopen'",
-    "normalized": "oranje treft japan op wk in maracana stiekem blij dat we sarina ontlopen",
-    "link": "https://www.nu.nl/voetbal/6419583/oranje-treft-japan-op-wk-in-maracana-stiekem-blij-dat-we-sarina-ontlopen.html",
-    "samenvatting": "De Oranjevrouwen zijn vrijdag bij de WK-loting in Rio de Janeiro gekoppeld aan Japan. Nederland treft het Aziatische land in het tweede groepsduel in het iconische Maracanã-stadion. Daarnaast speelt Oranje volgend jaar in de groepsfase tegen Mexico en Algerije.",
+    "titel": "Oranje treft Japan en Mexico op WK: 'Stiekem blij dat we Sarina ontlopen'",
+    "normalized": "oranje treft japan en mexico op wk stiekem blij dat we sarina ontlopen",
+    "link": "https://www.nu.nl/voetbal/6419583/oranje-treft-japan-en-mexico-op-wk-stiekem-blij-dat-we-sarina-ontlopen.html",
+    "samenvatting": "De Oranjevrouwen zijn vrijdag bij de WK-loting in Rio de Janeiro gekoppeld aan Japan. Daarnaast speelt Nederland volgend jaar in de groepsfase tegen Mexico en Algerije.",
     "datum": "2026-12-11T17:41:05.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/wajxxk0a1cyw_sqr256/1085/0/3326/3326/oranje-treft-japan-op-wk-in-maracana-stiekem-blij-dat-we-sarina-ontlopen.jpg"
+    "foto": "https://images.nu.nl/m/wajxxk0a1cyw_sqr256/1085/0/3326/3326/oranje-treft-japan-en-mexico-op-wk-stiekem-blij-dat-we-sarina-ontlopen.jpg"
    },
    {
     "titel": "Diniz snelt naar eerste wereldbekermedaille, Nuis toont karakter in Stavanger",
@@ -1928,20 +1928,20 @@
     "foto": ""
    },
    {
-    "titel": "Zeeland heet jongeren welkom thuis met koffie, muziek en een complimentje",
-    "normalized": "zeeland heet jongeren welkom thuis met koffie muziek en een complimentje",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUmw1MVNvang5bDhfN2lnMlp2R2txNU9jSFQ4UVNhZXp2dDlIOE96a01HU1ZqZkFJTmN3bUEzbVhHekczT1J2ckV6bXNGR0ZSVFFuQUcwWWpOa2dkUHctWWZSNjVtS1hob2ItMVZfM3hxX0hPbDRCVzN4RlBwVTBkTy1RcVVGVVFRVVc1SEIxcmZJbUFZTGw0cTBxaUlmOUpwdUtxSV9MMUQ?oc=5",
+    "titel": "Familie achter LEGO krijgt Legoland-pretparken weer in handen",
+    "normalized": "familie achter lego krijgt legoland pretparken weer in handen",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0VjRlhTdkU0LUxzaUdBaWtYWUpPTzZPR3A4UE81SzBJMXR3Rm1wcExLNzZqakdickJ4SV9sbnZ3Zm9lUUxjeF93ajJvckUwZ2xUWWg3WDgzYk9WMmI3dEdXVGM3ZC00ek5mdWRpWi00amxGT3YxbTlRWHpsX3YzVHAySTV1cVYtcVUydEViMXkzS1pDcThrbWRR?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-11T19:30:00.000Z",
+    "datum": "2026-12-11T20:03:57.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Ben ik een egoïst? - pzc.nl",
-    "normalized": "ben ik een egoist pzc nl",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JNDFKTFJ5Um5MUDJSbzFvYUhYZTZFdU5SUElBdnpJV29scTdnSWgtREMwRUl5Si1yc2F1RTZsalV1UWp5aC0yRk9SVnZfeWpvRW1aU0trVlkwSUUxcFhBdUtuaVVQNmxTTzFJ?oc=5",
+    "titel": "Zeeland heet jongeren welkom thuis met koffie, muziek en een complimentje",
+    "normalized": "zeeland heet jongeren welkom thuis met koffie muziek en een complimentje",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNW9lWEZyNHpRS2RWdENfWjBNN3F1dy1xS1NETFVXS0hYRG9jMkdhNjdrRnd0MGVqMGZxcDBaYTZMNWZFR21MY0ZKM0ZMY0NEdkY0SGRQQW9zYTJNdWZiYkZwMV9FU2Vma01ocHByVEdKZ2lfa1VrV1dJY0NudG82a0xtQ1U5VkpaY0R1OWxsWDhfZFBXaFZaenBkZUdDLUdMeENLVTZiWXdHZ2RhTXdBb2Vn?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-11T18:00:06.000Z",
+    "datum": "2026-12-11T19:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1949,15 +1949,6 @@
     "titel": "Bewoners Paulinapolder kunnen hun huis nu al verkopen: ‘Die mensen zijn niet blij, maar hebben nu wel duidelijkheid’",
     "normalized": "bewoners paulinapolder kunnen hun huis nu al verkopen die mensen zijn niet blij maar hebben nu wel duidelijkheid",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMm90cmtEdkVraWZjblJEOFB6UTlMbVJKWXpHRXFLaWlpTVU3QnR0alJ4SEF2Y29ZOENidTRrUURiRDQxWGNnTDltcDRwTzhrclJ1T2tBYjZJcFNXMDJFd0F3Q0R2clNQbF96bTRoWEdmNE91VGJ0bUhuZU5xU0NqYW1mSVd4MVVybndrcEtfT3ppV01GTUhrWlpGbTdfQ2lYcGJLMVZGcHpjNy10UkVQVG94aDNLWVJwVEVWdzQ1Vk5VbTBiYXlzbDhDZ0hud0s4RThEZWRJZVR5cUlPcm5jaTJiZXY1UQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T17:42:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "De Bat over komst kerncentrales: ‘Voor grote projecten zullen we ook ontwikkelingen op landbouwgrond moeten toestaan’",
-    "normalized": "de bat over komst kerncentrales voor grote projecten zullen we ook ontwikkelingen op landbouwgrond moeten toestaan",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaHhITHV4MFFIMFJva0s3emRJYXBKZEl0ZE9CWGYyOU0yR1RsUVh0MWo0cUJWVEVobXRfbXR6MWpOc1NJQmNxU19HNU1LMXFIWnJYcDVkUjNTdXoyRnpKVHUtS1JXOW13MWl3M1lxdWhJenlHdFh3b1habDJxQXVNeFJkZmEwRkdMQjBNTFVMTTJ0OUc5RDRqbVRoLUVOMjBfRDJtTWxvUFV1TUl6eGNGY0NCYVJ4YUNLVHJXT0FFeFEtWW1BNG5QVEJuTlk3bGYzRU1RSWZ1TjQ0dWU3cFBxazlOX3ZpQVRr?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T17:42:00.000Z",
     "bron": "Google Nieuws",
@@ -2000,18 +1991,18 @@
     "foto": ""
    },
    {
-    "titel": "119 verwaarloosde dieren gevonden in vervuilde woning in Goes",
-    "normalized": "119 verwaarloosde dieren gevonden in vervuilde woning in goes",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUQyLTFHOXFhUzZobWlBRHF2bm9KbWVvUFhVc19odTBPQUd6VEZmWEVid0FoYnRfdGQ0dmFvTVVMQTJ1dnJaVG41QktiOHhMVDhyY1BMWDNvNndfYXZ5dnVHazgtR1pKXzNYb2VGd3hBMVpJeDJOZl94S2Fab3RSaS1zZ0Y5RUJGRFdfSktwR2dwVWs1SGhocGlDdVJRQnJwOEpXdkVxVGpFWllX?oc=5",
+    "titel": "11/12 in Nieuwsuur: Zeeland krijgt kerncentrales • Illegale sigaretten • Aanvallen Houthi's op Saudi-Arabië",
+    "normalized": "11 12 in nieuwsuur zeeland krijgt kerncentrales illegale sigaretten aanvallen houthi s op saudi arabie",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX3IyMzEweF80VEUwd3Q3SS0zbF9PN3c3R2Y3cGhpUGdlazF6NExBcHFZRDVham9KWWFSSUd4SHdsTS1UdDRnd0Ftb2ZHQkFoYzU5YWZuMmR1YUlvanFqdjYxRHhTVEEyWHZsd3NRX2VWSkRYY205V0lCUkMyNWREZ2d0bU9kakNYN3RsYVlvbTY4aGM5SG54bC1QVnVaZE9pdW83cjNLU1Q4cGNaREdFX3oycGplcGRFYmRtODE1WFZZSi1saFZOeWFVc2M2eXBwVC14by1aYjlTQ1U?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-11T16:44:37.000Z",
+    "datum": "2026-12-11T16:39:13.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "11/12 in Nieuwsuur: Zeeland krijgt kerncentrales • Illegale sigaretten • Aanvallen Houthi's op Saudi-Arabië",
-    "normalized": "11 12 in nieuwsuur zeeland krijgt kerncentrales illegale sigaretten aanvallen houthi s op saudi arabie",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX3IyMzEweF80VEUwd3Q3SS0zbF9PN3c3R2Y3cGhpUGdlazF6NExBcHFZRDVham9KWWFSSUd4SHdsTS1UdDRnd0Ftb2ZHQkFoYzU5YWZuMmR1YUlvanFqdjYxRHhTVEEyWHZsd3NRX2VWSkRYY205V0lCUkMyNWREZ2d0bU9kakNYN3RsYVlvbTY4aGM5SG54bC1QVnVaZE9pdW83cjNLU1Q4cGNaREdFX3oycGplcGRFYmRtODE1WFZZSi1saFZOeWFVc2M2eXBwVC14by1aYjlTQ1U?oc=5",
+    "titel": "11/12 in Nieuwsuur: Zeeland krijgt kerncentrales • Illegale sigaretten • Bin Salman zegt G20-top af",
+    "normalized": "11 12 in nieuwsuur zeeland krijgt kerncentrales illegale sigaretten bin salman zegt g20 top af",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUFh1R1R1QjJYUjhTbHotYi1US2xrcUZlTGd6dU11enBOemhzUFFtb2c5Zkh3Y3VoVV9fRTEzWU1xS3BBMkdQR2kwQmRJRFN0V240LUtpbnJycjNKdkZCUmRDR250NXAwMERTUDBFbjhJZGg4WW1peFNCMGlwRVE1YkJGZjlURUtaRG9nX1Z3aURoeGFUX2YyRUxaanRqYlpEWnp2OHh2MjRmNWYtRzNWRGdadl8yVF9VeER3MHhHV2pYVXRXeHpVQmlXUE1neWJz?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T16:39:13.000Z",
     "bron": "Google Nieuws",
@@ -2023,6 +2014,15 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZllxLWRMUlZJTHVQXzJZUUU3THBVbExQcU5KY2pCaWFfTllsWHpFeGNJdTk4WWpOSU5XZTR1TFFlMWhWWDJTLXVJX19rZzBRRm9NZDlveVlYU0s2anBFLWdBcXkzU2hCTGFsd2lQSzlVMFR1QmZUU0kwZnJnUE9fUDN3bnc2dFN6NWMwem1iRFd1azFmXzZ1clhmZ292WF90UFJJWXFxOG51Zw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T16:30:28.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Definitief geen tunnelbakken, maar viaducten op gevaarlijke kruisingen Deltaweg",
+    "normalized": "definitief geen tunnelbakken maar viaducten op gevaarlijke kruisingen deltaweg",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWNtT2RXOGtKYkdBbmw5VzNxc2tmU0s4eFFJOUNxNXN5NUxSOEhjOVlKdm1YdGR3QVRxSDJFTjlKRGJQVGFaaEdPSGNsTERJbWFuaEpSZDF4NWx3S0xaanVwODl4amxMUFlrVFJISWtUampZNl9yOUVVdXRQQWgwUkR5NEhZOERVZEtoazU1emRWVTg5ZzA5Ri1pVFdJelNmVDdzeFdjd1cycVl4blo3bFVn?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T16:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2072,24 +2072,6 @@
     "foto": ""
    },
    {
-    "titel": "Bijna 120 verwaarloosde dieren uit ernstig vervuilde woning in Goes gehaald",
-    "normalized": "bijna 120 verwaarloosde dieren uit ernstig vervuilde woning in goes gehaald",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUlh4UHJ2UmJmUFNJaXFKX3dINmNiWW10X290d1N2R3dVSUd6YXVRQVFKMlpFSi1jd2wwUnExVmdxNTR4eFRxcjhzNlRGajJCZkhpS28teDRadWtNcG5rb3d4SXVQNWFlVUQyWU1JaGhEX0RKbVRlNjd0X2cyQVhCX05Mdi1lSkY4ZjRZOWUwSUc4aURPUlFjZE5Xc3FkQS0yazFQNkpXUm1fZ21KWWNHbTk0UE8?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T14:36:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Inwoners van Goes gooien weer meer afval in de grijze bak, wethouder vindt dat jammer",
-    "normalized": "inwoners van goes gooien weer meer afval in de grijze bak wethouder vindt dat jammer",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVDRWLWFXdE5qQVhhN0pTVGtzdGhzOHNhZVBKN3Qyd1FOeVV1aUxrZ1UzTURINDYxNmxTbDZxcDliay1XVm5JaFUycUhSZFE0WHQ3bnZZNlpTVi1jQlNTZzczZThXWUNmd2ZhSERhTUtwWHE0eVVhekd1Ull4M3ZnMkJEQVhMYllyM2h2MHhZNGUyQldZS3dSU0xmdzVyaXRlNUNWaFpJUGo3TlRoTTM4N0dSNzhCNjl1dGc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T14:33:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Nederlander springt van balkon in Spanje om aan ontvoerders te ontsnappen",
     "normalized": "nederlander springt van balkon in spanje om aan ontvoerders te ontsnappen",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONVVpU2hZMkJxeEVtZWZFUFlnMU9tTmJveDh5LVpvSUlqVXVjNFhtekZUQnBULUNMRzBfallJaVdULUlFMlNBUnNLbE4tb09FNXNMekg1Z0oxQjloTnVpM1ZfQVR6NjFLOVIwcUFkUjlBY0oxZG8xRUlpSXNvbUY4OUItU0VVMC1lQTBhMUlZTG1VbWxIU3doYUhvRVRpeDcyVVo3QnBVRmRZVWF0VzRDLVVzSQ?oc=5",
@@ -2135,29 +2117,11 @@
     "foto": ""
    },
    {
-    "titel": "Tientallen overtredingen bij controles havenbeveiligers in Zeeland en West-Brabant",
-    "normalized": "tientallen overtredingen bij controles havenbeveiligers in zeeland en west brabant",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1BBOVNvQ00zVFhNNFFMS2szcVlrbFVkNy1hM0ZkQVppc1BqZnVJaGtqM0FYY2o3MDVaYjZhbWs4M1hSZ2pqVnBqLUJjV0cta1QwN2RjTFhvc0RUNDQ3ODB6NkhyNnRRYThSeWw1TVB6Qi1XRVVsVm1OMXcyVXhlb0hXaWZGd2Y5R1J1NFJJcEcyWUNPaEZsWjdaSVE0M0FsV2dtTEQ2R05aMVZIZXdHQkpRNGxEd0d5d3AwXzVsVQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T12:05:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Een Zeeuws Guggenheim of goedkoop boodschappen doen? Strijd om toekomst IK-eiland barst los",
     "normalized": "een zeeuws guggenheim of goedkoop boodschappen doen strijd om toekomst ik eiland barst los",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZTZ4bDRHQWFiMjRuTU1CbVlXWEx4YnpFM0I2RFBEVjZhUnFKck1UeXVSQklranVZV0IzVGxtRThXcmp1ZlRXZWR0dzVnNW0xR0g5MjQzTnVETkFFQXhiVFY5NFRlUzIwSlNqamtzZkdRcmsycFdCaXp0WUQyanpmcTBsWXpReFBFTzdDVkgyc1g4LWt2TS1CMF9WVzNXemp1YkhIanFmT09sdGtmMGtuZWNESTgxblo1Ql9BVDgyR28waFR0cDFHazhn?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T11:00:10.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Motie van treurnis tegen college Schouwen-Duiveland: ‘Wij verwachten geen woorden meer, maar daden’",
-    "normalized": "motie van treurnis tegen college schouwen duiveland wij verwachten geen woorden meer maar daden",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM0FxRFdadEtwcU9rRU9ZRzVlczBhYWFVcXpsS1c3NjEwbldNWkRUVXB3Y0g1WkRRMlVHS3B1RnBWTEFQT0xYaVZSWWJ5bG91eVZ5UFRMOWdwUndQbVpaN0VlTklCWE1icjFmZk85SEJrcmRoTXdrMU80OF9uLXN6aEZ2Rjd0d1dtbU1Qd2cwelVZekpadXFuRXRwbXE0ZzBFbmRBZXBqZjZlTExYWVVXalc2SVhPclNXOEZZSmtwaWZIOTdhNHhFVXV0U05sMXFScFpKbWR0NjZsanM?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T10:58:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2176,6 +2140,42 @@
     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORnBoYWFyelY1Z1Y2RjIzRVhqODVrREx6TlFTeUFaZnlRbThQMGpJZWQwVGpyUHN3aHRwQ2l1VWdnamJVMGN3aDBpMThyc0M5T2R1RDNkTWpvajV0WlEwWUNhMTdBaEtjUXF5aXFkd1lmWTFCYk1EUEVNUGhLS1FoMHZ4UkJKMXpVaFJIbFhuekdROEJpdU9Za2RRanNGbGh1YXQyVlBwRUtZajJad2hPNFlVX2Z4OUd6RlNrYlIybmdDWW9BZ0lRMWFQRXFKeWt0aGl0bjRremhZYnpWVldNUG5zWnFmUVFPaVdZZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T09:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Bestelauto raakt van N62, afrit tijdelijk afgesloten",
+    "normalized": "bestelauto raakt van n62 afrit tijdelijk afgesloten",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMFEtU2gtTVdLLTM3ajY0RlVtXzM0Zlk3NFMzWEV5QnFCVGxLRTJjUmNIaHhqNWN4RW11ZmR6WERTOS1lX05Fbm5tTlN1R2o4dmpFTkdNODlfYUNZUzdLd2pFUFpZQnVnWUtINFlzNW85d250WnlXNm1rTUxkZmF2TkdibnZaT3pvZ3hWcVE0NkZUZ1Qt?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T08:43:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Waterschap Scheldestromen vervangt deze winter ruim duizend bomen in Zeeland",
+    "normalized": "waterschap scheldestromen vervangt deze winter ruim duizend bomen in zeeland",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVBVUDRRT01YUklNV0N1cmxwR0V6OVdqRVRlWmJNT3F5djRIWHExbUlMRWlwLXJQT205LVVndU0xZkdyX0puRWZoaElxMWFoQUVCRGUwMW5WNDBfRmR0azNob285aEtWMUFIRWNCT0FHTHpzN09fd1Y5Rl9yU3RFNHpfM3ZCTlhQTnJubUtjYUNza2FGTU5kdmg4VXg5dXJMRElocWctRXFYakFERXUyNjRaUFg?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T08:37:57.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Lees terug: Tholen stemt in met noodopvang • Omwonenden gaan naar de rechter",
+    "normalized": "lees terug tholen stemt in met noodopvang omwonenden gaan naar de rechter",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYXhKdGNlZ2dESWljMW43bkdpUWRmWUQ4N1pvYzRoRGp5MWx4bWs3SzEzeklVeGZJS0dqTHotRUNwRjdpRi1iSnFpR1FkMEJCVThvSENHMnJpbDFMWEt1U2JwV3hvZFBXYWt6cWFoV2RoaTl1STN0UnNGSjNJN2ZlYzYyQ1ZKWVVqMkEtaWpIeWdiWmQ1dTdEbUJqOVhTeU0wWkdzMFExYmIwTzFNVGFpYmlQT3d1RTFSZ2c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T06:09:58.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Controle havenbeveiligers in Moerdijk en Zeeland: tientallen overtredingen",
+    "normalized": "controle havenbeveiligers in moerdijk en zeeland tientallen overtredingen",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEpVa0JaVl93cUpSUFV0aUlpNkVoZXI4Y1A3bWJwSW94Z3l5ZGhfZWV4T0l0ZGFoOVFlbGZ3aGQyZVk5SHRCTVJtMVBoLVRBNmJYQXVYRzN0Z1E5TDVQaFdDUloxSU1IYWY0QUUwdFpKX2t5bFM2cnFUOTkxeXVOS2ZOd08yT00wUnRSNXVoeDd4Sl96aGZCWDEzSm01RDRYNm8xZWJsRGRqYnRKdUZvMElkTVg0N3M5?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T05:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2517,15 +2517,6 @@
     "foto": ""
    },
    {
-    "titel": "Zeelandbrug afgesloten na aanrijding",
-    "normalized": "zeelandbrug afgesloten na aanrijding",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1EwSmlPWUN5b1hsWVM1LTBJMUdTT0xZbGtUS2JpWHQ2Y3BiZ3U2YjhrSEZnV0lrNGtOXzI5Q1ZvM3VQSjdBN0l0bXFNdDhhSlRoNVNPWkl1QTBhcUpHV3FZQU9FeXA2QlR3Sldoek9vUzMwRUZfc0JiUk8zRFgtY2pxQi1ZbTB5a0VWZEk4enU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-10T07:58:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Waterschap schrikt van miljoenenstrop bij aanleg van vispassages: ‘We zijn in een fuik gezwommen’",
     "normalized": "waterschap schrikt van miljoenenstrop bij aanleg van vispassages we zijn in een fuik gezwommen",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWhnSGE5N0hjdkdKc0F1bTdyQWJqbmpMVmcybTZXZzFWemlvZTdfdG9QMld6R1p6ZmpnTnpQNTd2ajFTM01TeXRVbS1LLW13S2l6azE1UXpqaHFFMmlNLVhicGlpU05fMkRCWlhIUGJMNDhpaGFoX0lVcElDOXAxZWZ1UmlmYk5hSnhjcTNkcnJiSUVqTWwzX21LaHhtREVINU1LcnNvVUh0ZVF5SWNzeVVmMnBlaDZYZ0VpcFpDY2dSUHdvSzVkbU5BOA?oc=5",
@@ -2675,6 +2666,15 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUV9rbG1wYlBHekVKNDJTOGJZenRqcTliMlVmTzdWLW43dXBUMjNmYV82SElMVFR3YWdHMWdVWDB0TU5zQU9TakpMZFBlLVBkQjBndWVzR1Y4OWRCSDh3WEJ3QkRWc1ZDQVJ6bTUydHNQN2hpZkFJZUdEQkJiTkM3WDBVYk1Gdmt1UjhFY0JoNGo3Rmd1d19zbg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-06T11:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "EBS neemt Zeeuwse buslijnen over, reizigers krijgen ook Flex in avond en weekend",
+    "normalized": "ebs neemt zeeuwse buslijnen over reizigers krijgen ook flex in avond en weekend",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYjlFWUY2VDJjVWhONkxzbFRxR1UxMERIbTh5NWFqN0EwUXJFdUpQS2tPdnFpVTdDY01fUUtUZC1xN2FkZ2puVlA2Rl9DM1MzZ3N4N2UwRGhqQnZFdWNzaTFKLXVmQVJmS1FtcmlmcU9jeUQxNXphaDF6MTZMdnplQy1oS0MzdXdwZ0lvNUs1Z3lIYXlBS0ZVaFJPRU80bmpLNXpYNzdUNXRDT2V5aGRTalNIRmRtRTA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-03T08:18:32.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2962,6 +2962,24 @@
     "foto": ""
    },
    {
+    "titel": "Spoorwegstraat in Essen afgesloten tijdens oudejaarsnacht",
+    "normalized": "spoorwegstraat in essen afgesloten tijdens oudejaarsnacht",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzN5RmJGMG5pdFVLb1oxeFQ2LWZodHFnVlNYSGFrOU42TkptWGJrbWNxMHpGLTZ4aGtPQUU1OUthbG9scW90VkJCZFM0c0dBZHd2Ym10R3pxMl9ZdWd2ajU2TDBNNVhieHVLMVJYX20yM1ZDWVVnaXU4clBFT3c0Qk9oRG12cVRmVnM4WUYzQklnUkw3REZ0TS1JcEk2QWVsMmxaeQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T16:30:19.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Afvalophaling in Essen verandert vanaf januari",
+    "normalized": "afvalophaling in essen verandert vanaf januari",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTl8zWnpGSHlZaHR2XzhCQU92Z0pHYllaRDZ3bzl3Y0o1cDl1UmUxcHRRbFRvX2JvMHRTTngycFFYUXk4UHYtd2RINkNQTkdoaHZidGlzZlo4MXlEcFFQUEJGVm5yMGt3MmYxVlc2WUJQeHlmT0lRWmxUQVhvMFRpemVMWHh4Y3NuTzRvWDVvaXZLWXdtbGhN?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T16:26:38.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Verdachte (46) van woningoverval in Roosendaal opgepakt",
     "normalized": "verdachte 46 van woningoverval in roosendaal opgepakt",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdlNoY19UY0k4aVRxTFJDcjlLdFdLdVNvc210N3FzX2xITWxvQjM1ZlpkdXhwNVpHdjQxTlBHNXBuX2NoRzQ3Ull1bVprel85dXZMcmtvZ1pGZ0JiYWhIUWUwWEllNWdQeFQ3NWdWUnh0VERmSmJIV3RDV3plclBIdkpuNTd6SWhrR3lRWGVxcVpkRzY0SDdROE94aGs3cGJudWVn?oc=5",
@@ -3000,7 +3018,7 @@
    {
     "titel": "Vrouw (53) uit Roosendaal aangehouden na vondst drugslab in Friesland",
     "normalized": "vrouw 53 uit roosendaal aangehouden na vondst drugslab in friesland",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNFA1Nzk2c2h3eDdDREp6ZGVyZlN1ZHBBNkhKMkQ0ajI2a3Bab1ZEMWZxR1BWZ201dnFmVHZ1S1o0V0ZidHZ2NEp6elhSQUQxOTlUWWRRbWpLZmxhZ2ZnbURsOVhXZEowU0JyRnpBZVpQSjFTa2I2X2wxUW9kSWNqUzU2bDVZOTlDeUtBd2ZvUnh4MlVFTV9IdG9zZ0hKZ1QtYnp2Mk9B?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWFpbnRRd3BLRm95bnZueWxQYWs2TGFXT0pJVzBtMXFFajNlQ2d6djVoSWJjbWUxWUtnME80X3JOdk5MX2VSVF9uVXVDd3FXX3hTY3I3NmRCLXdGa09vc3lHdmRUTHc4VzlZNG5RdmZocS1ZcDg4ZmgwalQtUHRiS3hsLV9KZXp6UGVkMVgyRmxXTHdwbEN3Vm9BaG1nSXk1b202NG9YdGw2TzF6TjZ5YUx3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T11:58:34.000Z",
     "bron": "Google Nieuws",
@@ -3126,7 +3144,7 @@
    {
     "titel": "Vrouw in haar woning overvallen in Roosendaal, dader gaat er met buit vandoor",
     "normalized": "vrouw in haar woning overvallen in roosendaal dader gaat er met buit vandoor",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcmJZZV96aHh0XzVXOVRHUUZUdFdUUFJsMUhYQWtwODRmOVRURFhOZ2Y0QUtpMVU4c0Vvdk5FRC1vSS1lX1YyQ3E0RG1pZF9wdUNIYkdpa1hnMWIzcHBSM3FqWUpjMVF2TExwMjMzRUU5RkhZQzNGdld4WTllLWw3OUs2YnR1U3Z2U2pYcUtubDMxTXUzejFzQ19BcWV5ckNaVWkwVWppMlhQdE44R1YxUEQwbWxPcDNwU3RvNHFUZS1JSFRkeVJENUVGUm0?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbFRXdmtUa3diejktNXh3WmlUQTV3LTVlVjZ5NkpSUnVHUkE2NXZQZ2UwaTZEMEU5anlRandPeUdkNUc1My1nRS1HMV9fc1Q0UWhxVnlwQzdydS0zZl9LSnF3c192WnBxMjVjdXNiYmx1aXFYRFBPT2NZRGh6czBtUEwybUtmWU9tMjdSWkstNTIzX2pDWFFlY3VkcjRlMzZ2YV9YU2FtSGt5ZF9CY3RzYXh3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-10T13:45:00.000Z",
     "bron": "Google Nieuws",
@@ -3201,24 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSnNDb2NrbjVOa0NDbDlQeC0tMVRDZFJMdkpHdVVsZ2NlTm5rS3FpTVhDRk1NcHcwMzNhUEc2M3dHbWNzLWpiUGVmdTlwTHNyUkZLT1RtaUtoWFdUaHR2d29udHhEdE9QMVZyN0JjVDlwUEdhbER3cUhReEFINmIyMnBGOVZpQzA4LXN2bDgySzBSdzdzb090Z1g0UExDQnNVaTQzaGJOZGR6RmdqZm02aG0zdE9VRzI4T1E?oc=5",
     "samenvatting": "",
     "datum": "2026-12-10T08:15:36.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Vlak voor zwaar ongeval op A58 reed roekeloze bestuurder met 230 km/u over snelweg, nu moet hij de cel in",
-    "normalized": "vlak voor zwaar ongeval op a58 reed roekeloze bestuurder met 230 km u over snelweg nu moet hij de cel in",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdmprbXdRWW9VVTd6QmtPOXhlV1huOWxvTEdkTk9ha2lYcnc4a3pfYzU1WXlKWnpIMUZYMlh2dkhKU0ZJTFFTVEVLbmxqRDl1N3p5RTVWY0lpRjZFRzFaZDI3RXZ5RjhDcEZRckxPMklrYjU3SFhfZmxzakRwaTNCOTgtSVRTeUJPRmE2V3RzNnJicWVHVkhSTVJNbVB5dHpYcGZLdFk3V0drWkZkbmM4ejM1eVc0eVRmTFRGaDFuYXp0X1RTbjN3V1FMclk2aUZUb0taWjl5c3dLSUgzNkpzcXQ3VQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-10T05:50:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "WijZijn over verborgen dakloosheid: ‘Creatiever zijn om meer daklozen aan eigen woonplek te helpen’",
-    "normalized": "wijzijn over verborgen dakloosheid creatiever zijn om meer daklozen aan eigen woonplek te helpen",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM0dKUEdpdkJ1S0Y1c1ZScS1QQlcyQkVqTXFGUnhOUTVzZURCM1hLOVlnRzV2Y3pyRHhucUVvX2dCUnpGRE5CNFhUNTlFNEVnbXRwUGZ4UUo3UVJKOHc2eXNjc1pQZFpJQTl3dS1ZT2h5WEptMDhkSDdPZzl3V01BT3M3cWZHdWhFYk5uWDl1Vk1hX3VfSGlRdGFjZnEtSDA4SF9DYkRzMlZ0SGd3cmhwN3JZam9BcUpzT3ZkT05rTGk3UFFxV0pmU2VNS2c5ZnhuWlhzb2lVc0o?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-10T05:00:25.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
