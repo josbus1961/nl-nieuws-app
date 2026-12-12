@@ -1,16 +1,70 @@
 {
- "gegenereerd": "2026-12-12T17:10:13.980Z",
+ "gegenereerd": "2026-12-12T17:35:35.325Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Vriendin Enzo Knol deelt foto van vlak voor het ongeluk",
-    "normalized": "vriendin enzo knol deelt foto van vlak voor het ongeluk",
+    "titel": "Man valt voorbijgangers aan in Wenen, politie schiet hem dood",
+    "normalized": "man valt voorbijgangers aan in wenen politie schiet hem dood",
+    "link": "https://nos.nl/l/2643528",
+    "samenvatting": "In Wenen heeft de politie een man doodgeschoten die voorbijgangers had aangevallen. De 22-jarige Oostenrijker zou rond het middaguur met een \"lang voorwerp\" meerdere mensen in de Oostenrijkse hoofdstad hebben verwond, meldt de politie . Over een motief is nog niets bekend. Bij de aanval raakten drie",
+    "datum": "2026-12-12T17:33:27.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/9/c/y/Z/4/xLvYntDR5RBttSNLwmtYPQiWY8wREPPqfycufqp/8x211x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Met spierballentaal leidt Poetin af van het feit dat hij zijn land om zeep helpt",
+    "normalized": "met spierballentaal leidt poetin af van het feit dat hij zijn land om zeep helpt",
+    "link": "https://www.nu.nl/spanningen-oekraine/6419643/met-spierballentaal-leidt-poetin-af-van-het-feit-dat-hij-zijn-land-om-zeep-helpt.html",
+    "samenvatting": "Terwijl de oorlog in Oekraïne zijn eerste lustrum nadert, lijkt de agressor niet rustiger aan te willen doen. Vladimir Poetin gebruikte deze week spierballentaal om Russen af te leiden van het onvermijdelijke feit dat hij zijn land steeds verder richting de afgrond duwt.",
+    "datum": "2026-12-12T17:28:36.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/8iaxg10a91fa_sqr256/557/0/2150/2150/met-spierballentaal-leidt-poetin-af-van-het-feit-dat-hij-zijn-land-om-zeep-helpt.jpg"
+   },
+   {
+    "titel": "Oostenrijker (22) valt voorbijgangers aan, wordt doodgeschoten door politie",
+    "normalized": "oostenrijker 22 valt voorbijgangers aan wordt doodgeschoten door politie",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5670290/oostenrijker-valt-voorbijgangers-aan-doodgeschoten-politie",
+    "samenvatting": "Een 22-jarige Oostenrijkse man heeft vanmiddag in Wenen meerdere voorbijgangers aangevallen met een lang object. Drie mensen raakten daarbij gewond, meldt de politie. Toen hij werd aangehouden, schoot een politieagent op de man, waarna hij overleed.",
+    "datum": "2026-12-12T17:21:57.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/12/ANP-576896723.jpg?itok=mpeokFYh&amp;offsetX=0&amp;offsetY=121&amp;cropWidth=1277&amp;cropHeight=718&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Liverpool weet ook niet te winnen van Leeds United",
+    "normalized": "liverpool weet ook niet te winnen van leeds united",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5670289/liverpool-weet-ook-niet-te-winnen-van-leeds-united",
+    "samenvatting": "Liverpool heeft drie wedstrijden op rij niet weten te winnen. De formatie van trainer Andoni Iraola bleef op Anfield tegen Leeds United steken op 0-0.",
+    "datum": "2026-12-12T17:13:36.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP121226103-1.jpg?itok=YM8aO2c6&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Schaatser Eitrem wint voor eigen publiek 5000 meter in baanrecord",
+    "normalized": "schaatser eitrem wint voor eigen publiek 5000 meter in baanrecord",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5670288/schaatser-eitrem-wint-voor-eigen-publiek-5000-meter-baanrecord",
+    "samenvatting": "De Noor Sander Eitrem heeft in het Noorse Stavanger in een baanrecord van 6.09,97 de 5000 meter bij de wereldbeker gewonnen. Hij bleef voor eigen publiek de Italiaan Riccardo Lorello en de Tsjech Metoděj Jílek voor.",
+    "datum": "2026-12-12T17:12:34.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP121226102-1.jpg?itok=FIrIwrG7&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Veerman belangrijk bij zege Dortmund op Augsburg",
+    "normalized": "veerman belangrijk bij zege dortmund op augsburg",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5670287/veerman-belangrijk-bij-zege-dortmund-op-augsburg",
+    "samenvatting": "Koploper Borussia Dortmund heeft een eenvoudige zege geboekt in het thuisduel met FC Augsburg. De ploeg van Oranje-international Joey Veerman was met 4-2 te sterk voor de middenmoter. De middenvelder was betrokken bij drie doelpunten.",
+    "datum": "2026-12-12T17:10:42.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP121226100-1.jpg?itok=45-SJmJC&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Myron Koops deelt foto van Enzo Knol vlak voor zwaar snowboardongeluk",
+    "normalized": "myron koops deelt foto van enzo knol vlak voor zwaar snowboardongeluk",
     "link": "https://www.rtl.nl/boulevard/artikel/5670286/vriendin-enzo-knol-deelt-foto-van-vlak-voor-het-ongeluk",
-    "samenvatting": "Myron Koops, de vriendin van influencer Enzo Knol, heeft een foto van hem gedeeld vlak voor zijn zware ongeluk tijdens hun wintersportvakantie in Oostenrijk. Het stel heeft de afgelopen dagen \"in mega veel onzekerheid geleefd\", schrijft Koops bij de foto op Instagram.",
+    "samenvatting": "Myron Koops (29), de vriendin van influencer Enzo Knol (33), heeft een foto van hem gedeeld vlak voor zijn zware ongeluk tijdens hun wintersportvakantie in Oostenrijk. Het stel heeft de afgelopen dagen 'in mega veel onzekerheid geleefd', schrijft Myron bij de foto op Instagram.",
     "datum": "2026-12-12T17:03:01.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP121226099-1.jpg?itok=Hba3Jz-n&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/12/enzo.jpg?itok=uNnw1EuA&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Wil Catalonië zich nog afscheiden? En meer vragen bij de terugkeer van Puigdemont",
@@ -22,13 +76,13 @@
     "foto": "https://images.cdn.nos.nl/5/9/u/L/u/H/EffUYwkSjx89mqzdr7AQFi65JUWoyvVNFCSQrmb/8x182x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Vriendin Enzo Knol na snowboardongeluk: 'We leefden in mega veel onzekerheid'",
-    "normalized": "vriendin enzo knol na snowboardongeluk we leefden in mega veel onzekerheid",
-    "link": "https://www.nu.nl/media/6419670/vriendin-enzo-knol-na-snowboardongeluk-we-leefden-in-mega-veel-onzekerheid.html",
-    "samenvatting": "De vriendin van Enzo Knol, Myron Koops, zegt dat het stel de afgelopen dagen in \"mega veel onzekerheid\" heeft geleefd na het snowboardongeluk van de 33-jarige vlogger. Daarbij brak hij drie ruggenwervels, een nekwervel en zijn borstbeen.",
+    "titel": "Vriendin Enzo Knol na snowboardongeluk: 'We leefden in megaveel onzekerheid'",
+    "normalized": "vriendin enzo knol na snowboardongeluk we leefden in megaveel onzekerheid",
+    "link": "https://www.nu.nl/media/6419670/vriendin-enzo-knol-na-snowboardongeluk-we-leefden-in-megaveel-onzekerheid.html",
+    "samenvatting": "De vriendin van Enzo Knol, Myron Koops, zegt dat het stel de afgelopen dagen in \"megaveel onzekerheid\" heeft geleefd na het snowboardongeluk van de 33-jarige vlogger. Daarbij brak hij drie ruggenwervels, een nekwervel en zijn borstbeen.",
     "datum": "2026-12-12T16:51:18.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/fw6xdlcat3na_sqr256/0/167/1320/1320/vriendin-enzo-knol-na-snowboardongeluk-we-leefden-in-mega-veel-onzekerheid.jpg"
+    "foto": "https://images.nu.nl/m/fw6xdlcat3na_sqr256/0/167/1320/1320/vriendin-enzo-knol-na-snowboardongeluk-we-leefden-in-megaveel-onzekerheid.jpg"
    },
    {
     "titel": "Beveiliging bij Amerikaanse moskeeën opgeschroefd na schietpartij Milwaukee",
@@ -40,8 +94,8 @@
     "foto": "https://images.cdn.nos.nl/3/5/U/3/z/o/4S4SXJs4sgJQkP4NhYzTKeycfeq4ZdjudKGtcCS/8x391x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Een glaasje glühwein, een hoop papierwerk: Kamer wil regels versoepelen",
-    "normalized": "een glaasje gluhwein een hoop papierwerk kamer wil regels versoepelen",
+    "titel": "Glühwein op de kerstmarkt: politiek wil rompslomp rond vergunningen aanpakken",
+    "normalized": "gluhwein op de kerstmarkt politiek wil rompslomp rond vergunningen aanpakken",
     "link": "https://www.rtl.nl/nieuws/politiek/video/dd3d8ef1-0e0b-4488-9feb-a6f30564e637/vergunningen-alcohol-kerstmarkt",
     "samenvatting": "Een glaasje glühwein hoort bij de kerstmarkt. Maar ondernemers moeten iedere twaalf dagen opnieuw toestemming vragen om alcohol te mogen schenken. De Tweede Kamer wil af van die bureaucratie.",
     "datum": "2026-12-12T16:36:10.000Z",
@@ -218,71 +272,17 @@
     "datum": "2026-12-12T14:27:22.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/12/Legoland_flip.png?itok=v4MmsGrB&amp;offsetX=0&amp;offsetY=53&amp;cropWidth=903&amp;cropHeight=508&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Brooks Nader kon voor Baywatch-rol nauwelijks zwemmen",
-    "normalized": "brooks nader kon voor baywatch rol nauwelijks zwemmen",
-    "link": "https://www.rtl.nl/boulevard/artikel/5670269/brooks-nader-kon-voor-baywatch-rol-nauwelijks-zwemmen",
-    "samenvatting": "Brooks Nader heeft gelogen over haar zwemvaardigheden om een rol te bemachtigen in de aankomende Baywatch-reboot. Dat vertelde het model en actrice in een interview met het E! News. Nader liet weten dat ze nauwelijks kon zwemmen toen ze voor de serie werd gecast.",
-    "datum": "2026-12-12T14:15:29.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP121226092-1.jpg?itok=_AH3l6DN&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Meerdere doden bij Israëlische aanvallen op Gaza",
-    "normalized": "meerdere doden bij israelische aanvallen op gaza",
-    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5670264/meerdere-doden-bij-israelische-aanvallen-op-gaza",
-    "samenvatting": "Bij Israëlische aanvallen op Gaza zijn vandaag vier mensen omgekomen, onder wie een zwangere vrouw en haar man. Dat meldt de civiele bescherming in Gaza. Volgens het Israëlische leger (IDF) waren de aanvallen gericht op militaire doelen. De IDF gaf daarover geen verdere details. Gisteren vielen er o",
-    "datum": "2026-12-12T14:12:48.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/12/ANP-578452448%20%281%29.jpg?itok=HuBSxOu_&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Belgisch kabinet gevallen over begroting, waarschijnlijk nieuwe verkiezingen",
-    "normalized": "belgisch kabinet gevallen over begroting waarschijnlijk nieuwe verkiezingen",
-    "link": "https://nos.nl/l/2643492",
-    "samenvatting": "Het kabinet in België is gevallen. Koning Filip heeft vanmiddag het ontslag aanvaard van premier Bart De Wever, van de Vlaams-nationalistische N-VA. Hij bood zijn ontslag aan, omdat zijn coalitie het na maanden steggelen niet eens kon worden over de begroting. De regering mag de komende tijd alleen ",
-    "datum": "2026-12-12T14:08:55.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/E/w/z/q/Y/5TW22vc5P3XCRhQseGfbyLwWogEzjVoWFhsi5dE/1245x174x2544x1431-1024x576.webp"
-   },
-   {
-    "titel": "Daleman zet op 1000 meter tweede tijd neer achter Wiklund",
-    "normalized": "daleman zet op 1000 meter tweede tijd neer achter wiklund",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5670267/daleman-zet-op-1000-meter-tweede-tijd-neer-achter-wiklund",
-    "samenvatting": "Angel Daleman heeft zaterdag tijdens de wereldbekerwedstrijden in Stavanger op de 1000 meter de tweede tijd neergezet. De 19-jarige schaatsster eindigde met 1.14,89 kort achter de Noorse winnares Ragne Wiklund, die 1.14,79 reed. Femke Kok werd derde in een tijd van 1.14,93.",
-    "datum": "2026-12-12T14:03:51.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP121226088-1.jpg?itok=HHhZCw_O&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Belgisch kabinet valt door begrotingsruzie, mogelijk nieuwe verkiezingen",
-    "normalized": "belgisch kabinet valt door begrotingsruzie mogelijk nieuwe verkiezingen",
-    "link": "https://www.nu.nl/buitenland/6419650/belgisch-kabinet-valt-door-begrotingsruzie-mogelijk-nieuwe-verkiezingen.html",
-    "samenvatting": "De Belgische koning Filip heeft zaterdagmiddag het ontslag van premier Bart De Wever aanvaard nadat een laatste gespreksronde over de begroting op niets was uitgedraaid. Dat betekent dat het Belgische kabinet is gevallen. Mogelijk komen er nieuwe verkiezingen.",
-    "datum": "2026-12-12T14:03:36.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/gm0xmwga56ql_sqr256/833/0/3061/3061/belgisch-kabinet-valt-door-begrotingsruzie-mogelijk-nieuwe-verkiezingen.jpg"
-   },
-   {
-    "titel": "Meerdere panden in Gorinchem vannacht beschadigd door zwaar vuurwerk",
-    "normalized": "meerdere panden in gorinchem vannacht beschadigd door zwaar vuurwerk",
-    "link": "https://www.nu.nl/binnenland/6419655/meerdere-panden-in-gorinchem-vannacht-beschadigd-door-zwaar-vuurwerk.html",
-    "samenvatting": "In Gorinchem zijn in de nacht van vrijdag op zaterdag meerdere bedrijfspanden beschadigd door zwaar vuurwerk. Er is nog niemand aangehouden. De politie zoekt getuigen.",
-    "datum": "2026-12-12T13:57:00.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/i1jxpi0aghcr_sqr256/703/0/1414/1414/meerdere-panden-in-gorinchem-vannacht-beschadigd-door-zwaar-vuurwerk.jpg"
    }
   ],
   "binnenland": [
    {
-    "titel": "Hoe AI dit jaar een steeds grotere rol kreeg in de gezondheidszorg",
-    "normalized": "hoe ai dit jaar een steeds grotere rol kreeg in de gezondheidszorg",
-    "link": "https://www.nu.nl/gezondheid/6418560/hoe-ai-dit-jaar-een-steeds-grotere-rol-kreeg-in-de-gezondheidszorg.html",
+    "titel": "Van digitale assistenten tot kankeropsporing: hoe AI terrein wint in de zorg",
+    "normalized": "van digitale assistenten tot kankeropsporing hoe ai terrein wint in de zorg",
+    "link": "https://www.nu.nl/gezondheid/6418560/van-digitale-assistenten-tot-kankeropsporing-hoe-ai-terrein-wint-in-de-zorg.html",
     "samenvatting": "Van chatbots en sociale robots tot scans en screenings: AI is niet meer weg te denken uit de zorg. Ook dit jaar kwamen er nieuwe toepassingen bij. Zo helpt een app patiënten om medische informatie te begrijpen en kan AI ondersteunen bij het maken van MRI-scans.",
     "datum": "2026-12-12T15:16:35.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/bohxslwa86dj_sqr256/662/0/3712/3712/hoe-ai-dit-jaar-een-steeds-grotere-rol-kreeg-in-de-gezondheidszorg.jpg"
+    "foto": "https://images.nu.nl/m/bohxslwa86dj_sqr256/662/0/3712/3712/van-digitale-assistenten-tot-kankeropsporing-hoe-ai-terrein-wint-in-de-zorg.jpg"
    },
    {
     "titel": "Stroomstoring in Raalte zo hardnekkig dat netbeheerder geen eindtijd kan geven",
@@ -548,6 +548,24 @@
   ],
   "buitenland": [
    {
+    "titel": "Man valt voorbijgangers aan in Wenen, politie schiet hem dood",
+    "normalized": "man valt voorbijgangers aan in wenen politie schiet hem dood",
+    "link": "https://nos.nl/l/2643528",
+    "samenvatting": "In Wenen heeft de politie een man doodgeschoten die voorbijgangers had aangevallen. De 22-jarige Oostenrijker zou rond het middaguur met een \"lang voorwerp\" meerdere mensen in de Oostenrijkse hoofdstad hebben verwond, meldt de politie . Over een motief is nog niets bekend. Bij de aanval raakten drie",
+    "datum": "2026-12-12T17:33:27.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/9/c/y/Z/4/xLvYntDR5RBttSNLwmtYPQiWY8wREPPqfycufqp/8x211x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Met spierballentaal leidt Poetin af van het feit dat hij zijn land om zeep helpt",
+    "normalized": "met spierballentaal leidt poetin af van het feit dat hij zijn land om zeep helpt",
+    "link": "https://www.nu.nl/spanningen-oekraine/6419643/met-spierballentaal-leidt-poetin-af-van-het-feit-dat-hij-zijn-land-om-zeep-helpt.html",
+    "samenvatting": "Terwijl de oorlog in Oekraïne zijn eerste lustrum nadert, lijkt de agressor niet rustiger aan te willen doen. Vladimir Poetin gebruikte deze week spierballentaal om Russen af te leiden van het onvermijdelijke feit dat hij zijn land steeds verder richting de afgrond duwt.",
+    "datum": "2026-12-12T17:28:36.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/8iaxg10a91fa_sqr256/557/0/2150/2150/met-spierballentaal-leidt-poetin-af-van-het-feit-dat-hij-zijn-land-om-zeep-helpt.jpg"
+   },
+   {
     "titel": "Wil Catalonië zich nog afscheiden? En meer vragen bij de terugkeer van Puigdemont",
     "normalized": "wil catalonie zich nog afscheiden en meer vragen bij de terugkeer van puigdemont",
     "link": "https://nos.nl/l/2643521",
@@ -798,24 +816,6 @@
     "datum": "2026-12-11T20:46:45.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/ynzxw48aj585_sqr256/1275/0/5758/5758/na-bloedige-dag-in-oekraine-lijkt-wapenstilstand-tijdens-feestdagen-op-komst.jpg"
-   },
-   {
-    "titel": "Duitse kinderen mogen in bos gevonden goudschat van ruim 28.000 euro houden",
-    "normalized": "duitse kinderen mogen in bos gevonden goudschat van ruim 28 000 euro houden",
-    "link": "https://www.nu.nl/buitenland/6419606/duitse-kinderen-mogen-in-bos-gevonden-goudschat-van-ruim-28000-euro-houden.html",
-    "samenvatting": "Een groepje kinderen uit de Duitse deelstaat Beieren mag een pot met sieraden ter waarde van 28.500 euro houden. De kinderen deden de vondst in mei in een bos. De politie heeft de eigenaar na zeven maanden nog niet kunnen vinden.",
-    "datum": "2026-12-11T20:26:17.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/dirx8kla1cup_sqr256/492/0/1101/1101/duitse-kinderen-mogen-in-bos-gevonden-goudschat-van-ruim-28000-euro-houden.jpg"
-   },
-   {
-    "titel": "JK Rowling slaat première nieuwe Harry Potter-serie over",
-    "normalized": "jk rowling slaat premiere nieuwe harry potter serie over",
-    "link": "https://nos.nl/l/2643417",
-    "samenvatting": "De Britse schrijfster JK Rowling komt niet naar de première van de nieuwe Harry Potter -serie. Dat bevestigt een bron binnen HBO aan The Hollywood Reporter . Rowling zelf schrijft op X . \"Van harte gefeliciteerd aan iedereen die bij deze fantastische productie betrokken was. Veel plezier!\" De schrij",
-    "datum": "2026-12-11T20:22:25.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/8/b/c/H/o/J8mEqYKdxZEhWDnYNEgePfS2jnqRiCY1EuyWU8f/8x57x3984x2241-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1029,13 +1029,13 @@
     "foto": "https://images.nu.nl/m/sf3xj6yakqu8_sqr256/405/0/1063/1063/soms-verlang-ik-terug-naar-de-domme-apps-zoals-het-glaasje-bier.jpg"
    },
    {
-    "titel": "ChatGPT-moederbedrijf OpenAI mogelijk in eerste helft 2027 naar beurs New York",
-    "normalized": "chatgpt moederbedrijf openai mogelijk in eerste helft 2027 naar beurs new york",
-    "link": "https://www.nu.nl/economie/6419635/chatgpt-moederbedrijf-openai-mogelijk-in-eerste-helft-2027-naar-beurs-new-york.html",
+    "titel": "Beursgang ChatGPT-moederbedrijf OpenAI mogelijk in eerste helft 2027",
+    "normalized": "beursgang chatgpt moederbedrijf openai mogelijk in eerste helft 2027",
+    "link": "https://www.nu.nl/economie/6419635/beursgang-chatgpt-moederbedrijf-openai-mogelijk-in-eerste-helft-2027.html",
     "samenvatting": "OpenAI, het moederbedrijf van ChatGPT, is van plan in de eerste helft van volgend jaar naar de aandelenbeurs in New York te gaan, meldt zakensite Business Insider op basis van bronnen.",
     "datum": "2026-12-12T09:40:46.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/np5xvh5afb2f_sqr256/48/0/768/768/chatgpt-moederbedrijf-openai-mogelijk-in-eerste-helft-2027-naar-beurs-new-york.jpg"
+    "foto": "https://images.nu.nl/m/np5xvh5afb2f_sqr256/48/0/768/768/beursgang-chatgpt-moederbedrijf-openai-mogelijk-in-eerste-helft-2027.jpg"
    },
    {
     "titel": "Trumps dreigementen kunnen weer in ijskast, mits hijzelf shutdown wil afwenden",
@@ -1274,6 +1274,33 @@
   ],
   "sport": [
    {
+    "titel": "Fortuna ziet fraaie uitreeks eindigen met nederlaag tegen FC Utrecht",
+    "normalized": "fortuna ziet fraaie uitreeks eindigen met nederlaag tegen fc utrecht",
+    "link": "https://www.nu.nl/voetbal/6419673/fortuna-ziet-fraaie-uitreeks-eindigen-met-nederlaag-tegen-fc-utrecht.html",
+    "samenvatting": "Fortuna Sittard heeft zaterdag voor het eerst dit Eredivisie-seizoen een uitwedstrijd verloren. De ploeg van trainer Danny Buijs ging op bezoek bij FC Utrecht met 1-0 onderuit.",
+    "datum": "2026-12-12T17:28:45.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/eu6x3crapoci_sqr256/972/3/2852/2852/fortuna-ziet-fraaie-uitreeks-eindigen-met-nederlaag-tegen-fc-utrecht.jpg"
+   },
+   {
+    "titel": "Vroege goal Cathline genoeg voor zege dominant FC Utrecht op Fortuna",
+    "normalized": "vroege goal cathline genoeg voor zege dominant fc utrecht op fortuna",
+    "link": "https://nos.nl/l/2643527",
+    "samenvatting": "FC Utrecht heeft de eerste thuiswedstrijd onder interim-trainer Mark Otten gewonnen. Tegen Fortuna Sittard werd het 1-0. Yoann Cathline maakte het winnende doelpunt. Voor het eerst dit eredivisieseizoen hield Utrecht de nul. Het was de tweede thuiszege van deze jaargang. Eerder won Utrecht onder Ott",
+    "datum": "2026-12-12T17:26:17.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/7/a/B/b/d/PBBbG36WNqeHhXUqaSrR8kBHF1m8WDoEWoWC2Qd/3x344x3536x1989-1024x576.webp"
+   },
+   {
+    "titel": "Bal wil er niet in op Anfield: Liverpool zonder Van Dijk niet langs lastig Leeds",
+    "normalized": "bal wil er niet in op anfield liverpool zonder van dijk niet langs lastig leeds",
+    "link": "https://nos.nl/l/2643524",
+    "samenvatting": "Liverpool heeft in eigen huis niet kunnen winnen van Leeds United: 0-0. Met name Cody Gakpo zal daar waarschijnlijk slecht van slapen, want de Nederlander miste de grootste kansen namens de thuisploeg. Liverpool blijft vooralsnog wel derde in de Premier League. Brentford, dat met 2-0 won bij Fulham,",
+    "datum": "2026-12-12T17:17:31.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/E/G/K/Y/E/VaKBs9UvnLBaQyCJc5mLDMf4g4Tki2Ppvj94t2y/0x283x4000x2250-1024x576.webp"
+   },
+   {
     "titel": "Veerman blinkt met twee assists uit bij recordwedstrijd koploper Dortmund",
     "normalized": "veerman blinkt met twee assists uit bij recordwedstrijd koploper dortmund",
     "link": "https://www.nu.nl/voetbal/6419672/veerman-blinkt-met-twee-assists-uit-bij-recordwedstrijd-koploper-dortmund.html",
@@ -1346,13 +1373,13 @@
     "foto": "https://images.nu.nl/m/kv8xw8za65vz_sqr256/955/0/2359/2359/groenewoud-en-beune-pakken-zilver-en-brons-achter-wiklund-op-3000-meter.jpg"
    },
    {
-    "titel": "Live | Eredivisie | FC Utrecht leidt tegen Fortuna, twee goals afgekeurd",
-    "normalized": "live eredivisie fc utrecht leidt tegen fortuna twee goals afgekeurd",
-    "link": "https://www.nu.nl/voetbal/6419660/eredivisie-fc-utrecht-leidt-tegen-fortuna-twee-goals-afgekeurd.html",
+    "titel": "Live | Eredivisie | Reacties na zege Utrecht, Heerenveen kan plek twee grijpen",
+    "normalized": "live eredivisie reacties na zege utrecht heerenveen kan plek twee grijpen",
+    "link": "https://www.nu.nl/voetbal/6419660/eredivisie-reacties-na-zege-utrecht-heerenveen-kan-plek-twee-grijpen.html",
     "samenvatting": "Goedendag en welkom bij dit liveblog. Ik (Bram Schutte) hou je vandaag op de hoogte van al het Eredivisie-voetbal. Veel plezier!",
     "datum": "2026-12-12T15:01:23.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/n2yxhejafyx2_sqr256/718/2/2852/2852/eredivisie-fc-utrecht-leidt-tegen-fortuna-twee-goals-afgekeurd.jpg"
+    "foto": "https://images.nu.nl/m/w3ox2caa5zpb_sqr256/887/0/2852/2852/eredivisie-reacties-na-zege-utrecht-heerenveen-kan-plek-twee-grijpen.jpg"
    },
    {
     "titel": "'PSV verhoogt bod op De Bruyne, toptransfer lijkt dichtbij'",
@@ -1515,33 +1542,6 @@
     "datum": "2026-12-12T05:59:06.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/qt7xbr4a5rg1_sqr256/557/0/3603/3603/littler-durfde-niet-in-helikopter-voor-fury-joshua-wilde-ik-zelfs-in-new-york-niet.jpg"
-   },
-   {
-    "titel": "Anthony Joshua wint op punten van Tyson Fury in langverwachte 'Battle of Britain'",
-    "normalized": "anthony joshua wint op punten van tyson fury in langverwachte battle of britain",
-    "link": "https://www.nu.nl/sport-overig/6419539/anthony-joshua-wint-op-punten-van-tyson-fury-in-langverwachte-battle-of-britain.html",
-    "samenvatting": "Anthony Joshua heeft in de nacht van vrijdag op zaterdag de 'Battle of Britain' van Tyson Fury gewonnen. Hij won de veelbesproken bokspartij in Cardiff op punten en werd drievoudig wereldkampioen bij de zwaargewichten. Het verwachte vuurwerk rond de WBA-titelstrijd bleef grotendeels uit.",
-    "datum": "2026-12-12T04:48:54.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/weox5buaibli_sqr256/791/0/3246/3246/anthony-joshua-wint-op-punten-van-tyson-fury-in-langverwachte-battle-of-britain.jpg"
-   },
-   {
-    "titel": "Voetbalsters Bayern München pakken Duits record af van Bayern-mannen",
-    "normalized": "voetbalsters bayern munchen pakken duits record af van bayern mannen",
-    "link": "https://nos.nl/l/2643432",
-    "samenvatting": "Het voetbalsters van Bayern München hebben een record van de mannenploeg verbroken en zijn nu het Duitse team met de langste ongeslagen reeks in de nationale competitie. Bayern versloeg vrijdag in de Bundesliga 1. FC Nürnberg met 5-0 en bracht daarmee de ongeslagen reeks op 54 wedstrijden op rij. So",
-    "datum": "2026-12-11T22:52:42.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/6/V/L/6/A/CdiCYnYv4YFXCwAbDYLCDpkj7wthKozQHt28XLR/0x0x1920x1080-1024x576.webp"
-   },
-   {
-    "titel": "Historische zege voor coachende Kuijt bij competitiedebuut voor OH Leuven",
-    "normalized": "historische zege voor coachende kuijt bij competitiedebuut voor oh leuven",
-    "link": "https://nos.nl/l/2643431",
-    "samenvatting": "Dirk Kuijt heeft bij zijn competitiedebuut als trainer van Oud-Heverlee Leuven een historische 0-2 uitzege geboekt. Onder zijn leiding won Leuven voor het eerst in de clubhistorie op bezoek bij topclub KRC Genk. Bij Genk staat uitgerekend Timmy Simons voor de groep, die in november vertrok bij Leuve",
-    "datum": "2026-12-11T22:21:48.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/1/3/g/i/L/w4Pigf6cCvscvxdjLXzobPrrJRqkXAuWUVQCcwg/7x4x3328x1872-1024x576.webp"
    }
   ],
   "cultuur": [
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Motorrit met tientallen kerstmannen en -vrouwen door Zeeland",
+    "normalized": "motorrit met tientallen kerstmannen en vrouwen door zeeland",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0ZZX3h6aEZDNVJYaGpER2FWcXppYkhseXBoaUJmUWl5ZUpkcHRvMGVJTnFWdFpyWWpKNkdBd000TzhhajRrZDR4RkNVTGNyVEdpOWJtZS11WUNjZE9HNWhHX1VMTUtKdVgxeGdpOHM5eU9GY3lhUkI3NHpuZzhxOUZacVdSTXR0b0E?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-12T17:04:55.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "De havendirecteur, de buurvrouw en de kunstenaar: zo denken ze over nieuwe kerncentrales",
     "normalized": "de havendirecteur de buurvrouw en de kunstenaar zo denken ze over nieuwe kerncentrales",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOXZhbnhVSGV5bFRna05RY2hkVG5sTHRNOXcxSW9NTVBiaUlBZ1pxai1QRV91dzV3SzZxYnRncllQQmI1cFVLQ0RVTnpnN2d0THcxbTRtWnBDbWNVb0pGOFpTMkI3TDVIYkFKaVM5QUJpYnlTVER0OGFnek9jdVFxM2gzYl9LdlNwYU94VUxfLWdLUlh4Ni0xN1VDQ3VOdTRnS3Q1TTJQYmptOWYxek9hZHY4QnotWnFjcWpmMVpRR3l3WXViUUluTHNSUQ?oc=5",
@@ -2067,7 +2076,7 @@
     "normalized": "nieuws over locatie kerncentrales komt voor omwonenden niet helemaal onverwacht maar valt mentaal zwaar",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPR0k4WEV5UGlTSllHa3ZEdkZMemVJSDFIN216WjNXMjgtU2h0STVHZjZ5b1hqLWlQOGNfZlRQRHBTRWliNHFJQi1UVzVRdmtvd240MkxLdW5SX0NrZW9aNTdwWEM5YXhfRFNxTEpfUFMzcjFFbkx3cEZvTnktNXFrZmNGQjRQVUM3akt5Q3lIeUJnSkduSmZpcVdLaW9rNHp1bkJfU0pLWTF4aV9mNE0yV1ZIdUVNRDJraWQyY3A2cUxvVzF1dGNFM0hEcHgtYlZUbDQ1M2VGdS04QVp2V29nTHhR?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-11T17:28:42.000Z",
+    "datum": "2026-12-11T17:26:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2169,18 +2178,27 @@
     "datum": "2026-12-11T13:11:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Een Zeeuws Guggenheim of goedkoop boodschappen doen? Strijd om toekomst IK-eiland barst los",
-    "normalized": "een zeeuws guggenheim of goedkoop boodschappen doen strijd om toekomst ik eiland barst los",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZTZ4bDRHQWFiMjRuTU1CbVlXWEx4YnpFM0I2RFBEVjZhUnFKck1UeXVSQklranVZV0IzVGxtRThXcmp1ZlRXZWR0dzVnNW0xR0g5MjQzTnVETkFFQXhiVFY5NFRlUzIwSlNqamtzZkdRcmsycFdCaXp0WUQyanpmcTBsWXpReFBFTzdDVkgyc1g4LWt2TS1CMF9WVzNXemp1YkhIanFmT09sdGtmMGtuZWNESTgxblo1Ql9BVDgyR28waFR0cDFHazhn?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T11:00:10.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Van boerenschuur naar ontmoetingsplek: het Kempenmuseum is weer open",
+    "normalized": "van boerenschuur naar ontmoetingsplek het kempenmuseum is weer open",
+    "link": "https://www.omroepbrabant.nl/nieuws/6037139/van-boerenschuur-naar-ontmoetingsplek-het-kempenmuseum-is-weer-open",
+    "samenvatting": "Drommen mensen, nieuwsgierig en zichtbaar enthousiast, verzamelden zich zaterdag bij het Kempenmuseum in Eersel. Na een sluiting van tien maanden en een grondige verbouwing was daar de offici&euml;le heropening en kon iedereen ontdekken wat er achter de gesloten deuren was gebeurd. Ook de historisch",
+    "datum": "2026-12-12T17:30:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.48/cmV2aXNpb25zLzUwMjY5NTEtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1oM0NwUkZxMnFjWEhEVFBEMWhCQzUlMkZkSzRZY09ZUHNHc2p2VjZoTVlZc0klM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
+   {
+    "titel": "Stilstaan of wegrennen? Dit moet je doen als je een wolf tegenkomt",
+    "normalized": "stilstaan of wegrennen dit moet je doen als je een wolf tegenkomt",
+    "link": "https://www.omroepbrabant.nl/nieuws/6038582/stilstaan-of-wegrennen-dit-moet-je-doen-als-je-een-wolf-tegenkomt",
+    "samenvatting": "Opnieuw is er een wolf gespot in onze provincie, deze keer in omgeving Ulvenhout en Breda. Stel, je bent lekker aan de wandel in het Mastbos. Wat moet je doen als je oog in oog komt te staan met een wolf? Wolvenkenner Johan Mees heeft daar antwoord op.&nbsp; &#xD;&#xA; Het is een wat absurde gewaarw",
+    "datum": "2026-12-12T17:05:54.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.51/0.41/cmV2aXNpb25zLzQ4Nzg3OTAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0lMkZkRm5OeUVrRG1OS2s3R1JJJTJCVjg2RDAxOGpiMjBKY2NEJTJGOTdOTm5oMlFNJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
    {
     "titel": "Maartens kerstlichtshow telt 30.000 lampjes: &#39;Beetje uit de hand gelopen&#39;",
     "normalized": "maartens kerstlichtshow telt 30 000 lampjes 39 beetje uit de hand gelopen 39",
@@ -2239,7 +2257,7 @@
     "titel": "Inval op woonwagenkamp Eindhoven blijkt actie vanwege lopend drugsonderzoek",
     "normalized": "inval op woonwagenkamp eindhoven blijkt actie vanwege lopend drugsonderzoek",
     "link": "https://www.omroepbrabant.nl/nieuws/6038571/inval-op-woonwagenkamp-eindhoven-blijkt-actie-vanwege-lopend-drugsonderzoek",
-    "samenvatting": "De inval van de politie bij een aantal woonwagens aan de Heezerweg in Eindhoven is gedaan vanwege een lopend drugsonderzoek. Bij het onderzoek is niets gevonden, zo laat de politie zaterdag weten. De Dienst Speciale Interventies (DSI)&nbsp; en de ME waren ingezet.&nbsp; &#xD;&#xA; Ook is niemand aan",
+    "samenvatting": "De inval van de politie bij een aantal woonwagens aan de Heezerweg in Eindhoven is gedaan vanwege een lopend drugsonderzoek. Bij het onderzoek is niets gevonden, zo laat de politie zaterdag weten. Ook is niemand aangehouden bij de zoekactie. De Dienst Speciale Interventies (DSI)&nbsp; en de ME waren",
     "datum": "2026-12-12T14:23:59.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjcwNjUtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1BTFNqblFvd05BY01EM2JzQW9SaWp4dmVLJTJGOGZ0TWluY2lmbmczd1FEMzglM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
@@ -2371,15 +2389,6 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.52/cmV2aXNpb25zLzUwMjY3ODItMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1Fd1hCbXlGQnZ2NyUyRk1kTkElMkI5YUlPN2olMkZsd3M4dnFHWUtzNXVSQzRoVmZBJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    },
    {
-    "titel": "Auto raakt van de weg en gaat net niet te water in Beek en Donk",
-    "normalized": "auto raakt van de weg en gaat net niet te water in beek en donk",
-    "link": "https://www.omroepbrabant.nl/nieuws/6038533/auto-raakt-van-de-weg-en-gaat-net-niet-te-water-in-beek-en-donk",
-    "samenvatting": "Een auto is vrijdagavond door een hek gereden bij een kanaal aan de Wilhelminaweg in Beek en Donk. Het voertuig kwam net op tijd tot stilstand, waardoor het niet in het water is beland. Het is niet bekend hoe de auto van de weg kon raken.&nbsp; &#xD;&#xA; De brandweer kwam ter plaatse om de auto vas",
-    "datum": "2026-12-11T21:08:52.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjY2NzEtMi5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz14Y2QlMkZraVBqZkJ4VTVFRjJmTWpIZlFFYXJZbjV6JTJGem85empQTjFEZ3luTSUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
-   },
-   {
     "titel": "Na 16 jaar is Richard niet meer welkom op Tilburgse kermis: &#39;Baal enorm&#39;",
     "normalized": "na 16 jaar is richard niet meer welkom op tilburgse kermis 39 baal enorm 39",
     "link": "https://www.omroepbrabant.nl/nieuws/6038489/na-16-jaar-is-richard-niet-meer-welkom-op-tilburgse-kermis-baal-enorm",
@@ -2396,15 +2405,6 @@
     "datum": "2026-12-11T19:00:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.45/cmV2aXNpb25zLzUwMjY2MTAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1NdnN3SFRXNk5yMWp4SWN0Q05EQ2JMbFZoUlVtSkslMkZQN0R3OXVRWG5FVlUlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
-   },
-   {
-    "titel": "In één klap beide ouders kwijt: wie is er voor de kinderen na femicide?",
-    "normalized": "in een klap beide ouders kwijt wie is er voor de kinderen na femicide",
-    "link": "https://www.omroepbrabant.nl/nieuws/6038485/in-een-klap-beide-ouders-kwijt-wie-is-er-voor-de-kinderen-na-femicide",
-    "samenvatting": "De jonge kinderen van Shanesca uit Veldhoven verloren in &eacute;&eacute;n klap beide ouders: moeder overleed door toedoen van vader. Vader verdween achter de tralies. Tussen 2014 en 2024 overkwam dit honderden kinderen, blijkt uit landelijke cijfers van de Femicide Monitor. Wat gebeurt er met de ki",
-    "datum": "2026-12-11T17:30:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzQ3MzMzODgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz16RFBKWmxJc2JpTlVYTUJmU29lS1VhcGRpMjVPUUNQQk94VWklMkZCVld4MkElM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    }
   ],
   "borsele": [
@@ -2438,7 +2438,7 @@
    {
     "titel": "Maaltijd Thuis Borsele zoekt bezorgers in Heinkenszand",
     "normalized": "maaltijd thuis borsele zoekt bezorgers in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVpoT2ZEdVFNdGpxMVlMdTFlLTBZUklOeWNQRjgtVnpCTVBsdHM5UHRZeTJicmNPbzJBYng2aFdOS2JJOWJQdTVTdXFyNlk0VVVURU5GOU5BOHo0OWoyYm8yU0Q2UkFuMUlpRXBJVlM3c3dGcmJFXzlZQmUyVGtCZEVOeVRQdlVCdV9VZGF6ZTZxUkpTaXc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLWlmV0VGOWRMU2p3c2JzS1BHZjhGNHpLendEaEpaR3RoWk9LOTZOYjk4SEk5dHFNd1NHYk9JSExFMldrRlFtTkViQk9sbXNaWW52ekFrUmVTQmMwa05DbHBGbGdrLTV5LUg4ZTBBWGFnNGdaZHpDV0o2ZEVMMWN4VDIzSlY2UlFhNkRtaFhWUzJTNXFi?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T18:51:00.000Z",
     "bron": "Google Nieuws",
@@ -2450,15 +2450,6 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ3lqczNsX0tyejBiNWNXZUJrX3J5VE1BaHd6M1Z1NmszMDVERndQRWZUZWJqckhYSGkwbWJJNEdSUlhDWHcxUmZRRVhIVnJybWFYb1VNa3prY2pRMnAwVEptaEZiOXJYQ3Zob041TUh4Z1l0dTdkay1WSFozWmVsVGYtU3EtV3dJTnZWNTl2bWpBbUtLaml4NVpOSjZSRlY0R2RpSkZB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T17:44:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Woningbrand op Sloestraat in Lewedorp",
-    "normalized": "woningbrand op sloestraat in lewedorp",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFBnX0FyZWNRYVZHbzRaSThsaHB1Mi14c2xsa3Bnb3QwOTUta3RXTFlXcG1DWV9KS3FKcWJuenRKYnJyWnA3bTVDdkh4X1RBRGxaMm9MblpVYjcwOTVnNmtpZjM3S1RXd1BubTBGUzh4VlVSZlg4cGg4WlVkX3Fub2NFTnA3ZnkxWnNTcjdB?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T13:34:48.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2677,6 +2668,15 @@
     "datum": "2026-12-01T21:27:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
+   },
+   {
+    "titel": "Inwoners gemeente Borsele kunnen zaterdag bestelde boompjes van uitdeelactie ophalen in Heinkenszand",
+    "normalized": "inwoners gemeente borsele kunnen zaterdag bestelde boompjes van uitdeelactie ophalen in heinkenszand",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLUtfbXdqTTl6cVNNX1pnSk41ME5kM1N3VnRyU1pDaEZsYzd3YU9PQWY3enhXMlVFQ1UzYnBUUDBSMEI1czVnNW5WSklRaE4tdEdHZDdnQWQxY09PYnAyRUowaXBJMjhmZGp6Y1VmUWFGbjdlYVdUSmpKTGN0ZV9RSllyX3M0Y1FlUTRuc0ZqN0NjLUl3eFU0NnZmaldXb2dKOUhJTzR1YXo2OE1DdExxdkIyU0dQT2oxUEhxaGg4WXFkbHNwblQyNVI1OXVPa1hLblJV?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-01T14:20:58.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
    }
   ],
   "kwadendamme": [
@@ -2789,18 +2789,18 @@
     "foto": ""
    },
    {
-    "titel": "Middelbrand op Uithofstraat in Kwadendamme",
-    "normalized": "middelbrand op uithofstraat in kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEo4T2tzUzRKZEM0WG05dTBJcTRDQ2pWZWFmdTFuOEJzMzU1cWIxNnZnLUVwa2pBQ3hXUTBuOUx0NHh4aTNlOE9aZU1HUHZuSXp1ZTdnY1lQMW9peVZkdmszSEVuWWpZTjgzTGthR1pWREF6d2tVbmhmX1BrT3QyRU55OHJ3VG5IMmctYno4STBIU0ZHNUFzZGdVdE54ZkZsV0dzLU5DZ2F5QQ?oc=5",
+    "titel": "Badkamerbrand zorgt voor flinke rookontwikkeling in Kwadendamme",
+    "normalized": "badkamerbrand zorgt voor flinke rookontwikkeling in kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2ZBTHNKVnB5UFVhWW5jZ09zX2lkWU5SaHF1NDhsSHJ6ZjY1QUVJMWpvSWd3aUZBcmVNcjlSZFpVelpLbFVvTnh1UXQtTFdJWWpwemtPdFNaMElDbVpzVTB6YmduSG55ZTNqeUVNMWh2QlNkUjVCUDFPa3Z5NXpxVjU1Z1Q3a0xxR1BNTTY2Z01VTG0xN2FWakFUbzgzSGlhbXMzZA?oc=5",
     "samenvatting": "",
     "datum": "2026-08-18T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Badkamerbrand zorgt voor flinke rookontwikkeling in Kwadendamme",
-    "normalized": "badkamerbrand zorgt voor flinke rookontwikkeling in kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2ZBTHNKVnB5UFVhWW5jZ09zX2lkWU5SaHF1NDhsSHJ6ZjY1QUVJMWpvSWd3aUZBcmVNcjlSZFpVelpLbFVvTnh1UXQtTFdJWWpwemtPdFNaMElDbVpzVTB6YmduSG55ZTNqeUVNMWh2QlNkUjVCUDFPa3Z5NXpxVjU1Z1Q3a0xxR1BNTTY2Z01VTG0xN2FWakFUbzgzSGlhbXMzZA?oc=5",
+    "titel": "Middelbrand op Uithofstraat in Kwadendamme",
+    "normalized": "middelbrand op uithofstraat in kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEo4T2tzUzRKZEM0WG05dTBJcTRDQ2pWZWFmdTFuOEJzMzU1cWIxNnZnLUVwa2pBQ3hXUTBuOUx0NHh4aTNlOE9aZU1HUHZuSXp1ZTdnY1lQMW9peVZkdmszSEVuWWpZTjgzTGthR1pWREF6d2tVbmhmX1BrT3QyRU55OHJ3VG5IMmctYno4STBIU0ZHNUFzZGdVdE54ZkZsV0dzLU5DZ2F5QQ?oc=5",
     "samenvatting": "",
     "datum": "2026-08-18T07:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2825,18 +2825,18 @@
     "foto": ""
    },
    {
-    "titel": "Grote brand Kerkeboomgaardstraat Kwadendamme",
-    "normalized": "grote brand kerkeboomgaardstraat kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTktTN0FnOUhEeWRiR2Z0aEIzVE5tYzdyd1lyMlJjNTBxVkJzSXc3VjBMLUc3dlFYbktlQ01FZVdzdjdYX3pQd1Q5bzZpWTE2c01aZEpMQVRobHpFUlh1U1NrS0Y0X0l4MWNkcFBBc1JGUkkwbThFcTRYckV1eEFodWZOV19RRmc1eExV?oc=5",
+    "titel": "Grote brand in schuur aan Kerkeboomgaardstraat in Kwadendamme, heg vat ook vlam",
+    "normalized": "grote brand in schuur aan kerkeboomgaardstraat in kwadendamme heg vat ook vlam",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmFlTTlkNWtLWUVNaE5pdlhfa2JhcnRwLVk3alZHMEQySkdMNzFfZ2haYVlfQnZSZ3QyVFFmXzhrVksxSXNic0dDUDdGcktXeGwwNmFoWDJ1RV8tZ2xWMzEwYV9iYzl5VTFRcVAzbVpXSHZSMFM5TkR5WnN3bzF6aXI0RG9kbVJ2ek0xU0R6YkhSQzJKelJGRjBkZTlrbjlYOWc0am84U2NQQ2gwRG9pbkpoanVvWFlSN0NINFRoMVdzLW9Z?oc=5",
     "samenvatting": "",
     "datum": "2026-06-16T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Grote brand in schuur aan Kerkeboomgaardstraat in Kwadendamme, heg vat ook vlam",
-    "normalized": "grote brand in schuur aan kerkeboomgaardstraat in kwadendamme heg vat ook vlam",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmFlTTlkNWtLWUVNaE5pdlhfa2JhcnRwLVk3alZHMEQySkdMNzFfZ2haYVlfQnZSZ3QyVFFmXzhrVksxSXNic0dDUDdGcktXeGwwNmFoWDJ1RV8tZ2xWMzEwYV9iYzl5VTFRcVAzbVpXSHZSMFM5TkR5WnN3bzF6aXI0RG9kbVJ2ek0xU0R6YkhSQzJKelJGRjBkZTlrbjlYOWc0am84U2NQQ2gwRG9pbkpoanVvWFlSN0NINFRoMVdzLW9Z?oc=5",
+    "titel": "Grote brand Kerkeboomgaardstraat Kwadendamme",
+    "normalized": "grote brand kerkeboomgaardstraat kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTktTN0FnOUhEeWRiR2Z0aEIzVE5tYzdyd1lyMlJjNTBxVkJzSXc3VjBMLUc3dlFYbktlQ01FZVdzdjdYX3pQd1Q5bzZpWTE2c01aZEpMQVRobHpFUlh1U1NrS0Y0X0l4MWNkcFBBc1JGUkkwbThFcTRYckV1eEFodWZOV19RRmc1eExV?oc=5",
     "samenvatting": "",
     "datum": "2026-06-16T07:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2962,20 +2962,20 @@
     "foto": ""
    },
    {
-    "titel": "Roosendaal twijfelt over tiendaagse kermis: partijen vrezen meer overlast en gevolgen Wouwse kermis",
-    "normalized": "roosendaal twijfelt over tiendaagse kermis partijen vrezen meer overlast en gevolgen wouwse kermis",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUExHSlhUclRKQ2p1VHFTalNnczU4bHlydFJWVkhVRVU0dXl1a1NFNGxuWmlndW5fdEJ5WHE4emhmWXpLSmlYUFl5VzY2VjdJalYtallibTNOMFZ0ZFlUZzVPendqamx6RkhUY2dCbHlGMzlxWndLaml2UF9ybW4zV1hVMHRqOFAzQmpVdXFIWVBTelV1ZUpFTk9JQzlzcjA4RmI1TnZYVk94ajYyN1duaDFEMWJiV3dES2VIMVNCSk5fa21ISmpGbzR5TEpBcElyTnhV?oc=5",
+    "titel": "Basisschool in Roosendaal komt met het Klaverhuis, een eigen versie van het Glazen Huis: ‘Begon eigenlijk met een gek idee’",
+    "normalized": "basisschool in roosendaal komt met het klaverhuis een eigen versie van het glazen huis begon eigenlijk met een gek idee",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONmt6TDZQQ2lSUy1DbnowUTJ3Q1BuNFpFLWRmY3k4SURmYlJkQkFvTlNfSE9VUUdCQjdwaUpXMGw2WV9EUHNpblhXNHo1aW1oQ2NmcDFDWTcyQUZiVU1FQWRlaFVOLURHanZ5SmVpWUhZWmFHWkdWNlR2QS1ucE9EUTk0cVFFdXUxYk83Y0NwQk9NYXlvdXYxdk1jNmNmRjRNRkRPbUtFMnBHc2pCQUxYaFEzalpMU1c3STlHeW9fOF9zSVU5bDVtQkt2MHA1Z21kMF9pektUTUp3UElZX3BXd3E0VnE4VkwxVjBaTnRNYw?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-12T12:12:00.000Z",
+    "datum": "2026-12-12T16:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Ongeval met letsel op Kloosterstraat in Wouw",
-    "normalized": "ongeval met letsel op kloosterstraat in wouw",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMnVTZUJacGc1c1BMZVJ2SWdyRTVmMjZzd1E4dXdZMGFRMHBrcGFNT1RlTG9ObHZQY0swTldfd3I2d0l0TDdOWXMwclphOTFtRFZaaTNoSjZyOFhvQzF3ZkY4Z1M0eXYxbFhlWjROU2JsbFRMeGFjTkNzajRMQ3gxeVJHNU9UZ1lOeGp3VWpWYTZEazVId05SZnNMZnpHTmxDQ1E?oc=5",
+    "titel": "Roosendaal twijfelt over tiendaagse kermis: partijen vrezen meer overlast en gevolgen Wouwse kermis",
+    "normalized": "roosendaal twijfelt over tiendaagse kermis partijen vrezen meer overlast en gevolgen wouwse kermis",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFhRVU5NUkk2VnhKbWFmTU5XNWVVb3QzekpUb3prUTdRVkg3YXJjWkJWckxFZXFNWTZQVW42RnlCQkl1TEc5Wl9kR1pGRU1BT0ZNNlZHTGhBNExjTVFMR0VjQTdwTHhvdFhEOWZjTG5ycXFqVm9abUtvNDlwSzM5cmo5QjVyaVlXSTdSTGJIQkhpQkEzQ0xReUpocHFnMGdXUGFQa0pMQ1hhV3ltVkxJYkJCbVdCeU04SjFIUzQwd21MUlNGNXVPLU1TODZQajVsMHB4T0haMzduX1E?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-12T09:11:36.000Z",
+    "datum": "2026-12-12T12:12:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3081,18 +3081,9 @@
    {
     "titel": "Met pijn in het hart verlaat Evelien van der Star Roosendaal voor Rucphen: ‘Ik kan niet wachten om de vijf dorpen te leren kennen’",
     "normalized": "met pijn in het hart verlaat evelien van der star roosendaal voor rucphen ik kan niet wachten om de vijf dorpen te leren kennen",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbncwcFdKdlVBZURINmNyR0NBazREWUpfU0RtRFcwVnFheU0wNFlsNk1KZDNyanIzR2ljaU14aXhzZHFIYVkzdEpXQ2JoNzZucGRYeTh0dG5TODFEV1RVbERhOUhyZm40S2pmbWU2Y29uODNZY2h4SnhmSFVsTkVEWHdfUUdBc0IzazJjRE5PWXBtQS1uZFNJTzhsU2M4WEhNN0dubGFDVzh0NXpYbTRKTm1HeTNtZ1RWSHYzQ1VOTHVLWFFibUV3Q2NwWTZ3cTllWmhnV01zb1Rxb0Y1aUpjejEyRVV0Qy1VcmFpUWhLbzRNYUZObWc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcFJFX0JCcTlmTjE2MUd1dnRIdGp0a05GQ1BaZWZEVkFXRGQySzltclVYdVp5NzFWdGpnRndyelh6QnNkWkhQcnljVHFRQ0RWcEJ4S0pSN0pHS2FWZWxJVGtVR1VwbFFPNHJnLUxNVExfemNpWVA3X0FOeEZiZERWRkZyT0N5eGR6TGd3WXBrT2lvb3FtT1d0Wkl4N2hGcEUtZHBGdGJsaGVvZkhWSnZtWFREeFVsb1A1OXlOdzJUM1JoZnEwa0h3ZVoteHV5VE5wZHBiN0lhVk5tRVNfOW05ZnY0bGhONU11YzhHV1ZDdWNsY1BVZXc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T07:02:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Burgemeesterschap was geen ambitie voor Roosendaalse wethouder Evelien van der Star: 'Het jasje paste gewoon'",
-    "normalized": "burgemeesterschap was geen ambitie voor roosendaalse wethouder evelien van der star het jasje paste gewoon",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSklUa1RzV2E1ZVJ4V0M1Q0RXMWNzalBOSjViRk9ubXh0ZzNBN0hkcm1hWnVfSFMzRnZuWTdwdVdMcldaUTUtdTVvYzctZ1AyOHZGd0IzbFBuTEx1LVNNc29wa3hyR0hsaFRoYUZoY0tjQVFmZXVKTFdDOFBURWRzSTByQzRSQjJFZjBxQXFYNTAySWNvSVBRTmFBTDVnVllTdGpBbmo4ZXByRFF6Y0JhbFBOcF9lT3NqNndHR0NBNUhkQVhXTUJjU29WS2NHOG1BR3R6MlpPNVNPQ3d4?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T07:01:32.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3117,9 +3108,18 @@
    {
     "titel": "Zelfs eigen partij wist van niets: vertrek wethouder Van der Star verrast Roosendaalse politiek",
     "normalized": "zelfs eigen partij wist van niets vertrek wethouder van der star verrast roosendaalse politiek",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNmlCRXdWazl5d0Frblc3SDZBZEllSXc0VTEydDNHZExKVzRKd01mbGlGdkEwYjJDS1hGRHJqTTdsempDTndjOXhOSWJUeDJSckd3RDJmczRvcGtTZGN2THJiY3hWMm02b3U1UnJKQWw4elBQZC1Sd3lXdVNkMkpBZTB0Ni1pV1dySHNhek9rQ01ScEVGSVQzQmNWTEpTM2NFRDE0amI1RVNZLTRQaG1UMHFNSml5amxKRTVRUGwxaFRZTk9UV1Vrc1lZWVpfeXdkSVFuRmZTRQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOak9HclhJYUNZZ2pBYV9OZm5jQlBjVEZMNERBdjVrblJiUXFPUVN6U3NpOExzUGdyLUgtcTdROHJ3cHJDY3JUOFpTTXFuN3JrcTFWaWJkSmNMalFRWXFCTGxlZFd6a3pmRDhYcnRGaXRvN25EODh1WnVlQXlMcDZ2ejUyN1NKRlFKTFJkN1NLaGlMNFJCbjBDeEctYU84WFc1eHJ1TmtMOVRCMEhvTEVUdkhhN293d3FzY1htOEFpNE11T0FIWjdfZkJudFlRUEk?oc=5",
     "samenvatting": "",
     "datum": "2026-12-10T17:02:17.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Curieus Essen verstopt 150 kerstballen in vijf wijken: winterse zoektocht keert terug",
+    "normalized": "curieus essen verstopt 150 kerstballen in vijf wijken winterse zoektocht keert terug",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdi16M18zY3JJV2dpbVVWY3FpZUNaanJVZXU2Y2Nid1NTTGhjS2dZalRiUXdCcFZJeWt1aktUZEhlOW1USHBBSm41SzhQeHA2aVRTRkdqNWNkMVVWS2RYYjFEb3FTQmg3cGY2d2ExNkZIcW42d2pKb1FULUhDOV9NeWhCckYxY0pOU1Y5a01lcTRabHJhUldPNlhmNjdiUlZneERjOExTZlhOemlDaktqRWp4STNtWk52R29XcGYtalc5dw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-10T16:39:43.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
