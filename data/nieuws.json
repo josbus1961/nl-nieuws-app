@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-12T01:03:59.743Z",
+ "gegenereerd": "2026-12-12T01:29:21.988Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Janet Jackson neemt het op voor Justin Timberlake in nieuwe docu",
+    "normalized": "janet jackson neemt het op voor justin timberlake in nieuwe docu",
+    "link": "https://www.rtl.nl/boulevard/artikel/5670225/janet-jackson-neemt-het-op-voor-justin-timberlake-nieuwe-docu",
+    "samenvatting": "Janet Jackson vindt dat Justin Timberlake en zij \"oneerlijk behandeld\" zijn na de beruchte halftimeshow van de Super Bowl in 2004. Timberlake scheurde toen de bovenkant van het korset van Jackson kapot, waardoor miljoenen mensen haar rechterborst live op tv zagen. In de nieuwe documentaire Timberlak",
+    "datum": "2026-12-12T01:13:00.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP111226199-1.jpg?itok=IkJvkR7q&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Dodelijke schietpartij bij moskee VS: schutter (19) had hakenkruis op kleding",
     "normalized": "dodelijke schietpartij bij moskee vs schutter 19 had hakenkruis op kleding",
@@ -13,13 +22,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/12/ANP-578408012.jpg?itok=k3hYOq8S&amp;offsetX=0&amp;offsetY=134&amp;cropWidth=1277&amp;cropHeight=718&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Doden bij aanval op islamitisch centrum in VS, schutter droeg hakenkruis op vest",
-    "normalized": "doden bij aanval op islamitisch centrum in vs schutter droeg hakenkruis op vest",
-    "link": "https://www.nu.nl/buitenland/6419619/doden-bij-aanval-op-islamitisch-centrum-in-vs-schutter-droeg-hakenkruis-op-vest.html",
-    "samenvatting": "Bij een schietpartij bij een islamitisch centrum in Milwaukee in de Amerikaanse staat Wisconsin zijn twee personen omgekomen, waaronder de dader. De schutter was een negentienjarige man met een kogelwerend vest met een hakenkruis erop.",
+    "titel": "Twee doden door gelivestreamde schietpartij bij islamitisch centrum in VS",
+    "normalized": "twee doden door gelivestreamde schietpartij bij islamitisch centrum in vs",
+    "link": "https://www.nu.nl/buitenland/6419619/twee-doden-door-gelivestreamde-schietpartij-bij-islamitisch-centrum-in-vs.html",
+    "samenvatting": "Bij een schietpartij bij een islamitisch centrum in Milwaukee in de Amerikaanse staat Wisconsin zijn twee personen omgekomen. De schutter, een negentienjarige man, is een van de dodelijke slachtoffers. Volgens de politie heeft de dader het incident ook gelivestreamd.",
     "datum": "2026-12-11T23:27:02.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/906xyn1agss2_sqr256/280/0/2251/2251/doden-bij-aanval-op-islamitisch-centrum-in-vs-schutter-droeg-hakenkruis-op-vest.jpg"
+    "foto": "https://images.nu.nl/m/906xyn1agss2_sqr256/280/0/2251/2251/twee-doden-door-gelivestreamde-schietpartij-bij-islamitisch-centrum-in-vs.jpg"
    },
    {
     "titel": "Friends-acteurs sloegen NBC-feestje over vanwege drukke agenda's",
@@ -263,15 +272,6 @@
     "datum": "2026-12-11T19:17:51.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=937348f4-2a56-424b-97e0-0588c235f61a"
-   },
-   {
-    "titel": "Bodycambeeld inval illegale sigarettenfabriek: miljoenenhandel opgerold",
-    "normalized": "bodycambeeld inval illegale sigarettenfabriek miljoenenhandel opgerold",
-    "link": "https://www.rtl.nl/nieuws/video/video/63cf3fd4-cb48-4549-9bdf-df01af090992/bodycambeeld-inval-illegale",
-    "samenvatting": "De FIOD is deze week ingevallen bij een illegale sigarettenfabriek, in een loods in Emmen. Het is de eerste illegale sigarettenfabriek die dit jaar in Nederland is ontdekt, maar de douane ziet het aantal onderschepte illegale sigaretten toenemen.",
-    "datum": "2026-12-11T19:16:58.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=63cf3fd4-cb48-4549-9bdf-df01af090992"
    }
   ],
   "binnenland": [
@@ -551,7 +551,7 @@
     "titel": "Doden bij gelivestreamde aanval op islamitisch centrum in Amerikaanse Milwaukee",
     "normalized": "doden bij gelivestreamde aanval op islamitisch centrum in amerikaanse milwaukee",
     "link": "https://www.nu.nl/buitenland/6419619/doden-bij-gelivestreamde-aanval-op-islamitisch-centrum-in-amerikaanse-milwaukee.html",
-    "samenvatting": "Bij een schietpartij bij een islamitisch centrum in Milwaukee in de Amerikaanse staat Wisconsin zijn twee personen omgekomen, waaronder de dader. De schutter was een negentienjarige man. Volgens de politie heet de man het incident ook gelivestreamd.",
+    "samenvatting": "Bij een schietpartij bij een islamitisch centrum in Milwaukee in de Amerikaanse staat Wisconsin zijn twee personen omgekomen, waaronder de dader. De schutter was een negentienjarige man. Volgens de politie heeft de man het incident ook gelivestreamd.",
     "datum": "2026-12-11T23:27:02.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/906xyn1agss2_sqr256/280/0/2251/2251/doden-bij-gelivestreamde-aanval-op-islamitisch-centrum-in-amerikaanse-milwaukee.jpg"
@@ -1005,7 +1005,7 @@
     "titel": "Gegevens van half miljoen Ryanair-passagiers gestolen bij datalek",
     "normalized": "gegevens van half miljoen ryanair passagiers gestolen bij datalek",
     "link": "https://www.nu.nl/economie/6419611/gegevens-van-half-miljoen-ryanair-passagiers-gestolen-bij-datalek.html",
-    "samenvatting": "De Ierse luchtvaartmaatschappij Ryanair meldt dat persoonsgegevens van ongeveer 500.000 passagiers zijn buitgemaakt door een datalek bij een externe betaaldienstverlener. Het bedrijf zegt dat er geen betaalgegevens zijn gestolen, maar wel namen, contactgegevens en boekingsnummers.",
+    "samenvatting": "Persoonsgegevens van ongeveer 500.000 Ryanair-passagiers zijn buitgemaakt door een datalek bij een externe betaaldienstverlener. De Ierse luchtvaartmaatschappij zegt dat er geen betaalgegevens zijn gestolen, maar wel namen, contactgegevens en boekingsnummers.",
     "datum": "2026-12-11T20:41:06.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/gg2x2haastcu_sqr256/176/0/5464/5464/gegevens-van-half-miljoen-ryanair-passagiers-gestolen-bij-datalek.jpg"
@@ -1313,7 +1313,7 @@
     "titel": "Littler begint jacht op derde wereldtitel darts met probleemloze zege op Kist",
     "normalized": "littler begint jacht op derde wereldtitel darts met probleemloze zege op kist",
     "link": "https://www.nu.nl/darts/6419613/littler-begint-jacht-op-derde-wereldtitel-darts-met-probleemloze-zege-op-kist.html",
-    "samenvatting": "Luke Littler is de jacht op zijn derde wereldtitel op rij vrijdag begonnen met een overtuigende zege op Christian Kist. Het Engelse wonderkind liet zijn Nederlandse opponent kansloos.",
+    "samenvatting": "Luke Littler is de jacht op zijn derde wereldtitel darts op rij vrijdag begonnen met een overtuigende zege op Christian Kist. De Engelse topfavoriet liet zijn Nederlandse opponent kansloos in Alexandra Palace in Londen: 3-0.",
     "datum": "2026-12-11T21:49:35.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/exvxo2dakpo0_sqr256/1006/0/2926/2926/littler-begint-jacht-op-derde-wereldtitel-darts-met-probleemloze-zege-op-kist.jpg"
@@ -1325,7 +1325,7 @@
     "samenvatting": "De Nederlandse handbalsters hebben vrijdag verloren van Frankrijk in de hoofdronde van het EK handbal in Polen. De ploeg van bondscoach Henrik Signell was in Katowice een maatje te klein voor de titelfavoriet: 41-31.",
     "datum": "2026-12-11T21:13:14.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/thvxkt5andu9_sqr256/343/0/2185/2185/handbalsters-hard-onderuit-tegen-titelfavoriet-frankrijk-in-hoofdronde-ek.jpg"
+    "foto": "https://images.nu.nl/m/m0jxq2vajxdn_sqr256/497/0/2131/2131/handbalsters-hard-onderuit-tegen-titelfavoriet-frankrijk-in-hoofdronde-ek.jpg"
    },
    {
     "titel": "IJzersterk Heracles wint opnieuw periodetitel, nummer twee NAC pakt play-offticket",
@@ -1400,13 +1400,13 @@
     "foto": "https://images.cdn.nos.nl/3/B/R/4/s/c/njko6EYoQry7DbL3cY5QZBvLvSauX7ggkoEtft/109x0x912x513-912x513.webp"
    },
    {
-    "titel": "Oranje treft Japan en Mexico op WK: 'Stiekem blij dat we Sarina ontlopen'",
-    "normalized": "oranje treft japan en mexico op wk stiekem blij dat we sarina ontlopen",
-    "link": "https://www.nu.nl/voetbal/6419583/oranje-treft-japan-en-mexico-op-wk-stiekem-blij-dat-we-sarina-ontlopen.html",
-    "samenvatting": "De Oranjevrouwen zijn vrijdag bij de WK-loting in Rio de Janeiro gekoppeld aan Japan. Daarnaast speelt Nederland volgend jaar in de groepsfase tegen Mexico en Algerije.",
+    "titel": "Oranje treft Japan op WK in Maracanã: 'Stiekem blij dat we Sarina ontlopen'",
+    "normalized": "oranje treft japan op wk in maracana stiekem blij dat we sarina ontlopen",
+    "link": "https://www.nu.nl/voetbal/6419583/oranje-treft-japan-op-wk-in-maracana-stiekem-blij-dat-we-sarina-ontlopen.html",
+    "samenvatting": "De Oranjevrouwen zijn vrijdag bij de WK-loting in Rio de Janeiro gekoppeld aan Japan. Nederland treft het Aziatische land in het tweede groepsduel in het iconische Maracanã-stadion. Daarnaast speelt Oranje volgend jaar in de groepsfase tegen Mexico en Algerije.",
     "datum": "2026-12-11T17:41:05.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/wajxxk0a1cyw_sqr256/1085/0/3326/3326/oranje-treft-japan-en-mexico-op-wk-stiekem-blij-dat-we-sarina-ontlopen.jpg"
+    "foto": "https://images.nu.nl/m/wajxxk0a1cyw_sqr256/1085/0/3326/3326/oranje-treft-japan-op-wk-in-maracana-stiekem-blij-dat-we-sarina-ontlopen.jpg"
    },
    {
     "titel": "Diniz snelt naar eerste wereldbekermedaille, Nuis toont karakter in Stavanger",
@@ -2099,6 +2099,15 @@
     "foto": ""
    },
    {
+    "titel": "Tientallen overtredingen bij controles havenbeveiligers in Zeeland en West-Brabant",
+    "normalized": "tientallen overtredingen bij controles havenbeveiligers in zeeland en west brabant",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1BBOVNvQ00zVFhNNFFMS2szcVlrbFVkNy1hM0ZkQVppc1BqZnVJaGtqM0FYY2o3MDVaYjZhbWs4M1hSZ2pqVnBqLUJjV0cta1QwN2RjTFhvc0RUNDQ3ODB6NkhyNnRRYThSeWw1TVB6Qi1XRVVsVm1OMXcyVXhlb0hXaWZGd2Y5R1J1NFJJcEcyWUNPaEZsWjdaSVE0M0FsV2dtTEQ2R05aMVZIZXdHQkpRNGxEd0d5d3AwXzVsVQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T12:05:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Een Zeeuws Guggenheim of goedkoop boodschappen doen? Strijd om toekomst IK-eiland barst los",
     "normalized": "een zeeuws guggenheim of goedkoop boodschappen doen strijd om toekomst ik eiland barst los",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZTZ4bDRHQWFiMjRuTU1CbVlXWEx4YnpFM0I2RFBEVjZhUnFKck1UeXVSQklranVZV0IzVGxtRThXcmp1ZlRXZWR0dzVnNW0xR0g5MjQzTnVETkFFQXhiVFY5NFRlUzIwSlNqamtzZkdRcmsycFdCaXp0WUQyanpmcTBsWXpReFBFTzdDVkgyc1g4LWt2TS1CMF9WVzNXemp1YkhIanFmT09sdGtmMGtuZWNESTgxblo1Ql9BVDgyR28waFR0cDFHazhn?oc=5",
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEpVa0JaVl93cUpSUFV0aUlpNkVoZXI4Y1A3bWJwSW94Z3l5ZGhfZWV4T0l0ZGFoOVFlbGZ3aGQyZVk5SHRCTVJtMVBoLVRBNmJYQXVYRzN0Z1E5TDVQaFdDUloxSU1IYWY0QUUwdFpKX2t5bFM2cnFUOTkxeXVOS2ZOd08yT00wUnRSNXVoeDd4Sl96aGZCWDEzSm01RDRYNm8xZWJsRGRqYnRKdUZvMElkTVg0N3M5?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T05:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Schatten op zeebodem bedreigd; Zeeland trekt speciale archeoloog aan",
-    "normalized": "schatten op zeebodem bedreigd zeeland trekt speciale archeoloog aan",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXhNUlRiaEN5a1VKWmZHVEpreGItRGZ5alNSNkFiWXFRMHlxSERHRlRhdVR2aXBLZHVrXzVjZUJtRVNCczNMVjUtRkFOVUx4aUlJS25PRlJYLTB4R0tGZ3BUTFBETjRWWmd5RGhlZmJKLUxjb2V0WXVudkhCMXVnUlloY1hGZTV6STJCaE1Yck5nUENzNUIwXzJrTFJXbzdfUmtqNlFINWk2Zw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T05:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
