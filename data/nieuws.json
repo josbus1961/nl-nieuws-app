@@ -1,8 +1,44 @@
 {
- "gegenereerd": "2026-12-12T21:51:18.461Z",
+ "gegenereerd": "2026-12-12T22:16:43.457Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Baby'tje gered uit buik dode moeder na Israëlische luchtaanval in Gaza",
+    "normalized": "baby tje gered uit buik dode moeder na israelische luchtaanval in gaza",
+    "link": "https://nos.nl/l/2643572",
+    "samenvatting": "In Gaza is een baby'tje via een keizersnede uit de buik van zijn dode moeder gered. Dat vertellen dokters in Gaza aan persbureau Reuters. De ouders van het kindje werden gedood door een Israëlische luchtaanval. Afgelopen nacht kwam het jongetje ter wereld via een spoedkeizersnede in het Nasser-zieke",
+    "datum": "2026-12-12T22:14:51.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/7/x/w/R/1/NEj9RBvxyTF2sSrQL5VG7vCixDgSKBjPXPJ4dgG/8x270x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Beau Greaves stunt tegen James Wade en wint als tweede vrouw ooit op WK darts",
+    "normalized": "beau greaves stunt tegen james wade en wint als tweede vrouw ooit op wk darts",
+    "link": "https://www.nu.nl/darts/6419693/beau-greaves-stunt-tegen-james-wade-en-wint-als-tweede-vrouw-ooit-op-wk-darts.html",
+    "samenvatting": "Beau Greaves heeft zaterdag voor een stunt gezorgd op het WK darts. De beste vrouwelijke darter versloeg in de eerste ronde James Wade, de nummer acht van de wereld, met 3-0 in sets.",
+    "datum": "2026-12-12T22:09:10.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/snvx9ica7iam_sqr256/1074/0/4572/4572/beau-greaves-stunt-tegen-james-wade-en-wint-als-tweede-vrouw-ooit-op-wk-darts.jpg"
+   },
+   {
+    "titel": "Excelsior boekt bij PEC Zwolle derde competitiezege op rij",
+    "normalized": "excelsior boekt bij pec zwolle derde competitiezege op rij",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5670319/excelsior-boekt-bij-pec-zwolle-derde-competitiezege-op-rij",
+    "samenvatting": "Excelsior heeft zijn derde competitieoverwinning op rij geboekt. De ploeg van trainer Ruben den Uil won de uitwedstrijd bij een matig spelend PEC Zwolle met 2-0.",
+    "datum": "2026-12-12T21:59:06.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP121226119-1.jpg?itok=3KuH-v8w&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Video | Voetballer duwt scheidsrechter in het gezicht na rode kaart",
+    "normalized": "video voetballer duwt scheidsrechter in het gezicht na rode kaart",
+    "link": "https://www.nu.nl/333165/video/voetballer-duwt-scheidsrechter-in-het-gezicht-na-rode-kaart.html",
+    "samenvatting": "",
+    "datum": "2026-12-12T21:50:04.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/56jxvm1a1ipz_sqr256/445/0/1080/1080/voetballer-duwt-scheidsrechter-in-het-gezicht-na-rode-kaart.jpg"
+   },
    {
     "titel": "Stroomvoorziening in Raalte en omgeving na ruim 40 uur volledig hersteld",
     "normalized": "stroomvoorziening in raalte en omgeving na ruim 40 uur volledig hersteld",
@@ -16,10 +52,19 @@
     "titel": "Na ruim 40 uur hebben alle huishoudens in Raalte weer stroom",
     "normalized": "na ruim 40 uur hebben alle huishoudens in raalte weer stroom",
     "link": "https://www.nu.nl/binnenland/6419687/na-ruim-40-uur-hebben-alle-huishoudens-in-raalte-weer-stroom.html",
-    "samenvatting": "De stroomstoring in Raalte is verholpen, bevestigd netbeheerder Enexis aan NU.nl. De laatste aansluitingen werden zaterdagavond weer aan het elektriciteitsnet verbonden. Sinds vrijdagochtend hadden zo'n 22.000 huishoudens geen stroom meer in de Overijsselse gemeente.",
+    "samenvatting": "De stroomstoring in Raalte is verholpen, meldt netbeheerder Enexis. De laatste aansluitingen werden zaterdagavond weer aan het elektriciteitsnet verbonden. Sinds vrijdagochtend hadden zo'n 22.000 huishoudens geen stroom meer in de Overijsselse gemeente.",
     "datum": "2026-12-12T21:39:20.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/a5ux1yrag4n3_sqr256/1183/4/3996/3996/na-ruim-40-uur-hebben-alle-huishoudens-in-raalte-weer-stroom.jpg"
+   },
+   {
+    "titel": "Na bijna 43 uur heeft iedereen in Raalte weer stroom, maar wel voor 'noodzakelijke apparaten'",
+    "normalized": "na bijna 43 uur heeft iedereen in raalte weer stroom maar wel voor noodzakelijke apparaten",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5670320/stroomstoring-raalte-na-42-uur-helemaal-voorbij-elektriciteit",
+    "samenvatting": "Iedereen in Raalte en omgeving heeft weer stroom, meldt Enexis. Na ongeveer 43 uur hebben de laatste 186 aansluitingen, vooral gevestigd op een bedrijventerrein, ook weer elektriciteit. Maar de stroomvoorziening is nog niet 100 procent hersteld: \"Monteurs werken nog een deel van de nacht door om ook",
+    "datum": "2026-12-12T21:38:11.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/12/d1eee7c4-0156-4c13-90d4-e8222ad9e661.jpg?itok=RFBpWm6T&amp;offsetX=28&amp;offsetY=39&amp;cropWidth=1919&amp;cropHeight=1079&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
     "titel": "Getuigen over explosie Servië: 'Alles viel in stukken op de grond'",
@@ -130,15 +175,6 @@
     "foto": "https://images.cdn.nos.nl/6/7/p/w/h/T/xeytUFUzK6NN9aTnrqmFHQzQ1N5ZsXobGRNyAkH/8x2x3568x2007-1024x576.webp"
    },
    {
-    "titel": "Baby gered uit buik van moeder die omkwam bij Israëlische luchtaanval in Gaza",
-    "normalized": "baby gered uit buik van moeder die omkwam bij israelische luchtaanval in gaza",
-    "link": "https://www.nu.nl/midden-oostenconflict/6419684/baby-gered-uit-buik-van-moeder-die-omkwam-bij-israelische-luchtaanval-in-gaza.html",
-    "samenvatting": "Artsen in Gaza zeggen dat ze een baby via een keizersnede ter wereld hebben gebracht nadat de zwangere moeder en haar man waren gedood bij een Israëlische luchtaanval. De baby heeft volgens de artsen een steekwond in de rug door granaatscherven.",
-    "datum": "2026-12-12T19:49:47.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/8vxxspdajd6f_sqr256/1728/0/5338/5338/baby-gered-uit-buik-van-moeder-die-omkwam-bij-israelische-luchtaanval-in-gaza.jpg"
-   },
-   {
     "titel": "Harry en Meghan kapen Kates grote moment: prinses wil agenda niet delen",
     "normalized": "harry en meghan kapen kates grote moment prinses wil agenda niet delen",
     "link": "https://www.rtl.nl/boulevard/video/5265982b-dcb1-434b-b53d-179faa9d68dd/harry-en-meghan-kapen-kates-grote-moment",
@@ -211,15 +247,6 @@
     "foto": "https://images.nu.nl/m/3dgxl0da31m5_sqr256/149/0/2042/2042/drie-dagen-nationale-rouw-in-servie-na-dodelijke-ontploffing-in-munitiefabriek.jpg"
    },
    {
-    "titel": "Video | Braziliaans stel verdwijnt in plotseling ontstane zinkgat",
-    "normalized": "video braziliaans stel verdwijnt in plotseling ontstane zinkgat",
-    "link": "https://www.nu.nl/333153/video/braziliaans-stel-verdwijnt-in-plotseling-ontstane-zinkgat.html",
-    "samenvatting": "",
-    "datum": "2026-12-12T18:27:49.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/bsvxhe2ab5kj_sqr256/143/3/1077/1077/braziliaans-stel-verdwijnt-in-plotseling-ontstane-zinkgat.jpg"
-   },
-   {
     "titel": "Gotye eist miljoenen van zangeres Doechii voor sample uit megahit",
     "normalized": "gotye eist miljoenen van zangeres doechii voor sample uit megahit",
     "link": "https://nos.nl/l/2643541",
@@ -245,33 +272,6 @@
     "datum": "2026-12-12T18:04:47.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/al7x01ra7jmx_sqr256/836/0/3822/3822/van-der-poel-hakt-knoop-door-en-gaat-in-2027-voor-negende-wereldtitel-veldrijden.jpg"
-   },
-   {
-    "titel": "Een nagebouwd Hogwarts en robotdieren: zo pakt HBO uit met Harry Potter",
-    "normalized": "een nagebouwd hogwarts en robotdieren zo pakt hbo uit met harry potter",
-    "link": "https://www.nu.nl/film/6419311/een-nagebouwd-hogwarts-en-robotdieren-zo-pakt-hbo-uit-met-harry-potter.html",
-    "samenvatting": "HBO heeft kosten noch moeite gespaard voor de nieuwe Harry Potter-serie. Op de gigantische set bij Londen werken dagelijks honderden mensen aan de nieuwe verfilming van de boeken over de jonge tovenaar. NU.nl nam een kijkje achter de schermen.",
-    "datum": "2026-12-12T18:01:24.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/qzzxjl5ac0xi_sqr256/834/0/1688/1688/een-nagebouwd-hogwarts-en-robotdieren-zo-pakt-hbo-uit-met-harry-potter.jpg"
-   },
-   {
-    "titel": "The Voice Kids terug op de buis: jonge kijkers moeten de weg nog vinden",
-    "normalized": "the voice kids terug op de buis jonge kijkers moeten de weg nog vinden",
-    "link": "https://www.rtl.nl/boulevard/video/3ec4916a-edf6-43ff-b666-b27a7c6cb029/voice-kids-terug-op-de-buis-jonge-kijkers",
-    "samenvatting": "Het comebackseizoen van 'The Voice Kids' is in volle gang en de allerlaatste blind auditions hebben de lat nóg een stuk hoger gelegd. De jonge talenten zingen de sterren van de hemel en proberen de coaches van hun stoel te blazen.",
-    "datum": "2026-12-12T17:56:43.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=3ec4916a-edf6-43ff-b666-b27a7c6cb029"
-   },
-   {
-    "titel": "Inwoners weggeslingerd door enorme explosie in Servië: 'Ben nog steeds in shock'",
-    "normalized": "inwoners weggeslingerd door enorme explosie in servie ben nog steeds in shock",
-    "link": "https://nos.nl/l/2643531",
-    "samenvatting": "In de Servische plaats Baric wordt steeds meer duidelijk over de omvang van de schade na de explosies van afgelopen nacht. Door de ontploffingen en brand in munitiefabriek Prva Iskra kwamen zeker elf mensen om het leven, onder wie een brandweerman. Meer dan 1770 mensen raakten gewond. De munitiefabr",
-    "datum": "2026-12-12T17:55:36.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/9/M/4/p/B/VReWEKmDPb745zyui1LbCSCf35ZBgktCwwWThr9/3x91x3120x1755-1024x576.webp"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Baby'tje gered uit buik dode moeder na Israëlische luchtaanval in Gaza",
+    "normalized": "baby tje gered uit buik dode moeder na israelische luchtaanval in gaza",
+    "link": "https://nos.nl/l/2643572",
+    "samenvatting": "In Gaza is een baby'tje via een keizersnede uit de buik van zijn dode moeder gered. Dat vertellen dokters in Gaza aan persbureau Reuters. De ouders van het kindje werden gedood door een Israëlische luchtaanval. Afgelopen nacht kwam het jongetje ter wereld via een spoedkeizersnede in het Nasser-zieke",
+    "datum": "2026-12-12T22:14:51.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/7/x/w/R/1/NEj9RBvxyTF2sSrQL5VG7vCixDgSKBjPXPJ4dgG/8x270x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Nieuwe oudste mens ter wereld (116) maakte wereldoorlogen en corona mee",
     "normalized": "nieuwe oudste mens ter wereld 116 maakte wereldoorlogen en corona mee",
     "link": "https://www.nu.nl/opmerkelijk/6419686/nieuwe-oudste-mens-ter-wereld-116-maakte-wereldoorlogen-en-corona-mee.html",
@@ -573,15 +582,6 @@
     "datum": "2026-12-12T19:53:49.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/7/p/w/h/T/xeytUFUzK6NN9aTnrqmFHQzQ1N5ZsXobGRNyAkH/8x2x3568x2007-1024x576.webp"
-   },
-   {
-    "titel": "Baby gered uit buik van moeder die omkwam bij Israëlische luchtaanval in Gaza",
-    "normalized": "baby gered uit buik van moeder die omkwam bij israelische luchtaanval in gaza",
-    "link": "https://www.nu.nl/midden-oostenconflict/6419684/baby-gered-uit-buik-van-moeder-die-omkwam-bij-israelische-luchtaanval-in-gaza.html",
-    "samenvatting": "Artsen in Gaza zeggen dat ze een baby via een keizersnede ter wereld hebben gebracht nadat de zwangere moeder en haar man waren gedood bij een Israëlische luchtaanval. De baby heeft volgens de artsen een steekwond in de rug door granaatscherven.",
-    "datum": "2026-12-12T19:49:47.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/8vxxspdajd6f_sqr256/1728/0/5338/5338/baby-gered-uit-buik-van-moeder-die-omkwam-bij-israelische-luchtaanval-in-gaza.jpg"
    },
    {
     "titel": "Trump zet handtekening onder voorstel om shutdown af te wenden",
@@ -1029,13 +1029,13 @@
     "foto": "https://images.nu.nl/m/sf3xj6yakqu8_sqr256/405/0/1063/1063/soms-verlang-ik-terug-naar-de-domme-apps-zoals-het-glaasje-bier.jpg"
    },
    {
-    "titel": "Beursgang ChatGPT-moederbedrijf OpenAI mogelijk in eerste helft 2027",
-    "normalized": "beursgang chatgpt moederbedrijf openai mogelijk in eerste helft 2027",
-    "link": "https://www.nu.nl/economie/6419635/beursgang-chatgpt-moederbedrijf-openai-mogelijk-in-eerste-helft-2027.html",
+    "titel": "ChatGPT-moederbedrijf OpenAI mogelijk in eerste helft 2027 naar beurs New York",
+    "normalized": "chatgpt moederbedrijf openai mogelijk in eerste helft 2027 naar beurs new york",
+    "link": "https://www.nu.nl/economie/6419635/chatgpt-moederbedrijf-openai-mogelijk-in-eerste-helft-2027-naar-beurs-new-york.html",
     "samenvatting": "OpenAI, het moederbedrijf van ChatGPT, is van plan in de eerste helft van volgend jaar naar de aandelenbeurs in New York te gaan, meldt zakensite Business Insider op basis van bronnen.",
     "datum": "2026-12-12T09:40:46.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/np5xvh5afb2f_sqr256/48/0/768/768/beursgang-chatgpt-moederbedrijf-openai-mogelijk-in-eerste-helft-2027.jpg"
+    "foto": "https://images.nu.nl/m/np5xvh5afb2f_sqr256/48/0/768/768/chatgpt-moederbedrijf-openai-mogelijk-in-eerste-helft-2027-naar-beurs-new-york.jpg"
    },
    {
     "titel": "Trumps dreigementen kunnen weer in ijskast, mits hijzelf shutdown wil afwenden",
@@ -1274,6 +1274,33 @@
   ],
   "sport": [
    {
+    "titel": "Beau Greaves stunt tegen James Wade en wint als tweede vrouw ooit op WK darts",
+    "normalized": "beau greaves stunt tegen james wade en wint als tweede vrouw ooit op wk darts",
+    "link": "https://www.nu.nl/darts/6419693/beau-greaves-stunt-tegen-james-wade-en-wint-als-tweede-vrouw-ooit-op-wk-darts.html",
+    "samenvatting": "Beau Greaves heeft zaterdag voor een stunt gezorgd op het WK darts. De beste vrouwelijke darter versloeg in de eerste ronde James Wade, de nummer acht van de wereld, met 3-0 in sets.",
+    "datum": "2026-12-12T22:09:10.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/snvx9ica7iam_sqr256/1074/0/4572/4572/beau-greaves-stunt-tegen-james-wade-en-wint-als-tweede-vrouw-ooit-op-wk-darts.jpg"
+   },
+   {
+    "titel": "Door norovirus geplaagd Excelsior kent geen enkel probleem met PEC Zwolle: 0-2",
+    "normalized": "door norovirus geplaagd excelsior kent geen enkel probleem met pec zwolle 0 2",
+    "link": "https://nos.nl/l/2643568",
+    "samenvatting": "Met een meer dan verdiende 0-2 zege op PEC Zwolle heeft Excelsior zaterdag een dikke streep gezet onder een week die in het teken stond van het norovirus dat rondwaarde in de selectie van de Rotterdammers. Excelsior begon het duel met PEC Zwolle zonder aanvaller David Garden (dit seizoen goed voor d",
+    "datum": "2026-12-12T22:01:05.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/C/a/H/A/W/PNxBHP2bexMewgxkVxAZ5RLT8pgS9SkiBbKYX6p/146x377x3536x1989-1024x576.webp"
+   },
+   {
+    "titel": "Door virus geteisterd Excelsior wint verrassend bij PEC Zwolle",
+    "normalized": "door virus geteisterd excelsior wint verrassend bij pec zwolle",
+    "link": "https://www.nu.nl/voetbal/6419692/door-virus-geteisterd-excelsior-wint-verrassend-bij-pec-zwolle.html",
+    "samenvatting": "Het door het norovirus geteisterde Excelsior heeft zaterdag een verrassende zege geboekt in het Eredivisie-duel met PEC Zwolle. Meerdere spelers en ook trainer Ruben den Uil ontbraken in het MAC3PARK Stadion, maar desondanks wonnen de bezoekers met 0-2.",
+    "datum": "2026-12-12T21:58:21.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/pjyxkyiawwb0_sqr256/2190/424/3576/3576/door-virus-geteisterd-excelsior-wint-verrassend-bij-pec-zwolle.jpg"
+   },
+   {
     "titel": "Nijeboer en Schoon naar halve finales in Brazilië bij opening beachvolleybalseizoen",
     "normalized": "nijeboer en schoon naar halve finales in brazilie bij opening beachvolleybalseizoen",
     "link": "https://nos.nl/l/2643563",
@@ -1499,13 +1526,13 @@
     "foto": "https://images.nu.nl/m/kv8xw8za65vz_sqr256/955/0/2359/2359/groenewoud-en-beune-pakken-zilver-en-brons-achter-wiklund-op-3000-meter.jpg"
    },
    {
-    "titel": "Live | Eredivisie | Door virus geteisterd Excelsior op weg naar verrassende zege",
-    "normalized": "live eredivisie door virus geteisterd excelsior op weg naar verrassende zege",
-    "link": "https://www.nu.nl/voetbal/6419660/eredivisie-door-virus-geteisterd-excelsior-op-weg-naar-verrassende-zege.html",
+    "titel": "Live | Eredivisie | Reacties na zeges Excelsior, Heerenveen en FC Utrecht",
+    "normalized": "live eredivisie reacties na zeges excelsior heerenveen en fc utrecht",
+    "link": "https://www.nu.nl/voetbal/6419660/eredivisie-reacties-na-zeges-excelsior-heerenveen-en-fc-utrecht.html",
     "samenvatting": "Welkom bij dit liveblog. Mijn naam is Bram Schutte en ik houd je vandaag op de hoogte van al het Eredivisie-voetbal. Veel plezier!",
     "datum": "2026-12-12T15:01:23.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/wvaxfniagfoi_sqr256/414/395/3605/3605/eredivisie-door-virus-geteisterd-excelsior-op-weg-naar-verrassende-zege.jpg"
+    "foto": "https://images.nu.nl/m/j0tx97uaea7k_sqr256/1492/6/5754/5754/eredivisie-reacties-na-zeges-excelsior-heerenveen-en-fc-utrecht.jpg"
    },
    {
     "titel": "'PSV verhoogt bod op De Bruyne, toptransfer lijkt dichtbij'",
@@ -1515,33 +1542,6 @@
     "datum": "2026-12-12T14:51:12.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/8/r/B/m/P/d3NKUUP57KjLB9RLvWpkQfYwxVSF1q2whgXHC5f/6x137x3008x1692-1024x576.webp"
-   },
-   {
-    "titel": "Nuis pakt 99ste wereldbekermedaille, bietensap 'nekt' Bosker op vijf kilometer",
-    "normalized": "nuis pakt 99ste wereldbekermedaille bietensap nekt bosker op vijf kilometer",
-    "link": "https://nos.nl/l/2643496",
-    "samenvatting": "Kjeld Nuis heeft zaterdag wel zijn wereldbekermedaille veroverd in Stavanger. Waar het vrijdag op de 1.500 meter net niet lukte, pakte de 37-jarige Nuis op de 1.000 meter de 99ste wereldbekermedaille (35 keer goud, 35 keer zilver en 29 keer brons) uit zijn carrière. \"Naar deze rondjes was ik op zoek",
-    "datum": "2026-12-12T14:26:50.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/E/a/G/X/f/VkHKFtSVvqQkNUZvm1WVFKFcBqqwmrAUe9XJ1ue/2x1x1840x1035-1024x576.webp"
-   },
-   {
-    "titel": "Daleman en Kok grijpen medaille op 1.000 meter, brons Nuis achter Ning en Stolz",
-    "normalized": "daleman en kok grijpen medaille op 1 000 meter brons nuis achter ning en stolz",
-    "link": "https://www.nu.nl/schaatsen/6419656/daleman-en-kok-grijpen-medaille-op-1000-meter-brons-nuis-achter-ning-en-stolz.html",
-    "samenvatting": "Angel Daleman en Femke Kok hebben zaterdag zilver en brons veroverd op de 1.000 meter bij de wereldbeker in Stavanger. Ragne Wiklund pakte voor eigen publiek het goud. Bij de mannen schaatste Kjeld Nuis naar het brons op de 1.000 meter.",
-    "datum": "2026-12-12T13:56:26.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/82fxijmaq083_sqr256/1262/0/3995/3995/daleman-en-kok-grijpen-medaille-op-1000-meter-brons-nuis-achter-ning-en-stolz.jpg"
-   },
-   {
-    "titel": "Inter-speler Bisseck crasht met Lamborghini: 'Gaat in tegen onze normen'",
-    "normalized": "inter speler bisseck crasht met lamborghini gaat in tegen onze normen",
-    "link": "https://www.nu.nl/voetbal/6419654/inter-speler-bisseck-crasht-met-lamborghini-gaat-in-tegen-onze-normen.html",
-    "samenvatting": "Internazionale-verdediger Yann Bisseck is in de nacht van vrijdag op zaterdag betrokken geraakt bij een auto-ongeluk in Milaan. De Duitser verloor door zijn hoge snelheid de controle over zijn Lamborghini Urus en crashte tegen een lantaarnpaal. Inter is niet te spreken over het incident.",
-    "datum": "2026-12-12T13:55:33.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/x6vx7nqaxvi8_sqr256/905/0/2631/2631/inter-speler-bisseck-crasht-met-lamborghini-gaat-in-tegen-onze-normen.jpg"
    }
   ],
   "cultuur": [
@@ -1910,11 +1910,11 @@
   ],
   "zeeland": [
    {
-    "titel": "Manouk (29) verloor haar ouders en broer: ‘Ik zorgde voor alles en iedereen, maar niet voor mezelf’",
-    "normalized": "manouk 29 verloor haar ouders en broer ik zorgde voor alles en iedereen maar niet voor mezelf",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV1o5Q3ppMUswTHVBVm41MUdxRWpwVHlxTExURVlELXZyNmNMVUwwUlY0MFdDRmZvekk5bmhGZzhIU0NUWDQ0eWttZGJtQWFFMEdNQ3ZKMTZJNWRlaVR5S29JNlUteFgzZ0hlX0c4eWxPd3RpVTR4NkV0eWlwMmYzOU91OGJkdmtWejlMSGxjbWFDS1JCR3Y2eEt0dWhDQzMyOHozeFhrSUxqSVV3anhBRVVvbEVjd05nYk8yWGplUnFUa0N3a1E?oc=5",
+    "titel": "Elektrische microcar op zijkant na botsing met fietser in Zierikzee",
+    "normalized": "elektrische microcar op zijkant na botsing met fietser in zierikzee",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUpOZGNVcVVPZnRJUG9hajNtbVNUTWlnY1ZjNWdhYjNpNTlhMUx6Y09NOGZubUhjVVdQSm44UFJhWXlQSEpWNWtnMHl2MlNLWmtleE84QnFua01XWWJWVC1wODdYVjdYdHB6YUtyMXZzdkZxSkphYWhXWTZ1My1aOHhFWG1nT0FBTHhhbFhTU2VPdTRjcVhxcHk4eWVxQW4weVNIVGdpRU9VZw?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-12T18:30:08.000Z",
+    "datum": "2026-12-12T19:34:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1924,6 +1924,15 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNTFTOHYxYlVzQzNxNWotTURjODF1Mnl1UXBSbU15UWlsSWNCSUdxYWpQeFctZkFFdnRtUERXZ1NMekRObU5xYzFoOTZlZHRKUC1yT2dWeUJsZENkMUhpYm1MMlpWMkl0ajI5SVNxeVpINVZWNnFJS2tHRmRpWVp2LUNTQ2pKRWNhTWVxT1VuUDhuTktEbUhMdEpOUlBRYUdsMjdMUDhoRHZKZXdPMU1JUVN3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-12T18:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Automobilist aangehouden na ongeval bij rotonde in Zaamslag",
+    "normalized": "automobilist aangehouden na ongeval bij rotonde in zaamslag",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUFRhSldwbHNGQThGdnZDaUM3aTdCSjg0aTR2QnRMdDlOYmt5WnYxbmVIQm1uTWFNMzJxWXlkZ29qaklPZ05zYzN6aFkzWkNiVGtydTdLU0ZEWTFzZ0sweGtIazh0WjlkdGhoRzJNZGlneUdvOUdobWF2ZVhGU1FzVFpvVm42WVRnQnI0dGF0elM3c1ZYY0NabVllMVU5M28?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-12T18:29:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1955,11 +1964,11 @@
     "foto": ""
    },
    {
-    "titel": "Hulst straalt bij de start van het kerstseizoen: ‘Het lichtje staat symbool voor hoop’",
-    "normalized": "hulst straalt bij de start van het kerstseizoen het lichtje staat symbool voor hoop",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONFQweFZ3aG1FSEh2R0lZbVBHOHB6U3dvNE4xeHJKZXpYajB0VktJcGRsUF9NZmszWjdfb1BIdmhqQmt1Nk1tbDd1Mk5rVWZ4UDBpaGFIcFVPLXVvNkRVRlVwenlqRU9wbkJiSDc4djYwem9RX3BxQzRVTzFUWmxkWmVzcHdrNTFlM0RiRnhPaDE4dG1tZGxwQm9iT3RfamVRcjZqZjZVbVJkQ0diOW1yMG9TY0dWMFp4X2c?oc=5",
+    "titel": "Premier België vraagt ontslag na vruchteloze begrotingsgesprekken",
+    "normalized": "premier belgie vraagt ontslag na vruchteloze begrotingsgesprekken",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa3lVMGR4WnNFYUNyR0VSbnRybkhxRjZma3BRT1dLazVrcS05VWczajMwcGlzYzEzVXV2dU9US2NYdDNVNlpvbjRYOUFUM05HN1EyblNZTWk4WmtGM1FjM1hsbUJSbXA1cVpJblJoWGFJbmpPV1RhN1BraWI1Z3hTVzhvNVBCTzRvMjRaTXR0X1dIUDN6R3UwUkk4UUkyVEE?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-12T14:00:15.000Z",
+    "datum": "2026-12-12T13:33:46.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1982,11 +1991,29 @@
     "foto": ""
    },
    {
+    "titel": "Eigenaren van Hotel &amp; Brasserie Katoen houden elkaar in een miljoenenruzie in de houdgreep",
+    "normalized": "eigenaren van hotel amp brasserie katoen houden elkaar in een miljoenenruzie in de houdgreep",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEZEVjB4WmQ3UkY5alF6Yk12dEpIdEo0S2I4dFNTNVZxQVNZVGJLUmoyUXFFNW5XbVdYWFphSUlHZ09RX0FaVG1UTG85TG5FN0t5OGd5cklKQ2Q4TnFXWDJWSjZJYm1fTWoyZXJiLUZJLVB5SEFUbVNqbDZvcXNzaXZZYWRwVDRHcTZOOXFSZ1kwN3V1UWlScmFldDVIMWw5cENhTldpOVFoSDI0Y0UxSjBlZVlkRngtZGh0eXRrd2lHNUk?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-12T11:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Rotterdamse ambtenaar woont in de grootste villa van de straat in Middelburg - nu is hij verdachte in een fraudezaak",
     "normalized": "rotterdamse ambtenaar woont in de grootste villa van de straat in middelburg nu is hij verdachte in een fraudezaak",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdUVIb1hCVlpFeWg0NnVyNUktd0tSODBpeVMyX0ZrRGxQM180ZndrNTVSNHRHNVF1aFFScWhsZkxTUXZiaHRDc1JLTFJOdFlEaS1oWXRON2tlQzZjMm1RTGFVYUFEXzAyenhnSmdFRnExakxTWlBBLURoY0h5cFplbGRwdzZKRnJqRGZMZGVMZzVFeFAtOGM3bVVCQ0djbDZPalp5Y0J3T2ZubXJraDZQNFllSTVLaXdsR21ON0Y0QXp5bGV5LVFhb19veC16N05yYVZENUp3NlVzUjQ1bF9LbHRWWlJCRWFfd1E?oc=5",
     "samenvatting": "",
     "datum": "2026-12-12T10:30:56.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Belgische regering valt na ontslag premier De Wever door koning",
+    "normalized": "belgische regering valt na ontslag premier de wever door koning",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjVPZ2ktRVkybGQxT0tYWTZFeWUxaFEwNXhxZjVEWmpER1ZIWDZ5S1dtdWhTSndoSlBSaVNfd1F5LUJoRE9zaWpGRGpZTVhFaEwtTG45QkNwS3UxV0toSVpGSFgzcEVaRUhNMXFpaXpzRGJIZFF6ODJCOHY0cUhyZHF3MURPcTlVN3FmTENBYjYzUl9pREUxb01zMzRTWnpvY094Tld3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-12T10:24:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2045,6 +2072,15 @@
     "foto": ""
    },
    {
+    "titel": "Zeeland krijgt twee kerncentrales",
+    "normalized": "zeeland krijgt twee kerncentrales",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pbGFQZ1dyYVZFYURMeHpTamZVOVNLUXgySzhHaGh4MVd6XzVNSDRocnRsNFdUY3JvdXNNajU2OVBkTXRQa3lScm5iUUpaYXFtZWE1MHp4enZhM3B5bmRpa1N1Y0V3emxVak9Rd3M2c2RzcWF0NW1STGZnU2c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T21:47:12.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Nieuwsuur over de kerncentrales in Zeeland",
     "normalized": "nieuwsuur over de kerncentrales in zeeland",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV0l5WXRVZXZVUEV2U3dYUTBvZUplVDhjUTlYU2lCWjVqOXd4cWZ0V3MwOUctOFV1bnVNUlM4X1dOMTJ1OGxveGo2Qi1FUlFiLUstbDd6ZE0xelFPcDdGcWlUNHRiNUpxOVNyNVNyd2ZZU3hFVm02eWV3UDhILWhvSHNUTlVEMTBOVmJMZjhmbw?oc=5",
@@ -2068,6 +2104,24 @@
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUmw1MVNvang5bDhfN2lnMlp2R2txNU9jSFQ4UVNhZXp2dDlIOE96a01HU1ZqZkFJTmN3bUEzbVhHekczT1J2ckV6bXNGR0ZSVFFuQUcwWWpOa2dkUHctWWZSNjVtS1hob2ItMVZfM3hxX0hPbDRCVzN4RlBwVTBkTy1RcVVGVVFRVVc1SEIxcmZJbUFZTGw0cTBxaUlmOUpwdUtxSV9MMUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T19:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Oostburger (23) vrijgesproken van verkrachting van collega bij resort in Nieuwvliet",
+    "normalized": "oostburger 23 vrijgesproken van verkrachting van collega bij resort in nieuwvliet",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU0VEN2RyLVR2c0xZbVRGY3Q4SnZkbzJnckFraDNBV3ktMDh2Q1g2NWdNZHh1TV9iVDlweXdvVDNNMl9XVnRyZm02c0xpWkpLZkpPb2VLR0ZsY1cyZ2dwTTIxeE8tQXpBYndqZTR1dllNelFUbkNHSUluZ1RPV2ZnRllvUWk1eVNUZktseGtiX3p2NVpZb0d4ZFE5WnFXTDZUb1duMFlYSS1mbTFwUWNCYU1sX3k1bG8?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T19:00:42.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Adrie van der Maas kiest voor de liefde, maar dat kost hem zijn wethouderschap",
+    "normalized": "adrie van der maas kiest voor de liefde maar dat kost hem zijn wethouderschap",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTTJkajVpdnp1OVZUTXpKVmJwdHdaMW4wSnAtekVkM2hXV2dyVVlLa1RnU3dZTjlDZERPT3ZZd1A2akNFdmpvU0NjVkZBeXNKQjhQSTczR295V2NKY3hCTVl0R2wzMkRlQ3dFekZIU3k1ZXhQNmFiM1hEcVZ0bHJXWTRtSnRseG9mTnptVF94a0dySTF0X291T3pZSTlnQmo5UU9tTGw4ZE13aWExZ3hWWmJfdkRRSHJUdGdORHJB?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T18:49:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2122,60 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeE83S3REUFJXbnNSbDBJRS1IZGw1R1lkaFFnSWctU1ktVlVKb0d3c3BzZUJxUHg2UmF2ajRVVTZ0VU9xTDVYbEZpc1k2Z2RnRl9JdkZZTkZnYzdfZFNhb2FWQ1RZbXdSdmwtUnp5NWJ4bmZXU1FaMzZDdlNJRGE5S3dnZTNsNjJteERaMVFwUU0xWENZWjZMN2hpUzRfRVpY?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T17:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "11/12 in Nieuwsuur: Zeeland krijgt kerncentrales • Illegale sigaretten • Aanvallen Houthi's op Saudi-Arabië",
-    "normalized": "11 12 in nieuwsuur zeeland krijgt kerncentrales illegale sigaretten aanvallen houthi s op saudi arabie",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX3IyMzEweF80VEUwd3Q3SS0zbF9PN3c3R2Y3cGhpUGdlazF6NExBcHFZRDVham9KWWFSSUd4SHdsTS1UdDRnd0Ftb2ZHQkFoYzU5YWZuMmR1YUlvanFqdjYxRHhTVEEyWHZsd3NRX2VWSkRYY205V0lCUkMyNWREZ2d0bU9kakNYN3RsYVlvbTY4aGM5SG54bC1QVnVaZE9pdW83cjNLU1Q4cGNaREdFX3oycGplcGRFYmRtODE1WFZZSi1saFZOeWFVc2M2eXBwVC14by1aYjlTQ1U?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T16:39:13.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Kabinet bespaart honderden euro's door nieuwe kerncentrales ook in Zeeland te bouwen: \"Daar hebben ze al jodiumpillen\"",
-    "normalized": "kabinet bespaart honderden euro s door nieuwe kerncentrales ook in zeeland te bouwen daar hebben ze al jodiumpillen",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZllxLWRMUlZJTHVQXzJZUUU3THBVbExQcU5KY2pCaWFfTllsWHpFeGNJdTk4WWpOSU5XZTR1TFFlMWhWWDJTLXVJX19rZzBRRm9NZDlveVlYU0s2anBFLWdBcXkzU2hCTGFsd2lQSzlVMFR1QmZUU0kwZnJnUE9fUDN3bnc2dFN6NWMwem1iRFd1azFmXzZ1clhmZ292WF90UFJJWXFxOG51Zw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T16:30:28.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Definitief geen tunnelbakken, maar viaducten op gevaarlijke kruisingen Deltaweg",
-    "normalized": "definitief geen tunnelbakken maar viaducten op gevaarlijke kruisingen deltaweg",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWNtT2RXOGtKYkdBbmw5VzNxc2tmU0s4eFFJOUNxNXN5NUxSOEhjOVlKdm1YdGR3QVRxSDJFTjlKRGJQVGFaaEdPSGNsTERJbWFuaEpSZDF4NWx3S0xaanVwODl4amxMUFlrVFJISWtUampZNl9yOUVVdXRQQWgwUkR5NEhZOERVZEtoazU1emRWVTg5ZzA5Ri1pVFdJelNmVDdzeFdjd1cycVl4blo3bFVn?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T16:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Enzo Knol in ziekenhuis na snowboardongeluk: ‘Pijnlijke, spannende en onzekere dagen’",
-    "normalized": "enzo knol in ziekenhuis na snowboardongeluk pijnlijke spannende en onzekere dagen",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUxXd0hDZjM1SzJxX1hOdlR6MWVicUE3UjFWeU00M3Jqb1NiMEk3NHJzc245czBEVTJzc2ctMTNSY2dNQ2lXMEpYVUt2RW1mdWxsejNaODVvWElJYlJpZFBjUm1mai1lZ1BaOHlxYkItM0tvcFp0OUFCT1h5cEdIYVE4cElCdlJ2RzRYVHBJUm9zNVVZUjhKZDlNMk55T0tQcll1VGdySkZ5bkg0WlBMMjdJbjVudw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T16:21:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Video | Zeeland krijgt nieuwe kerncentrales: hierom kan het miljarden kosten",
-    "normalized": "video zeeland krijgt nieuwe kerncentrales hierom kan het miljarden kosten",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEMycHBTUGlWTkZvdk04UVNrdUY1eVR3blVwY3FvdTJSdWNmRkxSVExSWEhQQVdDWWFPMFl2cEYzUmNKM25rSVk5anlvSFdMVHFXdlJlTXZ6UTRzSnpVc04wU3hSaVJYaHJYRnZNYUhWM29IN2RLc05keGNqYVRSUTBnTnJmb1BfYkdrZzBkWEJCU2tiaXY4Z0xnVVZVeHZrSjg1SnpR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T15:57:36.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Zeeland wil afspraken over impact kerncentrales",
-    "normalized": "zeeland wil afspraken over impact kerncentrales",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORVFWZWFvc3dBZmNqX0dSRVBGb0VheDJzTThFX2g0OEw3MnQyenIyUUlsQ2NhdDA3SWIyd1Jpc1diWHBwY2UzSW1lclRPSjVkTFBGTFF5bmtVSDlKb3lFazR6ZXQyUXp1LUhWSFFzVE9FdXFMbHJPN1dBNFFodVhiMVd0WmtHOW9yeXNVRURNUERZOEU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T14:27:25.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2411,7 +2411,7 @@
    {
     "titel": "Landelijk sober tot in de puntjes: ‘Neptakken en felle kleuren komen er niet in’",
     "normalized": "landelijk sober tot in de puntjes neptakken en felle kleuren komen er niet in",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWE5UYktsRmNlaV9waFBkWlNMNW1mbWN6RW9NWXlWb2Q0bEVNU0ZvWWQzNS1iZHNzUFdHYk45ZXdPaExlTG9kVWxYVXVYVUlXdzAyd0JwWERUUWFlelR3SkEzQ0hEVmdzRWNnc1RrbnpCRUJZcGhpdlpQZmNOOWlfX1RYcnhhMU82NjV6SFJBQk85Z0xuNFR1T1hxMncwV21hVkhGSVMybWY2c0FLeTRXWXJVWFM?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmljalMzNlk4QUFnNUJienFwSFpMVzRQcGJYNnJ5b0Jyc0ZoNnBSY0dmYmZjTzMwMWQ3eFA3RjN1TWtic3AyVUt4UEY5ZjJob2diNHJJZDZmVFVEVk8yaG9WYi1zSndZWUVXamVJcGlEWTJKVmVZQnZfM0MwTlRaNnloY29KQlZNLUlob3dFOWxPMXIzekc2YUREbG0zTTBkOVdaaDhibHZ4S3FPeDNpbklGSQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-12T12:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2450,6 +2450,15 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ3lqczNsX0tyejBiNWNXZUJrX3J5VE1BaHd6M1Z1NmszMDVERndQRWZUZWJqckhYSGkwbWJJNEdSUlhDWHcxUmZRRVhIVnJybWFYb1VNa3prY2pRMnAwVEptaEZiOXJYQ3Zob041TUh4Z1l0dTdkay1WSFozWmVsVGYtU3EtV3dJTnZWNTl2bWpBbUtLaml4NVpOSjZSRlY0R2RpSkZB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T17:44:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Actiegroep ziet kerncentrales nog niet snel in Zeeland staan",
+    "normalized": "actiegroep ziet kerncentrales nog niet snel in zeeland staan",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZFI4T09CNEF2alItS0pad0JMVnFkd0p6VGI5bWpMNUxHQ1RtcUhfUDZQUWlTb25TS2x3b1lDRldWMGlXSUtvYnhrQjZVN2RhNFFlV25DNDY5Mm1aa2NTODkteUpLbldGbzZLU1B5cDJwTWdWdjVxUllGa19GblZVNkxhMllHaEJDRVJQU29RTmRQWmhPZzFZWjFDTWhFQ0oxZXkyZjZDM2V3OThY?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T12:53:30.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2531,6 +2540,15 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWhnSGE5N0hjdkdKc0F1bTdyQWJqbmpMVmcybTZXZzFWemlvZTdfdG9QMld6R1p6ZmpnTnpQNTd2ajFTM01TeXRVbS1LLW13S2l6azE1UXpqaHFFMmlNLVhicGlpU05fMkRCWlhIUGJMNDhpaGFoX0lVcElDOXAxZWZ1UmlmYk5hSnhjcTNkcnJiSUVqTWwzX21LaHhtREVINU1LcnNvVUh0ZVF5SWNzeVVmMnBlaDZYZ0VpcFpDY2dSUHdvSzVkbU5BOA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-10T06:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "'Waarom moet het weer Zeeland zijn?', reacties over kerncentrales in Biervliet",
+    "normalized": "waarom moet het weer zeeland zijn reacties over kerncentrales in biervliet",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTXN1SjJSWnZaOHpZcmJJbDlqR2VfZWNlR1Ffb3F2N1hVNEFTTmNYbzE4N0ZJRDBNMV80UVp0MVMycmxqQ2FpNFFRZUhHc3pFY0hnVU9fV2gtbnFOaVRYYnRDbTdLU0J5eGtVYlBzcEsybExoZXlKQkl6d1dmQXFXRE1iNFdjR3d5THRRbzhSWkNrd1BsRFFkSjV1UlNkcjNVRC1oUF9LQ0tWWjVneF9PRExPLXV6ZkloTFNN?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-09T17:29:54.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2634,6 +2652,15 @@
     "foto": ""
    },
    {
+    "titel": "Rubriek Bevelands Heem: Molen Nooit Gedacht",
+    "normalized": "rubriek bevelands heem molen nooit gedacht",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUV9rbG1wYlBHekVKNDJTOGJZenRqcTliMlVmTzdWLW43dXBUMjNmYV82SElMVFR3YWdHMWdVWDB0TU5zQU9TakpMZFBlLVBkQjBndWVzR1Y4OWRCSDh3WEJ3QkRWc1ZDQVJ6bTUydHNQN2hpZkFJZUdEQkJiTkM3WDBVYk1Gdmt1UjhFY0JoNGo3Rmd1d19zbg?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-06T11:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Pien Vroonland ontvangt Zeeland Refinery Cultuurprijs",
     "normalized": "pien vroonland ontvangt zeeland refinery cultuurprijs",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWlZ1X3NUV2puQmhHUTZDN19rZGdwLVBwUm9MUVlRNEtSWnVLTlJhMUNvcWlGMXF1U1h6djM4UFhIdzVBVnpNWUZkSXlGaVFzZFZSSWlJYmZDSW5zenhWOG9jSGJqbEowZ0VENUFUazM0dUNOVExYaUhGX19MMW16Y0w2QkVVaVpoS1lKRWtBeTB0b2RYMndCbWVhTl9kbEVXZWd0cFNQTQ?oc=5",
@@ -2648,33 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2dwYjVfRVoxdThnR09qUEFzZGk1MEkwTlllcThmUmZpN2RFcVJ1MHB3OTM1U0RQVWpkM3VrdXpEejd5ZVBsSWhhR0JYbzVsQ3VlX1AzT1VKeEhReG5lZVU4a2hXVlpuNlN1V3dQRjljR3lLTW9fMjhvYjRjRDRLSkFJblFKMkl3Vy14dVV0X0dmTU5ibzlYczByWEphaUlLemppTHF3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Afgelopen week 15 meldingen van de gemeente over bouw, bomenkap en horeca in Borsele",
-    "normalized": "afgelopen week 15 meldingen van de gemeente over bouw bomenkap en horeca in borsele",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWEVzdVY0YkZpc3pOdW14Y1pPZGI0V0hjU3pTb2VZYXNCV2xCdDlzcGp5ZFVRcXU1ZEhJNlBaZ3Y4SHZUdllxMmk0eUJ0dGxCeFQzSEhDR05TQWpzUWRVcWlIQV9PNnhyVjFqalVkdDdyazhrcEU3SVA0N0lHR09GT0FKNkpvTlEwTHRORXB6UklKTkk1emtqSkZpRVU5MlNNY2tObEQ0N2tGcFhFVW1sWThsUE1oeGtOVl95eg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Pien Vroonland wint Cultuurprijs Borsele: 'Dit geeft echt een boost'",
-    "normalized": "pien vroonland wint cultuurprijs borsele dit geeft echt een boost",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVTFaWEFCRFFRM2NEaktFZ1FoTnBLRThZNl9QUjMxVFFiOXdZM3psWGt4LUxvU2l0WGtfbjJLM2ZQbUllY0NYazRJZEpodmZBNGZGLUxwQTZIT3pmSkp5M2YzS3J0OTRhSVZLUi1HX0JSR3A5U3BGN0pxenV0ZUVWX0xrRkNhWEpwQmZtWWt1bXVVV256aTZLQVNIQ2ZTRzR4MWdaaGJJUmFNT1ByODVr?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-01T21:27:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Inwoners gemeente Borsele kunnen zaterdag bestelde boompjes van uitdeelactie ophalen in Heinkenszand",
-    "normalized": "inwoners gemeente borsele kunnen zaterdag bestelde boompjes van uitdeelactie ophalen in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLUtfbXdqTTl6cVNNX1pnSk41ME5kM1N3VnRyU1pDaEZsYzd3YU9PQWY3enhXMlVFQ1UzYnBUUDBSMEI1czVnNW5WSklRaE4tdEdHZDdnQWQxY09PYnAyRUowaXBJMjhmZGp6Y1VmUWFGbjdlYVdUSmpKTGN0ZV9RSllyX3M0Y1FlUTRuc0ZqN0NjLUl3eFU0NnZmaldXb2dKOUhJTzR1YXo2OE1DdExxdkIyU0dQT2oxUEhxaGg4WXFkbHNwblQyNVI1OXVPa1hLblJV?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-01T14:20:58.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2721,7 +2721,7 @@
     "normalized": "kwadendamme verwelkomt wereldvredesvlam",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcS03RjRjelpIRkx2LVhnanU3alE4bWtTczRmZ2hyaC1hN3ZkMzlqOEphRmIyUU55T05ZN1J4dmYtWldqRWUybHZGTWFxU29tbEhRR284aGV0UXllNG43d21GbEpfX0FTX2dLcEVIVFk3NkQ4WXZpdkl4X1BQaGVhLU1LU1lGaFlvZGxGZHgtTnl0UmNx?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-24T17:05:00.000Z",
+    "datum": "2026-11-24T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
