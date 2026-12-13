@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-13T03:21:08.061Z",
+ "gegenereerd": "2026-12-13T03:46:34.667Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Scott Patterson doet mee aan Gilmore Girls-docu",
+    "normalized": "scott patterson doet mee aan gilmore girls docu",
+    "link": "https://www.rtl.nl/boulevard/artikel/5670327/scott-patterson-doet-mee-aan-gilmore-girls-docu",
+    "samenvatting": "Acteur Scott Patterson doet mee met de aankomende documentaire over de serie Gilmore Girls. De interviews met Patterson, die de rol van Luke Danes speelt in de serie, zijn al opgenomen, vertelt de acteur in een interview met The Hollywood Reporter.",
+    "datum": "2026-12-13T03:34:00.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP121226123-1.jpg?itok=sgJAgJQT&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Vermoedelijk sabotage op nieuwe treinverbinding met Duitsland: flinke vertraging",
     "normalized": "vermoedelijk sabotage op nieuwe treinverbinding met duitsland flinke vertraging",
@@ -67,13 +76,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP121226121-1.jpg?itok=xDxX1d5i&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Beau Greaves stunt tegen James Wade en wint als tweede vrouw ooit op WK darts",
-    "normalized": "beau greaves stunt tegen james wade en wint als tweede vrouw ooit op wk darts",
-    "link": "https://www.nu.nl/darts/6419693/beau-greaves-stunt-tegen-james-wade-en-wint-als-tweede-vrouw-ooit-op-wk-darts.html",
-    "samenvatting": "Beau Greaves heeft zaterdag voor een stunt gezorgd op het WK darts. De beste vrouwelijke darter versloeg in de eerste ronde James Wade, de nummer acht van de wereld, met 3-0 in sets.",
+    "titel": "Beau Greaves stunt tegen Wade en wint als tweede vrouw ooit op WK darts",
+    "normalized": "beau greaves stunt tegen wade en wint als tweede vrouw ooit op wk darts",
+    "link": "https://www.nu.nl/darts/6419693/beau-greaves-stunt-tegen-wade-en-wint-als-tweede-vrouw-ooit-op-wk-darts.html",
+    "samenvatting": "Beau Greaves heeft zaterdag voor een stunt gezorgd op het WK darts in Londen. De beste vrouwelijke darter versloeg in de eerste ronde James Wade, de nummer acht van de wereld, met 3-0 in sets.",
     "datum": "2026-12-12T22:09:10.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/snvx9ica7iam_sqr256/1074/0/4572/4572/beau-greaves-stunt-tegen-james-wade-en-wint-als-tweede-vrouw-ooit-op-wk-darts.jpg"
+    "foto": "https://images.nu.nl/m/snvx9ica7iam_sqr256/1074/0/4572/4572/beau-greaves-stunt-tegen-wade-en-wint-als-tweede-vrouw-ooit-op-wk-darts.jpg"
    },
    {
     "titel": "Excelsior boekt bij PEC Zwolle derde competitiezege op rij",
@@ -263,15 +272,6 @@
     "datum": "2026-12-12T19:13:35.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/12/ANP-569754158.jpg?itok=NARhdcFk&amp;offsetX=102&amp;offsetY=302&amp;cropWidth=1739&amp;cropHeight=978&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "161 containers en 41.000 banen: Tomorrowland nu ook in Thailand",
-    "normalized": "161 containers en 41 000 banen tomorrowland nu ook in thailand",
-    "link": "https://www.rtl.nl/nieuws/buitenland/video/0c809034-1245-4648-95ac-0370a7efea60/tomorrowland-thailand-azie-festival",
-    "samenvatting": "Thailand biedt dit weekend even plaats aan de grootste dansvloer ter wereld. Het Belgische Tomorrowland organiseert er voor het eerst een Aziatische editie van het festival.",
-    "datum": "2026-12-12T18:54:03.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=0c809034-1245-4648-95ac-0370a7efea60"
    }
   ],
   "binnenland": [
@@ -306,7 +306,7 @@
     "titel": "Na ruim 40 uur hebben alle huishoudens in Raalte weer stroom",
     "normalized": "na ruim 40 uur hebben alle huishoudens in raalte weer stroom",
     "link": "https://www.nu.nl/binnenland/6419687/na-ruim-40-uur-hebben-alle-huishoudens-in-raalte-weer-stroom.html",
-    "samenvatting": "De stroomstoring in Raalte is verholpen, meldt netbeheerder Enexis. De laatste aansluitingen werden zaterdagavond weer aan het elektriciteitsnet verbonden. Sinds vrijdagochtend hadden zo'n 22.000 huishoudens geen stroom meer in de Overijsselse gemeente.",
+    "samenvatting": "De stroomstoring in Raalte is verholpen, meldt netbeheerder Enexis. De laatste adressen werden zaterdagavond weer op het elektriciteitsnet aangesloten. Sinds vrijdagochtend hadden zo'n 22.000 huishoudens geen stroom meer in de Overijsselse gemeente.",
     "datum": "2026-12-12T21:39:20.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/a5ux1yrag4n3_sqr256/1183/4/3996/3996/na-ruim-40-uur-hebben-alle-huishoudens-in-raalte-weer-stroom.jpg"
@@ -2971,6 +2971,15 @@
     "foto": ""
    },
    {
+    "titel": "Sfeervolle foto’s: Lichtjestocht brengt Roosendaal samen",
+    "normalized": "sfeervolle foto s lichtjestocht brengt roosendaal samen",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjZuRVk0cVI1eU0yMXJMYmhfWmdXQzBJSEhGSFNNOG9KblROUzAwQW1tRFdpRmRtZnRiakRzRmp0SmY1WkVLV3lUSkZnRTNoR1l5WDB3NngzVFl5dDFwQ19DeXU2Y0hCZWY3U25FeG94OUZwd0d1SURBQlZIOThmM2hLYUtnX1BCTGpEM0lSQkJmem1jSDdXenh0eXVTeHFSV3c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-12T11:06:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Patrick (65) vond 20 jaar geleden baby in station van Essen: “Wat is er van Jasper geworden? Ik blijf het me al die jaren afvragen”",
     "normalized": "patrick 65 vond 20 jaar geleden baby in station van essen wat is er van jasper geworden ik blijf het me al die jaren afvragen",
     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUG9hbnVaTWN0WlJUbEFyVXlfckdnOFpMZ1RQMDNPbkJ2NWNtU1hmVGRSSGZfSTZtc2s2elJlNkpRZ1l2VlNZTkRSd2NGMk9NdHh5elMwSVNhdXdOLWhITWMySUZpNUlKWHNiczFBTWFibEpUX0wxdXRHeG1ZRG5Odk4tZXlxUy14bzExZnBHOVVTX09TRXZJTDNTY1hZVlN0dlFodXNseVlTUVVsZ2hURXpISnhUcDRQUjdJOEJCbW5qQm1XMmZQNlRUaTNJWjFrcC1kZEJaek9IQ2RodUdpZDgtYWpLTmhrRVZEUC0tY0JlYTA5Z05nYXV2cmtnSlU?oc=5",
@@ -3061,6 +3070,15 @@
     "foto": ""
    },
    {
+    "titel": "Wethouder Evelien van der Star voorgedragen als burgemeester van Rucphen",
+    "normalized": "wethouder evelien van der star voorgedragen als burgemeester van rucphen",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVDI2dEpIVTEwS3pTUTJwZF9mcEV6eFpMb1JVZ2M1cGpta0JvWDlhbk9xMXQtVGU3TENNNXZ0OXByNVN6RzlHSVVyRVF3c1ZlWFAxbGRlWXRObFFmOXZ6eTZaVTZ1VEUxaTE3ZU50X2RTeGQ4RXlzdGYwOGZYTkRDMFpaNy0tZWlkS2luTGdVaFlqYzlsbHRNcTNldktGSklneVhCeHgtWkZ3dw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T07:53:15.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Waterstoring rond de Bulkenaarsestraat in Roosendaal",
     "normalized": "waterstoring rond de bulkenaarsestraat in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamhkV0tqREdiS3h3RGxGWkFFa3J3Wm5CS1lseTgzSUtZM3J5MmNNcm5sTGpLN1lmYmstQkk3S2lMak9VNVJjS2RMRE95MkdpYVRYVzZSR0J1aXc4Sk1Lcmd4QTZSWWJxb1Y5QVpXZEdjRkZ1bEp0OGVXMnl1bXQyaUNWQUdPalN1VUl3ZmtYdC1vSm81WmNPbkxJd1U?oc=5",
@@ -3117,7 +3135,7 @@
    {
     "titel": "Curieus Essen verstopt 150 kerstballen in vijf wijken: winterse zoektocht keert terug",
     "normalized": "curieus essen verstopt 150 kerstballen in vijf wijken winterse zoektocht keert terug",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdi16M18zY3JJV2dpbVVWY3FpZUNaanJVZXU2Y2Nid1NTTGhjS2dZalRiUXdCcFZJeWt1aktUZEhlOW1USHBBSm41SzhQeHA2aVRTRkdqNWNkMVVWS2RYYjFEb3FTQmg3cGY2d2ExNkZIcW42d2pKb1FULUhDOV9NeWhCckYxY0pOU1Y5a01lcTRabHJhUldPNlhmNjdiUlZneERjOExTZlhOemlDaktqRWp4STNtWk52R29XcGYtalc5dw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONmo2bTdoUkxTMTVoSUNWeElQeThsMjVsd2Qtai0zeUNkaFJiNlNlM290d2pfOHg3a1B4RlVGRlZCZ2VBYXdMSjNaZmdTcjRjNnNRa0J1RXZYNHgxMThUQXRKMTVFdXRYbFdIWVhlZDVQM0REMFJSTHFSdDl5cmtZX2JCR0dnbnJtcUh3TFRXVTJJWjNjMnVBdVd4ZDVtUk1FcDV3OTJydlMycERhbGhVR3dWZmp3aFBnNThoXzltVFE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-10T16:39:43.000Z",
     "bron": "Google Nieuws",
@@ -3201,24 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNHk1VmhxeUxfRWhwdVIzWjNBZVF5emVtc0VyVFZHVEFLaGZFSnRsTkFrOHlNWk41emNkcEZRQVJoYWJlM2E0THJnV1pWSmd4c0hPMTRzUGItdXk5cXBYOGZfR2lWNklneGkzNndxeG96UlFBVjhQQ1VhYjlfTGdoSXp0cDd0T1NHMTBIM1NNY1VQNzhLcjB3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-10T13:40:47.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Na de BOOS-onthulling neemt awardorganisatie afstand van Charlotte Labee uit Roosendaal vanwege leugens over kanker",
-    "normalized": "na de boos onthulling neemt awardorganisatie afstand van charlotte labee uit roosendaal vanwege leugens over kanker",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPX0NQWERNOHJvRlZjVFcwSjNqV29IRzNZTGVuVUdWOUE0VjRKajJGQlpsLTBKRmZPU3VRUUFRNzNQcWsyaExRUDV4Qm9qSFd3enVoSmR0cWlKNEUzZklQMU1neXU2amNpT1NuMHBNQUFCbzBLekVlMjNaYjZDaDAtdUM5ZWpVdVhQU0JsRC01M1ByM2NubjJtQUJCT1N3M0JvV0pkUHBQOXZDZzUtMWYtbkdxSFRIVDcxaXoyenpBRkI0YV9LRVllQW41QlFYS2ZnRElEcXBRX2xwV3NqNkVxZXZ1M3ZZbTlHWVBDT1dJQUtvQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-10T11:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Donner haalt boeken Charlotte Labee niet uit de schappen na Boos-onthullingen: ‘Het is aan de klant’",
-    "normalized": "donner haalt boeken charlotte labee niet uit de schappen na boos onthullingen het is aan de klant",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVExEU0FuT29zLXlkSzJSTzJOR3ppNFU0ZGJ1bU5mTlg5QmdqVnRZWVVtS3pIVmZfVG9NenRQbFY5S1dfUXY2WWtZeUF1VUtObHJHYm5ab2hpQ29BTnBhNmhMcTlPSVQ1Zmh6cWZCR0pSUVRXUFBfZTFuMlU5STlJUzRONDVhTmo3RGRhcGNOTUtkaWRxOGVxQ0FFbFlTSGVSVThIQWRXaVRZMG1DX2lZcEpaU24xUEZlWGlnMm10ZERZNC10bGlRNnVXdk14ZnROak1oS3lqZ1BKQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-10T11:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
