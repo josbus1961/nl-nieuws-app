@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-13T01:14:16.176Z",
+ "gegenereerd": "2026-12-13T01:39:42.536Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Tarantino heeft moeite met casten van 'echte mannen' in Hollywood",
+    "normalized": "tarantino heeft moeite met casten van echte mannen in hollywood",
+    "link": "https://www.rtl.nl/boulevard/artikel/5670326/tarantino-heeft-moeite-met-casten-van-echte-mannen-hollywood",
+    "samenvatting": "Regisseur en schrijver Quentin Tarantino vindt het moeilijk om \"echte mannen\" te vinden voor de rollen in zijn films. Volgens Tarantino waren daar in de jaren vijftig meer van te vinden, zoals Jim Brown, Charles Bronson en Clint Walker. \"Ik bedoel, dat zijn mannen\", aldus Tarantino in een interview ",
+    "datum": "2026-12-13T01:18:00.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP121226120-1.jpg?itok=o8VMZNm9&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Protesten in Duitsland tegen AfD, demonstranten willen onderzoek verbod partij",
     "normalized": "protesten in duitsland tegen afd demonstranten willen onderzoek verbod partij",
@@ -263,15 +272,6 @@
     "datum": "2026-12-12T18:39:55.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/02/12/ANP-542906343.jpg?itok=de6GFzNQ&amp;offsetX=0&amp;offsetY=40&amp;cropWidth=1998&amp;cropHeight=1124&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Trump zet handtekening onder voorstel om shutdown af te wenden",
-    "normalized": "trump zet handtekening onder voorstel om shutdown af te wenden",
-    "link": "https://www.nu.nl/verkiezingen-vs/6419663/trump-zet-handtekening-onder-voorstel-om-shutdown-af-te-wenden.html",
-    "samenvatting": "President Donald Trump heeft zijn handtekening gezet onder een wetsvoorstel om een shutdown af te wenden. Het voorstel was eerder deze week al door het Huis van Afgevaardigden goedgekeurd en werd vrijdagavond ook in de Senaat aangenomen.",
-    "datum": "2026-12-12T18:32:01.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/5m9x34kadakh_sqr256/294/2/1376/1376/trump-zet-handtekening-onder-voorstel-om-shutdown-af-te-wenden.jpg"
    }
   ],
   "binnenland": [
@@ -279,7 +279,7 @@
     "titel": "Onze soevereiniteit staat op het spel, stelt oud-ASML-topman Peter Wennink",
     "normalized": "onze soevereiniteit staat op het spel stelt oud asml topman peter wennink",
     "link": "https://nos.nl/l/2643578",
-    "samenvatting": "\"Onze soevereiniteit is meer dan ooit in het gedrang.\" Dat zegt voormalig ASLM-topman Peter Wennink in Nieuwsuur , een jaar na de publicatie van zijn rapport over de toekomst van de Nederlandse economie . \"Als ik het rapport nu, één jaar later, opnieuw zou schrijven, dan had ik zelfbeschikking absol",
+    "samenvatting": "\"Onze soevereiniteit is meer dan ooit in het gedrang.\" Dat zegt voormalig ASML-topman Peter Wennink in Nieuwsuur , een jaar na de publicatie van zijn rapport over de toekomst van de Nederlandse economie . \"Als ik het rapport nu, één jaar later, opnieuw zou schrijven, dan had ik zelfbeschikking absol",
     "datum": "2026-12-13T00:51:21.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/3/F/A/A/G/5/muvidapUd3WHa2872TZKX5SNZMNuou6NbEC94Qp/8x271x3984x2241-1024x576.webp"
@@ -297,7 +297,7 @@
     "titel": "Na ruim 40 uur hebben alle huishoudens in Raalte weer stroom",
     "normalized": "na ruim 40 uur hebben alle huishoudens in raalte weer stroom",
     "link": "https://www.nu.nl/binnenland/6419687/na-ruim-40-uur-hebben-alle-huishoudens-in-raalte-weer-stroom.html",
-    "samenvatting": "De stroomstoring in Raalte is verholpen, meldt netbeheerder Enexis. De laatste aansluitingen werden zaterdagavond weer aan het elektriciteitsnet verbonden. Sinds vrijdagochtend hadden zo'n 22.000 huishoudens geen stroom meer in de Overijsselse gemeente.",
+    "samenvatting": "De stroomstoring in Raalte is verholpen, bevestigd netbeheerder Enexis aan NU.nl. De laatste aansluitingen werden zaterdagavond weer aan het elektriciteitsnet verbonden. Sinds vrijdagochtend hadden zo'n 22.000 huishoudens geen stroom meer in de Overijsselse gemeente.",
     "datum": "2026-12-12T21:39:20.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/a5ux1yrag4n3_sqr256/1183/4/3996/3996/na-ruim-40-uur-hebben-alle-huishoudens-in-raalte-weer-stroom.jpg"
@@ -2411,7 +2411,7 @@
    {
     "titel": "Landelijk sober tot in de puntjes: ‘Neptakken en felle kleuren komen er niet in’",
     "normalized": "landelijk sober tot in de puntjes neptakken en felle kleuren komen er niet in",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWE5UYktsRmNlaV9waFBkWlNMNW1mbWN6RW9NWXlWb2Q0bEVNU0ZvWWQzNS1iZHNzUFdHYk45ZXdPaExlTG9kVWxYVXVYVUlXdzAyd0JwWERUUWFlelR3SkEzQ0hEVmdzRWNnc1RrbnpCRUJZcGhpdlpQZmNOOWlfX1RYcnhhMU82NjV6SFJBQk85Z0xuNFR1T1hxMncwV21hVkhGSVMybWY2c0FLeTRXWXJVWFM?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmljalMzNlk4QUFnNUJienFwSFpMVzRQcGJYNnJ5b0Jyc0ZoNnBSY0dmYmZjTzMwMWQ3eFA3RjN1TWtic3AyVUt4UEY5ZjJob2diNHJJZDZmVFVEVk8yaG9WYi1zSndZWUVXamVJcGlEWTJKVmVZQnZfM0MwTlRaNnloY29KQlZNLUlob3dFOWxPMXIzekc2YUREbG0zTTBkOVdaaDhibHZ4S3FPeDNpbklGSQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-12T12:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2553,15 +2553,6 @@
     "foto": ""
    },
    {
-    "titel": "Waterschap schrikt van miljoenenstrop bij aanleg van vispassages: ‘We zijn in een fuik gezwommen’",
-    "normalized": "waterschap schrikt van miljoenenstrop bij aanleg van vispassages we zijn in een fuik gezwommen",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWhnSGE5N0hjdkdKc0F1bTdyQWJqbmpMVmcybTZXZzFWemlvZTdfdG9QMld6R1p6ZmpnTnpQNTd2ajFTM01TeXRVbS1LLW13S2l6azE1UXpqaHFFMmlNLVhicGlpU05fMkRCWlhIUGJMNDhpaGFoX0lVcElDOXAxZWZ1UmlmYk5hSnhjcTNkcnJiSUVqTWwzX21LaHhtREVINU1LcnNvVUh0ZVF5SWNzeVVmMnBlaDZYZ0VpcFpDY2dSUHdvSzVkbU5BOA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-10T06:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "'Waarom moet het weer Zeeland zijn?', reacties over kerncentrales in Biervliet",
     "normalized": "waarom moet het weer zeeland zijn reacties over kerncentrales in biervliet",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTXN1SjJSWnZaOHpZcmJJbDlqR2VfZWNlR1Ffb3F2N1hVNEFTTmNYbzE4N0ZJRDBNMV80UVp0MVMycmxqQ2FpNFFRZUhHc3pFY0hnVU9fV2gtbnFOaVRYYnRDbTdLU0J5eGtVYlBzcEsybExoZXlKQkl6d1dmQXFXRE1iNFdjR3d5THRRbzhSWkNrd1BsRFFkSjV1UlNkcjNVRC1oUF9LQ0tWWjVneF9PRExPLXV6ZkloTFNN?oc=5",
@@ -2612,6 +2603,15 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnlLVkpKOUQ2bjZtYWp1SW9wX2drWkVRN3VsQWRHTXBTc1ZHc3JGcFBaUkJxNnJjazU1bmJaYTdGUW1XOEJrWWJ0bUt1VmVOdVY4TjFVd2w1SE05SzJzMHF1cHlRR1VCRUdwRWE2TEcxUExDaS1oRkxDa2lldVUzMEZrZ1ZqRi01ZzUwQjI5LVpUZ1gwbENIYk8tT25NQ3BHUVpfWGpkODRZaHpmOWFKMDMtbnVBNEpv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T19:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Rubriek De Vermues: Van winterstalling tot lichtjespret",
+    "normalized": "rubriek de vermues van winterstalling tot lichtjespret",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLWRVWnRQXzdpLUY4WW02TmNBZVhxX1QzQ09rQ09Da0lpbm9ESmZqY1lPd3Q0eWN6di1BbGczMFZkMWpxeUxFWXpXWXo4ZDEzTHUyaHNmLWxxQmNaUUJZWUV5ODlZc3UwSjBNblBJcEJmakh4ZXJDUEhFOXpDSzJxa3AxQ3J0LVduQTZ0ZVJ5em5rZUJrc3RFVkVTcnBYRENIWmNHd0xpUlE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T18:48:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2708,6 +2708,15 @@
     "foto": ""
    },
    {
+    "titel": "Eintjeszand en Kwedamme: Borselse plaatsnaamborden worden voorzien van dialect",
+    "normalized": "eintjeszand en kwedamme borselse plaatsnaamborden worden voorzien van dialect",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeURLTDZEZ29sTHF4cTNZRVFTWTJ2LWpVV25XanA1TlVzSHZ2QXNJS04zS05SdnV4WERFd1FON2M5OWc2TDhCclFIOUVuSGd6ekh3TTdhSHNqOWlZSi11YlVnTlZ3OVFqY2NUSTBYWnJPNUJhZllTNHpLY0xRQVVHakRhQ09ZWUJBQ1FYOWZzczRlTUs4QVNDYUNDcUl1Ukc2NlhaNFgtUW9JYnhQaHVzUEVCMA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-28T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Kwadendamme verwelkomt Wereldvredesvlam",
     "normalized": "kwadendamme verwelkomt wereldvredesvlam",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcS03RjRjelpIRkx2LVhnanU3alE4bWtTczRmZ2hyaC1hN3ZkMzlqOEphRmIyUU55T05ZN1J4dmYtWldqRWUybHZGTWFxU29tbEhRR284aGV0UXllNG43d21GbEpfX0FTX2dLcEVIVFk3NkQ4WXZpdkl4X1BQaGVhLU1LU1lGaFlvZGxGZHgtTnl0UmNx?oc=5",
@@ -2717,11 +2726,11 @@
     "foto": ""
    },
    {
-    "titel": "Politie onderzoekt overlijden student (22) uit Kwadendamme in Dronten",
-    "normalized": "politie onderzoekt overlijden student 22 uit kwadendamme in dronten",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYnVRckdjRld4VjJUdGRPSjIzVzdsbVlRZlctNHZqWW1KWmxKcWN0ZlgycU5sRWx2bldhQ0c5b0RZRDdxa0RjOHlkNmZIUUxHcDJMa2dHbVdSLXdxZ1VqM3Y0RGVDQklNQXdGeVlzS1U1ZktZdUZ3T1A4WVBKZ1BkaldLdl83dUVvMlVyTXVKVVYxSlJxR01rTE15Y0hZbzdBSm5OeEhicU5WeVpPUk52ekJB?oc=5",
+    "titel": "Politie onderzoekt overlijden student (22) uit Kwadendamme in Dronten - 112 | BEVELANDEN Nieuws",
+    "normalized": "politie onderzoekt overlijden student 22 uit kwadendamme in dronten 112 bevelanden nieuws",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNelFmVnp6VVNXSlJtcS1uZ1pVeWJoWllza1IwV2tUaXFnMHgxVUYzb2xEakVXYWVVZHVwTDFfOHVyaFFzNjJXdTBfcV9JcmNWSEs4aU1fd2lKRTRHcVlEVm1tOFZpdlhEQUhkeU0yVlJiY2V1WThzNWJNVk1rZmJwZHYyWE9sSlNOV2xMeTlmWUFIdjZjbHg4a0N0b3E?oc=5",
     "samenvatting": "",
-    "datum": "2026-11-20T08:00:00.000Z",
+    "datum": "2026-11-21T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2780,18 +2789,18 @@
     "foto": ""
    },
    {
-    "titel": "Middelbrand op Uithofstraat in Kwadendamme",
-    "normalized": "middelbrand op uithofstraat in kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEo4T2tzUzRKZEM0WG05dTBJcTRDQ2pWZWFmdTFuOEJzMzU1cWIxNnZnLUVwa2pBQ3hXUTBuOUx0NHh4aTNlOE9aZU1HUHZuSXp1ZTdnY1lQMW9peVZkdmszSEVuWWpZTjgzTGthR1pWREF6d2tVbmhmX1BrT3QyRU55OHJ3VG5IMmctYno4STBIU0ZHNUFzZGdVdE54ZkZsV0dzLU5DZ2F5QQ?oc=5",
+    "titel": "Badkamerbrand zorgt voor flinke rookontwikkeling in Kwadendamme",
+    "normalized": "badkamerbrand zorgt voor flinke rookontwikkeling in kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2ZBTHNKVnB5UFVhWW5jZ09zX2lkWU5SaHF1NDhsSHJ6ZjY1QUVJMWpvSWd3aUZBcmVNcjlSZFpVelpLbFVvTnh1UXQtTFdJWWpwemtPdFNaMElDbVpzVTB6YmduSG55ZTNqeUVNMWh2QlNkUjVCUDFPa3Z5NXpxVjU1Z1Q3a0xxR1BNTTY2Z01VTG0xN2FWakFUbzgzSGlhbXMzZA?oc=5",
     "samenvatting": "",
     "datum": "2026-08-18T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Badkamerbrand zorgt voor flinke rookontwikkeling in Kwadendamme",
-    "normalized": "badkamerbrand zorgt voor flinke rookontwikkeling in kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2ZBTHNKVnB5UFVhWW5jZ09zX2lkWU5SaHF1NDhsSHJ6ZjY1QUVJMWpvSWd3aUZBcmVNcjlSZFpVelpLbFVvTnh1UXQtTFdJWWpwemtPdFNaMElDbVpzVTB6YmduSG55ZTNqeUVNMWh2QlNkUjVCUDFPa3Z5NXpxVjU1Z1Q3a0xxR1BNTTY2Z01VTG0xN2FWakFUbzgzSGlhbXMzZA?oc=5",
+    "titel": "Middelbrand op Uithofstraat in Kwadendamme",
+    "normalized": "middelbrand op uithofstraat in kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEo4T2tzUzRKZEM0WG05dTBJcTRDQ2pWZWFmdTFuOEJzMzU1cWIxNnZnLUVwa2pBQ3hXUTBuOUx0NHh4aTNlOE9aZU1HUHZuSXp1ZTdnY1lQMW9peVZkdmszSEVuWWpZTjgzTGthR1pWREF6d2tVbmhmX1BrT3QyRU55OHJ3VG5IMmctYno4STBIU0ZHNUFzZGdVdE54ZkZsV0dzLU5DZ2F5QQ?oc=5",
     "samenvatting": "",
     "datum": "2026-08-18T07:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2807,15 +2816,6 @@
     "foto": ""
    },
    {
-    "titel": "Brandweer redt hond uit brandende woning, Uithofstraat in Kwadendamme",
-    "normalized": "brandweer redt hond uit brandende woning uithofstraat in kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGNJb0paR19LN2thQ1BiZ3gwOXpYRkZha1ZCSzk2NWpuZ3p3RThrNWZCcy03NGkyY1JCTU1kajN5WFdaQmZBVFZoeUppLW45cTJYUFdIdV9Pa0t0eWpIdjMyQldnLUwyRElrWERMY2Vjc2RPLTlDNS1ybjFBc2hRRDNuSTlGNkl2QlE4VEhBUFNiNE9DYmJiVHRXMDVEc0lncVFBYXB1a0NfcWlGVW01bFlsTTJIc20zTlk0cTlNZw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-08-18T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Broers uit Kwadendamme krijgen 30 maanden cel, waarvan 10 voorwaardelijk, na brute wraakactie op verkeerde jongen",
     "normalized": "broers uit kwadendamme krijgen 30 maanden cel waarvan 10 voorwaardelijk na brute wraakactie op verkeerde jongen",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY25aS19qRGlfbk9CczA5MlB2NEYwZ01NMzRXQlN2bjAxMEt1Slg2enhnOFlYUWJZOEdDMmZkYV9EcTY0QkZuVjJ3cDk0bDhtdVYxYVlMekJNUWt2YnFzZ2p6NEdpV09VbU5hWWF0aDBBTlhrazB2cTZKUzRnbGtnNkdaMGpuTzl2M2xRa25NbUpNT0M1QVIxRmM0ZWpOQVM5Y3BjQnhIZEpOQkwxLVZpR1VTbThyMkE4YXY3bFRYbjJUWjdzUWRxeDgxZEJSTlZkS1lHejYxZ3EzajgxTGV5SlotSQ?oc=5",
@@ -2825,18 +2825,18 @@
     "foto": ""
    },
    {
-    "titel": "Grote brand Kerkeboomgaardstraat Kwadendamme",
-    "normalized": "grote brand kerkeboomgaardstraat kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTktTN0FnOUhEeWRiR2Z0aEIzVE5tYzdyd1lyMlJjNTBxVkJzSXc3VjBMLUc3dlFYbktlQ01FZVdzdjdYX3pQd1Q5bzZpWTE2c01aZEpMQVRobHpFUlh1U1NrS0Y0X0l4MWNkcFBBc1JGUkkwbThFcTRYckV1eEFodWZOV19RRmc1eExV?oc=5",
+    "titel": "Grote brand in schuur aan Kerkeboomgaardstraat in Kwadendamme, heg vat ook vlam",
+    "normalized": "grote brand in schuur aan kerkeboomgaardstraat in kwadendamme heg vat ook vlam",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmFlTTlkNWtLWUVNaE5pdlhfa2JhcnRwLVk3alZHMEQySkdMNzFfZ2haYVlfQnZSZ3QyVFFmXzhrVksxSXNic0dDUDdGcktXeGwwNmFoWDJ1RV8tZ2xWMzEwYV9iYzl5VTFRcVAzbVpXSHZSMFM5TkR5WnN3bzF6aXI0RG9kbVJ2ek0xU0R6YkhSQzJKelJGRjBkZTlrbjlYOWc0am84U2NQQ2gwRG9pbkpoanVvWFlSN0NINFRoMVdzLW9Z?oc=5",
     "samenvatting": "",
     "datum": "2026-06-16T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Grote brand in schuur aan Kerkeboomgaardstraat in Kwadendamme, heg vat ook vlam",
-    "normalized": "grote brand in schuur aan kerkeboomgaardstraat in kwadendamme heg vat ook vlam",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmFlTTlkNWtLWUVNaE5pdlhfa2JhcnRwLVk3alZHMEQySkdMNzFfZ2haYVlfQnZSZ3QyVFFmXzhrVksxSXNic0dDUDdGcktXeGwwNmFoWDJ1RV8tZ2xWMzEwYV9iYzl5VTFRcVAzbVpXSHZSMFM5TkR5WnN3bzF6aXI0RG9kbVJ2ek0xU0R6YkhSQzJKelJGRjBkZTlrbjlYOWc0am84U2NQQ2gwRG9pbkpoanVvWFlSN0NINFRoMVdzLW9Z?oc=5",
+    "titel": "Grote brand Kerkeboomgaardstraat Kwadendamme",
+    "normalized": "grote brand kerkeboomgaardstraat kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTktTN0FnOUhEeWRiR2Z0aEIzVE5tYzdyd1lyMlJjNTBxVkJzSXc3VjBMLUc3dlFYbktlQ01FZVdzdjdYX3pQd1Q5bzZpWTE2c01aZEpMQVRobHpFUlh1U1NrS0Y0X0l4MWNkcFBBc1JGUkkwbThFcTRYckV1eEFodWZOV19RRmc1eExV?oc=5",
     "samenvatting": "",
     "datum": "2026-06-16T07:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2924,6 +2924,15 @@
     "foto": ""
    },
    {
+    "titel": "Motorrijder (20) uit Serooskerke verongelukt bij Kwadendamme",
+    "normalized": "motorrijder 20 uit serooskerke verongelukt bij kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUnpEWDB3RXp5eG94VlNBRDFVUzRsOW5xSlpYSVFXaW9aNkhYNzgxbl8tWVZTbnJvN1hkVjlGMFlqTlZJMFc3RmFNeUtTYnVqaGF4YWltek9BQUpfdVF0SzZST2ZiOXBtVFpXQnpuN0k4NlM5Y3o4R1pCajN6V2tLdHNR?oc=5",
+    "samenvatting": "",
+    "datum": "2026-04-19T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Motorrijder omgekomen door botsing bij Kwadendamme",
     "normalized": "motorrijder omgekomen door botsing bij kwadendamme",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNGtLZTdsVkxORlk3ZHlCcjRHNW9xT0xFSWpvOUtRUG5vR0RPSldTaXdUTTF0WGlUT1RzdHV3X3RTR3ZSZWpTaFNDdDJvbjVISXNxMzVSRTRDY2pzd1NLbUt2QmY5RVRQclNtT1VYVjFnREpGbXRiYUV3ei00Ny1Ud1hBV25RekQ4UmhGcDQ1TDY5UzU4Z2VHeUVkbnJhU2tZZXlr?oc=5",
@@ -2936,15 +2945,6 @@
     "titel": "Motorrijder (20) overleden na ongeluk Kwadendamme",
     "normalized": "motorrijder 20 overleden na ongeluk kwadendamme",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcDE2LURMME1ScUVmc041QkNUZjdWb05CTDNEb2g1WFZQR3pZRnpYa2Z6aHZrRGVkWW01REhDZmdBSER6V3o5dUJBb1I3UXAzUnZhTU5TVXNkNG5TYjNNQnYzbXZhWnU0VTNpSS1kVHFMMWJsQ2haRy1qWi1QWDh6bUxCOHRhOTBJYWdaRnVKd2lLTVQwbVBJ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-04-19T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Motorrijder (20) uit Serooskerke verongelukt bij Kwadendamme",
-    "normalized": "motorrijder 20 uit serooskerke verongelukt bij kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUnpEWDB3RXp5eG94VlNBRDFVUzRsOW5xSlpYSVFXaW9aNkhYNzgxbl8tWVZTbnJvN1hkVjlGMFlqTlZJMFc3RmFNeUtTYnVqaGF4YWltek9BQUpfdVF0SzZST2ZiOXBtVFpXQnpuN0k4NlM5Y3o4R1pCajN6V2tLdHNR?oc=5",
     "samenvatting": "",
     "datum": "2026-04-19T07:00:00.000Z",
     "bron": "Google Nieuws",
@@ -3034,6 +3034,15 @@
     "foto": ""
    },
    {
+    "titel": "Ongeval met letsel op Burgemeester Schneiderlaan in Roosendaal",
+    "normalized": "ongeval met letsel op burgemeester schneiderlaan in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcFpjc2xrT0xCMVJVNU1aam1fY3RJOC1zMmhKRzFaRWd1R2hIbW9maG1KNm43QmlZdUxlUjh6ZjJUR2ZNUEtxcjJ0bXRILUZyRDJPNkUwWHNEUjRwRDRlYkpnN3JOSEV3clE2TmhVajVjalJzNm5tNElKUE94VjQ0M0R3ZHp6VUpwVmZWck5FQjJUT21lNXF6SEg2bHFISnBlb0JveFRHckNkOWpnZHNYbWdFVTRBZjBfaHc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T15:52:02.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Politie valt binnen bij drugslab, vrouw (53) uit Roosendaal aangehouden",
     "normalized": "politie valt binnen bij drugslab vrouw 53 uit roosendaal aangehouden",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUElNaTZNUG9HQThQbElUUWRpb1I3dDNSczdfc25yUlN6cmgyZF9ONnZROUFHZEVxeW9ZZ1dESnhPVE82MjVsdjRpWGQxc1lrcldKcS1aNkFDQkRiNHlqYnJJV3hDWGxFNWNWQU5IZ0FVbHZkeUlzYXI3eG9BMXFNT19xc2l5MmotZUE2c3pyajZZeHpNOG90b08za0ZHZWhvODBVbndCRld1aDVhWTYzTHVR?oc=5",
@@ -3045,7 +3054,7 @@
    {
     "titel": "Vrouw (53) uit Roosendaal aangehouden na vondst drugslab in Friesland",
     "normalized": "vrouw 53 uit roosendaal aangehouden na vondst drugslab in friesland",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNFA1Nzk2c2h3eDdDREp6ZGVyZlN1ZHBBNkhKMkQ0ajI2a3Bab1ZEMWZxR1BWZ201dnFmVHZ1S1o0V0ZidHZ2NEp6elhSQUQxOTlUWWRRbWpLZmxhZ2ZnbURsOVhXZEowU0JyRnpBZVpQSjFTa2I2X2wxUW9kSWNqUzU2bDVZOTlDeUtBd2ZvUnh4MlVFTV9IdG9zZ0hKZ1QtYnp2Mk9B?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQekxpX0ZyWWdVMlFDOFVqYS1hWjd6b2VZMDhtTWJEYUhjM0lYYTFRNHhvcVlxR1h4LVB3NXd2Ty0tVlNpM2ZpUG9pU0VWU3ZKclg1amwzTlpfbGhxWXBRdE9HckMzYzZMMEFTZEpwMVNaQXpmQ2FjVUJJU0tvR0hJVnVfTWdUeFZUS0x5OGlHZjlXSTNtdjZGMDNqOC1INDVNM0IzN3BpUmdQY0VFaGRpUGlJWQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T11:58:34.000Z",
     "bron": "Google Nieuws",
@@ -3072,7 +3081,7 @@
    {
     "titel": "Met pijn in het hart verlaat Evelien van der Star Roosendaal voor Rucphen: ‘Ik kan niet wachten om de vijf dorpen te leren kennen’",
     "normalized": "met pijn in het hart verlaat evelien van der star roosendaal voor rucphen ik kan niet wachten om de vijf dorpen te leren kennen",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcFJFX0JCcTlmTjE2MUd1dnRIdGp0a05GQ1BaZWZEVkFXRGQySzltclVYdVp5NzFWdGpnRndyelh6QnNkWkhQcnljVHFRQ0RWcEJ4S0pSN0pHS2FWZWxJVGtVR1VwbFFPNHJnLUxNVExfemNpWVA3X0FOeEZiZERWRkZyT0N5eGR6TGd3WXBrT2lvb3FtT1d0Wkl4N2hGcEUtZHBGdGJsaGVvZkhWSnZtWFREeFVsb1A1OXlOdzJUM1JoZnEwa0h3ZVoteHV5VE5wZHBiN0lhVk5tRVNfOW05ZnY0bGhONU11YzhHV1ZDdWNsY1BVZXc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbncwcFdKdlVBZURINmNyR0NBazREWUpfU0RtRFcwVnFheU0wNFlsNk1KZDNyanIzR2ljaU14aXhzZHFIYVkzdEpXQ2JoNzZucGRYeTh0dG5TODFEV1RVbERhOUhyZm40S2pmbWU2Y29uODNZY2h4SnhmSFVsTkVEWHdfUUdBc0IzazJjRE5PWXBtQS1uZFNJTzhsU2M4WEhNN0dubGFDVzh0NXpYbTRKTm1HeTNtZ1RWSHYzQ1VOTHVLWFFibUV3Q2NwWTZ3cTllWmhnV01zb1Rxb0Y1aUpjejEyRVV0Qy1VcmFpUWhLbzRNYUZObWc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T07:02:00.000Z",
     "bron": "Google Nieuws",
@@ -3084,6 +3093,15 @@
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSklUa1RzV2E1ZVJ4V0M1Q0RXMWNzalBOSjViRk9ubXh0ZzNBN0hkcm1hWnVfSFMzRnZuWTdwdVdMcldaUTUtdTVvYzctZ1AyOHZGd0IzbFBuTEx1LVNNc29wa3hyR0hsaFRoYUZoY0tjQVFmZXVKTFdDOFBURWRzSTByQzRSQjJFZjBxQXFYNTAySWNvSVBRTmFBTDVnVllTdGpBbmo4ZXByRFF6Y0JhbFBOcF9lT3NqNndHR0NBNUhkQVhXTUJjU29WS2NHOG1BR3R6MlpPNVNPQ3d4?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T07:01:32.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Ongeval met letsel op Wagonstraat in Roosendaal",
+    "normalized": "ongeval met letsel op wagonstraat in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQzQzSG53ZzBiU0I4b0V0ZUVud0F5ZUxKenMwUVVUTzZOcTFNYkRsclNqbWNCaEw3OUttX21DUzF1OFB0YVZrLURJNTJEWnRENmNsS1BNNkM3SUt6UkdRWno4eENiLW10c2hmT3IweWVueGtZRzBYNnlzWHJSTk9IdzdqZEE4ZXhjUUp6UjhTWENZeXRlVjVQMUZyWGZaUml4RlJHTmp3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T05:01:26.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3199,24 +3217,6 @@
     "titel": "Na de BOOS-onthulling neemt awardorganisatie afstand van Charlotte Labee uit Roosendaal vanwege leugens over kanker",
     "normalized": "na de boos onthulling neemt awardorganisatie afstand van charlotte labee uit roosendaal vanwege leugens over kanker",
     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPX0NQWERNOHJvRlZjVFcwSjNqV29IRzNZTGVuVUdWOUE0VjRKajJGQlpsLTBKRmZPU3VRUUFRNzNQcWsyaExRUDV4Qm9qSFd3enVoSmR0cWlKNEUzZklQMU1neXU2amNpT1NuMHBNQUFCbzBLekVlMjNaYjZDaDAtdUM5ZWpVdVhQU0JsRC01M1ByM2NubjJtQUJCT1N3M0JvV0pkUHBQOXZDZzUtMWYtbkdxSFRIVDcxaXoyenpBRkI0YV9LRVllQW41QlFYS2ZnRElEcXBRX2xwV3NqNkVxZXZ1M3ZZbTlHWVBDT1dJQUtvQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-10T11:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Donner haalt boeken Charlotte Labee niet uit de schappen na Boos-onthullingen: ‘Het is aan de klant’",
-    "normalized": "donner haalt boeken charlotte labee niet uit de schappen na boos onthullingen het is aan de klant",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVExEU0FuT29zLXlkSzJSTzJOR3ppNFU0ZGJ1bU5mTlg5QmdqVnRZWVVtS3pIVmZfVG9NenRQbFY5S1dfUXY2WWtZeUF1VUtObHJHYm5ab2hpQ29BTnBhNmhMcTlPSVQ1Zmh6cWZCR0pSUVRXUFBfZTFuMlU5STlJUzRONDVhTmo3RGRhcGNOTUtkaWRxOGVxQ0FFbFlTSGVSVThIQWRXaVRZMG1DX2lZcEpaU24xUEZlWGlnMm10ZERZNC10bGlRNnVXdk14ZnROak1oS3lqZ1BKQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-10T11:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Charlotte Labee uit Roosendaal loog volgens Boos over kanker, was genomineerd voor award: ‘Als we dit wisten, hadden we haar niet genomineerd’",
-    "normalized": "charlotte labee uit roosendaal loog volgens boos over kanker was genomineerd voor award als we dit wisten hadden we haar niet genomineerd",
-    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPVmxFV2tUdHVqV1VJRmtzWThOVkhtRkx3SjNmTkFTZFhLR0pxT3VXc3VRTGZkeW4yaVkwNlFSU0g2X1ZvVEw3aDF4Ykdoa1BsdFdsaUJpU2sxaktPRmlud0pZMV80d0tidkkxX19tQS0tUWNrODFrdFVaQWw0VWs1NlB4RjNxSlZFOC1Da2JWbjFBSjdPdmxFbHJCNll1RWkyaUtkSFBHcTBIbTBuQTBkb01aR21HQXk3ekhEa05ObFhuVC1rdjVHZWNJSFc1X0V3aDhCdXlyZFMtdUdKVzhUY0JROWpWSkVHQWgwNVFJNTdHd01kM0V3amtrX0xZcXA5U3Nram9memJKdk9EVkRJ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-10T11:00:00.000Z",
     "bron": "Google Nieuws",
