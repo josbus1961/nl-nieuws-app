@@ -1,12 +1,21 @@
 {
- "gegenereerd": "2026-12-14T23:23:14.498Z",
+ "gegenereerd": "2026-12-14T23:48:34.600Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
+    "titel": "Rechter VS verwerpt nieuwste zaak tegen oud-FBI-chef Comey",
+    "normalized": "rechter vs verwerpt nieuwste zaak tegen oud fbi chef comey",
+    "link": "https://nos.nl/l/2643876",
+    "samenvatting": "Een Amerikaanse rechter heeft de nieuwste rechtszaak van de regering-Trump tegen oud-FBI-baas James Comey verworpen. De rechter oordeelde dat de zaak is verjaard. Het ministerie van Justitie probeerde Comey te vervolgen omdat hij begin oktober 2016 vertrouwelijke informatie aan een journalist van Th",
+    "datum": "2026-12-14T23:29:31.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/H/e/F/q/A/EAUje5zV76tf6kuDKKby88tPhwUTr6quaJzFLpo/8x176x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Supermarktmedewerker krijgt 7,5 procent meer loon. 'Een uitstekend resultaat'",
     "normalized": "supermarktmedewerker krijgt 7 5 procent meer loon een uitstekend resultaat",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5670616/supermarktmedewerker-loonsverhoging-75-procent",
+    "link": "https://www.rtl.nl/nieuws/economie/artikel/5670616/supermarktmedewerker-loonsverhoging-75-procent",
     "samenvatting": "De ongeveer 400.000 supermarktmedewerkers hebben een nieuwe cao. Ze krijgen tot 1 april 2028 een loonsverhoging van in totaal 7,5 procent, meldt vakbond CNV.",
     "datum": "2026-12-14T23:19:36.000Z",
     "bron": "RTL Nieuws",
@@ -263,15 +272,6 @@
     "datum": "2026-12-14T19:06:55.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/8/3/e/q/t/j/9sDwD6LMhWsDpgKtXBxRWxinZ1fSfezZS6kEg88/0x315x4000x2250-1024x576.webp"
-   },
-   {
-    "titel": "Robert ten Brink baalt van ontbrekende studio in All You Need Is Love: 'Blijft een gemiste kans'",
-    "normalized": "robert ten brink baalt van ontbrekende studio in all you need is love blijft een gemiste kans",
-    "link": "https://www.rtl.nl/boulevard/video/461bb7cb-6c0f-4b7d-92a6-7e19ea1d767a/robert-ten-brink-baalt-van-ontbrekende-studio",
-    "samenvatting": "Fasten your seatbelts: de stewardessendans van 'All You Need Is Love' is inmiddels vaste prik in de kerstluchtvaart. Robert ten Brink (71) stapt ook dit jaar weer aan boord en Aran Bade (41) is van de partij om de traditie compleet te maken. Samen blikken ze vooruit op de kerstspecial.",
-    "datum": "2026-12-14T19:05:01.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=461bb7cb-6c0f-4b7d-92a6-7e19ea1d767a"
    }
   ],
   "binnenland": [
@@ -279,7 +279,7 @@
     "titel": "Videokaarten Rijkswaterstaat ter waarde van 165.000 euro verdwenen",
     "normalized": "videokaarten rijkswaterstaat ter waarde van 165 000 euro verdwenen",
     "link": "https://www.nu.nl/binnenland/6419871/videokaarten-rijkswaterstaat-ter-waarde-van-165000-euro-verdwenen.html",
-    "samenvatting": "Rijkswaterstaat heeft afgelopen zomer aangifte gedaan van verdwenen videokaarten ter waarde van 165.000 euro. Dat blijkt maandag uit een Kamerbrief. De kaarten waren nog niet in gebruik genomen en er is geen risico op een datalek.",
+    "samenvatting": "Rijkswaterstaat heeft afgelopen zomer aangifte gedaan van verdwenen videokaarten ter waarde van 165.000 euro. De kaarten waren nog niet in gebruik genomen en er is geen risico op een datalek.",
     "datum": "2026-12-14T19:35:09.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/fjixubla0fpa_sqr256/1386/0/3252/3252/videokaarten-rijkswaterstaat-ter-waarde-van-165000-euro-verdwenen.jpg"
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Rechter VS verwerpt nieuwste zaak tegen oud-FBI-chef Comey",
+    "normalized": "rechter vs verwerpt nieuwste zaak tegen oud fbi chef comey",
+    "link": "https://nos.nl/l/2643876",
+    "samenvatting": "Een Amerikaanse rechter heeft de nieuwste rechtszaak van de regering-Trump tegen oud-FBI-baas James Comey verworpen. De rechter oordeelde dat de zaak is verjaard. Het ministerie van Justitie probeerde Comey te vervolgen omdat hij begin oktober 2016 vertrouwelijke informatie aan een journalist van Th",
+    "datum": "2026-12-14T23:29:31.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/H/e/F/q/A/EAUje5zV76tf6kuDKKby88tPhwUTr6quaJzFLpo/8x176x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Noord-Korea wil kernwapens uitbreiden om 'dreiging', Japan 'belangrijk doelwit'",
     "normalized": "noord korea wil kernwapens uitbreiden om dreiging japan belangrijk doelwit",
     "link": "https://www.nu.nl/buitenland/6419885/noord-korea-wil-kernwapens-uitbreiden-om-dreiging-japan-belangrijk-doelwit.html",
@@ -807,15 +816,6 @@
     "datum": "2026-12-14T04:33:23.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/wmuxu8aa65e2_sqr256/287/3/1078/1078/zeker-61-doden-en-121-gewonden-door-aardbeving-in-noorden-van-china.jpg"
-   },
-   {
-    "titel": "Nigeria is wereldwijd het dodelijkste land na Oekraïne, blijkt uit rapport",
-    "normalized": "nigeria is wereldwijd het dodelijkste land na oekraine blijkt uit rapport",
-    "link": "https://nos.nl/l/2643746",
-    "samenvatting": "Elke 34 minuten komt er in Nigeria iemand om het leven door een gewelddadig conflict. Dat staat in een rapport van het Armed Conflict Location & Event Data project (ACLED), een onafhankelijke organisatie die wereldwijd conflicten monitort. Daarmee is het West-Afrikaanse land het dodelijkste land ter",
-    "datum": "2026-12-14T01:50:04.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/8/W/s/P/w/BvKwhrKXBzg4T34F71GJQ3nG1nmn83EqeWKw8Mm/6x47x2960x1665-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1982,6 +1982,15 @@
     "foto": ""
    },
    {
+    "titel": "Coalitie wil maandtarief voor kotters, zodat vissers alleen betalen als ze hun ligplaats gebruiken",
+    "normalized": "coalitie wil maandtarief voor kotters zodat vissers alleen betalen als ze hun ligplaats gebruiken",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcm00d0p3U2pGZHhJT0J6c2lWcjYzLW80SHVrR293UVNhV2NSR1IyMFhGODNoc3lvWVliS0Zvek1YUDF0X01UV1kyNWE1alo1WjNFMlo0OGxQSjBxRkNZTnJoWEoyUFMxb3JSeDh0RlhHcktlbVo4MXJkcEJaTzltNXV3TE1ra0JaSzZNQmNXbXdmV3hnUGtMV0FUWUR6a1Z6bkJnenNUQWR2Rk5NQVA4XzlZakUwc3NRTi1jbFk3ak9tcWdILWp2NkNYVGhLQmJhQUM1YUtqa0IyTVAySVE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T16:31:41.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Cyberteam Zeeland-West-Brabant haalt hostingprovider achter ransomwaregroep Akira offline",
     "normalized": "cyberteam zeeland west brabant haalt hostingprovider achter ransomwaregroep akira offline",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU2ZtdTc0YTdDbng0dHpaMnJ1eGRmek1xU1NlT3I0VHVYcUw2VENnal9sTjUzM1RHVWZvWWpUdFBrWVoyQzUxd0ZDeTl1c1hMYXgxeHhTQ0ozQjJFVHdseENZaVVEdFBOS19ESWtqWTltQWt4SGkxdFZuZzFzNDJkdzltaC1aYUpjQ2hMX0xnNXVBX1ZGQ0h0WWtfQ1RZdDc2M01HbGROckRnbFN0QXZyQ2VhQS1adEhpQ1lpRG5qTU16V3QtbVl3aFJjY2lPWVgxcEJFUVVHcFJDUQ?oc=5",
@@ -2122,15 +2131,6 @@
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY0ZJbVM3TWFKSURzdVNpelFtVkpWWGlUUDFuOW5DY3BsQnZjTzVvNHgtbnNPckNKd20tc0VvUk1UcDZ6alZVR1lrZGFCM1NONk9ZXzE4UGlsYjlleEN0WUYtS1llemY5dmZkcUljUjhCMG1sdTRyRzVtc2lEUGNUNnBGcGRraWFFTVpnU2FyZkhOSnBaRXZwUUEwTVlyMi1QZHpMeTdOWXY4dDBKMGxXYTItWGhwbGRia3pTRkdkNDg1M0d5MUItZ0JTNWR4cXFwc2xRWWFxc1pqQTNJc2UwcA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-14T11:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Zelfgemaakt steekwapen ontdekt in Torentijd",
-    "normalized": "zelfgemaakt steekwapen ontdekt in torentijd",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPckpXSElTWkpuYW9zZFZPY3hEOThkSF9PSVllRHlOenBmaEhlY1pTTnFfUGExYXRYTUREMGVncVQzTTBQN3pMbjFkVzJZTTRDbUJqV2lUVE81ZkNoZGIwNThXcjhBQWpYTDNoWDBwcGVPSG1TZzc5MmszZmNZMFFWSkk0S2t1RUsxSUE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T09:27:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2454,9 +2454,18 @@
     "foto": ""
    },
    {
+    "titel": "Inbrekers actief in Ovezande en Kwadendamme",
+    "normalized": "inbrekers actief in ovezande en kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZGxIOFc0a2JRQmdub1lVcU0wOFNzZWhpY0ZrVmM0VXlCS2hSSUkwUFNFSjhPTnQtU3dHdklEVENScFQzSWtuR3JtdVE3SEtZM2NpUHFrMWNQZXctNUVqT01qZWtBRENfYm1tVFZPSVRfREJ0TUlKOGNEYUluQTVXZGlWcEJjcVFyX2c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T07:57:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Landelijk sober tot in de puntjes: ‘Neptakken en felle kleuren komen er niet in’",
     "normalized": "landelijk sober tot in de puntjes neptakken en felle kleuren komen er niet in",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmljalMzNlk4QUFnNUJienFwSFpMVzRQcGJYNnJ5b0Jyc0ZoNnBSY0dmYmZjTzMwMWQ3eFA3RjN1TWtic3AyVUt4UEY5ZjJob2diNHJJZDZmVFVEVk8yaG9WYi1zSndZWUVXamVJcGlEWTJKVmVZQnZfM0MwTlRaNnloY29KQlZNLUlob3dFOWxPMXIzekc2YUREbG0zTTBkOVdaaDhibHZ4S3FPeDNpbklGSQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWE5UYktsRmNlaV9waFBkWlNMNW1mbWN6RW9NWXlWb2Q0bEVNU0ZvWWQzNS1iZHNzUFdHYk45ZXdPaExlTG9kVWxYVXVYVUlXdzAyd0JwWERUUWFlelR3SkEzQ0hEVmdzRWNnc1RrbnpCRUJZcGhpdlpQZmNOOWlfX1RYcnhhMU82NjV6SFJBQk85Z0xuNFR1T1hxMncwV21hVkhGSVMybWY2c0FLeTRXWXJVWFM?oc=5",
     "samenvatting": "",
     "datum": "2026-12-12T12:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZm1lazkzYVdVQS1nX0pZOGlMdHdrZkR2TUdzcjVyZ2RUc09rNjhKb1ZjcUlkS1FCaHY1dHcyS3NQbnI1a0VpU2xhOVBHY2pRSmVnVEtDdEJDSjRLa1VLczRnZzZ2X3VwYkxKQkZnMmF1ZXU3QVlKbXNhZW9fSWRoX3FGRVY4VW1xSFE1eDFTeXM1WFNQNml3U1lJT1pFUzdrM291aEdueHl4alQ5R1VwVUZaNERla1VjSTFyWFN2MkpGSk1vbGF2QlpB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T14:24:40.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Brandweermannen Peter Ars en Willy Vermeule benoemd tot Heer van Borsele",
-    "normalized": "brandweermannen peter ars en willy vermeule benoemd tot heer van borsele",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb3A0LThTUUJ0SVptSmpjMDBnMjJjN25jXzVLV2RBbXl0dU44LVl0T0I5R19UZklvdzhNTW9HS0dnVWhfTVVfY1VHUkRZeDY2ZjdIWEFnZGlDQWRuUnNMbVdIcGc3RkRWWFkwLVFKT1g1Si1yX2MxNl9sZ0dvazB2eHB3X0pDWGRWX1paaWQzRXVvT05uazFqM2ZsSVRaZw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T10:46:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3088,6 +3088,15 @@
     "foto": ""
    },
    {
+    "titel": "Rimboe pakt op valreep alsnog punt bij Vogelwaarde: ‘Daar moet ik tevreden mee zijn’",
+    "normalized": "rimboe pakt op valreep alsnog punt bij vogelwaarde daar moet ik tevreden mee zijn",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdi1SWHdHRXNhN29fQTEyQXlBUXNkNFhfeDluSnEwQnFJa3RRMHdjN1Z0RkdPWWh2ejQyeTlwVUluMGRqaFZ4bngzeVJZd0p1XzUxcFBuQlN1bmgyRDZrZE9TbnBQcTVTRktxYjNQbHk4ZmRJLTZibUQ4ODVmWDZLVVc5M0hhNGFHWjkwVkpRU3F3dG55SmZHMlJPSE5nRHNEYl95TFA5b3I4aUh1MjVRZElzQzNqUy16alZqWGVqR19QRmhUaEo4a3dTYTY?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-13T19:08:10.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Heb jij Kitty gezien? Dit huisdier wordt in Roosendaal vermist",
     "normalized": "heb jij kitty gezien dit huisdier wordt in roosendaal vermist",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVDVsVXh0RlZfbmFkUEJ0UFptQ1dqVzRxZ1VSSW42SVdfUjV0WndzcGtUMVp3dllkSFlrXzhDeVBtY1AzOEZSdnoxU1ZEeVZfTXFwQmpma2w3ZWRVWGNlYlU4T3NTVzI5dmh6bmJwOTlQelltdHpnZmZwQjVUZkt4LWlJUUIwenowcFJTd29DMnBNZURGeGdnZnQyU0NBU01LWEJJSGV0QnhLUQ?oc=5",
@@ -3174,15 +3183,6 @@
     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUG9hbnVaTWN0WlJUbEFyVXlfckdnOFpMZ1RQMDNPbkJ2NWNtU1hmVGRSSGZfSTZtc2s2elJlNkpRZ1l2VlNZTkRSd2NGMk9NdHh5elMwSVNhdXdOLWhITWMySUZpNUlKWHNiczFBTWFibEpUX0wxdXRHeG1ZRG5Odk4tZXlxUy14bzExZnBHOVVTX09TRXZJTDNTY1hZVlN0dlFodXNseVlTUVVsZ2hURXpISnhUcDRQUjdJOEJCbW5qQm1XMmZQNlRUaTNJWjFrcC1kZEJaek9IQ2RodUdpZDgtYWpLTmhrRVZEUC0tY0JlYTA5Z05nYXV2cmtnSlU?oc=5",
     "samenvatting": "",
     "datum": "2026-12-12T04:35:36.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Dit is waarom de man die twee moeders en twee kinderen doodreed nog steeds niet in de cel zit: advocaat Peter Schouten legt het uit",
-    "normalized": "dit is waarom de man die twee moeders en twee kinderen doodreed nog steeds niet in de cel zit advocaat peter schouten legt het uit",
-    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNa0RvZWVGWm95cjFsR19INXFyczMwa0x6VXFwazk5c21TZmszdWZObjhoMTlSWTVxaThXaUdyT3NlYnQtTXNEbGYwRVJTRUljWFNyb19rV1A0VXRac29VWTZCcHJ0MXdxZTdXYkdMZDVGUnh1a056VENUZ2hFUzJjUThUVTF2dHZpdm02TUV4Y1VMOUloRlZMSGdKU1JtVXZETTRjODRnMDhFeW9WWFNzbGE2Zmk1SW4wOWM5UG1hbTU5TDJPX0lZSmROSDJTWVc3RlM5NGpZcll1eVhvRndDR0prcTZDTVJuUEwtNi11SXdtNVVPOUYwSEF2cmRydw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T18:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
