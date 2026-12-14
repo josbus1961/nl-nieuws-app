@@ -1,11 +1,29 @@
 {
- "gegenereerd": "2026-12-14T04:19:28.956Z",
+ "gegenereerd": "2026-12-14T04:44:47.853Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "China: aardbeving met een kracht van 5,8 eist zeker 39 levens",
-    "normalized": "china aardbeving met een kracht van 5 8 eist zeker 39 levens",
+    "titel": "Jetten: wandelgangen G20-top vermoedelijk belangrijker dan de vergadering",
+    "normalized": "jetten wandelgangen g20 top vermoedelijk belangrijker dan de vergadering",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5670435/premier-jetten-wandelgangen-g20-top-belangrijkst",
+    "samenvatting": "Tijdens de top van de G20 in Miami zullen de wandelgangen vermoedelijk belangrijker zijn dan de vergadering zelf. Dat denkt premier Rob Jetten die zondag in de Amerikaanse stad is aangekomen. Hij wil vooral de Match Act aankaarten bij president Donald Trump.",
+    "datum": "2026-12-14T04:33:24.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/03/16/ANP-553520997.jpg?itok=6J_qmlTK&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Zeker 39 doden en 88 gewonden door aardbeving in noorden van China",
+    "normalized": "zeker 39 doden en 88 gewonden door aardbeving in noorden van china",
+    "link": "https://www.nu.nl/buitenland/6419773/zeker-39-doden-en-88-gewonden-door-aardbeving-in-noorden-van-china.html",
+    "samenvatting": "In het noorden van China zijn maandag zeker 39 mensen om het leven gekomen door een aardbeving. Ook raakten 88 mensen gewond en zitten nog tientallen mensen vast onder het puin.",
+    "datum": "2026-12-14T04:33:23.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ppkxz7bay4js_sqr256/100/0/210/210/zeker-39-doden-en-88-gewonden-door-aardbeving-in-noorden-van-china.jpg"
+   },
+   {
+    "titel": "Aardbeving met een kracht van 5,8 eist zeker 39 levens in China",
+    "normalized": "aardbeving met een kracht van 5 8 eist zeker 39 levens in china",
     "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5670434/aardbeving-china-39-doden",
     "samenvatting": "Een aardbeving in het noordwesten van China heeft aan zeker 39 mensen het leven gekost. 88 mensen raakten gewond.",
     "datum": "2026-12-14T03:35:46.000Z",
@@ -40,15 +58,6 @@
     "foto": "https://images.cdn.nos.nl/8/8/W/s/P/w/BvKwhrKXBzg4T34F71GJQ3nG1nmn83EqeWKw8Mm/6x47x2960x1665-1024x576.webp"
    },
    {
-    "titel": "Tientallen doden en gewonden bij aardbeving in noorden van China",
-    "normalized": "tientallen doden en gewonden bij aardbeving in noorden van china",
-    "link": "https://nos.nl/l/2643745",
-    "samenvatting": "In het noorden van China zijn zeker 39 doden gevallen en 88 mensen gewond geraakt door een aardbeving. Dat melden Chinese staatsmedia. Het aantal slachtoffers kan nog oplopen. De aardbeving was maandagochtend vroeg (lokale tijd) in de stad Baiyin en had een kracht van 5.8, volgens staatsmedia. Het A",
-    "datum": "2026-12-14T01:17:36.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/2/H/r/e/f/cW2EZVHuFgxzqrFkhebSLoKMwW4u2Kn3zfcuSZt/4x441x800x450-800x450.webp"
-   },
-   {
     "titel": "Servië scherpt beveiliging militaire installaties aan na explosie",
     "normalized": "servie scherpt beveiliging militaire installaties aan na explosie",
     "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5670431/servie-beveiliging-militaire-installaties-explosie",
@@ -58,10 +67,10 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/14/ANP-578450228.jpg?itok=i1VFGEde&amp;offsetX=0&amp;offsetY=3&amp;cropWidth=1277&amp;cropHeight=718&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Tientallen mijnwerkers vast in Indiase kolenmijn na explosie",
-    "normalized": "tientallen mijnwerkers vast in indiase kolenmijn na explosie",
+    "titel": "Tientallen mijnwerkers vast in Indiase kolenmijn na explosie, twee doden",
+    "normalized": "tientallen mijnwerkers vast in indiase kolenmijn na explosie twee doden",
     "link": "https://nos.nl/l/2643742",
-    "samenvatting": "In India zitten tientallen mijnwerkers vast in een ondergrondse kolenmijn na een explosie. Ook is een persoon om het leven gekomen, schrijven Indiase media. Een reddingsoperatie is in gang gezet. Volgens het Duitse persbureau dpa zijn er vier personen gered. De explosie was eerder op de avond in de ",
+    "samenvatting": "In India zitten tientallen mijnwerkers vast in een ondergrondse kolenmijn na een explosie. Een reddingsoperatie is in gang gezet. Volgens het persbureau Reuters zijn er vijf personen gered, waarvan er twee later zijn overleden. De explosie was eerder op de avond in de Chinakuri No. 3-kolenmijn in de",
     "datum": "2026-12-13T23:12:42.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/F/s/N/5/w/CB5B23A7aXLh3tUBW7iUCzvQsn83A4ZeweJoiJa/8x125x3984x2241-1024x576.webp"
@@ -263,15 +272,6 @@
     "datum": "2026-12-13T19:49:50.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/13/ANP-575887282.jpg?itok=8PMxZGTn&amp;offsetX=0&amp;offsetY=53&amp;cropWidth=672&amp;cropHeight=378&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Trump ontvangt Eisenkot naar verwacht deze maand in Florida",
-    "normalized": "trump ontvangt eisenkot naar verwacht deze maand in florida",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5670415/trump-ontvangt-eisenkot-naar-verwachting-deze-maand-florida",
-    "samenvatting": "De nieuwe Israëlische premier Gadi Eisenkot heeft naar verwacht in de week na 20 december een ontmoeting met de Amerikaanse president Donald Trump in Florida. Dat meldt een hoge Israëlische functionaris.",
-    "datum": "2026-12-13T19:18:42.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/13/ANP-578538521.jpg?itok=k8O3jTOY&amp;offsetX=0&amp;offsetY=14&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Zeker 39 doden en 88 gewonden door aardbeving in noorden van China",
+    "normalized": "zeker 39 doden en 88 gewonden door aardbeving in noorden van china",
+    "link": "https://www.nu.nl/buitenland/6419773/zeker-39-doden-en-88-gewonden-door-aardbeving-in-noorden-van-china.html",
+    "samenvatting": "In het noorden van China zijn maandag zeker 39 mensen om het leven gekomen door een aardbeving. Ook raakten 88 mensen gewond en zitten nog tientallen mensen vast onder het puin.",
+    "datum": "2026-12-14T04:33:23.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ppkxz7bay4js_sqr256/100/0/210/210/zeker-39-doden-en-88-gewonden-door-aardbeving-in-noorden-van-china.jpg"
+   },
+   {
     "titel": "Nigeria is wereldwijd het dodelijkste land na Oekraïne, blijkt uit rapport",
     "normalized": "nigeria is wereldwijd het dodelijkste land na oekraine blijkt uit rapport",
     "link": "https://nos.nl/l/2643746",
@@ -557,19 +566,10 @@
     "foto": "https://images.cdn.nos.nl/8/8/W/s/P/w/BvKwhrKXBzg4T34F71GJQ3nG1nmn83EqeWKw8Mm/6x47x2960x1665-1024x576.webp"
    },
    {
-    "titel": "Tientallen doden en gewonden bij aardbeving in noorden van China",
-    "normalized": "tientallen doden en gewonden bij aardbeving in noorden van china",
-    "link": "https://nos.nl/l/2643745",
-    "samenvatting": "In het noorden van China zijn zeker 39 doden gevallen en 88 mensen gewond geraakt door een aardbeving. Dat melden Chinese staatsmedia. Het aantal slachtoffers kan nog oplopen. De aardbeving was maandagochtend vroeg (lokale tijd) in de stad Baiyin en had een kracht van 5.8, volgens staatsmedia. Het A",
-    "datum": "2026-12-14T01:17:36.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/2/H/r/e/f/cW2EZVHuFgxzqrFkhebSLoKMwW4u2Kn3zfcuSZt/4x441x800x450-800x450.webp"
-   },
-   {
-    "titel": "Tientallen mijnwerkers vast in Indiase kolenmijn na explosie",
-    "normalized": "tientallen mijnwerkers vast in indiase kolenmijn na explosie",
+    "titel": "Tientallen mijnwerkers vast in Indiase kolenmijn na explosie, twee doden",
+    "normalized": "tientallen mijnwerkers vast in indiase kolenmijn na explosie twee doden",
     "link": "https://nos.nl/l/2643742",
-    "samenvatting": "In India zitten tientallen mijnwerkers vast in een ondergrondse kolenmijn na een explosie. Ook is een persoon om het leven gekomen, schrijven Indiase media. Een reddingsoperatie is in gang gezet. Volgens het Duitse persbureau dpa zijn er vier personen gered. De explosie was eerder op de avond in de ",
+    "samenvatting": "In India zitten tientallen mijnwerkers vast in een ondergrondse kolenmijn na een explosie. Een reddingsoperatie is in gang gezet. Volgens het persbureau Reuters zijn er vijf personen gered, waarvan er twee later zijn overleden. De explosie was eerder op de avond in de Chinakuri No. 3-kolenmijn in de",
     "datum": "2026-12-13T23:12:42.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/F/s/N/5/w/CB5B23A7aXLh3tUBW7iUCzvQsn83A4ZeweJoiJa/8x125x3984x2241-1024x576.webp"
@@ -1298,7 +1298,7 @@
     "samenvatting": "Gian van Veen heeft zondag moeiteloos de tweede ronde van het WK darts in Londen bereikt. De verliezend finalist van vorig jaar was een maatje te groot voor de Amerikaan Fred Krueger: 3-0.",
     "datum": "2026-12-13T21:46:32.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/dlmxambah3n4_sqr256/175/0/866/866/gian-van-veen-verliest-geen-leg-tegen-fred-krueger-bij-start-op-wk-darts.jpg"
+    "foto": "https://images.nu.nl/m/ur6x2p2alcmo_sqr256/461/0/2973/2973/gian-van-veen-verliest-geen-leg-tegen-fred-krueger-bij-start-op-wk-darts.jpg"
    },
    {
     "titel": "Handbalsters mogen blijven hopen op halve finales EK na zege op Zweden",
@@ -1364,22 +1364,22 @@
     "foto": "https://images.cdn.nos.nl/3/B/v/U/d/R/adJuXUW5rrAbTRdh4DSGktmAMqtHqD6uuxuK6xv/0x0x4000x2250-1024x576.webp"
    },
    {
-    "titel": "Live | WK darts | Gian van Veen razendsnel door, later Jurjen van der Velde",
-    "normalized": "live wk darts gian van veen razendsnel door later jurjen van der velde",
-    "link": "https://www.nu.nl/darts/6419757/wk-darts-gian-van-veen-razendsnel-door-later-jurjen-van-der-velde.html",
+    "titel": "Live | WK darts | Jurjen van der Velde kansloos tegen jeugdidool Gary Anderson",
+    "normalized": "live wk darts jurjen van der velde kansloos tegen jeugdidool gary anderson",
+    "link": "https://www.nu.nl/darts/6419757/wk-darts-jurjen-van-der-velde-kansloos-tegen-jeugdidool-gary-anderson.html",
     "samenvatting": "Welkom in dit liveblog! Mijn naam is Hein Nooijens en ik houd je op de hoogte van alle ontwikkelingen van deze avondsessie op het WK darts. Gian van Veen en Jurjen van der Velde komen in actie. Veel plezier!",
     "datum": "2026-12-13T20:42:24.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/vk2xg0daurhp_sqr256/0/0/1188/1188/wk-darts-gian-van-veen-razendsnel-door-later-jurjen-van-der-velde.jpg"
+    "foto": "https://images.nu.nl/m/rfkxvvhad5xt_sqr256/133/0/834/834/wk-darts-jurjen-van-der-velde-kansloos-tegen-jeugdidool-gary-anderson.jpg"
    },
    {
     "titel": "Feyenoord-bus opgewacht door boze fans na nederlaag tegen FC Groningen",
     "normalized": "feyenoord bus opgewacht door boze fans na nederlaag tegen fc groningen",
     "link": "https://www.nu.nl/voetbal/6419763/feyenoord-bus-opgewacht-door-boze-fans-na-nederlaag-tegen-fc-groningen.html",
-    "samenvatting": "De spelersbus van Feyenoord is zondagavond bij het binnenrijden van trainingscomplex 1908 opgewacht door boze fans. Feyenoord verloor zondag met 6-5 bij FC Groningen en heeft al elf wedstrijden op rij niet gewonnen.",
+    "samenvatting": "De spelersbus van Feyenoord is zondagavond bij het binnenrijden van trainingscomplex 1908 opgewacht door boze fans. De Rotterdamse club verloor zondag met 6-5 bij FC Groningen en heeft al elf wedstrijden op rij niet gewonnen.",
     "datum": "2026-12-13T20:38:23.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/z2kx25uaczkh_sqr256/365/2/1078/1078/feyenoord-bus-opgewacht-door-boze-fans-na-nederlaag-tegen-fc-groningen.jpg"
+    "foto": "https://images.nu.nl/m/z2kx25uaczkh_sqr256/367/0/1080/1080/feyenoord-bus-opgewacht-door-boze-fans-na-nederlaag-tegen-fc-groningen.jpg"
    },
    {
     "titel": "Marathonschaatsers Schilder en Hoolwerf winnen eindstrijd De Vier van Noord-Holland",
@@ -1919,15 +1919,6 @@
     "foto": ""
    },
    {
-    "titel": "Iran: vijf tankers op mijnen gelopen in Straat van Hormuz",
-    "normalized": "iran vijf tankers op mijnen gelopen in straat van hormuz",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaTlHVnpPZkExX0I1T3JTLUN0bExRblFmazJXSEpPTHJyd1VaODBHb0hFTHdIeHJMWHowVTdMZ3FXVVdhN2hnOUpIMG1XS2d5VnF6SFR4VzJBNEFMaEk5VkNieDhySk1yamZVVkFBTGJnbkhCbHAtTnVFZnJfWnE2WTZNaGxnelNxaFZybUxiTFdQbDA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-13T20:33:57.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Twee gewonden naar ziekenhuis na geweldsincident in Sas van Gent",
     "normalized": "twee gewonden naar ziekenhuis na geweldsincident in sas van gent",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSE52VVNBV08yY1JaTXRub2tXeUQ2ZEtUMnQ4Q2pZRDhYWVNWRENTQjRxeFdPS19kUzRMVkczVXhPdEdkSDZIVmJ0NjFPeFZQSHNEblR4X2d2S01oTzZuUmUxN0puMlF1T1g4bnZZRmpmWkZvWTlUaGtGOF9qTk95Y2EtMG5pTjNfUGFmTFllamphQ0tVcXZiNnFTbEhGRWc2a1BfV1VWRQ?oc=5",
@@ -1976,6 +1967,15 @@
     "titel": "Vrachtschip weer los na uren vastzitten op Westerschelde",
     "normalized": "vrachtschip weer los na uren vastzitten op westerschelde",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ3lBeG9heXFudFJLcjlnNTdCdmZRWFlWSW9PYjQ4NXRiSzlFajhvdW1IMDJtLTVrWDY0bnEwdWJ1a3RzX2NBdlRyYmUwYVY1OHpfVTBCNmh3RDJPa2Q5eDdUYjIzVndPdWNXdVlaaU9OVlJGVGpmbmdzRU02NjVLd3JpNkM4U3FuSG5wOV83Z2diTkZCMHhlUHZLdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-13T16:11:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Containerschip van 366 meter weer los na uren vastzitten op Westerschelde",
+    "normalized": "containerschip van 366 meter weer los na uren vastzitten op westerschelde",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2YweUlHSm1xU2ZaZmk4cTdDUEx1UmVXbDRZejl4blhCYkRTYnZWU0daN0tJWHlESl9jZmpsSXNkZDZPX1ZacHhqd05JLTduRF9GbElrTFJOZmpQai1wS2FfYTltYjJ5eXBHUkdHSjRURHhnR1h2bDUxVURiWHJrUTNMY1RNb19XQ3dSQTVqRkVzVF9QdGRZM0lmQ0FJdWVnM1NLRFBURXVFWlhPczZrYmZB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-13T16:11:00.000Z",
     "bron": "Google Nieuws",
@@ -2032,6 +2032,15 @@
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSGpEdmJscDlEWUt1enRSX290aXVaUXEzYVVESjZVY3NBai1rRW5qTnBENkF3U3k2OW9tc2hNMXpfQnJmR2M5U2Ezd0Q1WWhBekNLblM5VHZLSVFub3ZockExRmRwYnd1cEozOE9ZREdtclpnX18waml0UXAtZi15ZlZpS19NbW40NW5OSS1PX1dfVzA4Z05FSndqT2poZV94X2pNa1lPd0w1SjA5ZFZJNDBPWVFEWGdJZXJj?oc=5",
     "samenvatting": "",
     "datum": "2026-12-13T11:23:28.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Containerschip van 366 meter vastgelopen op Westerschelde",
+    "normalized": "containerschip van 366 meter vastgelopen op westerschelde",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMGVWTXk0VmFHclplTW0yUWxmeTJwbTllVUZBTlJzc0Z2ejNra3F0cHYzNUNoc3BncGoxWTFhLW5sTDRkNS1yLWJNRHdkVXlRTUdwblAxTDhOR2ljNnMyTWlnWlB2czJYclhkd011UjhvRVhTMlBPX20tTlMzU3ZqOUQtV0lDMkk1WEUxMVZWQlJYWUhEZDh1UkxCTWY?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-13T09:43:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2135,6 +2144,15 @@
     "foto": ""
    },
    {
+    "titel": "Man (27) aangehouden voor lozen chemicaliën in Eede",
+    "normalized": "man 27 aangehouden voor lozen chemicalien in eede",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzB4UkM3X0lYbXFGYTMydjVoSVhXbjdVY3BvcWtmQURUV1JDZEcxSnVwcTNaVjlmMGRZMXVURGhsRENwaEo2UGdOY3U4dVliM0hNMXFCR3ktWDhYRF94UENIM1UtS19zQ2oyNUdkaVJkZk43V054Smo2YnkzTFVkWGlNRDlEVTB3R2NSUVBFWkxLdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-12T10:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Belgische regering valt na ontslag premier De Wever door koning",
     "normalized": "belgische regering valt na ontslag premier de wever door koning",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjVPZ2ktRVkybGQxT0tYWTZFeWUxaFEwNXhxZjVEWmpER1ZIWDZ5S1dtdWhTSndoSlBSaVNfd1F5LUJoRE9zaWpGRGpZTVhFaEwtTG45QkNwS3UxV0toSVpGSFgzcEVaRUhNMXFpaXpzRGJIZFF6ODJCOHY0cUhyZHF3MURPcTlVN3FmTENBYjYzUl9pREUxb01zMzRTWnpvY094Tld3?oc=5",
@@ -2158,24 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbktXWV9FQ1FRMTQwcGdQNHhGRy00TmpUQ1J1TVhacWo0Um1LbjNMSFZpdURlZmpYdDkxelZRbktPUGx6ZlU2RXRxNFRyNHBtZWZ3WGpfTC1DZjJrMjc5bTdsN01VUll3NG9MMTRYNmhXV3pDQTNuTXdraGhJMVZwR3FJdVJGS0d0TUUwcHlSWHQwdzg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-12T08:12:03.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Politie valt pand in Eede binnen in zoektocht naar drugslab, man (27) aangehouden",
-    "normalized": "politie valt pand in eede binnen in zoektocht naar drugslab man 27 aangehouden",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWlRGaGtoQmQ4Z2trWWZXT3pXTWlOQ3ZaVjdkT2dpUDBWRDhYbUMwYlh4UlVOMERZenlfQkk5elVMT0x0Z01aczBQM1g4SzZmeVFGX244TWpaa1hkbGRwQnRhT0NwNWVkTF93bVMxdzJ2X1hGQnZaVHhPejJacWFobzRjeUtXRmUyRmt5ZkxfN0poV05ldFFMU2UySF9qSzRxdHh0THR6dmdCR0M4dFBRQnhORQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-12T06:20:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Waarom Franc Weerwind langer in Terneuzen wil blijven: ‘Ik wist niet dat de gemeente mij zó zou pakken’",
-    "normalized": "waarom franc weerwind langer in terneuzen wil blijven ik wist niet dat de gemeente mij zo zou pakken",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOWk2bEFyMW5tb2R0dXNwb2hld2ZEOHh5bWJqa19YNDBQdlBfaFBPYmJ3VzhWQ0FiMEFaNnhDMlVfUjFqeXJheFp1ZTVPd2dibzA1Q3VZZ3p4andOOUpTV0dWcUE3dE9WMDZkU0xXNjdSb0lxSzY5b0w2Z3B6blNMN3lRd0U3VTJKTS1ySmN5T09SejVXRnl4Sm5sbFdrYjZvSkZDbDJzQjQ3STRrc2ZpeUdHbGNxQ1NzcjhpU21CcGUtYjQ3NURSM2R6Tk53ZVo0bGpTV3lR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-12T05:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2591,7 +2591,7 @@
    {
     "titel": "Waarderingsspeld voor twee vrijwillige brandweerlieden na instorting in Driewegen",
     "normalized": "waarderingsspeld voor twee vrijwillige brandweerlieden na instorting in driewegen",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdWx1dlZBN0xJWXI4M2xDeTRESmZsTXAwRGF3WHZDWnlyT1owLUw2bjBEc3o1NERiZjNDWk5wVTR1VkFZUFVrd1hGSk5admZRYmxoM2wxWTloRmxSMmt1MmhMMG10bFZ4NmRfME9NMFZOdFc5a280YzIzX0xDYzdGU1dyLWVxN1Q5QlZOZlFuZUtpWFJnU3BndGV3dC1pM1dDVUdnWE9GSzlkRE1QY1p1NGZhSDlKSmF5OGc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnlLVkpKOUQ2bjZtYWp1SW9wX2drWkVRN3VsQWRHTXBTc1ZHc3JGcFBaUkJxNnJjazU1bmJaYTdGUW1XOEJrWWJ0bUt1VmVOdVY4TjFVd2w1SE05SzJzMHF1cHlRR1VCRUdwRWE2TEcxUExDaS1oRkxDa2lldVUzMEZrZ1ZqRi01ZzUwQjI5LVpUZ1gwbENIYk8tT25NQ3BHUVpfWGpkODRZaHpmOWFKMDMtbnVBNEpv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T19:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2933,18 +2933,18 @@
     "foto": ""
    },
    {
-    "titel": "Motorrijder (20) uit Serooskerke verongelukt bij Kwadendamme",
-    "normalized": "motorrijder 20 uit serooskerke verongelukt bij kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUnpEWDB3RXp5eG94VlNBRDFVUzRsOW5xSlpYSVFXaW9aNkhYNzgxbl8tWVZTbnJvN1hkVjlGMFlqTlZJMFc3RmFNeUtTYnVqaGF4YWltek9BQUpfdVF0SzZST2ZiOXBtVFpXQnpuN0k4NlM5Y3o4R1pCajN6V2tLdHNR?oc=5",
+    "titel": "Motorrijder omgekomen door botsing bij Kwadendamme",
+    "normalized": "motorrijder omgekomen door botsing bij kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNGtLZTdsVkxORlk3ZHlCcjRHNW9xT0xFSWpvOUtRUG5vR0RPSldTaXdUTTF0WGlUT1RzdHV3X3RTR3ZSZWpTaFNDdDJvbjVISXNxMzVSRTRDY2pzd1NLbUt2QmY5RVRQclNtT1VYVjFnREpGbXRiYUV3ei00Ny1Ud1hBV25RekQ4UmhGcDQ1TDY5UzU4Z2VHeUVkbnJhU2tZZXlr?oc=5",
     "samenvatting": "",
     "datum": "2026-04-19T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Motorrijder omgekomen door botsing bij Kwadendamme",
-    "normalized": "motorrijder omgekomen door botsing bij kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNGtLZTdsVkxORlk3ZHlCcjRHNW9xT0xFSWpvOUtRUG5vR0RPSldTaXdUTTF0WGlUT1RzdHV3X3RTR3ZSZWpTaFNDdDJvbjVISXNxMzVSRTRDY2pzd1NLbUt2QmY5RVRQclNtT1VYVjFnREpGbXRiYUV3ei00Ny1Ud1hBV25RekQ4UmhGcDQ1TDY5UzU4Z2VHeUVkbnJhU2tZZXlr?oc=5",
+    "titel": "Motorrijder (20) uit Serooskerke verongelukt bij Kwadendamme",
+    "normalized": "motorrijder 20 uit serooskerke verongelukt bij kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUnpEWDB3RXp5eG94VlNBRDFVUzRsOW5xSlpYSVFXaW9aNkhYNzgxbl8tWVZTbnJvN1hkVjlGMFlqTlZJMFc3RmFNeUtTYnVqaGF4YWltek9BQUpfdVF0SzZST2ZiOXBtVFpXQnpuN0k4NlM5Y3o4R1pCajN6V2tLdHNR?oc=5",
     "samenvatting": "",
     "datum": "2026-04-19T07:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2998,6 +2998,15 @@
     "foto": ""
    },
    {
+    "titel": "RBC wint in eigen huis met 2-0 van UDI’19",
+    "normalized": "rbc wint in eigen huis met 2 0 van udi 19",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGN4ZHRHQmM2Z3ZDeDgtb3dUM3lXNGJSeEk3d2tzblZNaFpsZkpPNTgySEx6Y3F6MDVWVUdWdVNJclNzVmxmTmYySTJjTlhaZUs4RGhKZmZ1ZWJxcTA0WUEtcDByR1BUSEVfR1Rpc1ZfQjFhSG9hdUhSNGdXVkZ1ak9DU0ZVX214eFhFNVpIbmNMSkZiZzE0?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-13T10:07:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Ongeval met letsel op De Stok in Roosendaal",
     "normalized": "ongeval met letsel op de stok in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdHZxV1poUG1ZR0NtVHNtYW1fUEp5elM1eTIwZi1BVk9YNXNZWlQ1b19FZ0V0d0VQLVNQY2pvRzl6YkV4M2MwMjdqRE5JRGhCSWpmN1dLcDhzOFpPU1pWM0JNdmxlb05wQXIxU1M5TW90TzhKWlVpVFdQdnh1R05Dak1jY2lpVHVhZWNjMUZfc3QzY2dVSE4wVkRXWU5PZmdn?oc=5",
@@ -3025,18 +3034,9 @@
     "foto": ""
    },
    {
-    "titel": "UDI’19 late dure punten liggen in Roosendaal",
-    "normalized": "udi 19 late dure punten liggen in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdzY5UkJjQ3hxdldGR29uZTd5Q3NEYU5wRXY0ZFdVcDJTREFXcTBpQ0c3ZVcyM2wydzNmUHNrMVhXSWF1WXYxS1dURXBpWFBqNlFMd0dQdkF3c2xxN2pueXl5cEtmUDlQZHJMZVJYYU9WWDRlczV0aFpneTZZRGN0R1hFZ1BpS25vRldaYk9jbkZ1ZHZtYjRmVFV3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-12T20:34:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Basisschool in Roosendaal komt met het Klaverhuis, een eigen versie van het Glazen Huis: ‘Begon eigenlijk met een gek idee’",
     "normalized": "basisschool in roosendaal komt met het klaverhuis een eigen versie van het glazen huis begon eigenlijk met een gek idee",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOUs1Tno3dy1BZ0E4TzBtZ3hiVUY5MVE2Z3o0akFLZXVjV1pBdy1ITzNRZ0cxSDNoNmRVNldqcjU5ZTB1cTZXVzdReDdvM0Jub3ZEVmoxT3hSaUdJTE1PMjlDZm1JSXFkY1ZBNmc0QXJSbE5IcldyQXF6Wk41LWJwYTU2SDNweXlmZ1lxR3JpWHM3b1VNUElhWTE1MkpsWE9USXZGTFZ3OWxfWmFKdC1yLWVBSkdld2xuZlNvX3o1b1l6cy1IYk82M0pMREJYUy1scXppRXZMQ3poczRDWXZ1MDVqbTZZeDk3d3d1WV9jNDNTR1VTWkVKZg?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNblFFbVNDNUJFdWpfMGJWSWhUcEVsdVdHQTBWNy1TUnhDTS0yd294N1lidGxnMkpqVVFMWEtGVTJ5VExlbTdXUTFPMEI5ZUl4V21ETVctTnhtRW12SFhjYUpRdVhvY1UwdXJCT01kQzNwc1U3eE54aGVLd1pKTjRiT2F0TzVBOU0zcHZRV2FYa3FGNVBnZUtuU0hCT2pfcThVR01HQTZWUXRMUkVSNVhfT2JNNGZkVE4xdXdwcHpoWnhnMmJ3Z1RwUExIV2xMN1otODVSaDRHTnFvZFk5RlliN1VIdnd1aF9MNEdjYkxjaHBEeFEtTHhF?oc=5",
     "samenvatting": "",
     "datum": "2026-12-12T16:00:00.000Z",
     "bron": "Google Nieuws",
@@ -3054,7 +3054,7 @@
    {
     "titel": "Roosendaal twijfelt over tiendaagse kermis: partijen vrezen meer overlast en gevolgen Wouwse kermis",
     "normalized": "roosendaal twijfelt over tiendaagse kermis partijen vrezen meer overlast en gevolgen wouwse kermis",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUExHSlhUclRKQ2p1VHFTalNnczU4bHlydFJWVkhVRVU0dXl1a1NFNGxuWmlndW5fdEJ5WHE4emhmWXpLSmlYUFl5VzY2VjdJalYtallibTNOMFZ0ZFlUZzVPendqamx6RkhUY2dCbHlGMzlxWndLaml2UF9ybW4zV1hVMHRqOFAzQmpVdXFIWVBTelV1ZUpFTk9JQzlzcjA4RmI1TnZYVk94ajYyN1duaDFEMWJiV3dES2VIMVNCSk5fa21ISmpGbzR5TEpBcElyTnhV?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFhRVU5NUkk2VnhKbWFmTU5XNWVVb3QzekpUb3prUTdRVkg3YXJjWkJWckxFZXFNWTZQVW42RnlCQkl1TEc5Wl9kR1pGRU1BT0ZNNlZHTGhBNExjTVFMR0VjQTdwTHhvdFhEOWZjTG5ycXFqVm9abUtvNDlwSzM5cmo5QjVyaVlXSTdSTGJIQkhpQkEzQ0xReUpocHFnMGdXUGFQa0pMQ1hhV3ltVkxJYkJCbVdCeU04SjFIUzQwd21MUlNGNXVPLU1TODZQajVsMHB4T0haMzduX1E?oc=5",
     "samenvatting": "",
     "datum": "2026-12-12T12:12:00.000Z",
     "bron": "Google Nieuws",
@@ -3198,7 +3198,7 @@
    {
     "titel": "Met pijn in het hart verlaat Evelien van der Star Roosendaal voor Rucphen: ‘Ik kan niet wachten om de vijf dorpen te leren kennen’",
     "normalized": "met pijn in het hart verlaat evelien van der star roosendaal voor rucphen ik kan niet wachten om de vijf dorpen te leren kennen",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcFJFX0JCcTlmTjE2MUd1dnRIdGp0a05GQ1BaZWZEVkFXRGQySzltclVYdVp5NzFWdGpnRndyelh6QnNkWkhQcnljVHFRQ0RWcEJ4S0pSN0pHS2FWZWxJVGtVR1VwbFFPNHJnLUxNVExfemNpWVA3X0FOeEZiZERWRkZyT0N5eGR6TGd3WXBrT2lvb3FtT1d0Wkl4N2hGcEUtZHBGdGJsaGVvZkhWSnZtWFREeFVsb1A1OXlOdzJUM1JoZnEwa0h3ZVoteHV5VE5wZHBiN0lhVk5tRVNfOW05ZnY0bGhONU11YzhHV1ZDdWNsY1BVZXc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbncwcFdKdlVBZURINmNyR0NBazREWUpfU0RtRFcwVnFheU0wNFlsNk1KZDNyanIzR2ljaU14aXhzZHFIYVkzdEpXQ2JoNzZucGRYeTh0dG5TODFEV1RVbERhOUhyZm40S2pmbWU2Y29uODNZY2h4SnhmSFVsTkVEWHdfUUdBc0IzazJjRE5PWXBtQS1uZFNJTzhsU2M4WEhNN0dubGFDVzh0NXpYbTRKTm1HeTNtZ1RWSHYzQ1VOTHVLWFFibUV3Q2NwWTZ3cTllWmhnV01zb1Rxb0Y1aUpjejEyRVV0Qy1VcmFpUWhLbzRNYUZObWc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T07:02:00.000Z",
     "bron": "Google Nieuws",
