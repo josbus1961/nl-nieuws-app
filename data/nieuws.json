@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-14T22:06:47.437Z",
+ "gegenereerd": "2026-12-14T22:32:07.697Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Ondanks waslijst aan vragen koerst box 3-plan af op meerderheid in senaat",
+    "normalized": "ondanks waslijst aan vragen koerst box 3 plan af op meerderheid in senaat",
+    "link": "https://www.nu.nl/politiek/6419881/ondanks-waslijst-aan-vragen-koerst-box-3-plan-af-op-meerderheid-in-senaat.html",
+    "samenvatting": "De Eerste Kamer stemt dinsdag waarschijnlijk in met de box 3-plannen van het kabinet, al zijn de marges krap. Dat betekent dat het stelsel voor het belasten van winst op vermogen per 2029 gaat veranderen.",
+    "datum": "2026-12-14T22:16:02.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/wtnxukzaj6bq_sqr256/1552/4/4280/4280/ondanks-waslijst-aan-vragen-koerst-box-3-plan-af-op-meerderheid-in-senaat.jpg"
+   },
+   {
+    "titel": "Floor Bremer vindt media-aandacht overstap 'enorm ongemakkelijk'",
+    "normalized": "floor bremer vindt media aandacht overstap enorm ongemakkelijk",
+    "link": "https://www.rtl.nl/boulevard/artikel/5670610/floor-bremer-vindt-media-aandacht-overstap-enorm-ongemakkelijk",
+    "samenvatting": "Floor Bremer had niet verwacht dat haar overstap van RTL Nieuws naar de NOS nieuws zou worden. Als de journalist aan tafel bij de talkshow Renze wordt gevraagd of ze de aandacht ongemakkelijk vindt, antwoordt ze: \"Enorm!\". Bremer maakte eerder op maandag bekend dat ze na zestien jaar stopt bij RTL.",
+    "datum": "2026-12-14T22:06:38.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP141226179-1.jpg?itok=p8qM1A6J&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Zenuwslopende Hunted-finale verdeelt kijkers: lof voor ontsnapping, kritiek op abrupt einde",
     "normalized": "zenuwslopende hunted finale verdeelt kijkers lof voor ontsnapping kritiek op abrupt einde",
@@ -254,24 +272,6 @@
     "datum": "2026-12-14T18:56:30.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=aba4c50e-83de-47fc-b661-7e6593697f65"
-   },
-   {
-    "titel": "Schokgolf en angst in Dordrecht na steekpartij: 'Je voelt je niet meer veilig buiten'",
-    "normalized": "schokgolf en angst in dordrecht na steekpartij je voelt je niet meer veilig buiten",
-    "link": "https://nos.nl/l/2643855",
-    "samenvatting": "\"Ik was helemaal aan het rillen\", zegt een van de jongeren van het Da Vinci College in Dordrecht, na de steekpartij op de mbo-school vanochtend. De gewelddadige gebeurtenis maakt veel los. Studenten vertellen aan de NOS dat de sfeer op school onrustig en chaotisch was. \"Ik vond het eng, omdat het ge",
-    "datum": "2026-12-14T18:46:43.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/H/j/b/o/Z/amKD8JTFN33GC1jPum276jkrpSLN9buxDf7UCfV/8x4x1264x711-1024x576.webp"
-   },
-   {
-    "titel": "Tv-terugkeer Matthijs van Nieuwkerk begint met flinke tegenvaller: kijkcijfers stellen teleur",
-    "normalized": "tv terugkeer matthijs van nieuwkerk begint met flinke tegenvaller kijkcijfers stellen teleur",
-    "link": "https://www.rtl.nl/boulevard/video/d7e7541b-f60d-4eff-ab13-ff3b853f682e/tv-terugkeer-matthijs-van-nieuwkerk-begint-met",
-    "samenvatting": "Na vier jaar wachten was het zondagavond eindelijk zover: Matthijs van Nieuwkerk (66) maakte zijn langverwachte tv-comeback. In 'Matthijs & Shirma: A Tribute to Aretha' stond Aretha Franklin uiteraard centraal, maar vertelde Matthijs ook meer over zijn eigen leven. Daar blijft het niet bij, want maa",
-    "datum": "2026-12-14T18:43:25.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=d7e7541b-f60d-4eff-ab13-ff3b853f682e"
    }
   ],
   "binnenland": [
@@ -1002,6 +1002,15 @@
   ],
   "economie": [
    {
+    "titel": "Ondanks waslijst aan vragen koerst box 3-plan af op meerderheid in senaat",
+    "normalized": "ondanks waslijst aan vragen koerst box 3 plan af op meerderheid in senaat",
+    "link": "https://www.nu.nl/politiek/6419881/ondanks-waslijst-aan-vragen-koerst-box-3-plan-af-op-meerderheid-in-senaat.html",
+    "samenvatting": "De Eerste Kamer stemt dinsdag waarschijnlijk in met de box 3-plannen van het kabinet, al zijn de marges krap. Dat betekent dat het stelsel voor het belasten van winst op vermogen per 2029 gaat veranderen.",
+    "datum": "2026-12-14T22:16:02.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/wtnxukzaj6bq_sqr256/1552/4/4280/4280/ondanks-waslijst-aan-vragen-koerst-box-3-plan-af-op-meerderheid-in-senaat.jpg"
+   },
+   {
     "titel": "Deadline voor herstel van ouders toeslagenschandaal blijkt krap voor partijen",
     "normalized": "deadline voor herstel van ouders toeslagenschandaal blijkt krap voor partijen",
     "link": "https://www.nu.nl/economie/6419875/deadline-voor-herstel-van-ouders-toeslagenschandaal-blijkt-krap-voor-partijen.html",
@@ -1261,15 +1270,6 @@
     "datum": "2026-12-11T18:52:47.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/jgtxq84a9zia_sqr256/495/0/3960/3960/jumbo-annuleert-deel-van-online-bestellingen-door-stroomstoring-in-raalte.jpg"
-   },
-   {
-    "titel": "Limburg wijst overnamebod Schiphol voor noodlijdend Maastricht Airport af",
-    "normalized": "limburg wijst overnamebod schiphol voor noodlijdend maastricht airport af",
-    "link": "https://www.nu.nl/economie/6419591/limburg-wijst-overnamebod-schiphol-voor-noodlijdend-maastricht-airport-af.html",
-    "samenvatting": "De provincie Limburg gaat niet akkoord met een meerderheidsbelang voor de Schiphol Group in het noodlijdende Maastricht Aachen Airport. Provinciale Staten stemden vrijdag tegen het voorstel van Schiphol om zijn belang in de luchthaven van 40 naar 80 procent te vergroten.",
-    "datum": "2026-12-11T18:09:49.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/e5rx84ia2isy_sqr256/397/0/4335/4335/limburg-wijst-overnamebod-schiphol-voor-noodlijdend-maastricht-airport-af.jpg"
    }
   ],
   "sport": [
@@ -1932,7 +1932,7 @@
     "normalized": "politicus weigert gesprek met burgemeester na grensoverschrijdende uitspraken u kunt de boom in",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZmYzZHZjT2t3SFBoeFpDZnQ4ZlVEUW1aaVhQR21wWEhYemRNeW5xWmJveE5FUTRvVUtMb0JkOEdIZlJyNDZfb2JhRWYzRGJvWjJwVEtwUVF2enF2aXVfamFWZmVSUVRPX3pQSmdBWFlncDZzMWZzWFJodDdSUmdrX3NwX0lXSE5BN3kzWnhWTWJabzk5cEdKOFRlVG1Rb0ZyNGNaYllmVFdWVnpmQXNidHlGb3ptUHpzTmdWR2RGRHE1NnlnR3RvX0NmUmJwYVpl?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-14T18:55:25.000Z",
+    "datum": "2026-12-14T18:55:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1941,7 +1941,7 @@
     "normalized": "slachtoffer en verdachten dodelijk geweld dordrecht zijn 17 jaar",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDVGNHp2c19Ra0tTX3RZaWc5M1ByS2ZjdGJfV0sxTjBCd3hSbHZxZm5sNlZHTWJJVXZ2MmpEbVU3XzFUQTY5UFpEM3VCSkdNRnBfdEM0Q0pZZ0xBUERzb0ZWYkl2eXB2bUVYREV2dTQ3RlBVcmMzbGRSOHNvTUV2NEpSTE1KaFRIZE1KZ2tjSWNqZ3R0dUVZMTl5a0NBQQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-14T18:45:00.000Z",
+    "datum": "2026-12-14T18:25:50.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2108,15 +2108,6 @@
     "foto": ""
    },
    {
-    "titel": "Slachtoffer overleden bij steekincident mbo-school Dordrecht",
-    "normalized": "slachtoffer overleden bij steekincident mbo school dordrecht",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMXR0SlF5VEphZzNBdXJaZ04xbVhVblJ5TVc5TFJzalFTX2E3a0dzWnlKT1hfWUNCcThLMjZOYVJ4Q2RqUHJzSFBzSDUtalp2ODRvbWRUOG5BU2h5cHhPZXZpbUhGRHNXNFgzelpkS0NhaHRTb1BURXZId25SNXR5V1lpMWppVHZVZGZwQmR2d0hkbkltbXowQg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T12:11:36.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Lisette (36) straalt in haar tijdelijke bubbelszaak in Zierikzee: ‘Misschien moet ik zelfs bijbestellen’",
     "normalized": "lisette 36 straalt in haar tijdelijke bubbelszaak in zierikzee misschien moet ik zelfs bijbestellen",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY0ZJbVM3TWFKSURzdVNpelFtVkpWWGlUUDFuOW5DY3BsQnZjTzVvNHgtbnNPckNKd20tc0VvUk1UcDZ6alZVR1lrZGFCM1NONk9ZXzE4UGlsYjlleEN0WUYtS1llemY5dmZkcUljUjhCMG1sdTRyRzVtc2lEUGNUNnBGcGRraWFFTVpnU2FyZkhOSnBaRXZwUUEwTVlyMi1QZHpMeTdOWXY4dDBKMGxXYTItWGhwbGRia3pTRkdkNDg1M0d5MUItZ0JTNWR4cXFwc2xRWWFxc1pqQTNJc2UwcA?oc=5",
@@ -2126,11 +2117,11 @@
     "foto": ""
    },
    {
-    "titel": "Kandidatenlijsten bekend • Volt gaat voor drie zetels",
-    "normalized": "kandidatenlijsten bekend volt gaat voor drie zetels",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYXhqUVd0ZlZyTi1OYXlfcWlyMmN1a2N0XzVWRkRsMUVNNGFnNnZOR1BYeWluLTBGY2tYUDdiT2NwN2o3SGd3Z1VYTEJWUjRuX2VDZ0VKWWlLVG1MYndCMEM5SEk0Z3NWVGxpWVFCRV93NUJxcGFRcGpEdVhWa2J5XzZVRVNiWUkxSXZ5WkpvdHpwM3ZFa1lIb1FaRlc?oc=5",
+    "titel": "'Diep geraakte' dochter Trump wil geen VN-ambassadeur worden",
+    "normalized": "diep geraakte dochter trump wil geen vn ambassadeur worden",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOblVST2Q3b3dWcWJQNzl1QjU0WGU4LVdwcXl4ZmhOOFVVYXhWWjNRY21rOGc2T2UtWWlEbDRvMXdnWlBWNm9DalhrWmtLbk5lZlZ4Y29scmRPaGNQcWtOaDk0cW9qYmdScGQ0RUZGM1lxd0tKa3JnYUNlWVBBa3QxRk9YdHBQMHpFZEk1cFM1TU1VZTFpY2c?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-14T09:10:07.000Z",
+    "datum": "2026-12-14T09:19:24.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNEhnODdmWlAwLVA3QWJBVVh5YUc2SXI3a1otb0hfdDNUYnJGN2UxTFVVa1JQeWIwUDJxVlh6YzhoVGI3Q2ZjaVhsQldNeDZYZXFoZTRTTk40bVdWc1pObWx4MlRQMW01QVI0NlpjaENGOWJLRTlCRHdxVTlFamtoVzVZT3d6OEF5dWdnNUh6RTNoOE9adXUxZnZUMA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-13T20:18:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Twee gewonden naar ziekenhuis na geweldsincident in Sas van Gent",
+    "normalized": "twee gewonden naar ziekenhuis na geweldsincident in sas van gent",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSE52VVNBV08yY1JaTXRub2tXeUQ2ZEtUMnQ4Q2pZRDhYWVNWRENTQjRxeFdPS19kUzRMVkczVXhPdEdkSDZIVmJ0NjFPeFZQSHNEblR4X2d2S01oTzZuUmUxN0puMlF1T1g4bnZZRmpmWkZvWTlUaGtGOF9qTk95Y2EtMG5pTjNfUGFmTFllamphQ0tVcXZiNnFTbEhGRWc2a1BfV1VWRQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-13T20:05:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2454,15 +2454,6 @@
     "foto": ""
    },
    {
-    "titel": "Inbrekers actief in Ovezande en Kwadendamme",
-    "normalized": "inbrekers actief in ovezande en kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZGxIOFc0a2JRQmdub1lVcU0wOFNzZWhpY0ZrVmM0VXlCS2hSSUkwUFNFSjhPTnQtU3dHdklEVENScFQzSWtuR3JtdVE3SEtZM2NpUHFrMWNQZXctNUVqT01qZWtBRENfYm1tVFZPSVRfREJ0TUlKOGNEYUluQTVXZGlWcEJjcVFyX2c?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T07:57:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Landelijk sober tot in de puntjes: ‘Neptakken en felle kleuren komen er niet in’",
     "normalized": "landelijk sober tot in de puntjes neptakken en felle kleuren komen er niet in",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmljalMzNlk4QUFnNUJienFwSFpMVzRQcGJYNnJ5b0Jyc0ZoNnBSY0dmYmZjTzMwMWQ3eFA3RjN1TWtic3AyVUt4UEY5ZjJob2diNHJJZDZmVFVEVk8yaG9WYi1zSndZWUVXamVJcGlEWTJKVmVZQnZfM0MwTlRaNnloY29KQlZNLUlob3dFOWxPMXIzekc2YUREbG0zTTBkOVdaaDhibHZ4S3FPeDNpbklGSQ?oc=5",
@@ -2675,6 +2666,15 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZm1lazkzYVdVQS1nX0pZOGlMdHdrZkR2TUdzcjVyZ2RUc09rNjhKb1ZjcUlkS1FCaHY1dHcyS3NQbnI1a0VpU2xhOVBHY2pRSmVnVEtDdEJDSjRLa1VLczRnZzZ2X3VwYkxKQkZnMmF1ZXU3QVlKbXNhZW9fSWRoX3FGRVY4VW1xSFE1eDFTeXM1WFNQNml3U1lJT1pFUzdrM291aEdueHl4alQ5R1VwVUZaNERla1VjSTFyWFN2MkpGSk1vbGF2QlpB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T14:24:40.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Brandweermannen Peter Ars en Willy Vermeule benoemd tot Heer van Borsele",
+    "normalized": "brandweermannen peter ars en willy vermeule benoemd tot heer van borsele",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb3A0LThTUUJ0SVptSmpjMDBnMjJjN25jXzVLV2RBbXl0dU44LVl0T0I5R19UZklvdzhNTW9HS0dnVWhfTVVfY1VHUkRZeDY2ZjdIWEFnZGlDQWRuUnNMbVdIcGc3RkRWWFkwLVFKT1g1Si1yX2MxNl9sZ0dvazB2eHB3X0pDWGRWX1paaWQzRXVvT05uazFqM2ZsSVRaZw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T10:46:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3036,7 +3036,7 @@
    {
     "titel": "Ziekenhuis Bravis Roosendaal geeft naasten meer ruimte tijdens opname: wandelen, ondernemen en meer",
     "normalized": "ziekenhuis bravis roosendaal geeft naasten meer ruimte tijdens opname wandelen ondernemen en meer",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMVhxYUg1SHdNT0J6a2ZWaHZlbDVXNzdEWjVrWkVFSEV6Rnl5MU40WVNKVllhOHQ4UVI3RFo5b2tHbTFPai11R2ZxMFE0MWJyV0p3TkduUlBlQ09PeDZrYURhMEFXVW92ZFJDSG91MjlTN1A4cHctSmJtQzBKWUt6VE1lbHc2bFV5RGMwNEJITFNjR0N5VWk1M25OUm5oUGxaOHUtQTFtUmlFbjNUM29uSlBsN2ZLTDhvTlJvZ3Azb04wNHpVa3FxLVZCTDFTY2lDTVE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSlZmRDZiWWJ5MDRLd3l6MFBEbEV2bXJBLVJHVXp0OUJldFpVcG5VVnV1LVpQSWNzTFM0aVZmVGFoaENrWE95ZThBcEZ1ZzZFLVAwYy1NdU1iVUdfSzVvY3BoS253c2p0dGFKRVRVUDl3YXdheEJISmhXY3owTTZYRHZzOFQ2MzhteUhaanBYVG1rWVBjeFVFaWE4clYtbmlyd2gxU2VZdEtHX1NFSmw0QzZBaVRFanFKSm5zZDJvTk1vci10Z2h5VkdVSHNHQjh6YkRWTE1HdG1idw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-14T13:41:00.000Z",
     "bron": "Google Nieuws",
@@ -3084,6 +3084,15 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFlTV2RfX01RTkVrQmNva2ZLVGlpNkRMNHZ4bGpQOHItOFd3UVdURV9HRlQzeXdCUFNqOVZaQ2xCTlFVSnFTNF9qZE9MVjBZZEIyYjhKYkQ1QXlsVXNud2Q5b3JIX2xNOFE1MW5QdllmWjFjeHFnVXB0UVdKYVF4cU45Tk8wYm5uamxtWmR2U3loQkppaVAyM1MyenhnUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-14T08:56:53.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "UPDATE | Melding ROOSENDAAL",
+    "normalized": "update melding roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LUUdld3g3bXgwZTEzeUlwTXJJSjVwc1BpRGFKZ1daMGtoRGZYOWEzXzVaWmNqN1N6ME0xZXlsdWZBSU9IblBkNVJkam1DeHJVNmI0S0JmbEFzZjhLUU5CeEp2TDcwa1JFT2xCc2Rmbw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-13T16:00:54.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3VIZEhpM1FmSXYydTFFYXpUdVYyQzNxM2ItTlVUNlYtVzNhYzFmQ3A3cDhDRExsSm95b1BkMlJRYXZUc3RzVXUyc1pvdFc3NHNlaWFlSmNIY2lJTHloaENHV0VOYUQ0S3ZPaHdaZHZJdFlMUnZiWnZHaUhSaXBwTWVtTWFaVFZUMjZqVmtQb0otTkV3SWZsOXVLM2lBbDR0NDNlcGd3WGNZdUtzdzlKSENFR25kNExIY2E0?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T16:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Verdachte (46) van woningoverval in Roosendaal opgepakt",
-    "normalized": "verdachte 46 van woningoverval in roosendaal opgepakt",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ0RhcmdyTlV3YW1vZ2xMU0V1VE1ySlBUZjJvWG4wZ1VSd3JfSERjZGFaM3ZhN2I5cWVUSkEyN01tSGhxYjE3MFFJOEdVRUpUV3pRb2JKSzdaT0dRUFN5OTh6YnlHSERRMGpYSVRGRFNhanh2YUFDcnEwR0ZBV3lmZm4wZlhVa1lRZkxSM1JCVmtxUmotdjByQkQ5MjJCTm12ZWxkbw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T15:58:29.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
