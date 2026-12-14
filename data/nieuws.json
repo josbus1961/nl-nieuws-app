@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-14T00:54:40.382Z",
+ "gegenereerd": "2026-12-14T01:20:00.432Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "14 doden bij aardbeving in noordwesten van China",
+    "normalized": "14 doden bij aardbeving in noordwesten van china",
+    "link": "https://nos.nl/l/2643745",
+    "samenvatting": "In het noorden van China zijn zeker 14 doden gevallen door een aardbeving. Dat meldt het Chinese staatspersbureau Xinhua. Dat aantal kan nog oplopen. De aardbeving was maandagochtend vroeg (lokale tijd) in de stad Baiyin en had een kracht van 5.8. Volgens lokale autoriteiten zitten er nog mensen vas",
+    "datum": "2026-12-14T01:17:36.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/F/s/g/U/9/BCkeNZaZJv9paZj33DmijS2z6CfxK7QD8PdZvFP/8x345x3984x2241-1024x576.webp"
+   },
    {
     "titel": "Servië scherpt beveiliging militaire installaties aan na explosie",
     "normalized": "servie scherpt beveiliging militaire installaties aan na explosie",
@@ -263,15 +272,6 @@
     "datum": "2026-12-13T18:58:44.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=d534078f-ae92-4afc-a304-44116156bb47"
-   },
-   {
-    "titel": "Bayern München lijdt bij Hoffenheim tweede nederlaag op rij",
-    "normalized": "bayern munchen lijdt bij hoffenheim tweede nederlaag op rij",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5670410/bayern-munchen-lijdt-bij-hoffenheim-tweede-nederlaag-op-rij",
-    "samenvatting": "Bayern München heeft zijn tweede nederlaag in een week tijd geleden. Na de verloren wedstrijd in de Champions League tegen Slavia Praag (3-5) van dinsdag ging de formatie van trainer Vincent Kompany met 3-1 onderuit bij Hoffenheim.",
-    "datum": "2026-12-13T18:54:23.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP131226092-1.jpg?itok=c2SH8x-J&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "14 doden bij aardbeving in noordwesten van China",
+    "normalized": "14 doden bij aardbeving in noordwesten van china",
+    "link": "https://nos.nl/l/2643745",
+    "samenvatting": "In het noorden van China zijn zeker 14 doden gevallen door een aardbeving. Dat meldt het Chinese staatspersbureau Xinhua. Dat aantal kan nog oplopen. De aardbeving was maandagochtend vroeg (lokale tijd) in de stad Baiyin en had een kracht van 5.8. Volgens lokale autoriteiten zitten er nog mensen vas",
+    "datum": "2026-12-14T01:17:36.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/F/s/g/U/9/BCkeNZaZJv9paZj33DmijS2z6CfxK7QD8PdZvFP/8x345x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Tientallen mijnwerkers vast in Indiase kolenmijn na explosie",
     "normalized": "tientallen mijnwerkers vast in indiase kolenmijn na explosie",
     "link": "https://nos.nl/l/2643742",
@@ -807,15 +816,6 @@
     "datum": "2026-12-13T00:11:26.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/D/B/a/t/v/mFDozEpAqy4bH3gB83RT5PsDmXhfMMJsuei2qup/1x132x3600x2025-1024x576.webp"
-   },
-   {
-    "titel": "Baby gered uit buik van moeder die werd gedood door Israëlische luchtaanval in Gaza",
-    "normalized": "baby gered uit buik van moeder die werd gedood door israelische luchtaanval in gaza",
-    "link": "https://nos.nl/l/2643572",
-    "samenvatting": "In Gaza is een baby via een keizersnede uit de buik van zijn overleden moeder gered. Dat vertellen artsen in Gaza aan persbureau Reuters. De ouders van het kindje werden gedood door een Israëlische luchtaanval. Afgelopen nacht kwam het jongetje ter wereld via een spoedkeizersnede in het Nasser-zieke",
-    "datum": "2026-12-12T22:14:51.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/7/x/w/R/1/NEj9RBvxyTF2sSrQL5VG7vCixDgSKBjPXPJ4dgG/8x270x3984x2241-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1298,7 +1298,7 @@
     "samenvatting": "Gian van Veen heeft zondag moeiteloos de tweede ronde van het WK darts in Londen bereikt. De verliezend finalist van vorig jaar was een maatje te groot voor de Amerikaan Fred Krueger: 3-0.",
     "datum": "2026-12-13T21:46:32.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ur6x2p2alcmo_sqr256/461/0/2973/2973/gian-van-veen-verliest-geen-leg-tegen-fred-krueger-bij-start-op-wk-darts.jpg"
+    "foto": "https://images.nu.nl/m/dlmxambah3n4_sqr256/175/0/866/866/gian-van-veen-verliest-geen-leg-tegen-fred-krueger-bij-start-op-wk-darts.jpg"
    },
    {
     "titel": "Handbalsters mogen blijven hopen op halve finales EK na zege op Zweden",
@@ -1364,19 +1364,19 @@
     "foto": "https://images.cdn.nos.nl/3/B/v/U/d/R/adJuXUW5rrAbTRdh4DSGktmAMqtHqD6uuxuK6xv/0x0x4000x2250-1024x576.webp"
    },
    {
-    "titel": "Live | WK darts | Jurjen van der Velde kansloos tegen jeugdidool Gary Anderson",
-    "normalized": "live wk darts jurjen van der velde kansloos tegen jeugdidool gary anderson",
-    "link": "https://www.nu.nl/darts/6419757/wk-darts-jurjen-van-der-velde-kansloos-tegen-jeugdidool-gary-anderson.html",
+    "titel": "Live | WK darts | Gian van Veen razendsnel door, later Jurjen van der Velde",
+    "normalized": "live wk darts gian van veen razendsnel door later jurjen van der velde",
+    "link": "https://www.nu.nl/darts/6419757/wk-darts-gian-van-veen-razendsnel-door-later-jurjen-van-der-velde.html",
     "samenvatting": "Welkom in dit liveblog! Mijn naam is Hein Nooijens en ik houd je op de hoogte van alle ontwikkelingen van deze avondsessie op het WK darts. Gian van Veen en Jurjen van der Velde komen in actie. Veel plezier!",
     "datum": "2026-12-13T20:42:24.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/rfkxvvhad5xt_sqr256/133/0/834/834/wk-darts-jurjen-van-der-velde-kansloos-tegen-jeugdidool-gary-anderson.jpg"
+    "foto": "https://images.nu.nl/m/vk2xg0daurhp_sqr256/0/0/1188/1188/wk-darts-gian-van-veen-razendsnel-door-later-jurjen-van-der-velde.jpg"
    },
    {
     "titel": "Feyenoord-bus opgewacht door boze fans na nederlaag tegen FC Groningen",
     "normalized": "feyenoord bus opgewacht door boze fans na nederlaag tegen fc groningen",
     "link": "https://www.nu.nl/voetbal/6419763/feyenoord-bus-opgewacht-door-boze-fans-na-nederlaag-tegen-fc-groningen.html",
-    "samenvatting": "De spelersbus van Feyenoord is zondagavond bij het binnenrijden van trainingscomplex 1908 opgewacht door boze fans. De Rotterdamse club verloor zondag met 6-5 bij FC Groningen en heeft al elf wedstrijden op rij niet gewonnen.",
+    "samenvatting": "De spelersbus van Feyenoord is zondagavond bij het binnenrijden van trainingscomplex 1908 opgewacht door boze fans. Feyenoord verloor zondag met 6-5 bij FC Groningen en heeft al elf wedstrijden op rij niet gewonnen.",
     "datum": "2026-12-13T20:38:23.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/z2kx25uaczkh_sqr256/365/2/1078/1078/feyenoord-bus-opgewacht-door-boze-fans-na-nederlaag-tegen-fc-groningen.jpg"
@@ -1946,6 +1946,15 @@
     "foto": ""
    },
    {
+    "titel": "Griep, corona en verkoudheidsvirussen waren rond: ‘Piek moet nog komen’",
+    "normalized": "griep corona en verkoudheidsvirussen waren rond piek moet nog komen",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdVEwT3J2UWFON21zQmRSWVU4T2NtUk94c3RvSV9kRGUtdHdabl9mb255SXZFMVJqNjFIUlRGVmlLNGNGek1JZzU1TnNVMGNSVkVvVzQ1MlpiUFRZeXFEbDRpNU9yWUI4bTVrZ3BoTjFiazA2bVU2OGs4YXYya1JNdkp6QnVRQ3RJbHhNVFBkZlpLWVJZQmJvYThSYWFXOGFqdlFhOUxB?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-13T18:15:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Draegvlak voe nucleair is glad gin waer",
     "normalized": "draegvlak voe nucleair is glad gin waer",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV0FjTFltOV8yaXc2OHVEYlZES0RNVHlWTkdKZEI1NWg0dGdITnVxSTNZX2NIaWNkcm1LcGZGcmZmT1NWeG9YT3ZSLUJDMWpFbjZzbG1YSjFSM2lpdkVnQ0xseWdlb1VKNHBWQmpTdnhRVTh0UXhfcktpTlo5QWo0NVdBSUd4T0ExSzk4?oc=5",
@@ -1978,6 +1987,24 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ3lBeG9heXFudFJLcjlnNTdCdmZRWFlWSW9PYjQ4NXRiSzlFajhvdW1IMDJtLTVrWDY0bnEwdWJ1a3RzX2NBdlRyYmUwYVY1OHpfVTBCNmh3RDJPa2Q5eDdUYjIzVndPdWNXdVlaaU9OVlJGVGpmbmdzRU02NjVLd3JpNkM4U3FuSG5wOV83Z2diTkZCMHhlUHZLdw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-13T16:11:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Containerschip van 366 meter weer los na uren vastzitten op Westerschelde",
+    "normalized": "containerschip van 366 meter weer los na uren vastzitten op westerschelde",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2YweUlHSm1xU2ZaZmk4cTdDUEx1UmVXbDRZejl4blhCYkRTYnZWU0daN0tJWHlESl9jZmpsSXNkZDZPX1ZacHhqd05JLTduRF9GbElrTFJOZmpQai1wS2FfYTltYjJ5eXBHUkdHSjRURHhnR1h2bDUxVURiWHJrUTNMY1RNb19XQ3dSQTVqRkVzVF9QdGRZM0lmQ0FJdWVnM1NLRFBURXVFWlhPczZrYmZB?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-13T16:11:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Tweede verdachte (62) aangehouden voor het lozen van chemicaliën",
+    "normalized": "tweede verdachte 62 aangehouden voor het lozen van chemicalien",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMG5jN2VfQjhZUTVVZHViQkFJeXd1cmtYNm40MGRSeFIycE5YeHBjOGNxMlVMUzJNbjdVeHBlQXlpSHRtN2s1bzU2TV91U3NpNEFnMmZnZ2pSM19od09fVlN0T05VenFlZHcwdVBSZE1KNE5MYnVqNWxpMm1udm8xSkJMcmhvczEzYWdPanIwaWJCOWxHZ2p5X3RUY3RJNlU?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-13T15:23:07.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2149,33 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOXZhbnhVSGV5bFRna05RY2hkVG5sTHRNOXcxSW9NTVBiaUlBZ1pxai1QRV91dzV3SzZxYnRncllQQmI1cFVLQ0RVTnpnN2d0THcxbTRtWnBDbWNVb0pGOFpTMkI3TDVIYkFKaVM5QUJpYnlTVER0OGFnek9jdVFxM2gzYl9LdlNwYU94VUxfLWdLUlh4Ni0xN1VDQ3VOdTRnS3Q1TTJQYmptOWYxek9hZHY4QnotWnFjcWpmMVpRR3l3WXViUUluTHNSUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-12T16:11:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Rotterdamse ambtenaar woont in de grootste villa van de straat in Middelburg - nu is hij verdachte in een fraudezaak",
-    "normalized": "rotterdamse ambtenaar woont in de grootste villa van de straat in middelburg nu is hij verdachte in een fraudezaak",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdUVIb1hCVlpFeWg0NnVyNUktd0tSODBpeVMyX0ZrRGxQM180ZndrNTVSNHRHNVF1aFFScWhsZkxTUXZiaHRDc1JLTFJOdFlEaS1oWXRON2tlQzZjMm1RTGFVYUFEXzAyenhnSmdFRnExakxTWlBBLURoY0h5cFplbGRwdzZKRnJqRGZMZGVMZzVFeFAtOGM3bVVCQ0djbDZPalp5Y0J3T2ZubXJraDZQNFllSTVLaXdsR21ON0Y0QXp5bGV5LVFhb19veC16N05yYVZENUp3NlVzUjQ1bF9LbHRWWlJCRWFfd1E?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-12T10:30:56.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Belgische regering valt na ontslag premier De Wever door koning",
-    "normalized": "belgische regering valt na ontslag premier de wever door koning",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjVPZ2ktRVkybGQxT0tYWTZFeWUxaFEwNXhxZjVEWmpER1ZIWDZ5S1dtdWhTSndoSlBSaVNfd1F5LUJoRE9zaWpGRGpZTVhFaEwtTG45QkNwS3UxV0toSVpGSFgzcEVaRUhNMXFpaXpzRGJIZFF6ODJCOHY0cUhyZHF3MURPcTlVN3FmTENBYjYzUl9pREUxb01zMzRTWnpvY094Tld3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-12T10:24:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Politie valt pand in Eede binnen in zoektocht naar drugslab, man (27) aangehouden",
-    "normalized": "politie valt pand in eede binnen in zoektocht naar drugslab man 27 aangehouden",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWlRGaGtoQmQ4Z2trWWZXT3pXTWlOQ3ZaVjdkT2dpUDBWRDhYbUMwYlh4UlVOMERZenlfQkk5elVMT0x0Z01aczBQM1g4SzZmeVFGX244TWpaa1hkbGRwQnRhT0NwNWVkTF93bVMxdzJ2X1hGQnZaVHhPejJacWFobzRjeUtXRmUyRmt5ZkxfN0poV05ldFFMU2UySF9qSzRxdHh0THR6dmdCR0M4dFBRQnhORQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-12T06:20:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2591,7 +2591,7 @@
    {
     "titel": "Waarderingsspeld voor twee vrijwillige brandweerlieden na instorting in Driewegen",
     "normalized": "waarderingsspeld voor twee vrijwillige brandweerlieden na instorting in driewegen",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdWx1dlZBN0xJWXI4M2xDeTRESmZsTXAwRGF3WHZDWnlyT1owLUw2bjBEc3o1NERiZjNDWk5wVTR1VkFZUFVrd1hGSk5admZRYmxoM2wxWTloRmxSMmt1MmhMMG10bFZ4NmRfME9NMFZOdFc5a280YzIzX0xDYzdGU1dyLWVxN1Q5QlZOZlFuZUtpWFJnU3BndGV3dC1pM1dDVUdnWE9GSzlkRE1QY1p1NGZhSDlKSmF5OGc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnlLVkpKOUQ2bjZtYWp1SW9wX2drWkVRN3VsQWRHTXBTc1ZHc3JGcFBaUkJxNnJjazU1bmJaYTdGUW1XOEJrWWJ0bUt1VmVOdVY4TjFVd2w1SE05SzJzMHF1cHlRR1VCRUdwRWE2TEcxUExDaS1oRkxDa2lldVUzMEZrZ1ZqRi01ZzUwQjI5LVpUZ1gwbENIYk8tT25NQ3BHUVpfWGpkODRZaHpmOWFKMDMtbnVBNEpv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T19:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2661,20 +2661,20 @@
     "foto": ""
    },
    {
-    "titel": "Rubriek Bevelands Heem: Molen Nooit Gedacht",
-    "normalized": "rubriek bevelands heem molen nooit gedacht",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUV9rbG1wYlBHekVKNDJTOGJZenRqcTliMlVmTzdWLW43dXBUMjNmYV82SElMVFR3YWdHMWdVWDB0TU5zQU9TakpMZFBlLVBkQjBndWVzR1Y4OWRCSDh3WEJ3QkRWc1ZDQVJ6bTUydHNQN2hpZkFJZUdEQkJiTkM3WDBVYk1Gdmt1UjhFY0JoNGo3Rmd1d19zbg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-06T11:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Pien Vroonland ontvangt Zeeland Refinery Cultuurprijs",
     "normalized": "pien vroonland ontvangt zeeland refinery cultuurprijs",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWlZ1X3NUV2puQmhHUTZDN19rZGdwLVBwUm9MUVlRNEtSWnVLTlJhMUNvcWlGMXF1U1h6djM4UFhIdzVBVnpNWUZkSXlGaVFzZFZSSWlJYmZDSW5zenhWOG9jSGJqbEowZ0VENUFUazM0dUNOVExYaUhGX19MMW16Y0w2QkVVaVpoS1lKRWtBeTB0b2RYMndCbWVhTl9kbEVXZWd0cFNQTQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T09:19:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Filmmaker Pien Vroonland wint Zeeland Refinery Cultuurprijs Borsele",
+    "normalized": "filmmaker pien vroonland wint zeeland refinery cultuurprijs borsele",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2dwYjVfRVoxdThnR09qUEFzZGk1MEkwTlllcThmUmZpN2RFcVJ1MHB3OTM1U0RQVWpkM3VrdXpEejd5ZVBsSWhhR0JYbzVsQ3VlX1AzT1VKeEhReG5lZVU4a2hXVlpuNlN1V3dQRjljR3lLTW9fMjhvYjRjRDRLSkFJblFKMkl3Vy14dVV0X0dmTU5ibzlYczByWEphaUlLemppTHF3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-02T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2740,6 +2740,15 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTE44WjROR1dnNWEwczM5RXZQSWpoODlKaGszR2R3SzBxQjktZ253UFJnTS1hNGhhZFJhTnU4RUJFR0ljLTFveXRndjVMNHpBdWE3eDE1Rk14aTVEdjFvRmtlY0hjM08tZE1zNm1PTzdVVV9hUjJTUDQzZTdScFFNVm1SaXhGalA1TTQwcHdWSDVibndURkx1bkZxVTcyR3JBejJpZ0hZWVNqUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-11-20T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Stroomstoring op Sportweg in Kwadendamme opgelost",
+    "normalized": "stroomstoring op sportweg in kwadendamme opgelost",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNXdBWm9IWjdsaDhmQW9WVUdXMTh5a0JXa2ZFZ3ctUkoyRkhLa0cwUkE2dUU3WWN4MmNUa2VaVzQ1c19WVVl6Q3ZOR2JtaUg4elJoeUVYM09GNnRHUFRXV2pobWNRdWREVmNwUG1EMG85WUhwMVJka3h2NkdSMkx1WE1OYmZpME5Cb01XemZjRQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-11-05T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2940,15 +2949,6 @@
     "datum": "2026-04-19T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Motorrijder (20) overleden na ongeluk Kwadendamme",
-    "normalized": "motorrijder 20 overleden na ongeluk kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcDE2LURMME1ScUVmc041QkNUZjdWb05CTDNEb2g1WFZQR3pZRnpYa2Z6aHZrRGVkWW01REhDZmdBSER6V3o5dUJBb1I3UXAzUnZhTU5TVXNkNG5TYjNNQnYzbXZhWnU0VTNpSS1kVHFMMWJsQ2haRy1qWi1QWDh6bUxCOHRhOTBJYWdaRnVKd2lLTVQwbVBJ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-04-19T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "roosendaal": [
@@ -2958,15 +2958,6 @@
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96WjFjdi1fM0tIMi0xSFpfS18wU2loVHJZc2pGU08wV09RZ29EVVN4OElocFk1bDdIZmFVaEJKYlg5SnhSLTBDM0dQMDF4ZkxWcVl6bg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-14T00:40:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Rimboe pakt op valreep alsnog punt bij Vogelwaarde: ‘Daar moet ik tevreden mee zijn’",
-    "normalized": "rimboe pakt op valreep alsnog punt bij vogelwaarde daar moet ik tevreden mee zijn",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdi1SWHdHRXNhN29fQTEyQXlBUXNkNFhfeDluSnEwQnFJa3RRMHdjN1Z0RkdPWWh2ejQyeTlwVUluMGRqaFZ4bngzeVJZd0p1XzUxcFBuQlN1bmgyRDZrZE9TbnBQcTVTRktxYjNQbHk4ZmRJLTZibUQ4ODVmWDZLVVc5M0hhNGFHWjkwVkpRU3F3dG55SmZHMlJPSE5nRHNEYl95TFA5b3I4aUh1MjVRZElzQzNqUy16alZqWGVqR19QRmhUaEo4a3dTYTY?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-13T19:08:10.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3034,6 +3025,15 @@
     "foto": ""
    },
    {
+    "titel": "Roosendaalse lezersfoto van de week is gemaakt door Francien Tax",
+    "normalized": "roosendaalse lezersfoto van de week is gemaakt door francien tax",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3BQTDNSaWFLWldpSWpVb0pNa0g3OVZiak04Sy1fRkptal85SjlsTXFNQUpRQnZmdFN1bFJyQms3Y0V2SkFKWEd0Vy1TTnlnV0lMR0ItYVpEWTJTYUZ4RVVwaldfazdnYnhpc0hicGl2LWgzYVFnUG4yaElib2xHa3JCaXNSSUlYUFpEZGh4dzBPSk5rN3hjRVdkVG0takhpbHNxRXE2WUV5Y0NLWXBKRTVHaWdLVGFu?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-13T08:02:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "UDI’19 late dure punten liggen in Roosendaal",
     "normalized": "udi 19 late dure punten liggen in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdzY5UkJjQ3hxdldGR29uZTd5Q3NEYU5wRXY0ZFdVcDJTREFXcTBpQ0c3ZVcyM2wydzNmUHNrMVhXSWF1WXYxS1dURXBpWFBqNlFMd0dQdkF3c2xxN2pueXl5cEtmUDlQZHJMZVJYYU9WWDRlczV0aFpneTZZRGN0R1hFZ1BpS25vRldaYk9jbkZ1ZHZtYjRmVFV3?oc=5",
@@ -3054,7 +3054,7 @@
    {
     "titel": "Basisschool in Roosendaal komt met het Klaverhuis, een eigen versie van het Glazen Huis: ‘Begon eigenlijk met een gek idee’",
     "normalized": "basisschool in roosendaal komt met het klaverhuis een eigen versie van het glazen huis begon eigenlijk met een gek idee",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM2hidUdKU2w0M25IbURFeFZJbVlWNDJxYkVNaHMxLUFKZnRFQmlLQ1lUWm1yWnhNMmlLVUxrZzNwSldTUmJYVC1XVE1kbnltdFNCREs1YjRRZGdqZGJVanJTckdSQko3R2NJcG1UaVB2R1lNTWVRUlBZVzNHazQ3bGpaUlRqcWg5Qjl1WmFKWmFMcWtnSDRfeTY0UFIzbkF5MGdvbmdMczlmR2I5TXdUOXBnSGRzbVF4S2FyZzZiejB0MFJkMzJ1SzhQaE9RTWw0aVYyRzFaSm9wcEoxdVd0Ti1YblctanJPcE1yNUlPUHI?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOUs1Tno3dy1BZ0E4TzBtZ3hiVUY5MVE2Z3o0akFLZXVjV1pBdy1ITzNRZ0cxSDNoNmRVNldqcjU5ZTB1cTZXVzdReDdvM0Jub3ZEVmoxT3hSaUdJTE1PMjlDZm1JSXFkY1ZBNmc0QXJSbE5IcldyQXF6Wk41LWJwYTU2SDNweXlmZ1lxR3JpWHM3b1VNUElhWTE1MkpsWE9USXZGTFZ3OWxfWmFKdC1yLWVBSkdld2xuZlNvX3o1b1l6cy1IYk82M0pMREJYUy1scXppRXZMQ3poczRDWXZ1MDVqbTZZeDk3d3d1WV9jNDNTR1VTWkVKZg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-12T16:00:00.000Z",
     "bron": "Google Nieuws",
@@ -3072,7 +3072,7 @@
    {
     "titel": "Roosendaal twijfelt over tiendaagse kermis: partijen vrezen meer overlast en gevolgen Wouwse kermis",
     "normalized": "roosendaal twijfelt over tiendaagse kermis partijen vrezen meer overlast en gevolgen wouwse kermis",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFhRVU5NUkk2VnhKbWFmTU5XNWVVb3QzekpUb3prUTdRVkg3YXJjWkJWckxFZXFNWTZQVW42RnlCQkl1TEc5Wl9kR1pGRU1BT0ZNNlZHTGhBNExjTVFMR0VjQTdwTHhvdFhEOWZjTG5ycXFqVm9abUtvNDlwSzM5cmo5QjVyaVlXSTdSTGJIQkhpQkEzQ0xReUpocHFnMGdXUGFQa0pMQ1hhV3ltVkxJYkJCbVdCeU04SjFIUzQwd21MUlNGNXVPLU1TODZQajVsMHB4T0haMzduX1E?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUExHSlhUclRKQ2p1VHFTalNnczU4bHlydFJWVkhVRVU0dXl1a1NFNGxuWmlndW5fdEJ5WHE4emhmWXpLSmlYUFl5VzY2VjdJalYtallibTNOMFZ0ZFlUZzVPendqamx6RkhUY2dCbHlGMzlxWndLaml2UF9ybW4zV1hVMHRqOFAzQmpVdXFIWVBTelV1ZUpFTk9JQzlzcjA4RmI1TnZYVk94ajYyN1duaDFEMWJiV3dES2VIMVNCSk5fa21ISmpGbzR5TEpBcElyTnhV?oc=5",
     "samenvatting": "",
     "datum": "2026-12-12T12:12:00.000Z",
     "bron": "Google Nieuws",
@@ -3160,6 +3160,15 @@
     "foto": ""
    },
    {
+    "titel": "Ongeval met letsel op Burgemeester Schneiderlaan in Roosendaal",
+    "normalized": "ongeval met letsel op burgemeester schneiderlaan in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYmpTbERGR1E2LVk4NkctSDFOU1BsdER4RnhkWVdnb0VMRVZrX0JReGdzcEdjTi1SMUtTcm5IOHJmUkdfaEJSd1ltOV9zTlRFWGlGeG82N0lsZ3d2TlpZdElMUU0tUzdwbE1RQUJIRk9Vdjhuem5JX2VkUE82ZE9ZMWxZUEt4c0pSZmIwcTdlRTZYUWtOUTExb3NKU3RPRkpCZGFiMG9ZYlRfVzFJVGw5TUpiWQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T15:52:02.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Woningbrand op Marmotberg in Roosendaal",
     "normalized": "woningbrand op marmotberg in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcnlJb3JCc2dDcHdnVlRZTVpmMkN5cmV1Qk5OOV9hZVRGRXVnaVRFNE5NWHFrYVg4eHUyM090YzQtNnpKUEVMazhfY1RUVWxxOU1jWjBSQTllNS1yeEc3b3NVb1pRLWkxalhmY0NqVDF1TkNWcUdxUU1YdF8yRElKZ21wQnpGNDZSSXZObGFCM0JDQjQ?oc=5",
@@ -3180,9 +3189,18 @@
    {
     "titel": "Vrouw (53) uit Roosendaal aangehouden na vondst drugslab in Friesland",
     "normalized": "vrouw 53 uit roosendaal aangehouden na vondst drugslab in friesland",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQekxpX0ZyWWdVMlFDOFVqYS1hWjd6b2VZMDhtTWJEYUhjM0lYYTFRNHhvcVlxR1h4LVB3NXd2Ty0tVlNpM2ZpUG9pU0VWU3ZKclg1amwzTlpfbGhxWXBRdE9HckMzYzZMMEFTZEpwMVNaQXpmQ2FjVUJJU0tvR0hJVnVfTWdUeFZUS0x5OGlHZjlXSTNtdjZGMDNqOC1INDVNM0IzN3BpUmdQY0VFaGRpUGlJWQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWFpbnRRd3BLRm95bnZueWxQYWs2TGFXT0pJVzBtMXFFajNlQ2d6djVoSWJjbWUxWUtnME80X3JOdk5MX2VSVF9uVXVDd3FXX3hTY3I3NmRCLXdGa09vc3lHdmRUTHc4VzlZNG5RdmZocS1ZcDg4ZmgwalQtUHRiS3hsLV9KZXp6UGVkMVgyRmxXTHdwbEN3Vm9BaG1nSXk1b202NG9YdGw2TzF6TjZ5YUx3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T11:58:34.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Politie zoekt getuigen van woningoverval aan Klein Brabant in Roosendaal",
+    "normalized": "politie zoekt getuigen van woningoverval aan klein brabant in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXgydDcxbFM2aVFDRWhaNUpFQzBId21jbXk1MzliWjU3WjFMazd2ajVrNkt4bUw5bFR3alREcGtsaWFmUndRWDk3cVhZZXgwc25OaERhbDZpYlJsZEhWZ0xjc1ZNalI4Z1dVeDRhWnd6YVlTMkUwWldfV2JnRjZpOVU4SEZqLTc0S0tPc2ZmOHBsZVBjQjNKNGFWYzR3VW9vbm5EMVl5X1A?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T08:26:13.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3198,27 +3216,9 @@
    {
     "titel": "Met pijn in het hart verlaat Evelien van der Star Roosendaal voor Rucphen: ‘Ik kan niet wachten om de vijf dorpen te leren kennen’",
     "normalized": "met pijn in het hart verlaat evelien van der star roosendaal voor rucphen ik kan niet wachten om de vijf dorpen te leren kennen",
-    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMmxtdmJWbUNZSVdLNlJEZUFBdV9TOTJTRlV4NERRbmhoTkhqb0Q2Z05ZaDBPcDJJYnUwb2FZdlVqSHRUVDdUMnJsbXJPQ2JZQmx5bFFtUXl4QzdpTy1MS3VMRXUtcE1Xd29qMXllYS1tQ01oOFVydVhQZzAtVDZ6cWtBZVFON2IwY2hUSWlTQjlJbzlLcTVnX1lDaXhmX2NkOVkwamg5bkxDdmh6TWhBSi1tTEEtZWRWTXJSa1VRc1N0Nk43Qmo0WDl6T3U2ZE81cjFyekpjZ2dBdXVmajBPWGF6WWJzNDNtQmVsa09BRFdia1dRM0x2NkxiVWhLZw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcFJFX0JCcTlmTjE2MUd1dnRIdGp0a05GQ1BaZWZEVkFXRGQySzltclVYdVp5NzFWdGpnRndyelh6QnNkWkhQcnljVHFRQ0RWcEJ4S0pSN0pHS2FWZWxJVGtVR1VwbFFPNHJnLUxNVExfemNpWVA3X0FOeEZiZERWRkZyT0N5eGR6TGd3WXBrT2lvb3FtT1d0Wkl4N2hGcEUtZHBGdGJsaGVvZkhWSnZtWFREeFVsb1A1OXlOdzJUM1JoZnEwa0h3ZVoteHV5VE5wZHBiN0lhVk5tRVNfOW05ZnY0bGhONU11YzhHV1ZDdWNsY1BVZXc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T07:02:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Burgemeesterschap was geen ambitie voor Roosendaalse wethouder Evelien van der Star: 'Het jasje paste gewoon'",
-    "normalized": "burgemeesterschap was geen ambitie voor roosendaalse wethouder evelien van der star het jasje paste gewoon",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSklUa1RzV2E1ZVJ4V0M1Q0RXMWNzalBOSjViRk9ubXh0ZzNBN0hkcm1hWnVfSFMzRnZuWTdwdVdMcldaUTUtdTVvYzctZ1AyOHZGd0IzbFBuTEx1LVNNc29wa3hyR0hsaFRoYUZoY0tjQVFmZXVKTFdDOFBURWRzSTByQzRSQjJFZjBxQXFYNTAySWNvSVBRTmFBTDVnVllTdGpBbmo4ZXByRFF6Y0JhbFBOcF9lT3NqNndHR0NBNUhkQVhXTUJjU29WS2NHOG1BR3R6MlpPNVNPQ3d4?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T07:01:32.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Ongeval met letsel op Wagonstraat in Roosendaal",
-    "normalized": "ongeval met letsel op wagonstraat in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVm1pLVNhUU80U1RNOEpVTHpIV1ZETEUxd05NWG1LNXRla0F1THNYRngxQlcwNUs2NjlteXZQQzJ1Vm9ERlZaZU5PeWtiU0JkLURkd3hBVy1tUHB4NXVpZjRzTmNWRnZscC1zTWNLTnlvQVFPR0g3N2NkVkhKWllQVm5GMkkzSE1WaFNhMTBZN1hFV09QTko0WTRlN3E2UQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T05:01:26.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
