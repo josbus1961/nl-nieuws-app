@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-15T00:14:00.306Z",
+ "gegenereerd": "2026-12-15T00:39:27.382Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Verdachten aanslagen 9/11 voor militaire rechter, maar nog steeds geen proces",
+    "normalized": "verdachten aanslagen 9 11 voor militaire rechter maar nog steeds geen proces",
+    "link": "https://nos.nl/l/2643877",
+    "samenvatting": "Hun oranje gevangenistenues zijn verruild voor lange traditionele kleding en gebedsmutsjes met een vlakke bovenkant: de verdachten van de aanslagen op het World Trade Center en het Pentagon, ruim 25 jaar geleden. Het viertal staat deze week voor de militaire rechter in Guantánamo Bay, de Amerikaanse",
+    "datum": "2026-12-15T00:20:54.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/H/9/D/x/6/CWqZdt5izLzo6fYMPgq4DuHxNVqmxZBN4FL7msh/7x81x640x360-640x360.webp"
+   },
    {
     "titel": "Rechter VS verwerpt nieuwste zaak tegen oud-FBI-chef Comey",
     "normalized": "rechter vs verwerpt nieuwste zaak tegen oud fbi chef comey",
@@ -263,15 +272,6 @@
     "datum": "2026-12-14T19:09:22.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/F/c/D/M/U/zYc9GEGh8vhyzMatEQs3nEs7cb6GrPzhAB4v2VL/7x3x1088x612-1024x576.webp"
-   },
-   {
-    "titel": "Begrip minister voor betalingen aan voorzitter Herdenkingscomité Slavernijverleden",
-    "normalized": "begrip minister voor betalingen aan voorzitter herdenkingscomite slavernijverleden",
-    "link": "https://nos.nl/l/2643859",
-    "samenvatting": "Voor het bestuur van het Herdenkingscomité Slavernijverleden kwam het ook onverwacht, het bericht dat voorzitter Astrid Elburg door het ministerie van Binnenlandse Zaken en Koninkrijksrelaties via haar eigen bedrijf Elburg Consultancy is uitbetaald. Ruim 380.000 euro, en daarbovenop nog ruim 15.000 ",
-    "datum": "2026-12-14T19:06:55.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/3/e/q/t/j/9sDwD6LMhWsDpgKtXBxRWxinZ1fSfezZS6kEg88/0x315x4000x2250-1024x576.webp"
    }
   ],
   "binnenland": [
@@ -279,7 +279,7 @@
     "titel": "Videokaarten Rijkswaterstaat ter waarde van 165.000 euro verdwenen",
     "normalized": "videokaarten rijkswaterstaat ter waarde van 165 000 euro verdwenen",
     "link": "https://www.nu.nl/binnenland/6419871/videokaarten-rijkswaterstaat-ter-waarde-van-165000-euro-verdwenen.html",
-    "samenvatting": "Rijkswaterstaat heeft afgelopen zomer aangifte gedaan van verdwenen videokaarten ter waarde van 165.000 euro. Dat blijkt maandag uit een Kamerbrief. De kaarten waren nog niet in gebruik genomen en er is geen risico op een datalek.",
+    "samenvatting": "Rijkswaterstaat heeft afgelopen zomer aangifte gedaan van verdwenen videokaarten ter waarde van 165.000 euro. De kaarten waren nog niet in gebruik genomen en er is geen risico op een datalek.",
     "datum": "2026-12-14T19:35:09.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/fjixubla0fpa_sqr256/1386/0/3252/3252/videokaarten-rijkswaterstaat-ter-waarde-van-165000-euro-verdwenen.jpg"
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Verdachten aanslagen 9/11 voor militaire rechter, maar nog steeds geen proces",
+    "normalized": "verdachten aanslagen 9 11 voor militaire rechter maar nog steeds geen proces",
+    "link": "https://nos.nl/l/2643877",
+    "samenvatting": "Hun oranje gevangenistenues zijn verruild voor lange traditionele kleding en gebedsmutsjes met een vlakke bovenkant: de verdachten van de aanslagen op het World Trade Center en het Pentagon, ruim 25 jaar geleden. Het viertal staat deze week voor de militaire rechter in Guantánamo Bay, de Amerikaanse",
+    "datum": "2026-12-15T00:20:54.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/H/9/D/x/6/CWqZdt5izLzo6fYMPgq4DuHxNVqmxZBN4FL7msh/7x81x640x360-640x360.webp"
+   },
+   {
     "titel": "Rechter VS verwerpt nieuwste zaak tegen oud-FBI-chef Comey",
     "normalized": "rechter vs verwerpt nieuwste zaak tegen oud fbi chef comey",
     "link": "https://nos.nl/l/2643876",
@@ -807,15 +816,6 @@
     "datum": "2026-12-14T04:45:13.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/1jkxod4as2bk_sqr256/825/0/3663/3663/jongste-iraakse-premier-ooit-wil-met-hulp-van-trump-de-iraanse-invloed-stoppen.jpg"
-   },
-   {
-    "titel": "Zeker 61 doden en 121 gewonden door aardbeving in noorden van China",
-    "normalized": "zeker 61 doden en 121 gewonden door aardbeving in noorden van china",
-    "link": "https://www.nu.nl/buitenland/6419773/zeker-61-doden-en-121-gewonden-door-aardbeving-in-noorden-van-china.html",
-    "samenvatting": "Zeker 61 mensen zijn maandag om het leven gekomen door een aardbeving in het noorden van China. Ook raakten 121 mensen gewond en zitten nog tientallen mensen vast onder het puin.",
-    "datum": "2026-12-14T04:33:23.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/wmuxu8aa65e2_sqr256/287/3/1078/1078/zeker-61-doden-en-121-gewonden-door-aardbeving-in-noorden-van-china.jpg"
    }
   ],
   "politiek": [
@@ -1914,25 +1914,7 @@
     "normalized": "kandidatenlijsten bekend volt gaat voor drie zetels",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYXhqUVd0ZlZyTi1OYXlfcWlyMmN1a2N0XzVWRkRsMUVNNGFnNnZOR1BYeWluLTBGY2tYUDdiT2NwN2o3SGd3Z1VYTEJWUjRuX2VDZ0VKWWlLVG1MYndCMEM5SEk0Z3NWVGxpWVFCRV93NUJxcGFRcGpEdVhWa2J5XzZVRVNiWUkxSXZ5WkpvdHpwM3ZFa1lIb1FaRlc?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-15T00:12:55.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Daan (20) uit Biezelinge vliegt de wereld over voor KLM: ‘Je had mijn zoon kunnen zijn’",
-    "normalized": "daan 20 uit biezelinge vliegt de wereld over voor klm je had mijn zoon kunnen zijn",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSWQ3QUFSelAySVk1NV9sMlZTczVpZE1hVnZrZXRfZG11WURLRG1HZFhaWFltR1d6MnJ4dmZITFJqWGVPSFo2MjFCeGxSQm5KcW9tM1h3ckJ3bUVhTVN5X0VYbTktaEgxc1BldzdCSkhUbmEwVzFvdlJ5cU5SNlFJSE5LZGhGUnRCWFJDM0tyWF9iMC1QYmlCeFpnNG53eVBpNnQwV3cxcXpuZUJjb3U0dXZ6OUJ0LVlBUXM4?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T18:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Slachtoffer en verdachten dodelijk geweld Dordrecht zijn 17 jaar",
-    "normalized": "slachtoffer en verdachten dodelijk geweld dordrecht zijn 17 jaar",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDVGNHp2c19Ra0tTX3RZaWc5M1ByS2ZjdGJfV0sxTjBCd3hSbHZxZm5sNlZHTWJJVXZ2MmpEbVU3XzFUQTY5UFpEM3VCSkdNRnBfdEM0Q0pZZ0xBUERzb0ZWYkl2eXB2bUVYREV2dTQ3RlBVcmMzbGRSOHNvTUV2NEpSTE1KaFRIZE1KZ2tjSWNqZ3R0dUVZMTl5a0NBQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T18:25:50.000Z",
+    "datum": "2026-12-15T00:37:51.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1964,6 +1946,15 @@
     "foto": ""
    },
    {
+    "titel": "Persoon nagekeken na botsing in Nieuwdorp",
+    "normalized": "persoon nagekeken na botsing in nieuwdorp",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOWFKU1diRG9GWEY0bnNCVW9PRVc3SWlUUWVOWFFnOXBNQ0ZYaHZEUzFUTkN4d25ZWGt0S3pfTWxTQUJURk80YTNVamgxMjhIMl8tZ1NONW9KWEFaTU9tN2FtX0VSNlNJczNYU19la2lsMFpJemhoSmh5UVBVa21FcWV3c2xyOEk?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T17:36:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Nederlandse aangifte tegen Israëlisch leger om verkrachting: ‘Persoon heeft zwart gat’",
     "normalized": "nederlandse aangifte tegen israelisch leger om verkrachting persoon heeft zwart gat",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdlJaTzYtXzlpV2pJdDZxbWFJNjdZSkh6QmVhWTR3UU5YMWNYdFdDM3haU3ZVWVZMQ0o2QTZGbnRvRWUwX2FDV3d3a2hyOFZfRTUtVVA4UGoySXFkVUlVUzJVQ2U1YVJTa09RN0M4VmpDTHVIb2t6bV9OaS1IcEVhRHczczA0M0NpcGNFV05aT3pEVHRFUV81OGVUTXRWUkxCM01SWHdBTVJtRjNKcnhKczVUUjVSakhESVlTVkh0S20?oc=5",
@@ -1973,11 +1964,11 @@
     "foto": ""
    },
    {
-    "titel": "Coalitie wil maandtarief voor kotters, zodat vissers alleen betalen als ze hun ligplaats gebruiken",
-    "normalized": "coalitie wil maandtarief voor kotters zodat vissers alleen betalen als ze hun ligplaats gebruiken",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcm00d0p3U2pGZHhJT0J6c2lWcjYzLW80SHVrR293UVNhV2NSR1IyMFhGODNoc3lvWVliS0Zvek1YUDF0X01UV1kyNWE1alo1WjNFMlo0OGxQSjBxRkNZTnJoWEoyUFMxb3JSeDh0RlhHcktlbVo4MXJkcEJaTzltNXV3TE1ra0JaSzZNQmNXbXdmV3hnUGtMV0FUWUR6a1Z6bkJnenNUQWR2Rk5NQVA4XzlZakUwc3NRTi1jbFk3ak9tcWdILWp2NkNYVGhLQmJhQUM1YUtqa0IyTVAySVE?oc=5",
+    "titel": "Fietser belandt op voorruit auto Kloosterzande",
+    "normalized": "fietser belandt op voorruit auto kloosterzande",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQUhoSjZmdk1fRjlPRWRHN1ZGNHM4TzMtRXRCU19GaE9PRTFRcF9EdzhmMXBWQlEtSFptdnpSdmdPT0dmVlJneWg1Qy14T051bjUySTVWdUg3LVlXaTlNcmtKb0ZWOUU3a0RaQ3lrb0N2cDFxVTNXcUFWNWJpdG1tcnZVY0tQQ1VobjRULTJn?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-14T16:31:41.000Z",
+    "datum": "2026-12-14T16:45:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1996,6 +1987,15 @@
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS1hfMF90LUtSRnhsNGdaRnMwM195dGFTakgyY1pKMDl6SWxhNFMzWjhnMmVzV2NtLTg1OXRnWVd1SGVoM1BwT2RBdk1NeTBUTGF6bmhZWXg2M3Zfd0VpVkVyVkZBQWtFMUR4SDJzdXNOdm5yQWtacVRaM2x5UzJFQzBSX0ZIT0pWdWRaZDFQallyc2Q1ZHZxRnJVdWQxeWtUMkJLSFZtSXBFc0I4cGVr?oc=5",
     "samenvatting": "",
     "datum": "2026-12-14T15:30:10.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Stank in woning Tholen, bewoner nagekeken",
+    "normalized": "stank in woning tholen bewoner nagekeken",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbVh6VlY3UTlGNUNfRDRRajhvVHFGSkJ4bGh4MFQxLXN5WU9kclRFaTNhd0MxM2FaOXljN2tQSm0wOG9rRFA3Ym5lY2FNRmo1dm5qMTJSdWNSYVA2LXFzazZWVzJjRkFVdXN0b0p3MF9vWnpXYm9uYktUclNZRllaY2hfLUE3UQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T15:11:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2092,7 +2092,7 @@
    {
     "titel": "Zeeland verliest vijf noteringen in de Top 2000, maar Emma Heesters maakt haar rentree",
     "normalized": "zeeland verliest vijf noteringen in de top 2000 maar emma heesters maakt haar rentree",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakpYNzFnUnh1Qmg3Tk5oclVLTFVBdTV3REpKcUJEZmZNLVE1UnlOeW1Hc1ZQUkNONTh3QktIOGQxaU82NmpLTlpqT1Iwb0NsMFlmWjZ4UkZQS3hYREJPeFNNM0tTZWlpdWg2ZHp3V3dMa0Mwb0pXUUFTNGJWUFpmbU50d21mX1Y0cFIzYXpsRWZielFXYUF0d2k5OHJ4VDNMenpPSmxXUkIxN05oUm00b3Y3c3NVZ0Y2WjF0Slp1NzM4ODQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYV83SGpSMXhnbDdnTWVKNm5uWjJBV3dnNXVuWElIOWFfMHk3VUNfRXRaUHZWZllZQWpOczc2MGJrVFlvSXVFcUtKUzctXzFNLUxldXhUSUllYkUtMzEwb0h5cWZCN1N3QjBxU3VPc1dNN2RTel9DdmpJNzhsUndsMHBRbUxsTEF2R0lKQU5YNmlLTVhUNVN6NkFvMGdoSUNDME9uQUU5MndJY2ZNc0t2bDhQX2ZWRGJVVS1iUk5HNWdPT2pKRGlZWQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-14T12:58:00.000Z",
     "bron": "Google Nieuws",
@@ -2135,6 +2135,15 @@
     "foto": ""
    },
    {
+    "titel": "Inbrekers actief in Ovezande en Kwadendamme",
+    "normalized": "inbrekers actief in ovezande en kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZGxIOFc0a2JRQmdub1lVcU0wOFNzZWhpY0ZrVmM0VXlCS2hSSUkwUFNFSjhPTnQtU3dHdklEVENScFQzSWtuR3JtdVE3SEtZM2NpUHFrMWNQZXctNUVqT01qZWtBRENfYm1tVFZPSVRfREJ0TUlKOGNEYUluQTVXZGlWcEJjcVFyX2c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T07:57:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Goedemorgen! Nieuwe bussen, schip aan de grond en ontruiming daklozen Ritthem",
     "normalized": "goedemorgen nieuwe bussen schip aan de grond en ontruiming daklozen ritthem",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTVJXQjVlaHFiSk5xYXJNYW5zd0FmQ3ZUNW1uMmxNeU1EbWw0cjdLZ2VTWUFiNzJfX19MdWljUE45RUpMaFRGS05XWldLeWRWdHVDTTZYaUpscFFJWTh3TGxVcUx5Q1lQTVd3R0x0UVl1SDJral9LMVd1TVpUTlVndmN2bjdQQkxNRHhfT1lHb1hwcjR1cXhnTnl0bTJXX0MtRW1zajl6NTNVajVwUTZPdWR3R0tWUHNOUWRNag?oc=5",
@@ -2158,15 +2167,6 @@
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNllXQUNNWkNEUnpiZlpjajR5R01ST0pYbThGNEliTGxlak9tWWxUNVlDNkh3bVJycnhHb19EZ3BlelFWSHo5ZlFEOThKemtLYzFubWRSVzZRZTAyaE9Fb0prQzJ1TFRMSEVwWUx4Y09UX3ZtOE5MVGc1c2NyV0picFBpMFpLREZXMHkwUDZhbF9LLUlMSTNRRkZBUlVWMTF6?oc=5",
     "samenvatting": "",
     "datum": "2026-12-13T20:48:47.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Twee gewonden naar ziekenhuis na geweldsincident in Sas van Gent",
-    "normalized": "twee gewonden naar ziekenhuis na geweldsincident in sas van gent",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSE52VVNBV08yY1JaTXRub2tXeUQ2ZEtUMnQ4Q2pZRDhYWVNWRENTQjRxeFdPS19kUzRMVkczVXhPdEdkSDZIVmJ0NjFPeFZQSHNEblR4X2d2S01oTzZuUmUxN0puMlF1T1g4bnZZRmpmWkZvWTlUaGtGOF9qTk95Y2EtMG5pTjNfUGFmTFllamphQ0tVcXZiNnFTbEhGRWc2a1BfV1VWRQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-13T20:05:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2463,15 +2463,6 @@
     "foto": ""
    },
    {
-    "titel": "Landelijk sober tot in de puntjes: ‘Neptakken en felle kleuren komen er niet in’",
-    "normalized": "landelijk sober tot in de puntjes neptakken en felle kleuren komen er niet in",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmljalMzNlk4QUFnNUJienFwSFpMVzRQcGJYNnJ5b0Jyc0ZoNnBSY0dmYmZjTzMwMWQ3eFA3RjN1TWtic3AyVUt4UEY5ZjJob2diNHJJZDZmVFVEVk8yaG9WYi1zSndZWUVXamVJcGlEWTJKVmVZQnZfM0MwTlRaNnloY29KQlZNLUlob3dFOWxPMXIzekc2YUREbG0zTTBkOVdaaDhibHZ4S3FPeDNpbklGSQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-12T12:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Schaatsen tussen de lichtjes en de heaters: ‘Iedereen kan hier samenkomen’",
     "normalized": "schaatsen tussen de lichtjes en de heaters iedereen kan hier samenkomen",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlNkaEE1SEVxYWZrVjFHMV9fS0JPRlFQV0VqZDlzNHpuOG10Q3pkdUVPb3dKUTBrY0RscjkzMmRVeUFSanpEYzhaX0xHYWZsVTF5bjQxRjdBS2JzbEdnYm96b3BxUnJ1QmJILXFPbHp5QXBWeFdjT1czczNDVm1JTHhqTHVQR19FUnRWUVdLZFNKUzFiaElmd0Ywc3lNQUVnRHdubUNSTlVYMnc?oc=5",
@@ -2495,6 +2486,15 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ3lqczNsX0tyejBiNWNXZUJrX3J5VE1BaHd6M1Z1NmszMDVERndQRWZUZWJqckhYSGkwbWJJNEdSUlhDWHcxUmZRRVhIVnJybWFYb1VNa3prY2pRMnAwVEptaEZiOXJYQ3Zob041TUh4Z1l0dTdkay1WSFozWmVsVGYtU3EtV3dJTnZWNTl2bWpBbUtLaml4NVpOSjZSRlY0R2RpSkZB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T17:44:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Ministerraad stemt in met Terneuzen als locatie voor kerncentrales",
+    "normalized": "ministerraad stemt in met terneuzen als locatie voor kerncentrales",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQelZVNWV5Z05keE95R1pITDVCY3dSUXJ4aElaeERfY09yQ3RhRmNUWklzYmNicFpCM1RSbE95NlpwWEZTMmhlSFFBLTg1N3VCWFl6bmNEdUY2d1J0UjUzOXNVY2NMVlI1QlRvLVZ6TzlkTTFjYnlDaEtZMUxwU292bXlZeHM1V2NaTDFkYTFWTFUtQQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T14:16:48.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2643,6 +2643,15 @@
     "foto": ""
    },
    {
+    "titel": "Brandweermannen Peter Ars en Willy Vermeule benoemd tot Heer van Borsele",
+    "normalized": "brandweermannen peter ars en willy vermeule benoemd tot heer van borsele",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb3A0LThTUUJ0SVptSmpjMDBnMjJjN25jXzVLV2RBbXl0dU44LVl0T0I5R19UZklvdzhNTW9HS0dnVWhfTVVfY1VHUkRZeDY2ZjdIWEFnZGlDQWRuUnNMbVdIcGc3RkRWWFkwLVFKT1g1Si1yX2MxNl9sZ0dvazB2eHB3X0pDWGRWX1paaWQzRXVvT05uazFqM2ZsSVRaZw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T10:46:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Warmtepompverplichting komt dichterbij",
     "normalized": "warmtepompverplichting komt dichterbij",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3JtWmxBN1hnUmpUR2dHYkNMWEVMRTg5bllvZmM4eW9MWWdZUm1qcHNEYkFZQXhtQkVJSzVNSUpEam8wWUpQS29LbFBVbkNWV0Z4b09zVVZ4QTRlMlhvZ21IMGpGUmNPWThrbXY4TWs0c0VfRng2NWZHSExtZWpTWEt5ZGUwaG9uY3d1bU80X3BPcTQ?oc=5",
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWlZ1X3NUV2puQmhHUTZDN19rZGdwLVBwUm9MUVlRNEtSWnVLTlJhMUNvcWlGMXF1U1h6djM4UFhIdzVBVnpNWUZkSXlGaVFzZFZSSWlJYmZDSW5zenhWOG9jSGJqbEowZ0VENUFUazM0dUNOVExYaUhGX19MMW16Y0w2QkVVaVpoS1lKRWtBeTB0b2RYMndCbWVhTl9kbEVXZWd0cFNQTQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T09:19:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Filmmaker Pien Vroonland wint Zeeland Refinery Cultuurprijs Borsele",
-    "normalized": "filmmaker pien vroonland wint zeeland refinery cultuurprijs borsele",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2dwYjVfRVoxdThnR09qUEFzZGk1MEkwTlllcThmUmZpN2RFcVJ1MHB3OTM1U0RQVWpkM3VrdXpEejd5ZVBsSWhhR0JYbzVsQ3VlX1AzT1VKeEhReG5lZVU4a2hXVlpuNlN1V3dQRjljR3lLTW9fMjhvYjRjRDRLSkFJblFKMkl3Vy14dVV0X0dmTU5ibzlYczByWEphaUlLemppTHF3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-02T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3061,6 +3061,15 @@
     "foto": ""
    },
    {
+    "titel": "Vanaf Brabant direct per trein naar Parijs: veel goedkoper, dubbel zo lang",
+    "normalized": "vanaf brabant direct per trein naar parijs veel goedkoper dubbel zo lang",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM25kTmFsallLdGs5eTVnTUtlRDJSQ205a045SHVZekRCZ0M0NWY0MVlldUlob1VEM2NDZHhwRExPVWR6anF6cHp1Vlhsa1dma1BXLWhfX0tFYjIyVzRHNGFrUWFGNS1DazZGVWdGc04wclQteUNIcTZQVW8yR1AxZ1dZSDJNNDlZeDBfVWlBZFg0eGNVb3A3dkpXUFFjV2RNR1ZhS3diWEdMd0hOSmpqUEUxRVhVdW8?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T10:55:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Deze kerstboomfamilies genieten van de drukte: met bezorging en standaardruil helpen ze hun vaste klanten graag",
     "normalized": "deze kerstboomfamilies genieten van de drukte met bezorging en standaardruil helpen ze hun vaste klanten graag",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcEFldzBTOUJlMGZGSFQ0dUFIdW9sM3JWb2M4YW4wNUkwclJPM1lhMjN4VFdaS0F6YWM4QjlueFU3ZXUzNlI1NEdmQ3lOb2xrWlozSEZoQktfRlcta3FmQ1FjYVI5cHM1MHdXVHpnNUdvazVMcUQ4ZnBIZzhtR2p1cnFLVHNiSkZfMUljU0F0Ukt4NkVtaUVudXJHVVpKQlpoT21vbXdDT2YtLWFEWFh2R1RESUhqeHR4MVVXdS04VFBMWm55U00ta2pPUDNjekwtUjNLNnlDWldnb2VRem11UGlNVGJwQXJEb0lV?oc=5",
@@ -3183,15 +3192,6 @@
     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNa0RvZWVGWm95cjFsR19INXFyczMwa0x6VXFwazk5c21TZmszdWZObjhoMTlSWTVxaThXaUdyT3NlYnQtTXNEbGYwRVJTRUljWFNyb19rV1A0VXRac29VWTZCcHJ0MXdxZTdXYkdMZDVGUnh1a056VENUZ2hFUzJjUThUVTF2dHZpdm02TUV4Y1VMOUloRlZMSGdKU1JtVXZETTRjODRnMDhFeW9WWFNzbGE2Zmk1SW4wOWM5UG1hbTU5TDJPX0lZSmROSDJTWVc3RlM5NGpZcll1eVhvRndDR0prcTZDTVJuUEwtNi11SXdtNVVPOUYwSEF2cmRydw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T18:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Afvalophaling in Essen verandert vanaf januari",
-    "normalized": "afvalophaling in essen verandert vanaf januari",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTl8zWnpGSHlZaHR2XzhCQU92Z0pHYllaRDZ3bzl3Y0o1cDl1UmUxcHRRbFRvX2JvMHRTTngycFFYUXk4UHYtd2RINkNQTkdoaHZidGlzZlo4MXlEcFFQUEJGVm5yMGt3MmYxVlc2WUJQeHlmT0lRWmxUQVhvMFRpemVMWHh4Y3NuTzRvWDVvaXZLWXdtbGhN?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T16:26:38.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
