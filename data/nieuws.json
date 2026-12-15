@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-15T00:39:27.382Z",
+ "gegenereerd": "2026-12-15T01:04:50.806Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "The Walking Dead spin-off Dead City krijgt geen nieuw seizoen",
+    "normalized": "the walking dead spin off dead city krijgt geen nieuw seizoen",
+    "link": "https://www.rtl.nl/boulevard/artikel/5670618/walking-dead-spin-dead-city-krijgt-geen-nieuw-seizoen",
+    "samenvatting": "Een van de spin-offs van The Walking Dead stopt. Variety meldt op basis van zender AMC dat The Walking Dead: Dead City geen vierde seizoen krijgt.",
+    "datum": "2026-12-15T01:02:00.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP141226181-1.jpg?itok=kAgLEGjr&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Verdachten aanslagen 9/11 voor militaire rechter, maar nog steeds geen proces",
     "normalized": "verdachten aanslagen 9 11 voor militaire rechter maar nog steeds geen proces",
@@ -263,15 +272,6 @@
     "datum": "2026-12-14T19:13:15.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP141226164-1.jpg?itok=B7-S1BRs&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Automobilist overlijdt door aanrijding met landbouwvoertuig in Limburg",
-    "normalized": "automobilist overlijdt door aanrijding met landbouwvoertuig in limburg",
-    "link": "https://nos.nl/l/2643860",
-    "samenvatting": "In het Noord-Limburgse dorp Broekhuizenvorst is de bestuurder van een auto overleden na een botsing met een landbouwvoertuig. Dat meldt de politie. Het ongeval gebeurde even na 17.15 uur op een doorgaande weg, schrijft de regionale omroep L1 Nieuws . De auto botste door nog onbekende oorzaak tegen h",
-    "datum": "2026-12-14T19:09:22.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/F/c/D/M/U/zYc9GEGh8vhyzMatEQs3nEs7cb6GrPzhAB4v2VL/7x3x1088x612-1024x576.webp"
    }
   ],
   "binnenland": [
@@ -1914,7 +1914,16 @@
     "normalized": "kandidatenlijsten bekend volt gaat voor drie zetels",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYXhqUVd0ZlZyTi1OYXlfcWlyMmN1a2N0XzVWRkRsMUVNNGFnNnZOR1BYeWluLTBGY2tYUDdiT2NwN2o3SGd3Z1VYTEJWUjRuX2VDZ0VKWWlLVG1MYndCMEM5SEk0Z3NWVGxpWVFCRV93NUJxcGFRcGpEdVhWa2J5XzZVRVNiWUkxSXZ5WkpvdHpwM3ZFa1lIb1FaRlc?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-15T00:37:51.000Z",
+    "datum": "2026-12-15T01:03:59.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Daan (20) uit Biezelinge vliegt de wereld over voor KLM: ‘Je had mijn zoon kunnen zijn’",
+    "normalized": "daan 20 uit biezelinge vliegt de wereld over voor klm je had mijn zoon kunnen zijn",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSWQ3QUFSelAySVk1NV9sMlZTczVpZE1hVnZrZXRfZG11WURLRG1HZFhaWFltR1d6MnJ4dmZITFJqWGVPSFo2MjFCeGxSQm5KcW9tM1h3ckJ3bUVhTVN5X0VYbTktaEgxc1BldzdCSkhUbmEwVzFvdlJ5cU5SNlFJSE5LZGhGUnRCWFJDM0tyWF9iMC1QYmlCeFpnNG53eVBpNnQwV3cxcXpuZUJjb3U0dXZ6OUJ0LVlBUXM4?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T18:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2092,7 +2101,7 @@
    {
     "titel": "Zeeland verliest vijf noteringen in de Top 2000, maar Emma Heesters maakt haar rentree",
     "normalized": "zeeland verliest vijf noteringen in de top 2000 maar emma heesters maakt haar rentree",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYV83SGpSMXhnbDdnTWVKNm5uWjJBV3dnNXVuWElIOWFfMHk3VUNfRXRaUHZWZllZQWpOczc2MGJrVFlvSXVFcUtKUzctXzFNLUxldXhUSUllYkUtMzEwb0h5cWZCN1N3QjBxU3VPc1dNN2RTel9DdmpJNzhsUndsMHBRbUxsTEF2R0lKQU5YNmlLTVhUNVN6NkFvMGdoSUNDME9uQUU5MndJY2ZNc0t2bDhQX2ZWRGJVVS1iUk5HNWdPT2pKRGlZWQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakpYNzFnUnh1Qmg3Tk5oclVLTFVBdTV3REpKcUJEZmZNLVE1UnlOeW1Hc1ZQUkNONTh3QktIOGQxaU82NmpLTlpqT1Iwb0NsMFlmWjZ4UkZQS3hYREJPeFNNM0tTZWlpdWg2ZHp3V3dMa0Mwb0pXUUFTNGJWUFpmbU50d21mX1Y0cFIzYXpsRWZielFXYUF0d2k5OHJ4VDNMenpPSmxXUkIxN05oUm00b3Y3c3NVZ0Y2WjF0Slp1NzM4ODQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-14T12:58:00.000Z",
     "bron": "Google Nieuws",
@@ -2153,15 +2162,6 @@
     "foto": ""
    },
    {
-    "titel": "Een kuifeend redden uit ijskoud water, gaat dat niet ver? Deze afwegingen maakt de brandweer",
-    "normalized": "een kuifeend redden uit ijskoud water gaat dat niet ver deze afwegingen maakt de brandweer",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX1pVblNUd2xXSGxBbGd0ZEFLV2RIUUQ5NzF5ZkFQZ3pqRjlxUFpKX3RKQVlnMmZGc29VYUpCcTVNZExVNTR1NzE3TnREaS1zVWNRSEx5bC1qTWJrZWExQVV0eE5PUExkeUhtdUVRZVBKSkhzNlRqbTdYRjRNbXJ3dXJKRDNQM1BUMEgzZDJ3UXhtYlN6WEVOM200VzNkcFJ1TGt3YkFkcXd1dTQ1WXJ5WWM2RlpEUG5LQndxR25ZUWJ0Q2ttaUhFag?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T05:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Fietser in Alkmaar zwaargewond door explosie bij prullenbak",
     "normalized": "fietser in alkmaar zwaargewond door explosie bij prullenbak",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNllXQUNNWkNEUnpiZlpjajR5R01ST0pYbThGNEliTGxlak9tWWxUNVlDNkh3bVJycnhHb19EZ3BlelFWSHo5ZlFEOThKemtLYzFubWRSVzZRZTAyaE9Fb0prQzJ1TFRMSEVwWUx4Y09UX3ZtOE5MVGc1c2NyV0picFBpMFpLREZXMHkwUDZhbF9LLUlMSTNRRkZBUlVWMTF6?oc=5",
@@ -2171,11 +2171,11 @@
     "foto": ""
    },
    {
-    "titel": "Nieuwe bussen, nieuwe routes en nieuwe vertrektijden: dit betekent de nieuwe dienstregeling voor jou",
-    "normalized": "nieuwe bussen nieuwe routes en nieuwe vertrektijden dit betekent de nieuwe dienstregeling voor jou",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbmd0R2p5bjBFM0FTYjd5T3FPck9EZzhqWUhfdDFVckNfZ2txblZiakMzVFppNGpmRlA0czNGOExvSFNLdFFHc29xdHByTTZmbG1PV3U4enFuZXQ2WE9kZmJUaW5TVVlEMlQ3OE9wYnRRWW5BX2dpZEp5RXVRempNV05oVzVjeGhMTTl2Y1RYdnFsTFhfbzM1dDJZSjFoc2JiUTN5YUZDc1M2QXo2QzFwNkQyQldVVE1EZ1FJV3N5eWN4NG9HWXlUZ1RTSkZsS3BRX2xBTVdPNzN2R2s?oc=5",
+    "titel": "Twee gewonden naar ziekenhuis na geweldsincident in Sas van Gent",
+    "normalized": "twee gewonden naar ziekenhuis na geweldsincident in sas van gent",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSE52VVNBV08yY1JaTXRub2tXeUQ2ZEtUMnQ4Q2pZRDhYWVNWRENTQjRxeFdPS19kUzRMVkczVXhPdEdkSDZIVmJ0NjFPeFZQSHNEblR4X2d2S01oTzZuUmUxN0puMlF1T1g4bnZZRmpmWkZvWTlUaGtGOF9qTk95Y2EtMG5pTjNfUGFmTFllamphQ0tVcXZiNnFTbEhGRWc2a1BfV1VWRQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-13T16:38:55.000Z",
+    "datum": "2026-12-13T20:05:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2418,15 +2418,6 @@
     "foto": ""
    },
    {
-    "titel": "Ongeval met letsel op Havenweg in Nieuwdorp",
-    "normalized": "ongeval met letsel op havenweg in nieuwdorp",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYTNIdkRoNGhHMnM3QUE0T1dKRHZQOWtkNUpOb0FlbGZYdWdEWDMyQ2N0blFVZVBkVmxPTlE1ZV9FNS11ZF83bUNUZFVhcWhHVWRfRWtCSTRuSVdMN2N0dktsWk9kMmZfa1c0Tmh5eUhmb1dfTzd6aVh1bzA0emdyaDdJRmJOTmVzYTVabWRxTmpFazhXeWc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T16:55:46.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Verhuiscijfers CBS: zes op de tien verhuizers in Borsele is 'import'",
     "normalized": "verhuiscijfers cbs zes op de tien verhuizers in borsele is import",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUcwUFNWUlQ4S3h3eWZ0N0FrSlY0M2gtVU1rME1kSm1lY2RubjY3MkdXeF9GZmhURTZfYkh3dzBHRFdUSGV6S2RGYmVKU1VLU0dGNC1QNVRhZFppTFdFOFlSaUhneGtSTkZZbGR4M3RKVjMzalBvbGNTdUtrSi1pb21lMndfRDNYNXhQUUVQY1k1TVhZWTBJXzFialhrZ1FSMTgwSw?oc=5",
@@ -2531,6 +2522,15 @@
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk9uSFVnTVBPZ1NDTEJraDhsSXAwZ2sxZkN1NF9WMDl2S3VjOTNGR1M4elFSbDc3SjVJY0NXUmd1SXhzcmM3R3ZueU1xeUVyelF0YlpTLXVVYXJzRnh2Y2RKdVA2bDBhWVJNOTdlNGpCek5aTW1qa3pTbk0xWVJrTWZBWHJzbUk?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T10:05:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Licht op groen voor verlenging van noodopvang voor asielzoekers in Heinkenszand",
+    "normalized": "licht op groen voor verlenging van noodopvang voor asielzoekers in heinkenszand",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTno1TWhtQVlxejJuZldwbFMyYUgxSzBULXh6YVNPQy1QcFhOVmRPZ1BGdUJDclFmb0ZCdm5zSnlHX09mUUhFNGlCOEllVVFpSFQ5d2VqY2dQVFp5N1hFRmNSNG1wbC1yaW9jem1sRDY2QXNMd3p1dUlrWVBsV2V6M25SMG5IR3V1TTF2QnJWRUFka0ZHYzFzbWE3VHg4QTY5QXE4V18yWEdxUVc4NUMyREVPUmRCQQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T06:01:06.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2643,15 +2643,6 @@
     "foto": ""
    },
    {
-    "titel": "Brandweermannen Peter Ars en Willy Vermeule benoemd tot Heer van Borsele",
-    "normalized": "brandweermannen peter ars en willy vermeule benoemd tot heer van borsele",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb3A0LThTUUJ0SVptSmpjMDBnMjJjN25jXzVLV2RBbXl0dU44LVl0T0I5R19UZklvdzhNTW9HS0dnVWhfTVVfY1VHUkRZeDY2ZjdIWEFnZGlDQWRuUnNMbVdIcGc3RkRWWFkwLVFKT1g1Si1yX2MxNl9sZ0dvazB2eHB3X0pDWGRWX1paaWQzRXVvT05uazFqM2ZsSVRaZw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-08T10:46:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Warmtepompverplichting komt dichterbij",
     "normalized": "warmtepompverplichting komt dichterbij",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3JtWmxBN1hnUmpUR2dHYkNMWEVMRTg5bllvZmM4eW9MWWdZUm1qcHNEYkFZQXhtQkVJSzVNSUpEam8wWUpQS29LbFBVbkNWV0Z4b09zVVZ4QTRlMlhvZ21IMGpGUmNPWThrbXY4TWs0c0VfRng2NWZHSExtZWpTWEt5ZGUwaG9uY3d1bU80X3BPcTQ?oc=5",
@@ -2675,6 +2666,15 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWlZ1X3NUV2puQmhHUTZDN19rZGdwLVBwUm9MUVlRNEtSWnVLTlJhMUNvcWlGMXF1U1h6djM4UFhIdzVBVnpNWUZkSXlGaVFzZFZSSWlJYmZDSW5zenhWOG9jSGJqbEowZ0VENUFUazM0dUNOVExYaUhGX19MMW16Y0w2QkVVaVpoS1lKRWtBeTB0b2RYMndCbWVhTl9kbEVXZWd0cFNQTQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T09:19:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Filmmaker Pien Vroonland wint Zeeland Refinery Cultuurprijs Borsele",
+    "normalized": "filmmaker pien vroonland wint zeeland refinery cultuurprijs borsele",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2dwYjVfRVoxdThnR09qUEFzZGk1MEkwTlllcThmUmZpN2RFcVJ1MHB3OTM1U0RQVWpkM3VrdXpEejd5ZVBsSWhhR0JYbzVsQ3VlX1AzT1VKeEhReG5lZVU4a2hXVlpuNlN1V3dQRjljR3lLTW9fMjhvYjRjRDRLSkFJblFKMkl3Vy14dVV0X0dmTU5ibzlYczByWEphaUlLemppTHF3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-02T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3061,15 +3061,6 @@
     "foto": ""
    },
    {
-    "titel": "Vanaf Brabant direct per trein naar Parijs: veel goedkoper, dubbel zo lang",
-    "normalized": "vanaf brabant direct per trein naar parijs veel goedkoper dubbel zo lang",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM25kTmFsallLdGs5eTVnTUtlRDJSQ205a045SHVZekRCZ0M0NWY0MVlldUlob1VEM2NDZHhwRExPVWR6anF6cHp1Vlhsa1dma1BXLWhfX0tFYjIyVzRHNGFrUWFGNS1DazZGVWdGc04wclQteUNIcTZQVW8yR1AxZ1dZSDJNNDlZeDBfVWlBZFg0eGNVb3A3dkpXUFFjV2RNR1ZhS3diWEdMd0hOSmpqUEUxRVhVdW8?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T10:55:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Deze kerstboomfamilies genieten van de drukte: met bezorging en standaardruil helpen ze hun vaste klanten graag",
     "normalized": "deze kerstboomfamilies genieten van de drukte met bezorging en standaardruil helpen ze hun vaste klanten graag",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcEFldzBTOUJlMGZGSFQ0dUFIdW9sM3JWb2M4YW4wNUkwclJPM1lhMjN4VFdaS0F6YWM4QjlueFU3ZXUzNlI1NEdmQ3lOb2xrWlozSEZoQktfRlcta3FmQ1FjYVI5cHM1MHdXVHpnNUdvazVMcUQ4ZnBIZzhtR2p1cnFLVHNiSkZfMUljU0F0Ukt4NkVtaUVudXJHVVpKQlpoT21vbXdDT2YtLWFEWFh2R1RESUhqeHR4MVVXdS04VFBMWm55U00ta2pPUDNjekwtUjNLNnlDWldnb2VRem11UGlNVGJwQXJEb0lV?oc=5",
@@ -3093,6 +3084,15 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFlTV2RfX01RTkVrQmNva2ZLVGlpNkRMNHZ4bGpQOHItOFd3UVdURV9HRlQzeXdCUFNqOVZaQ2xCTlFVSnFTNF9qZE9MVjBZZEIyYjhKYkQ1QXlsVXNud2Q5b3JIX2xNOFE1MW5QdllmWjFjeHFnVXB0UVdKYVF4cU45Tk8wYm5uamxtWmR2U3loQkppaVAyM1MyenhnUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-14T08:56:53.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Meer deelnemers en publiek: de optocht met verlichte tractoren in Woensdrecht is een blijvertje",
+    "normalized": "meer deelnemers en publiek de optocht met verlichte tractoren in woensdrecht is een blijvertje",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWVVwSEpBcjR2UW1ROVFZX3B6TXlRMUtEbjlmOFROd0xucHpEX3IydmJOaTFOZ0ppZ0dMMEpwQy1kaWppRjZhcHNlUWpKQnF0dkwyVFdRTVJhSkxqaWQ2X3Q3aW9ia2w4aWlLeTFkWkdlajFvVjNKQmVDZTNwX3ctUUphampkb0hUSWpTd3RqTWFVSVlsN1REWjFKX3JmdmdfVFozWV8tMVMydXp1X1BwNVJ3UlRZMms3LU5sSWtoTXNmdVh1ckcyOW9jRUdHSmlW?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-13T12:42:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
