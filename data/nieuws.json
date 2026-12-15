@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-15T07:02:02.564Z",
+ "gegenereerd": "2026-12-15T07:27:26.103Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Reuters: Nvidia pauzeert leveringen chips aan Chinese bedrijven",
+    "normalized": "reuters nvidia pauzeert leveringen chips aan chinese bedrijven",
+    "link": "https://nos.nl/l/2643894",
+    "samenvatting": "Chipmaker Nvidia heeft de export van vier soorten AI-chips naar China opgeschort, melden bronnen van persbureau Reuters . Hoewel de chips volgens Amerikaanse regels geëxporteerd mogen worden, gebeurt dat in ieder geval deze maand niet. De bronnen van het persbureau kunnen niet zeggen waarom de lever",
+    "datum": "2026-12-15T07:10:44.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/3/Q/B/x/U/1ct89MwDg3XGFM6ZcTixWjZv1dNn9ARLEfURjHp/8x187x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Explosie en brand in Hillegom: woning zwaar beschadigd",
+    "normalized": "explosie en brand in hillegom woning zwaar beschadigd",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5670638/brand-door-explosie-tussenwoning-hillegom",
+    "samenvatting": "De politie doet onderzoek naar een explosie afgelopen nacht bij een woning in Hillegom. Er brak na de ontploffing brand uit in het hoekhuis, meldt de veiligheidsregio Hollands Midden.",
+    "datum": "2026-12-15T07:09:28.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/15/hillegom.png?itok=VS2NwNvJ&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Tijdelijk huurcontract voor studenten moet meer woonruimte opleveren",
     "normalized": "tijdelijk huurcontract voor studenten moet meer woonruimte opleveren",
@@ -11,6 +29,15 @@
     "datum": "2026-12-15T07:00:15.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/14/studenten.jpg?itok=GtJ2vfu0&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Hull City-spelers juichen met masker op: 'Dit is de nieuwe generatie, ze zijn gek'",
+    "normalized": "hull city spelers juichen met masker op dit is de nieuwe generatie ze zijn gek",
+    "link": "https://www.nu.nl/voetbal/6419892/hull-city-spelers-juichen-met-masker-op-dit-is-de-nieuwe-generatie-ze-zijn-gek.html",
+    "samenvatting": "Hull City boekte maandag een knappe 2-0-zege op Tottenham Hotspur, maar na afloop ging het vooral om de viering van beide goals. De spelers haalden een gezichtsmasker van analist Jamie O'Hara tevoorschijn. Trainer Sergej Jakirovic was er minder blij mee.",
+    "datum": "2026-12-15T06:55:55.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/e06xs23a0h5q_sqr256/855/0/3311/3311/hull-city-spelers-juichen-met-masker-op-dit-is-de-nieuwe-generatie-ze-zijn-gek.jpg"
    },
    {
     "titel": "Politievakbonden vrezen zwaar illegaal vuurwerk tijdens oud en nieuw",
@@ -31,13 +58,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/15/GettyImages-2251664573.jpg?itok=WUmhOvoE&amp;offsetX=0&amp;offsetY=9&amp;cropWidth=1024&amp;cropHeight=576&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Helft van kinderen tussen 7 en 9 jaar gebruikt dagelijks sociale media",
-    "normalized": "helft van kinderen tussen 7 en 9 jaar gebruikt dagelijks sociale media",
-    "link": "https://www.nu.nl/binnenland/6419888/helft-van-kinderen-tussen-7-en-9-jaar-gebruikt-dagelijks-sociale-media.html",
+    "titel": "Helft van kinderen tussen zeven en negen jaar gebruikt dagelijks sociale media",
+    "normalized": "helft van kinderen tussen zeven en negen jaar gebruikt dagelijks sociale media",
+    "link": "https://www.nu.nl/binnenland/6419888/helft-van-kinderen-tussen-zeven-en-negen-jaar-gebruikt-dagelijks-sociale-media.html",
     "samenvatting": "De helft van de kinderen van zeven tot negen jaar gebruikt dagelijks sociale media, blijkt uit onderzoek van Netwerk Mediawijsheid. Bij tien- tot twaalfjarigen is dat zelfs driekwart, terwijl voor de meeste platforms een minimumleeftijd van dertien jaar geldt.",
     "datum": "2026-12-15T06:09:01.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/r94xhssapn8l_sqr256/1360/0/3887/3887/helft-van-kinderen-tussen-7-en-9-jaar-gebruikt-dagelijks-sociale-media.jpg"
+    "foto": "https://images.nu.nl/m/r94xhssapn8l_sqr256/1360/0/3887/3887/helft-van-kinderen-tussen-zeven-en-negen-jaar-gebruikt-dagelijks-sociale-media.jpg"
    },
    {
     "titel": "Bodycambeelden: agent tasert 70-jarige vrouw meerdere keren",
@@ -58,8 +85,8 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/14/ANP-578369418.jpg?itok=hTO2ChKv&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Europa beslist over eigen toekomst in de ruimte: 'We moeten autonomer worden'",
-    "normalized": "europa beslist over eigen toekomst in de ruimte we moeten autonomer worden",
+    "titel": "Historische keuze voor Europa: in tien jaar op eigen kracht de ruimte in",
+    "normalized": "historische keuze voor europa in tien jaar op eigen kracht de ruimte in",
     "link": "https://nos.nl/l/2643889",
     "samenvatting": "Europa moet binnen 10 jaar een eigen bemand ruimteschip en ruimtestation hebben. Dat is de inzet van ruimtevaartorganisatie ESA, die wil dat Europa zelfstandiger wordt in de ruimte. Vandaag beslissen de ministers van de lidstaten op een bijeenkomst in Rome over de drastische koerswijziging. Het is e",
     "datum": "2026-12-15T06:01:31.000Z",
@@ -245,44 +272,17 @@
     "datum": "2026-12-15T01:27:47.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/E/8/i/Y/P/SFnc3TrvjAGJCi6SjZmKUyCcDNhYTVXu1KCGtXm/440x243x1248x702-1024x576.webp"
-   },
-   {
-    "titel": "Verdachten aanslagen 9/11 voor militaire rechter, maar nog steeds geen proces",
-    "normalized": "verdachten aanslagen 9 11 voor militaire rechter maar nog steeds geen proces",
-    "link": "https://nos.nl/l/2643877",
-    "samenvatting": "Hun oranje gevangenistenues zijn verruild voor lange traditionele kleding en gebedsmutsjes met een vlakke bovenkant: de verdachten van de aanslagen op het World Trade Center en het Pentagon, ruim 25 jaar geleden. Het viertal staat deze week voor de militaire rechter in Guantánamo Bay, de Amerikaanse",
-    "datum": "2026-12-15T00:20:54.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/H/9/D/x/6/CWqZdt5izLzo6fYMPgq4DuHxNVqmxZBN4FL7msh/7x81x640x360-640x360.webp"
-   },
-   {
-    "titel": "Rechter VS verwerpt nieuwste zaak tegen oud-FBI-chef Comey",
-    "normalized": "rechter vs verwerpt nieuwste zaak tegen oud fbi chef comey",
-    "link": "https://nos.nl/l/2643876",
-    "samenvatting": "Een Amerikaanse rechter heeft de nieuwste rechtszaak van de regering-Trump tegen oud-FBI-baas James Comey verworpen. De rechter oordeelde dat de zaak is verjaard. Het ministerie van Justitie probeerde Comey te vervolgen omdat hij begin oktober 2016 vertrouwelijke informatie aan een journalist van Th",
-    "datum": "2026-12-14T23:29:31.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/H/e/F/q/A/EAUje5zV76tf6kuDKKby88tPhwUTr6quaJzFLpo/8x176x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Supermarktmedewerker krijgt 7,5 procent meer loon: 'Een uitstekend resultaat'",
-    "normalized": "supermarktmedewerker krijgt 7 5 procent meer loon een uitstekend resultaat",
-    "link": "https://www.rtl.nl/nieuws/economie/artikel/5670616/supermarktmedewerker-loonsverhoging-75-procent",
-    "samenvatting": "De ongeveer 400.000 supermarktmedewerkers hebben een nieuwe cao. Ze krijgen tot 1 april 2028 een loonsverhoging van in totaal 7,5 procent, meldt vakbond CNV.",
-    "datum": "2026-12-14T23:19:36.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2022/05/25/vakkenvuller%20jong%20albert%20heijn%20coronacrisis%20hamsteren%20anp%20hh.jpg?itok=14EcMpcN&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
    {
-    "titel": "Helft van kinderen tussen zeven en negen jaar gebruikt dagelijks sociale media",
-    "normalized": "helft van kinderen tussen zeven en negen jaar gebruikt dagelijks sociale media",
-    "link": "https://www.nu.nl/binnenland/6419888/helft-van-kinderen-tussen-zeven-en-negen-jaar-gebruikt-dagelijks-sociale-media.html",
+    "titel": "Helft van kinderen tussen 7 en 9 jaar gebruikt dagelijks sociale media",
+    "normalized": "helft van kinderen tussen 7 en 9 jaar gebruikt dagelijks sociale media",
+    "link": "https://www.nu.nl/binnenland/6419888/helft-van-kinderen-tussen-7-en-9-jaar-gebruikt-dagelijks-sociale-media.html",
     "samenvatting": "De helft van de kinderen van zeven tot negen jaar gebruikt dagelijks sociale media, blijkt uit onderzoek van Netwerk Mediawijsheid. Bij tien- tot twaalfjarigen is dat zelfs driekwart, terwijl voor de meeste platforms een minimumleeftijd van dertien jaar geldt.",
     "datum": "2026-12-15T06:09:01.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/r94xhssapn8l_sqr256/1360/0/3887/3887/helft-van-kinderen-tussen-zeven-en-negen-jaar-gebruikt-dagelijks-sociale-media.jpg"
+    "foto": "https://images.nu.nl/m/r94xhssapn8l_sqr256/1360/0/3887/3887/helft-van-kinderen-tussen-7-en-9-jaar-gebruikt-dagelijks-sociale-media.jpg"
    },
    {
     "titel": "Politie houdt rekening met zware jaarwisseling, juist vanwege vuurwerkverbod",
@@ -548,8 +548,17 @@
   ],
   "buitenland": [
    {
-    "titel": "Europa beslist over eigen toekomst in de ruimte: 'We moeten autonomer worden'",
-    "normalized": "europa beslist over eigen toekomst in de ruimte we moeten autonomer worden",
+    "titel": "Reuters: Nvidia pauzeert leveringen chips aan Chinese bedrijven",
+    "normalized": "reuters nvidia pauzeert leveringen chips aan chinese bedrijven",
+    "link": "https://nos.nl/l/2643894",
+    "samenvatting": "Chipmaker Nvidia heeft de export van vier soorten AI-chips naar China opgeschort, melden bronnen van persbureau Reuters . Hoewel de chips volgens Amerikaanse regels geëxporteerd mogen worden, gebeurt dat in ieder geval deze maand niet. De bronnen van het persbureau kunnen niet zeggen waarom de lever",
+    "datum": "2026-12-15T07:10:44.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/3/Q/B/x/U/1ct89MwDg3XGFM6ZcTixWjZv1dNn9ARLEfURjHp/8x187x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Historische keuze voor Europa: in tien jaar op eigen kracht de ruimte in",
+    "normalized": "historische keuze voor europa in tien jaar op eigen kracht de ruimte in",
     "link": "https://nos.nl/l/2643889",
     "samenvatting": "Europa moet binnen 10 jaar een eigen bemand ruimteschip en ruimtestation hebben. Dat is de inzet van ruimtevaartorganisatie ESA, die wil dat Europa zelfstandiger wordt in de ruimte. Vandaag beslissen de ministers van de lidstaten op een bijeenkomst in Rome over de drastische koerswijziging. Het is e",
     "datum": "2026-12-15T06:01:31.000Z",
@@ -605,7 +614,7 @@
     "titel": "Noord-Korea wil kernwapens uitbreiden om 'dreiging', Japan 'belangrijk doelwit'",
     "normalized": "noord korea wil kernwapens uitbreiden om dreiging japan belangrijk doelwit",
     "link": "https://www.nu.nl/buitenland/6419885/noord-korea-wil-kernwapens-uitbreiden-om-dreiging-japan-belangrijk-doelwit.html",
-    "samenvatting": "Noord-Korea wil zijn kernwapenarsenaal verder uitbreiden dan gepland, meldt het Noord-Koreaanse staatspersbureau KCNA op basis van een hoge partijfunctionaris. Het land wil dat doen vanwege de naar eigen zeggen toenemende militaire dreiging van de Verenigde Staten, Zuid-Korea en Japan.",
+    "samenvatting": "Noord-Korea wil zijn kernwapenarsenaal verder uitbreiden dan eerder gepland, meldt het Noord-Koreaanse staatspersbureau KCNA op basis van een hoge partijfunctionaris. Het land doet dit vanwege de naar eigen zeggen toenemende militaire dreiging van de Verenigde Staten, Zuid-Korea en Japan.",
     "datum": "2026-12-14T23:07:23.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/z3qxotra95da_sqr256/352/1/1999/1999/noord-korea-wil-kernwapens-uitbreiden-om-dreiging-japan-belangrijk-doelwit.jpg"
@@ -789,15 +798,6 @@
     "datum": "2026-12-14T08:30:48.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/5/f/5/3/y/j7ysmhNXwMjaQ2cZC4C65Yy3aYbFFEBDSKDwry2/302x37x1120x630-1024x576.webp"
-   },
-   {
-    "titel": "Nederlandse flotilla-deelnemers doen aangifte tegen Israël om marteling",
-    "normalized": "nederlandse flotilla deelnemers doen aangifte tegen israel om marteling",
-    "link": "https://nos.nl/l/2643762",
-    "samenvatting": "Zeven Nederlanders die in mei probeerden over zee naar Gaza te komen doen aangifte tegen Israëlische militairen en hun leidinggevenden. Ze zeggen mishandeld, gemarteld en zelfs verkracht te zijn toen Israëlische troepen hun boten tegenhielden en de opvarenden oppakten. De Global Sumud Flotilla was i",
-    "datum": "2026-12-14T06:57:41.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/3/o/K/B/D/gZ9XuDoEzsDzqAMQuDrTgQ7njAG1ei1wDvaZaA3/13x3x1360x765-1024x576.webp"
    },
    {
     "titel": "Nederlandse activisten van Gazavloot doen aangifte van marteling door Israël",
@@ -1002,6 +1002,15 @@
   ],
   "economie": [
    {
+    "titel": "Nederlandse topbestuurders maken zich grote zorgen over cyberaanvallen",
+    "normalized": "nederlandse topbestuurders maken zich grote zorgen over cyberaanvallen",
+    "link": "https://www.nu.nl/economie/6419893/nederlandse-topbestuurders-maken-zich-grote-zorgen-over-cyberaanvallen.html",
+    "samenvatting": "Topbestuurders van Nederlandse bedrijven maken zich grote zorgen over de dreiging van cyberaanvallen. Veel topmanagers noemen investering in cybersecurity en ondersteuning van het bedrijfsleven topprioriteit voor het kabinet-Jetten.",
+    "datum": "2026-12-15T07:22:55.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/852x1aracoeo_sqr256/1579/0/5050/5050/nederlandse-topbestuurders-maken-zich-grote-zorgen-over-cyberaanvallen.jpg"
+   },
+   {
     "titel": "Langer vrij met Kerst, maar pech in 2027 als feestdagen in het weekend vallen",
     "normalized": "langer vrij met kerst maar pech in 2027 als feestdagen in het weekend vallen",
     "link": "https://www.nu.nl/economie/6419809/langer-vrij-met-kerst-maar-pech-in-2027-als-feestdagen-in-het-weekend-vallen.html",
@@ -1014,7 +1023,7 @@
     "titel": "Ondanks waslijst aan vragen koerst box 3-plan af op meerderheid in senaat",
     "normalized": "ondanks waslijst aan vragen koerst box 3 plan af op meerderheid in senaat",
     "link": "https://www.nu.nl/politiek/6419881/ondanks-waslijst-aan-vragen-koerst-box-3-plan-af-op-meerderheid-in-senaat.html",
-    "samenvatting": "De Eerste Kamer stemt dinsdag waarschijnlijk in met de box 3-plannen van het kabinet, al zijn de marges krap. Dat betekent dat het stelsel voor het belasten van winst op vermogen per 2029 gaat veranderen.",
+    "samenvatting": "De Eerste Kamer stemt dinsdag waarschijnlijk in met de box 3-plannen van het kabinet, al wordt het krap. Dat betekent dat het stelsel voor het belasten van winst op vermogen per 2029 gaat veranderen.",
     "datum": "2026-12-14T22:16:02.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/wtnxukzaj6bq_sqr256/1552/4/4280/4280/ondanks-waslijst-aan-vragen-koerst-box-3-plan-af-op-meerderheid-in-senaat.jpg"
@@ -1261,15 +1270,6 @@
     "datum": "2026-12-11T20:41:06.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/gg2x2haastcu_sqr256/176/0/5464/5464/gegevens-van-half-miljoen-ryanair-passagiers-gestolen-bij-datalek.jpg"
-   },
-   {
-    "titel": "Britten onderzoeken nu ook accountants Manchester City in grote fraudezaak",
-    "normalized": "britten onderzoeken nu ook accountants manchester city in grote fraudezaak",
-    "link": "https://www.nu.nl/voetbal/6419605/britten-onderzoeken-nu-ook-accountants-manchester-city-in-grote-fraudezaak.html",
-    "samenvatting": "De Britse financieel toezichthouder is een onderzoek gestart naar de clubaccountants van Manchester City. De Financial Reporting Council (FRC) wil weten of de betrokken accountants iets te verwijten valt bij hun jaarlijkse controles.",
-    "datum": "2026-12-11T20:23:58.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/szzx54maecxu_sqr256/1838/3/4764/4764/britten-onderzoeken-nu-ook-accountants-manchester-city-in-grote-fraudezaak.jpg"
    }
   ],
   "sport": [
@@ -1286,7 +1286,7 @@
     "titel": "Afscheid KNVB-directeur Van der Zee: trots op gelijke betaling, 'Sarina-plus was blunder'",
     "normalized": "afscheid knvb directeur van der zee trots op gelijke betaling sarina plus was blunder",
     "link": "https://nos.nl/l/2643892",
-    "samenvatting": "Dat de KNVB de Oranjevrouwen sinds 2022 hetzelfde beloont als de mannen. Daar is Jan Dirk van der Zee het meest trots bij zijn vertrek als directeur vrouwenvoetbal bij de voetbalbond. \"Daar heb ik echt voor geknokt, ook intern\", blikt hij terug. Spijt heeft Van der Zee ook. Zijn beslissing om bij he",
+    "samenvatting": "Dat de KNVB de Oranjevrouwen sinds 2022 hetzelfde beloont als de mannen. Daar is Jan Dirk van der Zee het meest trots op bij zijn vertrek als directeur vrouwenvoetbal bij de voetbalbond. \"Daar heb ik echt voor geknokt, ook intern\", blikt hij terug. Spijt heeft Van der Zee ook. Zijn beslissing om bij",
     "datum": "2026-12-15T06:15:18.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/H/Y/Q/w/z/YEtgG6F86tF2WLrnNiNSRWfREj9uFBKJp5J9okp/764x342x2128x1197-1024x576.webp"
@@ -1728,6 +1728,15 @@
   ],
   "tech": [
    {
+    "titel": "Reuters: Nvidia pauzeert leveringen chips aan Chinese bedrijven",
+    "normalized": "reuters nvidia pauzeert leveringen chips aan chinese bedrijven",
+    "link": "https://nos.nl/l/2643894",
+    "samenvatting": "Chipmaker Nvidia heeft de export van vier soorten AI-chips naar China opgeschort, melden bronnen van persbureau Reuters . Hoewel de chips volgens Amerikaanse regels geëxporteerd mogen worden, gebeurt dat in ieder geval deze maand niet. De bronnen van het persbureau kunnen niet zeggen waarom de lever",
+    "datum": "2026-12-15T07:10:44.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/3/Q/B/x/U/1ct89MwDg3XGFM6ZcTixWjZv1dNn9ARLEfURjHp/8x187x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Jonge kinderen al massaal op sociale media, veel ouders bezorgd",
     "normalized": "jonge kinderen al massaal op sociale media veel ouders bezorgd",
     "link": "https://nos.nl/l/2643879",
@@ -1897,15 +1906,6 @@
     "datum": "2026-11-26T13:20:13.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/G/N/c/L/3/eoPXmquFjwJt6H2us1VUq8VrB8J6kJ3KahdSnEg/0x417x4000x2250-1024x576.webp"
-   },
-   {
-    "titel": "Miljoen datacenters van Musk in de ruimte? 'Maak me zorgen of het veilig kan'",
-    "normalized": "miljoen datacenters van musk in de ruimte maak me zorgen of het veilig kan",
-    "link": "https://nos.nl/l/2641100",
-    "samenvatting": "De Amerikaanse autoriteiten hebben Elon Musk toestemming gegeven om met zijn bedrijf SpaceX een miljoen datacenters in de ruimte te brengen. Wetenschappers zetten echter grote vraagtekens bij de haalbaarheid en de veiligheid van het plan. \"Dat je het kan doen, wil niet zeggen dat je het ook móet doe",
-    "datum": "2026-11-26T11:49:27.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/D/A/t/Z/w/zhmrPuj7gGtHuEn7HWmJMG6TJSGewLhscQoUYEb/8x391x3984x2241-1024x576.webp"
    }
   ],
   "zeeland": [
@@ -1914,7 +1914,16 @@
     "normalized": "kandidatenlijsten bekend volt gaat voor drie zetels",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYXhqUVd0ZlZyTi1OYXlfcWlyMmN1a2N0XzVWRkRsMUVNNGFnNnZOR1BYeWluLTBGY2tYUDdiT2NwN2o3SGd3Z1VYTEJWUjRuX2VDZ0VKWWlLVG1MYndCMEM5SEk0Z3NWVGxpWVFCRV93NUJxcGFRcGpEdVhWa2J5XzZVRVNiWUkxSXZ5WkpvdHpwM3ZFa1lIb1FaRlc?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-15T07:00:20.000Z",
+    "datum": "2026-12-15T07:26:26.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Prins Bernhard moet ruim 3 ton terugbetalen voor te langzame en zware boot",
+    "normalized": "prins bernhard moet ruim 3 ton terugbetalen voor te langzame en zware boot",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdzZrWHlkTjlpS3B3V0dDZnV1TTk5Nm54c0tud1J4ckNjY1dEN1lldVdyeFpFdURCZzJ4X1FoNkRYMVRaN2JFQ1NORW40TFU0elFmVlg1Q1JMRTRvR3NHdksybjRicEVEZ0lfTkh5eDg3VC11YVpjLUhiYUZhR1dUc1k0SDhlRGV2ZDVTZTRNeGlNNWhaencxYU9OcXVtdE9VVjBOR2Z2UWd5cGZq?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-15T06:23:26.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1955,11 +1964,11 @@
     "foto": ""
    },
    {
-    "titel": "Vogels en rivieren op nieuwe eurobiljetten",
-    "normalized": "vogels en rivieren op nieuwe eurobiljetten",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1ZySjF3TG8tbzBETDN6TEplRUVWSzZJRThXOUVfX0l4MG1mQmNFeUxVNGU4VW1fTEppSVhoVGFtUEhzMDFmdzNBN054M3IyMk9sYVlnUFkzaTM0cUQ1YTEtQlRxNHJDTGx0RmZoZVBHUmVwUUJ4Q2FGU3RPN2FPNg?oc=5",
+    "titel": "Dit is waarom het kabinet koos voor een kerncentrale op een plek waar niemand echt blij van wordt",
+    "normalized": "dit is waarom het kabinet koos voor een kerncentrale op een plek waar niemand echt blij van wordt",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTGpaRzQ1OUplakd3SlNVbUdxeGpheE9CSC1Qb2s5eTZqWHZ1c1VXMEU4eGZRcEVpa2h1bjJWMk1pSWtRR1lQSUM0YVVyQjJQU3BpeHZjRmV4YjNnN04zRmEwaEphUDhxSVZrOUVzMEdiODljOXNJd0RwSGVlcWN1WmFORVNwdlBYLTI1d1otVU9IMmJVZ0Q1c2JQSVI1Q3laeEtTYVVQZTIwXzNSazgxbEpIWm5VVGQ2RjM3UDJBZVpBM2dkazVkX0NHQU5leDFXclBqWDBGQ1Y?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-14T20:00:14.000Z",
+    "datum": "2026-12-15T05:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2000,15 +2009,6 @@
     "foto": ""
    },
    {
-    "titel": "Daan (20) uit Biezelinge vliegt de wereld over voor KLM: ‘Je had mijn zoon kunnen zijn’",
-    "normalized": "daan 20 uit biezelinge vliegt de wereld over voor klm je had mijn zoon kunnen zijn",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSWQ3QUFSelAySVk1NV9sMlZTczVpZE1hVnZrZXRfZG11WURLRG1HZFhaWFltR1d6MnJ4dmZITFJqWGVPSFo2MjFCeGxSQm5KcW9tM1h3ckJ3bUVhTVN5X0VYbTktaEgxc1BldzdCSkhUbmEwVzFvdlJ5cU5SNlFJSE5LZGhGUnRCWFJDM0tyWF9iMC1QYmlCeFpnNG53eVBpNnQwV3cxcXpuZUJjb3U0dXZ6OUJ0LVlBUXM4?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T18:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Jetten roept Poetin op oorlog in Oekraïne te stoppen",
     "normalized": "jetten roept poetin op oorlog in oekraine te stoppen",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYmp5b1NEU2tlN09VejktSnV0OWVmMUkxck9kVU1raGNSMjFKWlRwSGtJWW4yMEN0LXhKNnVLS3NkZVJmV1lFYU9iVWxGanhhWEhXNEl0R0w0R3o3TEZzQTIyejd6S2dHU0pmdjVwcE9wU0g1T3ZlOWlBOVdnTzBHcXg1c041WXlxcUptalR3?oc=5",
@@ -2027,20 +2027,20 @@
     "foto": ""
    },
    {
+    "titel": "Persoon nagekeken na botsing in Nieuwdorp",
+    "normalized": "persoon nagekeken na botsing in nieuwdorp",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOWFKU1diRG9GWEY0bnNCVW9PRVc3SWlUUWVOWFFnOXBNQ0ZYaHZEUzFUTkN4d25ZWGt0S3pfTWxTQUJURk80YTNVamgxMjhIMl8tZ1NONW9KWEFaTU9tN2FtX0VSNlNJczNYU19la2lsMFpJemhoSmh5UVBVa21FcWV3c2xyOEk?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T17:36:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Dader van steekpartij Tim van der Steen blijft als het aan het OM ligt nog minstens twaalf maanden in jeugdgevangenis",
     "normalized": "dader van steekpartij tim van der steen blijft als het aan het om ligt nog minstens twaalf maanden in jeugdgevangenis",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZWd3X3pCS1VFNnFTMzhnSmVPZnRVZVk4VzF4TklkQ2pBZl9odFZwcmQ3cUpId1FNUHpNSWZaWUQ4dDhTaV9ZWFZnQXNVWXp5UGU2OFhaejRvS3hSNkhRY3dZX1luejBMRG4ydGd6dVNzN0VTY2FLczhFMkhXbEgzX3hzanBhUzNaeVlxRWw4RUxUY1BZc3lybjJOQ1dKeDUzWm5tcVk5UHUzQWFPRGprTkpiZkRkWGxncW9HS1ZFT1dyM1AxM0dDS3NPYzNyRFpieXdUbEkwNnV5MDQyOHVvS3g1Mlp2a1h5ZHBJYmNB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-14T17:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Nederlandse aangifte tegen Israëlisch leger om verkrachting: ‘Persoon heeft zwart gat’",
-    "normalized": "nederlandse aangifte tegen israelisch leger om verkrachting persoon heeft zwart gat",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdlJaTzYtXzlpV2pJdDZxbWFJNjdZSkh6QmVhWTR3UU5YMWNYdFdDM3haU3ZVWVZMQ0o2QTZGbnRvRWUwX2FDV3d3a2hyOFZfRTUtVVA4UGoySXFkVUlVUzJVQ2U1YVJTa09RN0M4VmpDTHVIb2t6bV9OaS1IcEVhRHczczA0M0NpcGNFV05aT3pEVHRFUV81OGVUTXRWUkxCM01SWHdBTVJtRjNKcnhKczVUUjVSakhESVlTVkh0S20?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T16:45:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2090,6 +2090,15 @@
     "foto": ""
    },
    {
+    "titel": "Stank in woning Tholen, bewoner nagekeken",
+    "normalized": "stank in woning tholen bewoner nagekeken",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbVh6VlY3UTlGNUNfRDRRajhvVHFGSkJ4bGh4MFQxLXN5WU9kclRFaTNhd0MxM2FaOXljN2tQSm0wOG9rRFA3Ym5lY2FNRmo1dm5qMTJSdWNSYVA2LXFzazZWVzJjRkFVdXN0b0p3MF9vWnpXYm9uYktUclNZRllaY2hfLUE3UQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T15:11:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Lostrekken containerschip Westerschelde een van grootste klussen ooit",
     "normalized": "lostrekken containerschip westerschelde een van grootste klussen ooit",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpGdGNQWFhhaVdsTXV4ZFBVUWtyZm5oVDZEQ1dJTzkyOUNLck1xc2w5WklBSkI3VDU1QVpwSG5hNlBtc3YyOFFSZll5cXBvQ2d2T01PLVdtQklmemwtdzN6Z2dWVmstSmtNdjlRTW1lT3BZa21TYWRLVE04RTVoQkp2TS1tSlh2TkFrWHF4dU5YWHJ6LU9iNEpZRUJ3ZGFTQy12ZThzdlpEUkRpSVZWYWxQeFU0WTA?oc=5",
@@ -2126,24 +2135,6 @@
     "foto": ""
    },
    {
-    "titel": "Tweede verdachte aangehouden na steekincident ROC Dordrecht",
-    "normalized": "tweede verdachte aangehouden na steekincident roc dordrecht",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWnJ0bFhzanBwUHY4cm1jWEp4c0Vsd1VpNlQxUWpudXUtSjRsb0pPUTJVTzM3N3h2bkJ2Z3NhZnZCTjJRcHd0RlpoeVlxcEFXdEpTNXRLNkhEVkpmc0RwX0pmWER6SHItNGpPVE9FMk5qMzJpSGVXSjNSUURuZE5uZXNENW8zTFpVM3JxcTZ6QmxiNGl2UEQw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T14:24:35.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Niemand aangetroffen bij zoektocht naar Teun in Koewacht",
-    "normalized": "niemand aangetroffen bij zoektocht naar teun in koewacht",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmt2aDhMRE5GLUlmUDhFSUZ3cU13OTNWZmZfc1RVRUY1Sm9relpwRElYeGZnWDl4SVNRUUxiZ2FFMll2NGh6eW9mOG5FcFBCeUUzUHV2bFhYVWI4SWlVdnI4VDRQWVhlZmxZV2ZCS21NOTNXaEJIeTZ4OTJ4dUNPRGk0UWFkTVpHeWNQcGRENkxUVGV6ZVlzdGdPTQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T14:19:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Vier jongens aangehouden na vernielingen rond schaatsbaan Oostkapelle, domper voor organisatie: ‘Ga lekker je bed in’",
     "normalized": "vier jongens aangehouden na vernielingen rond schaatsbaan oostkapelle domper voor organisatie ga lekker je bed in",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY0NkbWJYTnRhMGFOem5jSk40dk9EMTFRanZ4UVloTUVDU3hzNjJHcThiOThxRGw5MnZXZ25vU29IZFM4UHNKNXA4LWtZMkIwd1pvYUl0SmxpdV9rQXRKWkV2TFFXMnNURlFuTTdNazBHUDM2TDQ0QWdhTDlCaUhwcDVBdGZJbHFFbEhVdGFZZm9Kak1OOUZRWXoyWFFrVjhtTnFCbmRjYzhkR3ZoSTVOY0RmUzNhcUttLV8zdHd4bzYyRHA3Y1NENFgwczNGY1ljeUhoVVNHTG9EWkVRWG1wd21n?oc=5",
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMXR0SlF5VEphZzNBdXJaZ04xbVhVblJ5TVc5TFJzalFTX2E3a0dzWnlKT1hfWUNCcThLMjZOYVJ4Q2RqUHJzSFBzSDUtalp2ODRvbWRUOG5BU2h5cHhPZXZpbUhGRHNXNFgzelpkS0NhaHRTb1BURXZId25SNXR5V1lpMWppVHZVZGZwQmR2d0hkbkltbXowQg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-14T12:11:36.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Lisette (36) straalt in haar tijdelijke bubbelszaak in Zierikzee: ‘Misschien moet ik zelfs bijbestellen’",
+    "normalized": "lisette 36 straalt in haar tijdelijke bubbelszaak in zierikzee misschien moet ik zelfs bijbestellen",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY0ZJbVM3TWFKSURzdVNpelFtVkpWWGlUUDFuOW5DY3BsQnZjTzVvNHgtbnNPckNKd20tc0VvUk1UcDZ6alZVR1lrZGFCM1NONk9ZXzE4UGlsYjlleEN0WUYtS1llemY5dmZkcUljUjhCMG1sdTRyRzVtc2lEUGNUNnBGcGRraWFFTVpnU2FyZkhOSnBaRXZwUUEwTVlyMi1QZHpMeTdOWXY4dDBKMGxXYTItWGhwbGRia3pTRkdkNDg1M0d5MUItZ0JTNWR4cXFwc2xRWWFxc1pqQTNJc2UwcA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T11:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2456,7 +2456,7 @@
    {
     "titel": "CyclEmotion houdt wieleravond met huldigingen in Heinkenszand",
     "normalized": "cyclemotion houdt wieleravond met huldigingen in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWk5Uek5PbXhRRi00bjBiV3huc3RhN3ZOQmU4WjZvTTNOOXZsUDNVaG14SmRNZXJjY2x3QjdTRHVfMTg2ckEzUEg4d2Qwc285akVkdHFQTTlDNDhBVkdHQ003OUppanplMjc0RVl5a3Q4UlhBQlp2UllNMHVFcXdlaTVxR0Z6Q1dOT21rM05rTFhkb3N1dVhSRVphOFpiTFl6?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR2VQTkdyTGFXVUlXRk92XzRpYjV5bEhXVEhwS0lRTW8yUThRVk9sc0oxQ0hOSG00SWZIUEFqa0k0YjRiSUFnc2FPUzFQaUlIeW9uUTdJU0RXME51aThVcXZoM2l4bko0UWxvVDUtMngxMnlqR1FSdFVLRTVXTzAtN1k5cnVhLXg4bkxpdEtORjlWRlFRT0ZfQzNGYm9VR2s?oc=5",
     "samenvatting": "",
     "datum": "2026-12-14T08:57:40.000Z",
     "bron": "Google Nieuws",
@@ -2681,6 +2681,15 @@
   ],
   "kwadendamme": [
    {
+    "titel": "Meerdere woninginbraken in omgeving Kwadendamme en Ovezande",
+    "normalized": "meerdere woninginbraken in omgeving kwadendamme en ovezande",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjVMRFdpREZhWmx3WHlEWGlzUk1YZ0NsMk1FRkl1c2g0YUZPa3NKaENWSjA3dF8wZXc2amp5X0l2RUJONFZoeDNMb2EwaXZtS21uTklFR05yOVRiTHBpV2N2anVCQW5DQkRHRzZiWVpGZ1R2bFZMUVVpaEFlWGtCc2k0SFlIQkxGdnlNNGJ2Sl80SzlUQ3hxN2w5Z3A4Yk13VndKYTBfZjMzTEFoUGln?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T12:46:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Inbrekers actief in Ovezande en Kwadendamme",
     "normalized": "inbrekers actief in ovezande en kwadendamme",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZGxIOFc0a2JRQmdub1lVcU0wOFNzZWhpY0ZrVmM0VXlCS2hSSUkwUFNFSjhPTnQtU3dHdklEVENScFQzSWtuR3JtdVE3SEtZM2NpUHFrMWNQZXctNUVqT01qZWtBRENfYm1tVFZPSVRfREJ0TUlKOGNEYUluQTVXZGlWcEJjcVFyX2c?oc=5",
@@ -2825,18 +2834,18 @@
     "foto": ""
    },
    {
-    "titel": "Brand in badkamer in Kwadendamme, bewoners buiten",
-    "normalized": "brand in badkamer in kwadendamme bewoners buiten",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZzRWWjFxUzJKVVF3djRkVUZkbVJVNDVoUkFvMnl5bHZnd2dNWE90NUpTUm1VOHRIX0pFXzVRTHRLbDZnU3VaNXZWa01TUVVxazhyRVpfYnZlOXVpcXN1MHMyYS1NY1p5cHExLTZRa29qY2sySTFIa0o3bDl1dENEZkt6cmxERVZVeVRhVjFWLWFRT0EtbEJ1NFpxSWg?oc=5",
+    "titel": "Badkamerbrand zorgt voor flinke rookontwikkeling in Kwadendamme",
+    "normalized": "badkamerbrand zorgt voor flinke rookontwikkeling in kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2ZBTHNKVnB5UFVhWW5jZ09zX2lkWU5SaHF1NDhsSHJ6ZjY1QUVJMWpvSWd3aUZBcmVNcjlSZFpVelpLbFVvTnh1UXQtTFdJWWpwemtPdFNaMElDbVpzVTB6YmduSG55ZTNqeUVNMWh2QlNkUjVCUDFPa3Z5NXpxVjU1Z1Q3a0xxR1BNTTY2Z01VTG0xN2FWakFUbzgzSGlhbXMzZA?oc=5",
     "samenvatting": "",
     "datum": "2026-08-18T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Badkamerbrand in Kwadendamme zorgt voor flinke rook",
-    "normalized": "badkamerbrand in kwadendamme zorgt voor flinke rook",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZC1pR2tWelJCd1Q2N0N6WGJjazh0TUdrN0ltcDltWC1iblZ5amszWEFLa2lGYjF2UTIzRlQ2RDdpbzE5QUJLcU5nZmVNR1RHSDVpMVNjeVY3VVRzYkxRamNjVEdMa1o2TUlqcjBZSWhRUlhqeUZiX3NWVkszOVBYc1NZU3FpRWVJcE1OaFlZMUU2dHNqQzVwdVN0Q3ZpQk5yQjl3Rw?oc=5",
+    "titel": "Brand in badkamer in Kwadendamme, bewoners buiten",
+    "normalized": "brand in badkamer in kwadendamme bewoners buiten",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZzRWWjFxUzJKVVF3djRkVUZkbVJVNDVoUkFvMnl5bHZnd2dNWE90NUpTUm1VOHRIX0pFXzVRTHRLbDZnU3VaNXZWa01TUVVxazhyRVpfYnZlOXVpcXN1MHMyYS1NY1p5cHExLTZRa29qY2sySTFIa0o3bDl1dENEZkt6cmxERVZVeVRhVjFWLWFRT0EtbEJ1NFpxSWg?oc=5",
     "samenvatting": "",
     "datum": "2026-08-18T07:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2938,15 +2947,6 @@
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT1hhUUtOMWhMYjh0cVg1OVJNWHdYVkU2UFhSSFFLTldkcG41djhEbTVjb2NDR3JhTXF6NFJQcEF6aDdhdW9lSWd3RGl3UG95bXFmX2RXR3ZYWFo4bjU2aTg0dlF4Mk0zbV9sb2U2RklFYW9VSm1TQnhnZjBLWURYM0Z5ejBPSW5hbUotczlabVo?oc=5",
     "samenvatting": "",
     "datum": "2026-04-20T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "20-Jarige motorrijder verongelukt bij Kwadendamme",
-    "normalized": "20 jarige motorrijder verongelukt bij kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNklPMUFna3k3SnNOT3NXbnRmdFN4eGJ4Y1pDTUxmWHhYdEtyTFoybFJJdGl1eUlFQzd1aXBBR3Zrb2RyTVQ2d0w5Zm05SDB0Q1I0LTJJeHBhTVZoQktDVGpxN2pZSHR3d3BEejBuT1R0NG1BUVRZeGJ5T3N6Vjl6MTRUVDJYdVpBaFJCOE8zdDRFUQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-04-19T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3070,6 +3070,15 @@
     "foto": ""
    },
    {
+    "titel": "Vanaf Brabant direct per trein naar Parijs: veel goedkoper, dubbel zo lang",
+    "normalized": "vanaf brabant direct per trein naar parijs veel goedkoper dubbel zo lang",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM25kTmFsallLdGs5eTVnTUtlRDJSQ205a045SHVZekRCZ0M0NWY0MVlldUlob1VEM2NDZHhwRExPVWR6anF6cHp1Vlhsa1dma1BXLWhfX0tFYjIyVzRHNGFrUWFGNS1DazZGVWdGc04wclQteUNIcTZQVW8yR1AxZ1dZSDJNNDlZeDBfVWlBZFg0eGNVb3A3dkpXUFFjV2RNR1ZhS3diWEdMd0hOSmpqUEUxRVhVdW8?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T10:55:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Deze kerstboomfamilies genieten van de drukte: met bezorging en standaardruil helpen ze hun vaste klanten graag",
     "normalized": "deze kerstboomfamilies genieten van de drukte met bezorging en standaardruil helpen ze hun vaste klanten graag",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcEFldzBTOUJlMGZGSFQ0dUFIdW9sM3JWb2M4YW4wNUkwclJPM1lhMjN4VFdaS0F6YWM4QjlueFU3ZXUzNlI1NEdmQ3lOb2xrWlozSEZoQktfRlcta3FmQ1FjYVI5cHM1MHdXVHpnNUdvazVMcUQ4ZnBIZzhtR2p1cnFLVHNiSkZfMUljU0F0Ukt4NkVtaUVudXJHVVpKQlpoT21vbXdDT2YtLWFEWFh2R1RESUhqeHR4MVVXdS04VFBMWm55U00ta2pPUDNjekwtUjNLNnlDWldnb2VRem11UGlNVGJwQXJEb0lV?oc=5",
@@ -3084,15 +3093,6 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1o4cHRubUhXMUQzMkJ4eFFRSDVOUHBaWDVjWXZYZmdrMVh5cTBiSjN5emVHQkpaOUJ5ZXlxczJEekxLcWJ0b2s5U1VpLUpoOGVkeUFFXzQ1aXh2Qk5jVGJJTUVLYnRIOTJON01saE5zT1dqMUphb0NCQWo1S1p6MWhRYTJMTTVMMm1lS1E4dDRRN2E3RTUtSWIxOTlSTS16cElhdy1R?oc=5",
     "samenvatting": "",
     "datum": "2026-12-14T10:19:25.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Armoedefonds trekt twee ton uit voor verborgen energiearmoede",
-    "normalized": "armoedefonds trekt twee ton uit voor verborgen energiearmoede",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFlTV2RfX01RTkVrQmNva2ZLVGlpNkRMNHZ4bGpQOHItOFd3UVdURV9HRlQzeXdCUFNqOVZaQ2xCTlFVSnFTNF9qZE9MVjBZZEIyYjhKYkQ1QXlsVXNud2Q5b3JIX2xNOFE1MW5QdllmWjFjeHFnVXB0UVdKYVF4cU45Tk8wYm5uamxtWmR2U3loQkppaVAyM1MyenhnUQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T08:56:53.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
