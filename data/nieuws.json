@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-16T22:15:56.892Z",
+ "gegenereerd": "2026-12-16T22:41:23.374Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Dochter Shiloh van Pitt en Jolie wil geen bekend persoon zijn",
+    "normalized": "dochter shiloh van pitt en jolie wil geen bekend persoon zijn",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671045/dochter-shiloh-van-pitt-en-jolie-wil-geen-bekend-persoon-zijn",
+    "samenvatting": "Shiloh Jolie, de 20-jarige dochter van Brad Pitt en Angelina Jolie, wil graag met rust gelaten worden door de media. Dat schrijft de dochter van het voormalige acteurskoppel woensdag op Instagram.",
+    "datum": "2026-12-16T22:33:28.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP161226209-1.jpg?itok=ddWYHmWF&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Sportman van het Jaar Van 't Wout wil wel door tot Spelen 2034",
+    "normalized": "sportman van het jaar van t wout wil wel door tot spelen 2034",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671044/sportman-van-het-jaar-van-t-wout-wil-wel-door-tot-spelen-2034",
+    "samenvatting": "Jens van 't Wout denkt niet dat hij het succes van de Winterspelen van Milaan kan evenaren, laat staan overtreffen. \"De kans dat ik op de volgende Spelen nog een keer drie keer goud en brons win, is onder de 5 procent\", zei de shorttracker na zijn verkiezing tot Sportman van het Jaar. \"Maar ik ga na",
+    "datum": "2026-12-16T22:31:29.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP161226208-1.jpg?itok=3KBGshCi&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Voetbalsters Bayern verslaan Champions League-winnaar Barcelona",
     "normalized": "voetbalsters bayern verslaan champions league winnaar barcelona",
@@ -11,24 +29,6 @@
     "datum": "2026-12-16T22:09:00.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP161226206-1.jpg?itok=bR85sQ7C&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Gezin prins Albert deelt cadeaus uit aan ruim 600 kinderen Monaco",
-    "normalized": "gezin prins albert deelt cadeaus uit aan ruim 600 kinderen monaco",
-    "link": "https://www.rtl.nl/boulevard/entertainment/artikel/5671037/gezin-prins-albert-deelt-cadeaus-uit-aan-ruim-600-kinderen",
-    "samenvatting": "Prins Albert, prinses Charlène en hun kinderen Gabriella en Jacques hebben woensdag de deuren van het paleis geopend voor meer dan zeshonderd kinderen uit Monaco. Op Instagram deelt het hof beelden van de traditionele kerstbijeenkomst.",
-    "datum": "2026-12-16T22:03:05.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP161226204-1.jpg?itok=y7UzGLg6&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Kit Harington vindt mannen die hunks genoemd worden 'vernederend'",
-    "normalized": "kit harington vindt mannen die hunks genoemd worden vernederend",
-    "link": "https://www.rtl.nl/boulevard/artikel/5671036/kit-harington-vindt-mannen-die-hunks-genoemd-worden-vernederend",
-    "samenvatting": "Kit Harington vraagt zich af waarom mannen in Hollywood nog steeds \"hartenbrekers of hunks\" genoemd worden. Volgens de acteur is dat \"vernederend\", zegt hij in een interview met The Times.",
-    "datum": "2026-12-16T22:01:39.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP161226203-1.jpg?itok=Z2Rfszgm&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "PSV na rust ruim langs Vitesse in tweede ronde KNVB-beker",
@@ -1274,6 +1274,15 @@
   ],
   "sport": [
    {
+    "titel": "Barça met Brugts en Van Asten onderuit bij Bayern in Champions League",
+    "normalized": "barca met brugts en van asten onderuit bij bayern in champions league",
+    "link": "https://www.nu.nl/voetbal/6420139/barca-met-brugts-en-van-asten-onderuit-bij-bayern-in-champions-league.html",
+    "samenvatting": "Esmee Brugts en Renee van Asten hebben woensdag in de laatste speelronde van de Champions League met 4-2 verloren van Bayern München. De titelverdediger kwam een slechte start niet meer te boven.",
+    "datum": "2026-12-16T22:36:23.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/9wuxju6auxhx_sqr256/1510/0/3587/3587/barca-met-brugts-en-van-asten-onderuit-bij-bayern-in-champions-league.jpg"
+   },
+   {
     "titel": "B-ploeg PSV heeft in bekertoernooi niets te duchten van Vitesse",
     "normalized": "b ploeg psv heeft in bekertoernooi niets te duchten van vitesse",
     "link": "https://nos.nl/l/2644276",
@@ -1286,19 +1295,19 @@
     "titel": "PSV wint van Vitesse in KNVB-beker dankzij drie goals in zes minuten",
     "normalized": "psv wint van vitesse in knvb beker dankzij drie goals in zes minuten",
     "link": "https://www.nu.nl/voetbal/6420134/psv-wint-van-vitesse-in-knvb-beker-dankzij-drie-goals-in-zes-minuten.html",
-    "samenvatting": "PSV heeft woensdag een ruime zege geboekt op Vitesse in de KNVB-beker. De ploeg van trainer Peter Bosz kwam laat op stoom en won uiteindelijk door drie goals in zes minuten: 3-0.",
+    "samenvatting": "PSV heeft woensdag een ruime zege op Vitesse geboekt in de KNVB-beker. De ploeg van trainer Peter Bosz kwam laat op stoom en won uiteindelijk door drie goals in zes minuten: 3-0.",
     "datum": "2026-12-16T21:48:08.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/r0bxg61a49c6_sqr256/519/4/2851/2851/psv-wint-van-vitesse-in-knvb-beker-dankzij-drie-goals-in-zes-minuten.jpg"
    },
    {
-    "titel": "Quinten Timber loodst Crystal Palace naar halve finales League Cup",
-    "normalized": "quinten timber loodst crystal palace naar halve finales league cup",
-    "link": "https://www.nu.nl/voetbal/6420135/quinten-timber-loodst-crystal-palace-naar-halve-finales-league-cup.html",
-    "samenvatting": "Quinten Timber heeft Crystal Palace woensdag een plek in de halve finales van de League Cup bezorgd. De Oranje-international kroonde zich tot matchwinner in de met 1-0 gewonnen thuiswedstrijd tegen Sunderland.",
+    "titel": "Quinten Timber leidt Crystal Palace verder in League Cup, ook Liverpool door",
+    "normalized": "quinten timber leidt crystal palace verder in league cup ook liverpool door",
+    "link": "https://www.nu.nl/voetbal/6420135/quinten-timber-leidt-crystal-palace-verder-in-league-cup-ook-liverpool-door.html",
+    "samenvatting": "Quinten Timber heeft Crystal Palace woensdag een plek in de halve finales van de League Cup bezorgd. De Oranje-international kroonde zich tot matchwinner in de met 1-0 gewonnen thuiswedstrijd tegen Sunderland. Ook Liverpool bereikte de laatste vier.",
     "datum": "2026-12-16T21:39:18.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/l1wxqf8acssl_sqr256/46/0/1554/1554/quinten-timber-loodst-crystal-palace-naar-halve-finales-league-cup.jpg"
+    "foto": "https://images.nu.nl/m/l1wxqf8acssl_sqr256/46/0/1554/1554/quinten-timber-leidt-crystal-palace-verder-in-league-cup-ook-liverpool-door.jpg"
    },
    {
     "titel": "Feyenoord opgelucht na zege en 'pittige periode': 'Het was een rollercoaster'",
@@ -1389,6 +1398,15 @@
     "datum": "2026-12-16T19:57:40.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/8/F/V/1/f/B/3tQhv6MahQjfVkp3dp5JTYit6tTqwH6ZKck47js/0x0x3744x2106-1024x576.webp"
+   },
+   {
+    "titel": "Video | Keniaanse darter komt met traditionele tooi en ketting het podium op",
+    "normalized": "video keniaanse darter komt met traditionele tooi en ketting het podium op",
+    "link": "https://www.nu.nl/333291/video/keniaanse-darter-komt-met-traditionele-tooi-en-ketting-het-podium-op.html",
+    "samenvatting": "",
+    "datum": "2026-12-16T19:50:12.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/5xsx7q6a35tl_sqr256/160/0/512/512/keniaanse-darter-komt-met-traditionele-tooi-en-ketting-het-podium-op.jpg"
    },
    {
     "titel": "Feyenoord wint van GVVV na vertrek Van Bronckhorst en beëindigt pijnlijke reeks",
@@ -1508,13 +1526,13 @@
     "foto": "https://images.nu.nl/m/9qvxt5wa7ylu_sqr256/504/0/1080/1080/messi-bedankt-stemmers-nu-hij-voor-derde-keer-op-rij-beste-mls-speler-is.jpg"
    },
    {
-    "titel": "Live | KNVB-beker | PSV leidt ruim tegen Vitesse dankzij Lammers en Pepi",
-    "normalized": "live knvb beker psv leidt ruim tegen vitesse dankzij lammers en pepi",
-    "link": "https://www.nu.nl/voetbal/6420101/knvb-beker-psv-leidt-ruim-tegen-vitesse-dankzij-lammers-en-pepi.html",
+    "titel": "Live | Teruglezen | PSV niet uitgelaten na zakelijke bekerzege op Vitesse",
+    "normalized": "live teruglezen psv niet uitgelaten na zakelijke bekerzege op vitesse",
+    "link": "https://www.nu.nl/voetbal/6420101/teruglezen-psv-niet-uitgelaten-na-zakelijke-bekerzege-op-vitesse.html",
     "samenvatting": "Welkom in dit liveblog! Hier houd ik, Tim Siekman, je op de hoogte van de wedstrijden GVVV-Feyenoord, Hoek-AZ en PSV-Vitesse in de tweede ronde van de KNVB-beker. Veel plezier!",
     "datum": "2026-12-16T15:45:20.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/oh5xm4ka01tc_sqr256/484/0/2367/2367/knvb-beker-psv-leidt-ruim-tegen-vitesse-dankzij-lammers-en-pepi.jpg"
+    "foto": "https://images.nu.nl/m/jufxfyaaqr2y_sqr256/394/0/2361/2361/teruglezen-psv-niet-uitgelaten-na-zakelijke-bekerzege-op-vitesse.jpg"
    },
    {
     "titel": "FC Augsburg-icoon Gouweleeuw (35) zet in winterstop punt achter voetbalcarrière",
@@ -1524,24 +1542,6 @@
     "datum": "2026-12-16T15:43:05.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/vedxr7xaelkq_sqr256/433/3/2375/2375/fc-augsburg-icoon-gouweleeuw-35-zet-in-winterstop-punt-achter-voetbalcarriere.jpg"
-   },
-   {
-    "titel": "'Outsider' Kevin Doets simpel verder op WK darts ondanks mager gemiddelde",
-    "normalized": "outsider kevin doets simpel verder op wk darts ondanks mager gemiddelde",
-    "link": "https://www.nu.nl/darts/6420083/outsider-kevin-doets-simpel-verder-op-wk-darts-ondanks-mager-gemiddelde.html",
-    "samenvatting": "Kevin Doets heeft woensdag de tweede ronde van het WK darts in Londen bereikt. De 28-jarige Nederlander haalde bij lange na niet zijn topniveau, maar had desondanks weinig problemen met Dawid Herberg: 3-0.",
-    "datum": "2026-12-16T15:16:39.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/fkrxy9ta3dqa_sqr256/39/0/3246/3246/outsider-kevin-doets-simpel-verder-op-wk-darts-ondanks-mager-gemiddelde.jpg"
-   },
-   {
-    "titel": "Ajax heeft keeper Ter Stegen terug voor Conference League-duel met Getafe",
-    "normalized": "ajax heeft keeper ter stegen terug voor conference league duel met getafe",
-    "link": "https://www.nu.nl/voetbal/6420084/ajax-heeft-keeper-ter-stegen-terug-voor-conference-league-duel-met-getafe.html",
-    "samenvatting": "Ajax kan donderdag weer beschikken over Marc ter Stegen in de Conference League-wedstrijd tegen Getafe. De geblesseerde doelman werd de afgelopen weken vervangen door Maarten Paes.",
-    "datum": "2026-12-16T14:55:49.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ly5xj88ak4d3_sqr256/537/0/3498/3498/ajax-heeft-keeper-ter-stegen-terug-voor-conference-league-duel-met-getafe.jpg"
    }
   ],
   "cultuur": [
@@ -2027,15 +2027,6 @@
     "foto": ""
    },
    {
-    "titel": "LIVE KNVB-beker | Sportpark Denoek ontploft, Hoek komt langszij tegen AZ dankzij een eigen doelpunt na goede actie Avoki (1-1)",
-    "normalized": "live knvb beker sportpark denoek ontploft hoek komt langszij tegen az dankzij een eigen doelpunt na goede actie avoki 1 1",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVjhybkw3VXFFakxENU11dk9scnRXOWVGOHEySllwYjZLNzdqUmJuUUV0THExcEpFcDlqZDJ3UE93VjdISkg2SlVKZ2gtc0ZLS0lvV3dVaDgtQU5tNGhzSms3OUxfODNxZDhOa0t6T1RUdE5tQnRNUEk2WFVTZ05XNXA4dVpHZXZXb05JVHBBR0hoZ3VkRlk2YUpHcE8yc09jODRXWDljV2tTbDUza010dE5JNHV1Y2RHbUhkbXZMNG5MLXNmNDMwNnk0RS1WT1EtQjhpQUtIdHJYU1VRNnF5dGdFdE9GaExZczhRM0dKZEZ3WGdqZS1DbE13?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-16T15:39:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Westerschelde Ferry hoopt dat mensen blijven varen, ook als de Westerscheldetunnel is gerepareerd",
     "normalized": "westerschelde ferry hoopt dat mensen blijven varen ook als de westerscheldetunnel is gerepareerd",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQzZRUUFESkNNaFFtZEh5ZE5LVWd3UF9jSUYyQTlLanphY3RCOFdJUFZ2LVN6LTZsX2tVdXh3ODVIRUZXdmFwM05fM05TcWs3LXVpUkwzTFpIVjB0dHhqSjdmeDY0MDVGRlE3RmJrVzZaUTZlYjVuQzFPdm1zbjZ3d3d3NUl4eVhSMFZybWJzbUlackY1cjRZWmE0Y0k5a3laWkYtMjlsRmp0RHJtSy1ITnFBUm1zMXhJWGh2ZzRNUy1nWnNINi11a1Rqcw?oc=5",
@@ -2050,6 +2041,15 @@
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX0JEdmdRMjhfTTlabngzeFhUa181S1dyUmg2TlVRVkpXaER2X1JWaEtBSkVkVklDYzR0UC1zSW1aWlNqTUhOemtfbHl2Mkl1OXRHaWZoNGtzTW5XdWlSRk43QzAtNFdHTWx5eXFreVNHUy1yS0FIZlJSSVlaLWthQnhXTTczc05FUXlQRGZFbWo5R2dyX2JCQVNBMHJ4WWhfd3ZFOG9HTFRreE1QQ2VUYXNIMWNEZElvb2liRWVwNnFVWngwaXpMT3Rrci0wVEZhVVlMeg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T15:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Brand in antiekwinkel centrum Goes",
+    "normalized": "brand in antiekwinkel centrum goes",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SUUhwYkh5Q3N2RXR4M0NVb05nUVhjSmY4YVdSZ3lGLVk5cE1zY3dDSkpGM19YTHBCTkk0Y0k4YVRDWkdXSnFBM0lXZ0t6bU5pZUVUbF9UN2JzWHRMSDE0dUc3NjVqYUJJYjMyNlFYRUpzMDdwUm1fbGs2Ukp2QQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T15:09:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2200,9 +2200,9 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjk0MDMtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1CJTJCekxUSjBUQnRrY3hrOHNiaGd0RTdaTUJVb1g4bjh1VkZoakZJeENxSjQlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
-    "titel": "De jongste burgemeester van Nederland begint op zijn 31e in Bergeijk",
-    "normalized": "de jongste burgemeester van nederland begint op zijn 31e in bergeijk",
-    "link": "https://www.omroepbrabant.nl/nieuws/6037953/de-jongste-burgemeester-van-nederland-begint-op-zijn-31e-in-bergeijk",
+    "titel": "Met 31 jaar is Jorik Franssen de jongste burgemeester van Nederland",
+    "normalized": "met 31 jaar is jorik franssen de jongste burgemeester van nederland",
+    "link": "https://www.omroepbrabant.nl/nieuws/6037953/met-31-jaar-is-jorik-franssen-de-jongste-burgemeester-van-nederland",
     "samenvatting": "De ene dertiger maakt plannen voor een volgende carri&egrave;restap, de andere krijgt een complete gemeente onder zijn hoede. Jorik Franssen, vorige week 31 jaar geworden, mag zich sinds woensdagavond de nieuwe burgemeester van Bergeijk noemen. In theater De Kattendans kreeg hij de ambtsketting voor",
     "datum": "2026-12-16T21:05:00.000Z",
     "bron": "Omroep Brabant",
@@ -2411,7 +2411,7 @@
    {
     "titel": "Soof (9) verrast ouderen met zelfbedacht kerstgerecht: ‘Zuurstol’ maakt iedereen aan het lachen",
     "normalized": "soof 9 verrast ouderen met zelfbedacht kerstgerecht zuurstol maakt iedereen aan het lachen",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHh5U3NsTGJOWG9ZMFlCVW1US2tCVTk5c2ZjUDF2bVlLWWNqTTFOd1ZHdEx4empIbFhNUTI2MGNSRjB2NjVyT2tjU2hfb1c0ekUzT0NtcExfMlp1QVBYM01oQU9na0NIVDFmUWt1d3lkaFlMbE1tOFhyVDB6M1B5X3RYX0VnR1hPWVhLSkpQQ3NFZGljZjZCb0x0UTJhTEpzTTQwVm4wV29pbjBneEVmb0UtUnI5dzBvTGNGZkpXUEJvZ24tSVE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTDJoYUo3MjhoQ3V5aGJHZ2JBdjdMU2JxbzhvaER6R3B3WkVpUnoya0xJenNhdTBTR1J0TzhVQXZKdHFhUml3S0p3TlRyYzl6RjFFaXZad3BOUnBlOEkwSHo1MTFsS1ZQdWhoZ2V1ZXFsbmtRUlBGTnN0dzJRVTV5ZXYxbXJ0NWFobmZrRFNGeEtxRUZJRmxRTE5CeHRwLUZMNXp5QkxQaUZGaFFWeGJfOWVTaklsV0t2ZmFweTdJT283dFk2?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T19:30:07.000Z",
     "bron": "Google Nieuws",
@@ -2643,6 +2643,15 @@
     "foto": ""
    },
    {
+    "titel": "J.P. de Klerk trapt Festival van Water en Wal af in ’t Kerkje van Ellesdiek",
+    "normalized": "j p de klerk trapt festival van water en wal af in t kerkje van ellesdiek",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1Z1dmZLUzM2Q2ZIaUc1YkgwM09JSUFVMWpjN3pyWDRNNzZNbVpPQU82SDVfSVdCa0FER0p0cm9QeWVmVmo5TkZKUE8wYWlwYlE5TkwzRThqYjNWY2lrOXNKbnNSRnF2X2JIY1M2a05vM1ZmVFZ0RVJXLTh2NTlkd1pBUHVJQ1pSUm1TSTktMXljU1E3b01fU2d6bnNGejJSMDA4dlpXZjdWUmV4c2c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-10T10:10:12.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Borsele wil opvang die ‘niet verlengd’ zou worden openhouden tot 2028",
     "normalized": "borsele wil opvang die niet verlengd zou worden openhouden tot 2028",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUo0QUR3c0JiaHJpMUZNTnVaX08zbDBTbWdOblNMdXV2VFctZnF4VE9vb2NoMGJ0cW43MDJOTlNQSzBCa3pTYmU3bHl5M1ljUFlLYzBZYXY2X2NPQjhHWnJQcTdhNlBtWHI0S3Rub2VxM3pNMEtncU5sNkRvQ2JXQWprWk1qREpJWksxM3VmYmltMlVrSkdma0hkekIyUQ?oc=5",
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFhZNjV1bUlYSE1rbVlIUmVVMXNaLVBESEFTQWg1d1VDVkdDMFQyT1BPWDJoNjlNck9zSEJ6Z1dndkd0VndyMVhzd2s3MkV3bGJZNGd1Zm05ZGhSXzZvSTZFSDRfemlTN0R3aW9yUmUwSk1hVXBaclQ1aGlzelN1RmNGSllpV0ROU2Z3TXhuUVJ6OWNybjg2d3VLSE9qdmVaNlhaejFocnpWLWJkeWt6WnpoT2c1bXpxTjdDanFxUmIydnQ4?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T15:39:50.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Nieuwe aanvraagfase voor ontheffingen Westerscheldetunnel begint maandag",
-    "normalized": "nieuwe aanvraagfase voor ontheffingen westerscheldetunnel begint maandag",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHY4dmlwYzRPQXpYUmJXSERNYmlRTk40WTJVTnc1UWxES214NFNiUkRHeEZTTHJtRlF3c3VuajI0b3JzXzFaZkZLUnAyWHpOa0hVT0dZUjlrdGZYMVpFM2xIOU9YX043TDdTTHZ2TDdERDl0Z1hXclJqQmVfOUo4dFcxRTFYUUJnVVRNZGR2cFNMank3MFE4WW1Pb0dYMnFGNVl0YklmUEZZLUtvTDB5Z3ln?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-09T13:10:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2701,7 +2701,7 @@
    {
     "titel": "Oppas (38) uit Kwadendamme die jongen misbruikte hoeft niet terug de cel in: wel taakstraf en strenge voorwaarden",
     "normalized": "oppas 38 uit kwadendamme die jongen misbruikte hoeft niet terug de cel in wel taakstraf en strenge voorwaarden",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbDZJbXgwcUl4SnFaQmpMN1BoWnROaDR4SU0tLWpyQWhTWXg2Y2NvSjlGcFBzb1B6RGhraVVFek5jUGFTNHM2ZUFmV1oydUkxSmRiTU45Q3ozTDZJM1hqV2tQcUhhSDkwazNkMXNBSkFnR2kwTkVxX0NXTmc3RjIybFpuZnF4LXcyUHEybGhEUE1TRzhqeHVaQ3c1bUxLeV92UzZfeFR3eUhFWm9UZVNkSFNOUVZzbGFqYVJiWHBwb1dzam1kOTlPWS1VVlQ0Wi1lWklNN3VZd0Z1dThzMzU1NVF2TzRIU1E?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcWRRMWFBT0FXSWZZcHVrUUYzWFZVVFItM2hfd0ppLWE0eFZnN2hiV1FKU3dQNjgtU2hwcWxBNmZRb0dKMFFVOW9jdlJiVVd0R2o1MGVmbTQxamExakx1NmtiOWNmS3NyaFdWNFp2Q0VzNFRUOWVkeEdQYWFaaXN2NjZqaDZISDQ1SHJLbnFXNW11bjBPQjlFNW11aVhuVEo0X3RQSUUtWGgxMVJ4a2dHTldjRENNTWtsQ2lnZjZhOVZLSDl4U3dILXpkeFNrSmM3RFJWTVFMVWwxVVU?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -3097,6 +3097,15 @@
     "foto": ""
    },
    {
+    "titel": "Staande ovatie en 3.000 euro voor goed doel tijdens ‘A Winter’s Night’ van Harmonie Oranje",
+    "normalized": "staande ovatie en 3 000 euro voor goed doel tijdens a winter s night van harmonie oranje",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUmxRQ09pVGM0QnNzZGRITXhvZWVlQi1zbkNwSWtGM05DbHhVRTA4Q1RsSDVBQWRsM0dBRFpteVhxck9ZbXdaSm94d0FqbDFKazNIT1BWZy03aUl6WkNjVkR4UnkyLUY3RFhzYzFpQmJmOTlnNk1KeVRZVk9tQnRjMVA5SFIxemtyWlZqVFFOX3ozaUF0VmkySkhWRk9pZHk2MFB3LTZUTTJxZjlzRThwTlotdmZ3UTc1dzAzeVBmZ2Rfck9rOEZ0Q2F4QTZJd0xtejR0Q2R2UDM?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T10:06:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Afgelopen week 24 meldingen van de gemeente over bouw, bomenkap en verkeer in Roosendaal",
     "normalized": "afgelopen week 24 meldingen van de gemeente over bouw bomenkap en verkeer in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZFNHQnI4cXNhQXdBZDg1UTVBWnBfTl9QalFlcWRMY3ZfOWJ3VTRFTmJrT3FVYnFRQ3B0MTl2emYta3NVcWFKcWpJSVFRdHBxQ0pYNEtSMkdBeWRyUC1DaHBsQXVEZ045MnhqekNhZ3Z4U3lnaHZBRGs0SmpKRXBBNmZYdFZNWERUX180VmlobUJVaXNiRnBxdk5SME9PVjRCOHNVZWdMU0t3WDJsMzN5UlBCTVlRZjF5TVdTYV9RY1FVcnNT?oc=5",
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSEE4Q2J2STdmdzktekxoRW42QTNONHVrUGZxRU4zY0dkUkRidXhIUlY3eVJhOU10bUkyRExtUEpjbXQzczluQktXS01IVU8zdkRpQ08zS1ExWFlHQ3FKQVUzMHVSZ0VOMmZjQXVvVTdsaEE1bTFXb0FzWmRZZURrV3pNS25VU0JpNGRKLW01TjZMWGMyOUdWeFE0cXhxSExLcjFTUnBzNlRWUjg2cnNTZ0VmVV9GcnF3aUN2MHA4UW8xME1jOFhicW91b2pRMDNv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-15T10:32:33.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Gemeente Roosendaal sluit afvalbakken tijdelijk rond jaarwisseling",
-    "normalized": "gemeente roosendaal sluit afvalbakken tijdelijk rond jaarwisseling",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaEktQ1ZwMVBtalJPc2VaeG81XzFaWFk0X3d5Z21RRmlYZVJROXJJeFhZLVdkRzlBTE5pV0pYSTlVbmZNOFpXbnpxV2UwTURYbnpTN2RzcTVROW9zVDBTc0lZd29hSE1yaGtTbHUwR3lyWGE4aktpWjh1enZoUktaUTE3c0ZST3VpX25JcnhtN21wM1RsbzZORHg4YkxmUDE5NXNVb0JjTTdZQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-15T09:41:29.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
