@@ -1,8 +1,53 @@
 {
- "gegenereerd": "2026-12-16T17:11:16.136Z",
+ "gegenereerd": "2026-12-16T17:36:39.516Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Defensie ziet meer dreiging en helpt bedrijven met extra bescherming",
+    "normalized": "defensie ziet meer dreiging en helpt bedrijven met extra bescherming",
+    "link": "https://www.nu.nl/buitenland/6419917/defensie-ziet-meer-dreiging-en-helpt-bedrijven-met-extra-bescherming.html",
+    "samenvatting": "De explosie van afgelopen zondag in een Servische munitiefabriek past in een steeds langer wordende reeks van incidenten bij munitie- en wapenfabrieken. Dergelijke bedrijven zijn in Nederland volop bezig met hun eigen beveiliging, met hulp van het ministerie van Defensie.",
+    "datum": "2026-12-16T17:33:07.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/g7ux5aparxsp_sqr256/1146/0/4437/4437/defensie-ziet-meer-dreiging-en-helpt-bedrijven-met-extra-bescherming.jpg"
+   },
+   {
+    "titel": "Schaaf, Bonjasky en El Ahmadi presenteren boksduel Paul op KIJK",
+    "normalized": "schaaf bonjasky en el ahmadi presenteren boksduel paul op kijk",
+    "link": "https://www.rtl.nl/boulevard/artikel/5670986/schaaf-bonjasky-en-el-ahmadi-presenteren-boksduel-paul-op-kijk",
+    "samenvatting": "Presentator Mark Schaaf, voormalig kickbokser Remy Bonjasky en comedian Nesim el Ahmadi presenteren op kerstavond op KIJK de uitzending rondom de bokswedstrijd tussen Jake Paul en Cédric Doumbé. Die twee staan dan in Dubai tegenover elkaar in de ring.",
+    "datum": "2026-12-16T17:21:42.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP161226171-1.jpg?itok=F7HyfJKS&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Israëlische granaat raakt VN-gebouw in Syrië, zeker twee doden",
+    "normalized": "israelische granaat raakt vn gebouw in syrie zeker twee doden",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5670982/israelische-granaat-raakt-ongeluk-vn-gebouw-syrie-zeker-drie",
+    "samenvatting": "De Israëlische krijgsmacht (IDF) zegt per ongeluk een faciliteit van de Verenigde Naties in Syrië te hebben beschoten. Daarbij zijn volgens VN-chef António Guterres twee Nepalezen gedood en raakten twaalf anderen gewond. De Israëlische premier Gadi Eisenkot heeft een onderzoek ingesteld naar het inc",
+    "datum": "2026-12-16T17:18:17.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/16/ANP-575367793.jpg?itok=dIx7sGOt&amp;offsetX=0&amp;offsetY=85&amp;cropWidth=1277&amp;cropHeight=718&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Gestolen chips Nvidia teruggevonden na achtervolging gestolen vrachtwagen",
+    "normalized": "gestolen chips nvidia teruggevonden na achtervolging gestolen vrachtwagen",
+    "link": "https://nos.nl/l/2644212",
+    "samenvatting": "De politie van Californië heeft in de buurt van Los Angeles gestolen chips van Nvidia gevonden. De chips hebben een waarde van meer dan 200 miljoen dollar. Ze werden gevonden in twee gestolen vrachtwagencombinaties. Een van de vrachtwagens werd na een achtervolging aan de kant gezet op een snelweg i",
+    "datum": "2026-12-16T17:17:44.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/Q/s/Z/L/C/WJGrxVrGjAygaxpRbpyenNnMaGX6fzWWZzo98Y/8x311x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Oekraïense krijgsgevangenen keren terug: 'Het was onmenselijk'",
+    "normalized": "oekraiense krijgsgevangenen keren terug het was onmenselijk",
+    "link": "https://nos.nl/l/2644210",
+    "samenvatting": "\"Onze families wachten op ons\", vertelt de Oekraïense ex-krijgsgevangene Vasyl Dymtsjr. \"Nu zijn we terug. Sommigen heel, sommigen missen een ledemaat of een voet, maar we zijn terug.\" Dymtsjr is een van de zeker 500 krijgsgevangenen die gisteren terugkeerden naar Oekraïne. Andersom keerde hetzelfde",
+    "datum": "2026-12-16T17:13:47.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/8/7/j/G/N/sf2q8MeJRarFrYiJDggBGw62EWSHFhMH12ofMSN/8x209x1984x1116-1024x576.webp"
+   },
    {
     "titel": "Doets geheimzinnig na glansloze WK-zege: 'Vandaag iets gebeurd in privéleven'",
     "normalized": "doets geheimzinnig na glansloze wk zege vandaag iets gebeurd in priveleven",
@@ -13,13 +58,22 @@
     "foto": "https://images.nu.nl/m/q0vxlyiaviuq_sqr256/904/0/2639/2639/doets-geheimzinnig-na-glansloze-wk-zege-vandaag-iets-gebeurd-in-priveleven.jpg"
    },
    {
-    "titel": "Drie VN-militairen omgekomen bij Israëlische granaatinslag in Syrië",
-    "normalized": "drie vn militairen omgekomen bij israelische granaatinslag in syrie",
-    "link": "https://www.nu.nl/midden-oostenconflict/6420093/drie-vn-militairen-omgekomen-bij-israelische-granaatinslag-in-syrie.html",
+    "titel": "Marijke Helwegen heeft geen last meer van tremor na hersenoperatie",
+    "normalized": "marijke helwegen heeft geen last meer van tremor na hersenoperatie",
+    "link": "https://www.nu.nl/achterklap/6420109/marijke-helwegen-heeft-geen-last-meer-van-tremor-na-hersenoperatie.html",
+    "samenvatting": "Marijke Helwegen (77) heeft na jarenlange klachten weer controle over haar trillende rechterarm, vertelt ze aan LINDA . Dat komt door een intensieve hersenoperatie die ze een paar maanden geleden onderging.",
+    "datum": "2026-12-16T17:05:41.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/tjsxzj5azc3p_sqr256/2668/57/1890/1890/marijke-helwegen-heeft-geen-last-meer-van-tremor-na-hersenoperatie.jpg"
+   },
+   {
+    "titel": "Israël doodt drie VN-militairen in Syrië: 'Onbedoelde treffer'",
+    "normalized": "israel doodt drie vn militairen in syrie onbedoelde treffer",
+    "link": "https://www.nu.nl/midden-oostenconflict/6420093/israel-doodt-drie-vn-militairen-in-syrie-onbedoelde-treffer.html",
     "samenvatting": "Drie militairen van de VN-missie in Syrië zijn omgekomen doordat een Israëlische granaat insloeg op een VN-kamp. Volgens Israël was er sprake van een \"onbedoelde treffer\".",
     "datum": "2026-12-16T17:00:19.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/s4jxh8cahpbt_sqr256/1272/0/3000/3000/drie-vn-militairen-omgekomen-bij-israelische-granaatinslag-in-syrie.jpg"
+    "foto": "https://images.nu.nl/m/s4jxh8cahpbt_sqr256/1272/0/3000/3000/israel-doodt-drie-vn-militairen-in-syrie-onbedoelde-treffer.jpg"
    },
    {
     "titel": "Griepgolf in Nederland eerder begonnen dan in voorgaande jaren",
@@ -74,15 +128,6 @@
     "datum": "2026-12-16T16:33:16.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/3/3/q/V/V/q/KCz3ursyyiXmYJ7TXW7rje5WqWrcjBKweA6C5N9/31x1x3936x2214-1024x576.webp"
-   },
-   {
-    "titel": "Doechii had volgens label toestemming voor gebruik hit Gotye",
-    "normalized": "doechii had volgens label toestemming voor gebruik hit gotye",
-    "link": "https://www.rtl.nl/boulevard/artikel/5670977/doechii-had-volgens-label-toestemming-voor-gebruik-hit-gotye",
-    "samenvatting": "De Amerikaanse rapper en songwriter Doechii meent dat zij toestemming had om een sample van de hit Somebody That I Used To Know van Gotye te gebruiken. De Belgische muzikant had zijn collega aangeklaagd, omdat zij volgens hem zonder toestemming gebruik had gemaakt van de sample.",
-    "datum": "2026-12-16T16:27:13.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP161226163-1.jpg?itok=dU5J1gvI&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Europa moet soms oogje dichtknijpen voor handelspartner India: 'Geen opgeheven vinger'",
@@ -220,58 +265,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/16/GettyImages-2292674000.jpg?itok=nrEIBsnT&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Live | KNVB-beker | Valente en Hadj Moussa ontbreken bij Feyenoord tegen GVVV",
-    "normalized": "live knvb beker valente en hadj moussa ontbreken bij feyenoord tegen gvvv",
-    "link": "https://www.nu.nl/voetbal/6420101/knvb-beker-valente-en-hadj-moussa-ontbreken-bij-feyenoord-tegen-gvvv.html",
+    "titel": "Live | KNVB-beker | Feyenoord mist zieke Valente en Hadj Moussa tegen GVVV",
+    "normalized": "live knvb beker feyenoord mist zieke valente en hadj moussa tegen gvvv",
+    "link": "https://www.nu.nl/voetbal/6420101/knvb-beker-feyenoord-mist-zieke-valente-en-hadj-moussa-tegen-gvvv.html",
     "samenvatting": "Welkom in dit liveblog! Hier houd ik, Tim Siekman, je op de hoogte van de wedstrijden GVVV-Feyenoord, Hoek-AZ en PSV-Vitesse in de tweede ronde van de KNVB-beker. Veel plezier!",
     "datum": "2026-12-16T15:45:20.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/o8rxtzcao2da_sqr256/1780/869/3131/3131/knvb-beker-valente-en-hadj-moussa-ontbreken-bij-feyenoord-tegen-gvvv.jpg"
-   },
-   {
-    "titel": "AfD zet stap richting ontmanteling publieke omroep in Saksen-Anhalt",
-    "normalized": "afd zet stap richting ontmanteling publieke omroep in saksen anhalt",
-    "link": "https://www.nu.nl/buitenland/6420089/afd-zet-stap-richting-ontmanteling-publieke-omroep-in-saksen-anhalt.html",
-    "samenvatting": "Een meerderheid in het Duitse deelstaatparlement van Saksen-Anhalt steunt de omstreden motie van AfD om contracten met publieke omroepen op te zeggen. Critici noemden dit eerder al een antidemocratische stap en vrezen censuur.",
-    "datum": "2026-12-16T15:45:18.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/nvvxrkdazvnx_sqr256/1741/0/3780/3780/afd-zet-stap-richting-ontmanteling-publieke-omroep-in-saksen-anhalt.jpg"
-   },
-   {
-    "titel": "Israëlische aanval treft VN-post in zuiden van Syrië, drie doden",
-    "normalized": "israelische aanval treft vn post in zuiden van syrie drie doden",
-    "link": "https://nos.nl/l/2644192",
-    "samenvatting": "Het Israëlische leger heeft bij aanvallen in het zuiden van Syrië een post van de Verenigde Naties geraakt. Volgens Israëlische media zijn daarbij drie VN-medewerkers om het leven gekomen. Het Israëlische leger erkent dat er een artilleriegranaat \"onbedoeld\" een VN-post heeft geraakt. Dat zou zijn g",
-    "datum": "2026-12-16T15:40:06.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/E/2/6/V/j/DoQ1EmQqWjzu5fD6ExTbPT1v43UrNqfkfg7Z24t/8x4x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Hendrik Jan en Martine Bökkers helpen vrienden met kinderwens via draagmoederschap",
-    "normalized": "hendrik jan en martine bokkers helpen vrienden met kinderwens via draagmoederschap",
-    "link": "https://www.rtl.nl/boulevard/video/9a8027ee-3258-402c-b83d-a616701f0076/hendrik-jan-en-martine-bokkers-helpen-vrienden",
-    "samenvatting": "In hun nieuwe serie 'Leaven in de Brouweri-je' vertellen Hendrik Jan (49) en Martine Bökkers (43) over hun keuze om vrienden met een kinderwens te helpen via draagmoederschap. Een bijzonder en persoonlijk traject dat ze nu ook met de kijker delen.",
-    "datum": "2026-12-16T15:39:15.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=9a8027ee-3258-402c-b83d-a616701f0076"
-   },
-   {
-    "titel": "Griepgolf komt deze winter vroeg: relatief veel mensen met klachten",
-    "normalized": "griepgolf komt deze winter vroeg relatief veel mensen met klachten",
-    "link": "https://www.nu.nl/gezondheid/6420098/griepgolf-komt-deze-winter-vroeg-relatief-veel-mensen-met-klachten.html",
-    "samenvatting": "De griepgolf is dit jaar eerder dan gebruikelijk begonnen. Het RIVM zag de afgelopen twee weken een toename van het aantal luchtweginfecties door het griepvirus in Nederland. Het gaat om voldoende infecties om van een griepgolf te spreken.",
-    "datum": "2026-12-16T15:38:06.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/6k5x7lyaoz52_sqr256/311/0/1414/1414/griepgolf-komt-deze-winter-vroeg-relatief-veel-mensen-met-klachten.jpg"
-   },
-   {
-    "titel": "Video | Vrouw huilt in verwoeste woonkamer na explosie in Servisch dorp",
-    "normalized": "video vrouw huilt in verwoeste woonkamer na explosie in servisch dorp",
-    "link": "https://www.nu.nl/333278/video/vrouw-huilt-in-verwoeste-woonkamer-na-explosie-in-servisch-dorp.html",
-    "samenvatting": "",
-    "datum": "2026-12-16T15:36:17.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/k40x2pqah1xm_sqr256/0/1/1079/1079/vrouw-huilt-in-verwoeste-woonkamer-na-explosie-in-servisch-dorp.jpg"
+    "foto": "https://images.nu.nl/m/bdvxfi9axgmt_sqr256/590/0/2361/2361/knvb-beker-feyenoord-mist-zieke-valente-en-hadj-moussa-tegen-gvvv.jpg"
    }
   ],
   "binnenland": [
@@ -548,13 +548,40 @@
   ],
   "buitenland": [
    {
-    "titel": "Drie VN-militairen omgekomen bij Israëlische granaatinslag in Syrië",
-    "normalized": "drie vn militairen omgekomen bij israelische granaatinslag in syrie",
-    "link": "https://www.nu.nl/midden-oostenconflict/6420093/drie-vn-militairen-omgekomen-bij-israelische-granaatinslag-in-syrie.html",
+    "titel": "Defensie ziet meer dreiging en helpt bedrijven met extra bescherming",
+    "normalized": "defensie ziet meer dreiging en helpt bedrijven met extra bescherming",
+    "link": "https://www.nu.nl/buitenland/6419917/defensie-ziet-meer-dreiging-en-helpt-bedrijven-met-extra-bescherming.html",
+    "samenvatting": "De explosie van afgelopen zondag in een Servische munitiefabriek past in een steeds langer wordende reeks van incidenten bij munitie- en wapenfabrieken. Dergelijke bedrijven zijn in Nederland volop bezig met hun eigen beveiliging, met hulp van het ministerie van Defensie.",
+    "datum": "2026-12-16T17:33:07.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/g7ux5aparxsp_sqr256/1146/0/4437/4437/defensie-ziet-meer-dreiging-en-helpt-bedrijven-met-extra-bescherming.jpg"
+   },
+   {
+    "titel": "Gestolen chips Nvidia teruggevonden na achtervolging gestolen vrachtwagen",
+    "normalized": "gestolen chips nvidia teruggevonden na achtervolging gestolen vrachtwagen",
+    "link": "https://nos.nl/l/2644212",
+    "samenvatting": "De politie van Californië heeft in de buurt van Los Angeles gestolen chips van Nvidia gevonden. De chips hebben een waarde van meer dan 200 miljoen dollar. Ze werden gevonden in twee gestolen vrachtwagencombinaties. Een van de vrachtwagens werd na een achtervolging aan de kant gezet op een snelweg i",
+    "datum": "2026-12-16T17:17:44.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/Q/s/Z/L/C/WJGrxVrGjAygaxpRbpyenNnMaGX6fzWWZzo98Y/8x311x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Oekraïense krijgsgevangenen keren terug: 'Het was onmenselijk'",
+    "normalized": "oekraiense krijgsgevangenen keren terug het was onmenselijk",
+    "link": "https://nos.nl/l/2644210",
+    "samenvatting": "\"Onze families wachten op ons\", vertelt de Oekraïense ex-krijgsgevangene Vasyl Dymtsjr. \"Nu zijn we terug. Sommigen heel, sommigen missen een ledemaat of een voet, maar we zijn terug.\" Dymtsjr is een van de zeker 500 krijgsgevangenen die gisteren terugkeerden naar Oekraïne. Andersom keerde hetzelfde",
+    "datum": "2026-12-16T17:13:47.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/8/7/j/G/N/sf2q8MeJRarFrYiJDggBGw62EWSHFhMH12ofMSN/8x209x1984x1116-1024x576.webp"
+   },
+   {
+    "titel": "Israël doodt drie VN-militairen in Syrië: 'Onbedoelde treffer'",
+    "normalized": "israel doodt drie vn militairen in syrie onbedoelde treffer",
+    "link": "https://www.nu.nl/midden-oostenconflict/6420093/israel-doodt-drie-vn-militairen-in-syrie-onbedoelde-treffer.html",
     "samenvatting": "Drie militairen van de VN-missie in Syrië zijn omgekomen doordat een Israëlische granaat insloeg op een VN-kamp. Volgens Israël was er sprake van een \"onbedoelde treffer\".",
     "datum": "2026-12-16T17:00:19.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/s4jxh8cahpbt_sqr256/1272/0/3000/3000/drie-vn-militairen-omgekomen-bij-israelische-granaatinslag-in-syrie.jpg"
+    "foto": "https://images.nu.nl/m/s4jxh8cahpbt_sqr256/1272/0/3000/3000/israel-doodt-drie-vn-militairen-in-syrie-onbedoelde-treffer.jpg"
    },
    {
     "titel": "Jaar voorwaardelijk voor Britse extreemrechtse activist na intimidatie journalisten",
@@ -782,24 +809,6 @@
     "foto": "https://images.cdn.nos.nl/5/G/u/o/u/N/evq5bwLAfxy5Hbm4kraJioLzJqcfH87vDLnsEqu/1618x680x1984x1116-1024x576.webp"
    },
    {
-    "titel": "Nederland betrokken bij oorlog Oekraïne: 'Kans op oorlog Rusland en Europa groter'",
-    "normalized": "nederland betrokken bij oorlog oekraine kans op oorlog rusland en europa groter",
-    "link": "https://nos.nl/l/2644086",
-    "samenvatting": "Er is geen sprake van een officiële oorlogsverklaring of openlijke militaire confrontatie, maar de grenzen in de strijd met Rusland vervagen steeds verder. Zo blijkt uit onderzoek van de Volkskrant dat Nederland samen met zeker vijf andere Noord-Europese landen actief sabotageacties uitvoert die Oek",
-    "datum": "2026-12-15T21:32:23.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/2/j/k/p/s/mjfshqgsPDXb52kbLgQAXjjHtaCLwSSgGnhNr9w/5x155x3056x1719-1024x576.webp"
-   },
-   {
-    "titel": "Servische overheid wist dat er te veel explosieven lagen in ontplofte fabriek",
-    "normalized": "servische overheid wist dat er te veel explosieven lagen in ontplofte fabriek",
-    "link": "https://nos.nl/l/2644084",
-    "samenvatting": "De Servische overheid wist al zeker een jaar dat er bij de munitiefabriek in Baric veel meer explosieven lagen opgeslagen dan was toegestaan. Bij een inspectie in oktober 2025 bleek dat de toegestane hoeveelheid met honderdduizenden kilo's werd overschreden. Een groot deel daarvan werd daarnaast nie",
-    "datum": "2026-12-15T21:26:34.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/A/S/T/M/i/1fB4mCBp5iKzXAE4YLt9W2yRfDkhsYd8hX949FE/461x306x3408x1917-1024x576.webp"
-   },
-   {
     "titel": "ICE-agent die Alex Pretti doodschoot in Minneapolis aangeklaagd voor moord",
     "normalized": "ice agent die alex pretti doodschoot in minneapolis aangeklaagd voor moord",
     "link": "https://www.nu.nl/buitenland/6419999/ice-agent-die-alex-pretti-doodschoot-in-minneapolis-aangeklaagd-voor-moord.html",
@@ -807,15 +816,6 @@
     "datum": "2026-12-15T20:30:57.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/328xp66ahb8l_sqr256/1062/0/5504/5504/ice-agent-die-alex-pretti-doodschoot-in-minneapolis-aangeklaagd-voor-moord.jpg"
-   },
-   {
-    "titel": "Europees rapport waarschuwt voor 'cocaïnetsunami' door drugsbendes op zee",
-    "normalized": "europees rapport waarschuwt voor cocainetsunami door drugsbendes op zee",
-    "link": "https://www.nu.nl/buitenland/6419987/europees-rapport-waarschuwt-voor-cocainetsunami-door-drugsbendes-op-zee.html",
-    "samenvatting": "Criminele drugsnetwerken worden steeds vernuftiger in het vinden van nieuwe technieken en routes om cocaïne naar Europa te smokkelen. In een dinsdag verschenen Europees rapport wordt gewaarschuwd voor een \"tsunami\" aan cocaïnesmokkel via zee.",
-    "datum": "2026-12-15T19:38:04.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/maxxzasa8sk3_sqr256/517/0/2000/2000/europees-rapport-waarschuwt-voor-cocainetsunami-door-drugsbendes-op-zee.jpg"
    }
   ],
   "politiek": [
@@ -1286,7 +1286,7 @@
     "titel": "Seixas en Kooij weer samen in Tour, Nederlander mikt ook op Sanremo en Roubaix",
     "normalized": "seixas en kooij weer samen in tour nederlander mikt ook op sanremo en roubaix",
     "link": "https://nos.nl/l/2644205",
-    "samenvatting": "Paul Seixas rijdt in 2027 opnieuw de Tour de France. Het Franse wonderkind werd afgelopen zomer bij zijn debuut al vierde in de Tour. Zijn andere hoofddoelen komend seizoen zijn Luik-Bastenaken-Luik, de Ronde van Lombardije (die hij vorig jaar won) en het WK op de weg in eigen land. Ook Olav Kooij m",
+    "samenvatting": "Paul Seixas rijdt in 2027 opnieuw de Tour de France. Het Franse wonderkind werd afgelopen zomer bij zijn debuut al vierde in de Tour. Zijn andere hoofddoelen komend seizoen zijn Luik-Bastenaken-Luik, de Ronde van Lombardije (die hij in oktober won) en het WK op de weg in eigen land. Ook Olav Kooij m",
     "datum": "2026-12-16T17:00:26.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/3/1/q/J/D/hBQT1i1t2cSHcqZFS5ntFUdd9bVZnYw4fQtvqtZ/1435x631x2560x1440-1024x576.webp"
@@ -1301,13 +1301,13 @@
     "foto": "https://images.nu.nl/m/9qvxt5wa7ylu_sqr256/504/0/1080/1080/messi-bedankt-stemmers-nu-hij-voor-derde-keer-op-rij-beste-mls-speler-is.jpg"
    },
    {
-    "titel": "Live | KNVB-beker | Valente en Hadj Moussa ontbreken bij Feyenoord tegen GVVV",
-    "normalized": "live knvb beker valente en hadj moussa ontbreken bij feyenoord tegen gvvv",
-    "link": "https://www.nu.nl/voetbal/6420101/knvb-beker-valente-en-hadj-moussa-ontbreken-bij-feyenoord-tegen-gvvv.html",
+    "titel": "Live | KNVB-beker | Feyenoord mist zieke Valente en Hadj Moussa tegen GVVV",
+    "normalized": "live knvb beker feyenoord mist zieke valente en hadj moussa tegen gvvv",
+    "link": "https://www.nu.nl/voetbal/6420101/knvb-beker-feyenoord-mist-zieke-valente-en-hadj-moussa-tegen-gvvv.html",
     "samenvatting": "Welkom in dit liveblog! Hier houd ik, Tim Siekman, je op de hoogte van de wedstrijden GVVV-Feyenoord, Hoek-AZ en PSV-Vitesse in de tweede ronde van de KNVB-beker. Veel plezier!",
     "datum": "2026-12-16T15:45:20.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/o8rxtzcao2da_sqr256/1780/869/3131/3131/knvb-beker-valente-en-hadj-moussa-ontbreken-bij-feyenoord-tegen-gvvv.jpg"
+    "foto": "https://images.nu.nl/m/bdvxfi9axgmt_sqr256/590/0/2361/2361/knvb-beker-feyenoord-mist-zieke-valente-en-hadj-moussa-tegen-gvvv.jpg"
    },
    {
     "titel": "FC Augsburg-icoon Gouweleeuw (35) zet in winterstop punt achter voetbalcarrière",
@@ -1964,15 +1964,6 @@
     "foto": ""
    },
    {
-    "titel": "Reddingsbrigade West-Zeeuws-Vlaanderen komt in actie voor 3FM Serious Request",
-    "normalized": "reddingsbrigade west zeeuws vlaanderen komt in actie voor 3fm serious request",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTV9VNFZISzRPYTNmdjdfWHpEMUR5bTNqdDBzcWtYcGpVYjhtYzIwazNhVjVBZ3lsdU51VE8tT1h1bS1PUF9tdVdVMGJPU0kyejBjS1JVMkg5QXNZUVRKaEh6ZEdjVDJkcFpBbjM3ajBBbFhYbWo5cDQzNmhMYWJhZm1fYXlGTjhkUkFWR21Zcm5WUU9BZTFaZ1R2RTlhWncyMEZzUTdNdjlkSFpuLVBWbGN3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-16T13:53:19.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Ambassade Rusland: Nederlandse inmenging kan gevaarlijk zijn",
     "normalized": "ambassade rusland nederlandse inmenging kan gevaarlijk zijn",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2ROQUFab1NPb3NrVmxpZ1lPSVpOMUI1X09ZV2hDN0RSUU1SRnRIeW9rRVdBUDQ5c0V1QmMzYS16VHVwUXNaakphcFVvMUxoRF9acjlmRlp4RWZFVWh4Z1lza2dqRkx3akM3YUg1bVJ4U29rVXhQMTNibWRGaVNfeXlWc1p6dm41TGRDNE90UlI5LWdtV2hn?oc=5",
@@ -2054,6 +2045,15 @@
     "foto": ""
    },
    {
+    "titel": "Zeeuws bedrijfsleven omarmt kerncentrales bij Terneuzen",
+    "normalized": "zeeuws bedrijfsleven omarmt kerncentrales bij terneuzen",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdWdNc18wQTZBU3o2bHNqdHQ4NEsxY09UYzczRUd2ekJmcVFwOUtDRjVkblF5UktkMzFaWGU2MDR4QVYxamloRVVfa2RzSXo3ZUJmLXBPTG9UUXBfeS1fY2xHWVNORFZyMktxT2IwbVlRSTRnWnFTVlU2THNrX2QtTkVOX1VkYnp6N2VyMmlCOVdGSkpnYklDaV9B?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T11:30:39.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Zeeland bereidt zich voor op noodsituaties: ‘We moeten niet naïef zijn over wat ons te wachten staat’",
     "normalized": "zeeland bereidt zich voor op noodsituaties we moeten niet naief zijn over wat ons te wachten staat",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaDVGUjExSExSN1dmUGlxcEdUekM1NEdoVExWNVRJR2JNX0tGUUtxZklMUmJmR0F1Y0wyWlE5VU1tUW14b1FydGNnZk93TDVNVGxnZUw4NjlFQ0lMaGFPWlRpLXVvRTRlRmNVdWxkOF9LcHRvYVAzRm5EM0xFdTItcGxiVnJqMmxyQmJiTGd3cDZmOHlpWlJjNWVUZXEzNnNTQmg4YkxLNHZ0bDA1OURmQ1V2SG5VODV3VUk2cjBkcFRzdmlhamxDNGo5aE84ZTdiWWFj?oc=5",
@@ -2128,7 +2128,7 @@
    {
     "titel": "Nieuwe busvervoerder EBS rijdt in Zeeland: wat merken reizigers en chauffeurs ervan?",
     "normalized": "nieuwe busvervoerder ebs rijdt in zeeland wat merken reizigers en chauffeurs ervan",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcFFfOTZOLUZ1aG5rcHRXZnFUMmhTY1p0MHp3b0E1TWlRaFdORkR2cDN6OTY3SklCUGVKaXBIeHVraXM0NnFrY3lmd19naGRPRFViM2VRaGs0VE02TGdUbUhQNU9aeFQyV2llNjZQbk1uY0g4N2NTeFVTY0U0Nnh5WnRPbFBTOElzcHdVM0dkYTFMelgtdGQ1SDJnTDZvdDN1YjJWYmpHSGczRUFrczFaQUFpOTg3MXpuVFRWZUZJaw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSWlKWUdxZXBmMVVMNlo5U2lmbUs2Mjk1NTZ4dmZmTE5uWENQTThCMHFsblFaTVg2VFhaM2lNUVE2TmlJbkYtQ3BUbmZMSzdmREFtOVpJVG1ac1J1MTloRDJaZ1JhZVExMkhyLVh6MlpVTXBhdXgzdjBWN1UwOFZUUFoxaUdIRERCcmxRMFMzdjVZcmloNUxjSmlBLWpvNnczSXo5VlNDT2p6cUpnQ1luREZobkNLMVBQX3ZkUmxR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T07:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2144,11 +2144,11 @@
     "foto": ""
    },
    {
-    "titel": "Verbijstering bij ooggetuigen dodelijk ongeluk 26-jarige fietser: ‘Deze jongen zat in de bloei van zijn leven’",
-    "normalized": "verbijstering bij ooggetuigen dodelijk ongeluk 26 jarige fietser deze jongen zat in de bloei van zijn leven",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZnYzNWNLOVB4aXJ6VERHS2xlbTRqUHlVelF2WG51dGtGdTVsOGh0X2tIYkJJeHZJSXFvb3NUUDhYNFpXRFROMGtXTnhHRGw5b2VoYkhVYTBUTGg3elZ5ajNQOV9LNkExWll0MnFROXhMMUgwNUItVHVWNFlPbldsMDJWMmR0ak9fTGJDZ3EwbVZMLWQ0RTJhNXVUYUZoZXNjZVN4LXJHd2gxNmlUM040eWV4Sm00ZGcxbFFpTTBwcFhMLUQ4OXdUQWFDUks1dUxnQV91TGVicjhmZ0xqLWhQWA?oc=5",
+    "titel": "Goedemorgen! Hoek tegen AZ, uitspraak dodelijk ongeluk Tholen en podcastserie over Bulk Terminal Zeeland",
+    "normalized": "goedemorgen hoek tegen az uitspraak dodelijk ongeluk tholen en podcastserie over bulk terminal zeeland",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcEpSVkdyQThYWTJpZEFpSmRldEpROVNYQklnaF9ES1hOQmotTUE0Q0dpcWxQQVIwanRpaElIMjNJSVgtaWlmamhkS3lVU2RPdVNRWDNrdWRGS3IyQWJJRlQ3NWtiWkRDVXdlOVZRZUMzNjc2VTBmUHVuNlhCNE9TbHA2V2tCYldXTXhBTk9GQVB3akhmUXQtV1NlQXN4eTQyZlN2Tm52TzNodXBXVjNjbE5jYTFsT3B6cWdLZTluSHpNeGRLd2U1Mldra01nOTJJZVNQRjdsQVhXVzVkd0tLbA?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-16T05:23:00.000Z",
+    "datum": "2026-12-16T05:16:29.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2181,6 +2181,24 @@
    }
   ],
   "brabant": [
+   {
+    "titel": "Sporters in onzekerheid over olympische status: &#39;Maakt het extra complex&#39;",
+    "normalized": "sporters in onzekerheid over olympische status 39 maakt het extra complex 39",
+    "link": "https://www.omroepbrabant.nl/nieuws/6039299/sporters-in-onzekerheid-over-olympische-status-maakt-het-extra-complex",
+    "samenvatting": "Hockey en paardensport staan mogelijk niet meer op de Olympische Spelen van 2032. Het Internationaal Olympisch Comit&eacute; (IOC) twijfelt over negen onderdelen. Voor veel Brabantse sporters is dat een flinke tegenvaller. &#34;Het is teleurstellend en eng voor hockeyend Nederland, maar het verrast ",
+    "datum": "2026-12-16T17:30:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjkxNDItMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1vZXhCUWdVSTZFSTJLa2ozZVdSTTVOSGt6V3RnUWtSWUZwUGl1JTJGOGtMRUklM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
+   {
+    "titel": "Helmonders sjoemelden met uitkeringen en moeten alles terugbetalen aan UWV",
+    "normalized": "helmonders sjoemelden met uitkeringen en moeten alles terugbetalen aan uwv",
+    "link": "https://www.omroepbrabant.nl/nieuws/6039351/helmonders-sjoemelden-met-uitkeringen-en-moeten-alles-terugbetalen-aan-uwv",
+    "samenvatting": "Twee mannen en vier vrouwen uit Helmond moeten uitkeringen terugbetalen aan het UWV. De mannen namen de vrouwen zogenaamd in dienst, waarna de vrouwen zich al snel ziekmeldden en een uitkering aanvroegen. Die dienstverbanden bleken verzonnen. Een van de mannen werkte zelf bij het UWV. Dat oordeelde ",
+    "datum": "2026-12-16T17:21:34.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzEwNDc2ODAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1idzFWeGh0Tml1RVZ4NSUyRjhITmpHNFZKZ3MwMmxXN1prZVk3SiUyRmtkUWVWUSUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
+   },
    {
     "titel": "Deze kas in Breda is een plek voor iedereen die iets of iemand mist",
     "normalized": "deze kas in breda is een plek voor iedereen die iets of iemand mist",
@@ -2387,24 +2405,6 @@
     "datum": "2026-12-16T05:00:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjg1NzctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1FSnJSYUpLbkRHZDg3Z0pCZDVkWWVmQXo1MWFpSUkyTFhsUXNhOHBHN21ZJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Inbraak in de Efteling, TikTokker klimt bovenin Python en wordt aangehouden",
-    "normalized": "inbraak in de efteling tiktokker klimt bovenin python en wordt aangehouden",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039130/inbraak-in-de-efteling-tiktokker-klimt-bovenin-python-en-wordt-aangehouden",
-    "samenvatting": "Een groep TikTokkers is dinsdagnacht betrapt bij een inbraak in attractiepark Efteling in Kaatsheuvel.&nbsp; Een van hen was bovenin de Python-achtbaan geklommen. Ze waren live aan het uitzenden op hun eigen kanaal. &#xD;&#xA; Vanwege de inbraak kwam de beveiliging van de Efteling met een groot aant",
-    "datum": "2026-12-16T04:30:38.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjg5MTItMi5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0xNW1Wckd4YzF1NVhPYjJHdVB3eG1acUdqSUJJcFdxS0RHWmt2dnNuWm5FJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Tilburg hersteld van Microsoft-lek: website en balies woensdag weer open",
-    "normalized": "tilburg hersteld van microsoft lek website en balies woensdag weer open",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039114/tilburg-hersteld-van-microsoft-lek-website-en-balies-woensdag-weer-open",
-    "samenvatting": "Tilburgers kunnen vanaf woensdagochtend weer afspraken maken en aanvragen indienen via de gemeentewebsite. Afgelopen weekend haalde de gemeente de webformulieren uit voorzorg offline door een kwetsbaarheid bij Microsoft. &#xD;&#xA; &#34;Na een incident op vrijdag hebben we de afgelopen dagen zorgvul",
-    "datum": "2026-12-15T19:58:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjY5NTQtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz00bkFCcjllSWVkTGhEaFglMkJodGI0dG85SmdoSmlOUEJZV0VrUG5Xbkp3dkklM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    }
   ],
   "borsele": [
@@ -2414,6 +2414,15 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVNMWm13aEx5aDRzRnZBel9KUXREUy1pcThuek1aRUw0SXVTX04zYkg1R0gxSVZ6VXdyZWNibjk2SmZodjVKRERYY3BZSmxuOENXU1NxRVlMd0xOWGMwal9TNWQwQnhFTFNuTTAzVElQTkN2cGI2RkluUVlZcDdWdzVka0Y3QWVGSzRMREdnTGs4UTVjcXE1OEY5a2ZSa01WdXNmTVEzeWo1aXpnZVNEVlNR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T10:01:48.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Feestelijk moment voor nieuwe Nederlanders in Borsele",
+    "normalized": "feestelijk moment voor nieuwe nederlanders in borsele",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWk1Jck4zQzFOYXBNSjd3eTVrUEZtZ0ZiUTZ3NW13WjdFUXhyU2RJeGR2QXFVenBCeXJNWFdQSy15S29aQnhyMVE1SXdZVGNxWm95QTRxQjR2azFlVzh0YmUwQ0Y3bElZOHR3amdLV3g1MnFrY1lNOF9NUi10Z2JwN0JtX1drV0tNR3JpSnJqTzM4dkhtZTVYT1RNX2hDV1dHLTJiT1pIOA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T09:24:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2447,7 +2456,7 @@
    {
     "titel": "Borsele verlengt opvang Oekraïners op vakantiepark Hof van Zeeland",
     "normalized": "borsele verlengt opvang oekrainers op vakantiepark hof van zeeland",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDI5aFg1WXpXaURKRVZQUXZxUFVJVkRPRTNIZ0lEMi0xZ0QwMDBnMURvTFdBVFVfYW5TR3lDaU13Wm1FaFQxbVk2SVR1RVVIQWdEcm5IU2c2Uk5uUTl0aE9jM18zQ2VxTjJHYzRPNWYwbGp5SWZmdldvUzhHbkgzTXc5bGtabkZrRHVGOFFrYWZGR3cwWGJNZy1OTGw5aVNreE9iUA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUkV6dWp1QXE4S1BDd010RG1hNHlFVV83c1o2YlMyNzlkS1c4clhobjZ4YS1selUyY2p4bmxvVS0zekVlTWVmNzZEemFOckZlU0w5Qm5JMTNwRWVUbHFFYUppMHNGRGM4N3lKckxUdjU5cndqaXRrci1kRU5mM1dLSmJlbXl3YmJDTnhoM014RFc3eWg2U1pIWUF4cmZ2Yzd2R3dEaHB3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-14T19:30:08.000Z",
     "bron": "Google Nieuws",
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHY4dmlwYzRPQXpYUmJXSERNYmlRTk40WTJVTnc1UWxES214NFNiUkRHeEZTTHJtRlF3c3VuajI0b3JzXzFaZkZLUnAyWHpOa0hVT0dZUjlrdGZYMVpFM2xIOU9YX043TDdTTHZ2TDdERDl0Z1hXclJqQmVfOUo4dFcxRTFYUUJnVVRNZGR2cFNMank3MFE4WW1Pb0dYMnFGNVl0YklmUEZZLUtvTDB5Z3ln?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T13:10:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Afgelopen week 16 meldingen van de gemeente over sloop en bomenkap in Borsele",
-    "normalized": "afgelopen week 16 meldingen van de gemeente over sloop en bomenkap in borsele",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVXBuT0RQVjNHVzBoNXFkbGhjeDdfUmw2Y3A1ZVpCdHRrQ3ZNSkgzUU1pdlczbjhYSV9TVjhTYWNjcEJlSEpvREFtbzRzNm9wcjBRS2RBMWMzcW5aazY0dl9zQ3p0aVJ6WFBwRGNXTDM5Ukdlc1dBeDIyMEJ2bC1VZEd5N295SDZyM3pQY0NDU2Q4RFlPZjlqTGxJcXUwNlFra2taSFlkQ0V5YkhNLTc0bmMzYw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-09T10:01:47.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2953,9 +2953,18 @@
   ],
   "roosendaal": [
    {
+    "titel": "Drone met warmtecamera scant 1.300 woningen in Wildert: inwoners krijgen gratis advies om energie te besparen",
+    "normalized": "drone met warmtecamera scant 1 300 woningen in wildert inwoners krijgen gratis advies om energie te besparen",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONzI1cEpaRlZPel9mc0pKRHpjejc1U1Rra2ZfQWRsbDdHWThtNTBfWGxfc25Xc3k0blZxdUVrdmxGWTUyWG41YU80WWp4QndVUWJ0TnJjeGhXU2pMRFF3cTVwUlI5LW9HQ04tZ01TU1lRbVVmMDBHM1loVGpaVFVCWG1KVDlWZzlWMWU3d2xMY3d2OGV1Tm9DTWZWNkF4UHBJMDRCeHpjTDBqeTlDRndzQUNDNHotWVNBRE45NzNpd2ZmY3JJcWFyc056dlFHajlIRm9QN1BnZEcxUGU1N09iZF9n?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T17:20:57.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Volle bak bij inspraakavond over verslaafdenopvang in Roosendaal",
     "normalized": "volle bak bij inspraakavond over verslaafdenopvang in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOenJBaXg3QmxZeVdXVEt3Mmg2MUVVSGFYZ05qRVIyVjNsOXltYVJWRjVuM0RkbVpMazIxWDNyQ3BfTDRkV1BJcEsxZE56M0FDTnFKZE4zU056NnFKaXg0VGJPQU5sWWVGYl9jUkF3Y1JQeFNCNGx1ZFEwWWxqcFlnd1NpZWs1OV9GTUgwdVNjeGtjSlBMbzZnQjluSDcwclQ1T3U1eTFUUGVjcXQ4R0I4?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNkpnZ05ReWxkSFp2NmZxeWF6aGVaSm9meVp4cmVYOWFaZjVMTDVHbjV0RnRlcWtRQUh0X0prLXhibE9oTTZTMmZqa1VkbHNOczZITThjaXg4M0ptajlzamNZQUxZRXZCRXk4WFZ1cU01amI0Sk03aTRYZmY4SjVBX3k1RXNzbHBFWlBkZ3l4em1sRGRRUGtHRlJkOGx5OVZpdGc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T16:01:46.000Z",
     "bron": "Google Nieuws",
@@ -2964,7 +2973,7 @@
    {
     "titel": "Van schoten tijdens ripdeal in Roosendaal tot dodelijke spookrit: hof legt 7,5 jaar cel op aan Drunenaar",
     "normalized": "van schoten tijdens ripdeal in roosendaal tot dodelijke spookrit hof legt 7 5 jaar cel op aan drunenaar",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWnF6WkpZXy04VDdyRWlGUkNlTnlQLVljbnp2TjZhSDQ3WXlYcnY0YXlNNzFvd1hkMl9Sejdlb1JfaEllNExaTDFVN2JkNWJ0cm9HODQ3TkhXdFhEbTRFeW9LVkJQREhuOXlQWGxYTFFOcnNpam01NWFFOFRjSUhfNkpBTUROcUkzZHdnbWlRY0VKSklGd3E4bmlvZFN5LTI4Sndlbm1MS3dIa3VBWTF3SEVjS2NHXzg2ZWRpTnBRZ19ZZ1RQdU9IclpLRGRvbXpGNXJ4dDFZZVRtdG5VTWtLTWtGTQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPblNqZS1NLWJKdnRELXo4SWM3ZTVvZWZkS2t0X3hCSlVFcTBKd2hESHlfZTNKbnY0eXk4bDhPbUlLZUVHcmUyUHBMZkJRUzRidHc4cERtNjFRSTZHc3N4bFJheE5scVhISmstMk9JYjBzV1F4eUxmajJSTjFOU3ljeU56aVZmRXFxQXp4RU94WWZiVEFHZWk0aTRIZzR1TjNXVVU2R2RObkNCWHdqNHNNRmY0YWxrU3JPNXhrSmxDbmdBTm82X2tNaWlWVkRyc3NJc0Fv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T16:00:41.000Z",
     "bron": "Google Nieuws",
@@ -2974,6 +2983,15 @@
     "titel": "Piet van O. krijgt in hoger beroep 7,5 jaar voor schoten in Roosendaal en fatale vlucht",
     "normalized": "piet van o krijgt in hoger beroep 7 5 jaar voor schoten in roosendaal en fatale vlucht",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbC1TdmlENmZLVENwSGxWTHFISHkyemp1MVhELTFDbEMxdjJPZ2p1TzZaNF83Ty04VUhtNWQ2MmpWcEhNNFBheDFWOVFtc3lzSTlqZ1ZPTDRWazczalByYWpYcmJSZ0pCMkY5ZjlRV1JxSGw4b3g4Z1F0YU1POW9hWEdkRVdOSy1zOWYxQnEzUFVzdXFVV0dHRG14WDJkNU95ampXVkRjcThqY3ZNV2o2N0lRRWM2Z2thWldvanlLbjNZM2cwNGI4UnBwTQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T16:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Als ripdeal mislukt, scheurt Piet van O. (23) weg: vlucht eindigt in horrorcrash met drie doden, rechter stuurt hem 7,5 jaar de cel in",
+    "normalized": "als ripdeal mislukt scheurt piet van o 23 weg vlucht eindigt in horrorcrash met drie doden rechter stuurt hem 7 5 jaar de cel in",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQOXJ6anVwSnppMXBFdlI4aE5md2YxRHVLNjRtY3NJeHBBUGE1RXJzV2dXY0kyeUhOc0NMdXV5SFk2QTJ2MTY3elZrUFFRcVFkRXdCQ3dDY1NHYU5ucUQ2MHlSNUJQX1RtQUxKa3hOZnZBb29PX0t5RVlLa3hQeVIxcGZIVGRrSjVNbVZHVE9aODNoT3J3NmRES192a0pkcVpHdmNJOElSSWVmWWFaUDdKV01Oc044NmRBcDdLU3Q0blBfeUo1NmxmWWJEdW1PaGd5T0pJRG9KVkZlSFpRS1ExRHg5YUpVTFNXNFFUYk9zd1pGWnVFVGNNMUdlSEdLXzd5MlEw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T16:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2994,6 +3012,15 @@
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYnJDbXlYUUg1X0VEa1JHYzNnOFc1N2h6ZnB0aWZtUW9KeE5PLWxrTzhqZnNldDBtb1o4XzdwWU50R3FEYlpRN0s1RjM5VDk3ZHl0bk0xdVI5QnRGMHBTTnd0WDZWNVRybjdjN0I5dmFodUNpTHA1RjNROF82VTF1YWk3RkNiblpPa2o3Skx3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T14:42:19.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Negentig maanden cel in hoger beroep na schietpartij in Roosendaal en dodelijke spookrijderscrash op A16 bij Breda",
+    "normalized": "negentig maanden cel in hoger beroep na schietpartij in roosendaal en dodelijke spookrijderscrash op a16 bij breda",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdWdQcHZCemVkX1htdEJXVHI3cS1ueXptd0hyVENUSFJkUFZ4ZHhKeE1Yc2lBaFI2b1BCU0JRQkNja2ZIX0xqU1Zuejk5dkdWWXYxNEE5OXI0cEFKclZHM3ZkLVFSU2l1MnBNNXk4NTNzeG94UTVHbXNqZ21PelBYMDVrNmRRdlA3NmI4LXVBS2hUendVd3M1YzBlLXBvN2pDQ3RFdkRFdEp4MnJJTkNiSEtlOUg2LWpldGNFeVRRd1hpajU1TFZpZmprNGc5dk9QWl9sWGNBTkZTUHNuaEdWVThDRQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T14:37:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3057,6 +3084,15 @@
     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd0xySkdwakd6WWRoSlZDS3lTa3QtSGFlNk80bmZGUUl3RkRnaG5ER0o4NDlXejZXN0NtQkFybDF1OTd6azJuckRYRHNWaU9oY0p6MXNBbTFsN0JWUkVFd2JCRFFkNTRoUmxzTzBRUEdKZ1NaWkQzamtwc3pvVnJFeTJQVEFuYkM1STlWOUtuTEVNbGVvaGZ5ZWpobl9VMmhvR2dpQnp2Zm9nNE9wSzQ0WFRBbzBRM2xFbDRySFZPRVpmMVFRUWFwOE1USl8yeDk4OGVfSUZkWGFKX3BUa2hCUDB1Mk9iMFphUmY0NzBhUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T10:24:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Staande ovatie en 3.000 euro voor goed doel tijdens ‘A Winter’s Night’ van Harmonie Oranje",
+    "normalized": "staande ovatie en 3 000 euro voor goed doel tijdens a winter s night van harmonie oranje",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUmxRQ09pVGM0QnNzZGRITXhvZWVlQi1zbkNwSWtGM05DbHhVRTA4Q1RsSDVBQWRsM0dBRFpteVhxck9ZbXdaSm94d0FqbDFKazNIT1BWZy03aUl6WkNjVkR4UnkyLUY3RFhzYzFpQmJmOTlnNk1KeVRZVk9tQnRjMVA5SFIxemtyWlZqVFFOX3ozaUF0VmkySkhWRk9pZHk2MFB3LTZUTTJxZjlzRThwTlotdmZ3UTc1dzAzeVBmZ2Rfck9rOEZ0Q2F4QTZJd0xtejR0Q2R2UDM?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T10:06:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3183,42 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcklFMHhDZVY3SVh1SDd5bjl6RFR1Szk2WDl0eTJLcm5pNUJBcTZaZFI5ZmFhTWJCRU1hNWxCbUpuTnlWUFdmY3FwYjYxSy1sLUxhdHdfWUt4M1ZsckcwY3lZYkVJNE0wWGNpTDlMMkpvTkQ0Z0VxTm5CMmF3eGRRM3AxTlVTanBMNi1tbDdlVEhZWFMxaUcwb25pb2Z4dm45ZkpVaC1PeFRvNEttX0RfNngzbkFFam9w?oc=5",
     "samenvatting": "",
     "datum": "2026-12-15T08:15:01.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Bij de nieuwe Vrouwenhartpoli van Bravis nemen ze extra tijd voor vrouwen met vage hartklachten",
-    "normalized": "bij de nieuwe vrouwenhartpoli van bravis nemen ze extra tijd voor vrouwen met vage hartklachten",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT2xvS0YyR1VrSm1KLUpKSktjZXlWQVlyWWtzSHJYSHZBZGN2NXhrM2x5V2taU090SDg3THhIamNxVUZvaHlZbDlVX3FDa0hxamdESzYxZmEzOTRfTHdKQWtqdG9GNXplbDRPV0FYeWxLMlpQSW95RkZZMGlMSTJBRXBYbWdZZVE0Zi1scVM3SENBU2VfYkxsMnJvU0Y3cVB5REQ3N1dfWFg1Z3RxajVpbFdDSkFoY3JHalhIVFNybkdLU3I3ZXhuRGlZOU4tRFU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-15T06:17:34.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "GoVolta verbindt West-Brabant rechtstreeks met Parijs: instappen in Roosendaal of Lage Zwaluwe",
-    "normalized": "govolta verbindt west brabant rechtstreeks met parijs instappen in roosendaal of lage zwaluwe",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDhLcE84WHluaFBudm5EM2F2ZUpHa0c5a2xtYlJfUjhBLVdwZFg2ZU1IN1BmRUIweE44U2YwRTBYc19kTW9iT0l4REtvZnlWU0VJSHdsOUczR2d0VmJ6bEZEU1VZQ2ctcWRaUUFTaWhjel9SM09PV0dDOEUtUlhHOFlQSHZHSzdiRkE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T17:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "GoVolta verbindt Roosendaal en Lage Zwaluwe met Parijs",
-    "normalized": "govolta verbindt roosendaal en lage zwaluwe met parijs",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR3hhcDExSjgtaUR4ZC1GSndUcEFRY1IyWm9lOENRRlJBX0FjNF9PbkFaMmRmeDk4Z2NhUlowb1BFV09YVXlXZUd6dWlkc3VONnFVNEI0TXAycWtKOXNGb1lDSWtWRW9VMlZxdXhsTVFZMzdyMzdhbGprMGhUOVFTYw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T17:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Omwonenden balen van toegenomen drukte in straat: ‘Rolluiken gekocht tegen de herrie’",
-    "normalized": "omwonenden balen van toegenomen drukte in straat rolluiken gekocht tegen de herrie",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdTlUVTV4QjdRNmIxd3RmbzB0akluRmJnYjdwbGhlMlhUU0xma3NTeWhuMllxblA4Nm5LMHlMMGdlWm04UFhzVkZWWnVENUFBN0JQX25fYVBiUVBocjFFQmUzY3FoUThIbG9KYnF0dGpob05kTERxZjRYbGxteVItZDY3bjJ5WW9EYTBYdW9nLVp3c2FDY1MtVXVWMlFTYThqSmJMaDczWG1jdzNPZTVLYUNnX3V2TVpBVEpxLXIyZmZvY0UtTkJF?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T16:30:47.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
