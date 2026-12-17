@@ -1,16 +1,70 @@
 {
- "gegenereerd": "2026-12-17T06:44:00.505Z",
+ "gegenereerd": "2026-12-17T07:09:19.851Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Dochter Brad Pitt en Angelina Jolie vraagt om privacy: 'Al sinds geboorte een doelwit'",
-    "normalized": "dochter brad pitt en angelina jolie vraagt om privacy al sinds geboorte een doelwit",
-    "link": "https://www.nu.nl/achterklap/6420147/dochter-brad-pitt-en-angelina-jolie-vraagt-om-privacy-al-sinds-geboorte-een-doelwit.html",
+    "titel": "Gestolen boodschappen gevonden in verschillende vakantiehuisjes",
+    "normalized": "gestolen boodschappen gevonden in verschillende vakantiehuisjes",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5671067/gestolen-boodschappen-gevonden-vakantiehuisjes",
+    "samenvatting": "De politie heeft afgelopen tijd in verschillende vakantiehuisjes grote hoeveelheden gestolen boodschappen gevonden. De vondsten werden gedaan in onder meer Someren, Deurne en Loon op Zand. Het gaat bijvoorbeeld om tientallen repen chocola, wasmiddel en kaas.",
+    "datum": "2026-12-17T07:02:35.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/17/Boodschappen%20Someren%20%281%29.jpg?itok=ITyXh4r5&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Zorgen bij fans over toekomst Eurovisie Songfestival",
+    "normalized": "zorgen bij fans over toekomst eurovisie songfestival",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671066/zorgen-bij-fans-over-toekomst-eurovisie-songfestival",
+    "samenvatting": "Een grote meerderheid van de songfestivalfans maakt zich zorgen over de toekomst van het evenement. Dat blijkt uit een enquête die organisator European Broadcasting Union (EBU) hield onder bijna 62.000 mensen.",
+    "datum": "2026-12-17T06:56:02.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP171226079-1.jpg?itok=hfT4wsIv&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Opnames van Fred Astaire-biopic met Tom Holland uitgesteld",
+    "normalized": "opnames van fred astaire biopic met tom holland uitgesteld",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671065/opnames-van-fred-astaire-biopic-met-tom-holland-uitgesteld",
+    "samenvatting": "De opnames van de biografische film over het leven van danser en acteur Fred Astaire zijn uitgesteld. Sony-bestuurder Tom Rothman zegt tegen Variety dat er nog steeds aan het script wordt gewerkt. De opnames van de biopic, waarin Tom Holland de rol van Astaire vertolkt, starten naar verwachting in h",
+    "datum": "2026-12-17T06:54:45.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP171226078-1.jpg?itok=1dxGiaHA&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Geen plek aan tafel voor prins Harry en Meghan bij kerstlunch Charles",
+    "normalized": "geen plek aan tafel voor prins harry en meghan bij kerstlunch charles",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671068/harry-meghan-niet-uitgenodigd-kerstlunch",
+    "samenvatting": "Koning Charles (78) liet woensdag voor zo'n zeventig familieleden de tafel dekken op Buckingham Palace, maar voor prins Harry (42) en Meghan Markle (45) was er geen plek gereserveerd. De twee schitterden door afwezigheid tijdens de traditionele kerstlunch van de Britse vorst.",
+    "datum": "2026-12-17T06:51:43.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/17/meghan%20harry%20charles.jpg?itok=AQx6QHn1&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Ziekteverzuim stijgt in november naar hoogste niveau in twintig jaar",
+    "normalized": "ziekteverzuim stijgt in november naar hoogste niveau in twintig jaar",
+    "link": "https://www.nu.nl/economie/6420151/ziekteverzuim-stijgt-in-november-naar-hoogste-niveau-in-twintig-jaar.html",
+    "samenvatting": "Het ziekteverzuim in ons land is vorige maand gestegen tot 5,4 procent. Dat is het hoogste niveau voor november in ongeveer twintig jaar. Dat blijkt uit cijfers van arbodienstverleners ArboNed en HumanCapitalCare, beide onderdeel van HumanTotalCare en gezamenlijk werkzaam voor circa 1 miljoen medewe",
+    "datum": "2026-12-17T06:50:12.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/mh3xqxgaf7rr_sqr256/734/0/3098/3098/ziekteverzuim-stijgt-in-november-naar-hoogste-niveau-in-twintig-jaar.jpg"
+   },
+   {
+    "titel": "Jens van 't Wout ontroert broer Melle: 'Jij bent mijn Sportman van het Jaar'",
+    "normalized": "jens van t wout ontroert broer melle jij bent mijn sportman van het jaar",
+    "link": "https://www.nu.nl/sport-overig/6420124/jens-van-t-wout-ontroert-broer-melle-jij-bent-mijn-sportman-van-het-jaar.html",
+    "samenvatting": "Jens van 't Wout staat liever niet in het middelpunt van de aandacht, maar bij het Sportgala ontkwam hij er woensdagavond niet aan. De Sportman van het Jaar maakte indruk met zijn speech, waarmee hij zijn broer Melle tot tranen roerde.",
+    "datum": "2026-12-17T06:41:58.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/mmzxeb9anz05_sqr256/525/0/3109/3109/jens-van-t-wout-ontroert-broer-melle-jij-bent-mijn-sportman-van-het-jaar.jpg"
+   },
+   {
+    "titel": "Dochter Brad Pitt en Angelina Jolie wil privacy: 'Al sinds geboorte een doelwit'",
+    "normalized": "dochter brad pitt en angelina jolie wil privacy al sinds geboorte een doelwit",
+    "link": "https://www.nu.nl/achterklap/6420147/dochter-brad-pitt-en-angelina-jolie-wil-privacy-al-sinds-geboorte-een-doelwit.html",
     "samenvatting": "Shiloh Jolie, de twintigjarige dochter van Brad Pitt en Angelina Jolie, wil niet langer in de belangstelling staan. In een bericht op Instagram vraagt ze aan de media en paparazzi om haar privacy te respecteren.",
     "datum": "2026-12-17T06:31:32.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/2hwxkh6agtld_sqr256/729/1/3334/3334/dochter-brad-pitt-en-angelina-jolie-vraagt-om-privacy-al-sinds-geboorte-een-doelwit.jpg"
+    "foto": "https://images.nu.nl/m/2hwxkh6agtld_sqr256/729/1/3334/3334/dochter-brad-pitt-en-angelina-jolie-wil-privacy-al-sinds-geboorte-een-doelwit.jpg"
    },
    {
     "titel": "Meer 'kindervuurwerk' in winkels, maar ook dat is niet zo onschuldig",
@@ -218,60 +272,6 @@
     "datum": "2026-12-17T01:18:23.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/17/Rijksmuseum_Fiep%20Westendorp_PT_2026-1G7A5921.jpg?itok=QCDBvd18&amp;offsetX=183&amp;offsetY=175&amp;cropWidth=1482&amp;cropHeight=833&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Zweedse juf beboet voor het dichtplakken van monden van 6-jarige leerlingen",
-    "normalized": "zweedse juf beboet voor het dichtplakken van monden van 6 jarige leerlingen",
-    "link": "https://nos.nl/l/2644286",
-    "samenvatting": "Een lerares in het basisonderwijs in de Zweedse stad Göteborg zat het duidelijk erg hoog toen zij overging tot een opmerkelijke stap: de 54-jarige vrouw plakte de monden dicht van vijf van haar 6-jarige leerlingen met tape. Twee andere kinderen kregen post-it-briefjes op het voorhoofd geplakt met da",
-    "datum": "2026-12-17T00:36:59.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/m/t/p/g/Q/odCo9ZgPAc3663Ko1327guMxvsgXBXzCNK8f9t/8x304x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Voor verkrachting veroordeelde rij-instructeur weer opgepakt na nieuwe aangiftes",
-    "normalized": "voor verkrachting veroordeelde rij instructeur weer opgepakt na nieuwe aangiftes",
-    "link": "https://nos.nl/l/2644284",
-    "samenvatting": "Een rij-instructeur uit Rhenen, die eind vorige maand al was veroordeeld tot drie jaar cel voor verkrachting en aanranding van leerlingen die les bij hem hadden, is opnieuw aangehouden. Nadat de zaak tegen de 63-jarige man in het nieuws was gekomen, deden meerdere andere slachtoffers ook aangifte te",
-    "datum": "2026-12-16T23:18:01.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/5/W/G/G/n/qyRLtA4NKSv7EbDTz5gLwLuQgMQHbqrNpZduS5z/1543x648x2448x1377-1024x576.webp"
-   },
-   {
-    "titel": "Chemours loost veel meer giftige pfas dan uit officiële metingen blijkt",
-    "normalized": "chemours loost veel meer giftige pfas dan uit officiele metingen blijkt",
-    "link": "https://www.nu.nl/binnenland/6420064/chemours-loost-veel-meer-giftige-pfas-dan-uit-officiele-metingen-blijkt.html",
-    "samenvatting": "Chemiebedrijf Chemours loost veel meer soorten pfas dan het volgens de vergunning zou mogen doen. Dat blijkt uit een meting van Greenpeace op het terrein van de fabrikant. De gemeten waardes zijn bovendien veel hoger dan de officiële cijfers.",
-    "datum": "2026-12-16T23:11:27.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/kl9xf9sa63pq_sqr256/863/0/2158/2158/chemours-loost-veel-meer-giftige-pfas-dan-uit-officiele-metingen-blijkt.jpg"
-   },
-   {
-    "titel": "Shiloh Jolie doet dringende oproep aan media: 'Laat me met rust'",
-    "normalized": "shiloh jolie doet dringende oproep aan media laat me met rust",
-    "link": "https://www.rtl.nl/boulevard/artikel/5671045/dochter-shiloh-pitt-oproep-media",
-    "samenvatting": "Shiloh Jolie, de 20-jarige dochter van Brad Pitt (62) en Angelina Jolie (51), wil graag met rust gelaten worden door de media. Dat schrijft de dochter van het voormalige acteurskoppel woensdag op Instagram.",
-    "datum": "2026-12-16T22:33:28.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2024/07/20/GettyImages-1348669842.jpg?itok=T9MOC8zL&amp;offsetX=0&amp;offsetY=3&amp;cropWidth=1998&amp;cropHeight=1124&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Sportman van het Jaar Van 't Wout wil wel door tot Spelen 2034",
-    "normalized": "sportman van het jaar van t wout wil wel door tot spelen 2034",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671044/sportman-van-het-jaar-van-t-wout-wil-wel-door-tot-spelen-2034",
-    "samenvatting": "Jens van 't Wout denkt niet dat hij het succes van de Winterspelen van Milaan kan evenaren, laat staan overtreffen. \"De kans dat ik op de volgende Spelen nog een keer drie keer goud en brons win, is onder de 5 procent\", zei de shorttracker na zijn verkiezing tot Sportman van het Jaar. \"Maar ik ga na",
-    "datum": "2026-12-16T22:31:29.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP161226208-1.jpg?itok=3KBGshCi&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Voetbalsters Bayern verslaan Champions League-winnaar Barcelona",
-    "normalized": "voetbalsters bayern verslaan champions league winnaar barcelona",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671038/voetbalsters-bayern-verslaan-champions-league-winnaar-barcelona",
-    "samenvatting": "De voetbalsters van Bayern München hebben FC Barcelona in de Champions League een zeldzame nederlaag toegebracht. In München werd het in de laatste speelronde van de competitiefase 4-2 tegen de titelverdediger uit Spanje. Daarmee heeft Bayern zich verzekerd van een plek in de kwartfinales. Barcelona",
-    "datum": "2026-12-16T22:09:00.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP161226206-1.jpg?itok=bR85sQ7C&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -587,7 +587,7 @@
     "titel": "Amerikaans stel aangeklaagd nadat wasbeer baby doodt in illegale kinderopvang",
     "normalized": "amerikaans stel aangeklaagd nadat wasbeer baby doodt in illegale kinderopvang",
     "link": "https://www.nu.nl/buitenland/6420137/amerikaans-stel-aangeklaagd-nadat-wasbeer-baby-doodt-in-illegale-kinderopvang.html",
-    "samenvatting": "Een echtpaar uit de Amerikaanse staat Florida is aangeklaagd nadat hun huisdier, een wasbeer, een baby van vier maanden heeft gedood. Dat gebeurde in een kinderdagverblijf dat ze aan huis runden.",
+    "samenvatting": "Een echtpaar uit de Amerikaanse staat Florida is aangeklaagd nadat hun wasbeer een baby van vier maanden heeft gedood. Dat gebeurde in een illegaal kinderdagverblijf dat ze aan huis runden. De wasbeer was hun huisdier.",
     "datum": "2026-12-16T21:55:51.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/ec4xr5jad8pd_sqr256/311/1761/3415/3415/amerikaans-stel-aangeklaagd-nadat-wasbeer-baby-doodt-in-illegale-kinderopvang.jpg"
@@ -1002,13 +1002,22 @@
   ],
   "economie": [
    {
-    "titel": "Werkloosheid in ons land stijgt naar 4,2 procent",
-    "normalized": "werkloosheid in ons land stijgt naar 4 2 procent",
-    "link": "https://www.nu.nl/economie/6420145/werkloosheid-in-ons-land-stijgt-naar-42-procent.html",
-    "samenvatting": "De werkloosheid in ons land is in november gestegen naar 4,2 procent, zo meldt statistiekbureau CBS. In de vorige drie maanden bleef de werkloosheid nog onveranderd op 4 procent.",
+    "titel": "Ziekteverzuim stijgt in november naar hoogste niveau in twintig jaar",
+    "normalized": "ziekteverzuim stijgt in november naar hoogste niveau in twintig jaar",
+    "link": "https://www.nu.nl/economie/6420151/ziekteverzuim-stijgt-in-november-naar-hoogste-niveau-in-twintig-jaar.html",
+    "samenvatting": "Het ziekteverzuim in ons land is vorige maand gestegen tot 5,4 procent. Dat is het hoogste niveau voor november in ongeveer twintig jaar. Dat blijkt uit cijfers van arbodienstverleners ArboNed en HumanCapitalCare, beide onderdeel van HumanTotalCare en gezamenlijk werkzaam voor circa 1 miljoen medewe",
+    "datum": "2026-12-17T06:50:12.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/mh3xqxgaf7rr_sqr256/734/0/3098/3098/ziekteverzuim-stijgt-in-november-naar-hoogste-niveau-in-twintig-jaar.jpg"
+   },
+   {
+    "titel": "Werkloosheid vorige maand licht gestegen tot 4,2 procent",
+    "normalized": "werkloosheid vorige maand licht gestegen tot 4 2 procent",
+    "link": "https://www.nu.nl/economie/6420145/werkloosheid-vorige-maand-licht-gestegen-tot-42-procent.html",
+    "samenvatting": "De werkloosheid in Nederland is in november gestegen naar 4,2 procent, zo meldt statistiekbureau CBS. In de vorige drie maanden bleef de werkloosheid nog onveranderd op 4 procent.",
     "datum": "2026-12-17T06:20:44.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/86hx2p0av5ov_sqr256/2079/0/4008/4008/werkloosheid-in-ons-land-stijgt-naar-42-procent.jpg"
+    "foto": "https://images.nu.nl/m/86hx2p0av5ov_sqr256/2079/0/4008/4008/werkloosheid-vorige-maand-licht-gestegen-tot-42-procent.jpg"
    },
    {
     "titel": "Nederlanders bestellen fors minder bij Chinese webshops sinds hogere tarieven",
@@ -1261,15 +1270,6 @@
     "datum": "2026-12-15T18:49:27.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/567xuh9ars9g_sqr256/2326/118/3507/3507/na-jaren-eindelijk-duidelijkheid-senaat-stemt-in-met-nieuw-box-3-stelsel.jpg"
-   },
-   {
-    "titel": "Warmtenet fors duurder, aantal bedrijven voert maximaal toegestane prijs in",
-    "normalized": "warmtenet fors duurder aantal bedrijven voert maximaal toegestane prijs in",
-    "link": "https://nos.nl/l/2644048",
-    "samenvatting": "Zoals verwacht gaan huishoudens met een warmtenetaansluiting volgend jaar fors meer betalen. Meerdere energiebedrijven voeren de maximaal wettelijk toegestane prijs in per geleverde gigajoule aan energie. De totale jaarlijkse kosten bij doorsnee verbruik stijgen met enkele honderden euro's. Dat blij",
-    "datum": "2026-12-15T16:18:25.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/E/w/C/W/E/oKbgmreiS3brPeznvppSrKaG7x6W1cuohByzqf8/3x57x3232x1818-1024x576.webp"
    }
   ],
   "sport": [
@@ -1286,7 +1286,7 @@
     "titel": "Bekerduel Napoli ontaardt in vechtpartij, McTominay druipt af met bebloede lip",
     "normalized": "bekerduel napoli ontaardt in vechtpartij mctominay druipt af met bebloede lip",
     "link": "https://www.nu.nl/voetbal/6420148/bekerduel-napoli-ontaardt-in-vechtpartij-mctominay-druipt-af-met-bebloede-lip.html",
-    "samenvatting": "Het is woensdagavond flink misgegaan tijdens het Italiaanse bekerduel tussen Napoli en Fiorentina. Het escaleerde toen Napoli-middenvelder Scott McTominay en Fiorentina-verdediger Viery met elkaar op de vuist gingen. McTominay verliet het veld met een bebloed gezicht.",
+    "samenvatting": "Het is woensdagavond flink misgegaan tijdens het Italiaanse bekerduel tussen Napoli en Fiorentina. Het escaleerde in Napels toen Napoli-middenvelder Scott McTominay en Fiorentina-verdediger Viery met elkaar op de vuist gingen. McTominay verliet het veld met een bebloed gezicht.",
     "datum": "2026-12-17T06:31:14.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/dgux0vpa5mte_sqr256/502/0/1999/1999/bekerduel-napoli-ontaardt-in-vechtpartij-mctominay-druipt-af-met-bebloede-lip.jpg"
@@ -1946,6 +1946,15 @@
     "foto": ""
    },
    {
+    "titel": "Gelauwerde Zeeuwse brouwer Dutch Bargain is failliet: ‘Ondernemen wordt onmogelijk gemaakt’",
+    "normalized": "gelauwerde zeeuwse brouwer dutch bargain is failliet ondernemen wordt onmogelijk gemaakt",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcFFCa2k3bDNSWlppa1pZa3NCeDJuSWJNLUFia2o5OFJ6UXp3UXRLNHFxbUlBZ1RtODNGeVR5UXlFVVQ5V1ZZQk9vSTVMTkVlcUpOQUpHaEliSVhkZmxzamxVM2R6cFZDUURlZ0l0RFZGVFRDS1V5QkY0ZEJfVldYNGlnNDdmZjJrUE5KQnJjZWxCd2dKS0tYZjlZbEtmbFpMZmswMWNVX0xoVktzUjY1WTJLOVMtOV9iaXJRc29adkw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T18:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Nieuwe podcast over drugszaak BTZ: 'Dit is een zaak die uniek is voor Nederland'",
     "normalized": "nieuwe podcast over drugszaak btz dit is een zaak die uniek is voor nederland",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRmQ0ZWxoLUxJQ2VlYmI4Y1BtNFVXS2xBWC0tVXhHeElza2h0Nmo3MWM4T2dTYWZTRmRHOHE0Zm5jcWJsa09FQnVEN0x5NjFSYzhkT2h0bjJxTGpNdE4zSXMtZnk1ZW5YU2R4cmlrdS1KaDNUMmVLWndHRDFFSTk0b0tjdEtuSGo4TjNLVlgyWHFPZl9rYmF2MmFldFplUVgwVEp2Nk8tUl9YZFoxOE1pVXgzWkhYeUVkSHVpLXNaOA?oc=5",
@@ -1960,15 +1969,6 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRngtMnBQaGZZMXBrZnNQaEYyVGJwdkQzbjNER0w4V3ZDODRIVE4tNFFGNkJscW5IMm1EN1BmZExqSER5bDFOWVlmV016azV4V3V2aVI4c2F5MEpjUWtaUHBidVlmRlBUQi1RSW9BT0RaXzNIWHpBdkFXSWo0R3BFanN4eHFBaklIOUx5R3c1bnhTTDBmQkdsRQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T18:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Auto getakeld na ongeluk Buitenhaven Terneuzen",
-    "normalized": "auto getakeld na ongeluk buitenhaven terneuzen",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeVJ5X2t6YkFLeHd2bktwdlQ1bjllU2ZpY1FxQnhvVGIxSEthYzlnekFibDRRYWhfWXMtM0NMTmtRb1RfbUJLVUVTa3Fsd1d5SVJFQTlKckJFekpKWkVrWnpoeHBadzI0VndOWDM2Sk5mV3JFbEZDaFBpNkNhLTJ1Z1pqcW8weGlOa0RxN0tn?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-16T17:34:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2173,7 +2173,7 @@
    {
     "titel": "Zeeland wil minder afhankelijk worden van Amerikaanse techreuzen",
     "normalized": "zeeland wil minder afhankelijk worden van amerikaanse techreuzen",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONzRjdGxHVlNlMERSZjFTM0YtdEk2enlka0NuUGxBNDVORUM1T1B6dDdndU1GWmVSUzJnOWhLdFZvQXJZYmY2aUFkS1ZncklkSGJra1VVMGJxVUtVbWxYZjB4dGJVd3l2Ql85ZjQ4TUY2Sl9KWGtmaXVxZXBLZzJHRUpFdFRlOVQ3cTByeTZ5WHhyTGxXd29mUWs0blJfNmx5TTB1VWVnUTZ4Zw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGpKUWgzaTd6aDI2NWl6dG5aX3ZxX0pDdVpoZzBZTXNsY0FuT2ljNzZHZnotWEgtSWlnWFZKemVRaEtDTGszRWNEZEdsTEZRUDBRYlJXMTFrOWJvQjFpOVlPTndSZUFxaWhxZklIdnNhMTJpWGNmMTRzeGhkZ000UVlfaGxOd3RtbVh6VXhnWkd2WHF6eEJHcEFieGdQMUEwN0F2anhCbw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T09:30:03.000Z",
     "bron": "Google Nieuws",
@@ -2182,9 +2182,18 @@
   ],
   "brabant": [
    {
-    "titel": "Journalist Johan spoorde vrouw van ontvoerder Toos van der Valk op",
-    "normalized": "journalist johan spoorde vrouw van ontvoerder toos van der valk op",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039292/journalist-johan-spoorde-vrouw-van-ontvoerder-toos-van-der-valk-op",
+    "titel": "Warmte in Reeshof bijna 45 procent duurder: &#39;Wat kun je eraan doen?&#39;",
+    "normalized": "warmte in reeshof bijna 45 procent duurder 39 wat kun je eraan doen 39",
+    "link": "https://www.omroepbrabant.nl/nieuws/6039337/warmte-in-reeshof-bijna-45-procent-duurder-wat-kun-je-eraan-doen",
+    "samenvatting": "Bewoners van de Tilburgse wijk Reeshof gaan komend jaar fors meer betalen voor hun warmte. Oorzaak is de prijsstijging van 45 procent die energieleverancier Ennatuurlijk per 1 januari doorvoert. &nbsp;&#34;Het zijn belachelijke prijzen&#34;, zegt een bewoner. &#xD;&#xA; &#34;Ik denk dat ik 500 euro ",
+    "datum": "2026-12-17T07:00:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.55/0.48/cmV2aXNpb25zLzQ2MzUzNzMtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1hZ0klMkJ1VDJ3bHYxS25ITVdDc2k0M05CeEdqc0dvT2VOZHJmSDNsSThGc1klM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
+   {
+    "titel": "Johan sprak vrouw van ontvoerder Toos van der Valk: &#39;Zal &#39;t nooit vergeten&#39;",
+    "normalized": "johan sprak vrouw van ontvoerder toos van der valk 39 zal 39 t nooit vergeten 39",
+    "link": "https://www.omroepbrabant.nl/nieuws/6039292/johan-sprak-vrouw-van-ontvoerder-toos-van-der-valk-zal-t-nooit-vergeten",
     "samenvatting": "Journalist Johan van Uffelen volgde de ontvoering van Toos van der Valk in 1982 op de voet. Hij wist zelfs de vrouw van een van de ontvoerders op te sporen in Itali&euml;. &#34;Het is een van de bijzonderste verhalen die ik ooit mocht maken.&#34; Door de populaire Netflix-serie is er dit jaar extra ",
     "datum": "2026-12-17T06:00:00.000Z",
     "bron": "Omroep Brabant",
@@ -2389,15 +2398,6 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzEwNDc2ODAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1idzFWeGh0Tml1RVZ4NSUyRjhITmpHNFZKZ3MwMmxXN1prZVk3SiUyRmtkUWVWUSUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
    },
    {
-    "titel": "Deze kas in Breda is een plek voor iedereen die iets of iemand mist",
-    "normalized": "deze kas in breda is een plek voor iedereen die iets of iemand mist",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039335/deze-kas-in-breda-is-een-plek-voor-iedereen-die-iets-of-iemand-mist",
-    "samenvatting": "Een kas midden in Breda is een plek waar je even kunt stilstaan bij wie of wat je mist. Esther Menkveld van Rouwen en Vieren vertelt over het initiatief. &#xD;&#xA; De keuze voor een kas is symbolisch. Je kunt erdoorheen kijken, en dat staat volgens Esther voor gemis dat zichtbaar mag zijn. &#34;Het",
-    "datum": "2026-12-16T17:00:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjkzMDItMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz00aGJKeUVOb293V1AydTQlMkYzSXl6dEd2bkhuOHRudnBCQ2lQamRSY2RUdVElM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
-   },
-   {
     "titel": "President Sierra Leone lijkt toe te geven dat Bolle Jos in zijn land is",
     "normalized": "president sierra leone lijkt toe te geven dat bolle jos in zijn land is",
     "link": "https://www.omroepbrabant.nl/nieuws/6039338/president-sierra-leone-lijkt-toe-te-geven-dat-bolle-jos-in-zijn-land-is",
@@ -2429,7 +2429,7 @@
    {
     "titel": "Afgelopen week 12 meldingen van de gemeente over onder meer bouw in Borsele",
     "normalized": "afgelopen week 12 meldingen van de gemeente over onder meer bouw in borsele",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1FmUVFMZWtpeDRIZFUtRm1vNWNncThpN3IzRGk0TGFYb0RHdmZwNDhxZEN0T1FWNWhvcXBfdG9kR2xqRHRxXzYyNkhHUUpLTzkzbkg5U3lVSGtWQTZ3SmZaM3ZXNGtOcm5XY2x3SkRybmFGeEl0UVF5ZHlndEQxQTlEV1Z1ZWVMZjJXdllsVEp5U2NTaEhUQ1dab01rbjZ6eVdXLTAwU19hY2RYSU1LUg?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVNMWm13aEx5aDRzRnZBel9KUXREUy1pcThuek1aRUw0SXVTX04zYkg1R0gxSVZ6VXdyZWNibjk2SmZodjVKRERYY3BZSmxuOENXU1NxRVlMd0xOWGMwal9TNWQwQnhFTFNuTTAzVElQTkN2cGI2RkluUVlZcDdWdzVka0Y3QWVGSzRMREdnTGs4UTVjcXE1OEY5a2ZSa01WdXNmTVEzeWo1aXpnZVNEVlNR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T10:01:48.000Z",
     "bron": "Google Nieuws",
@@ -2468,6 +2468,15 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUkV6dWp1QXE4S1BDd010RG1hNHlFVV83c1o2YlMyNzlkS1c4clhobjZ4YS1selUyY2p4bmxvVS0zekVlTWVmNzZEemFOckZlU0w5Qm5JMTNwRWVUbHFFYUppMHNGRGM4N3lKckxUdjU5cndqaXRrci1kRU5mM1dLSmJlbXl3YmJDTnhoM014RFc3eWg2U1pIWUF4cmZ2Yzd2R3dEaHB3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-14T19:30:08.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Ongeval met letsel op Havenweg in Nieuwdorp",
+    "normalized": "ongeval met letsel op havenweg in nieuwdorp",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORVNmemU3TUpjSVd1R0VsbEpVc1hKaU9SaE9MNzdaMXU1R0hCTVR5cnpzNTZEVFRoQ3VMLUluRkZEX29FbjBydjktSHRQUzJMUVJYZUNjNmEwS292TUdZUklJSzBSS0FjUXd5aDhiVFE5dF96d3R6bTF6ODl6SmZMVzVUWFpRRWdGT1JESWI1UTh0dEF2?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T16:55:46.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVTFaWEFCRFFRM2NEaktFZ1FoTnBLRThZNl9QUjMxVFFiOXdZM3psWGt4LUxvU2l0WGtfbjJLM2ZQbUllY0NYazRJZEpodmZBNGZGLUxwQTZIT3pmSkp5M2YzS3J0OTRhSVZLUi1HX0JSR3A5U3BGN0pxenV0ZUVWX0xrRkNhWEpwQmZtWWt1bXVVV256aTZLQVNIQ2ZTRzR4MWdaaGJJUmFNT1ByODVr?oc=5",
     "samenvatting": "",
     "datum": "2026-12-01T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Heb jij Minoes gezien? Dit huisdier wordt in Borsele vermist",
-    "normalized": "heb jij minoes gezien dit huisdier wordt in borsele vermist",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObE5ZbzBHVlhfN2o0WFpCdk5yX01Ea3JLUEpSR2QwaUdxVnJrQ0ZtazFnbGJPWXg0ZGc1b2xZc2tZYVA0RjJwVWk4MFZlLTB5S3ZNb1V1TWxxY1pCNnJvSGg0QkZHWkJFbUZxVkk4UVMxcDZqN0NjQmItaURBbGFVeU1hemdsSTZFSUttMTB5NWM0aVllcHM2eFNoQTA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-11-29T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3070,15 +3070,6 @@
     "foto": ""
    },
    {
-    "titel": "Ongeluk N268: auto spint na botsing, voertuig moet worden afgevoerd",
-    "normalized": "ongeluk n268 auto spint na botsing voertuig moet worden afgevoerd",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN1FOdkJVa3lvMGl4bEtnWUhidlZQSkVLWFFDS2t6alZzQnhvdlNqRFQzanpnSjBxQlN6bmVYQXhad1BVZi1oMVo2N2FJODUzcUVwTGdNNnRNR0NmV29xcHd3Tm5nNndQaDlOd1h5QVVSeHlOS24tM0Y1OXdjOFVMaFJHWlRlYThWaERzYzR0UmFfQUtZY0tsSUVaTEQtbE5OOGtMN0JDa3NJT3pZZ0ZjazFWRVZzTTQzUlE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-16T13:53:45.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Charkiv City Ballet danst De Notenkraker in Roosendaal",
     "normalized": "charkiv city ballet danst de notenkraker in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWmFtSkZCTHNCaVRoX3Uwa2J3ZXZUQVhEYUtYaTdfc1NMcnNVVFRmUTBIUDZFc0F0UHVLZ3lXdHVTWFNwaTBmaW1PXzdneEVTdE1nTjdLdzFVZG56SUJmb0x3MTZqOXNUbl8tZjBHUmNzRHVjZExZYnpzN3pKQUdMSW1TNDNYVW5fOUw4RlpBZEtxVmZ0MU9iWWFOZkVBMTl4?oc=5",
@@ -3219,6 +3210,15 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcklFMHhDZVY3SVh1SDd5bjl6RFR1Szk2WDl0eTJLcm5pNUJBcTZaZFI5ZmFhTWJCRU1hNWxCbUpuTnlWUFdmY3FwYjYxSy1sLUxhdHdfWUt4M1ZsckcwY3lZYkVJNE0wWGNpTDlMMkpvTkQ0Z0VxTm5CMmF3eGRRM3AxTlVTanBMNi1tbDdlVEhZWFMxaUcwb25pb2Z4dm45ZkpVaC1PeFRvNEttX0RfNngzbkFFam9w?oc=5",
     "samenvatting": "",
     "datum": "2026-12-15T08:15:01.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Vestig Domus niet aan de Haiinksestraat 6C in Roosendaal",
+    "normalized": "vestig domus niet aan de haiinksestraat 6c in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnFXcGJSR01HdnBZaXVxTXRZOWJCQlV5QkxvTWN1YjNzcEFtY1lwLVdIOHZMWXZOWkYzOV84aVQ5emJ0Wk9CbTFhdW5kd3lhd2RPYWNHUnUySGlGcHoxVW8wRTU4QW4tVEtvc0JJY2dKT1RhbFJoUVVGVVN5VXYtYWp2T2J1TW95amk3WWRR?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-15T07:48:02.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
