@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-17T22:52:27.032Z",
+ "gegenereerd": "2026-12-17T23:17:57.487Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Zangeres CMAT dacht dat Elton John AI was in videogesprek",
+    "normalized": "zangeres cmat dacht dat elton john ai was in videogesprek",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671257/zangeres-cmat-dacht-dat-elton-john-ai-was-videogesprek",
+    "samenvatting": "De Ierse zangeres CMAT kan het nog steeds niet geloven dat ze een kerstsingle heeft gemaakt met Elton John. Toen ze voor het eerst videobelde met John voelde het niet echt, vertelt ze in een interview op BBC Radio 1. Hij verscheen in beeld \"in een paarse velours trainingspak met Elton John erop in g",
+    "datum": "2026-12-17T23:00:52.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226001-1.jpg?itok=sRQSsb68&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Hannelore Simoens wint 'bewogen seizoen' Belgische Slimste Mens",
     "normalized": "hannelore simoens wint bewogen seizoen belgische slimste mens",
@@ -263,15 +272,6 @@
     "datum": "2026-12-17T19:59:25.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/17/ANP-566855629%20%281%29.jpg?itok=yylWOGJs&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Indonesië versoepelt regels rondom doodstraf, maar kritiek blijft",
-    "normalized": "indonesie versoepelt regels rondom doodstraf maar kritiek blijft",
-    "link": "https://nos.nl/l/2644414",
-    "samenvatting": "In Indonesië zijn de regels rondom de doodstraf versoepeld. Wie daar ter dood veroordeeld is, kan die straf mogelijk toch ontlopen. Dat staat in een nieuwe wet die is aangenomen door het parlement. Sinds 2016 zijn er geen executies meer uitgevoerd in Indonesië, maar het land blijft wel doodvonnissen",
-    "datum": "2026-12-17T19:56:21.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/6/G/D/d/7/GzP7S77RLN71QZPNn4npRA2hUrwQyKWdzKarFb6/8x52x3984x2241-1024x576.webp"
    }
   ],
   "binnenland": [
@@ -288,7 +288,7 @@
     "titel": "Kamer steunt stikstofwet voor minder uitstoot in 2035, rechtse oppositie tegen",
     "normalized": "kamer steunt stikstofwet voor minder uitstoot in 2035 rechtse oppositie tegen",
     "link": "https://www.nu.nl/politiek/6420280/kamer-steunt-stikstofwet-voor-minder-uitstoot-in-2035-rechtse-oppositie-tegen.html",
-    "samenvatting": "De Tweede Kamer stemt in met de eerste stikstofwet van landbouwminister Jaimi van Essen, waarin de stikstofdoelen anders worden opgeschreven. In de wet staan doelen voor de vermindering van ammoniakuitstoot door de landbouw met 42 tot 46 procent in 2035.",
+    "samenvatting": "De Tweede Kamer heeft ingestemd met de eerste stikstofwet van landbouwminister Jaimi van Essen, waarin de stikstofdoelen anders worden vastgelegd. De wet voorziet in een vermindering van de ammoniakuitstoot door de landbouw met 42 tot 46 procent in 2035.",
     "datum": "2026-12-17T21:49:26.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/us6xb4zazz79_sqr256/170/0/682/682/kamer-steunt-stikstofwet-voor-minder-uitstoot-in-2035-rechtse-oppositie-tegen.jpg"
@@ -1928,11 +1928,11 @@
     "foto": ""
    },
    {
-    "titel": "LEES TERUG: Gemeenteraad Sluis kiest voor gespreide opvang in 5 dorpen, coalitie heeft fikse brand te blussen",
-    "normalized": "lees terug gemeenteraad sluis kiest voor gespreide opvang in 5 dorpen coalitie heeft fikse brand te blussen",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSkpzYXVFLVRPRFpfLU5OT1dkYkk4WUp2REdPV3kyc3R6VVVWeTIyZndNdmdta29obG5VR1NkVTdGMXdnM05pTzMzeElyYVdqRWVrOFRjRU9YQUc1UmRrN1VfUTB5Y1o0TW5JNmtjTnVram1iWWlXSmYwMnBsSzEtM3RXODByZF96SDBwa1ZhZmU5dHd5dDhKOFBXYTdOVzR0QUFpSXdXbllVVlJhN2V0U1AxVTRSQkxsSU9zT1BlamhEUVBpUXdmQUc5cXAwNnZoYWg2Wnp0bGltUQ?oc=5",
+    "titel": "Thoolse Martine is raamtekenaar van het Glazen Huis: ‘Je krijgt echt feeling met zo’n goed doel’",
+    "normalized": "thoolse martine is raamtekenaar van het glazen huis je krijgt echt feeling met zo n goed doel",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT014eGR2NmwybWp2R1JCeEZRUHhIMkpXRFNUYzViYl9JX3RIRE92NTBkSk1GTldJcUxxdnhuQmQtbVQyN2JzdXZRd25MTHJFaHZRc2V0NVdMNXBZY25jYnRuTVJaaHdZSWNQY3BXWUVSYlRsY3BuMm04NlNpMWwzQ1JjQmFBODBZS0MxX2xaR2hyemR4WldKUXl6M0hUXzZxYmJraWcwR0VkdVlmaHF0a2VVbm00S3RrUmNleXN3OEpXQ3c2NVNj?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-17T17:45:00.000Z",
+    "datum": "2026-12-17T18:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1942,15 +1942,6 @@
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVTRHb0YzZHlBX2ZsdWdrd3FDVGpNU1ZUMzdBYzlaQi1wQ09JVDZob05fRmlYUmc3Q19lc2ZlM1pFeHctQXRJV3BZeWhRZ3pJWkFPaDRxTTJjQktXbTl4NHVKd00zYk1PdktwdjlLekoyRnNyQnZZX291VHVVOWJFeUVfWjhIZWpJVHRrdlFySWhJUWY2SGNDUHNCYlk0Q1dfRGI0TExkRGx3NlI1U01JNTB0TVBMamVyYkdRZ2pjUUxnRWgwS3ZFUlNaUzB5UQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T17:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Restaurant NOOS sluit na twee jaar de deuren van het Arsenaalgebouw",
-    "normalized": "restaurant noos sluit na twee jaar de deuren van het arsenaalgebouw",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSmdSQVMtbDI3dVBOazBNd3h5STdkVFA3OHowaUo3ZXRlcVBtby14a2pEcXVNT1ZvQTJuQTZKWFFqaUpPbUpDMHMtRm1GZWZwa3JYZ18zczJwTERHRVpsOVNQYXFPMFE2MDBDRl9DaHNfSG9tQVhUOWxZZXFpVUZ4dG10a2FvN1B5YnoxZ2pCMXlVOEVkVlh5ZG5WVy1IdFdIcldRbnlqWGhGQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T16:56:23.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1987,6 +1978,15 @@
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYzVsbnZBV0h3ZUtYN21hanotWEdhazhDbjVsdlJsWjhMN3hRYmxJbzZHSDRLVV9FT1EzZWdfWEMtc3UwT1RDMDVIMDB5bTJMTXJzMDBkclVtSGJQQUxQODZVeTFBc25ERUh1Y3MyZ004enBqWTRWTG5WOS1SUm9Tb25nU2lfMm1XYXFQQXh5cl9Uc3VNNTRqVUdJMHB5VEpUU2xuYkxzYUZBY3R1aTEwdG5RcnFVbmUtZm9rWlVMM0I3bHROVzNXcmlfZ2ZERWYwQkE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T15:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Kwestie Lodewijk College is er een van de lange adem: bemiddelaar moet directeur en schoolbestuur dichter bij elkaar brengen",
+    "normalized": "kwestie lodewijk college is er een van de lange adem bemiddelaar moet directeur en schoolbestuur dichter bij elkaar brengen",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTUxTYWhNcEwzXzh0b2dGdDJVeWo0eWFFaGVoajN4Mkw5allZWUdjZ0JOUnEzX3RVbjhqZ25VdlR2R2dDcGoya3JCTjRsTmVicUpJYjdhalp4RHNLcUozWmtXamJqOGo2RTdicUFXOTc0SmtVaUNSTW1LNnZNd3FQLVpfdzg3dHV6amtsdWlHbTU1WFUtZ1RNNTQwM2tScmlzejhDV3Zlb0pITXgyd3BOT0FNLUlnTUhOOTBiaWM3WjZ4SDV0ZzVsT3dlZk0wc3JIWWpUS0tXcHRfRDh6THdUREM0RTNOcW91ZEFWN3k3OEo3RVpJ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T14:52:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2090,6 +2090,15 @@
     "foto": ""
    },
    {
+    "titel": "Passagiers van intercity op Moerdijkbrug worden uit trein gehaald",
+    "normalized": "passagiers van intercity op moerdijkbrug worden uit trein gehaald",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU013U3hCLWc2X01tcHlKMjhsYVVrLTA5Z1lBaXhwazFrZWswMDQ2M1V2bWhxZURRUUlXVUk2U0ZjQUppZ1JrVXQweWduV2Q2OG9tUmtLR3J2VWpmSUMzbUVtS1IybDRWbVhXVzduMmtMMGo4ZmVrU0VQaEkyNDNkVjhPVlV2dnZJRzdvTkFRQVplenFQaFBEVXllRi03WFE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T10:51:27.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "LIVE: Hoek geeft alles, maar verliest van AZ en is uitgeschakeld in beker",
     "normalized": "live hoek geeft alles maar verliest van az en is uitgeschakeld in beker",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX3FOVmdWNGduNXNDOEhoeTFsNTRhdml3NG5ZazIxc3lnNmFIY0xyRm9WZDBYdU1MbHNpdXVlaWNjUG5PTzVQNGhGY0xsUTUtNWFxSDBWXzVXZEFCODVTR2V4MGo0bkx1OWhhalgtQ0kwNmgyWWhfc2c1RklVNlJDNmpMcjhHVk1pN0RvMEh6TU1NWmtOdXdWa2RLQmJjMHAtOFgwcVF6eEplRXh0ZTRqZVpLQlFRZw?oc=5",
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVk12ZVJTMTFjUmFWUVFDeWtzcHhCWWM0dFJDSnAxcTdDRGk5ZmtBR3dJRk9tcUhpbFRKMllPdVZFMVVRcWtuTzRWNkhZU1NoQkJSSGFmM2NvWXFJU29QcVVxQ1RDNkw1WEw5aWhkTkFIVDhOSVd2R1BweUlBS01YLXRUdTgwMWl2aTVrZmlPUkIzTlRWWVpKSVpuVzlRQ0g4N1JkdVlHVWhydG55YVRILW5QZ21NVFNjdm9WbUliamJzLTBmemhxRF9PeE53eFhVczhXbEhWZjR4OEtEbzZOOHh4X2Y?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T06:30:20.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Goedemorgen! Pratende brievenbussen, protesterende turners en medicijnrobot",
-    "normalized": "goedemorgen pratende brievenbussen protesterende turners en medicijnrobot",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT0piQ3k1ZTk1anJyMmNxR0NOeW5xWGdLbFJFTVV5UVgzdVFXNkF6OXBkLW9IdTNRbUhHZmgzeGppRlFMdFJDQjdOM0R5SW03S2dGZnBGMGhLQlZrdFoxdVFiVDJIUmVfajdaLWctd3NLM2kzbE1Xa2lCQTdYNjNuSGk2aExONTRLb1JFOWxHYUxsZXJGWFdpYlFrWmdFTnBsSnpXenhGSnIyeDFZemhUN0JLdndYUXNSQmc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T05:24:56.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2933,20 +2933,20 @@
     "foto": ""
    },
    {
+    "titel": "Zeeland zoekt koortsachtig naar de juiste aanpak na drie dodelijke ongelukken met jongeren",
+    "normalized": "zeeland zoekt koortsachtig naar de juiste aanpak na drie dodelijke ongelukken met jongeren",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONTJ1TEVJWlI3Y0g5eC1INXdUaHBLTjFNQ2wxYmx6ellOSldGcmVVdmJyYjZfbmcxa0VPbzNaQ3pWUV92QWNjTFJwMzE2VVl6UHE5STQzRzd1ZGt0Zjc4YVQ4N3l3Q3N6ZHZJbVFESVdvczN0ZFJkelpua2hLNVZvOEt6MEg0VVdqcUJfVV9jRGhPdC1pVWxwcThPOUJ3djI4THNzX3pBSXNwekJwSzRsNnRvMDZOaEMxLUJzS2lKUG1Wd0ZiSk9naXdR?oc=5",
+    "samenvatting": "",
+    "datum": "2026-04-24T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Kwadendamme: Motorrijder (20) overleden na ernstig eenzijdig ongeval",
     "normalized": "kwadendamme motorrijder 20 overleden na ernstig eenzijdig ongeval",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT1hhUUtOMWhMYjh0cVg1OVJNWHdYVkU2UFhSSFFLTldkcG41djhEbTVjb2NDR3JhTXF6NFJQcEF6aDdhdW9lSWd3RGl3UG95bXFmX2RXR3ZYWFo4bjU2aTg0dlF4Mk0zbV9sb2U2RklFYW9VSm1TQnhnZjBLWURYM0Z5ejBPSW5hbUotczlabVo?oc=5",
     "samenvatting": "",
     "datum": "2026-04-20T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "20-Jarige motorrijder verongelukt bij Kwadendamme",
-    "normalized": "20 jarige motorrijder verongelukt bij kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNklPMUFna3k3SnNOT3NXbnRmdFN4eGJ4Y1pDTUxmWHhYdEtyTFoybFJJdGl1eUlFQzd1aXBBR3Zrb2RyTVQ2d0w5Zm05SDB0Q1I0LTJJeHBhTVZoQktDVGpxN2pZSHR3d3BEejBuT1R0NG1BUVRZeGJ5T3N6Vjl6MTRUVDJYdVpBaFJCOE8zdDRFUQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-04-19T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2964,7 +2964,7 @@
    {
     "titel": "Klemmend beroep op Roosendaalse raadsleden: ‘Verhuis verslaafdenopvang niet naar Haiink’",
     "normalized": "klemmend beroep op roosendaalse raadsleden verhuis verslaafdenopvang niet naar haiink",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0x0Y29fQjYzTzh6VVlSal9NMXZuOTAxYTFJSDNFZWpUaERZUGdmR2VtSi1JNDRyT183bllQZnlQbHFtTFhpaE02T3U1Vy1VbjkzbWxrLVpQSUxkQk1PWVpYeHhuZDU1ejJuclpnNzRhMXhFV2U2NTZseG5rdUdoR2RtdTdSdzB0WUptZGhERWVucnA0dVJ0SzlKcXN3a1U3MndQNXBsam9CYS1wUnRocUNnQU1GZzY3aG82NjFZRzRrbUE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT0RqeFZSWlhORVp1QUYzcEZPMEJqSGhodGJSb2VMaEtVWXI5c3pOWDZvQW5MYVJ3ek93bXJObXpmRXR1dW5BTENqOTNKSDdQQ2J3WkVKVzQ3cU9nb0hCQTY2dzRNYW1ESGQ2alRCM3N2WGw1MkV3ZFltYmpjSS1mR09MUEJGNDVPTGhTc3lpdGRVMXlON1FMam5Cc3JwNWhXaHgxSlVfOGdnb2FWN2t0cUVNc0N2VXJxSkI0elBTaUpvZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T21:30:00.000Z",
     "bron": "Google Nieuws",
@@ -2976,15 +2976,6 @@
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQnVFOXVIeGFKallHSGxHYXRiOWxTRy05bEZTeTNXOXdqaGZJTXMxUUY3TThEQ3cyRkFOa3RlSmdETXBndnhUMFJUNERBRXZvWUxoWW5keGtPWlZ5UlI3NE1OMVBmUE9XdENmdUlVSDNUcDgwd05TQnVCZzNOck1ZVDZZOHpUQnZHZnExMXgxMm1CTU9Jb1lVXzd2QjZBSlRPQllSMEJERHVuWmxOSmJpaHZvZjhfd3Bld0h2ZDBlQ0kxRVdZYTdLQkh2aFJ2aEdkcEdpcmFGNmE2enNt?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T20:42:22.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Bianka Mennema (53) wil na negen jaar Bravis-bestuur weer als dokter voor mensen zorgen: ‘Dat heb ik gemist’",
-    "normalized": "bianka mennema 53 wil na negen jaar bravis bestuur weer als dokter voor mensen zorgen dat heb ik gemist",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOelZTRWM2TmkzTnNSNU5sdW9UdmNleTdweVoyQUpKTU42WWpWMS11X3hRNkI3Y0ViZTVYNUl2Y2xPUFp2MWU2c1hXdUlZTGVzeXZ2RzZZV0JlQ1ptRThZbnFGN0tqSlFXOVdFWGFFcGxrUW1VR0FFTXN3LV9rak55SFhWZURIOXlqYlEtdGpTSXJtWTc5STZ6Tk1sR3pwMnp1eUU4cjQ1QUFLUl9pcjQxODJZc05VQmx6OXNOb3RIa2lIVlVhZ0hqRGllaDFyZmhiXzROQWVuRG1uNHJZSVlOSlNB?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T19:02:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3018,7 +3009,7 @@
    {
     "titel": "Stroomnet in Roosendaal is rond etenstijd 55 procent drukker dan gemiddeld: in deze buurt is de piek het grootst",
     "normalized": "stroomnet in roosendaal is rond etenstijd 55 procent drukker dan gemiddeld in deze buurt is de piek het grootst",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYWJBVDZaTjVubEZPRXFsb0FwaEdFRVJkVkRKNFJiOTFzWndfcHN1cmI3aFgtVnBRdTVoSkd4YzZTeHpVb2Fxc2UtcGtpVXczS01fT0hMWlktNU03b0dsakwxRWpOUy1TYVZraDA4QkNxVzZjd0d2TnI2d2hKV3IxQXE3Zks3RlNHTkFVVVFOQ0xhb3RnbDhwaTg2YnExZXZhdFR6SUVPTGVCb0k2RlE0alV5UGlRQXFldUgzZHpTMVJ2R0V3cWVzQlNYSENPcG0yc1czeUNsSlViNHE3RFFtbnMycFg?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNE1CRGtsYmgwcWtmNW5JQUpDdlQxYXl0cE5nTmNDRDhYTmVfeTJZUFpiZlVycnZDVGMwQWdLWjdTQU5EXzQ3V0RmNzZ5dWNEZUlodmFzTlhaMmVNWVhTZVRseDVxcGZfUGhseGlPNEI1VXdtSXBLTzZCLUIyTEl2WHd5dFB5V3hLZzVmQmNhTDB0TGUxTlZ6YlBtejFwbHFwWUxyOVR0S1lkbTdKYXdhU251YnBETWdmTWNQR3RrNHcxcFlJcGN0ZldOaXJWWWdnbnVRcjRMdWZHaEkyQTlxMHJackZqQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T16:34:00.000Z",
     "bron": "Google Nieuws",
@@ -3036,7 +3027,7 @@
    {
     "titel": "Buitenbrand op Westelijke Havendijk in Roosendaal",
     "normalized": "buitenbrand op westelijke havendijk in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSUNZS2JCXy1QSWt3WGV5X093Z2o5dzNXclRHVHF3c1diUGlndlo4RGN5akJqSENJUHNDMm5YeW5veDFET2lwcDJiblFucjl6NzN1V2pqSFpRRFdWd0N0Um1RYm1mSmFQOWZsRXdNRm9iR0ZuRWNxcWxlYjFDQ3NQNkw5WDRQakFjLUpBdEdkVUIteTlhcU81VEhyOXVlSE51T3FTc3JfN3Q?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaWd1S1djcUVBQWVGYWVHcEItZk9oTHZPZ0YxVmowSXZhNmpYMVRzQzQ5S2syaEU4Um1tRDl0eW1NdWtVZFZ6QVNFMTBwb0tDXy1wYndXS3FsSmdWd0poMWJOSk9TMTBVU1lmQ2xHTzlUeWppaHBFSExJSVo2T2NXcWNDejgycVpxTGxRR1UxakYyOVM5bEg5a3dZNWQyYWFf?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T15:30:46.000Z",
     "bron": "Google Nieuws",
@@ -3048,15 +3039,6 @@
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa196eC1kamNXeTZHNnVKQzNjeldIWV9JWHhWSUdQaTQ5UkRLdmZpc3N6ckdGb3VCak1zWnRBaTIzbktrdUo5MmxIWU02MTRwb2U0QVFzZzdjM3RRUzdiUzM4QmhNQjVqdGl4Z1lnd3BrUXRMMmNQRDdsZkpJRXg0UlhrWHVBSm1fVklzVFdDOUFyV0FWQkhFRDNLcDJPWGZVSWY5dFJkd1pLWThmUnlYZGdodUFBYzFJZmUtQTQ5UzNCcUlsQ0xaejVDakJCRHFhRGxJSmxBcVE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T15:11:30.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Het Klaverhuis was één groot hoogtepunt: ‘Onze stoutste dromen zijn waar gemaakt’",
-    "normalized": "het klaverhuis was een groot hoogtepunt onze stoutste dromen zijn waar gemaakt",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTkV2NUhwS2NFdVZuUW1fZnBzS0VaZll6TzJYRjJkem9fNG96a0gzOHpWV2JvWUt5UFNkSHlKNnVnSXpFckxERnJweWR2SGNZMXRtTTBMVmVxS3NqcnpKUEx1cXFRZ3N5ZFBXU2lYUkgyd3NfUy1sUGQ0aF9Fb3JWa2VB?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T13:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3093,6 +3075,15 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ3hkZHBUWTVadjZZRUw5aGdBcHIyRGdKZG44WnNKQ1FOTXl0MS01Q2dIZU44SzU0RHhrWkg0cHJXajhGTW9USmlqNkR5TDZoYXZOX2ZwRnZFdjIzY2FIT01nenFXX0FTWXJLVkFsb0gtMWU2VGZmU01sS3NNbG5Wc1lWRFJyTGlpenhsdTNtdHREc3p0RzJaUjFQTW9UbmtLNFE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T08:32:11.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Roosendaalse basisschool gaat dicht en haalt bijna 15.000 euro op voor Erasmus MC Sophia Kinderziekenhuis: ‘Ik kan het niet geloven’",
+    "normalized": "roosendaalse basisschool gaat dicht en haalt bijna 15 000 euro op voor erasmus mc sophia kinderziekenhuis ik kan het niet geloven",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQlJHSkI3MmpNX0xvY1NhNEVIWjVhb2hvemRCbjVKYjVCN19tT19oN3FGSkRyT1FpTGYwRGpjVzRtUWMtWDhKanFtOW1fZWpMWkRmMVRtenpOcU1xeWg2UThvak1lNWVqOFlKbjhRdnRiRFh2eGZacGVFby1LR2FIS19JbFR4RTZRSF9XaVlicFl3TDZXTVBRa0ZweUNzbnpsdGtjdjBUcVAwMXhVeXFmS05sRm1wT2ZPbVhLRE9sLS1VdElydmdNeGNjMUZXV0dYazFRSzZqcF9DSlc0T0pkZG93cHVZZjQtSkE2TXJpZzJteGFRbkZaZ3RFd0dTZWJ3MzVfUw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T08:02:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3219,6 +3210,15 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbnZDOHdweGxPOVhFMGhyT0RvWU9sZ0hfZ25tZzRUVm96eWM3QWs1cTlzR1dRcmdYX2lkWWxPMWpSZFpOd203dTZ6OG8zeWp4ZmdueTJWZU5ncHZvbkpnOVh0d2lhaGRPZjNvU2JGdkxLa3pWQnAzT0JDc0J2MzR2VTBrU015end0X3lJWGRjRjEwOXpZTTBKZzF3Z29KU29UUk9aZXBVWQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-15T17:45:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Inwonersondersteuning Roosendaal geeft hulp bij vragen over geld, wonen en zorg",
+    "normalized": "inwonersondersteuning roosendaal geeft hulp bij vragen over geld wonen en zorg",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ2dfZlI2SXZzcnZQa2JPcEZ2aURyUHJPdTBRak5ka29JdjBwZEVzanA0TmlGT29BNGI2U2EtWmFLRlZKdGdGV2Zud0FvY3J5V1A4a0JsNlBiaUhWb0lCTDJIWmRHWkh0QUhUb1ZZeTJhUWJaZ2JrUUlnUnhGdmpSdTU2WDh0bDNZV2NoYWFwMC1ZLVU0Y3hzSTQtbXBzbjlDWUp2V1ZiTHhjeHVjcnVNM21nWFZ0TmJkSnc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-15T11:01:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
