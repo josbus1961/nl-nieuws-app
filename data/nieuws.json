@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-17T00:22:55.325Z",
+ "gegenereerd": "2026-12-17T00:48:16.728Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Zweedse juf beboet voor het dichtplakken van monden van 6-jarige leerlingen",
+    "normalized": "zweedse juf beboet voor het dichtplakken van monden van 6 jarige leerlingen",
+    "link": "https://nos.nl/l/2644286",
+    "samenvatting": "Een lerares in het basisonderwijs in de Zweedse stad Göteborg zat het duidelijk erg hoog toen zij overging tot een opmerkelijke stap: de 54-jarige vrouw plakte de monden dicht van vijf van haar 6-jarige leerlingen met tape. Twee andere kinderen kregen een post-it briefjes op het voorhoofd geplakt me",
+    "datum": "2026-12-17T00:36:59.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/m/t/p/g/Q/odCo9ZgPAc3663Ko1327guMxvsgXBXzCNK8f9t/8x304x3984x2241-1024x576.webp"
+   },
    {
     "titel": "Voor verkrachting veroordeelde rij-instructeur weer opgepakt na nieuwe aangiftes",
     "normalized": "voor verkrachting veroordeelde rij instructeur weer opgepakt na nieuwe aangiftes",
@@ -263,15 +272,6 @@
     "datum": "2026-12-16T19:41:19.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/D/C/c/L/s/F5rTW5riJpNNfEkLQjYQcJ95CqyvDsb9f36eU4v/8x212x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Groepsfoto's tijdens G20-top geven een inkijkje in 'de wereld van Trump'",
-    "normalized": "groepsfoto s tijdens g20 top geven een inkijkje in de wereld van trump",
-    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5671006/groepsfoto-g20-inkijkje-wereld-trump",
-    "samenvatting": "Tijdens de G20-top in Miami verschenen deze week groepsfoto's met een bijzondere politieke lading. Wie goed kijkt, ziet dat veel traditionele bondgenoten van Amerika naar de achtergrond werden geplaatst. Terwijl autocratische leiders juist in de buurt van Trump mochten staan.",
-    "datum": "2026-12-16T19:38:07.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/16/G20%20Groepsfoto%202026%20Miami1%20ANP-578733102.jpg?itok=kx9hQzWE&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Zweedse juf beboet voor het dichtplakken van monden van 6-jarige leerlingen",
+    "normalized": "zweedse juf beboet voor het dichtplakken van monden van 6 jarige leerlingen",
+    "link": "https://nos.nl/l/2644286",
+    "samenvatting": "Een lerares in het basisonderwijs in de Zweedse stad Göteborg zat het duidelijk erg hoog toen zij overging tot een opmerkelijke stap: de 54-jarige vrouw plakte de monden dicht van vijf van haar 6-jarige leerlingen met tape. Twee andere kinderen kregen een post-it briefjes op het voorhoofd geplakt me",
+    "datum": "2026-12-17T00:36:59.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/m/t/p/g/Q/odCo9ZgPAc3663Ko1327guMxvsgXBXzCNK8f9t/8x304x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Amerikaans stel aangeklaagd nadat wasbeer baby doodt in illegale kinderopvang",
     "normalized": "amerikaans stel aangeklaagd nadat wasbeer baby doodt in illegale kinderopvang",
     "link": "https://www.nu.nl/buitenland/6420137/amerikaans-stel-aangeklaagd-nadat-wasbeer-baby-doodt-in-illegale-kinderopvang.html",
@@ -807,15 +816,6 @@
     "datum": "2026-12-16T07:14:11.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/qzjxu43abobl_sqr256/93/0/682/682/geschonken-f-16s-hoofdpijndossier-voor-oekraine-meeste-kunnen-niet-vliegen.jpg"
-   },
-   {
-    "titel": "Meeste F-16's Oekraïne aan de grond door onderhoudsachterstand en intensieve inzet",
-    "normalized": "meeste f 16 s oekraine aan de grond door onderhoudsachterstand en intensieve inzet",
-    "link": "https://nos.nl/l/2644107",
-    "samenvatting": "Veruit de meeste F-16's die Nederland en Denemarken aan Oekraïne hebben gegeven, kunnen momenteel niet vliegen. Er is een grote achterstand in het onderhoud aan de toestellen, dat in België wordt gedaan. Dit blijkt uit gesprekken die de NOS voerde met mensen die betrokken zijn bij het F-16-programma",
-    "datum": "2026-12-16T05:55:42.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/9/m/K/j/7/cfyxxwKNUpWf614x4zT93fx4oguCFMYb7KWfUJ3/134x124x2864x1611-1024x576.webp"
    }
   ],
   "politiek": [
@@ -2117,24 +2117,6 @@
     "foto": ""
    },
    {
-    "titel": "De Nooijer geniet van gekkenhuis rond Hoek-AZ: ‘Je bent nooit kansloos’",
-    "normalized": "de nooijer geniet van gekkenhuis rond hoek az je bent nooit kansloos",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT1BQNGJJckM0ZDBPV1Y3RlNucEhBeWlwUE1hYlRLNHlqQTVDc25PX21lSW5rM184dktuWms3OXo1aG44M0ZyaW1MWFJIWmxTSVZlUEtXWWIxMUhSeXZlWk9OOVkzNEg2MG84MDdQR1dINjhQWE9wbmh1THNoa1ZQS3lic3VaZEVReUVtYU1TWl8ydDZpTkMzQlMya2tvZHBjNU8zSlJSalh6X2o3bTM1UmR3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-16T12:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Twee kruisbogen en wapens aangetroffen na conflict in Goes, man aangehouden",
-    "normalized": "twee kruisbogen en wapens aangetroffen na conflict in goes man aangehouden",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTNieXRXeHJPOUJwWldScS1sMF94YXJHd2FRZ0JaYWpwdFlETDZrWjV2STJneFZMSkpqdlZ0ZUR2eUxJa2JFM2ZSWEJ5bWdEUUxGRDByMUhmVV9nVEJvSXlwbHQ3R3g4UVo5V3RMTDFDMVF4LS1aOWotZVBhZFFFRWRGZXlMTEd5SWFUY25uT0FTcDRJM09YeDkzWVZQNVJzTk03djYyLVg4TERf?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-16T12:28:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Beperkt aantal ontheffingen voor de Westerscheldetunnel beschikbaar: wie het eerst komt, wie het eerst maalt",
     "normalized": "beperkt aantal ontheffingen voor de westerscheldetunnel beschikbaar wie het eerst komt wie het eerst maalt",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFJPQ0VVWE92ZW9ERU1IN2xaM005QmpJb043TEstQWZjbmN6MEtqbVFaajZ3LVY0R05EZUtqYktSVGJkc0EtRTV4N2JoWXQ3V0tFcWxpMmdBb0pGMDVZR2hPbUhZSkk4djhkTmU3MTU3Tkh2eVhXck1xMTZKdWpvcG9CRHJYZHFIZTNBRnRoS3J4NnJQLS1mZ1NFSXpyQnNnSEJleElEX2d4RWJOVEFXTnNlUUY2b3ZPXzhSUFpQc0lFTENodnNrOHR5OEZfSjR4YS13WGswa1ppWlE5YWc?oc=5",
@@ -2176,6 +2158,24 @@
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcmYxM1c4RlROd0V2NEhqWUxRZTVXcnlwSUtIQmxRQ243VS01TDU5dmxjbHdQeEdEVGU2NWhHN3JKSlRneFJEejNPcnRLX3RDeUlJb1ZVQ1htZkxrWEplTTh5dXA3NDBJNEhmaFh6M2VlVWpGYVRhRmxidUxETC1jZjZHSHJkVThRS0U5WGk5Z1pvdEFmamhQbi1RbldIZ0M5QURUaEd4TXkyczlDRDJOSWEzREsxSk80a3dHaUN3MA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T11:02:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Intratuin neemt Groenrijk in Middelburg over",
+    "normalized": "intratuin neemt groenrijk in middelburg over",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXpkbnBKNkN6SkhkcmtQc2diRC1xaS1lOXQtZ191SkRwX2o3TzZuWm1Jam5kSjFCd2FCV3pDWFlCVnRtR2lCQ0JfbXVrWHU3VjBGTG8wZG1GYzZhSWxFN1laTnlpT19xTWxKRXJ2bGxpVEZxYzk5dkJuQjdYb1hSUkZuS0I3aUEwZjR6R3JtbFRiUGs?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T09:47:03.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Zeeland opent loket voor ligplaatsen met 300.000 euro minder dan aangekondigd",
+    "normalized": "zeeland opent loket voor ligplaatsen met 300 000 euro minder dan aangekondigd",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ0lTcFBHZ3IzcjJ3MXdZZHNEd3p0ajBzWEZ1Qnp4Z1Q2NzYwcnFNSGhpelpoQVRXdlI5eEI2by0ycHczazZ3WklSVmZFSmZibHZNMUx4ci04YkJTRjFVcXdieUw4WHNHR1BTMjVaVlRmSkpKOGNlbWVuSGczS3pHNHVVY09LdDJNYnVueGpKekZfN3p5UTR1SXE0SFBIYWZoYmV0dWlXdU1FOTFkeVlueFZzWVFZVGVSVC1NOXRZTjhJeFRFa3c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T09:45:12.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2411,7 +2411,7 @@
    {
     "titel": "Soof (9) verrast ouderen met zelfbedacht kerstgerecht: ‘Zuurstol’ maakt iedereen aan het lachen",
     "normalized": "soof 9 verrast ouderen met zelfbedacht kerstgerecht zuurstol maakt iedereen aan het lachen",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHh5U3NsTGJOWG9ZMFlCVW1US2tCVTk5c2ZjUDF2bVlLWWNqTTFOd1ZHdEx4empIbFhNUTI2MGNSRjB2NjVyT2tjU2hfb1c0ekUzT0NtcExfMlp1QVBYM01oQU9na0NIVDFmUWt1d3lkaFlMbE1tOFhyVDB6M1B5X3RYX0VnR1hPWVhLSkpQQ3NFZGljZjZCb0x0UTJhTEpzTTQwVm4wV29pbjBneEVmb0UtUnI5dzBvTGNGZkpXUEJvZ24tSVE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTDJoYUo3MjhoQ3V5aGJHZ2JBdjdMU2JxbzhvaER6R3B3WkVpUnoya0xJenNhdTBTR1J0TzhVQXZKdHFhUml3S0p3TlRyYzl6RjFFaXZad3BOUnBlOEkwSHo1MTFsS1ZQdWhoZ2V1ZXFsbmtRUlBGTnN0dzJRVTV5ZXYxbXJ0NWFobmZrRFNGeEtxRUZJRmxRTE5CeHRwLUZMNXp5QkxQaUZGaFFWeGJfOWVTaklsV0t2ZmFweTdJT283dFk2?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T19:30:07.000Z",
     "bron": "Google Nieuws",
@@ -2591,7 +2591,7 @@
    {
     "titel": "Vijftien basisscholen in Borsele doen mee aan Trommel zonder rommel-dag",
     "normalized": "vijftien basisscholen in borsele doen mee aan trommel zonder rommel dag",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT2phSldlbDVaNkh1WVZGSWNqZHlYVFpYLWpmZHR6T1JNXzNRRFotSUVEZjFGQ1pHNU9VMDlhc0RCekUtYmNqejI5b2hqWS1CcTdoMXZNVnRpYzNISk45R0FOQ1RRVlIzcFBSZmU3dHJRSmlxM2p5bkpTZFJ4b0FNb3djSG1MNnR4NGh5NnllMWQtaC1iNHhyMnVYbGRFTm1xRllrQ0ZqVU1sWU0?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYjFUay1XZWoycWg5T2ZnbVB2eGJPbjN1R01ndG11LU5YWlFZNkIxc1lrZXNPR0dQUi1zTmVXdFJaOGdTTV9OczJwRjBNRmx4VFNKYkpKY05IQ3k1cHdBZjZrVC04V2wwTE5xMWJUQmRpc3owQzd0bngwNkJ0SWpDdVRrTk93eHFkSFJtMTNrUm1idy1WY2lZR2RHNkU2Z18tZWY5YkVoOU5wMGhW?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T11:47:00.000Z",
     "bron": "Google Nieuws",
@@ -2701,7 +2701,7 @@
    {
     "titel": "Oppas (38) uit Kwadendamme die jongen misbruikte hoeft niet terug de cel in: wel taakstraf en strenge voorwaarden",
     "normalized": "oppas 38 uit kwadendamme die jongen misbruikte hoeft niet terug de cel in wel taakstraf en strenge voorwaarden",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcWRRMWFBT0FXSWZZcHVrUUYzWFZVVFItM2hfd0ppLWE0eFZnN2hiV1FKU3dQNjgtU2hwcWxBNmZRb0dKMFFVOW9jdlJiVVd0R2o1MGVmbTQxamExakx1NmtiOWNmS3NyaFdWNFp2Q0VzNFRUOWVkeEdQYWFaaXN2NjZqaDZISDQ1SHJLbnFXNW11bjBPQjlFNW11aVhuVEo0X3RQSUUtWGgxMVJ4a2dHTldjRENNTWtsQ2lnZjZhOVZLSDl4U3dILXpkeFNrSmM3RFJWTVFMVWwxVVU?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbDZJbXgwcUl4SnFaQmpMN1BoWnROaDR4SU0tLWpyQWhTWXg2Y2NvSjlGcFBzb1B6RGhraVVFek5jUGFTNHM2ZUFmV1oydUkxSmRiTU45Q3ozTDZJM1hqV2tQcUhhSDkwazNkMXNBSkFnR2kwTkVxX0NXTmc3RjIybFpuZnF4LXcyUHEybGhEUE1TRzhqeHVaQ3c1bUxLeV92UzZfeFR3eUhFWm9UZVNkSFNOUVZzbGFqYVJiWHBwb1dzam1kOTlPWS1VVlQ0Wi1lWklNN3VZd0Z1dThzMzU1NVF2TzRIU1E?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2973,7 +2973,7 @@
    {
     "titel": "Drone met warmtecamera scant 1.300 woningen in Wildert: inwoners krijgen gratis advies om energie te besparen",
     "normalized": "drone met warmtecamera scant 1 300 woningen in wildert inwoners krijgen gratis advies om energie te besparen",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUHloSDJKR0tESXVoN05ZRHZpVElNOEhnV3dtUmxNRXVmVFF1eWFkbXJaZjZpN2JHM21QckF4V29QQUtYcUlYZlVmMnowR3RsTDhzanJTYzFGUk91R0lZNFZaU2pxcmZLUTVEX2tQX3VEQXZaZW82Nm5LSTRxdnY5YXJSUHRYZlBpWmR5eFlxdFZVU0ZSS25LVGNCM0hGRmYxSWVBQ1lRMmlmb0w1Nl8zSEhheDNXZ2MzU0d4WWNFTlNPZDZnUGRFa3V3TFdrWkx6RlJlZnJHTEJpRUpBaVZGbG01V1BxSVVM?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX2xQckx4WWZsSnhWUHJTU3Rkd1ZEM2R3UlYybWNWN0U4elNNR2ctTG9xcVN5RFpKQmVJMmtpMm12c0ROUHN3cm1PdHNiLTZ2VU9ubkRkbHVjMGxfYjR2ajJ3Z3BnLTVUUjEzcWlGRFRJbFFyNml2QzdtbHJrWW1hNGU2WVZaR3ExSUN5SDFMMlZ3b2JuWm9oRmFWbEluM2lWeFZLR3AzSjFwOGY0dXZYMjZtVEQwRDVibzlJVEZKcE44anU5UDVJUTlabWZrWHNsOEo0TVpNZmFYYU1QYWdpaQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T17:20:57.000Z",
     "bron": "Google Nieuws",
@@ -2998,15 +2998,6 @@
     "foto": ""
    },
    {
-    "titel": "Als ripdeal mislukt, scheurt Piet van O. (23) weg: vlucht eindigt in horrorcrash met drie doden, rechter stuurt hem 7,5 jaar de cel in",
-    "normalized": "als ripdeal mislukt scheurt piet van o 23 weg vlucht eindigt in horrorcrash met drie doden rechter stuurt hem 7 5 jaar de cel in",
-    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQOXJ6anVwSnppMXBFdlI4aE5md2YxRHVLNjRtY3NJeHBBUGE1RXJzV2dXY0kyeUhOc0NMdXV5SFk2QTJ2MTY3elZrUFFRcVFkRXdCQ3dDY1NHYU5ucUQ2MHlSNUJQX1RtQUxKa3hOZnZBb29PX0t5RVlLa3hQeVIxcGZIVGRrSjVNbVZHVE9aODNoT3J3NmRES192a0pkcVpHdmNJOElSSWVmWWFaUDdKV01Oc044NmRBcDdLU3Q0blBfeUo1NmxmWWJEdW1PaGd5T0pJRG9KVkZlSFpRS1ExRHg5YUpVTFNXNFFUYk9zd1pGWnVFVGNNMUdlSEdLXzd5MlEw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-16T16:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Piet van O. krijgt in hoger beroep 7,5 jaar voor schoten in Roosendaal en fatale vlucht",
     "normalized": "piet van o krijgt in hoger beroep 7 5 jaar voor schoten in roosendaal en fatale vlucht",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbC1TdmlENmZLVENwSGxWTHFISHkyemp1MVhELTFDbEMxdjJPZ2p1TzZaNF83Ty04VUhtNWQ2MmpWcEhNNFBheDFWOVFtc3lzSTlqZ1ZPTDRWazczalByYWpYcmJSZ0pCMkY5ZjlRV1JxSGw4b3g4Z1F0YU1POW9hWEdkRVdOSy1zOWYxQnEzUFVzdXFVV0dHRG14WDJkNU95ampXVkRjcThqY3ZNV2o2N0lRRWM2Z2thWldvanlLbjNZM2cwNGI4UnBwTQ?oc=5",
@@ -3016,11 +3007,11 @@
     "foto": ""
    },
    {
-    "titel": "Piet reed zelf niet, maar krijgt wel 7,5 jaar cel voor dodelijke spookrit",
-    "normalized": "piet reed zelf niet maar krijgt wel 7 5 jaar cel voor dodelijke spookrit",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnhUckN1Z21TV2NFR3V5bWdacmVWZ0Q4eGJ5T292MUk4ZlJFdWFJZHZPRkJpRDdXRzk0WmpjUkx0NXU0aEZvb3MyeUw4WE00b2RQLTY2MnlId005VXRJR2R3Qkp5SmNhU0dYTF9OdlY5UGxmdGpnRWUwT1N2VWdSZ3RKcUh0RGRsTVpFQnE5cGxvenVTQUpRWHl5SWVXRThkZ2ZSNHhIVlRGR0tXV3pLc19ubldpUQ?oc=5",
+    "titel": "Als ripdeal mislukt, scheurt Piet van O. (23) weg: vlucht eindigt in horrorcrash met drie doden, rechter stuurt hem 7,5 jaar de cel in",
+    "normalized": "als ripdeal mislukt scheurt piet van o 23 weg vlucht eindigt in horrorcrash met drie doden rechter stuurt hem 7 5 jaar de cel in",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQOXJ6anVwSnppMXBFdlI4aE5md2YxRHVLNjRtY3NJeHBBUGE1RXJzV2dXY0kyeUhOc0NMdXV5SFk2QTJ2MTY3elZrUFFRcVFkRXdCQ3dDY1NHYU5ucUQ2MHlSNUJQX1RtQUxKa3hOZnZBb29PX0t5RVlLa3hQeVIxcGZIVGRrSjVNbVZHVE9aODNoT3J3NmRES192a0pkcVpHdmNJOElSSWVmWWFaUDdKV01Oc044NmRBcDdLU3Q0blBfeUo1NmxmWWJEdW1PaGd5T0pJRG9KVkZlSFpRS1ExRHg5YUpVTFNXNFFUYk9zd1pGWnVFVGNNMUdlSEdLXzd5MlEw?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-16T14:55:39.000Z",
+    "datum": "2026-12-16T16:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3045,7 +3036,7 @@
    {
     "titel": "Spiegeltent opent vanavond op Heuvelplein in Essen met gratis concert van De Corsari's en USUAL",
     "normalized": "spiegeltent opent vanavond op heuvelplein in essen met gratis concert van de corsari s en usual",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR29UMXVPSHRCYkJjZlktQUtCNDR4bDh6MWVMVF80LW95TzRRamc1UFkyaEwwV0ZzSGtTRFFaU1lMVktMY01ITExTVUkwRmxhc0cxWDJUVU51WnRtYkJXWGxrZnFGeHJpOG9YcTNZc0RZcDBSOHg5aFRtU0JNNW9MT0doc0xUQlMtMndGTWxNZnUyWTh1SmlzTy1NOGJlNnBaNGlVQXFBYThhZjVjWkFudDVJZTlRU0ZDU0ZYM1dHdWhCOGJPNEFETmJDVUJFdw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkdweDYtY3V2eXUtbDZGRVJHMVNFN2NwQkpZWjc4Rl9zeGhHTVFNX1dnSTJ1UF9SaDRPbF9VWGo3MFFLUGpJTkZlQ3dESUtTQzY5V2hFVjVudlVkNWVtZlp6clRRTV9udk5Ka3puMW8zSUdraFVkRE9pczIxUm82WEUtYW84TTlfTExOYTF3czZpQmhOdGFhRDR3ZXBFblk0ZlNESkwzZlNWSjlrRTdOQnVqTG1rdktQQmQ0NkR0czBqcUVBTDZ0Nm1xcE9IdzA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T14:13:15.000Z",
     "bron": "Google Nieuws",
@@ -3210,6 +3201,15 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaEktQ1ZwMVBtalJPc2VaeG81XzFaWFk0X3d5Z21RRmlYZVJROXJJeFhZLVdkRzlBTE5pV0pYSTlVbmZNOFpXbnpxV2UwTURYbnpTN2RzcTVROW9zVDBTc0lZd29hSE1yaGtTbHUwR3lyWGE4aktpWjh1enZoUktaUTE3c0ZST3VpX25JcnhtN21wM1RsbzZORHg4YkxmUDE5NXNVb0JjTTdZQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-15T09:41:29.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Basisschool Klaverweide enthousiast gestart aan 48 uur durende actie",
+    "normalized": "basisschool klaverweide enthousiast gestart aan 48 uur durende actie",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZHVLY28zVUZJLWJKYTd6YUVoU0xjOGRHLXlpMnlPN1pDODlPbFFoeksyYjNialVuaU9ZLUhyLUhyaXlQNC1UM2RrYnBpdU5WQmpNYVg4bHRUU3JWUUdESGZoREtPTm1NMGVzTnd2MzdaNEs3dG1Yd1U2eU1RRGhkQjU3a3VqX0dwbXh6akNWa3duUTd1SnNCOHNlYnZUc3p6R3N2QTRVWUt6WXdQWWV3ZnRiV0M?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-15T09:07:36.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
