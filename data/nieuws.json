@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-17T21:10:45.986Z",
+ "gegenereerd": "2026-12-17T21:36:04.295Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Gerard Joling heeft twijfels over hoogbegaafdheid Gordon: 'Ik heb het nooit gemerkt'",
+    "normalized": "gerard joling heeft twijfels over hoogbegaafdheid gordon ik heb het nooit gemerkt",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671245/gerard-joling-gordon-twijfels-hoogbegaafdheid",
+    "samenvatting": "Gerard Joling (66) was donderdagavond te gast bij 'Vandaag Inside', waar hij reageerde op de uitspraak van Gordon (58) dat hij hoogbegaafd is. Gerard heeft daar zo zijn eigen gedachten over. \"Ik moet je zeggen: ik heb het nooit gemerkt, maar het zou makkelijk kunnen.\"",
+    "datum": "2026-12-17T21:31:02.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/17/GerardGordon.png?itok=9YXNjcUr&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1200&amp;cropHeight=675&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Sicilië geeft jongeren 500 euro per maand om te voorkomen dat ze het eiland verlaten",
+    "normalized": "sicilie geeft jongeren 500 euro per maand om te voorkomen dat ze het eiland verlaten",
+    "link": "https://nos.nl/l/2644423",
+    "samenvatting": "Jongeren op het Italiaanse eiland Sicilië krijgen 500 euro als ze ervoor kiezen te blijven. Die maatregel hebben lokale autoriteiten genomen om een leegloop van het eiland tegen te gaan. Sicilianen van 18 tot 25 jaar kunnen nu beroep doen op dit zogenoemde \"resterend inkomen\". Voorwaarde is dat het ",
+    "datum": "2026-12-17T21:23:12.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/A/P/2/p/T/GfEho9krQyDsd7LiNUDZHwrRZLZvcNYERyQAQq6/8x360x3984x2241-1024x576.webp"
+   },
    {
     "titel": "René Froger krijgt hoop op terugkeer naar het podium, maar geduld wordt op de proef gesteld",
     "normalized": "rene froger krijgt hoop op terugkeer naar het podium maar geduld wordt op de proef gesteld",
@@ -254,24 +272,6 @@
     "datum": "2026-12-17T19:36:24.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/C/M/U/y/c/QcqYU6SLfKVcbJ5jzzLQeZdpKqMbqTP7eyVVRcX/8x421x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Dit is hoe hackers AI gebruiken: 'Het is compleet aan het exploderen'",
-    "normalized": "dit is hoe hackers ai gebruiken het is compleet aan het exploderen",
-    "link": "https://nos.nl/l/2644406",
-    "samenvatting": "Bij securitybedrijf Northwave is het wel eens rustiger geweest in de aanloop naar kerst. \"En ik heb niet de indruk dat dat na de kerstvakantie beter gaat zijn. Ik vraag me af of computerbeveiligers de komende jaren überhaupt met vakantie kunnen\", zegt Pim Takkenberg van Northwave, dat gehackte bedri",
-    "datum": "2026-12-17T19:30:02.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/E/s/w/o/Z/cbfmusABcywpT1TVSb17R4hnCQwwma6QQhougt3/8x212x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Enzo Knol kan weer kleine stukjes lopen na val met snowboard",
-    "normalized": "enzo knol kan weer kleine stukjes lopen na val met snowboard",
-    "link": "https://www.nu.nl/achterklap/6420268/enzo-knol-kan-weer-kleine-stukjes-lopen-na-val-met-snowboard.html",
-    "samenvatting": "Enzo Knol is volop bezig met revalideren, laat de bekende YouTuber weten in een update. \"Ik kan alweer even zitten en kleine stukjes lopen\", zegt hij op Instagram . Knol belandde in Innsbruck in het ziekenhuis na een val tijdens het snowboarden.",
-    "datum": "2026-12-17T19:28:29.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/5fjxaqeaqpuy_sqr256/53/60/532/532/enzo-knol-kan-weer-kleine-stukjes-lopen-na-val-met-snowboard.jpg"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Sicilië geeft jongeren 500 euro per maand om te voorkomen dat ze het eiland verlaten",
+    "normalized": "sicilie geeft jongeren 500 euro per maand om te voorkomen dat ze het eiland verlaten",
+    "link": "https://nos.nl/l/2644423",
+    "samenvatting": "Jongeren op het Italiaanse eiland Sicilië krijgen 500 euro als ze ervoor kiezen te blijven. Die maatregel hebben lokale autoriteiten genomen om een leegloop van het eiland tegen te gaan. Sicilianen van 18 tot 25 jaar kunnen nu beroep doen op dit zogenoemde \"resterend inkomen\". Voorwaarde is dat het ",
+    "datum": "2026-12-17T21:23:12.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/A/P/2/p/T/GfEho9krQyDsd7LiNUDZHwrRZLZvcNYERyQAQq6/8x360x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Vijf arrestaties voor dodelijke mishandeling van militair in Japan",
     "normalized": "vijf arrestaties voor dodelijke mishandeling van militair in japan",
     "link": "https://www.nu.nl/buitenland/6420226/vijf-arrestaties-voor-dodelijke-mishandeling-van-militair-in-japan.html",
@@ -807,15 +816,6 @@
     "datum": "2026-12-17T00:36:59.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/m/t/p/g/Q/odCo9ZgPAc3663Ko1327guMxvsgXBXzCNK8f9t/8x304x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Amerikaans stel aangeklaagd nadat wasbeer baby doodt in illegale kinderopvang",
-    "normalized": "amerikaans stel aangeklaagd nadat wasbeer baby doodt in illegale kinderopvang",
-    "link": "https://www.nu.nl/buitenland/6420137/amerikaans-stel-aangeklaagd-nadat-wasbeer-baby-doodt-in-illegale-kinderopvang.html",
-    "samenvatting": "Een echtpaar uit de Amerikaanse staat Florida is aangeklaagd nadat hun wasbeer een baby van vier maanden heeft gedood. Dat gebeurde in een illegaal kinderdagverblijf dat ze aan huis runden. De wasbeer was hun huisdier.",
-    "datum": "2026-12-16T21:55:51.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ec4xr5jad8pd_sqr256/311/1761/3415/3415/amerikaans-stel-aangeklaagd-nadat-wasbeer-baby-doodt-in-illegale-kinderopvang.jpg"
    }
   ],
   "politiek": [
@@ -1280,7 +1280,7 @@
     "samenvatting": "Jermaine Wattimena heeft zich donderdagavond verzekerd van de tweede ronde van het WK darts in Londen. De darter uit Westervoort had weinig moeite met de Argentijn Jesús Sálate: 3-0.",
     "datum": "2026-12-17T21:02:39.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/4xzxr1daem6k_sqr256/0/0/3320/3320/wattimena-als-zevende-nederlander-verder-op-wk-darts-na-zege-op-argentijn.jpg"
+    "foto": "https://images.nu.nl/m/xq5xc3dajuju_sqr256/1004/3/3667/3667/wattimena-als-zevende-nederlander-verder-op-wk-darts-na-zege-op-argentijn.jpg"
    },
    {
     "titel": "Live | WK darts | Tegenstander Wattimena straks bekend, nu Price in actie",
@@ -1310,13 +1310,13 @@
     "foto": "https://images.cdn.nos.nl/4/4/z/c/a/f/CcmaNTe8EHBfu5ggotHjZeq1ARSwiGSh1pCbcMe/3x58x3536x1989-1024x576.webp"
    },
    {
-    "titel": "Live | Conference League | Ajax en Twente virtueel elkaars grootste concurrenten",
-    "normalized": "live conference league ajax en twente virtueel elkaars grootste concurrenten",
-    "link": "https://www.nu.nl/voetbal/6420259/conference-league-ajax-en-twente-virtueel-elkaars-grootste-concurrenten.html",
+    "titel": "Live | Conference League | Tiental Ajax blijft knokken, ook Twente leidt",
+    "normalized": "live conference league tiental ajax blijft knokken ook twente leidt",
+    "link": "https://www.nu.nl/voetbal/6420259/conference-league-tiental-ajax-blijft-knokken-ook-twente-leidt.html",
     "samenvatting": "Welkom in dit liveblog! Hier houd ik, Tim Siekman, je op de hoogte van de wedstrijden Ajax-Getafe en FC Twente-Kairat Almaty in de Conference League. Veel plezier!",
     "datum": "2026-12-17T18:40:11.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/m4lxm5ta4fte_sqr256/976/0/2546/2546/conference-league-ajax-en-twente-virtueel-elkaars-grootste-concurrenten.jpg"
+    "foto": "https://images.nu.nl/m/uytxqvgavqgm_sqr256/914/1/4127/4127/conference-league-tiental-ajax-blijft-knokken-ook-twente-leidt.jpg"
    },
    {
     "titel": "Belarus mag hoogstwaarschijnlijk geen EK-kwalificatieduels spelen door sanctiepakket EU",
@@ -1391,13 +1391,13 @@
     "foto": "https://images.cdn.nos.nl/1/B/n/T/E/Y/MjtugZvkBiweiLmNiDJbTUTMpwh8zhXh3T8vTTz/0x0x4000x2250-1024x576.webp"
    },
    {
-    "titel": "Wisselvallige Van Duijvenbode wint op WK en treft Van Barneveld, Kosters verliest bij debuut",
-    "normalized": "wisselvallige van duijvenbode wint op wk en treft van barneveld kosters verliest bij debuut",
+    "titel": "Van Duijvenbode en Wattimena winnen op WK darts, debutant Kosters kansloos onderuit",
+    "normalized": "van duijvenbode en wattimena winnen op wk darts debutant kosters kansloos onderuit",
     "link": "https://nos.nl/l/2644357",
-    "samenvatting": "Darter Dirk van Duijvenbode is het WK in Londen begonnen met een op het oog eenvoudige zege op de Zuid-Afrikaan Rudie van Staden. Het werd 3-1 voor de Nederlander in Alexandra Palace en daardoor treft hij Raymond van Barneveld in de volgende ronde. De uitslag doet vermoeden dat Van Duijvenbode een m",
+    "samenvatting": "Darter Dirk van Duijvenbode is het WK in Londen begonnen met een op het oog eenvoudige zege op de Zuid-Afrikaan Rudie van Staden. Het werd 3-1 voor de Nederlander in Alexandra Palace en daardoor treft hij Raymond van Barneveld in de volgende ronde. Later op de avond haalde ook Jermaine Wattimena de ",
     "datum": "2026-12-17T13:47:54.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/8/W/q/e/m/cF2yiU66qqEiJGccJR5mRqJhWv9f1e96ZaXEqRS/7x52x2160x1215-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/7/G/Y/V/z/z/3RGTiMHxmNgMRig21mCo3G5a2oJxLBRuv8VaaRB/0x0x1920x1080-1024x576.webp"
    },
    {
     "titel": "Amateur Kosters kan niet stunten op WK darts: 'Gooi normaal voor bijna lege zaal'",
@@ -1955,15 +1955,6 @@
     "foto": ""
    },
    {
-    "titel": "Werkstraf geëist tegen man (62) uit Sint-Annaland die politici bedreigde op X",
-    "normalized": "werkstraf geeist tegen man 62 uit sint annaland die politici bedreigde op x",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNFpsUlNBdl80VjR2LThhTWhKNk90Y0wyS2JRTEstTHBMaVhzOXdhMm1jc29lclpQWE1EREg0VHJYQlZwYVBqd21CM2w1Tzc2ai1BUlpCUWREMFNaMFhETDg3bzdSblRzNF9rMmpmLUVhNnlncXlaemZwcDNia0c3Z1YxYmc1cmVNeE1yV014ejJKVHpZUGY5TjFQOU03ZUhmV3BzbWdEb01id0gtRVhzQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T15:30:06.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "‘We hebben het hier niet over de aanschaf van een nieuwe fluitketel’",
     "normalized": "we hebben het hier niet over de aanschaf van een nieuwe fluitketel",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQelhvWmlzXzFCRDNJc200eWo5QlF0UW13SlVZbFVZUmhzTjRaQkJNek5WcC0tVmxDMHduV1BBMjN3MGFIZWlySHl1d0lvdURxbjI4Q2tKRnFSTU5nVTI4VHZuM2xFTXlPVXRNOUYzd09pT1dGUk1zSEtveGNzblJBWE1GMU5HSFFNNjZLYlBDSHF5ckZxV1VnWkE3QzlLeVJtN0x3eURXS2w?oc=5",
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcHZaWDRGTVdnNnRWU0RDbGZaU0hFUC1LaHdQSlUxclFWcmt5TkZ2d190Wnp6bktiZXVGZ01ZanBreDJnOUxBTTRtblBoaEZTMXl1QmRhQzd2d3VqU1g5Q1VzVGV3SVZNdlQ1RF81RFNuaFBpOXFOYS1nVzhjdlIwbU9OVjY5QWxPQXB2R3pJbHBoUmJ4bXE0N0dwaEtjdjllX254UnQ2cVJnZFA5UjVXNkVFSUFKS1hpd3o1eEFLVjhQYlpBXzU3U1AtQXg4U25QTFpVd1dXSGx1UWl5aU9XS292eUw3QndfWG4wMWJEdUo5MFRPbWJBRDVWOFU?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T07:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Waarom Sluis en het COA kiezen voor één groot opvangcentrum in Aardenburg – en niet voor kleine locaties in de kernen",
+    "normalized": "waarom sluis en het coa kiezen voor een groot opvangcentrum in aardenburg en niet voor kleine locaties in de kernen",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVk12ZVJTMTFjUmFWUVFDeWtzcHhCWWM0dFJDSnAxcTdDRGk5ZmtBR3dJRk9tcUhpbFRKMllPdVZFMVVRcWtuTzRWNkhZU1NoQkJSSGFmM2NvWXFJU29QcVVxQ1RDNkw1WEw5aWhkTkFIVDhOSVd2R1BweUlBS01YLXRUdTgwMWl2aTVrZmlPUkIzTlRWWVpKSVpuVzlRQ0g4N1JkdVlHVWhydG55YVRILW5QZ21NVFNjdm9WbUliamJzLTBmemhxRF9PeE53eFhVczhXbEhWZjR4OEtEbzZOOHh4X2Y?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T06:30:20.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2465,7 +2465,7 @@
    {
     "titel": "Afgelopen week 12 meldingen van de gemeente over onder meer bouw in Borsele",
     "normalized": "afgelopen week 12 meldingen van de gemeente over onder meer bouw in borsele",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVNMWm13aEx5aDRzRnZBel9KUXREUy1pcThuek1aRUw0SXVTX04zYkg1R0gxSVZ6VXdyZWNibjk2SmZodjVKRERYY3BZSmxuOENXU1NxRVlMd0xOWGMwal9TNWQwQnhFTFNuTTAzVElQTkN2cGI2RkluUVlZcDdWdzVka0Y3QWVGSzRMREdnTGs4UTVjcXE1OEY5a2ZSa01WdXNmTVEzeWo1aXpnZVNEVlNR?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1FmUVFMZWtpeDRIZFUtRm1vNWNncThpN3IzRGk0TGFYb0RHdmZwNDhxZEN0T1FWNWhvcXBfdG9kR2xqRHRxXzYyNkhHUUpLTzkzbkg5U3lVSGtWQTZ3SmZaM3ZXNGtOcm5XY2x3SkRybmFGeEl0UVF5ZHlndEQxQTlEV1Z1ZWVMZjJXdllsVEp5U2NTaEhUQ1dab01rbjZ6eVdXLTAwU19hY2RYSU1LUg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T10:01:48.000Z",
     "bron": "Google Nieuws",
@@ -2953,36 +2953,18 @@
   ],
   "roosendaal": [
    {
-    "titel": "Bianka Mennema (53) wil na negen jaar Bravis-bestuur weer als dokter voor mensen zorgen: ‘Dat heb ik gemist’",
-    "normalized": "bianka mennema 53 wil na negen jaar bravis bestuur weer als dokter voor mensen zorgen dat heb ik gemist",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOelZTRWM2TmkzTnNSNU5sdW9UdmNleTdweVoyQUpKTU42WWpWMS11X3hRNkI3Y0ViZTVYNUl2Y2xPUFp2MWU2c1hXdUlZTGVzeXZ2RzZZV0JlQ1ptRThZbnFGN0tqSlFXOVdFWGFFcGxrUW1VR0FFTXN3LV9rak55SFhWZURIOXlqYlEtdGpTSXJtWTc5STZ6Tk1sR3pwMnp1eUU4cjQ1QUFLUl9pcjQxODJZc05VQmx6OXNOb3RIa2lIVlVhZ0hqRGllaDFyZmhiXzROQWVuRG1uNHJZSVlOSlNB?oc=5",
+    "titel": "Klemmend beroep op Roosendaalse raadsleden: ‘Verhuis verslaafdenopvang niet naar Haiink’",
+    "normalized": "klemmend beroep op roosendaalse raadsleden verhuis verslaafdenopvang niet naar haiink",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0x0Y29fQjYzTzh6VVlSal9NMXZuOTAxYTFJSDNFZWpUaERZUGdmR2VtSi1JNDRyT183bllQZnlQbHFtTFhpaE02T3U1Vy1VbjkzbWxrLVpQSUxkQk1PWVpYeHhuZDU1ejJuclpnNzRhMXhFV2U2NTZseG5rdUdoR2RtdTdSdzB0WUptZGhERWVucnA0dVJ0SzlKcXN3a1U3MndQNXBsam9CYS1wUnRocUNnQU1GZzY3aG82NjFZRzRrbUE?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-17T19:02:00.000Z",
+    "datum": "2026-12-17T21:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Gemma Wagemakers uit Hoeven ontvangt Koninklijke Onderscheiding",
-    "normalized": "gemma wagemakers uit hoeven ontvangt koninklijke onderscheiding",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZXFSLW4ta2RBUFBodE5EZHV5MkRyS1hmOE1fSUZjZ2plcTBzczE3WEtfNjF2Zk9qSjFFeXpwZzNXVUE3djZyVGs3ZDY5ZEl1ci1MUXdkTnd3VmRYdGxnMjJzdm9FbzBWb190dWdaTUt1bjBsTkpneTVpMmRNRENQcW5IWmJwMUh4R0s0VHlRR3htdw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T18:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Bewoners Tolberg spreken zich uit tegen komst van verslaafdenopvang: ‘Handel alsof het je eigen kind is’",
-    "normalized": "bewoners tolberg spreken zich uit tegen komst van verslaafdenopvang handel alsof het je eigen kind is",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY0tjZXFodm9GUjF6dEpRY3o4UFpQQ0ZjWWQ1cXJZam1seG4wcFk0OEVidWRDNGIyZzhNSE5HelE4Z0JxX1F0eE9aaHYxZUUybzdvRVF3dDRKcFRLUFhSVHBsYUNlODkyT3FZYm4zeGdOM3hfYkVkTUxZUERTVlBVc1lMQVhlaTZxcWlzTDdRZjVpMlFXa21pTHd3SzhvQVI4Z0ZqcjlQR3J2Ujl5NWZybDJQSzRwa3JKX19KYnlJSDVUQURES0hHblVfZHdnM3ZDTzk5c3RvSFFDYnloajkw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T17:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Bezorgde Roosendalers spreken gemeenteraad toe over mogelijke komst van verslaafdenopvang",
-    "normalized": "bezorgde roosendalers spreken gemeenteraad toe over mogelijke komst van verslaafdenopvang",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYlVoNTVpcE1jdGZMM1pzYXZ6UUVtU0dKck1VRmpVNm1iT0FlWEFnS0xpbGpSaXBOcTgyWjhmREduXzI0S3Q4RUsySW1wdjVvbnJ4UTdqbXdQUUtLYkk5LTBQeGs3YldsWFBVaGJLSHpvUlgxdlVnR0d5RlRUNHc1T0ltTjhLWGpRcXFMeXlGaFVFLTJ6cWI5X1dIbnR4QWMtT1hkZlJreXRLbGtTeXdUcFMwR254eklLb2JYb2EzQTRYNG83VlNxN3BISGczXzg?oc=5",
+    "titel": "Inspraak over mogelijke opvang voor verslaafden begonnen: ‘Hoe kan de veiligheid gegarandeerd worden?’",
+    "normalized": "inspraak over mogelijke opvang voor verslaafden begonnen hoe kan de veiligheid gegarandeerd worden",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNWVzQXRMaHpjYTV2VXhNTm9BaWZHRDk5NGtpYmlGTzZRY3pET3R3RWVHQkI1LWFwV1p1bThyNDJFb2xCRWNYQ19tamU3N1lNLVc4eF9LblkwYnphNXY3MGp4SHFjZGhLZTdhUUVjaHFRS0tjVlJPc01uSVF5YVlQb2lZRGE1NTIwOWtLc01VWFFCdmpscTViOTh3X3RRYkFNWjlGZWIzOHNRWk5Pa1RSMmthSFNqemI0ZUpzTnpFdTZ5Zl9DMTE3cF9vS0d1bm8?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T17:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2998,9 +2980,9 @@
     "foto": ""
    },
    {
-    "titel": "Inspraak over mogelijke opvang voor verslaafden begonnen: ‘Hoe kan de veiligheid gegarandeerd worden?’",
-    "normalized": "inspraak over mogelijke opvang voor verslaafden begonnen hoe kan de veiligheid gegarandeerd worden",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNWVzQXRMaHpjYTV2VXhNTm9BaWZHRDk5NGtpYmlGTzZRY3pET3R3RWVHQkI1LWFwV1p1bThyNDJFb2xCRWNYQ19tamU3N1lNLVc4eF9LblkwYnphNXY3MGp4SHFjZGhLZTdhUUVjaHFRS0tjVlJPc01uSVF5YVlQb2lZRGE1NTIwOWtLc01VWFFCdmpscTViOTh3X3RRYkFNWjlGZWIzOHNRWk5Pa1RSMmthSFNqemI0ZUpzTnpFdTZ5Zl9DMTE3cF9vS0d1bm8?oc=5",
+    "titel": "Bewoners Tolberg spreken zich uit tegen komst van verslaafdenopvang: ‘Handel alsof het je eigen kind is’",
+    "normalized": "bewoners tolberg spreken zich uit tegen komst van verslaafdenopvang handel alsof het je eigen kind is",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY0tjZXFodm9GUjF6dEpRY3o4UFpQQ0ZjWWQ1cXJZam1seG4wcFk0OEVidWRDNGIyZzhNSE5HelE4Z0JxX1F0eE9aaHYxZUUybzdvRVF3dDRKcFRLUFhSVHBsYUNlODkyT3FZYm4zeGdOM3hfYkVkTUxZUERTVlBVc1lMQVhlaTZxcWlzTDdRZjVpMlFXa21pTHd3SzhvQVI4Z0ZqcjlQR3J2Ujl5NWZybDJQSzRwa3JKX19KYnlJSDVUQURES0hHblVfZHdnM3ZDTzk5c3RvSFFDYnloajkw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T17:00:00.000Z",
     "bron": "Google Nieuws",
@@ -3012,6 +2994,15 @@
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOXE2QmZocmhOR1prbmhDN1pGQ3o3VlMyTWxzaGQteENCNnQ0SHNmajdSVlp5cTJBTmtMYzZQZnFZUTgyOWRLV2prS3E2MVd2d2p5VmJ2SFhsbTQtS3dETDFHaG5pTW5LZjRzZGJfUzMwRTJHZFc3dFZnN294VnFRREl6b1ZpQlk?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T17:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Jan Van Looveren en Muzarto-leerkracht Jo Cassiers brengen ‘Vanwaar we komen’ naar Essen: “Je weet waar je begint, maar niet altijd waar je eindigt”",
+    "normalized": "jan van looveren en muzarto leerkracht jo cassiers brengen vanwaar we komen naar essen je weet waar je begint maar niet altijd waar je eindigt",
+    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQTE2TnpkeWkzY3FhVmtxUWJoUVV6bDhjMFlHZWhveEVCRk0yVmRZaUpMdkY3Nm0tSDJ1Nkw1dXRmbFJQSTdGYnI4aFNQYjlEZkpCX3BLNFNONDFtMlBJWFJJZjZuQzVlN2dLTXViMlRwX21JRE9tLUFldGNxMm83d3FSWVo2cUpIRlczZldFeG5kYjFySk9nVG9VdVQ2X1lMd2dacWtuM0cwUmJtMU5OX2N3bmZHdzVlVHVUQTNob0xvT2JhWmYybVAyY3BlenAtbTBQLXREZVpLbGpBSUdYUE5ScFZCcllSNzliby05YTVuRW4zVkNIb0hjUHdfMXdSM21sSHJjemNSWUZBaHpSS0pQaHY3UQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T16:34:49.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3045,7 +3036,7 @@
    {
     "titel": "Buitenbrand op Westelijke Havendijk in Roosendaal",
     "normalized": "buitenbrand op westelijke havendijk in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaWd1S1djcUVBQWVGYWVHcEItZk9oTHZPZ0YxVmowSXZhNmpYMVRzQzQ5S2syaEU4Um1tRDl0eW1NdWtVZFZ6QVNFMTBwb0tDXy1wYndXS3FsSmdWd0poMWJOSk9TMTBVU1lmQ2xHTzlUeWppaHBFSExJSVo2T2NXcWNDejgycVpxTGxRR1UxakYyOVM5bEg5a3dZNWQyYWFf?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSUNZS2JCXy1QSWt3WGV5X093Z2o5dzNXclRHVHF3c1diUGlndlo4RGN5akJqSENJUHNDMm5YeW5veDFET2lwcDJiblFucjl6NzN1V2pqSFpRRFdWd0N0Um1RYm1mSmFQOWZsRXdNRm9iR0ZuRWNxcWxlYjFDQ3NQNkw5WDRQakFjLUpBdEdkVUIteTlhcU81VEhyOXVlSE51T3FTc3JfN3Q?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T15:30:46.000Z",
     "bron": "Google Nieuws",
@@ -3061,9 +3052,18 @@
     "foto": ""
    },
    {
+    "titel": "Het Klaverhuis was één groot hoogtepunt: ‘Onze stoutste dromen zijn waar gemaakt’",
+    "normalized": "het klaverhuis was een groot hoogtepunt onze stoutste dromen zijn waar gemaakt",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTkV2NUhwS2NFdVZuUW1fZnBzS0VaZll6TzJYRjJkem9fNG96a0gzOHpWV2JvWUt5UFNkSHlKNnVnSXpFckxERnJweWR2SGNZMXRtTTBMVmVxS3NqcnpKUEx1cXFRZ3N5ZFBXU2lYUkgyd3NfUy1sUGQ0aF9Fb3JWa2VB?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T13:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Nieuw Bravis ziekenhuis in Roosendaal krijgt parkeergarage met plek voor 900 auto's",
     "normalized": "nieuw bravis ziekenhuis in roosendaal krijgt parkeergarage met plek voor 900 auto s",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbk1MZVVMbS1LTTJKRkRnQ2JwT190S2lSdEN5YWF2UEFTanV6M0xnZDF0SGVHMlhIUVAxSC1tTnJVa1NJaDFZUTVtY0pxSlZ4cXp5SEpjcm5FTkY2dHE5SUt0bmUwSktfWDFtclc0SXVlVzdibTFwREtnS1pqdTltZTRWRjhKcEZjd0dvMWg3aGNNQ3Q0S0tqelRyeV9YTVRaM1VqM2VZV29uZ0ZfWVppODliRS1RdmVKdHc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbk9jemFWbFNNcVg0RnhMRWFBUXRsVk1qNWF5Vm1oYllSVlowVlRtMUI5VTQ4dXh5UjNINUE1bmkwUXlPNEJ5U2lra3oyUGxqeVBBYm5Jc0puMlZtTTRHZmlPd1ppRElUdWkwM2xVVkI2NjlfOExCcnJZMGFwOTVFY19odWdPaElrWWZkZ05VVmZ0S1BrRjR1YVUwb0J2OEhwd1J2SEliQ2dxNm0yRVotN1FVeXNtTUpEeDNYci1uWQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T12:33:16.000Z",
     "bron": "Google Nieuws",
@@ -3072,7 +3072,7 @@
    {
     "titel": "Man (78) kijkt veel te diep in het glaasje en veroorzaakt aanrijding in Nispen, daarna gaat hij ervandoor",
     "normalized": "man 78 kijkt veel te diep in het glaasje en veroorzaakt aanrijding in nispen daarna gaat hij ervandoor",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTFhBM2wxTXlteWd1Q2poODlLVWRZSXZPTGRQYmVFNlp0RS0yTWM0eFllc25uLTZkRV9WTDJycDJkeGhxX3d6UkZGZFlZUlNUem1ITl9UWVF3WkpXdzVfMzNSWlhWekhGSW01azlwY2dlTWRETFpuVFVrUkJhcXlRMHVCZWp5b1o4YUR4WGlpR2Rac3NiSzI3SzFvY1ItdDNOTVdfNFpHSjkybkJYa0FxTjZiVjlRd1FrN05WUnVkb2REa2RtZmMwbXZ6bDlkMHA3QmVrUDBDblg?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMFdDa1I5bHBfYV9UZlQtZjAwbXRNcHNaWWpyR01aU2dYOV85YktvdHpfMmdrUUZIT2lkOVo4X2thTU5zczNGUi1xZnhuVmc0NEo2VVBWNnR0cE5OY051WWVIaWM2cVRXUVBiVmZHNzdUYk94enBnVTFlY3JmbkVHYW1VbVcwcE5wb0lGRGVfMmJCcGtYQWpPei1fVHd3N1pqaEVScFgwYXpYV0RiWU9nSWNqMVhadWROeFFfWkhhZ2xMVTlfa2tWWXZCQkpqNWFiZjdTME5vWWtGTmk3cXZnYQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T12:27:00.000Z",
     "bron": "Google Nieuws",
@@ -3084,6 +3084,15 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM3lTOTREQzVUUkUxZHRJVF9udTVydG1pb09nUThoMi1ReXk2RmFjSG03aEsxb2d0TXhLUFVla0xzWkotNVpXTFhNdjdlU2dFQXRDQVhTX2dMQUo1QXVraWJxT1ZySllMUmF2dWZEWHdSQzA4MDlCYmNuQjFOUkw2N29pd21hQ2MyeXFyaEVqTnJyRDFBVmlXZlhNc3BZV3JlV2dZZVJEZ3JBQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T12:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Bravis en Car Parks tekenen overeenkomst voor bouw parkeergarage bij nieuw ziekenhuis in Roosendaal",
+    "normalized": "bravis en car parks tekenen overeenkomst voor bouw parkeergarage bij nieuw ziekenhuis in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYUpIWmxRZEFFZXdEUDl4QVE1U3VVRUxtV01BRkJzbkd4WHFDeU55SmF0RmxWSjU0OTZocHB6XzAtUVJEMWtHcFJzVkJBYXJ1ZzB6VXg4ZnF0TGg3R2l3enhWM0UwTkNDOHhJVXdGX2V6aVlMT0NZRzJHLTUzcXg0Vk1FZEdSdlh2Z1l2cUlPY0pWTlZPTjM1VVFVb1g0TndaZ2JZbUxRWkpCa1JSa2JBU09ucE5nellLVjJCZjFxX0w1dE1GN2Y1NU95X3NDNW5MYXpxMnFpRllrVUk0?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T10:23:57.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3144,7 +3153,7 @@
    {
     "titel": "Volle bak bij inspraakavond over verslaafdenopvang in Roosendaal",
     "normalized": "volle bak bij inspraakavond over verslaafdenopvang in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTnlYamlCRjZ5THNMTktkQ3dvajFMb1RPcE90MFU3UHhNVC1xRk93NXY0QWJXcjU2YlVPOWdybXJtX0d1SU5vbkU1NGlxRGxqSmw5MlN4TTdOcElyOUtrZHhhRXlyMGY4a1BDTWlQS05ESjIxWkNkNHVoUl9PZEFYNF80R2VZYmxKeHNrQ3NLOE1nTEN5Y3JKeXNBdlpWMHI4RkVzMi0wSQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNkdlRlc3S0wwaFZaU2VDU3JTS3ZyTEFmN2tTVjVla2JTTDdsdUZab1BHTmJtbHdoRnJtZjJ2YVN0YmpaMmNFaDkyWHdfbWRzWGhBTjc4WHRXWXB3bU81WjZZVmtvN1RFY2Y3bDV0UHplZmgtbXNpSjRBWk1tZDlKcVpwZ3FlT2M2Zk45V0ZQYnNNMFZMTThveEpFT0Y0b01nLUkwWGY5OFk4aVBzVHc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T16:01:00.000Z",
     "bron": "Google Nieuws",
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40VGVmZXRmSzBZTl9nTHZQRFJYUHBhZEd5bXBsOUVUTHhyWlJkRXMyT0hKWkpoSjlaSi1FV3ZLc2xGR2w0V3JHNXRvQlFWTF93YUlHOERGempjN0FwUWJxVUJ4bXRUeUdMajREVVFDemVoTDFiWWRv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T10:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Roosendaal wil af van boemeltrein naar Antwerpen: 'Past niet bij ambities'",
-    "normalized": "roosendaal wil af van boemeltrein naar antwerpen past niet bij ambities",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXRRbFMxRjNIUDA3VnJ1QWZlUFVKWW5lLVg1aTEtQlB1X0VTMm4yVkh6bjhHYmt1aV9ERVh2c3lGMjJNWVEtdTFVaG1DemNFVXJUcG9BRkZIcU1ONE0wcVktbkJqX2RudGtOY0diNGEzUVRBWnFWeTF2N3JSSzc2eUVtNURDNUZFSGJXQzUza2dfS3FFdWdsODQtbC1SdXU4V2FVT2FIZDJJYzk5TXNmMHlHU3gzZw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-16T05:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
