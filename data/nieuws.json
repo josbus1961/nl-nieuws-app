@@ -1,8 +1,44 @@
 {
- "gegenereerd": "2026-12-18T09:56:46.719Z",
+ "gegenereerd": "2026-12-18T10:22:15.131Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Opnieuw gedetineerden ontsnapt uit Belgische gevangenis",
+    "normalized": "opnieuw gedetineerden ontsnapt uit belgische gevangenis",
+    "link": "https://www.nu.nl/buitenland/6420323/opnieuw-gedetineerden-ontsnapt-uit-belgische-gevangenis.html",
+    "samenvatting": "Uit de gevangenis van het Belgische Bergen zijn twee gevangenen ontsnapt, meldt een woordvoerder van het gevangeniswezen in het land. De twee zaagden de tralies van hun cel door en gebruikten lakens om zich te laten zakken.",
+    "datum": "2026-12-18T10:17:04.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/4nxx4csahh9y_sqr256/1079/13/4787/4787/opnieuw-gedetineerden-ontsnapt-uit-belgische-gevangenis.jpg"
+   },
+   {
+    "titel": "Hackers stelen onderzoeksdata TU Delft, vermoedelijk in opdracht van een land",
+    "normalized": "hackers stelen onderzoeksdata tu delft vermoedelijk in opdracht van een land",
+    "link": "https://www.nu.nl/binnenland/6420322/hackers-stelen-onderzoeksdata-tu-delft-vermoedelijk-in-opdracht-van-een-land.html",
+    "samenvatting": "De Technische Universiteit Delft is in oktober gehackt, vermoedelijk door een aanvaller die in opdracht van een staat opereerde. De hacker drong de laboratoriumsystemen binnen en stal onderzoeksgegevens.",
+    "datum": "2026-12-18T10:14:17.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/n0fxovyaql9b_sqr256/504/0/3451/3451/hackers-stelen-onderzoeksdata-tu-delft-vermoedelijk-in-opdracht-van-een-land.jpg"
+   },
+   {
+    "titel": "Boskalis voert dreigement uit en vertrekt uit Nederland",
+    "normalized": "boskalis voert dreigement uit en vertrekt uit nederland",
+    "link": "https://www.rtl.nl/nieuws/economie/artikel/5671302/boskalis-vertrekt-naar-luxemburg-jaren-klagen-dreigen",
+    "samenvatting": "Baggerbedrijf Boskalis heeft de daad bij het woord gevoegd: na jaren dreigen emigreert het bedrijf naar Luxemburg. In dat land is een 'stabiel en internationaal georiënteerd ondernemingsklimaat', iets waar het in Nederland volgens Boskalis aan ontbreekt.",
+    "datum": "2026-12-18T10:05:39.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/18/ANP-573263610.jpg?itok=SOtdwA0d&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Advies aan Hoge Raad: Shell hoeft geen verplicht klimaatdoel te krijgen",
+    "normalized": "advies aan hoge raad shell hoeft geen verplicht klimaatdoel te krijgen",
+    "link": "https://www.nu.nl/klimaat/6420317/advies-aan-hoge-raad-shell-hoeft-geen-verplicht-klimaatdoel-te-krijgen.html",
+    "samenvatting": "Shell is als bedrijf verplicht om zijn CO2-uitstoot omlaag te brengen, maar de rechter hoeft geen bindend klimaatdoel op te leggen. Dat stellen twee belangrijke adviseurs van de Hoge Raad in de klimaatzaak die is aangespannen door Milieudefensie.",
+    "datum": "2026-12-18T09:58:43.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/th2x78sa1ukc_sqr256/1939/0/5504/5504/advies-aan-hoge-raad-shell-hoeft-geen-verplicht-klimaatdoel-te-krijgen.jpg"
+   },
    {
     "titel": "Koningin Sonja meest gewaardeerde lid Noors koningshuis",
     "normalized": "koningin sonja meest gewaardeerde lid noors koningshuis",
@@ -31,6 +67,15 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/18/ANP-538803327.jpg?itok=CYYaRZbc&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
+    "titel": "Oekraïne valt Krimbrug opnieuw aan, verkeer stilgelegd",
+    "normalized": "oekraine valt krimbrug opnieuw aan verkeer stilgelegd",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5671308/brug-krim-crimea-spoorbrug-rusland-oekraine-aanval",
+    "samenvatting": "Oekraïne heeft opnieuw een aanval uitgevoerd op de Krimbrug, de verbinding tussen Rusland en het bezette schiereiland de Krim. Het verkeer over de brug is stilgelegd. Het lijkt dit keer te gaan om de spoorbrug. Het is nog niet duidelijk hoe groot de schade is.",
+    "datum": "2026-12-18T09:34:22.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/18/ANP-575970123%20%281%29.jpg?itok=aZP_OLEp&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
     "titel": "Kerst vieren met je ex en nieuwe liefde? Zo pakt Heleen van Royen dat aan",
     "normalized": "kerst vieren met je ex en nieuwe liefde zo pakt heleen van royen dat aan",
     "link": "https://www.rtl.nl/boulevard/video/c8da17a8-5a5b-4c88-813c-3c75c52e00fe/kerst-vieren-met-je-ex-en-nieuwe-liefde-zo",
@@ -43,7 +88,7 @@
     "titel": "Voor het eerst koppel in B&amp;B Vol liefde dat op zoek is naar extra liefde",
     "normalized": "voor het eerst koppel in b amp b vol liefde dat op zoek is naar extra liefde",
     "link": "https://www.nu.nl/media/6420314/voor-het-eerst-koppel-in-bb-vol-liefde-dat-op-zoek-is-naar-extra-liefde.html",
-    "samenvatting": "In het nieuwe seizoen van B&amp;B Vol liefde doet er voor het eerst een koppel mee dat niet gelooft in monogamie. Luna en Ayra hebben een relatie, maar staan beiden open voor een extra liefde.",
+    "samenvatting": "In het nieuwe seizoen van B&amp;B Vol liefde doet voor het eerst een koppel mee dat niet gelooft in monogamie. Luna en Ayra hebben een relatie, maar staan beiden open voor een extra liefde.",
     "datum": "2026-12-18T09:28:52.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/jj5x9mtaaksf_sqr256/138/0/491/491/voor-het-eerst-koppel-in-bb-vol-liefde-dat-op-zoek-is-naar-extra-liefde.jpg"
@@ -82,16 +127,7 @@
     "samenvatting": "Baggerbedrijf Boskalis vertrekt uit Nederland. Dat is te lezen in de Staatscourant . Het bedrijf verplaatst het hoofdkantoor naar Luxemburg. Het bedrijf klaagt al jarenlang over te strenge Nederlandse regelgeving die het ondernemerschap moeilijk zouden maken. Nu besluit de baggeraar, met het predika",
     "datum": "2026-12-18T09:13:27.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/E/M/D/m/A/A8whGbYEV9ZGiJPggqu1HyAWbmGMvTCwdLpMs9J/0x125x4000x2250-1024x576.webp"
-   },
-   {
-    "titel": "Baggerbedrijf Boskalis verruilt Nederland voor Luxemburg",
-    "normalized": "baggerbedrijf boskalis verruilt nederland voor luxemburg",
-    "link": "https://www.nu.nl/economie/6420316/baggerbedrijf-boskalis-verruilt-nederland-voor-luxemburg.html",
-    "samenvatting": "Boskalis is van plan om van Nederland naar Luxemburg te verhuizen. Het baggerbedrijf is nu nog officieel gevestigd in het Zuid-Hollandse Sliedrecht, maar is al jaren ontevreden over het Nederlandse vestigingsklimaat.",
-    "datum": "2026-12-18T09:13:27.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/dcyx8gva19yc_sqr256/216/0/3461/3461/baggerbedrijf-boskalis-verruilt-nederland-voor-luxemburg.jpg"
+    "foto": "https://images.cdn.nos.nl/2/8/7/E/g/b/rRme6kYzKNyrkj5RA3DzB8VM6TjDMtrHPAkesuY/0x125x4000x2250-1024x576.webp"
    },
    {
     "titel": "Musk en SpaceX aangeklaagd nadat AI-bot verslaafde man hielp met zelfdoding",
@@ -236,45 +272,18 @@
     "datum": "2026-12-18T07:35:43.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/18/ANP-530488685.jpg?itok=XyMZ6jjI&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "'Krimbrug opnieuw aangevallen door Oekraïne'",
-    "normalized": "krimbrug opnieuw aangevallen door oekraine",
-    "link": "https://nos.nl/l/2644455",
-    "samenvatting": "De Krimbrug is opnieuw aangevallen door Oekraïne. Dat schrijft de door Rusland aangestelde gouverneur in de Krimregio op Telegram. Het verkeer over de brug is volgens de gouverneur stilgelegd. Een lokale spoorvervoerder meldt dat het treinverkeer is opgeschort tussen de bezette stad Kertsj en de sta",
-    "datum": "2026-12-18T07:22:46.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/G/f/2/S/8/gYqFYGmbwjz8mRt5EfLN9gEa9q9yU7BZc3Y98uG/855x345x2528x1422-1024x576.webp"
-   },
-   {
-    "titel": "Waterbedrijf Groningen kampt met lekkage in waterleiding, exacte plek onbekend",
-    "normalized": "waterbedrijf groningen kampt met lekkage in waterleiding exacte plek onbekend",
-    "link": "https://nos.nl/l/2644454",
-    "samenvatting": "Waterbedrijf Groningen kampt met een groot lek in de waterleiding. Vorige week werd de waterdruk bij 40.000 adressen in het noorden van de stad Groningen tijdelijk verlaagd in een poging het lek op te sporen. Dat heeft niet geholpen, schrijft RTV Noord . Volgens woordvoerder Leonie Spronk verliest h",
-    "datum": "2026-12-18T07:21:44.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/2/h/h/q/5/eTEpT7tDdvfMKDycJgZwxJpcTQ9naMvvdpWdrxR/0x0x1024x576-1024x576.jpg"
-   },
-   {
-    "titel": "Zwaargewonde na explosie in Hillegom aangehouden als verdachte",
-    "normalized": "zwaargewonde na explosie in hillegom aangehouden als verdachte",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5671286/opnieuw-explosie-hillegom-persoon-zwaargewond",
-    "samenvatting": "Bij een explosie in de Lukas Schoonderbeekstraat in Hillegom is afgelopen nacht iemand ernstig gewond geraakt. Mogelijk gaat het om de veroorzaker van de explosie: de politie heeft de persoon als verdachte aangemerkt. Het is de vijfde explosie in ongeveer een jaar tijd in dezelfde woonwijk.",
-    "datum": "2026-12-18T07:17:53.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/18/20261218_hillegom_11.jpg?itok=1KcXC9L4&amp;offsetX=83&amp;offsetY=212&amp;cropWidth=1149&amp;cropHeight=646&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "VS voert druk op Cuba op, regeringsleiders vroegen om hulp bij evacuatie",
-    "normalized": "vs voert druk op cuba op regeringsleiders vroegen om hulp bij evacuatie",
-    "link": "https://www.nu.nl/buitenland/6420297/vs-voert-druk-op-cuba-op-regeringsleiders-vroegen-om-hulp-bij-evacuatie.html",
-    "samenvatting": "Leiders van de Cubaanse regering hebben de Verenigde Staten benaderd voor een vluchtroute, mocht dat land zijn plannen om Cuba binnen te vallen doorzetten. De VS voert de druk op de eilandstaat al een tijd op en is uit op een machtswissel.",
-    "datum": "2026-12-18T07:14:44.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ubzxvw1ayrab_sqr256/909/2/2374/2374/vs-voert-druk-op-cuba-op-regeringsleiders-vroegen-om-hulp-bij-evacuatie.jpg"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Hackers stelen onderzoeksdata TU Delft, vermoedelijk in opdracht van een land",
+    "normalized": "hackers stelen onderzoeksdata tu delft vermoedelijk in opdracht van een land",
+    "link": "https://www.nu.nl/binnenland/6420322/hackers-stelen-onderzoeksdata-tu-delft-vermoedelijk-in-opdracht-van-een-land.html",
+    "samenvatting": "De Technische Universiteit Delft is in oktober gehackt, vermoedelijk door een aanvaller die in opdracht van een staat opereerde. De hacker drong de laboratoriumsystemen binnen en stal onderzoeksgegevens.",
+    "datum": "2026-12-18T10:14:17.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/n0fxovyaql9b_sqr256/504/0/3451/3451/hackers-stelen-onderzoeksdata-tu-delft-vermoedelijk-in-opdracht-van-een-land.jpg"
+   },
    {
     "titel": "Politie kijkt mee in verkoopgroepen en vindt honderden kilo's vuurwerk in Twente",
     "normalized": "politie kijkt mee in verkoopgroepen en vindt honderden kilo s vuurwerk in twente",
@@ -285,13 +294,13 @@
     "foto": "https://images.cdn.nos.nl/2/D/T/m/r/p/tzRYGm78Q2P1H8Kx9JLFHwGjCcTD79NXugzj4HT/7x3x1088x612-1024x576.webp"
    },
    {
-    "titel": "Zeven capibara's geboren in dierentuin ARTIS: 'Bijzonder vol nest'",
-    "normalized": "zeven capibara s geboren in dierentuin artis bijzonder vol nest",
-    "link": "https://www.nu.nl/binnenland/6420305/zeven-capibaras-geboren-in-dierentuin-artis-bijzonder-vol-nest.html",
+    "titel": "Uitzonderlijk nest van capibara's in ARTIS: 'Zie je in 2 procent van alle gevallen'",
+    "normalized": "uitzonderlijk nest van capibara s in artis zie je in 2 procent van alle gevallen",
+    "link": "https://www.nu.nl/binnenland/6420305/uitzonderlijk-nest-van-capibaras-in-artis-zie-je-in-2-procent-van-alle-gevallen.html",
     "samenvatting": "In ARTIS zijn maandag zeven capibara's geboren. De Amsterdamse dierentuin noemt het \"een bijzonder vol nest\". Normaal gesproken krijgen de Zuid-Amerikaanse knaagdieren maar drie tot vier jongen per worp.",
     "datum": "2026-12-18T08:11:34.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3bpxma3ayrk6_sqr256/175/0/1282/1282/zeven-capibaras-geboren-in-dierentuin-artis-bijzonder-vol-nest.jpg"
+    "foto": "https://images.nu.nl/m/3bpxma3ayrk6_sqr256/175/0/1282/1282/uitzonderlijk-nest-van-capibaras-in-artis-zie-je-in-2-procent-van-alle-gevallen.jpg"
    },
    {
     "titel": "Gewonde bij explosie woning Hillegom, vijfde ontploffing in ruim een jaar",
@@ -321,13 +330,13 @@
     "foto": "https://images.cdn.nos.nl/2/A/n/f/X/F/KiSAbGxWNUjk51hWGF3tMQtwSS8kZPpnmjfYiLT/8x4x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Omwonenden Schiphol hopen op ingrijpen rechter: 'We zijn echt het afvoerputje'",
-    "normalized": "omwonenden schiphol hopen op ingrijpen rechter we zijn echt het afvoerputje",
-    "link": "https://www.nu.nl/binnenland/6420221/omwonenden-schiphol-hopen-op-ingrijpen-rechter-we-zijn-echt-het-afvoerputje.html",
+    "titel": "Omwonenden Schiphol hopen dat rechter ingrijpt: 'We zijn echt het afvoerputje'",
+    "normalized": "omwonenden schiphol hopen dat rechter ingrijpt we zijn echt het afvoerputje",
+    "link": "https://www.nu.nl/binnenland/6420221/omwonenden-schiphol-hopen-dat-rechter-ingrijpt-we-zijn-echt-het-afvoerputje.html",
     "samenvatting": "Vrijdag buigt het gerechtshof zich opnieuw over de vraag of de staat omwonenden van Schiphol voldoende beschermt tegen geluidsoverlast. In aanloop naar de uitspraak vertellen omwonenden aan NU.nl hoe de overlast hun dagelijks leven beïnvloedt. \"Het lijkt wel alsof we ons bed uit worden getrild.\"",
     "datum": "2026-12-18T06:02:36.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hgix0moarbvx_sqr256/204/0/3283/3283/omwonenden-schiphol-hopen-op-ingrijpen-rechter-we-zijn-echt-het-afvoerputje.jpg"
+    "foto": "https://images.nu.nl/m/hgix0moarbvx_sqr256/204/0/3283/3283/omwonenden-schiphol-hopen-dat-rechter-ingrijpt-we-zijn-echt-het-afvoerputje.jpg"
    },
    {
     "titel": "Wekdienst 18/12: Uitspraak in witwaszaak tegen familie Bolle Jos • Serious Request van start",
@@ -535,18 +544,18 @@
     "datum": "2026-12-17T13:37:49.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/da0x3dfaf742_sqr256/183/0/449/449/politie-vindt-ruim-1000-kilo-zwaar-vuurwerk-in-kesteren-na-anonieme-tip.jpg"
-   },
-   {
-    "titel": "Oekraïners willen in Nederland blijven, 'we hebben hier alles opgebouwd'",
-    "normalized": "oekrainers willen in nederland blijven we hebben hier alles opgebouwd",
-    "link": "https://nos.nl/l/2644349",
-    "samenvatting": "Bijna vijf jaar na het uitbreken van de oorlog in Oekraïne vragen Oekraïners in Nederland nu om meer perspectief voor hun verblijf in Nederland. Oekraïners bouwen door hun specifieke status geen duurzaam verblijfsrecht op. De jaren in Nederland tellen daarom niet mee voor een verblijfsvergunning voo",
-    "datum": "2026-12-17T12:46:47.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/2/f/7/8/7/pisU7QEy5bQsrLKEvPwCu6izF7GDBKjftQqiWRd/0x0x1920x1080-1024x576.webp"
    }
   ],
   "buitenland": [
+   {
+    "titel": "Opnieuw gedetineerden ontsnapt uit Belgische gevangenis",
+    "normalized": "opnieuw gedetineerden ontsnapt uit belgische gevangenis",
+    "link": "https://www.nu.nl/buitenland/6420323/opnieuw-gedetineerden-ontsnapt-uit-belgische-gevangenis.html",
+    "samenvatting": "Uit de gevangenis van het Belgische Bergen zijn twee gevangenen ontsnapt, meldt een woordvoerder van het gevangeniswezen in het land. De twee zaagden de tralies van hun cel door en gebruikten lakens om zich te laten zakken.",
+    "datum": "2026-12-18T10:17:04.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/4nxx4csahh9y_sqr256/1079/13/4787/4787/opnieuw-gedetineerden-ontsnapt-uit-belgische-gevangenis.jpg"
+   },
    {
     "titel": "Dodental Indiase kolenmijn opgelopen tot 42, weinig hoop op overlevenden",
     "normalized": "dodental indiase kolenmijn opgelopen tot 42 weinig hoop op overlevenden",
@@ -807,15 +816,6 @@
     "datum": "2026-12-17T15:19:56.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/hjlxa5pa8v44_sqr256/844/0/3840/3840/trump-zegt-vrijgave-epstein-files-keer-op-keer-te-vetoen-maar-dat-kan-hij-niet.jpg"
-   },
-   {
-    "titel": "Belgische defensie start onderzoek naar striptease tijdens Sinterklaasfeest",
-    "normalized": "belgische defensie start onderzoek naar striptease tijdens sinterklaasfeest",
-    "link": "https://www.nu.nl/buitenland/6420193/belgische-defensie-start-onderzoek-naar-striptease-tijdens-sinterklaasfeest.html",
-    "samenvatting": "De Belgische defensie is een onderzoek gestart naar een striptease tijdens een Sinterklaasfeest op de Koninklijke Militaire School (KMS). Volgens de school in Brussel past het voorval niet bij de normen en waarden van de instelling.",
-    "datum": "2026-12-17T11:00:03.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/b79x06kacudq_sqr256/186/0/539/539/belgische-defensie-start-onderzoek-naar-striptease-tijdens-sinterklaasfeest.jpg"
    }
   ],
   "politiek": [
@@ -1002,22 +1002,22 @@
   ],
   "economie": [
    {
+    "titel": "Advies aan Hoge Raad: Shell hoeft geen verplicht klimaatdoel te krijgen",
+    "normalized": "advies aan hoge raad shell hoeft geen verplicht klimaatdoel te krijgen",
+    "link": "https://www.nu.nl/klimaat/6420317/advies-aan-hoge-raad-shell-hoeft-geen-verplicht-klimaatdoel-te-krijgen.html",
+    "samenvatting": "Shell is als bedrijf verplicht om zijn CO2-uitstoot omlaag te brengen, maar de rechter hoeft geen bindend klimaatdoel op te leggen. Dat stellen twee belangrijke adviseurs van de Hoge Raad in de klimaatzaak die is aangespannen door Milieudefensie.",
+    "datum": "2026-12-18T09:58:43.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/th2x78sa1ukc_sqr256/1939/0/5504/5504/advies-aan-hoge-raad-shell-hoeft-geen-verplicht-klimaatdoel-te-krijgen.jpg"
+   },
+   {
     "titel": "Baggeraar Boskalis vertrekt na 116 jaar uit Nederland",
     "normalized": "baggeraar boskalis vertrekt na 116 jaar uit nederland",
     "link": "https://nos.nl/l/2644474",
     "samenvatting": "Baggerbedrijf Boskalis vertrekt uit Nederland. Dat is te lezen in de Staatscourant . Het bedrijf verplaatst het hoofdkantoor naar Luxemburg. Het bedrijf klaagt al jarenlang over te strenge Nederlandse regelgeving die het ondernemerschap moeilijk zouden maken. Nu besluit de baggeraar, met het predika",
     "datum": "2026-12-18T09:13:27.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/E/M/D/m/A/A8whGbYEV9ZGiJPggqu1HyAWbmGMvTCwdLpMs9J/0x125x4000x2250-1024x576.webp"
-   },
-   {
-    "titel": "Baggerbedrijf Boskalis verruilt Nederland voor Luxemburg",
-    "normalized": "baggerbedrijf boskalis verruilt nederland voor luxemburg",
-    "link": "https://www.nu.nl/economie/6420316/baggerbedrijf-boskalis-verruilt-nederland-voor-luxemburg.html",
-    "samenvatting": "Boskalis is van plan om te verhuizen van Nederland naar Luxemburg. Het baggerbedrijf is nu nog officieel gevestigd in het Zuid-Hollandse Sliedrecht, maar is al jaren ontevreden over het Nederlandse vestigingsklimaat.",
-    "datum": "2026-12-18T09:13:27.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/dcyx8gva19yc_sqr256/216/0/3461/3461/baggerbedrijf-boskalis-verruilt-nederland-voor-luxemburg.jpg"
+    "foto": "https://images.cdn.nos.nl/2/8/7/E/g/b/rRme6kYzKNyrkj5RA3DzB8VM6TjDMtrHPAkesuY/0x125x4000x2250-1024x576.webp"
    },
    {
     "titel": "Musk en SpaceX aangeklaagd nadat AI-bot verslaafde man hielp met zelfdoding",
@@ -1045,6 +1045,15 @@
     "datum": "2026-12-18T07:14:17.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/ahgxaiyankd1_sqr256/151/0/4936/4936/inkomen-zzpers-veel-harder-gestegen-dan-dat-van-werknemers.jpg"
+   },
+   {
+    "titel": "Tweede Kamer stemt in met inkomensafhankelijke bijdrage voor hulp aan huis",
+    "normalized": "tweede kamer stemt in met inkomensafhankelijke bijdrage voor hulp aan huis",
+    "link": "https://www.nu.nl/binnenland/6420292/tweede-kamer-stemt-in-met-inkomensafhankelijke-bijdrage-voor-hulp-aan-huis.html",
+    "samenvatting": "De Tweede Kamer heeft donderdagavond ingestemd met een voorstel om hulp aan huis afhankelijk te maken van iemands inkomen of vermogen. Door het besluit gaan honderdduizenden mensen vanaf 2028 waarschijnlijk fors meer betalen voor bijvoorbeeld woningaanpassingen of huishoudelijke hulp.",
+    "datum": "2026-12-18T04:58:23.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/e58x1w2aqhnf_sqr256/114/0/3098/3098/tweede-kamer-stemt-in-met-inkomensafhankelijke-bijdrage-voor-hulp-aan-huis.jpg"
    },
    {
     "titel": "Nike worstelt om zijn populariteit terug te winnen",
@@ -1261,18 +1270,18 @@
     "datum": "2026-12-17T04:08:36.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/5p8x7zpax2m7_sqr256/1596/0/3648/3648/dure-pakketjes-slaan-gat-in-import-chinese-webshops.jpg"
-   },
-   {
-    "titel": "Kabinet kiest Terneuzen voor kerncentrales, nu komen de moeilijkste keuzes nog",
-    "normalized": "kabinet kiest terneuzen voor kerncentrales nu komen de moeilijkste keuzes nog",
-    "link": "https://www.nu.nl/klimaat/6420073/kabinet-kiest-terneuzen-voor-kerncentrales-nu-komen-de-moeilijkste-keuzes-nog.html",
-    "samenvatting": "De kogel is door de kerk: als het aan het kabinet ligt, komen er twee grote kerncentrales bij Terneuzen . Maar voordat het zover is, moeten de komende jaren nog heel wat harde noten worden gekraakt. Deze vier problemen spelen nog in de Paulinapolder.",
-    "datum": "2026-12-17T04:07:50.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3ttxyzlatttf_sqr256/600/0/2835/2835/kabinet-kiest-terneuzen-voor-kerncentrales-nu-komen-de-moeilijkste-keuzes-nog.jpg"
    }
   ],
   "sport": [
+   {
+    "titel": "Twente als eerste Nederlandse club bij eerste acht in Europa: 'Enorme ontwikkeling'",
+    "normalized": "twente als eerste nederlandse club bij eerste acht in europa enorme ontwikkeling",
+    "link": "https://nos.nl/l/2644483",
+    "samenvatting": "Er is in ieder geval één Nederlandse club die zich tot en met maart verzekerd weet van Europees voetbal. Gisteravond won FC Twente van Kairat Almaty en omdat ook andere resultaten meezaten, eindigden de Tukkers daarmee als achtste in de competitiefase van de Conference League. Dat is een bijzondere ",
+    "datum": "2026-12-18T10:00:26.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/C/r/i/A/v/tpkJEjBhLB3kakAE91uxCRywWX7JB4FwJHf9CBp/5x85x2240x1260-1024x576.webp"
+   },
    {
     "titel": "Hoe beslist IOC welke sporten van de Spelen verdwijnen?",
     "normalized": "hoe beslist ioc welke sporten van de spelen verdwijnen",
@@ -1280,7 +1289,7 @@
     "samenvatting": "\"We wisten dat het hier en daar pijn zou doen\", zegt Nicole Hoevertsz, sinds 2006 lid van het International Olympisch Comité (IOC). \"Want hoe je het ook wendt of keert, het is niet prettig als een sportdiscipline te horen krijgt: we gaan mogelijk niet verder.\" Het IOC deelde dinsdag een voorlopige l",
     "datum": "2026-12-18T09:51:31.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/i/w/5/D/R/RvJkrqqF2LrTXw7xsvqicz9k21nisvQC1vUbsM/2x314x1840x1035-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/4/E/F/i/U/X/zS3ddkNjYrhQ3YScNxuoS2xALazthEocChpaY1/0x0x1920x1080-1024x576.webp"
    },
    {
     "titel": "Baanwielrennen in 2027 groot doel voor Wiebes: 'Ben veel punten misgelopen op WK'",
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-17T13:54:44.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/B/n/T/E/Y/MjtugZvkBiweiLmNiDJbTUTMpwh8zhXh3T8vTTz/0x0x4000x2250-1024x576.webp"
-   },
-   {
-    "titel": "Price verrassend vroeg ten onder op WK darts, Van Duijvenbode en Wattimena winnen",
-    "normalized": "price verrassend vroeg ten onder op wk darts van duijvenbode en wattimena winnen",
-    "link": "https://nos.nl/l/2644357",
-    "samenvatting": "De eerste ronde van het WK darts in Londen heeft op dag zeven een grote verrassing opgeleverd. Oud-wereldkampioen Gerwyn Price, die in 2021 de beste was en dit jaar tot de titelkandidaten gerekend werd, ging onderuit. De nummer drie van de plaatsingslijst uit Wales verloor van de Australiër Raymond ",
-    "datum": "2026-12-17T13:47:54.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/6/J/x/t/U/JE8QtUXFpH6UPn9wd2rho1reM9zXFejY6np7yL4/1x76x2352x1323-1024x576.webp"
    }
   ],
   "cultuur": [
@@ -1910,11 +1910,20 @@
   ],
   "zeeland": [
    {
+    "titel": "Veranderingen busvervoer in Zeeland tijdens werkzaamheden aan Westerscheldetunnel",
+    "normalized": "veranderingen busvervoer in zeeland tijdens werkzaamheden aan westerscheldetunnel",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeGxfQ3ZNM2xzMmw2eGd0TWNRZmxqaHp5eGRZU0o4Y2ROdjZhMW5hN3pxaHBYdFhGWkN2QmhmQU1NcnhCOW9BQi14SmZvZmZmUmdFbjBWeHVyQTBhX2dlemJCU3FraHRNdlIxLUJ6MV9pRGZXZkswV3p6dklBS25qSm5lR1pWNW5pY0Q2dUhKc1pyQzdETmYtNi1HcDBTdnJOdzFudVFMM3o1V1R3RUJ4UmhSaGI?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T10:14:07.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "LIVE: Statenleden in debat over komst kerncentrales • CDA: Miljarden euro's aan economisch potentieel",
     "normalized": "live statenleden in debat over komst kerncentrales cda miljarden euro s aan economisch potentieel",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN2N5VFNZQ2R0MVgxSENWWWcwemdGYU4xX1hRSHZoRmk2SlRVcnlUQnZycmlKYkZIUkgwdVpiQzFRLV9rNjFWQmRCNFltTDAzZXcyUW9IVXBlV0htRE12YmVIc3ZMZ2ZkN3hWdm9QTjNuTkVqdEpPRHg4Ni1KMnM1UnM4eXRiY19qMGxWdUltSlRmaVpuMlN2NWdKRXpNYjhzeEVjWE1SZjd4NWZqbVRaVENuSk9MZDdqckVGNWNfXzVDYm1WY1ktcXJycWN3NVRaYWJEU0hubGU?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-18T09:45:00.000Z",
+    "datum": "2026-12-18T09:55:54.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2002,7 +2011,7 @@
    {
     "titel": "‘Zonder apotheek kunnen ze wel sluiten’: hoe de ruzie met VGZ dorpspraktijken in Zeeland raakt",
     "normalized": "zonder apotheek kunnen ze wel sluiten hoe de ruzie met vgz dorpspraktijken in zeeland raakt",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ08tOG9RR1JnT2JGTVN3cm9ueWRWZHJyNHpSYmlJTFRMQy1kaWw2SWhVcUNWSTBoREd1RWVsSEFwNTIySHUyZnNodmdiendXZmh0QzVSSVRDVkxPUDAzZkVDMG9HOTlSSjdOZzVoX0ROcGxYVG1QUmpHZkdBWUdyRTJaNjV1eUcxNFdFM2VOek5ob3NCeWljdExjR1ctS1FNNzdZTHZ3UEZIWVI0eU1ZSVZhVUxyNmtESVp3UkNKcFNEQQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbjBTN2ZXRzgwaC1HeUFjNFB4WmhpLUJiYUpDTVEzQUdKYUd0WTgwTWtOTEJtRzNRSFhYSkNWejZuOGg3c2pBb0dtM2Y0LVFlbFpNdUtOUU9lVlBoNVBvc0tlN0tSNS1CVnlTbXc4b01zdlowZERGV2RmaG9lNFMwTXB5dXUyYVNpZjQtYko1ZFhIN3NVZnJ5aFdtWjFpYmpWZHh3andha2tkT2prbndvbXM2bExHRWJISlhmVjdQUDhJNXVrR3d3SWVyNllVSlhf?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T05:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2162,15 +2171,6 @@
     "foto": ""
    },
    {
-    "titel": "In Renesse weten ze hoe ze met z’n allen goede doelen moeten steunen: zelfs de kinderen werken mee",
-    "normalized": "in renesse weten ze hoe ze met z n allen goede doelen moeten steunen zelfs de kinderen werken mee",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWVBTdDJLYUxhcWlsTjRTbHAzSjNhTVB1UVJfaEFkTUZrc3JpS1lOWENPOGFfeU5pQzJYRjVZZ2hsSUJvLXk5a1FROU1fTTNhMV9UbXV1cWF0VE5VYVFpVHhDRldoeTMzdldrck55N0hKN0pSZ1FZckIydllZS1N0aGJUc3JjMHNQY19xRmZOOWJUSjRzQzVYVlVnM0stdEsyeE5jNFdIUGw2elo2VV9yNFdyRHFLbVpSVlYtNm1rSk4xWm41b1RHd3h1VFNoZGhTcy0wRnRVR2dFcEhXdlE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T12:00:12.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Juf Elly was bang voor haar kleuters na coronabesmetting: 'Ik durfde de klas niet meer in'",
     "normalized": "juf elly was bang voor haar kleuters na coronabesmetting ik durfde de klas niet meer in",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcm5VNjlXb2NsX2k3Tl8zVE9OQlV0SVBTNHh2LXpjakxURDBhY2Y1MUxXNG85Rl9HMHNCUmhjTU5OUWstTldqdnFzODQ2RTN4ODVWUEUyWWY3ZkV1N01TallJQl9MTGlLcmZOb2tDRVRLbWdSbS1ZdWVBcHJyX2xUeDhsQkZqN2Q5bnNiWV90dUFWWWc0d3Q5YlU1dG8teG1UM0hmV05vRENZaUgxZ1MxRDZGS0p6Y29YREI0el9rZXU2SU53ak5TdzNvZ0U?oc=5",
@@ -2182,9 +2182,9 @@
   ],
   "brabant": [
    {
-    "titel": "Petra wil dorp laten stralen: &#39;Straks zijn we vanuit het vliegtuig te zien&#39;",
-    "normalized": "petra wil dorp laten stralen 39 straks zijn we vanuit het vliegtuig te zien 39",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039572/petra-wil-dorp-laten-stralen-straks-zijn-we-vanuit-het-vliegtuig-te-zien",
+    "titel": "Petra wil lichtjes in álle bomen in haar dorp: &#39;Vanuit de ruimte te zien!&#39;",
+    "normalized": "petra wil lichtjes in alle bomen in haar dorp 39 vanuit de ruimte te zien 39",
+    "link": "https://www.omroepbrabant.nl/nieuws/6039572/petra-wil-lichtjes-in-alle-bomen-in-haar-dorp-vanuit-de-ruimte-te-zien",
     "samenvatting": "Als het aan Petra Kimmel ligt, wordt Terheijden straks n&oacute;g gezelliger. Ze wil zoveel mogelijk bomen in het dorp versieren met lichtjes. En daar heeft ze grootse plannen mee: &#34;Straks zijn we misschien zelfs vanuit de ruimte te zien.&#34; &#xD;&#xA; Petra heeft samen met anderen een stichti",
     "datum": "2026-12-18T09:30:00.000Z",
     "bron": "Omroep Brabant",
@@ -2436,6 +2436,15 @@
     "foto": ""
    },
    {
+    "titel": "Positief beeld voor Zeeuws hoogspanningsnet",
+    "normalized": "positief beeld voor zeeuws hoogspanningsnet",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX2JSdWVOY1BwMWswUFJ3OWpmOWhNcmJmcmlOTnpvcVZTNkJZM0daajVIcnJtOUVteXIyYi1UVG83Z0JvbFdXYjZQVXQxM0o5WlVJaVdhZlhuSFFCRzlOZmN1c0U4T2hma1U4Vk5pLWs5aTNyZFJhVTZ2TlJMQXdKN09ucUpmWGVzd29uMWJDdENpTFVRYnZScE9n?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T08:50:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Nieuw inleverpunt voor Speelgoedbank Zeeland",
     "normalized": "nieuw inleverpunt voor speelgoedbank zeeland",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOWNWVnFJVlpoOENiNV9XLUVseWE5aXo1ZVVYX2RVQlhQUEF6a1RjQllkbkg3ZURMUXhjYzdpdUluUDFvRk14S2twY3ZfbTBVSEFncGdwOERxVndHTzMySXl1QTFZR3hCVGxHMnBEWHl6ZUt3cTJ5THA3RmV1eFpWWnlQZmd2NUZ4a0VWUTQ5bGRnUlJDd3JnRzJnYw?oc=5",
@@ -2607,15 +2616,6 @@
     "foto": ""
    },
    {
-    "titel": "Zeelandbrug afgesloten na aanrijding",
-    "normalized": "zeelandbrug afgesloten na aanrijding",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1EwSmlPWUN5b1hsWVM1LTBJMUdTT0xZbGtUS2JpWHQ2Y3BiZ3U2YjhrSEZnV0lrNGtOXzI5Q1ZvM3VQSjdBN0l0bXFNdDhhSlRoNVNPWkl1QTBhcUpHV3FZQU9FeXA2QlR3Sldoek9vUzMwRUZfc0JiUk8zRFgtY2pxQi1ZbTB5a0VWZEk4enU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-10T07:58:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Alle inwoners van Borsele ademen lucht die voldoet aan nieuwe Europese norm voor stikstofdioxide",
     "normalized": "alle inwoners van borsele ademen lucht die voldoet aan nieuwe europese norm voor stikstofdioxide",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWnRIMFVTdzZ3QlVFTTZUV3hibzM2bEZlM21zLXJPcnBYSm55NXotRmlzcjd1NExzdzBQR2FLQUdGWU1PODJhaDRZaFBJSzdLT1IxRGVQQkRCcVNVWmQwdC1DdlJPdXJGenBwd3gtRzJyM3J3SG9mZFlIdWt6ZE5DWjNZdHh3RTY1SVJjNFQyY3ZwdncxcUxDSFpHNlc0TXQ5cnJEMU84b25sOEtYQVlqZmxQN3lBOVFDbWFRZ0lweWtiRVpvaVlZZVY3SE1Ydw?oc=5",
@@ -2661,20 +2661,20 @@
     "foto": ""
    },
    {
-    "titel": "Filmmaker Pien Vroonland wint Zeeland Refinery Cultuurprijs Borsele",
-    "normalized": "filmmaker pien vroonland wint zeeland refinery cultuurprijs borsele",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2dwYjVfRVoxdThnR09qUEFzZGk1MEkwTlllcThmUmZpN2RFcVJ1MHB3OTM1U0RQVWpkM3VrdXpEejd5ZVBsSWhhR0JYbzVsQ3VlX1AzT1VKeEhReG5lZVU4a2hXVlpuNlN1V3dQRjljR3lLTW9fMjhvYjRjRDRLSkFJblFKMkl3Vy14dVV0X0dmTU5ibzlYczByWEphaUlLemppTHF3?oc=5",
+    "titel": "Warmtepompverplichting komt dichterbij",
+    "normalized": "warmtepompverplichting komt dichterbij",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3JtWmxBN1hnUmpUR2dHYkNMWEVMRTg5bllvZmM4eW9MWWdZUm1qcHNEYkFZQXhtQkVJSzVNSUpEam8wWUpQS29LbFBVbkNWV0Z4b09zVVZ4QTRlMlhvZ21IMGpGUmNPWThrbXY4TWs0c0VfRng2NWZHSExtZWpTWEt5ZGUwaG9uY3d1bU80X3BPcTQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-02T08:00:00.000Z",
+    "datum": "2026-12-08T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Inwoners gemeente Borsele kunnen zaterdag bestelde boompjes van uitdeelactie ophalen in Heinkenszand",
-    "normalized": "inwoners gemeente borsele kunnen zaterdag bestelde boompjes van uitdeelactie ophalen in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLUtfbXdqTTl6cVNNX1pnSk41ME5kM1N3VnRyU1pDaEZsYzd3YU9PQWY3enhXMlVFQ1UzYnBUUDBSMEI1czVnNW5WSklRaE4tdEdHZDdnQWQxY09PYnAyRUowaXBJMjhmZGp6Y1VmUWFGbjdlYVdUSmpKTGN0ZV9RSllyX3M0Y1FlUTRuc0ZqN0NjLUl3eFU0NnZmaldXb2dKOUhJTzR1YXo2OE1DdExxdkIyU0dQT2oxUEhxaGg4WXFkbHNwblQyNVI1OXVPa1hLblJV?oc=5",
+    "titel": "Filmmaker Pien Vroonland wint Zeeland Refinery Cultuurprijs Borsele",
+    "normalized": "filmmaker pien vroonland wint zeeland refinery cultuurprijs borsele",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVW5uV3VNN2J6WXJfN0dCN0pGU19xai02NDZmNWVJUHFfTWNSa1ZRMU9sSHZGcXpmWjJOaDhrNFIxbkdJOTFsVTlGc3hsT1dkZVJJYUtONlFrbnR0X2tqaXM1YkdLQ0pPVGJGSUo1WGF1Wlh5UFF5bl9EbFNrcDQ4cnd1REk1R3BaSnR3cTB3ZGNSUkpNYmJnbHRsdHJkdVRZaVVTaWtXQQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-01T08:00:00.000Z",
+    "datum": "2026-12-02T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2764,7 +2764,7 @@
    {
     "titel": "Stroomstoring op Sportweg in Kwadendamme opgelost",
     "normalized": "stroomstoring op sportweg in kwadendamme opgelost",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR0ZPWEVNeS10STBwMGhiYUxEQXNnTzA3TVY3NjBVSkl2S2d2dUpweTVTODRDN1NaLXNSM0szejVYUjJpUWhaRHVIbFR1Y0hJejFvbExqdTZ5NFNrRTNpUVJFZEVlUHBSWm5VX2p2c3cxdXpzdnNmcmY3bDBmN2Z4LVd5czFJT01rZHA0dG92RXNDeXFaeGxPVUk2UEk?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNXdBWm9IWjdsaDhmQW9WVUdXMTh5a0JXa2ZFZ3ctUkoyRkhLa0cwUkE2dUU3WWN4MmNUa2VaVzQ1c19WVVl6Q3ZOR2JtaUg4elJoeUVYM09GNnRHUFRXV2pobWNRdWREVmNwUG1EMG85WUhwMVJka3h2NkdSMkx1WE1OYmZpME5Cb01XemZjRQ?oc=5",
     "samenvatting": "",
     "datum": "2026-11-05T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2848,6 +2848,15 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZzRWWjFxUzJKVVF3djRkVUZkbVJVNDVoUkFvMnl5bHZnd2dNWE90NUpTUm1VOHRIX0pFXzVRTHRLbDZnU3VaNXZWa01TUVVxazhyRVpfYnZlOXVpcXN1MHMyYS1NY1p5cHExLTZRa29qY2sySTFIa0o3bDl1dENEZkt6cmxERVZVeVRhVjFWLWFRT0EtbEJ1NFpxSWg?oc=5",
     "samenvatting": "",
     "datum": "2026-08-18T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Ongeval met letsel op Rozenstraat in Kwadendamme",
+    "normalized": "ongeval met letsel op rozenstraat in kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVml4OG0zenZhWjBYNWl5cGlfNVBnRGRGUDhWcU1XNlFfd2ctZ1R5WnB0XzEweHI2QzRWVlpobm9jQlR1ZmVtSGJSOHVQNGk1RWtneTBxVHJMcTRJeHJISTUydG0xejJQTVoxbnJXb1QxSVJ4WGxfQ0VyZDBCakRmTnF0Nlp3ejJhSC1HRjhHZXJIMHhxUkFGQTQ0T2s?oc=5",
+    "samenvatting": "",
+    "datum": "2026-08-17T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2940,24 +2949,24 @@
     "datum": "2026-04-20T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "20-Jarige motorrijder verongelukt bij Kwadendamme",
-    "normalized": "20 jarige motorrijder verongelukt bij kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNklPMUFna3k3SnNOT3NXbnRmdFN4eGJ4Y1pDTUxmWHhYdEtyTFoybFJJdGl1eUlFQzd1aXBBR3Zrb2RyTVQ2d0w5Zm05SDB0Q1I0LTJJeHBhTVZoQktDVGpxN2pZSHR3d3BEejBuT1R0NG1BUVRZeGJ5T3N6Vjl6MTRUVDJYdVpBaFJCOE8zdDRFUQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-04-19T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "roosendaal": [
    {
-    "titel": "Klemmend beroep op Roosendaalse raadsleden: ‘Verhuis verslaafdenopvang niet naar Haiink’",
-    "normalized": "klemmend beroep op roosendaalse raadsleden verhuis verslaafdenopvang niet naar haiink",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeDRUWXpGUVVpX2Z3eUtNdzdILUFlaTFLdjZhMk5FWXJqMUp3SlBFNlBnS1FtQUhsWjBtNldOVV9nZUNSdm9UMjUzR0thQ3o0aEdfU21iNC0tQ2taVTk3blM1SlRkOF9PclB1VzBNZF9ELVc2QmdZeUNpWTE3LS1yb3BmdmZ3YndxTXpIeFZvUmZPVXBGZUROa0Q0eF9lMUQxTHdqc18tNkF1b183cGwtckQ4SWZSY01HOXdjUXF2aGkwRDZfU3Y3QTNn?oc=5",
+    "titel": "De Top 2000 van Roosendaal is terug",
+    "normalized": "de top 2000 van roosendaal is terug",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaDMtNTZ5Si1EVUpxVlh0VTlDcklnN3ZEUWxNNXNqdm1PZGxabTJ4MVJfN2xKZDJFRnNoTzhWWlk1cEpCRTltX1JGRWxxbUFibU1vamw4dTBJMWFJaDJzWjhYZE9UR2RsX2NjNnJCb1FpR3NLSEllN1Z2N2R2Y1ZaV1FiWEhVcDAw?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-18T09:06:39.000Z",
+    "datum": "2026-12-18T10:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Klemmend beroep op Roosendaalse raadsleden: ‘Verhuis verslaafdenopvang niet naar buurtschap Haiink’",
+    "normalized": "klemmend beroep op roosendaalse raadsleden verhuis verslaafdenopvang niet naar buurtschap haiink",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOEJaTHJWSmtMejNTeEIxUEhndDdrMXpxeXVoVlBvaWtXX1RkNWVxNlFhbno5akVuYUREWEtZQWJSXzlockFOYmpMb3RpT0JFZ0Y1bmVidW5tTXlPX3JlMTc3N2tRUnRwakJWVVFZczJCNmZRcWV1LS1rdUtFZWFpdHFLVTMzSTZMd2tPemU3Mzdta2FGTF90eWlnR21ySTd2UjBZR25SSnFuVE1wbmQwdzU2QXp5U3NSeU5JYVZTTUpacjVFMW5LR3U1VW50RlVpUVcwMWlSX0s?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T09:58:18.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3115,15 +3124,6 @@
     "foto": ""
    },
    {
-    "titel": "Het Klaverhuis was één groot hoogtepunt: ‘Onze stoutste dromen zijn waar gemaakt’",
-    "normalized": "het klaverhuis was een groot hoogtepunt onze stoutste dromen zijn waar gemaakt",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTkV2NUhwS2NFdVZuUW1fZnBzS0VaZll6TzJYRjJkem9fNG96a0gzOHpWV2JvWUt5UFNkSHlKNnVnSXpFckxERnJweWR2SGNZMXRtTTBMVmVxS3NqcnpKUEx1cXFRZ3N5ZFBXU2lYUkgyd3NfUy1sUGQ0aF9Fb3JWa2VB?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T13:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Nieuw Bravis ziekenhuis in Roosendaal krijgt parkeergarage met plek voor 900 auto's",
     "normalized": "nieuw bravis ziekenhuis in roosendaal krijgt parkeergarage met plek voor 900 auto s",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbk1MZVVMbS1LTTJKRkRnQ2JwT190S2lSdEN5YWF2UEFTanV6M0xnZDF0SGVHMlhIUVAxSC1tTnJVa1NJaDFZUTVtY0pxSlZ4cXp5SEpjcm5FTkY2dHE5SUt0bmUwSktfWDFtclc0SXVlVzdibTFwREtnS1pqdTltZTRWRjhKcEZjd0dvMWg3aGNNQ3Q0S0tqelRyeV9YTVRaM1VqM2VZV29uZ0ZfWVppODliRS1RdmVKdHc?oc=5",
@@ -3187,18 +3187,9 @@
     "foto": ""
    },
    {
-    "titel": "7,5 jaar cel voor medeplegen schietpartij en dodelijke crash na drugsdeal in Roosendaal",
-    "normalized": "7 5 jaar cel voor medeplegen schietpartij en dodelijke crash na drugsdeal in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUEpva3BEWDh3R3ZSbERlZ3FFbndtcWczYTZUVVphb2pZdUFtT0c1dzl1VGNsUHY5RUFibjNDMWlYcGdYZW1PVjUzWGN6cWk1aUZfcFpWRnVLa2xvN2N4bW4tZlUwbHpNbDZpVHhXYlRBczNaQ3ZVZ2U3YVhpcWwycEJERHV3UkM5NkNDYTlYbXpoemRUeC1YUFRPRUhqOGNpZnctTWxXbG9YSUdLcmRuSnRn?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-16T19:32:42.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Volle bak bij inspraakavond over verslaafdenopvang in Roosendaal",
     "normalized": "volle bak bij inspraakavond over verslaafdenopvang in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNkdlRlc3S0wwaFZaU2VDU3JTS3ZyTEFmN2tTVjVla2JTTDdsdUZab1BHTmJtbHdoRnJtZjJ2YVN0YmpaMmNFaDkyWHdfbWRzWGhBTjc4WHRXWXB3bU81WjZZVmtvN1RFY2Y3bDV0UHplZmgtbXNpSjRBWk1tZDlKcVpwZ3FlT2M2Zk45V0ZQYnNNMFZMTThveEpFT0Y0b01nLUkwWGY5OFk4aVBzVHc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVlhldThnVmZfQXJUdWVSb0pLM21rOW9MOHJvQU01a2JLcDMxOEI0UlByTWc5bzViMTdtV0JZN0dsOEFMUUdZQnUyeFJCNnNFcWFBeGVGZGtGVmgxb0ExS2RlTTdQNGF2WEpjZFhIVUVMeWhQM2o2MmFpT2ZsTVVOMjNSNWhhS0h5N25DVDNKNzJMbU5qdFpGTHZrZkJGckNsaXc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T16:01:00.000Z",
     "bron": "Google Nieuws",
@@ -3219,6 +3210,15 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnhUckN1Z21TV2NFR3V5bWdacmVWZ0Q4eGJ5T292MUk4ZlJFdWFJZHZPRkJpRDdXRzk0WmpjUkx0NXU0aEZvb3MyeUw4WE00b2RQLTY2MnlId005VXRJR2R3Qkp5SmNhU0dYTF9OdlY5UGxmdGpnRWUwT1N2VWdSZ3RKcUh0RGRsTVpFQnE5cGxvenVTQUpRWHl5SWVXRThkZ2ZSNHhIVlRGR0tXV3pLc19ubldpUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T14:55:39.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Buurtbewoners organiseren zich tegen de opvang van dak- en thuislozen in Roosendaal",
+    "normalized": "buurtbewoners organiseren zich tegen de opvang van dak en thuislozen in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYnJDbXlYUUg1X0VEa1JHYzNnOFc1N2h6ZnB0aWZtUW9KeE5PLWxrTzhqZnNldDBtb1o4XzdwWU50R3FEYlpRN0s1RjM5VDk3ZHl0bk0xdVI5QnRGMHBTTnd0WDZWNVRybjdjN0I5dmFodUNpTHA1RjNROF82VTF1YWk3RkNiblpPa2o3Skx3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T14:42:19.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
