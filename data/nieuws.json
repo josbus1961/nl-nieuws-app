@@ -1,16 +1,70 @@
 {
- "gegenereerd": "2026-12-18T18:01:39.199Z",
+ "gegenereerd": "2026-12-18T18:27:04.562Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "El Niño treft Zuid-Amerika hard: tienduizenden ontheemd, tientallen doden",
-    "normalized": "el nino treft zuid amerika hard tienduizenden ontheemd tientallen doden",
-    "link": "https://www.nu.nl/buitenland/6420385/el-nino-treft-zuid-amerika-hard-tienduizenden-ontheemd-tientallen-doden.html",
-    "samenvatting": "Meer dan 32.000 gezinnen in Paraguay zijn ontheemd geraakt als gevolg van overstromingen veroorzaakt door El Niño. In Peru veroorzaakte het klimaatfenomeen een aardverschuiving, waarbij zeker 21 mensen om het leven zijn gekomen.",
+    "titel": "Decathlon roept verwarmde inlegzolen terug vanwege kans op kortsluiting",
+    "normalized": "decathlon roept verwarmde inlegzolen terug vanwege kans op kortsluiting",
+    "link": "https://www.nu.nl/economie/6420387/decathlon-roept-verwarmde-inlegzolen-terug-vanwege-kans-op-kortsluiting.html",
+    "samenvatting": "Sportwinkel Decathlon roept de verwarmde inlegzolen van het merk Bertschat terug. De zolen kunnen ernstige brandwonden veroorzaken doordat de batterij tijdens het dragen kan vervormen. Daardoor kan kortsluiting ontstaan.",
+    "datum": "2026-12-18T18:25:16.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/t4ux0mma7dk5_sqr256/541/0/4022/4022/decathlon-roept-verwarmde-inlegzolen-terug-vanwege-kans-op-kortsluiting.jpg"
+   },
+   {
+    "titel": "Podcast De Stemming: James Bond, Legoland en een krabbenmand",
+    "normalized": "podcast de stemming james bond legoland en een krabbenmand",
+    "link": "https://nos.nl/l/2644555",
+    "samenvatting": "Met Kerstmis voor de deur denk je meestal aan vrede op aarde, maar ineens was de gedachte over oorlog veel prominenter. Moskou was boos toen bleek dat Nederland in een coalitie zit van Noord Europese landen die sabotageacties uitvoeren om de Russische oorlogsvoering in Oekraïne te ontregelen. De Rus",
+    "datum": "2026-12-18T18:20:00.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/9/z/R/x/N/LXHHHEVZRLNnxvhCXyDVvpxrvj7GPuohZauad3Y/0x0x1024x576-1024x576.webp"
+   },
+   {
+    "titel": "Verfconcern AkzoNobel definitief weg uit Rusland na verkoop aandelen",
+    "normalized": "verfconcern akzonobel definitief weg uit rusland na verkoop aandelen",
+    "link": "https://nos.nl/l/2644554",
+    "samenvatting": "AkzoNobel heeft ook de laatste banden met Rusland verbroken. Het verf- en coatingbedrijf verkocht de aandelen van de Russische activiteiten. Voor de verkoop had AkzoNobel al niets meer over de Russische activiteiten te zeggen. Het was alleen nog juridisch eigenaar. De Russische staat nam het beheer ",
+    "datum": "2026-12-18T18:18:31.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/6/B/P/E/S/crjijGQm4GyWo8v9N5DjVtzpYFtqBsWSZvWykEn/6x605x3600x2025-1024x576.webp"
+   },
+   {
+    "titel": "Vitesse neemt clubman Theo Janssen niet op in trainersstaf",
+    "normalized": "vitesse neemt clubman theo janssen niet op in trainersstaf",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671418/vitesse-neemt-clubman-theo-janssen-niet-op-trainersstaf",
+    "samenvatting": "Theo Janssen treedt voorlopig niet toe tot de technische staf van Vitesse. De eerstedivisieclub bevestigt op zijn website dat er met hem is gesproken over een rol als assistent-trainer, maar dat is besloten dat de oud-speler en clubman technisch adviseur blijft.",
+    "datum": "2026-12-18T18:13:10.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226177-1.jpg?itok=rHBeuJxi&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Politie en zorginstelling onderzoeken geweld tegen cliënten op woongroepen SEIN",
+    "normalized": "politie en zorginstelling onderzoeken geweld tegen clienten op woongroepen sein",
+    "link": "https://nos.nl/l/2644552",
+    "samenvatting": "De politie doet onderzoek naar meerdere oud-medewerkers van epilepsie- en slaapcentrum SEIN vanwege mogelijk fysiek geweld tegen cliënten. De zorginstelling is op de hoogte en doet intern onderzoek. SEIN heeft verschillende poliklinieken verspreid over Nederland. Daarnaast zijn er woonlocaties voor ",
+    "datum": "2026-12-18T18:06:50.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/G/S/X/z/r/3zkh7athEzJpK8mm79tBiZoxn6ZhXAVXt8TJpsb/8x4x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Dodental serie explosies bij munitiefabriek in Servië loopt op naar 16",
+    "normalized": "dodental serie explosies bij munitiefabriek in servie loopt op naar 16",
+    "link": "https://nos.nl/l/2644551",
+    "samenvatting": "Het dodental na een serie explosies bij een munitiefabriek in Servië is opgelopen naar zestien. Volgens de autoriteiten gaat het om een brandweerman en vijftien burgers. Bij de explosie zaterdag in de fabriek Prva Iskra raakten meer dan 1700 mensen gewond. Het nabijgelegen dorp Baric, zo'n 25 kilome",
+    "datum": "2026-12-18T18:01:59.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/A/5/8/e/M/E5UmtA3ofnN7TfGpZT8VKNEZ5qEivnSCGQBwamN/8x158x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "El Niño treft Zuid-Amerika hard: tientallen doden, tienduizenden ontheemd",
+    "normalized": "el nino treft zuid amerika hard tientallen doden tienduizenden ontheemd",
+    "link": "https://www.nu.nl/buitenland/6420385/el-nino-treft-zuid-amerika-hard-tientallen-doden-tienduizenden-ontheemd.html",
+    "samenvatting": "Meer dan 32.000 gezinnen in Paraguay zijn ontheemd geraakt na de overstromingen als gevolg van El Niño. In Peru veroorzaakte het klimaatfenomeen een aardverschuiving, waarbij zeker 21 mensen om het leven zijn gekomen.",
     "datum": "2026-12-18T17:52:43.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/lklxb53axwpy_sqr256/767/1080/2830/2830/el-nino-treft-zuid-amerika-hard-tienduizenden-ontheemd-tientallen-doden.jpg"
+    "foto": "https://images.nu.nl/m/lklxb53axwpy_sqr256/767/1080/2830/2830/el-nino-treft-zuid-amerika-hard-tientallen-doden-tienduizenden-ontheemd.jpg"
    },
    {
     "titel": "MAFS UK-deelnemer Anastasia deed aangifte tegen haar match: 'Het voelde alsof er geen uitweg was'",
@@ -19,16 +73,16 @@
     "samenvatting": "De Britse versie van 'Married at First Sight' is geschrapt nadat drie vrouwen zich uitspraken over seksueel grensoverschrijdend gedrag. Anastasia Cecchetto, die in Nederland is opgegroeid en Nederlands spreekt, deed mee als bruid in het gecancelde seizoen in Engeland. Anastasia vertelt exclusief aan",
     "datum": "2026-12-18T17:52:01.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/18/Scherm%C2%ADafbeelding%202026-12-18%20om%2015.23.00.png?itok=RfOsbqaF&amp;offsetX=17&amp;offsetY=0&amp;cropWidth=1966&amp;cropHeight=1106&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/18/Anastasia.png?itok=3SfKbFVn&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1200&amp;cropHeight=675&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Datalek bij ICT-leverancier van KNVB: 'We betreuren dit zeer'",
-    "normalized": "datalek bij ict leverancier van knvb we betreuren dit zeer",
-    "link": "https://www.nu.nl/voetbal/6420383/datalek-bij-ict-leverancier-van-knvb-we-betreuren-dit-zeer.html",
-    "samenvatting": "De cyberincidenten bij Sportlink, de ICT-leverancier van de KNVB, hebben geleid tot een datalek. Dat meldt de KNVB vrijdag. Het is niet duidelijk of én welke persoonsgegevens in handen zijn gekomen van hackers.",
+    "titel": "Datalek bij ICT-leverancier van grote sportbonden: 'We betreuren dit zeer'",
+    "normalized": "datalek bij ict leverancier van grote sportbonden we betreuren dit zeer",
+    "link": "https://www.nu.nl/voetbal/6420383/datalek-bij-ict-leverancier-van-grote-sportbonden-we-betreuren-dit-zeer.html",
+    "samenvatting": "De cyberincidenten bij Sportlink, de ICT-leverancier van de Nederlandse bonden in het voetbal, korfbal en zwemmen, hebben geleid tot een datalek. Voor zover bekend zijn er geen persoonsgegevens gestolen.",
     "datum": "2026-12-18T17:42:57.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/9qpxnwhap7x0_sqr256/0/0/5049/5049/datalek-bij-ict-leverancier-van-knvb-we-betreuren-dit-zeer.jpg"
+    "foto": "https://images.nu.nl/m/9qpxnwhap7x0_sqr256/0/0/5049/5049/datalek-bij-ict-leverancier-van-grote-sportbonden-we-betreuren-dit-zeer.jpg"
    },
    {
     "titel": "Prins William zet bijzondere kersttraditie van moeder Diana voort",
@@ -166,13 +220,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226159-1.jpg?itok=Bp7xrTMn&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Mislukt Epstein-veto toont dat Trump nieuwe politieke realiteit niet begrijpt",
-    "normalized": "mislukt epstein veto toont dat trump nieuwe politieke realiteit niet begrijpt",
-    "link": "https://www.nu.nl/verkiezingen-vs/6420363/mislukt-epstein-veto-toont-dat-trump-nieuwe-politieke-realiteit-niet-begrijpt.html",
+    "titel": "Mislukt Epstein-veto toont dat Trump nieuwe politieke realiteit nog niet begrijpt",
+    "normalized": "mislukt epstein veto toont dat trump nieuwe politieke realiteit nog niet begrijpt",
+    "link": "https://www.nu.nl/verkiezingen-vs/6420363/mislukt-epstein-veto-toont-dat-trump-nieuwe-politieke-realiteit-nog-niet-begrijpt.html",
     "samenvatting": "Het Amerikaanse Congres heeft bijna unaniem het veto verworpen waarmee president Donald Trump de vrijgave van Epstein-documenten wilde tegenhouden. Dat laat volgens experts de nieuwe politieke realiteit in Washington zien. \"Maar Trump lijkt die nog niet te begrijpen.\"",
     "datum": "2026-12-18T15:59:38.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/uq0xpmmajrpo_sqr256/192/0/3662/3662/mislukt-epstein-veto-toont-dat-trump-nieuwe-politieke-realiteit-niet-begrijpt.jpg"
+    "foto": "https://images.nu.nl/m/uq0xpmmajrpo_sqr256/192/0/3662/3662/mislukt-epstein-veto-toont-dat-trump-nieuwe-politieke-realiteit-nog-niet-begrijpt.jpg"
    },
    {
     "titel": "Rusland zegt dat Nederland oorlog uitlokt door Oekraïne te steunen",
@@ -218,60 +272,6 @@
     "datum": "2026-12-18T15:43:58.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=c013dd62-41b5-4f9d-9fa8-9ae21f35087a"
-   },
-   {
-    "titel": "Serious Request van start: 3FM-dj's zitten opgesloten in Glazen Huis",
-    "normalized": "serious request van start 3fm dj s zitten opgesloten in glazen huis",
-    "link": "https://www.rtl.nl/boulevard/artikel/5671395/glazen-huis-3fm-brandwonden-arnhem",
-    "samenvatting": "De jaarlijkse NPO 3FM-actie Serious Request is officieel van start gegaan. 3FM-dj's Barend van Deelen (38), Nellie Benner (40) en Wijnand Speelman (38) werden vrijdagmiddag opgesloten in het Glazen Huis. Tot kerstavond proberen zij zoveel mogelijk geld op te halen voor de Brandwonden Stichting en de",
-    "datum": "2026-12-18T15:42:56.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/18/ANP-579106256%20%281%29.jpg?itok=rymhBqkN&amp;offsetX=0&amp;offsetY=105&amp;cropWidth=1998&amp;cropHeight=1124&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Teambaas Wolff verdedigt Antonelli na ophef over videoboodschap",
-    "normalized": "teambaas wolff verdedigt antonelli na ophef over videoboodschap",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671394/teambaas-wolff-verdedigt-antonelli-na-ophef-over-videoboodschap",
-    "samenvatting": "BRACKLEY (ANP/AFP) - Teambaas Toto Wolff van Mercedes heeft Formule 1-wereldkampioen Kimi Antonelli in bescherming genomen na de ophef over diens videoboodschap op het festival van de extreemrechtse Italiaanse politieke partij Fratelli d'Italia. De 20-jarige Antonelli riep vanuit Shanghai, waar hij ",
-    "datum": "2026-12-18T15:42:32.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226150-1.jpg?itok=qqpVDhW5&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Serious Request van start in Arnhem: 3FM-dj's sluiten zich voor een week op",
-    "normalized": "serious request van start in arnhem 3fm dj s sluiten zich voor een week op",
-    "link": "https://nos.nl/l/2644535",
-    "samenvatting": "De 3FM-dj's Nellie Benner (PowNed), Wijnand Speelman (KRO-NCRV) en Barend van Deelen (PowNed) hebben zich zojuist laten opsluiten in het Glazen Huis in Arnhem voor de geldinzamelingsactie Serious Request . De komende week maakt het trio 24 uur per dag radio om geld op te halen voor de Nederlandse Br",
-    "datum": "2026-12-18T15:38:04.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/B/W/c/y/5/cJQehwggQRU9Pqf4HLPRv1Q4JQ6px2QQAQVQtjK/8x421x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Vrouw krijgt 22 jaar cel voor vergiftigen vriend en valse afscheidsbrief",
-    "normalized": "vrouw krijgt 22 jaar cel voor vergiftigen vriend en valse afscheidsbrief",
-    "link": "https://www.rtl.nl/nieuws/artikel/5671384/celstraf-vergiftiging-assen-22",
-    "samenvatting": "De 27-jarige Esmée D. uit Assen is veroordeeld tot een celstraf van 22 jaar. Ze is veroordeeld voor het vermoorden van haar 34-jarige partner Ruben, met wie ze ook een dochtertje heeft van 2.",
-    "datum": "2026-12-18T15:37:23.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/18/ANP-576606371.jpg?itok=7ZydmKVs&amp;offsetX=1&amp;offsetY=153&amp;cropWidth=1277&amp;cropHeight=718&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "FIFA: Ruim 1 miljoen kaarten verkocht voor WK 2027 in Brazilië",
-    "normalized": "fifa ruim 1 miljoen kaarten verkocht voor wk 2027 in brazilie",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671392/fifa-ruim-1-miljoen-kaarten-verkocht-voor-wk-2027-brazilie",
-    "samenvatting": "Er zijn volgens wereldvoetbalbond FIFA ruim 1 miljoen kaarten verkocht voor het WK bij de vrouwen van 2027 in Brazilië. Dat maakte de FIFA vrijdag bekend op de eigen site. De openingswedstrijd tussen Brazilië en Nieuw-Zeeland en de finale, beide in het Maracanã in Rio de Janeiro, zijn uitverkocht. H",
-    "datum": "2026-12-18T15:31:54.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226146-1.jpg?itok=FWfBZ02m&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Zware straf Olympique Marseille na wangedrag tegen Levski Sofia",
-    "normalized": "zware straf olympique marseille na wangedrag tegen levski sofia",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671391/zware-straf-olympique-marseille-na-wangedrag-tegen-levski-sofia",
-    "samenvatting": "NYON (ANP/RTR/BELGA) - ‌Olympique Marseille moet dit seizoen de resterende Europese thuiswedstrijden achter gesloten deuren spelen na de ongeregeldheden tijdens de wedstrijd in de Europa League tegen Levski Sofia van vorige maand. Ook mag de Franse club geen supporters meenemen naar uitduels. De UEF",
-    "datum": "2026-12-18T15:30:15.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226145-1.jpg?itok=4QiNDiUO&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -548,22 +548,31 @@
   ],
   "buitenland": [
    {
-    "titel": "El Niño treft Zuid-Amerika hard: tienduizenden ontheemd, tientallen doden",
-    "normalized": "el nino treft zuid amerika hard tienduizenden ontheemd tientallen doden",
-    "link": "https://www.nu.nl/buitenland/6420385/el-nino-treft-zuid-amerika-hard-tienduizenden-ontheemd-tientallen-doden.html",
-    "samenvatting": "Meer dan 32.000 gezinnen in Paraguay zijn ontheemd geraakt als gevolg van overstromingen veroorzaakt door El Niño. In Peru veroorzaakte het klimaatfenomeen een aardverschuiving, waarbij zeker 21 mensen om het leven zijn gekomen.",
-    "datum": "2026-12-18T17:52:43.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/lklxb53axwpy_sqr256/767/1080/2830/2830/el-nino-treft-zuid-amerika-hard-tienduizenden-ontheemd-tientallen-doden.jpg"
+    "titel": "Dodental serie explosies bij munitiefabriek in Servië loopt op naar 16",
+    "normalized": "dodental serie explosies bij munitiefabriek in servie loopt op naar 16",
+    "link": "https://nos.nl/l/2644551",
+    "samenvatting": "Het dodental na een serie explosies bij een munitiefabriek in Servië is opgelopen naar zestien. Volgens de autoriteiten gaat het om een brandweerman en vijftien burgers. Bij de explosie zaterdag in de fabriek Prva Iskra raakten meer dan 1700 mensen gewond. Het nabijgelegen dorp Baric, zo'n 25 kilome",
+    "datum": "2026-12-18T18:01:59.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/A/5/8/e/M/E5UmtA3ofnN7TfGpZT8VKNEZ5qEivnSCGQBwamN/8x158x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Mislukt Epstein-veto toont dat Trump nieuwe politieke realiteit niet begrijpt",
-    "normalized": "mislukt epstein veto toont dat trump nieuwe politieke realiteit niet begrijpt",
-    "link": "https://www.nu.nl/verkiezingen-vs/6420363/mislukt-epstein-veto-toont-dat-trump-nieuwe-politieke-realiteit-niet-begrijpt.html",
+    "titel": "El Niño treft Zuid-Amerika hard: tientallen doden, tienduizenden ontheemd",
+    "normalized": "el nino treft zuid amerika hard tientallen doden tienduizenden ontheemd",
+    "link": "https://www.nu.nl/buitenland/6420385/el-nino-treft-zuid-amerika-hard-tientallen-doden-tienduizenden-ontheemd.html",
+    "samenvatting": "Meer dan 32.000 gezinnen in Paraguay zijn ontheemd geraakt na de overstromingen als gevolg van El Niño. In Peru veroorzaakte het klimaatfenomeen een aardverschuiving, waarbij zeker 21 mensen om het leven zijn gekomen.",
+    "datum": "2026-12-18T17:52:43.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/lklxb53axwpy_sqr256/767/1080/2830/2830/el-nino-treft-zuid-amerika-hard-tientallen-doden-tienduizenden-ontheemd.jpg"
+   },
+   {
+    "titel": "Mislukt Epstein-veto toont dat Trump nieuwe politieke realiteit nog niet begrijpt",
+    "normalized": "mislukt epstein veto toont dat trump nieuwe politieke realiteit nog niet begrijpt",
+    "link": "https://www.nu.nl/verkiezingen-vs/6420363/mislukt-epstein-veto-toont-dat-trump-nieuwe-politieke-realiteit-nog-niet-begrijpt.html",
     "samenvatting": "Het Amerikaanse Congres heeft bijna unaniem het veto verworpen waarmee president Donald Trump de vrijgave van Epstein-documenten wilde tegenhouden. Dat laat volgens experts de nieuwe politieke realiteit in Washington zien. \"Maar Trump lijkt die nog niet te begrijpen.\"",
     "datum": "2026-12-18T15:59:38.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/uq0xpmmajrpo_sqr256/192/0/3662/3662/mislukt-epstein-veto-toont-dat-trump-nieuwe-politieke-realiteit-niet-begrijpt.jpg"
+    "foto": "https://images.nu.nl/m/uq0xpmmajrpo_sqr256/192/0/3662/3662/mislukt-epstein-veto-toont-dat-trump-nieuwe-politieke-realiteit-nog-niet-begrijpt.jpg"
    },
    {
     "titel": "Partner natrekken bij de politie: onderzoekers vrezen schijnveiligheid",
@@ -791,15 +800,6 @@
     "foto": "https://images.cdn.nos.nl/1/C/M/U/y/c/QcqYU6SLfKVcbJ5jzzLQeZdpKqMbqTP7eyVVRcX/8x421x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Britse premier wil grote veranderingen, inclusief afschaffing 'ouderwetse' Hogerhuis",
-    "normalized": "britse premier wil grote veranderingen inclusief afschaffing ouderwetse hogerhuis",
-    "link": "https://nos.nl/l/2644403",
-    "samenvatting": "Een tienjarenplan, dat hebben we nog niet vaak gehoord in het Verenigd Koninkrijk. Het klinkt wat communistisch, wordt hier gegrapt onder journalisten. Maar het is duidelijk bedoeld als medicijn tegen het kortetermijndenken in de politiek. En als houvast na de vele premierswisselingen van de afgelop",
-    "datum": "2026-12-17T19:04:15.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/E/B/5/u/f/2epD7mZcfMSNjGXUPwzTwwAyCkUSAiexmjTnG5z/8x4x3984x2241-1024x576.webp"
-   },
-   {
     "titel": "Trump moet Epstein-files nu wel vrijgeven: ook Senaat verwerpt zijn veto",
     "normalized": "trump moet epstein files nu wel vrijgeven ook senaat verwerpt zijn veto",
     "link": "https://www.nu.nl/verkiezingen-vs/6420255/trump-moet-epstein-files-nu-wel-vrijgeven-ook-senaat-verwerpt-zijn-veto.html",
@@ -819,6 +819,15 @@
    }
   ],
   "politiek": [
+   {
+    "titel": "Podcast De Stemming: James Bond, Legoland en een krabbenmand",
+    "normalized": "podcast de stemming james bond legoland en een krabbenmand",
+    "link": "https://nos.nl/l/2644555",
+    "samenvatting": "Met Kerstmis voor de deur denk je meestal aan vrede op aarde, maar ineens was de gedachte over oorlog veel prominenter. Moskou was boos toen bleek dat Nederland in een coalitie zit van Noord Europese landen die sabotageacties uitvoeren om de Russische oorlogsvoering in Oekraïne te ontregelen. De Rus",
+    "datum": "2026-12-18T18:20:00.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/9/z/R/x/N/LXHHHEVZRLNnxvhCXyDVvpxrvj7GPuohZauad3Y/0x0x1024x576-1024x576.webp"
+   },
    {
     "titel": "Jetten over vertrek baggerbedrijf Boskalis: politiek heeft te lang te weinig gedaan",
     "normalized": "jetten over vertrek baggerbedrijf boskalis politiek heeft te lang te weinig gedaan",
@@ -989,18 +998,27 @@
     "datum": "2026-12-16T08:15:57.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/E/C/k/D/M/JR8pTsZg4TA56EcThnMGDBGRpkQfZvPZ5B5msmn/8x673x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Na jaren discussie gaat plan voor 'bijna gratis kinderopvang' naar de Tweede Kamer",
-    "normalized": "na jaren discussie gaat plan voor bijna gratis kinderopvang naar de tweede kamer",
-    "link": "https://nos.nl/l/2644112",
-    "samenvatting": "Goedkopere kinderopvang komt vandaag een belangrijke stap dichterbij. Minister Aartsen (Werk en Participatie) stuurt zijn voorstel voor de wet die de kinderopvangtoeslag moet afschaffen vandaag naar de Tweede Kamer. Het plan is dat het bedrag dat gezinnen kwijt zijn aan kinderopvang vanaf 2029 niet ",
-    "datum": "2026-12-16T06:22:44.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/H/r/1/M/V/KoDbtRnvF1quXRdh1Z1umyED7d8yE7wgXnLsLiH/8x260x3984x2241-1024x576.webp"
    }
   ],
   "economie": [
+   {
+    "titel": "Decathlon roept verwarmde inlegzolen terug vanwege kans op kortsluiting",
+    "normalized": "decathlon roept verwarmde inlegzolen terug vanwege kans op kortsluiting",
+    "link": "https://www.nu.nl/economie/6420387/decathlon-roept-verwarmde-inlegzolen-terug-vanwege-kans-op-kortsluiting.html",
+    "samenvatting": "Sportwinkel Decathlon roept de verwarmde inlegzolen van het merk Bertschat terug. De zolen kunnen ernstige brandwonden veroorzaken doordat de batterij tijdens het dragen kan vervormen. Daardoor kan kortsluiting ontstaan.",
+    "datum": "2026-12-18T18:25:16.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/t4ux0mma7dk5_sqr256/541/0/4022/4022/decathlon-roept-verwarmde-inlegzolen-terug-vanwege-kans-op-kortsluiting.jpg"
+   },
+   {
+    "titel": "Verfconcern AkzoNobel definitief weg uit Rusland na verkoop aandelen",
+    "normalized": "verfconcern akzonobel definitief weg uit rusland na verkoop aandelen",
+    "link": "https://nos.nl/l/2644554",
+    "samenvatting": "AkzoNobel heeft ook de laatste banden met Rusland verbroken. Het verf- en coatingbedrijf verkocht de aandelen van de Russische activiteiten. Voor de verkoop had AkzoNobel al niets meer over de Russische activiteiten te zeggen. Het was alleen nog juridisch eigenaar. De Russische staat nam het beheer ",
+    "datum": "2026-12-18T18:18:31.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/6/B/P/E/S/crjijGQm4GyWo8v9N5DjVtzpYFtqBsWSZvWykEn/6x605x3600x2025-1024x576.webp"
+   },
    {
     "titel": "Vakbonden bereiken akkoord: 5,4 procent meer salaris voor rijksambtenaren",
     "normalized": "vakbonden bereiken akkoord 5 4 procent meer salaris voor rijksambtenaren",
@@ -1252,27 +1270,18 @@
     "datum": "2026-12-17T12:56:44.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/dwcxjndab7j8_sqr256/117/0/2864/2864/bank-of-england-verrast-met-ongewijzigde-rente-van-4-procent.jpg"
-   },
-   {
-    "titel": "Stakende schoonmakers zijn niet van plan te stoppen: 'Wij gaan door'",
-    "normalized": "stakende schoonmakers zijn niet van plan te stoppen wij gaan door",
-    "link": "https://www.nu.nl/economie/6420211/stakende-schoonmakers-zijn-niet-van-plan-te-stoppen-wij-gaan-door.html",
-    "samenvatting": "Schoonmakers willen voor onbepaalde tijd blijven staken voor een betere cao. Dat zeiden sprekers donderdag op het podium bij een protestactie van vakbond FNV op het Domplein in Utrecht. \"Wij gaan door\", scandeerden sprekers en schoonmakers.",
-    "datum": "2026-12-17T12:27:28.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/m1mxqxvan4k3_sqr256/0/0/2832/2832/stakende-schoonmakers-zijn-niet-van-plan-te-stoppen-wij-gaan-door.jpg"
-   },
-   {
-    "titel": "TikTok is volgens EU te verslavend en krijgt daarom boete van 1,9 miljard euro",
-    "normalized": "tiktok is volgens eu te verslavend en krijgt daarom boete van 1 9 miljard euro",
-    "link": "https://www.nu.nl/tech/6420197/tiktok-is-volgens-eu-te-verslavend-en-krijgt-daarom-boete-van-19-miljard-euro.html",
-    "samenvatting": "TikTok krijgt een forse boete van de Europese Commissie, die oordeelt dat de app verslavend is. Met een verslavend ontwerp overtreedt TikTok de digitale regels van de Europese Unie. Het bedrijf moet 1,91 miljard euro betalen.",
-    "datum": "2026-12-17T11:00:43.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/juaxz4facpsw_sqr256/0/0/4000/4000/tiktok-is-volgens-eu-te-verslavend-en-krijgt-daarom-boete-van-19-miljard-euro.jpg"
    }
   ],
   "sport": [
+   {
+    "titel": "Live | Transferupdates | PSV zou zich gemeld hebben voor Hamache (Cambuur)",
+    "normalized": "live transferupdates psv zou zich gemeld hebben voor hamache cambuur",
+    "link": "https://www.nu.nl/voetbal/6420386/transferupdates-psv-zou-zich-gemeld-hebben-voor-hamache-cambuur.html",
+    "samenvatting": "De transfermarkt opent in Nederland pas op 4 januari, maar de geruchtenmolen draait al op volle toeren. We houden je hier op de hoogte!",
+    "datum": "2026-12-18T18:01:46.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/6tbxj41ajqwt_sqr256/756/0/3996/3996/transferupdates-psv-zou-zich-gemeld-hebben-voor-hamache-cambuur.jpg"
+   },
    {
     "titel": "Bondscoach Signell zag op EK 'duidelijke potentie', maar miste ervaren tophandbalsters'",
     "normalized": "bondscoach signell zag op ek duidelijke potentie maar miste ervaren tophandbalsters",
@@ -1283,22 +1292,13 @@
     "foto": "https://images.cdn.nos.nl/3/H/s/L/K/B/EDstejMgCpYddQ9jUJBCkNoxpW44ZhoZejQJet3/563x91x3184x1791-1024x576.webp"
    },
    {
-    "titel": "Live | Transferupdates | PSV zou zich gemeld hebben voor Hamache (Cambuur)",
-    "normalized": "live transferupdates psv zou zich gemeld hebben voor hamache cambuur",
-    "link": "https://www.nu.nl/voetbal/6420384/transferupdates-psv-zou-zich-gemeld-hebben-voor-hamache-cambuur.html",
-    "samenvatting": "De transfermarkt opent in Nederland pas op 4 januari, maar de geruchtenmolen draait al op volle toeren. We houden je hier op de hoogte!",
-    "datum": "2026-12-18T17:43:46.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/6tbxj41ajqwt_sqr256/750/0/4000/4000/transferupdates-psv-zou-zich-gemeld-hebben-voor-hamache-cambuur.jpg"
-   },
-   {
-    "titel": "Datalek bij ICT-leverancier van KNVB: 'We betreuren dit zeer'",
-    "normalized": "datalek bij ict leverancier van knvb we betreuren dit zeer",
-    "link": "https://www.nu.nl/voetbal/6420383/datalek-bij-ict-leverancier-van-knvb-we-betreuren-dit-zeer.html",
-    "samenvatting": "De cyberincidenten bij Sportlink, de ICT-leverancier van de KNVB, hebben geleid tot een datalek. Dat meldt de KNVB vrijdag. Het is niet duidelijk of én welke persoonsgegevens in handen zijn gekomen van hackers.",
+    "titel": "Datalek bij ICT-leverancier van grote sportbonden: 'We betreuren dit zeer'",
+    "normalized": "datalek bij ict leverancier van grote sportbonden we betreuren dit zeer",
+    "link": "https://www.nu.nl/voetbal/6420383/datalek-bij-ict-leverancier-van-grote-sportbonden-we-betreuren-dit-zeer.html",
+    "samenvatting": "De cyberincidenten bij Sportlink, de ICT-leverancier van de Nederlandse bonden in het voetbal, korfbal en zwemmen, hebben geleid tot een datalek. Voor zover bekend zijn er geen persoonsgegevens gestolen.",
     "datum": "2026-12-18T17:42:57.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/9qpxnwhap7x0_sqr256/0/0/5049/5049/datalek-bij-ict-leverancier-van-knvb-we-betreuren-dit-zeer.jpg"
+    "foto": "https://images.nu.nl/m/9qpxnwhap7x0_sqr256/0/0/5049/5049/datalek-bij-ict-leverancier-van-grote-sportbonden-we-betreuren-dit-zeer.jpg"
    },
    {
     "titel": "Trainer Janssen gaat niet aan de slag bij Vitesse, maar blijft bij De Treffers",
@@ -1910,20 +1910,20 @@
   ],
   "zeeland": [
    {
-    "titel": "Middelburg gaat stap verder dan Zeeuws alcoholplan: weg met alcoholreclame op straat",
-    "normalized": "middelburg gaat stap verder dan zeeuws alcoholplan weg met alcoholreclame op straat",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb0NzZjQ5bXU1MU9NTkhxSGMtNUZmaWdrd3p3aUl1Zk1ja2RnLU0yTEJ3WmRTZU1FbllvVkE0Ty1IVzd4a2hiS0cxZTJxUXF5RUxGVG5rVnMya2NUMGcwWGVDVjluR3N6UlVnWFNDdjgwLWs0VnpHc3ZUVmNSck9hZlhRVXljMldOUGJvbk5CYzBuNVBOXzNaU0otWFlKSDk1bk5XdC1FRV8xeG1LeGRnR1VYeGRuUU1kMXFGdDlyU1A?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T17:00:29.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Lees terug: Koeltorens zijn een no-go voor provincie • Volle tribune bij statendebat over kerncentrales",
     "normalized": "lees terug koeltorens zijn een no go voor provincie volle tribune bij statendebat over kerncentrales",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT1Fla2pleTNOV2U0azdta1B6Mkh4U2JzV3RrbURacE5STzB6RzhUV2tqTDhOZEhQSWo2WEhydGFFWTgwd20xN0RJaXE0WFZDMUFwa0RuLVNRTHpxM1NQcENwclRIXzRWTGRUN0JlVWZkbGdxWEJ5NV9rWkxMN0NKUlRpN3NnaWxLSFNubERiVGZuMFhZd182QmpEN3FzYU9tLVV6RlY2YTQxcUcyVGlVZzZwQmROb2hFRHo1QzBlR05jVEl5enJXY0l0UUdkSWJqZTlwZS1PRFZDVUJvaFE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T16:11:55.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Opluchting en nieuwe onzekerheid rond opvang in Aardenburg: ‘Het is geen gelopen race’",
+    "normalized": "opluchting en nieuwe onzekerheid rond opvang in aardenburg het is geen gelopen race",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGVXekJhY215NXp5bkZEZzVjQVJNbkN4dnZFTEJXRHI1NFcxZkNHSERZc3dYejFoSWpxX3pxTDFKeVhkUkNGbWVPSUlTMTFwSEoxSjlPekk1NTRndmV0b0tmd0hmb3lnX2Zqc2JkSkE0OUJ2UklNeWg4cXVHRy0taXBCZU10VFBKWWViREhVNWJsOGNLbWZwYzBWVjQ0RDNzeXMzU0dlSmVIUlhCNG1ZSXAtTEJsdGNRZVE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T16:00:45.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1951,15 +1951,6 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1FSUmFGZHI1cWdiR2tBd0RxRkRCdFVjOTQ2YkdLLTNPRWJQMnpPcjR5OVRzVlJtdTUzVXMzNzZITURZcnMza21jUXZMTlp4Q1BsdWFubExUaFpuT1JyMF9SR1BFX2lTRTBQWnJIcmZxTHhISzk0M3lKWEdzbFdZU2tjeUxrVDIzajZ2QUdpREQ4UmxnbnlKcERndTgzQ2VtTjRyc1g0VjVqMW9L?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T14:29:52.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Koudekerke juicht bij opening glazen huis: ‘We openen ook onze portemonnee en harten’",
-    "normalized": "koudekerke juicht bij opening glazen huis we openen ook onze portemonnee en harten",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjdSb0l2TURWWmVlY211dlVta0pJZTBHZWpBUTZhckpDTW1sUzJNcnVfbndzQ2s3aFpnR1NUT1lrYlRDUUgtWkNIOEpSTTBQMEstaWxPdWVsTVpudjlub09DTUM3ck9KT2pCakhfMzRaWkNGbGduX2VfNF9qYktLNzE0WDRWSjhyVF9UNTA2NGxKSUtUaDlmcmZGVXVndllUdHJiMTljZ1dWRHlQb0FUOUdXM0dnYmZf?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T13:58:29.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2059,15 +2050,6 @@
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3BmUlMyeUVaWkduUGJGU3pGQldFdEpWZzBKTW1uVDZUUTdVbVMtV1JwVFFpUy1ad2VrcDZKYWtRZWRKaXhuVldZV1hrYm5meVlEM0pqX1hyS3IySDZLa3BUYXRBMnQ4MHZON2NiZXNMcDlKSE5ta2JJLVJEdHlUanRoWFM5Yy1RdWE0aEZESkVkMW1YUjFYYnFFcWtCME4tLWp4REhzVVNhMzlFMVlra1NmYU50dFNCWGNKdGZjYU9MQ09JNGc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T09:30:14.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Lees terug: Gemeente Sluis verdeelt asielzoekers over 5 locaties • Coalitie onder druk",
-    "normalized": "lees terug gemeente sluis verdeelt asielzoekers over 5 locaties coalitie onder druk",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUmFhUk5xWHV1Zm5YM0drS2dJS1ZUTU1MbE96ZDAyN2tkNExHSXg2aTFDcDRfaHNqM3I1YWcwam1pem95akR3eGRhUWQ5LUxGZ19sQnpvVm5DWjMwcmlIWDhRNmJkeGhIY0F3VHFVemM4OHktcjFuekp0SVp1UnJCd3hHT011THNaT1BNV3BnVVRaQVVWMU9pZVFaeUEzZEpDSTVSQTJ3T0s5OFJtcHdvR3JXcVJUcjJ6dDhKbk9rekpXWW5DUFlv?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T09:13:33.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2178,22 +2160,49 @@
     "datum": "2026-12-17T17:23:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
+   },
+   {
+    "titel": "Ambitieus familierestaurant NOOS stopt in Terneuzen: het concept werkte niet",
+    "normalized": "ambitieus familierestaurant noos stopt in terneuzen het concept werkte niet",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbTJXaWNaTjlDclEwOWl3UHlJYWtJX3A1a1FNbWZ3S0dWN3J3dUZYTUdYd1FMc2p5eGtfdGN3ODhXR0NvMGhhSEZvYlZpMk9OYnZHRmN4RUJEZjVtZDgxSmhZZ3RxaEVZTVVXV2k1R05MOFRVTGhzRm8tOFNpM1dmMXZCWnE1ZmIxX204MlhoT1pHcGxzaHk4dFBPaEk2bUZ4VUVfWFpDaWVsc1piRnV5dXdfT2Y?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T16:56:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Molukse hulp bij de Watersnoodramp krijgt aandacht door stageopdracht: ‘Publiekelijk blijven erkennen’",
+    "normalized": "molukse hulp bij de watersnoodramp krijgt aandacht door stageopdracht publiekelijk blijven erkennen",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS2xtNC1RdGJBS3Rkc3FhTHppLVlERnU0N0xNUVNFZ3ZweFJMVnpwdFh3VTUwTElETnpXV0tPYlp3Qk9GVThGaHNqNUs3U1lnRnRubWtvd3F1ZHpXRW9ja0k5MEpPQkt6aHlBNVZld0dKXzlQbWxQcy1rbVQ2SUROTkM4b3p5Sk53M0RSWEp4aGp1d0JXaDZPbmNLRXF5cmJvYXU2NWZPOXZpY0RKaVZBQVdub04ybGRXNHM1TUNiR0lxNm9HRWZ4ck9GMlN6c091Y1NDWVR1RE16ZkFYOFZmTA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T16:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
    }
   ],
   "brabant": [
    {
-    "titel": "Van hobby tot stichting: Maaike helpt honderden zwerfkatten",
-    "normalized": "van hobby tot stichting maaike helpt honderden zwerfkatten",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039771/van-hobby-tot-stichting-maaike-helpt-honderden-zwerfkatten",
+    "titel": "Familie Bolle Jos veroordeeld en postbode krijgt reis: dit gebeurde vandaag",
+    "normalized": "familie bolle jos veroordeeld en postbode krijgt reis dit gebeurde vandaag",
+    "link": "https://www.omroepbrabant.nl/nieuws/6039827/familie-bolle-jos-veroordeeld-en-postbode-krijgt-reis-dit-gebeurde-vandaag",
+    "samenvatting": "Brabantse controles op het vuurwerkverbod, de veroordeling van de moeder en zus van Bolle Jos en een vliegreis voor pakketbezorger Irma in Son en Breugel. Deze zes verhalen moet je vrijdag gelezen hebben. &#xD;&#xA; De moeder en zus van Jos Leijdekkers zijn veroordeeld voor witwassen. De moeder krij",
+    "datum": "2026-12-18T18:15:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzA3MDQtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz11elNYS2RLSVUwak03b3hIUzYxV1VzM2JaSEV1UzFRaG4wUjNDMXhFbExNJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
+   {
+    "titel": "Maaike vangt bijna 500 zwerfkatten per jaar: &#39;Uit de hand gelopen hobby&#39;",
+    "normalized": "maaike vangt bijna 500 zwerfkatten per jaar 39 uit de hand gelopen hobby 39",
+    "link": "https://www.omroepbrabant.nl/nieuws/6039771/maaike-vangt-bijna-500-zwerfkatten-per-jaar-uit-de-hand-gelopen-hobby",
     "samenvatting": "Wat ooit begon met &eacute;&eacute;n klein zwerfkatje, is voor Maaike Neeteren in Halsteren uitgegroeid tot een flinke klus. Vorig jaar ving ze samen met haar collega Irene maar liefst 557 zwerfkatten. Ook dit jaar loopt het aantal alweer richting de 500. &#34;Het is een beetje een ernstig uit de ha",
     "datum": "2026-12-18T17:30:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzA4MjQtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1ndFBSMjVKSEl3NzV1bUU4OHlQJTJGVSUyRjM4OGxISiUyQmRaRU1jNmZFMmVuWG40JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    },
    {
-    "titel": "Achtervolging met politiehelikopter eindigt op A16 vlak voor België",
-    "normalized": "achtervolging met politiehelikopter eindigt op a16 vlak voor belgie",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039829/achtervolging-met-politiehelikopter-eindigt-op-a16-vlak-voor-belgie",
+    "titel": "Politiewagens en helikopter achtervolgen auto op de A16 bij Breda",
+    "normalized": "politiewagens en helikopter achtervolgen auto op de a16 bij breda",
+    "link": "https://www.omroepbrabant.nl/nieuws/6039829/politiewagens-en-helikopter-achtervolgen-auto-op-de-a16-bij-breda",
     "samenvatting": "Politiewagens en een helikopter hebben vrijdagmiddag een auto met een buitenlands kenteken achtervolgd. De achtervolging eindigde op de A16 bij Breda, net voor de Belgische grens. De snelweg was daardoor een tijdje dicht. &#xD;&#xA; De achtervolging begon op de A27. De bestuurder weigerde te stoppen",
     "datum": "2026-12-18T17:17:19.000Z",
     "bron": "Omroep Brabant",
@@ -2396,15 +2405,6 @@
     "datum": "2026-12-18T07:26:11.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzA0ODQtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1DR1BlUkM2YU56aUVHbmxHcnJJQnB1d3Z5OTNzYzhWTkNMbkpGa1ZZbTRrJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Jimmy (33) staat voor droomdebuut op WK darts: &#39;Supervet&#39;",
-    "normalized": "jimmy 33 staat voor droomdebuut op wk darts 39 supervet 39",
-    "link": "https://www.omroepbrabant.nl/nieuws/6037328/jimmy-33-staat-voor-droomdebuut-op-wk-darts-supervet",
-    "samenvatting": "Als kleine jongen droomde hij ervan om ooit in Ally Pally mee te doen aan het WK darts. Deze droom komt zaterdagavond uit voor de 2,07 meter lange Jimmy van Schie. De 33-jarige Bredanaar treft in de eerste ronde de nummer negen van de wereld: Nathan Aspinall. &#34;Een zware loting, maar het is in mi",
-    "datum": "2026-12-18T05:30:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.47/0.33/cmV2aXNpb25zLzUwMjA2NjUtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1Tc056M2NKdnBHNjB3S2dqeHZvUml2dE1kOTMxRjlsRTZPZFZ5V1ZIRlQ0JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    }
   ],
   "borsele": [
@@ -2953,6 +2953,24 @@
   ],
   "roosendaal": [
    {
+    "titel": "Leerlingen Gertrudis strijden tijdens jaarlijkse kerstquiz om de winst",
+    "normalized": "leerlingen gertrudis strijden tijdens jaarlijkse kerstquiz om de winst",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWkNTVUpaSVVOZFpNTTVMR2lUX0ZvUEVybE9TdEN1RU5BOUNjWmNrY2FyY0FlR0pCZFhINXhpZXgwNm5qVTlSbDdIRDNsMnZOUE9Tc3BvbUx6U2R1TWU0MDI4VXpQQmVrQ3BIMDUyZjRVYkF0YjFvb3BaUElmLVRqSHdYRQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T18:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Bravis heeft contracten met alle zorgverzekeraars voor 2027 rond",
+    "normalized": "bravis heeft contracten met alle zorgverzekeraars voor 2027 rond",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVWdWNGFpLTZNUVFTUVRaVlFxNjlhV1lvLXFaYWtyZnVvbHc3WUxZMVI0NFpZYV80VTRVSkF1OU8xVFFjWmhmelR6d24yQkFYUm9xbkluVkhNeG1BRlZnQ2l5OGw2cWdsY0t0MjNBMU5JLUxCajFKNjVpR3FzR1JZUzZ2QjhuVG5vZ0hxSmhtNG1oMlcxY3dBYjd0eERTdjl2X1ZvNmhoY1VSbXVsWmpn?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T16:27:53.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Roosendaal zoekt uitweg om eigenaar Poolse supermarkt tóch 5 miljoen te betalen",
     "normalized": "roosendaal zoekt uitweg om eigenaar poolse supermarkt toch 5 miljoen te betalen",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUjE3c2d2bW5KNVBGaERmYTRWUVdSMHRDTVBFd0pmSGNUdGpSTTJVbVBhczFKREdBeklHb3lSTmgwYnludXVXcV9qY0FxcTFsMzRNcGRzeGhpdnZGaEt3cTNQWkoteWJyNkRtYlVIcFZIbkp1OE81WWhmNE9vOFBuVVk2ajJiUDJTUHZyWHZMZ0xDUmVRLThpN1REMTU3cEh0b2RJQllBcjUwdDRfS1RWaC1CVF9OWkE5c08zdTBfV1FNQQ?oc=5",
@@ -2980,15 +2998,6 @@
     "foto": ""
    },
    {
-    "titel": "Kleurrijke wethouder Melisse verlaat de Halderbergse politiek: ‘Voor mij persoonlijk is dit het beste’",
-    "normalized": "kleurrijke wethouder melisse verlaat de halderbergse politiek voor mij persoonlijk is dit het beste",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX3kwemd2V3NDai1MT3ZjS1JLcFJ4MGR1d1FPdXVEQklNdEpoQjE5ZnN4bUZtTTlNTXhJSDlGYzFFQkRIRV90c2gtRkhQdllwU01VTi1uaGFLM0p0MFlPSXFTOUVKeWJQWmRZbFpjNG9uSnI1NlNFNmRVQlFZVTNwalp0NW9XZFM0bDJzWGotM1prcjJiNklzaTBmODh0X3p0WWk0czZMSEp5WkV0bUZLaEJJUlFrd2NEdjgtdEFnVGNXbWJRNVZPcVF6T3pVMUxZaTY5MWV3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T15:27:19.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Meer duidelijkheid over de toekomst van het EKP-gebouw in Roosendaal",
     "normalized": "meer duidelijkheid over de toekomst van het ekp gebouw in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEozNTZQLXlweGVFbWVvcVpCZ2x5cHJtT09LX01kal94NnRnSFhYR2tOYVlMQzRnWXF5VFRoZnVMeHNtWVdVMkdLdkoxS3lWeTZOYWdYM2pzbi1URV9palFHcnBPWV9sc0RsR3BGMTdmQ21iZW1RelRtZDlxRXFvNHpLNUE5X1dVT1E?oc=5",
@@ -3012,15 +3021,6 @@
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnBOU1NqdEtaQlJzRDZ4TUNUemdLY3JHRlVCSE81X1VScjJwUGlLZm5fLVFjeURsSnZuU1IyVVp6OHFHa0x6Q2VNME9WNXhZUWdKcWtzVjYwOFpIZlhkdWdOQUU5aENmU3hHTGs0WS16WWFCTzhpUjVaLVNxbENyanVfNmxpSzB1bkl1WEFfdTNCby04TXliU01rRHZUOFBYVGFNdw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T11:57:19.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "De Bijster bouwt nieuw woonzorgcentrum voor mensen met dementie: twaalf kleinere leefgroepen en ruimere kamers",
-    "normalized": "de bijster bouwt nieuw woonzorgcentrum voor mensen met dementie twaalf kleinere leefgroepen en ruimere kamers",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTDRiMU90a0R5aDVvcHdBRGpUX0Z3SFcwNWMyeFhRX3ZXVi02enBsMTBOVWJMX2lNREZmWXJUMG1ZcXlEQVRBd0diTFRia2RzVFNLcWZaX0NINHM2QV9FSmgxeGJQRXdyRW1oZmRFaHdxOEtNQ24xVnBXRVp5a2JqaVVjZ1NxSFNsekxzaVdzYVM1TXdDY19IRGdvdVVlYkZKWWFja2g4MzlTMDdSbXBqOXZiS1R6NDdjd19GSjRrYVdjQndRX0dsT3RRM3l6eE90d1pUc3QzWVdTUzJBcjJRSG9n?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T11:56:09.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3066,6 +3066,15 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObU9MdGdkcms1VEdNNG95OGVCNTBpNW5qb01GVGJ2VjlnSjNKS3o1WkhtMnpCTFNoVlNpdzJxSGtqc2NlUV9UdmduTHBWRmM4eGlwal8zSFlZUkRmcVIxWXdpUFFncVhKZ2liOWQzVF9ESnFsakFUdDNIaXZtX0o5c1JoMlBQOUk4RnNaMVNoUWNuM0VmeUFtTXFBTWZ3NkpjZEhKM0R4aTNEZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T08:22:30.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Jongste Essenaren krijgen gratis zingzak om nieuwjaarstraditie levend te houden",
+    "normalized": "jongste essenaren krijgen gratis zingzak om nieuwjaarstraditie levend te houden",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWU55RmJXWFI5d1cwTmprR1otSUFKV0kzMkxhc2VmcGhwY19mRWJpRzRNWENMeldlUlJRQnJIMDl0MTE4VlZxMld4N3R0QWZhRGl3VENPQ1pSb2pRUldCV0lfTnJZUXQxTkItb3ItdkFMZG9HNU9DZDVucTZ6U2FMajZuSDlEQUViWU5jcEhGMWliS2s4ZUQ5UVI2M0RkanBMb1BVLUkya0ROcUpHQmhtNlpJYU1RRjJfNEE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T07:43:40.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ3hkZHBUWTVadjZZRUw5aGdBcHIyRGdKZG44WnNKQ1FOTXl0MS01Q2dIZU44SzU0RHhrWkg0cHJXajhGTW9USmlqNkR5TDZoYXZOX2ZwRnZFdjIzY2FIT01nenFXX0FTWXJLVkFsb0gtMWU2VGZmU01sS3NNbG5Wc1lWRFJyTGlpenhsdTNtdHREc3p0RzJaUjFQTW9UbmtLNFE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T08:32:11.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Roosendaalse basisschool gaat dicht en haalt bijna 15.000 euro op voor Erasmus MC Sophia Kinderziekenhuis: ‘Ik kan het niet geloven’",
-    "normalized": "roosendaalse basisschool gaat dicht en haalt bijna 15 000 euro op voor erasmus mc sophia kinderziekenhuis ik kan het niet geloven",
-    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQlJHSkI3MmpNX0xvY1NhNEVIWjVhb2hvemRCbjVKYjVCN19tT19oN3FGSkRyT1FpTGYwRGpjVzRtUWMtWDhKanFtOW1fZWpMWkRmMVRtenpOcU1xeWg2UThvak1lNWVqOFlKbjhRdnRiRFh2eGZacGVFby1LR2FIS19JbFR4RTZRSF9XaVlicFl3TDZXTVBRa0ZweUNzbnpsdGtjdjBUcVAwMXhVeXFmS05sRm1wT2ZPbVhLRE9sLS1VdElydmdNeGNjMUZXV0dYazFRSzZqcF9DSlc0T0pkZG93cHVZZjQtSkE2TXJpZzJteGFRbkZaZ3RFd0dTZWJ3MzVfUw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T08:02:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
