@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-18T23:07:49.525Z",
+ "gegenereerd": "2026-12-18T23:33:13.617Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "OM onderzoekt in VS en Aruba of Van der Sloot kan worden vervolgd in zaak-Holloway",
+    "normalized": "om onderzoekt in vs en aruba of van der sloot kan worden vervolgd in zaak holloway",
+    "link": "https://nos.nl/l/2644589",
+    "samenvatting": "Het Openbaar Ministerie van Amsterdam heeft een onderzoeksteam naar de VS en Aruba gestuurd om te kijken of Joran van der Sloot in Nederland vervolgd kan worden voor de moord op Natalee Holloway. Dat meldt het OM. De moeder van Holloway deed afgelopen maart in Nederland aangifte van moord en/of dood",
+    "datum": "2026-12-18T23:23:33.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/9/w/g/W/L/LDobnxFNUQuKAFwTUxMinCRj3R91YNqKarKYyzT/4x447x2928x1647-1024x576.webp"
+   },
    {
     "titel": "Militair VS schuldig bevonden aan gokken met voorkennis op afzetten Maduro",
     "normalized": "militair vs schuldig bevonden aan gokken met voorkennis op afzetten maduro",
@@ -263,18 +272,18 @@
     "datum": "2026-12-18T20:06:44.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/3s1x5hcalm1e_sqr256/240/0/2094/2094/wk-darts-van-gerwen-baalt-van-eigen-spel-en-wind-op-podium-na-zege.jpg"
-   },
-   {
-    "titel": "Buurt verrast pakketbezorger met duizenden euro's voor bezoek aan zoon",
-    "normalized": "buurt verrast pakketbezorger met duizenden euro s voor bezoek aan zoon",
-    "link": "https://nos.nl/l/2644564",
-    "samenvatting": "Rond de kerstperiode krijgen post- en pakketbezorgers wel vaker een extraatje toegestopt van tevreden bewoners, maar pakketbezorger Irma Harks uit Son en Breugel blijkt wel heel erg geliefd. Honderden buurtbewoners doneerden samen 6500 euro, zodat de bezorger haar zoon in de Verenigde Staten kan bez",
-    "datum": "2026-12-18T19:59:13.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/w/a/Q/2/p/ysuwYJi8rZSovAsTuqYJE1jz9DDedrDUpVvtYY/0x0x768x432-768x432.webp"
    }
   ],
   "binnenland": [
+   {
+    "titel": "OM onderzoekt in VS en Aruba of Van der Sloot kan worden vervolgd in zaak-Holloway",
+    "normalized": "om onderzoekt in vs en aruba of van der sloot kan worden vervolgd in zaak holloway",
+    "link": "https://nos.nl/l/2644589",
+    "samenvatting": "Het Openbaar Ministerie van Amsterdam heeft een onderzoeksteam naar de VS en Aruba gestuurd om te kijken of Joran van der Sloot in Nederland vervolgd kan worden voor de moord op Natalee Holloway. Dat meldt het OM. De moeder van Holloway deed afgelopen maart in Nederland aangifte van moord en/of dood",
+    "datum": "2026-12-18T23:23:33.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/9/w/g/W/L/LDobnxFNUQuKAFwTUxMinCRj3R91YNqKarKYyzT/4x447x2928x1647-1024x576.webp"
+   },
    {
     "titel": "Nederland wil deel onderhoud Oekraïense F-16's overnemen vanwege achterstand in België",
     "normalized": "nederland wil deel onderhoud oekraiense f 16 s overnemen vanwege achterstand in belgie",
@@ -528,15 +537,6 @@
     "foto": "https://images.nu.nl/m/e58x1w2aqhnf_sqr256/114/0/3098/3098/tweede-kamer-stemt-in-met-inkomensafhankelijke-bijdrage-voor-hulp-aan-huis.jpg"
    },
    {
-    "titel": "Moskeebestuur stelt bouwceremonie in Enschede uit om aangekondigde demonstraties",
-    "normalized": "moskeebestuur stelt bouwceremonie in enschede uit om aangekondigde demonstraties",
-    "link": "https://nos.nl/l/2644437",
-    "samenvatting": "Wat na jarenlang politiek gesteggel een feestelijke dag had moeten worden voor de islamitische gemeenschap in Enschede, draait uit op een teleurstelling. Het moskeebestuur heeft besloten de ceremonie aan het begin van de bouw van de nieuwe moskee uit te stellen vanwege aangekondigde demonstraties. D",
-    "datum": "2026-12-18T02:06:49.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/5/9/W/U/8/rzyHzM1ay5Nta85qzJJVkSikTjnu1gSwVVRoAxU/7x3x1088x612-1024x576.webp"
-   },
-   {
     "titel": "Kamer steunt stikstofwet voor minder uitstoot in 2035, rechtse oppositie tegen",
     "normalized": "kamer steunt stikstofwet voor minder uitstoot in 2035 rechtse oppositie tegen",
     "link": "https://www.nu.nl/politiek/6420280/kamer-steunt-stikstofwet-voor-minder-uitstoot-in-2035-rechtse-oppositie-tegen.html",
@@ -548,13 +548,13 @@
   ],
   "buitenland": [
    {
-    "titel": "Militair VS schuldig bevonden aan gokken met voorkennis op afzetten Maduro",
-    "normalized": "militair vs schuldig bevonden aan gokken met voorkennis op afzetten maduro",
-    "link": "https://www.nu.nl/buitenland/6420405/militair-vs-schuldig-bevonden-aan-gokken-met-voorkennis-op-afzetten-maduro.html",
-    "samenvatting": "Een Amerikaanse militair van de speciale eenheden is vrijdag schuldig bevonden aan het wedden op het vertrek van de Venezolaanse leider Nicolás Maduro, kort voordat diens gevangenneming bekend werd. De 38-jarige Gannon van Dyke was betrokken bij de operatie om Maduro te grijpen.",
+    "titel": "Militair VS schuldig in zaak over gokken met voorkennis op afzetten Maduro",
+    "normalized": "militair vs schuldig in zaak over gokken met voorkennis op afzetten maduro",
+    "link": "https://www.nu.nl/buitenland/6420405/militair-vs-schuldig-in-zaak-over-gokken-met-voorkennis-op-afzetten-maduro.html",
+    "samenvatting": "Een Amerikaanse militair van de speciale eenheden is vrijdag schuldig bevonden in de zaak over het wedden op het vertrek van de Venezolaanse leider Nicolás Maduro, kort voordat diens gevangenneming bekend werd.",
     "datum": "2026-12-18T22:51:21.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/83yxib4abcy7_sqr256/289/1/1257/1257/militair-vs-schuldig-bevonden-aan-gokken-met-voorkennis-op-afzetten-maduro.jpg"
+    "foto": "https://images.nu.nl/m/83yxib4abcy7_sqr256/289/1/1257/1257/militair-vs-schuldig-in-zaak-over-gokken-met-voorkennis-op-afzetten-maduro.jpg"
    },
    {
     "titel": "Franse regering krijgt begroting rond zonder parlementaire meerderheid",
@@ -1283,8 +1283,8 @@
     "foto": "https://images.cdn.nos.nl/1/2/c/i/M/f/ttC3CiTFjnYj2DKJuQv74DLbwnibSHmAWkBruyk/8x156x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Van Gerwen zakelijk langs Portugees Marques op WK, doek valt snel voor Sherrock",
-    "normalized": "van gerwen zakelijk langs portugees marques op wk doek valt snel voor sherrock",
+    "titel": "Van Gerwen ondanks ontstoken oog langs Portugees Marques op WK: 'Alles werd wazig'",
+    "normalized": "van gerwen ondanks ontstoken oog langs portugees marques op wk alles werd wazig",
     "link": "https://nos.nl/l/2644585",
     "samenvatting": "Darter Michael van Gerwen is het WK in Londen begonnen met een 3-0 zege op de Portugees José Marques. Maar anders dan de uitslag doet vermoeden had de Nederlander toch nog wel wat moeite met de WK-debutant. Van Gerwen, die met een ontstoken oog aan de oche stond, begon sterk aan het duel met een 102",
     "datum": "2026-12-18T22:08:23.000Z",
@@ -1355,13 +1355,13 @@
     "foto": "https://images.nu.nl/m/17cxj1za65bo_sqr256/1360/0/5498/5498/willem-ii-als-hekkensluiter-de-winterstop-in-ongeslagen-reeks-strandt-bij-telstar.jpg"
    },
    {
-    "titel": "Live | WK darts | Van Gerwen ondanks oogontsteking door tegen Portugees",
-    "normalized": "live wk darts van gerwen ondanks oogontsteking door tegen portugees",
-    "link": "https://www.nu.nl/sport-overig/6420390/wk-darts-van-gerwen-ondanks-oogontsteking-door-tegen-portugees.html",
+    "titel": "Teruglezen | WK darts | Van Gerwen baalt van eigen spel én wind op podium na zege",
+    "normalized": "teruglezen wk darts van gerwen baalt van eigen spel en wind op podium na zege",
+    "link": "https://www.nu.nl/sport-overig/6420390/wk-darts-van-gerwen-baalt-van-eigen-spel-en-wind-op-podium-na-zege.html",
     "samenvatting": "Welkom in dit liveblog! Mijn naam is Hein Nooijens en ik houd je op de hoogte van alle ontwikkelingen tijdens deze avondsessie op het WK darts. Michael van Gerwen treft de Portugees José Marquês. Veel plezier!",
     "datum": "2026-12-18T20:06:44.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/j87xwsaajly3_sqr256/556/0/2736/2736/wk-darts-van-gerwen-ondanks-oogontsteking-door-tegen-portugees.jpg"
+    "foto": "https://images.nu.nl/m/3s1x5hcalm1e_sqr256/240/0/2094/2094/wk-darts-van-gerwen-baalt-van-eigen-spel-en-wind-op-podium-na-zege.jpg"
    },
    {
     "titel": "Live | Tussenstanden bij Telstar-Willem II en acht KKD-wedstrijden",
@@ -1493,7 +1493,7 @@
     "titel": "Hulshoff dankzij Van Bronckhorst nog bij Feyenoord: 'Adviseerde me te blijven'",
     "normalized": "hulshoff dankzij van bronckhorst nog bij feyenoord adviseerde me te blijven",
     "link": "https://www.nu.nl/voetbal/6420356/hulshoff-dankzij-van-bronckhorst-nog-bij-feyenoord-adviseerde-me-te-blijven.html",
-    "samenvatting": "Giovanni van Bronckhorst heeft een grote rol gespeeld in het aanblijven van Sipke Hulshoff als assistent-trainer bij Feyenoord. Volgens de ontslagen coach had Hulshoff nog veel energie en moest hij daarom zijn rol als interim-trainer accepteren.",
+    "samenvatting": "Giovanni van Bronckhorst heeft een grote rol gespeeld in het aanblijven van Sipke Hulshoff als assistent-trainer bij Feyenoord. Volgens de vertrokken coach had Hulshoff nog veel energie en moest hij daarom zijn rol als interim-trainer accepteren.",
     "datum": "2026-12-18T15:20:41.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/5uzxer5avcgy_sqr256/1422/0/2854/2854/hulshoff-dankzij-van-bronckhorst-nog-bij-feyenoord-adviseerde-me-te-blijven.jpg"
@@ -1984,7 +1984,7 @@
    {
     "titel": "Politie oefent op Vliegveld Midden Zeeland ter voorbereiding op sluiting Westerscheldetunnel",
     "normalized": "politie oefent op vliegveld midden zeeland ter voorbereiding op sluiting westerscheldetunnel",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObHJTeEtMcVkzYlNENkNtXzJXNWF6ZjY0SnRhU3pCelhZYS1FUDlHeVA3QVE4RlZuU3ROUGZaS1FzeUQ1OEZqeHkzb3lGMUFCTU40bFZyZzhUTm04alhJWnVoUjBXd3JScEpiTmpVaDQ0VVhpSDNJTm9qUUgxMFhRMkpqOG9ydjZGWGxBYjFlZWV0NjZQRllKcVVRTnZSNXVPVEdOaVhVUzEzOVRwZFRKZHZfaElyeVNNRzBleXBTM1QzVnNNd09ZUlZNRQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRzkwX2drUGRRVVk2bmZpV3hkSmp3aTRpOUY1bWNIWnFvemY1aGJKelNEQUVfNlpVU09oYXF2akRfQlMtUXBnRnI1cjZaZUVad3RMTF9hbjFLVERXZV9RR3dlSk8zdVJaSkxvM1VIZW83QUEzNDk0LUlXR3VIaHNMTDhOUU91RkRtVTBDU3RaV1ZRZjBoLVNnbTFLS0RhaENUNmcxOGZCNlNCYllOcEcwdFlDSjZGejBVTE96WEpZLVdCVVNFWWZzcWlMWlpldGhPSW8w?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T13:51:00.000Z",
     "bron": "Google Nieuws",
@@ -2625,18 +2625,18 @@
     "foto": ""
    },
    {
-    "titel": "Borsele wil noodopvang langer openhouden, buurtbewoners kritisch over communicatie",
-    "normalized": "borsele wil noodopvang langer openhouden buurtbewoners kritisch over communicatie",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFhZNjV1bUlYSE1rbVlIUmVVMXNaLVBESEFTQWg1d1VDVkdDMFQyT1BPWDJoNjlNck9zSEJ6Z1dndkd0VndyMVhzd2s3MkV3bGJZNGd1Zm05ZGhSXzZvSTZFSDRfemlTN0R3aW9yUmUwSk1hVXBaclQ1aGlzelN1RmNGSllpV0ROU2Z3TXhuUVJ6OWNybjg2d3VLSE9qdmVaNlhaejFocnpWLWJkeWt6WnpoT2c1bXpxTjdDanFxUmIydnQ4?oc=5",
+    "titel": "Alle inwoners van Borsele ademen lucht die voldoet aan nieuwe Europese norm voor stikstofdioxide",
+    "normalized": "alle inwoners van borsele ademen lucht die voldoet aan nieuwe europese norm voor stikstofdioxide",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWnRIMFVTdzZ3QlVFTTZUV3hibzM2bEZlM21zLXJPcnBYSm55NXotRmlzcjd1NExzdzBQR2FLQUdGWU1PODJhaDRZaFBJSzdLT1IxRGVQQkRCcVNVWmQwdC1DdlJPdXJGenBwd3gtRzJyM3J3SG9mZFlIdWt6ZE5DWjNZdHh3RTY1SVJjNFQyY3ZwdncxcUxDSFpHNlc0TXQ5cnJEMU84b25sOEtYQVlqZmxQN3lBOVFDbWFRZ0lweWtiRVpvaVlZZVY3SE1Ydw?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-09T08:00:00.000Z",
+    "datum": "2026-12-09T17:11:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Alle inwoners van Borsele ademen lucht die voldoet aan nieuwe Europese norm voor stikstofdioxide",
-    "normalized": "alle inwoners van borsele ademen lucht die voldoet aan nieuwe europese norm voor stikstofdioxide",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWnRIMFVTdzZ3QlVFTTZUV3hibzM2bEZlM21zLXJPcnBYSm55NXotRmlzcjd1NExzdzBQR2FLQUdGWU1PODJhaDRZaFBJSzdLT1IxRGVQQkRCcVNVWmQwdC1DdlJPdXJGenBwd3gtRzJyM3J3SG9mZFlIdWt6ZE5DWjNZdHh3RTY1SVJjNFQyY3ZwdncxcUxDSFpHNlc0TXQ5cnJEMU84b25sOEtYQVlqZmxQN3lBOVFDbWFRZ0lweWtiRVpvaVlZZVY3SE1Ydw?oc=5",
+    "titel": "Borsele wil noodopvang langer openhouden, buurtbewoners kritisch over communicatie",
+    "normalized": "borsele wil noodopvang langer openhouden buurtbewoners kritisch over communicatie",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFhZNjV1bUlYSE1rbVlIUmVVMXNaLVBESEFTQWg1d1VDVkdDMFQyT1BPWDJoNjlNck9zSEJ6Z1dndkd0VndyMVhzd2s3MkV3bGJZNGd1Zm05ZGhSXzZvSTZFSDRfemlTN0R3aW9yUmUwSk1hVXBaclQ1aGlzelN1RmNGSllpV0ROU2Z3TXhuUVJ6OWNybjg2d3VLSE9qdmVaNlhaejFocnpWLWJkeWt6WnpoT2c1bXpxTjdDanFxUmIydnQ4?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2661,20 +2661,20 @@
     "foto": ""
    },
    {
+    "titel": "Warmtepompverplichting komt dichterbij",
+    "normalized": "warmtepompverplichting komt dichterbij",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3JtWmxBN1hnUmpUR2dHYkNMWEVMRTg5bllvZmM4eW9MWWdZUm1qcHNEYkFZQXhtQkVJSzVNSUpEam8wWUpQS29LbFBVbkNWV0Z4b09zVVZ4QTRlMlhvZ21IMGpGUmNPWThrbXY4TWs0c0VfRng2NWZHSExtZWpTWEt5ZGUwaG9uY3d1bU80X3BPcTQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Filmmaker Pien Vroonland wint Zeeland Refinery Cultuurprijs Borsele",
     "normalized": "filmmaker pien vroonland wint zeeland refinery cultuurprijs borsele",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVW5uV3VNN2J6WXJfN0dCN0pGU19xai02NDZmNWVJUHFfTWNSa1ZRMU9sSHZGcXpmWjJOaDhrNFIxbkdJOTFsVTlGc3hsT1dkZVJJYUtONlFrbnR0X2tqaXM1YkdLQ0pPVGJGSUo1WGF1Wlh5UFF5bl9EbFNrcDQ4cnd1REk1R3BaSnR3cTB3ZGNSUkpNYmJnbHRsdHJkdVRZaVVTaWtXQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Inwoners gemeente Borsele kunnen zaterdag bestelde boompjes van uitdeelactie ophalen in Heinkenszand",
-    "normalized": "inwoners gemeente borsele kunnen zaterdag bestelde boompjes van uitdeelactie ophalen in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLUtfbXdqTTl6cVNNX1pnSk41ME5kM1N3VnRyU1pDaEZsYzd3YU9PQWY3enhXMlVFQ1UzYnBUUDBSMEI1czVnNW5WSklRaE4tdEdHZDdnQWQxY09PYnAyRUowaXBJMjhmZGp6Y1VmUWFGbjdlYVdUSmpKTGN0ZV9RSllyX3M0Y1FlUTRuc0ZqN0NjLUl3eFU0NnZmaldXb2dKOUhJTzR1YXo2OE1DdExxdkIyU0dQT2oxUEhxaGg4WXFkbHNwblQyNVI1OXVPa1hLblJV?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-01T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3061,15 +3061,6 @@
     "foto": ""
    },
    {
-    "titel": "Lever zaterdag 9 januari de kerstboom in en maak kans op een mooie prijs",
-    "normalized": "lever zaterdag 9 januari de kerstboom in en maak kans op een mooie prijs",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObU9MdGdkcms1VEdNNG95OGVCNTBpNW5qb01GVGJ2VjlnSjNKS3o1WkhtMnpCTFNoVlNpdzJxSGtqc2NlUV9UdmduTHBWRmM4eGlwal8zSFlZUkRmcVIxWXdpUFFncVhKZ2liOWQzVF9ESnFsakFUdDNIaXZtX0o5c1JoMlBQOUk4RnNaMVNoUWNuM0VmeUFtTXFBTWZ3NkpjZEhKM0R4aTNEZw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T08:22:30.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Zorgen en vragen van omwonenden over Domus-opvang in Roosendaal",
     "normalized": "zorgen en vragen van omwonenden over domus opvang in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZzN2Vmtvb2VKa0lLVFlKUWI3dmxSdG5lckl3ZjI3bVhOQkdqMzR0emphU24wdk1DU1lpcTlwQmM5eXBRaWIydWVfaUQ1d3hjd1RZUDcwRDZxa05URVVCWDBQcThJQ0FjMlhOd19Cd2oxaXhGTXREOWxZXzkzSUtPUnhsTQ?oc=5",
@@ -3219,6 +3210,15 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGRuUU1nQUJZR0VyMGlnVFQ3dWRjc3RoU3BhTFpSMFBVUnZyTTd2MkoycFMycEIybWxiYmwtbGZaUkxGaEttNFFobzhyMnhzbzAzd3IwU0NYQTNZTHhmTXJEdVN0OWpqQW1QWkxkOTA3NVlBWGhrWGRjSmxGYkhBajdzaXd5eUNDR01QdGxFc2lVNmdiU0NjRlBEWUhPWFpNaEJwVzN3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T16:01:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Als ripdeal mislukt, scheurt Piet van O. (23) weg: vlucht eindigt in horrorcrash met drie doden, rechter stuurt hem 7,5 jaar de cel in",
+    "normalized": "als ripdeal mislukt scheurt piet van o 23 weg vlucht eindigt in horrorcrash met drie doden rechter stuurt hem 7 5 jaar de cel in",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQOXJ6anVwSnppMXBFdlI4aE5md2YxRHVLNjRtY3NJeHBBUGE1RXJzV2dXY0kyeUhOc0NMdXV5SFk2QTJ2MTY3elZrUFFRcVFkRXdCQ3dDY1NHYU5ucUQ2MHlSNUJQX1RtQUxKa3hOZnZBb29PX0t5RVlLa3hQeVIxcGZIVGRrSjVNbVZHVE9aODNoT3J3NmRES192a0pkcVpHdmNJOElSSWVmWWFaUDdKV01Oc044NmRBcDdLU3Q0blBfeUo1NmxmWWJEdW1PaGd5T0pJRG9KVkZlSFpRS1ExRHg5YUpVTFNXNFFUYk9zd1pGWnVFVGNNMUdlSEdLXzd5MlEw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T16:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
