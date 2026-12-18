@@ -1,25 +1,61 @@
 {
- "gegenereerd": "2026-12-18T06:56:24.719Z",
+ "gegenereerd": "2026-12-18T07:21:56.349Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
+    "titel": "Opnieuw explosie in Hillegom, persoon ernstig gewond",
+    "normalized": "opnieuw explosie in hillegom persoon ernstig gewond",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5671286/opnieuw-explosie-hillegom-persoon-zwaargewond",
+    "samenvatting": "Bij een explosie in de Lukas Schoonderbeekstraat in Hillegom is afgelopen nacht iemand ernstig gewond geraakt. Het is de vierde explosie in ongeveer een jaar tijd in dezelfde woonwijk.",
+    "datum": "2026-12-18T07:17:53.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/18/20261218_hillegom_11.jpg?itok=1KcXC9L4&amp;offsetX=83&amp;offsetY=212&amp;cropWidth=1149&amp;cropHeight=646&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "People: Jennette McCurdy in besloten kring getrouwd",
+    "normalized": "people jennette mccurdy in besloten kring getrouwd",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671285/people-jennette-mccurdy-besloten-kring-getrouwd",
+    "samenvatting": "Jennette McCurdy en haar partner Ari Katcher zijn getrouwd. Dat heeft het Amerikaanse People bevestigd. Volgens het blad vond de bruiloft in besloten kring plaats.",
+    "datum": "2026-12-18T07:15:56.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226067-1.jpg?itok=vbHejXT1&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "VS voert druk op Cuba op, regeringsleiders vroegen om hulp bij evacuatie",
+    "normalized": "vs voert druk op cuba op regeringsleiders vroegen om hulp bij evacuatie",
+    "link": "https://www.nu.nl/buitenland/6420297/vs-voert-druk-op-cuba-op-regeringsleiders-vroegen-om-hulp-bij-evacuatie.html",
+    "samenvatting": "Leiders van de Cubaanse regering hebben de Verenigde Staten benaderd voor een vluchtroute, mocht dat land zijn plannen om Cuba binnen te vallen doorzetten. De VS voert de druk op de eilandstaat al een tijd op en is uit op een machtswissel.",
+    "datum": "2026-12-18T07:14:44.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ubzxvw1ayrab_sqr256/909/2/2374/2374/vs-voert-druk-op-cuba-op-regeringsleiders-vroegen-om-hulp-bij-evacuatie.jpg"
+   },
+   {
+    "titel": "Harvey Goldsmith, 'hoeksteen van de Britse popmuziek', overleden",
+    "normalized": "harvey goldsmith hoeksteen van de britse popmuziek overleden",
+    "link": "https://nos.nl/l/2644452",
+    "samenvatting": "Pink Floyd, The Who, David Bowie, Elton John, Led Zeppelin, The Rolling Stones; Harvey Goldsmith zag een flink deel van de artiesten uit de Top 2000 voorbijkomen tijdens zijn lange carrière. De legendarische concertpromotor, ook een van de drijvende krachten achter Live Aid, is op 80-jarige leeftijd",
+    "datum": "2026-12-18T06:55:47.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/7/o/D/F/W/SKQ8sAKhj4Vadsi8ZK1A8ossDMwuVLDBDh63dK3/1080x1336x1568x882-1024x576.webp"
+   },
+   {
     "titel": "'Hackers van ander land maakten onderzoeksgegevens TU Delft buit'",
     "normalized": "hackers van ander land maakten onderzoeksgegevens tu delft buit",
     "link": "https://nos.nl/l/2644451",
-    "samenvatting": "De TU Delft heeft bekendgemaakt dat bij een hack onderzoeksdata zijn gestolen, vermoedelijk door hacker die voor een land werken. Dit gebeurde in oktober al maar de universiteit zegt in universiteitsblad Delta dat het dit om veiligheidsredenen nu pas bekendmaakt. Om de \"gerichte hack\" een halt toe t",
+    "samenvatting": "De TU Delft heeft bekendgemaakt dat bij een hack onderzoeksdata zijn gestolen, vermoedelijk door hackers die voor een land werken. Dit gebeurde in oktober al maar de universiteit zegt in universiteitsblad Delta dat het dit om veiligheidsredenen nu pas bekendmaakt. Om de \"gerichte hack\" een halt toe ",
     "datum": "2026-12-18T06:51:56.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/A/n/f/X/F/KiSAbGxWNUjk51hWGF3tMQtwSS8kZPpnmjfYiLT/8x4x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Justin Timberlake als kind misbruikt door predikant van kinderopvang",
-    "normalized": "justin timberlake als kind misbruikt door predikant van kinderopvang",
-    "link": "https://www.nu.nl/muziek/6420295/justin-timberlake-als-kind-misbruikt-door-predikant-van-kinderopvang.html",
+    "titel": "Justin Timberlake werd als kind misbruikt door predikant van kinderopvang",
+    "normalized": "justin timberlake werd als kind misbruikt door predikant van kinderopvang",
+    "link": "https://www.nu.nl/muziek/6420295/justin-timberlake-werd-als-kind-misbruikt-door-predikant-van-kinderopvang.html",
     "samenvatting": "Justin Timberlake vertelt in zijn nieuwe documentaireserie Timberlake dat hij op driejarige leeftijd is misbruikt door een predikant. De 45-jarige zanger en acteur gaat in de Apple TV-serie in op de impact die het jeugdtrauma op zijn verdere leven heeft gehad.",
     "datum": "2026-12-18T06:38:11.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/oyexeiqasty8_sqr256/1104/0/4000/4000/justin-timberlake-als-kind-misbruikt-door-predikant-van-kinderopvang.jpg"
+    "foto": "https://images.nu.nl/m/oyexeiqasty8_sqr256/1104/0/4000/4000/justin-timberlake-werd-als-kind-misbruikt-door-predikant-van-kinderopvang.jpg"
    },
    {
     "titel": "Verdachte (15) in zaak van mishandeling Chinese kok in New York vrijgelaten",
@@ -109,7 +145,7 @@
     "samenvatting": "Volgend jaar gaan de zorgpremies flink omhoog: per maand betaal je zo'n 15 euro meer. Een goed moment om zorgverzekeringen te vergelijken, zou je zeggen, maar de meeste Nederlanders doen dat niet, of niet elk jaar. Terwijl de meerderheid wél het gevoel heeft dat ze te veel betalen.",
     "datum": "2026-12-18T05:21:35.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/18/ANP-561152724.jpg?itok=uiVnpiYJ&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/18/ANP-519644567.jpg?itok=XPeSKCW3&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Rust terug in leven van Van Gerwen: 'Zulke kutsituaties hebben geen draaiboek'",
@@ -236,42 +272,6 @@
     "datum": "2026-12-18T00:32:51.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226009-1.jpg?itok=rzG-a-fg&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Coach Van den Brom vindt doorgaan FC Twente verdiend",
-    "normalized": "coach van den brom vindt doorgaan fc twente verdiend",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671263/coach-van-den-brom-vindt-doorgaan-fc-twente-verdiend",
-    "samenvatting": "John van den Brom vindt het \"verdiend\" dat FC Twente bij de laatste zestien van de Conference League zit. \"Vooraf zeggen we: we moeten onze eigen wedstrijd winnen. Daarna moeten we wachten wat er elders gebeurt. Dan valt het onze kant op. Dan zie je de ontlading. Dat is mooi\", zei de coach van FC Tw",
-    "datum": "2026-12-18T00:29:52.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226007-1.jpg?itok=01mWa3xj&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Universitatea Craiova of SK Brann volgende tegenstander van Ajax",
-    "normalized": "universitatea craiova of sk brann volgende tegenstander van ajax",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671262/universitatea-craiova-sk-brann-volgende-tegenstander-van-ajax",
-    "samenvatting": "Het Roemeense Universitatea Craiova of het Noorse SK Brann is de tegenstander van Ajax in de tussenronde van de Conference League. Dat moet een loting op 15 januari uitwijzen.",
-    "datum": "2026-12-18T00:29:15.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226006-1.jpg?itok=NPBjv_sE&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "AS Monaco als beste ploeg naar laatste zestien Conference League",
-    "normalized": "as monaco als beste ploeg naar laatste zestien conference league",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671261/monaco-als-beste-ploeg-naar-laatste-zestien-conference-league",
-    "samenvatting": "AS Monaco heeft in de eerste fase van de Conference League de meeste punten behaald. De ploeg uit de Franse competitie eindigde ongeslagen met 16 punten en gaat als nummer 1 rechtstreeks naar de laatste zestien. Monaco won het zesde en laatste duel in de league-fase met 6-0 van Lincoln Red Imps uit ",
-    "datum": "2026-12-18T00:27:52.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226004-1.jpg?itok=I1ZboYRu&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Hannelore Simoens pakt de winst in roerig seizoen van Belgische Slimste Mens",
-    "normalized": "hannelore simoens pakt de winst in roerig seizoen van belgische slimste mens",
-    "link": "https://www.rtl.nl/boulevard/artikel/5671256/hannelore-simoens-wint-bewogen-seizoen-belgische-slimste-mens",
-    "samenvatting": "Journalist Hannelore Simoens (36) heeft donderdag het 24e seizoen van 'De Slimste Mens ter Wereld' gewonnen. Hannelore won de finale van acteurs Kevin Janssens (47) en Ward Kerremans (38). Presentator Erik Van Looy (64) noemde het \"een bewogen seizoen\". Eerder stapten twee deelnemers uit de Belgisch",
-    "datum": "2026-12-17T22:48:16.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2023/11/24/Scherm%C2%ADafbeelding%202023-11-24%20om%2015.48.32.png?itok=AwdPW6Cn&amp;offsetX=0&amp;offsetY=123&amp;cropWidth=1433&amp;cropHeight=806&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
@@ -279,7 +279,7 @@
     "titel": "'Hackers van ander land maakten onderzoeksgegevens TU Delft buit'",
     "normalized": "hackers van ander land maakten onderzoeksgegevens tu delft buit",
     "link": "https://nos.nl/l/2644451",
-    "samenvatting": "De TU Delft heeft bekendgemaakt dat bij een hack onderzoeksdata zijn gestolen, vermoedelijk door hacker die voor een land werken. Dit gebeurde in oktober al maar de universiteit zegt in universiteitsblad Delta dat het dit om veiligheidsredenen nu pas bekendmaakt. Om de \"gerichte hack\" een halt toe t",
+    "samenvatting": "De TU Delft heeft bekendgemaakt dat bij een hack onderzoeksdata zijn gestolen, vermoedelijk door hackers die voor een land werken. Dit gebeurde in oktober al maar de universiteit zegt in universiteitsblad Delta dat het dit om veiligheidsredenen nu pas bekendmaakt. Om de \"gerichte hack\" een halt toe ",
     "datum": "2026-12-18T06:51:56.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/A/n/f/X/F/KiSAbGxWNUjk51hWGF3tMQtwSS8kZPpnmjfYiLT/8x4x3984x2241-1024x576.webp"
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "VS voert druk op Cuba op, regeringsleiders vroegen om hulp bij evacuatie",
+    "normalized": "vs voert druk op cuba op regeringsleiders vroegen om hulp bij evacuatie",
+    "link": "https://www.nu.nl/buitenland/6420297/vs-voert-druk-op-cuba-op-regeringsleiders-vroegen-om-hulp-bij-evacuatie.html",
+    "samenvatting": "Leiders van de Cubaanse regering hebben de Verenigde Staten benaderd voor een vluchtroute, mocht dat land zijn plannen om Cuba binnen te vallen doorzetten. De VS voert de druk op de eilandstaat al een tijd op en is uit op een machtswissel.",
+    "datum": "2026-12-18T07:14:44.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ubzxvw1ayrab_sqr256/909/2/2374/2374/vs-voert-druk-op-cuba-op-regeringsleiders-vroegen-om-hulp-bij-evacuatie.jpg"
+   },
+   {
     "titel": "Verdachte (15) in zaak van mishandeling Chinese kok in New York vrijgelaten",
     "normalized": "verdachte 15 in zaak van mishandeling chinese kok in new york vrijgelaten",
     "link": "https://nos.nl/l/2644449",
@@ -584,13 +593,13 @@
     "foto": "https://images.cdn.nos.nl/7/D/n/k/h/p/8QC7QfLkGbmWHMUNdEjTDrrxocqRqw4kPN8xPQB/8x212x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Kan AfD verboden worden? 'Ze weten heel goed wat ze wel en niet kunnen zeggen'",
-    "normalized": "kan afd verboden worden ze weten heel goed wat ze wel en niet kunnen zeggen",
-    "link": "https://www.nu.nl/buitenland/6420052/kan-afd-verboden-worden-ze-weten-heel-goed-wat-ze-wel-en-niet-kunnen-zeggen.html",
+    "titel": "Verbod op AfD ver weg, maar discussie over extreemrechts laait op in Duitsland",
+    "normalized": "verbod op afd ver weg maar discussie over extreemrechts laait op in duitsland",
+    "link": "https://www.nu.nl/buitenland/6420052/verbod-op-afd-ver-weg-maar-discussie-over-extreemrechts-laait-op-in-duitsland.html",
     "samenvatting": "De Duitse Bondsraad buigt zich vrijdag over de vraag of er een commissie moet komen die een verbod op AfD gaat onderzoeken. Zo'n verbod is nog heel ver weg, maar wakkert wel een vurige discussie over extreemrechts aan.",
     "datum": "2026-12-18T04:02:29.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/s41xukza9coy_sqr256/298/1/3431/3431/kan-afd-verboden-worden-ze-weten-heel-goed-wat-ze-wel-en-niet-kunnen-zeggen.jpg"
+    "foto": "https://images.nu.nl/m/s41xukza9coy_sqr256/298/1/3431/3431/verbod-op-afd-ver-weg-maar-discussie-over-extreemrechts-laait-op-in-duitsland.jpg"
    },
    {
     "titel": "Miljoenen Nigerianen zonder stroom door landelijke stroomuitval",
@@ -807,15 +816,6 @@
     "datum": "2026-12-17T09:59:14.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/98ixbamalz4c_sqr256/580/0/3694/3694/rel-rond-herdenking-auschwitz-overlevende-partij-le-pen-ongewenst-aanwezig.jpg"
-   },
-   {
-    "titel": "Rusland ronselt tienermeisjes om Oekraïense soldaten te vergiftigen en wurgen",
-    "normalized": "rusland ronselt tienermeisjes om oekraiense soldaten te vergiftigen en wurgen",
-    "link": "https://www.nu.nl/spanningen-oekraine/6420150/rusland-ronselt-tienermeisjes-om-oekraiense-soldaten-te-vergiftigen-en-wurgen.html",
-    "samenvatting": "Rusland ronselt op grote schaal tienermeisjes om soldaten van de Oekraïense krijgsmacht te vergiftigen en te wurgen. Tientallen militairen zijn al op die manier om het leven gekomen. De politie stelt dat dit soort zaken pas sinds dit jaar voorkomen.",
-    "datum": "2026-12-17T08:23:49.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/fylxgrdaaz89_sqr256/1511/0/3502/3502/rusland-ronselt-tienermeisjes-om-oekraiense-soldaten-te-vergiftigen-en-wurgen.jpg"
    }
   ],
   "politiek": [
@@ -1002,13 +1002,31 @@
   ],
   "economie": [
    {
-    "titel": "Opnieuw fors minder winst en omzet voor sportkledingmerk Nike",
-    "normalized": "opnieuw fors minder winst en omzet voor sportkledingmerk nike",
-    "link": "https://www.nu.nl/economie/6420281/opnieuw-fors-minder-winst-en-omzet-voor-sportkledingmerk-nike.html",
-    "samenvatting": "Sportkleding- en sneakerbedrijf Nike heeft het afgelopen kwartaal opnieuw te maken gehad met een gedaalde omzet en winst. De omzet zakte in het tweede kwartaal van het gebroken boekjaar met 11 procent, terwijl de winst 31 procent lager uitviel.",
+    "titel": "Inkomen zzp'ers veel harder gestegen dan dat van werknemers",
+    "normalized": "inkomen zzp ers veel harder gestegen dan dat van werknemers",
+    "link": "https://www.nu.nl/economie/6420300/inkomen-zzpers-veel-harder-gestegen-dan-dat-van-werknemers.html",
+    "samenvatting": "Zzp'ers hebben hun inkomen de afgelopen vijftien jaar flink harder zien groeien dan mensen in loondienst. Toch gingen werknemers er op een ander financieel vlak juist veel sterker op vooruit: hun vermogen groeide veel harder.",
+    "datum": "2026-12-18T07:14:17.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ahgxaiyankd1_sqr256/151/0/4936/4936/inkomen-zzpers-veel-harder-gestegen-dan-dat-van-werknemers.jpg"
+   },
+   {
+    "titel": "Opnieuw fors minder winst en omzet voor Nike",
+    "normalized": "opnieuw fors minder winst en omzet voor nike",
+    "link": "https://www.nu.nl/economie/6420281/opnieuw-fors-minder-winst-en-omzet-voor-nike.html",
+    "samenvatting": "Sportkleding- en sneakerbedrijf Nike heeft in het afgelopen kwartaal opnieuw te maken gehad met een daling van de omzet en winst. De omzet zakte in het tweede kwartaal van het gebroken boekjaar met 11 procent, terwijl de winst 31 procent lager uitviel.",
     "datum": "2026-12-17T22:03:22.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ls2xch8aqkxr_sqr256/298/1/695/695/opnieuw-fors-minder-winst-en-omzet-voor-sportkledingmerk-nike.jpg"
+    "foto": "https://images.nu.nl/m/ls2xch8aqkxr_sqr256/298/1/695/695/opnieuw-fors-minder-winst-en-omzet-voor-nike.jpg"
+   },
+   {
+    "titel": "Kamer steunt stikstofwet voor minder uitstoot in 2035, rechtse oppositie tegen",
+    "normalized": "kamer steunt stikstofwet voor minder uitstoot in 2035 rechtse oppositie tegen",
+    "link": "https://www.nu.nl/politiek/6420280/kamer-steunt-stikstofwet-voor-minder-uitstoot-in-2035-rechtse-oppositie-tegen.html",
+    "samenvatting": "De Tweede Kamer heeft ingestemd met de eerste stikstofwet van landbouwminister Jaimi van Essen, waarin de stikstofdoelen anders worden vastgelegd. De wet voorziet in een vermindering van de ammoniakuitstoot door de landbouw met 42 tot 46 procent in 2035.",
+    "datum": "2026-12-17T21:49:26.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/us6xb4zazz79_sqr256/170/0/682/682/kamer-steunt-stikstofwet-voor-minder-uitstoot-in-2035-rechtse-oppositie-tegen.jpg"
    },
    {
     "titel": "Dit is hoe hackers AI gebruiken: 'Het is compleet aan het exploderen'",
@@ -1252,24 +1270,6 @@
     "datum": "2026-12-16T16:00:37.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/n7rxelxadkxj_sqr256/1838/0/3662/3662/veel-zieken-in-koude-novembermaand-of-werd-er-toch-gespijbeld-voor-gta-vi.jpg"
-   },
-   {
-    "titel": "Debat over leeftijdsgrenzen sociale media verzandt in verwarring over definities",
-    "normalized": "debat over leeftijdsgrenzen sociale media verzandt in verwarring over definities",
-    "link": "https://www.nu.nl/tech/6420088/debat-over-leeftijdsgrenzen-sociale-media-verzandt-in-verwarring-over-definities.html",
-    "samenvatting": "Het kabinet wil dat kinderen onder de vijftien jaar geen toegang krijgen tot onveilige sociale media. Een debat in de Tweede Kamer ging woensdag niet zozeer over de manier waarop de leeftijd gecontroleerd moet worden, maar over wat een onveilig sociaal netwerk eigenlijk is. Een bevredigend antwoord ",
-    "datum": "2026-12-16T15:56:06.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/cp0xu0haftep_sqr256/1194/0/4760/4760/debat-over-leeftijdsgrenzen-sociale-media-verzandt-in-verwarring-over-definities.jpg"
-   },
-   {
-    "titel": "Enexis verwacht volgend jaar kortere wachtlijst voor bedrijven op vol stroomnet",
-    "normalized": "enexis verwacht volgend jaar kortere wachtlijst voor bedrijven op vol stroomnet",
-    "link": "https://www.nu.nl/economie/6420072/enexis-verwacht-volgend-jaar-kortere-wachtlijst-voor-bedrijven-op-vol-stroomnet.html",
-    "samenvatting": "De wachtlijst voor een nieuwe of zwaardere stroomaansluiting voor bedrijven heeft bij netbeheerder Enexis waarschijnlijk zijn hoogtepunt bereikt. Het bedrijf verwacht dat de wachtlijst volgend jaar gaat krimpen.",
-    "datum": "2026-12-16T14:58:44.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/p0kxbjba8pt3_sqr256/1200/2/2182/2182/enexis-verwacht-volgend-jaar-kortere-wachtlijst-voor-bedrijven-op-vol-stroomnet.jpg"
    }
   ],
   "sport": [
@@ -1546,6 +1546,15 @@
   ],
   "cultuur": [
    {
+    "titel": "Harvey Goldsmith, 'hoeksteen van de Britse popmuziek', overleden",
+    "normalized": "harvey goldsmith hoeksteen van de britse popmuziek overleden",
+    "link": "https://nos.nl/l/2644452",
+    "samenvatting": "Pink Floyd, The Who, David Bowie, Elton John, Led Zeppelin, The Rolling Stones; Harvey Goldsmith zag een flink deel van de artiesten uit de Top 2000 voorbijkomen tijdens zijn lange carrière. De legendarische concertpromotor, ook een van de drijvende krachten achter Live Aid, is op 80-jarige leeftijd",
+    "datum": "2026-12-18T06:55:47.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/7/o/D/F/W/SKQ8sAKhj4Vadsi8ZK1A8ossDMwuVLDBDh63dK3/1080x1336x1568x882-1024x576.webp"
+   },
+   {
     "titel": "Tekeningen Fiep Westendorp blijven permanent in Rijksmuseum",
     "normalized": "tekeningen fiep westendorp blijven permanent in rijksmuseum",
     "link": "https://nos.nl/l/2644282",
@@ -1715,15 +1724,6 @@
     "datum": "2026-12-10T12:06:15.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/2/x/W/G/D/iNqaRtZQCmgWRiZUtuesPtoKuq8yBA28vZgtw83/1278x769x768x432-768x432.webp"
-   },
-   {
-    "titel": "Rob Trip neemt na 35 jaar afscheid van het Oog: 'Het was een jongensdroom'",
-    "normalized": "rob trip neemt na 35 jaar afscheid van het oog het was een jongensdroom",
-    "link": "https://nos.nl/l/2643124",
-    "samenvatting": "\"Het was heerlijk om al die jaren hier achter de microfoon te zitten, het was een jongensdroom. Maar het is ook heerlijk om te stoppen, om me fulltime te richten op wie ik het allerbelangrijkste vind.\" Met die woorden heeft Rob Trip na 35 jaar afscheid genomen als presentator van het NOS-radioprogra",
-    "datum": "2026-12-09T23:30:21.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/5/P/f/d/8/QEmBxr2T2tZbhMtomu6WXYEJVz5JS2MyZ2CjWfC/41x2x2928x1647-1024x576.webp"
    }
   ],
   "tech": [
@@ -1731,7 +1731,7 @@
     "titel": "'Hackers van ander land maakten onderzoeksgegevens TU Delft buit'",
     "normalized": "hackers van ander land maakten onderzoeksgegevens tu delft buit",
     "link": "https://nos.nl/l/2644451",
-    "samenvatting": "De TU Delft heeft bekendgemaakt dat bij een hack onderzoeksdata zijn gestolen, vermoedelijk door hacker die voor een land werken. Dit gebeurde in oktober al maar de universiteit zegt in universiteitsblad Delta dat het dit om veiligheidsredenen nu pas bekendmaakt. Om de \"gerichte hack\" een halt toe t",
+    "samenvatting": "De TU Delft heeft bekendgemaakt dat bij een hack onderzoeksdata zijn gestolen, vermoedelijk door hackers die voor een land werken. Dit gebeurde in oktober al maar de universiteit zegt in universiteitsblad Delta dat het dit om veiligheidsredenen nu pas bekendmaakt. Om de \"gerichte hack\" een halt toe ",
     "datum": "2026-12-18T06:51:56.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/A/n/f/X/F/KiSAbGxWNUjk51hWGF3tMQtwSS8kZPpnmjfYiLT/8x4x3984x2241-1024x576.webp"
@@ -1973,6 +1973,15 @@
     "foto": ""
    },
    {
+    "titel": "Thoolse Martine is raamtekenaar van het Glazen Huis: ‘Je krijgt echt feeling met zo’n goed doel’",
+    "normalized": "thoolse martine is raamtekenaar van het glazen huis je krijgt echt feeling met zo n goed doel",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT014eGR2NmwybWp2R1JCeEZRUHhIMkpXRFNUYzViYl9JX3RIRE92NTBkSk1GTldJcUxxdnhuQmQtbVQyN2JzdXZRd25MTHJFaHZRc2V0NVdMNXBZY25jYnRuTVJaaHdZSWNQY3BXWUVSYlRsY3BuMm04NlNpMWwzQ1JjQmFBODBZS0MxX2xaR2hyemR4WldKUXl6M0hUXzZxYmJraWcwR0VkdVlmaHF0a2VVbm00S3RrUmNleXN3OEpXQ3c2NVNj?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T18:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Weerwind krijgt bijval van de provincie: ‘Dwaas om niet gelijk na te denken over personenvervoer’",
     "normalized": "weerwind krijgt bijval van de provincie dwaas om niet gelijk na te denken over personenvervoer",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVTRHb0YzZHlBX2ZsdWdrd3FDVGpNU1ZUMzdBYzlaQi1wQ09JVDZob05fRmlYUmc3Q19lc2ZlM1pFeHctQXRJV3BZeWhRZ3pJWkFPaDRxTTJjQktXbTl4NHVKd00zYk1PdktwdjlLekoyRnNyQnZZX291VHVVOWJFeUVfWjhIZWpJVHRrdlFySWhJUWY2SGNDUHNCYlk0Q1dfRGI0TExkRGx3NlI1U01JNTB0TVBMamVyYkdRZ2pjUUxnRWgwS3ZFUlNaUzB5UQ?oc=5",
@@ -2169,15 +2178,6 @@
     "datum": "2026-12-17T07:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Goedemorgen! Pratende brievenbussen, protesterende turners en medicijnrobot",
-    "normalized": "goedemorgen pratende brievenbussen protesterende turners en medicijnrobot",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT0piQ3k1ZTk1anJyMmNxR0NOeW5xWGdLbFJFTVV5UVgzdVFXNkF6OXBkLW9IdTNRbUhHZmgzeGppRlFMdFJDQjdOM0R5SW03S2dGZnBGMGhLQlZrdFoxdVFiVDJIUmVfajdaLWctd3NLM2kzbE1Xa2lCQTdYNjNuSGk2aExONTRLb1JFOWxHYUxsZXJGWFdpYlFrWmdFTnBsSnpXenhGSnIyeDFZemhUN0JLdndYUXNSQmc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T05:24:56.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
@@ -2347,7 +2347,7 @@
     "titel": "Ewout Genemans volgt Bredase politie in de nieuwe Bureau-serie",
     "normalized": "ewout genemans volgt bredase politie in de nieuwe bureau serie",
     "link": "https://www.omroepbrabant.nl/nieuws/6039646/ewout-genemans-volgt-bredase-politie-in-de-nieuwe-bureau-serie",
-    "samenvatting": "Ewout Genemans neemt het nieuwe seizoen van de politieserie Bureau op in Breda. Dat maakte RTL donderdag bekend. De presentator loopt opnieuw mee met agenten tijdens hun diensten. &#xD;&#xA; Het is na Bureau Eindhoven de tweede keer dat de serie in Brabant wordt opgenomen. Bureau Breda wordt het neg",
+    "samenvatting": "Ewout Genemans neemt het nieuwe seizoen van de politieserie Bureau op in Breda. Dat maakte RTL donderdag bekend. De presentator loopt opnieuw mee met agenten tijdens hun diensten. &#xD;&#xA; Het is na Bureau 040 in Eindhoven de tweede keer dat de serie in Brabant wordt opgenomen. Bureau Breda wordt ",
     "datum": "2026-12-17T16:34:11.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.63/cmV2aXNpb25zLzUwMzAyNjctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1ZbFBOMjhyZ2JoU1ZnZUxBUHVlUUpwbnpCQVJPYzhJRWpNRiUyRmhETHRhUjAlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
@@ -2980,20 +2980,20 @@
     "foto": ""
    },
    {
-    "titel": "Na Schoten waarschuwt ook Politiezone Grens voor oplichters aan de deur: “Laat je vooral niet opjagen”",
-    "normalized": "na schoten waarschuwt ook politiezone grens voor oplichters aan de deur laat je vooral niet opjagen",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQnVFOXVIeGFKallHSGxHYXRiOWxTRy05bEZTeTNXOXdqaGZJTXMxUUY3TThEQ3cyRkFOa3RlSmdETXBndnhUMFJUNERBRXZvWUxoWW5keGtPWlZ5UlI3NE1OMVBmUE9XdENmdUlVSDNUcDgwd05TQnVCZzNOck1ZVDZZOHpUQnZHZnExMXgxMm1CTU9Jb1lVXzd2QjZBSlRPQllSMEJERHVuWmxOSmJpaHZvZjhfd3Bld0h2ZDBlQ0kxRVdZYTdLQkh2aFJ2aEdkcEdpcmFGNmE2enNt?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T20:42:22.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Bianka Mennema (53) wil na negen jaar Bravis-bestuur weer als dokter voor mensen zorgen: ‘Dat heb ik gemist’",
     "normalized": "bianka mennema 53 wil na negen jaar bravis bestuur weer als dokter voor mensen zorgen dat heb ik gemist",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOelZTRWM2TmkzTnNSNU5sdW9UdmNleTdweVoyQUpKTU42WWpWMS11X3hRNkI3Y0ViZTVYNUl2Y2xPUFp2MWU2c1hXdUlZTGVzeXZ2RzZZV0JlQ1ptRThZbnFGN0tqSlFXOVdFWGFFcGxrUW1VR0FFTXN3LV9rak55SFhWZURIOXlqYlEtdGpTSXJtWTc5STZ6Tk1sR3pwMnp1eUU4cjQ1QUFLUl9pcjQxODJZc05VQmx6OXNOb3RIa2lIVlVhZ0hqRGllaDFyZmhiXzROQWVuRG1uNHJZSVlOSlNB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T19:02:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Gemma Wagemakers uit Hoeven ontvangt Koninklijke Onderscheiding",
+    "normalized": "gemma wagemakers uit hoeven ontvangt koninklijke onderscheiding",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZXFSLW4ta2RBUFBodE5EZHV5MkRyS1hmOE1fSUZjZ2plcTBzczE3WEtfNjF2Zk9qSjFFeXpwZzNXVUE3djZyVGs3ZDY5ZEl1ci1MUXdkTnd3VmRYdGxnMjJzdm9FbzBWb190dWdaTUt1bjBsTkpneTVpMmRNRENQcW5IWmJwMUh4R0s0VHlRR3htdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T18:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
