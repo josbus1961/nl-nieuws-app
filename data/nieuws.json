@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-18T02:41:35.336Z",
+ "gegenereerd": "2026-12-18T03:07:12.618Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Spelen van Los Angeles beginnen met voetbalwedstrijd in New York",
+    "normalized": "spelen van los angeles beginnen met voetbalwedstrijd in new york",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671269/spelen-van-los-angeles-beginnen-met-voetbalwedstrijd-new-york",
+    "samenvatting": "LOS ANGELES (ANP/RTR) - De Olympische Spelen van 2028 in Los Angeles beginnen op 10 juli met een voetbalwedstrijd bij de mannen in New York. Dat is vier dagen voor de openingsceremonie, blijkt uit het aangepaste wedstrijdschema van de organisatie.",
+    "datum": "2026-12-18T02:58:42.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226014-1.jpg?itok=C0t1r8W6&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Andrew Garfield voelt zich intiem verbonden met Jude Law",
     "normalized": "andrew garfield voelt zich intiem verbonden met jude law",
@@ -263,15 +272,6 @@
     "datum": "2026-12-17T20:48:12.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/17/GettyImages-2297798327.jpg?itok=6bAYtRH4&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1998&amp;cropHeight=1124&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Elf gewonden door ongeluk met paardenkoets in Oostenrijk",
-    "normalized": "elf gewonden door ongeluk met paardenkoets in oostenrijk",
-    "link": "https://nos.nl/l/2644420",
-    "samenvatting": "Bij een ongeluk met een paardenkoets in de Oostenrijkse provincie Tirol zijn elf mensen gewond geraakt. Onder de gewonden zijn een baby van 10 maanden en een 5-jarig kind. De baby is met een helikopter naar het ziekenhuis in Innsbruck gebracht. Het ongeluk gebeurde in de buurt van het dorp Pertisau,",
-    "datum": "2026-12-17T20:43:16.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/4/T/i/C/a/SxdA97L3mQcVLWu23kA4LmFiPmDr5DH6LwPEXSK/5x441x3488x1962-1024x576.webp"
    }
   ],
   "binnenland": [
@@ -297,7 +297,7 @@
     "titel": "Kamer steunt stikstofwet voor minder uitstoot in 2035, rechtse oppositie tegen",
     "normalized": "kamer steunt stikstofwet voor minder uitstoot in 2035 rechtse oppositie tegen",
     "link": "https://www.nu.nl/politiek/6420280/kamer-steunt-stikstofwet-voor-minder-uitstoot-in-2035-rechtse-oppositie-tegen.html",
-    "samenvatting": "De Tweede Kamer stemt in met de eerste stikstofwet van landbouwminister Jaimi van Essen, waarin de stikstofdoelen anders worden opgeschreven. In de wet staan doelen voor de vermindering van ammoniakuitstoot door de landbouw met 42 tot 46 procent in 2035.",
+    "samenvatting": "De Tweede Kamer heeft ingestemd met de eerste stikstofwet van landbouwminister Jaimi van Essen, waarin de stikstofdoelen anders worden vastgelegd. De wet voorziet in een vermindering van de ammoniakuitstoot door de landbouw met 42 tot 46 procent in 2035.",
     "datum": "2026-12-17T21:49:26.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/us6xb4zazz79_sqr256/170/0/682/682/kamer-steunt-stikstofwet-voor-minder-uitstoot-in-2035-rechtse-oppositie-tegen.jpg"
@@ -1286,7 +1286,7 @@
     "titel": "Ajacieden balen van rood Tolu voor slaande beweging: 'Dat mag niet gebeuren'",
     "normalized": "ajacieden balen van rood tolu voor slaande beweging dat mag niet gebeuren",
     "link": "https://www.nu.nl/voetbal/6420288/ajacieden-balen-van-rood-tolu-voor-slaande-beweging-dat-mag-niet-gebeuren.html",
-    "samenvatting": "Trainer Miguel Sánchez en aanvoerder Youri Baas waren niet blij met de snelle rode kaart van Tolu Arokodare donderdag bij Ajax-Getafe (1-2). De Nigeriaan heeft in de kleedkamer zijn excuses aangeboden.",
+    "samenvatting": "Trainer Míchel Sánchez en aanvoerder Youri Baas waren donderdag niet blij met de snelle rode kaart van Tolu Arokodare bij Ajax-Getafe (1-2) in de Conference League. De spits heeft in de kleedkamer zijn excuses aangeboden.",
     "datum": "2026-12-17T22:45:31.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/1q2xozdamv8e_sqr256/900/466/2300/2300/ajacieden-balen-van-rood-tolu-voor-slaande-beweging-dat-mag-niet-gebeuren.jpg"
@@ -1364,13 +1364,13 @@
     "foto": "https://images.cdn.nos.nl/4/4/z/c/a/f/CcmaNTe8EHBfu5ggotHjZeq1ARSwiGSh1pCbcMe/3x58x3536x1989-1024x576.webp"
    },
    {
-    "titel": "Live | Conference League | Baas baalt van rood Tolu, feest bij Twente",
-    "normalized": "live conference league baas baalt van rood tolu feest bij twente",
-    "link": "https://www.nu.nl/voetbal/6420259/conference-league-baas-baalt-van-rood-tolu-feest-bij-twente.html",
+    "titel": "Live | Teruglezen | Baas baalt van rood Tolu, feest bij Twente",
+    "normalized": "live teruglezen baas baalt van rood tolu feest bij twente",
+    "link": "https://www.nu.nl/voetbal/6420259/teruglezen-baas-baalt-van-rood-tolu-feest-bij-twente.html",
     "samenvatting": "Welkom in dit liveblog! Hier houd ik, Tim Siekman, je op de hoogte van de wedstrijden Ajax-Getafe en FC Twente-Kairat Almaty in de Conference League. Veel plezier!",
     "datum": "2026-12-17T18:40:11.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/jv4x1bja7xdc_sqr256/659/248/3344/3344/conference-league-baas-baalt-van-rood-tolu-feest-bij-twente.jpg"
+    "foto": "https://images.nu.nl/m/jv4x1bja7xdc_sqr256/659/248/3344/3344/teruglezen-baas-baalt-van-rood-tolu-feest-bij-twente.jpg"
    },
    {
     "titel": "Belarus mag hoogstwaarschijnlijk geen EK-kwalificatieduels spelen door sanctiepakket EU",
@@ -2483,7 +2483,7 @@
    {
     "titel": "Gemeentehuis Borsele heeft aangepaste openingstijden rond feestdagen",
     "normalized": "gemeentehuis borsele heeft aangepaste openingstijden rond feestdagen",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2hDeWtvQmxlMnZ2QUptQVlTV1RzMlg2VlpBenU5aVJVSXQ1QjJrTU80N2l4RDJTZjhPMS1VTloxRjZ1azBNWGN5ejU4a2NOOXdiSjlOcGtZdmNsLWZ6em5Sd1Atb01IMFJ6TkFkcEFLblBadXBHY0hmTnhwSFhrX2owOGNfS2VZSmZ6SS1DQi1jdk5zUE90OG9jMEN0QWd2Rm50VC1NQQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTG9rTHBfY1VtX01CblgwSUZCLU5ibDNKOWNqd1BkbTB0MEVCaHhhV3NfYVA1VGk1bWxkZW1YU2xNcjViZnhKVVZ3eVlIRGYydWpmRE5UQmJMLVVFTEhvM21oa2VIbXVpZ1V1SG5HMEQ2RElWb01jYm9GUVQwdFVJYjFmSnBSdTFyUTRkTnJYS1FCUGoxbkl0R0RfWVd5Zk5uNVhtbjJnbGc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-15T10:46:18.000Z",
     "bron": "Google Nieuws",
@@ -2670,11 +2670,11 @@
     "foto": ""
    },
    {
-    "titel": "Borsele wil noodopvang langer openhouden, buurtbewoners kritisch over communicatie",
-    "normalized": "borsele wil noodopvang langer openhouden buurtbewoners kritisch over communicatie",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFhZNjV1bUlYSE1rbVlIUmVVMXNaLVBESEFTQWg1d1VDVkdDMFQyT1BPWDJoNjlNck9zSEJ6Z1dndkd0VndyMVhzd2s3MkV3bGJZNGd1Zm05ZGhSXzZvSTZFSDRfemlTN0R3aW9yUmUwSk1hVXBaclQ1aGlzelN1RmNGSllpV0ROU2Z3TXhuUVJ6OWNybjg2d3VLSE9qdmVaNlhaejFocnpWLWJkeWt6WnpoT2c1bXpxTjdDanFxUmIydnQ4?oc=5",
+    "titel": "Nieuwe aanvraagfase voor ontheffingen Westerscheldetunnel begint maandag",
+    "normalized": "nieuwe aanvraagfase voor ontheffingen westerscheldetunnel begint maandag",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHY4dmlwYzRPQXpYUmJXSERNYmlRTk40WTJVTnc1UWxES214NFNiUkRHeEZTTHJtRlF3c3VuajI0b3JzXzFaZkZLUnAyWHpOa0hVT0dZUjlrdGZYMVpFM2xIOU9YX043TDdTTHZ2TDdERDl0Z1hXclJqQmVfOUo4dFcxRTFYUUJnVVRNZGR2cFNMank3MFE4WW1Pb0dYMnFGNVl0YklmUEZZLUtvTDB5Z3ln?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-09T15:39:50.000Z",
+    "datum": "2026-12-09T13:10:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2728,7 +2728,7 @@
    {
     "titel": "Eintjeszand en Kwedamme: Borselse plaatsnaamborden worden voorzien van dialect",
     "normalized": "eintjeszand en kwedamme borselse plaatsnaamborden worden voorzien van dialect",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkMyN2ZtdjluakxwVE81N3pHdmFqODM4bG52U19zUnZRRjVyYl9rakMzakllRlh1U2xYcElfTHhVX1o5Z2xLTXh4NlRHUXd3S293YXhfMk95UlFJak50dGRZaHp4bXNfLWxHeFVoNUlHcTJlRllWNUE4aGZ1Ti1FNmRiSVpnQ2VMenFQZEJtcGFHb0s3VXp0ek9jSXNNQjRmbk1TUVlnTVhtUng1YWRqM2FVTTA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeURLTDZEZ29sTHF4cTNZRVFTWTJ2LWpVV25XanA1TlVzSHZ2QXNJS04zS05SdnV4WERFd1FON2M5OWc2TDhCclFIOUVuSGd6ekh3TTdhSHNqOWlZSi11YlVnTlZ3OVFqY2NUSTBYWnJPNUJhZllTNHpLY0xRQVVHakRhQ09ZWUJBQ1FYOWZzczRlTUs4QVNDYUNDcUl1Ukc2NlhaNFgtUW9JYnhQaHVzUEVCMA?oc=5",
     "samenvatting": "",
     "datum": "2026-11-28T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2852,6 +2852,15 @@
     "foto": ""
    },
    {
+    "titel": "Ongeval met letsel op Rozenstraat in Kwadendamme",
+    "normalized": "ongeval met letsel op rozenstraat in kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVml4OG0zenZhWjBYNWl5cGlfNVBnRGRGUDhWcU1XNlFfd2ctZ1R5WnB0XzEweHI2QzRWVlpobm9jQlR1ZmVtSGJSOHVQNGk1RWtneTBxVHJMcTRJeHJISTUydG0xejJQTVoxbnJXb1QxSVJ4WGxfQ0VyZDBCakRmTnF0Nlp3ejJhSC1HRjhHZXJIMHhxUkFGQTQ0T2s?oc=5",
+    "samenvatting": "",
+    "datum": "2026-08-17T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Broers uit Kwadendamme krijgen 30 maanden cel, waarvan 10 voorwaardelijk, na brute wraakactie op verkeerde jongen",
     "normalized": "broers uit kwadendamme krijgen 30 maanden cel waarvan 10 voorwaardelijk na brute wraakactie op verkeerde jongen",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY25aS19qRGlfbk9CczA5MlB2NEYwZ01NMzRXQlN2bjAxMEt1Slg2enhnOFlYUWJZOEdDMmZkYV9EcTY0QkZuVjJ3cDk0bDhtdVYxYVlMekJNUWt2YnFzZ2p6NEdpV09VbU5hWWF0aDBBTlhrazB2cTZKUzRnbGtnNkdaMGpuTzl2M2xRa25NbUpNT0M1QVIxRmM0ZWpOQVM5Y3BjQnhIZEpOQkwxLVZpR1VTbThyMkE4YXY3bFRYbjJUWjdzUWRxeDgxZEJSTlZkS1lHejYxZ3EzajgxTGV5SlotSQ?oc=5",
@@ -2938,15 +2947,6 @@
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT1hhUUtOMWhMYjh0cVg1OVJNWHdYVkU2UFhSSFFLTldkcG41djhEbTVjb2NDR3JhTXF6NFJQcEF6aDdhdW9lSWd3RGl3UG95bXFmX2RXR3ZYWFo4bjU2aTg0dlF4Mk0zbV9sb2U2RklFYW9VSm1TQnhnZjBLWURYM0Z5ejBPSW5hbUotczlabVo?oc=5",
     "samenvatting": "",
     "datum": "2026-04-20T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "20-Jarige motorrijder verongelukt bij Kwadendamme",
-    "normalized": "20 jarige motorrijder verongelukt bij kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNklPMUFna3k3SnNOT3NXbnRmdFN4eGJ4Y1pDTUxmWHhYdEtyTFoybFJJdGl1eUlFQzd1aXBBR3Zrb2RyTVQ2d0w5Zm05SDB0Q1I0LTJJeHBhTVZoQktDVGpxN2pZSHR3d3BEejBuT1R0NG1BUVRZeGJ5T3N6Vjl6MTRUVDJYdVpBaFJCOE8zdDRFUQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-04-19T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3045,7 +3045,7 @@
    {
     "titel": "Geen extra maatregelen tegen verkeerschaos in Roosendaal",
     "normalized": "geen extra maatregelen tegen verkeerschaos in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWVVzOW9ac3B0alRPWFQ4cmFocUF0aGgtT2VfOF9HUEJNMWdvakVTZnFDLW0tOHpOLXJ3VlloSy0yeVVFMUFDRFRhdldOZWwxbmxRY3d3ZlhtcTFROHhBZE9HRmFhdk8temJFalhMbmFPM2dkeXVINnl6MXRWX3RPeHk3elFEakJEMW00S1hsbnRsTzJwSWFSWkVFOA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTFlvNE1wQzk0OUdjbEgtMXlwai10enhiUXN3N3dkdW1JXy1YWlkzUFF1ZmJycjd4dGlvclVaalk2RTVQSThiWm94TjNyRm80aEIxbnNBZmVjczUzSXJYWVo1cjlMbzAtRmw2dzlYSEt4MFBzRnJIRGY0c2pJWkhNQWZCeW5qaE81N19wR3BhUWFLNEFIbWtN?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T16:02:00.000Z",
     "bron": "Google Nieuws",
