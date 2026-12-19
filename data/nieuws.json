@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-19T04:13:11.121Z",
+ "gegenereerd": "2026-12-19T04:38:37.364Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Twee tieners aangehouden na elf aangiftes van aanranding in Amsterdam-Oost",
+    "normalized": "twee tieners aangehouden na elf aangiftes van aanranding in amsterdam oost",
+    "link": "https://www.nu.nl/binnenland/6420409/twee-tieners-aangehouden-na-elf-aangiftes-van-aanranding-in-amsterdam-oost.html",
+    "samenvatting": "De politie heeft een zeventienjarige jongen en een achttienjarige man aangehouden na meerdere aanrandingen in Amsterdam-Oost. De afgelopen twee maanden zouden elf vrouwen aangifte hebben gedaan van aanranding.",
+    "datum": "2026-12-19T04:18:07.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/qxlxt0ga213a_sqr256/1150/540/4792/4792/twee-tieners-aangehouden-na-elf-aangiftes-van-aanranding-in-amsterdam-oost.jpg"
+   },
    {
     "titel": "Twee doden bij aanrijding op spoorwegovergang in Duitsland",
     "normalized": "twee doden bij aanrijding op spoorwegovergang in duitsland",
@@ -49,15 +58,6 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226204-1.jpg?itok=OGYZACFy&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Twee tieners aangehouden na meerdere aanrandingen in Amsterdam-Oost",
-    "normalized": "twee tieners aangehouden na meerdere aanrandingen in amsterdam oost",
-    "link": "https://nos.nl/l/2644590",
-    "samenvatting": "De politie heeft twee tieners aangehouden op verdenking van meerdere aanrandingen in Amsterdam-Oost. De afgelopen twee maanden deden 11 vrouwen aangifte van aanranding in de omgeving van Watergraafsmeer. Het gaat om een jongen van 17 en een man van 18 jaar oud. De 17-jarige jongen werd donderdagavon",
-    "datum": "2026-12-19T00:12:29.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/F/c/N/f/s/XaW9WFmtkiysCP1PxyvK67KuS21DEPSv3Q3yY6P/8x82x3984x2241-1024x576.webp"
-   },
-   {
     "titel": "OM onderzoekt in VS en Aruba of Van der Sloot kan worden vervolgd in zaak-Holloway",
     "normalized": "om onderzoekt in vs en aruba of van der sloot kan worden vervolgd in zaak holloway",
     "link": "https://nos.nl/l/2644589",
@@ -67,13 +67,13 @@
     "foto": "https://images.cdn.nos.nl/5/9/w/g/W/L/LDobnxFNUQuKAFwTUxMinCRj3R91YNqKarKYyzT/4x447x2928x1647-1024x576.webp"
    },
    {
-    "titel": "Militair VS schuldig bevonden aan gokken met voorkennis op afzetten Maduro",
-    "normalized": "militair vs schuldig bevonden aan gokken met voorkennis op afzetten maduro",
-    "link": "https://www.nu.nl/buitenland/6420405/militair-vs-schuldig-bevonden-aan-gokken-met-voorkennis-op-afzetten-maduro.html",
-    "samenvatting": "Een Amerikaanse militair van de speciale eenheden is vrijdag schuldig bevonden aan het wedden op het vertrek van de Venezolaanse leider Nicolás Maduro, kort voordat diens gevangenneming bekend werd. De 38-jarige Gannon van Dyke was betrokken bij de operatie om Maduro te grijpen.",
+    "titel": "Militair VS schuldig in zaak over gokken met voorkennis op afzetten Maduro",
+    "normalized": "militair vs schuldig in zaak over gokken met voorkennis op afzetten maduro",
+    "link": "https://www.nu.nl/buitenland/6420405/militair-vs-schuldig-in-zaak-over-gokken-met-voorkennis-op-afzetten-maduro.html",
+    "samenvatting": "Een Amerikaanse militair van de speciale eenheden is vrijdag schuldig bevonden in de zaak over het wedden op het vertrek van de Venezolaanse leider Nicolás Maduro, kort voordat diens gevangenneming bekend werd.",
     "datum": "2026-12-18T22:51:21.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/83yxib4abcy7_sqr256/289/1/1257/1257/militair-vs-schuldig-bevonden-aan-gokken-met-voorkennis-op-afzetten-maduro.jpg"
+    "foto": "https://images.nu.nl/m/83yxib4abcy7_sqr256/289/1/1257/1257/militair-vs-schuldig-in-zaak-over-gokken-met-voorkennis-op-afzetten-maduro.jpg"
    },
    {
     "titel": "Ome Willem (83) maakt debuut in Ziggo Dome",
@@ -276,6 +276,15 @@
   ],
   "binnenland": [
    {
+    "titel": "Twee tieners aangehouden na elf aangiftes van aanranding in Amsterdam-Oost",
+    "normalized": "twee tieners aangehouden na elf aangiftes van aanranding in amsterdam oost",
+    "link": "https://www.nu.nl/binnenland/6420409/twee-tieners-aangehouden-na-elf-aangiftes-van-aanranding-in-amsterdam-oost.html",
+    "samenvatting": "De politie heeft een zeventienjarige jongen en een achttienjarige man aangehouden na meerdere aanrandingen in Amsterdam-Oost. De afgelopen twee maanden zouden elf vrouwen aangifte hebben gedaan van aanranding.",
+    "datum": "2026-12-19T04:18:07.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/qxlxt0ga213a_sqr256/1150/540/4792/4792/twee-tieners-aangehouden-na-elf-aangiftes-van-aanranding-in-amsterdam-oost.jpg"
+   },
+   {
     "titel": "Hubertustunnel Den Haag weer open na lange renovatie",
     "normalized": "hubertustunnel den haag weer open na lange renovatie",
     "link": "https://nos.nl/l/2644592",
@@ -283,15 +292,6 @@
     "datum": "2026-12-19T00:46:35.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/F/k/v/V/V/68nsHQenUba29avrt7rAKUXmPBftEeco8psHBSx/0x0x2400x1350-1024x576.webp"
-   },
-   {
-    "titel": "Twee tieners aangehouden na meerdere aanrandingen in Amsterdam-Oost",
-    "normalized": "twee tieners aangehouden na meerdere aanrandingen in amsterdam oost",
-    "link": "https://nos.nl/l/2644590",
-    "samenvatting": "De politie heeft twee tieners aangehouden op verdenking van meerdere aanrandingen in Amsterdam-Oost. De afgelopen twee maanden deden 11 vrouwen aangifte van aanranding in de omgeving van Watergraafsmeer. Het gaat om een jongen van 17 en een man van 18 jaar oud. De 17-jarige jongen werd donderdagavon",
-    "datum": "2026-12-19T00:12:29.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/F/c/N/f/s/XaW9WFmtkiysCP1PxyvK67KuS21DEPSv3Q3yY6P/8x82x3984x2241-1024x576.webp"
    },
    {
     "titel": "OM onderzoekt in VS en Aruba of Van der Sloot kan worden vervolgd in zaak-Holloway",
@@ -557,13 +557,13 @@
     "foto": "https://images.cdn.nos.nl/3/9/m/Z/n/P/txLj9vyd9apdTA9Jt2nxg4kNroBNrAGak7Wkg2q/0x207x4000x2250-1024x576.webp"
    },
    {
-    "titel": "Militair VS schuldig in zaak over gokken met voorkennis op afzetten Maduro",
-    "normalized": "militair vs schuldig in zaak over gokken met voorkennis op afzetten maduro",
-    "link": "https://www.nu.nl/buitenland/6420405/militair-vs-schuldig-in-zaak-over-gokken-met-voorkennis-op-afzetten-maduro.html",
-    "samenvatting": "Een Amerikaanse militair van de speciale eenheden is vrijdag schuldig bevonden in de zaak over het wedden op het vertrek van de Venezolaanse leider Nicolás Maduro, kort voordat diens gevangenneming bekend werd.",
+    "titel": "Militair VS schuldig bevonden aan gokken met voorkennis op afzetten Maduro",
+    "normalized": "militair vs schuldig bevonden aan gokken met voorkennis op afzetten maduro",
+    "link": "https://www.nu.nl/buitenland/6420405/militair-vs-schuldig-bevonden-aan-gokken-met-voorkennis-op-afzetten-maduro.html",
+    "samenvatting": "Een Amerikaanse militair van de speciale eenheden is vrijdag schuldig bevonden aan het wedden op het vertrek van de Venezolaanse leider Nicolás Maduro, kort voordat diens gevangenneming bekend werd. De 38-jarige Gannon van Dyke was betrokken bij de operatie om Maduro te grijpen.",
     "datum": "2026-12-18T22:51:21.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/83yxib4abcy7_sqr256/289/1/1257/1257/militair-vs-schuldig-in-zaak-over-gokken-met-voorkennis-op-afzetten-maduro.jpg"
+    "foto": "https://images.nu.nl/m/83yxib4abcy7_sqr256/289/1/1257/1257/militair-vs-schuldig-bevonden-aan-gokken-met-voorkennis-op-afzetten-maduro.jpg"
    },
    {
     "titel": "Franse regering krijgt begroting rond zonder parlementaire meerderheid",
@@ -1002,13 +1002,13 @@
   ],
   "economie": [
    {
-    "titel": "Franse begroting na veertien moties van wantrouwen goedgekeurd",
-    "normalized": "franse begroting na veertien moties van wantrouwen goedgekeurd",
-    "link": "https://www.nu.nl/buitenland/6420399/franse-begroting-na-veertien-moties-van-wantrouwen-goedgekeurd.html",
-    "samenvatting": "De begroting van de Franse regering voor 2027 is rond. Vrijdagavond overleefde de regering de laatste vier moties van wantrouwen en werden daarmee alle begrotingsonderdelen goedgekeurd. De regering van premier Sébastien Lecornu kreeg tijdens het proces veertien moties van wantrouwen te verduren.",
+    "titel": "Franse begroting na veertien vertrouwensstemmingen goedgekeurd",
+    "normalized": "franse begroting na veertien vertrouwensstemmingen goedgekeurd",
+    "link": "https://www.nu.nl/buitenland/6420399/franse-begroting-na-veertien-vertrouwensstemmingen-goedgekeurd.html",
+    "samenvatting": "De begroting van de Franse regering voor 2027 is helemaal rond. Vrijdagavond overleefde de regering de laatste vier vertrouwensstemmingen, en zijn alle onderdelen erdoor. De regering van premier Sebastien Lecornu kreeg tijdens het proces veertien vertrouwensstemmingen te verduren.",
     "datum": "2026-12-18T21:09:42.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/11exvtuam9gd_sqr256/0/0/3996/3996/franse-begroting-na-veertien-moties-van-wantrouwen-goedgekeurd.jpg"
+    "foto": "https://images.nu.nl/m/11exvtuam9gd_sqr256/0/0/3996/3996/franse-begroting-na-veertien-vertrouwensstemmingen-goedgekeurd.jpg"
    },
    {
     "titel": "Decathlon roept verwarmde inlegzolen terug vanwege kans op brandwonden",
@@ -1355,13 +1355,13 @@
     "foto": "https://images.nu.nl/m/17cxj1za65bo_sqr256/1360/0/5498/5498/willem-ii-als-hekkensluiter-de-winterstop-in-ongeslagen-reeks-strandt-bij-telstar.jpg"
    },
    {
-    "titel": "Teruglezen | WK darts | Van Gerwen baalt van eigen spel én wind op podium na zege",
-    "normalized": "teruglezen wk darts van gerwen baalt van eigen spel en wind op podium na zege",
-    "link": "https://www.nu.nl/sport-overig/6420390/wk-darts-van-gerwen-baalt-van-eigen-spel-en-wind-op-podium-na-zege.html",
+    "titel": "Live | WK darts | Van Gerwen ondanks oogontsteking door tegen Portugees",
+    "normalized": "live wk darts van gerwen ondanks oogontsteking door tegen portugees",
+    "link": "https://www.nu.nl/sport-overig/6420390/wk-darts-van-gerwen-ondanks-oogontsteking-door-tegen-portugees.html",
     "samenvatting": "Welkom in dit liveblog! Mijn naam is Hein Nooijens en ik houd je op de hoogte van alle ontwikkelingen tijdens deze avondsessie op het WK darts. Michael van Gerwen treft de Portugees José Marquês. Veel plezier!",
     "datum": "2026-12-18T20:06:44.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3s1x5hcalm1e_sqr256/240/0/2094/2094/wk-darts-van-gerwen-baalt-van-eigen-spel-en-wind-op-podium-na-zege.jpg"
+    "foto": "https://images.nu.nl/m/3s1x5hcalm1e_sqr256/240/0/2094/2094/wk-darts-van-gerwen-ondanks-oogontsteking-door-tegen-portugees.jpg"
    },
    {
     "titel": "Live | Tussenstanden bij Telstar-Willem II en acht KKD-wedstrijden",
@@ -1973,9 +1973,18 @@
     "foto": ""
    },
    {
+    "titel": "Kabinet zet ‘unieke stap’ en gaat samenwerking aan met Zeeland: ‘We kunnen veel betekenen voor de energiezekerheid’",
+    "normalized": "kabinet zet unieke stap en gaat samenwerking aan met zeeland we kunnen veel betekenen voor de energiezekerheid",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObXY2VXlqX0t1b0hlUFE0c0lnTENjZXFvWEdNZ2YyWngtZEdBU3dFYWtYa0lzd0xfbkZoQmRwLWR6ZF9fZFFJbnFpM19DSWdtSlJEY0VqV1N1QmpGR3VVdmdrRlhfbHk2MkVXazYyZUp5ZW9LTW94R1oxbENlMDJ2dVdWTEhRQmJUWUZSRm9mdTF6eVlsVm4wZ3g1TGJQR09xbEVaTmxQV3hDWkRmbVUxX1VtUlNxQXM3Q0VxTHpPVUxQSm55RjEyUWZZZTJwQTdpbVh5STZGel94QUtWSnZXNEliNA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T15:23:22.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Zeeland 2050 gaat verder dan kerncentrales, zegt burgemeester Cees van den Bos: ‘Zeeland is sterker dan alleen dat’",
     "normalized": "zeeland 2050 gaat verder dan kerncentrales zegt burgemeester cees van den bos zeeland is sterker dan alleen dat",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc3lwUGw1T1NINVFzeEVzMEdVMEtTcWZDdVU1eW5VNC15eTlacGpINF9oVFlaT1BNZGVhZlJvdHRHcFN3WUlJZ013XzlDWkdNNEJ1UTc0QzBzOEpqMTFMUEhVVExlZXRJNHdXaHZSSjFPWWluSkZ5LUVQdXJWREgxdGRfTEdwcDF2bGJZYU5FUlZvd0RXT0tVRGFobU9JRktfNUVxVGRqcXFHX2hlS3lZT3BqYlNReG1sUkdMSDFYRDZLeUlPZ0dMemQ4RllUQmVjc0phYzdTR2FMbnBoLVJZMTVCN3c?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb0tEMFhtLWpoSm5nYi01NU5HLTNBcTNIN2puME1RTEhXU1Fxa3J6LWtJYk1sVms1c1FQSmp0YzB6THN0TGdQV1FVaVVmOHg2OHZSUF9MdTRjLWVhZGVNWXRJd01WcHI4UW1QMlpkN01MMDE0emFoZ19iMWtFRWtvVEpTb1g0MGk5OFpJLXpDTmREUVlKQzJTN2owRVVUNUdxd0J5LVE5SGNuRDctNjNMRVdUYUliQ0tjVFBKZjBjUGFqMFJicDlxQjIwU0NOWXhXWFlyYk4tSUJhVGZDUFc3MW9GajN6UU1lbHh3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T15:23:00.000Z",
     "bron": "Google Nieuws",
@@ -2090,6 +2099,15 @@
     "foto": ""
    },
    {
+    "titel": "Lees terug: Gemeente Sluis verdeelt asielzoekers over 5 locaties • Coalitie onder druk",
+    "normalized": "lees terug gemeente sluis verdeelt asielzoekers over 5 locaties coalitie onder druk",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUmFhUk5xWHV1Zm5YM0drS2dJS1ZUTU1MbE96ZDAyN2tkNExHSXg2aTFDcDRfaHNqM3I1YWcwam1pem95akR3eGRhUWQ5LUxGZ19sQnpvVm5DWjMwcmlIWDhRNmJkeGhIY0F3VHFVemM4OHktcjFuekp0SVp1UnJCd3hHT011THNaT1BNV3BnVVRaQVVWMU9pZVFaeUEzZEpDSTVSQTJ3T0s5OFJtcHdvR3JXcVJUcjJ6dDhKbk9rekpXWW5DUFlv?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T09:13:33.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Besluit over molen Sint Laurens: romp hersteld, pakhuis waarschijnlijk weg, maar onzekerheid over wieken",
     "normalized": "besluit over molen sint laurens romp hersteld pakhuis waarschijnlijk weg maar onzekerheid over wieken",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeDZSQXhnMlR5MlFwaGI0cFZkTG9adVlHRjBLbEFkUXpPY2llSTM5M0xtN3FPakRraE1KX3hqd3RnMXRDYXJwSmFMZExENXIyZW1jTm12NFZXWHhBUWIyM0pVbDJDYmlEcF90SEJrcHFnaXF5eU9xeDZHWnpCOFYxeS02bGdoOHhHRzRxbDFJOXJTMXdfM21YWTFXNWZ2ZG1TZnVQVWRONmZSeERDRHpZeFlEcnhORC1LMzVsV3RYc19UTVZtWVBfbFp1M1M3Mk5ib1k1MzVfN2I?oc=5",
@@ -2119,7 +2137,7 @@
    {
     "titel": "‘Zonder apotheek kunnen ze wel sluiten’: hoe de ruzie met VGZ dorpspraktijken in Zeeland raakt",
     "normalized": "zonder apotheek kunnen ze wel sluiten hoe de ruzie met vgz dorpspraktijken in zeeland raakt",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbjBTN2ZXRzgwaC1HeUFjNFB4WmhpLUJiYUpDTVEzQUdKYUd0WTgwTWtOTEJtRzNRSFhYSkNWejZuOGg3c2pBb0dtM2Y0LVFlbFpNdUtOUU9lVlBoNVBvc0tlN0tSNS1CVnlTbXc4b01zdlowZERGV2RmaG9lNFMwTXB5dXUyYVNpZjQtYko1ZFhIN3NVZnJ5aFdtWjFpYmpWZHh3andha2tkT2prbndvbXM2bExHRWJISlhmVjdQUDhJNXVrR3d3SWVyNllVSlhf?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVTZRdllwRXNNSDYtN1d4VHRQbVFJRU5aQS1iSmkxM1JvZTNRcDZEdlUxVzFXc1pJeEF2YjAxMVZ4YkVCUlhSb0Z2OTEzTkYyRkw4T0Z2Qnl6c1ZFVUZYX3BDX0pHQmg3VlYtV0hNNlpBNmI1Y0pScG1HdHVyM2Z6NFRuODdPTXJWYkdFYnNLbjNmeUZEdGtqU2Flc056UXY2Ml9sdldrN1pFeG9GY0xneTdjdHlCb0pPTkIzMVhLM3RrZFk?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T05:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2158,24 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnRfUjNaV2NxckhmbGtqNzN4NzRwbmR6dzQyYVNJdW1mSWQwLTR6QWF3dF9FX3FmUjI1UEhtSDlYd1ZVV0Y2cVFTUS1nVmVyZXBTWUNKTVdkZ1Znc1MwVFFGdkthTWJFdDRWQXBpR25kSGQyRE84dXdDdEFUMTh4R0VSN1JBdS1jQUVNY21POEJKNV9PMTZaTnk1Qk5FeVRueUM1WDMtdk1LZUlWQ1Z4cjhiNHlqb0poOXpRcU5oRVlOdXRPSno3WkdNQzQwM2FkNDJV?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T17:23:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Ambitieus familierestaurant NOOS stopt in Terneuzen: het concept werkte niet",
-    "normalized": "ambitieus familierestaurant noos stopt in terneuzen het concept werkte niet",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbTJXaWNaTjlDclEwOWl3UHlJYWtJX3A1a1FNbWZ3S0dWN3J3dUZYTUdYd1FMc2p5eGtfdGN3ODhXR0NvMGhhSEZvYlZpMk9OYnZHRmN4RUJEZjVtZDgxSmhZZ3RxaEVZTVVXV2k1R05MOFRVTGhzRm8tOFNpM1dmMXZCWnE1ZmIxX204MlhoT1pHcGxzaHk4dFBPaEk2bUZ4VUVfWFpDaWVsc1piRnV5dXdfT2Y?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T16:56:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Molukse hulp bij de Watersnoodramp krijgt aandacht door stageopdracht: ‘Publiekelijk blijven erkennen’",
-    "normalized": "molukse hulp bij de watersnoodramp krijgt aandacht door stageopdracht publiekelijk blijven erkennen",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS2xtNC1RdGJBS3Rkc3FhTHppLVlERnU0N0xNUVNFZ3ZweFJMVnpwdFh3VTUwTElETnpXV0tPYlp3Qk9GVThGaHNqNUs3U1lnRnRubWtvd3F1ZHpXRW9ja0k5MEpPQkt6aHlBNVZld0dKXzlQbWxQcy1rbVQ2SUROTkM4b3p5Sk53M0RSWEp4aGp1d0JXaDZPbmNLRXF5cmJvYXU2NWZPOXZpY0RKaVZBQVdub04ybGRXNHM1TUNiR0lxNm9HRWZ4ck9GMlN6c091Y1NDWVR1RE16ZkFYOFZmTA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T16:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2625,15 +2625,6 @@
     "foto": ""
    },
    {
-    "titel": "Zorgkosten in Borsele flink gestegen",
-    "normalized": "zorgkosten in borsele flink gestegen",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0huOXp0Qzl1MUFvWmllOV9VMkt3MkVRODVfNDZDLUJoUzVXczU5VFpmUFp0dHRaNzNENFB4WjY2akJlVkFuTE0xVVhFU1FDS09yb3VHaXlNbDd1UUpqNnZLRWZ6R091cHAzXy14VllrUzMxU3RoRGp6MEV4Vlg5NG8zYlJVZ0VPUU55c3lKTEY?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-10T16:10:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Humanitas Zeeland zoekt gastgezinnen voor vakantieweek",
     "normalized": "humanitas zeeland zoekt gastgezinnen voor vakantieweek",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaElDMnREMTZzYVRoSG5LRjRmSzJmYmVkTEJEaEFrN2hKNEIxeHNGQlFTVEZxaUdWN0o0bkRaNV9aWTMxZXF0REtoUjVvRzJyOHpzZHp0VEJOYXcwenJXUk0yQmE5b09XbUItQVB0Z1A2WnJIUkNhQWUyLThOallDVXpTT1pBd0Jzb0l3QWRQOC1seDlrWkMwRG1nT0ZiREhGWS1Hc20xYjM?oc=5",
@@ -2652,6 +2643,15 @@
     "foto": ""
    },
    {
+    "titel": "Zorgkosten in Borsele flink gestegen",
+    "normalized": "zorgkosten in borsele flink gestegen",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0huOXp0Qzl1MUFvWmllOV9VMkt3MkVRODVfNDZDLUJoUzVXczU5VFpmUFp0dHRaNzNENFB4WjY2akJlVkFuTE0xVVhFU1FDS09yb3VHaXlNbDd1UUpqNnZLRWZ6R091cHAzXy14VllrUzMxU3RoRGp6MEV4Vlg5NG8zYlJVZ0VPUU55c3lKTEY?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-10T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Nieuwe aanvraagfase voor ontheffingen Westerscheldetunnel begint maandag",
     "normalized": "nieuwe aanvraagfase voor ontheffingen westerscheldetunnel begint maandag",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHY4dmlwYzRPQXpYUmJXSERNYmlRTk40WTJVTnc1UWxES214NFNiUkRHeEZTTHJtRlF3c3VuajI0b3JzXzFaZkZLUnAyWHpOa0hVT0dZUjlrdGZYMVpFM2xIOU9YX043TDdTTHZ2TDdERDl0Z1hXclJqQmVfOUo4dFcxRTFYUUJnVVRNZGR2cFNMank3MFE4WW1Pb0dYMnFGNVl0YklmUEZZLUtvTDB5Z3ln?oc=5",
@@ -2661,18 +2661,18 @@
     "foto": ""
    },
    {
-    "titel": "Afgelopen week 16 meldingen van de gemeente over sloop en bomenkap in Borsele",
-    "normalized": "afgelopen week 16 meldingen van de gemeente over sloop en bomenkap in borsele",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVXBuT0RQVjNHVzBoNXFkbGhjeDdfUmw2Y3A1ZVpCdHRrQ3ZNSkgzUU1pdlczbjhYSV9TVjhTYWNjcEJlSEpvREFtbzRzNm9wcjBRS2RBMWMzcW5aazY0dl9zQ3p0aVJ6WFBwRGNXTDM5Ukdlc1dBeDIyMEJ2bC1VZEd5N295SDZyM3pQY0NDU2Q4RFlPZjlqTGxJcXUwNlFra2taSFlkQ0V5YkhNLTc0bmMzYw?oc=5",
+    "titel": "Borsele wil noodopvang langer openhouden, buurtbewoners kritisch over communicatie",
+    "normalized": "borsele wil noodopvang langer openhouden buurtbewoners kritisch over communicatie",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFhZNjV1bUlYSE1rbVlIUmVVMXNaLVBESEFTQWg1d1VDVkdDMFQyT1BPWDJoNjlNck9zSEJ6Z1dndkd0VndyMVhzd2s3MkV3bGJZNGd1Zm05ZGhSXzZvSTZFSDRfemlTN0R3aW9yUmUwSk1hVXBaclQ1aGlzelN1RmNGSllpV0ROU2Z3TXhuUVJ6OWNybjg2d3VLSE9qdmVaNlhaejFocnpWLWJkeWt6WnpoT2c1bXpxTjdDanFxUmIydnQ4?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-09T10:01:47.000Z",
+    "datum": "2026-12-09T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Borsele wil noodopvang langer openhouden, buurtbewoners kritisch over communicatie",
-    "normalized": "borsele wil noodopvang langer openhouden buurtbewoners kritisch over communicatie",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFhZNjV1bUlYSE1rbVlIUmVVMXNaLVBESEFTQWg1d1VDVkdDMFQyT1BPWDJoNjlNck9zSEJ6Z1dndkd0VndyMVhzd2s3MkV3bGJZNGd1Zm05ZGhSXzZvSTZFSDRfemlTN0R3aW9yUmUwSk1hVXBaclQ1aGlzelN1RmNGSllpV0ROU2Z3TXhuUVJ6OWNybjg2d3VLSE9qdmVaNlhaejFocnpWLWJkeWt6WnpoT2c1bXpxTjdDanFxUmIydnQ4?oc=5",
+    "titel": "Alle inwoners van Borsele ademen lucht die voldoet aan nieuwe Europese norm voor stikstofdioxide",
+    "normalized": "alle inwoners van borsele ademen lucht die voldoet aan nieuwe europese norm voor stikstofdioxide",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWnRIMFVTdzZ3QlVFTTZUV3hibzM2bEZlM21zLXJPcnBYSm55NXotRmlzcjd1NExzdzBQR2FLQUdGWU1PODJhaDRZaFBJSzdLT1IxRGVQQkRCcVNVWmQwdC1DdlJPdXJGenBwd3gtRzJyM3J3SG9mZFlIdWt6ZE5DWjNZdHh3RTY1SVJjNFQyY3ZwdncxcUxDSFpHNlc0TXQ5cnJEMU84b25sOEtYQVlqZmxQN3lBOVFDbWFRZ0lweWtiRVpvaVlZZVY3SE1Ydw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2964,7 +2964,7 @@
    {
     "titel": "Roosendaal zoekt uitweg om eigenaar Poolse supermarkt tóch 5 miljoen te betalen",
     "normalized": "roosendaal zoekt uitweg om eigenaar poolse supermarkt toch 5 miljoen te betalen",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTU1JLTRhNm9nZF9Ha2J0YjhWT01haWhGcTJwTXF6MVp1S2NKSjU5Y2txQ1pBMy1kM3JRc0EwSjljSXV3VDdQRHpYWk83VlZSQktFa2E0UlJUTG1VUkRmZ0p2VzI2YUZVOVhqdmRLdFZmMkZ6LWpMbkpib3NTRmpadmluSlJtdzdSYzhfN28yMDloNnNUSU9JdU5aWDNLcnBXLVowUG1wSEJqRnRVcy1zbWJkdzV1b1RmX2c?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUjE3c2d2bW5KNVBGaERmYTRWUVdSMHRDTVBFd0pmSGNUdGpSTTJVbVBhczFKREdBeklHb3lSTmgwYnludXVXcV9qY0FxcTFsMzRNcGRzeGhpdnZGaEt3cTNQWkoteWJyNkRtYlVIcFZIbkp1OE81WWhmNE9vOFBuVVk2ajJiUDJTUHZyWHZMZ0xDUmVRLThpN1REMTU3cEh0b2RJQllBcjUwdDRfS1RWaC1CVF9OWkE5c08zdTBfV1FNQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T16:19:00.000Z",
     "bron": "Google Nieuws",
@@ -3088,18 +3088,18 @@
     "foto": ""
    },
    {
-    "titel": "Inspraak over mogelijke opvang voor verslaafden begonnen: ‘Hoe kan de veiligheid gegarandeerd worden?’",
-    "normalized": "inspraak over mogelijke opvang voor verslaafden begonnen hoe kan de veiligheid gegarandeerd worden",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaWlxNjRlSmlnTi1XcHdqSzdBY0tmN0tua0JhekJuV3RncTBVS0pKb3luTlNrZDNQLWNSWTJCZm1LQXNuM3hqYXNSVlU2X3dQWDhPWWNqOERvSFVmbGpGbWpvRnBwSnk3RzJZQTdPbmVwY2xJWVBoeHIyLXVYVE5fVU5jTmtjX1pHVkVoUFZPbFVpLWdsaFkyUG5OREU2OWc0Y05QU1ZKT2NjM3I3c0JBSk1aVkhUWTN2cXNkd1BEOGw5cVRhZS15dzgwZ1dBWl9oRktDQmNJTnB2dW8?oc=5",
+    "titel": "Bewoners Tolberg spreken zich uit tegen komst van verslaafdenopvang: ‘Handel alsof het je eigen kind is’",
+    "normalized": "bewoners tolberg spreken zich uit tegen komst van verslaafdenopvang handel alsof het je eigen kind is",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYlVoNTVpcE1jdGZMM1pzYXZ6UUVtU0dKck1VRmpVNm1iT0FlWEFnS0xpbGpSaXBOcTgyWjhmREduXzI0S3Q4RUsySW1wdjVvbnJ4UTdqbXdQUUtLYkk5LTBQeGs3YldsWFBVaGJLSHpvUlgxdlVnR0d5RlRUNHc1T0ltTjhLWGpRcXFMeXlGaFVFLTJ6cWI5X1dIbnR4QWMtT1hkZlJreXRLbGtTeXdUcFMwR254eklLb2JYb2EzQTRYNG83VlNxN3BISGczXzg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T17:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Bewoners Tolberg spreken zich uit tegen komst van verslaafdenopvang: ‘Handel alsof het je eigen kind is’",
-    "normalized": "bewoners tolberg spreken zich uit tegen komst van verslaafdenopvang handel alsof het je eigen kind is",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYlVoNTVpcE1jdGZMM1pzYXZ6UUVtU0dKck1VRmpVNm1iT0FlWEFnS0xpbGpSaXBOcTgyWjhmREduXzI0S3Q4RUsySW1wdjVvbnJ4UTdqbXdQUUtLYkk5LTBQeGs3YldsWFBVaGJLSHpvUlgxdlVnR0d5RlRUNHc1T0ltTjhLWGpRcXFMeXlGaFVFLTJ6cWI5X1dIbnR4QWMtT1hkZlJreXRLbGtTeXdUcFMwR254eklLb2JYb2EzQTRYNG83VlNxN3BISGczXzg?oc=5",
+    "titel": "Inspraak over mogelijke opvang voor verslaafden begonnen: ‘Hoe kan de veiligheid gegarandeerd worden?’",
+    "normalized": "inspraak over mogelijke opvang voor verslaafden begonnen hoe kan de veiligheid gegarandeerd worden",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaWlxNjRlSmlnTi1XcHdqSzdBY0tmN0tua0JhekJuV3RncTBVS0pKb3luTlNrZDNQLWNSWTJCZm1LQXNuM3hqYXNSVlU2X3dQWDhPWWNqOERvSFVmbGpGbWpvRnBwSnk3RzJZQTdPbmVwY2xJWVBoeHIyLXVYVE5fVU5jTmtjX1pHVkVoUFZPbFVpLWdsaFkyUG5OREU2OWc0Y05QU1ZKT2NjM3I3c0JBSk1aVkhUWTN2cXNkd1BEOGw5cVRhZS15dzgwZ1dBWl9oRktDQmNJTnB2dW8?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T17:00:00.000Z",
     "bron": "Google Nieuws",
