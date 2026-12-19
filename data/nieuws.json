@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-19T05:29:25.200Z",
+ "gegenereerd": "2026-12-19T05:54:49.429Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Honderden bij uitvaart vermoorde chef-kok in New York: 'Dit breekt mijn hart'",
+    "normalized": "honderden bij uitvaart vermoorde chef kok in new york dit breekt mijn hart",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5671472/honderden-bij-uitvaart-vermoorde-chef-kok-new-york-dit-breekt",
+    "samenvatting": "In New York zijn honderden mensen naar de uitvaart van de Chinese chef-kok Jie Cai Liang gekomen. Familie, vrienden, collega's, maar ook politici en onbekenden kwamen hun laatste eer bewijzen. \"We staan hier uit liefde, niet uit haat.\"",
+    "datum": "2026-12-19T05:40:58.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/19/ANP-579155000.jpg?itok=Mc1RplaJ&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Jaap Reesema blikt met knikkende knieën vooruit op live-finale Sing With Me",
+    "normalized": "jaap reesema blikt met knikkende knieen vooruit op live finale sing with me",
+    "link": "https://www.rtl.nl/boulevard/video/video/47f37b09-d933-413a-933b-29d985a0a053/jaap-reesema-blikt-met-knikkende-knieen",
+    "samenvatting": "Het aftellen is begonnen voor Jaap Reesema (42). Zaterdagavond staat de grote live-finale van 'Sing With Me' op het programma, waar hij als presentator toewerkt naar de ontknoping van een succesvol seizoen.",
+    "datum": "2026-12-19T05:30:31.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=47f37b09-d933-413a-933b-29d985a0a053"
+   },
    {
     "titel": "Explainer | Poetins economische praatjes krijgen tegenspraak: 'Je ziet barsten'",
     "normalized": "explainer poetins economische praatjes krijgen tegenspraak je ziet barsten",
@@ -254,24 +272,6 @@
     "datum": "2026-12-18T20:47:30.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/11/04/Nick%20Schilder%20.jpg?itok=9V0UUU3u&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Rotterdammer (54) geeft interview over illegaal vuurwerk en krijgt politie op bezoek",
-    "normalized": "rotterdammer 54 geeft interview over illegaal vuurwerk en krijgt politie op bezoek",
-    "link": "https://nos.nl/l/2644569",
-    "samenvatting": "Een man uit Rotterdam die in België zwaar vuurwerk kocht en daarover vertelde in een online video, is al zijn aankopen weer kwijt. De politie zag het interview met de man en nam alles in beslag. Bovendien moet de 54-jarige man een boete van 600 euro betalen, meldt het Openbaar Ministerie. Volgens de",
-    "datum": "2026-12-18T20:31:54.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/G/6/v/x/k/XGQ2m3UG2x9VxvUbJe6ZCMPKGbDYby7LnaJVwBB/1x0x1408x792-1024x576.webp"
-   },
-   {
-    "titel": "Chimpansee (35) krijgt als eerste van zijn soort een pacemaker",
-    "normalized": "chimpansee 35 krijgt als eerste van zijn soort een pacemaker",
-    "link": "https://www.nu.nl/dieren/6420396/chimpansee-35-krijgt-als-eerste-van-zijn-soort-een-pacemaker.html",
-    "samenvatting": "De 35-jarige chimpansee Roger heeft als eerste van zijn soort een pacemaker gekregen. De historische ingreep was nodig omdat bij het dier een opvallend lage hartslag werd vastgesteld. De operatie verliep succesvol en de chimpansee is inmiddels hersteld.",
-    "datum": "2026-12-18T20:29:17.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/vj9xglqao6q7_sqr256/8/0/424/424/chimpansee-35-krijgt-als-eerste-van-zijn-soort-een-pacemaker.jpg"
    }
   ],
   "binnenland": [
@@ -593,6 +593,15 @@
     "foto": "https://images.cdn.nos.nl/6/A/Y/A/w/c/ZUVg4HwU5nj3cj78wgQPFLTC4CXNjqEvknMZWHU/4x135x2992x1683-1024x576.webp"
    },
    {
+    "titel": "Luigi Mangione krijgt ruim 35 jaar cel voor doden Amerikaanse verzekeringstopman",
+    "normalized": "luigi mangione krijgt ruim 35 jaar cel voor doden amerikaanse verzekeringstopman",
+    "link": "https://www.nu.nl/buitenland/6420319/luigi-mangione-krijgt-ruim-35-jaar-cel-voor-doden-amerikaanse-verzekeringstopman.html",
+    "samenvatting": "Luigi Mangione is vrijdag veroordeeld tot een celstraf van ruim 35 jaar voor het doodschieten van Brian Thompson. De 28-jarige Mangione bekende in augustus dat hij de topman van het Amerikaanse verzekeringsbedrijf UnitedHealthcare had doodgeschoten.",
+    "datum": "2026-12-18T21:29:05.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/h49x309asw7r_sqr256/903/0/2664/2664/luigi-mangione-krijgt-ruim-35-jaar-cel-voor-doden-amerikaanse-verzekeringstopman.jpg"
+   },
+   {
     "titel": "Franse begroting na veertien moties van wantrouwen goedgekeurd",
     "normalized": "franse begroting na veertien moties van wantrouwen goedgekeurd",
     "link": "https://www.nu.nl/buitenland/6420399/franse-begroting-na-veertien-moties-van-wantrouwen-goedgekeurd.html",
@@ -807,15 +816,6 @@
     "datum": "2026-12-18T07:14:44.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/ubzxvw1ayrab_sqr256/909/2/2374/2374/vs-voert-druk-op-cuba-op-regeringsleiders-vroegen-om-hulp-bij-evacuatie.jpg"
-   },
-   {
-    "titel": "Verdachte (15) in zaak van mishandeling Chinese kok in New York vrijgelaten",
-    "normalized": "verdachte 15 in zaak van mishandeling chinese kok in new york vrijgelaten",
-    "link": "https://nos.nl/l/2644449",
-    "samenvatting": "Een 15-jarig meisje dat was gearresteerd na de fatale mishandeling van een Chinese kok op een metrostation in New York is op vrije voeten gesteld. De familierechter heeft bepaald dat ze in afwachting van de rechtszaak onder voorwaarden bij haar moeder mag verblijven in de staat Connecticut. Kok \"Jac",
-    "datum": "2026-12-18T06:28:11.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/7/V/N/f/m/F92WYcraF9PauNqUWp2WPyEJzxwJdeRRuF9Mynm/8x188x3984x2241-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Kapotte compressor activeert brandmeldinstallatie Vrouwenpolder",
+    "normalized": "kapotte compressor activeert brandmeldinstallatie vrouwenpolder",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdlo3c1NabDFPNE1XakhDU25NNE5KaVZfT2wtWUhNNGw5RHhTUGNfSTVaa05Xb3A2ajlPd1E4Zkh1RkpKdVBwRWRjbzV3bTd2YXFwZ1hFcGQ4b2tSTmJZZXBpRTdoWkdiSy1FaVlwYzlNOEE5Q2g4QmppczN6aXFxYU9WN09sZmEzN1RkSzJQY2dvWTMzajhQSmlIemdiNGt4alFsSw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T21:02:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Botsing N253 Oostburg, één bestuurder aangehouden",
     "normalized": "botsing n253 oostburg een bestuurder aangehouden",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ0hkRVFkLW8xSi0yT0dFcUQ5Ykxlc0lNbW5PR093WjBxVG92UEl0TDNtUVJkOVF4QUtCbVVUYTZMQk51bGlRVFczdkIxdDBWWjJCY1R3QkRHeFhxOTJOQjBHYWpybjRfdGM4cW9nU2pFU1RPdXV3U25jM2VQYUdONHVqY2VJdXJOYVduTTl1UUg?oc=5",
@@ -1964,18 +1973,9 @@
     "foto": ""
    },
    {
-    "titel": "Kabinet zet ‘unieke stap’ en gaat samenwerking aan met Zeeland: ‘We kunnen veel betekenen voor de energiezekerheid’",
-    "normalized": "kabinet zet unieke stap en gaat samenwerking aan met zeeland we kunnen veel betekenen voor de energiezekerheid",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObXY2VXlqX0t1b0hlUFE0c0lnTENjZXFvWEdNZ2YyWngtZEdBU3dFYWtYa0lzd0xfbkZoQmRwLWR6ZF9fZFFJbnFpM19DSWdtSlJEY0VqV1N1QmpGR3VVdmdrRlhfbHk2MkVXazYyZUp5ZW9LTW94R1oxbENlMDJ2dVdWTEhRQmJUWUZSRm9mdTF6eVlsVm4wZ3g1TGJQR09xbEVaTmxQV3hDWkRmbVUxX1VtUlNxQXM3Q0VxTHpPVUxQSm55RjEyUWZZZTJwQTdpbVh5STZGel94QUtWSnZXNEliNA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T15:23:22.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Zeeland 2050 gaat verder dan kerncentrales, zegt burgemeester Cees van den Bos: ‘Zeeland is sterker dan alleen dat’",
     "normalized": "zeeland 2050 gaat verder dan kerncentrales zegt burgemeester cees van den bos zeeland is sterker dan alleen dat",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb0tEMFhtLWpoSm5nYi01NU5HLTNBcTNIN2puME1RTEhXU1Fxa3J6LWtJYk1sVms1c1FQSmp0YzB6THN0TGdQV1FVaVVmOHg2OHZSUF9MdTRjLWVhZGVNWXRJd01WcHI4UW1QMlpkN01MMDE0emFoZ19iMWtFRWtvVEpTb1g0MGk5OFpJLXpDTmREUVlKQzJTN2owRVVUNUdxd0J5LVE5SGNuRDctNjNMRVdUYUliQ0tjVFBKZjBjUGFqMFJicDlxQjIwU0NOWXhXWFlyYk4tSUJhVGZDUFc3MW9GajN6UU1lbHh3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU3IwNEptZ05iWVRWa2U4NUtpcXYtVUJlZmtMcTJhOF9oeUdDdTFoVHRYbVlSTUZNMVFEMlFVSXMxNTBMSG02S093NDVmOGlvaVNaU1k3UjhEYWtab1VZWlptLVJSVll1bHZ6TFVNVEY5STZ4VDJRN1g0T0l5M3o4U0JQQWV4RWF4TUZGYlJZLWNYVURndFpqSmxSblRNcUlPTkxYRTlwQTVCZkhNemNtbC1GM3JxS1JZUmlXT0hhQmhnUDI4TVRDWHR4ajNTT1cxajFiTXFuV2VOWmlXUkE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T15:23:00.000Z",
     "bron": "Google Nieuws",
@@ -2009,6 +2009,15 @@
     "foto": ""
    },
    {
+    "titel": "Opluchting voor Zeeuws-Vlaamse boeren: vee en mest mag tijdens sluiting tunnel zonder exportpapieren door België",
+    "normalized": "opluchting voor zeeuws vlaamse boeren vee en mest mag tijdens sluiting tunnel zonder exportpapieren door belgie",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWW4yU2hpODhHbDVqRWJqUnQ3eF8wZVp2eGtMY3ZpNl8xWlItNDhGel9BZy0yMm13aFdqNjd0U1BHVTZUZmZLUXZIci05VlFxV21nU0ZRR0F3U0FWdlM2Z3BVY0JmYnBxUXhnS19fZ3ZlUDVqb01qdXFPTFREQTBXXzJpTGFFa1B0SHk1S2x6QnliTkp4Um5VM0FIV1FnVFM0TXpBbTBRNVowNTNsOHV4OV9XTnc5WGJjZjhrVWh2S0tKNHhaeml6VU1QMFVvSEVoeTVyc1JXS2FGbzYyVktVamEzWjh2QQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T13:30:58.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Kerncentrales niet welkom in Zeeland als koeltorens nodig zijn",
     "normalized": "kerncentrales niet welkom in zeeland als koeltorens nodig zijn",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM1ZDajRvY29jNFFlXzdKcGtUWWh0Ql9Vamdnem0tNmVRQ01lM09iWklkMmlGVXNKREl2aUhGU3VWd1VndkJHd2pwNnVzaF9mR3lGTWNsSHNlZE50VjRkTi16bzNoaUFLLXlpTjFHSjNvTWJncW53by03RklpWWFkckdYZk56cGVDUG9kUFZNa21iNEk?oc=5",
@@ -2027,9 +2036,18 @@
     "foto": ""
    },
    {
+    "titel": "Specialisten politie oefenen voor sluiting Westerscheldetunnel",
+    "normalized": "specialisten politie oefenen voor sluiting westerscheldetunnel",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWNudFJsT1I4dklWSXpwWU5hMXQ3MkdzWTVmX0xlLThlWHlrNTlVM2FEV3h5b0xxeDNmaHRtR3lFclBzUmc0aHlKMG8zSW5La3JEYU1PejM0U0VROU1pcGt4OTQ5ajIzMklfdkpkOGk4NTV4N1l2RUpDRlNpTXBjVFFLQVlXUnRYazRGLTlKTEZlcTdFcWwwVTRreWp4VnlZNzQw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T12:28:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Zeeland zet nu streep door kerncentrales als koeltorens nodig zijn",
     "normalized": "zeeland zet nu streep door kerncentrales als koeltorens nodig zijn",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVEtUZjZ4WFY2TXB1WmxRNUJOTElPWlg1VUhHcnEyR04yd1VTbjVfUkxXSC1MX193MS1fbWt4X1VnR2ZneVh2TGxrVWFONFRGeGtDMmxLTk95TFZUMFd3VW1FY0hoN1FUbms2S0RMVFliX3k3bEItRG85UVZtM19taEFydkVGY3FmSVJCUGlPQmJiUURUZ0V5UmFYc0NzZWJNQmVOZk1KcUE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYi1PVzNLcDF5LWdjSUxNY2tud041VFJrcEYxc00zUXpkb0FfSzRORHRHbHBsUDkzZ1kyYzZuMmdJRHZrX2RCSDNlNTdPUm05NC1MRVNYYWJ5NURrTEVuZmdDZzR5NFhfV2RkUUxtWnJYSU0tYkpONzBoSVU5bXd6TVRQZVd4dkZiaWEycm1CTHozcnRGeEtCa3JJSEluN1VOUFFYdGZoWQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T11:51:00.000Z",
     "bron": "Google Nieuws",
@@ -2090,15 +2108,6 @@
     "foto": ""
    },
    {
-    "titel": "Lees terug: Gemeente Sluis verdeelt asielzoekers over 5 locaties • Coalitie onder druk",
-    "normalized": "lees terug gemeente sluis verdeelt asielzoekers over 5 locaties coalitie onder druk",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUmFhUk5xWHV1Zm5YM0drS2dJS1ZUTU1MbE96ZDAyN2tkNExHSXg2aTFDcDRfaHNqM3I1YWcwam1pem95akR3eGRhUWQ5LUxGZ19sQnpvVm5DWjMwcmlIWDhRNmJkeGhIY0F3VHFVemM4OHktcjFuekp0SVp1UnJCd3hHT011THNaT1BNV3BnVVRaQVVWMU9pZVFaeUEzZEpDSTVSQTJ3T0s5OFJtcHdvR3JXcVJUcjJ6dDhKbk9rekpXWW5DUFlv?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T09:13:33.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Besluit over molen Sint Laurens: romp hersteld, pakhuis waarschijnlijk weg, maar onzekerheid over wieken",
     "normalized": "besluit over molen sint laurens romp hersteld pakhuis waarschijnlijk weg maar onzekerheid over wieken",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeDZSQXhnMlR5MlFwaGI0cFZkTG9adVlHRjBLbEFkUXpPY2llSTM5M0xtN3FPakRraE1KX3hqd3RnMXRDYXJwSmFMZExENXIyZW1jTm12NFZXWHhBUWIyM0pVbDJDYmlEcF90SEJrcHFnaXF5eU9xeDZHWnpCOFYxeS02bGdoOHhHRzRxbDFJOXJTMXdfM21YWTFXNWZ2ZG1TZnVQVWRONmZSeERDRHpZeFlEcnhORC1LMzVsV3RYc19UTVZtWVBfbFp1M1M3Mk5ib1k1MzVfN2I?oc=5",
@@ -2128,7 +2137,7 @@
    {
     "titel": "‘Zonder apotheek kunnen ze wel sluiten’: hoe de ruzie met VGZ dorpspraktijken in Zeeland raakt",
     "normalized": "zonder apotheek kunnen ze wel sluiten hoe de ruzie met vgz dorpspraktijken in zeeland raakt",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ08tOG9RR1JnT2JGTVN3cm9ueWRWZHJyNHpSYmlJTFRMQy1kaWw2SWhVcUNWSTBoREd1RWVsSEFwNTIySHUyZnNodmdiendXZmh0QzVSSVRDVkxPUDAzZkVDMG9HOTlSSjdOZzVoX0ROcGxYVG1QUmpHZkdBWUdyRTJaNjV1eUcxNFdFM2VOek5ob3NCeWljdExjR1ctS1FNNzdZTHZ3UEZIWVI0eU1ZSVZhVUxyNmtESVp3UkNKcFNEQQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbjBTN2ZXRzgwaC1HeUFjNFB4WmhpLUJiYUpDTVEzQUdKYUd0WTgwTWtOTEJtRzNRSFhYSkNWejZuOGg3c2pBb0dtM2Y0LVFlbFpNdUtOUU9lVlBoNVBvc0tlN0tSNS1CVnlTbXc4b01zdlowZERGV2RmaG9lNFMwTXB5dXUyYVNpZjQtYko1ZFhIN3NVZnJ5aFdtWjFpYmpWZHh3andha2tkT2prbndvbXM2bExHRWJISlhmVjdQUDhJNXVrR3d3SWVyNllVSlhf?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T05:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2169,18 +2178,18 @@
     "datum": "2026-12-17T17:23:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Ambitieus familierestaurant NOOS stopt in Terneuzen: het concept werkte niet",
-    "normalized": "ambitieus familierestaurant noos stopt in terneuzen het concept werkte niet",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbTJXaWNaTjlDclEwOWl3UHlJYWtJX3A1a1FNbWZ3S0dWN3J3dUZYTUdYd1FMc2p5eGtfdGN3ODhXR0NvMGhhSEZvYlZpMk9OYnZHRmN4RUJEZjVtZDgxSmhZZ3RxaEVZTVVXV2k1R05MOFRVTGhzRm8tOFNpM1dmMXZCWnE1ZmIxX204MlhoT1pHcGxzaHk4dFBPaEk2bUZ4VUVfWFpDaWVsc1piRnV5dXdfT2Y?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T16:56:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Dit is de Eindhovense influencer die Sierra Leone wil ruilen voor Bolle Jos",
+    "normalized": "dit is de eindhovense influencer die sierra leone wil ruilen voor bolle jos",
+    "link": "https://www.omroepbrabant.nl/nieuws/6039815/dit-is-de-eindhovense-influencer-die-sierra-leone-wil-ruilen-voor-bolle-jos",
+    "samenvatting": "Sierra Leone wil Bolle Jos alleen uitleveren als het er iets voor terugkrijgt. Het ruilmiddel: een politieke influencer die in Sierra Leone bekendstaat als &lsquo;Adebayor&rsquo;. Hij zou via sociale media jongeren in Sierra Leone hebben aangezet tot protesten tegen de overheid. En dat vanuit Eindho",
+    "datum": "2026-12-19T05:30:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzA3NjAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1QMmE5dHdPdDkxb0JTM1diM0JtaGQ4ZEJtR0lib2tadnBvUEJKMWJrQUdvJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
    {
     "titel": "Dit regionale &#39;klotekruispunt&#39; wordt eindelijk een rotonde: &#39;Vlag mag uit&#39;",
     "normalized": "dit regionale 39 klotekruispunt 39 wordt eindelijk een rotonde 39 vlag mag uit 39",
@@ -2203,16 +2212,16 @@
     "titel": "Opnieuw een domper voor Willem II in strijd tegen degradatie",
     "normalized": "opnieuw een domper voor willem ii in strijd tegen degradatie",
     "link": "https://www.omroepbrabant.nl/nieuws/6039845/opnieuw-een-domper-voor-willem-ii-in-strijd-tegen-degradatie",
-    "samenvatting": "Willem II heeft vrijdagavond opnieuw dure punten laten liggen in de strijd onderin de Eredivisie. De Tilburgers verloren in Velsen met 2-0 van concurrent Telstar en blijven daardoor hekkensluiter. &#xD;&#xA; Telstar begon sterk en was via Rui Mendes en een schot op de paal van Patrick Brouwer dicht ",
+    "samenvatting": "Willem II heeft vrijdagavond opnieuw dure punten laten liggen in de strijd onderin de Eredivisie voetbal. De Tilburgers verloren in Velsen met 2-0 van concurrent Telstar en blijven daardoor hekkensluiter. &#xD;&#xA; Telstar begon sterk en was via Rui Mendes en een schot op de paal van Patrick Brouwe",
     "datum": "2026-12-18T20:58:43.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzA4OTItMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1XbHpHRUZRJTJGbEVLdHFoJTJGblYyTm51N29qYW5rTXJ4WFFPR2Y4QjZhVXFKUSUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
    },
    {
-    "titel": "Poging tot overval bij pizzazaak in Tilburg, overvallers slaan op de vlucht",
-    "normalized": "poging tot overval bij pizzazaak in tilburg overvallers slaan op de vlucht",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039844/poging-tot-overval-bij-pizzazaak-in-tilburg-overvallers-slaan-op-de-vlucht",
-    "samenvatting": "Overvallers hebben vrijdagavond geprobeerd een overval te plegen bij een pizzazaak aan de Wandelboslaan in Tilburg. Het lijkt er niet op dat de daders iets buit hebben gemaakt. Ze zijn gevlucht en de politie is op zoek naar getuigen. &#xD;&#xA; Agenten zijn naar de pizzazaak toegekomen en doen onder",
+    "titel": "Twee overvallen op pizzeria&#39;s in Tilburg, een verdachte aangehouden",
+    "normalized": "twee overvallen op pizzeria 39 s in tilburg een verdachte aangehouden",
+    "link": "https://www.omroepbrabant.nl/nieuws/6039844/twee-overvallen-op-pizzerias-in-tilburg-een-verdachte-aangehouden",
+    "samenvatting": "Na een overval in een pizzeria aan het Wagnerplein in Tilburg heeft de politie een verdachte aangehouden. De overval vond rond halfelf vrijdagavond plaats. Bij de overval raakte niemand gewond.&nbsp; &#xD;&#xA; Eerder op de avond probeerden overvallers ook al toe te slaan bij een pizzazaak aan de Wa",
     "datum": "2026-12-18T20:56:08.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.56/0.56/cmV2aXNpb25zLzI4NTk3ODktMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1pc0xiQnF2M2NiYkY4djFteEgwZElwWjM5NFZTWENVV1F3NkdjSFNrZ3IwJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
@@ -2396,15 +2405,6 @@
     "datum": "2026-12-18T13:00:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzg2MTEzNi0xLmpwZz9zZT0yMDQ1LTAxLTAxVDEwJTNBNDAlM0EwMFomc2lnPUN2RERZdGFEdjc4SFdiYUtxbjVrYTJnTXNyU0slMkJqaWQxdnRURkZqbkE4VSUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
-   },
-   {
-    "titel": "Moeder en zus kregen luxe cadeaus van Bolle Jos, maar ze hoeven niet cel in",
-    "normalized": "moeder en zus kregen luxe cadeaus van bolle jos maar ze hoeven niet cel in",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039679/moeder-en-zus-kregen-luxe-cadeaus-van-bolle-jos-maar-ze-hoeven-niet-cel-in",
-    "samenvatting": "De rechtbank heeft de moeder en zus van Bolle Jos veroordeeld voor witwassen. Ze profiteerden volgens de rechtbank van de misdaadwinsten van Jos Leijdekkers. De moeder krijgt een voorwaardelijke celstraf van een jaar en een taakstraf van 240 uur. De zus krijgt een halfjaar voorwaardelijk en 180 uur ",
-    "datum": "2026-12-18T12:58:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMTgxMTMtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz01ejFQWDMzbVBIcmREM2ZQM3NrWDFLazk4NHVDYWM3Q2ROa3ZFNFF0Tlc4JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    }
   ],
   "borsele": [
