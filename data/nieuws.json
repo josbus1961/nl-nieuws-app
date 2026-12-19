@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-19T00:24:03.859Z",
+ "gegenereerd": "2026-12-19T00:49:31.876Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Hubertustunnel Den Haag weer open na lange renovatie",
+    "normalized": "hubertustunnel den haag weer open na lange renovatie",
+    "link": "https://nos.nl/l/2644592",
+    "samenvatting": "De Hubertustunnel in Den Haag is in de nacht van vrijdag op zaterdag weer opengegaan voor verkeer. Eind juli 2025 werd de tunnel gesloten voor een grote renovatie, in eerste instantie voor zo'n negen maanden. De 1,6 kilometer lange tunnel is bijna anderhalf jaar dicht geweest. Tijdens de renovatie z",
+    "datum": "2026-12-19T00:46:35.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/F/k/v/V/V/68nsHQenUba29avrt7rAKUXmPBftEeco8psHBSx/0x0x2400x1350-1024x576.webp"
+   },
+   {
+    "titel": "Scarlett Johansson: zingen in Ray Gunn was een uitdaging",
+    "normalized": "scarlett johansson zingen in ray gunn was een uitdaging",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671467/scarlett-johansson-zingen-ray-gunn-was-een-uitdaging",
+    "samenvatting": "Actrice Scarlett Johansson vond het \"een uitdaging\" om te zingen in de nieuwe animatiefilm Ray Gunn. Johansson sprak de stem in van popster Venus Nova en zong het nummer Innocent. \"Het was supertechnisch\", vertelt de actrice in een interview met People. \"Er waren allemaal overlappingen.\"",
+    "datum": "2026-12-19T00:30:00.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226204-1.jpg?itok=OGYZACFy&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Twee tieners aangehouden na meerdere aanrandingen in Amsterdam-Oost",
     "normalized": "twee tieners aangehouden na meerdere aanrandingen in amsterdam oost",
@@ -254,27 +272,18 @@
     "datum": "2026-12-18T20:13:22.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/08/18/GettyImages-2286718108.jpg?itok=uabLL6_b&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1997&amp;cropHeight=1123&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Nederland vond Caribische eilanden raadplegen voor slavernij-resolutie niet nodig",
-    "normalized": "nederland vond caribische eilanden raadplegen voor slavernij resolutie niet nodig",
-    "link": "https://nos.nl/l/2644566",
-    "samenvatting": "Nederland vond het niet nodig om de Caribische eilanden te raadplegen voorafgaand aan de stemming over de gevoelige VN-resolutie over slavenhandel, in maart. Nederland onthield zich destijds van stemming, mede namens Aruba, Curaçao en Sint-Maarten. Ambtenaren van het ministerie van Buitenlandse Zake",
-    "datum": "2026-12-18T20:11:41.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/E/X/r/7/f/7u5uKQj7pcvJnjWcgF4MiVdJbjA5wWZ7wGWqAJh/8x212x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Britse prins William woont herdenkingsdienst voor voormalige oppas bij",
-    "normalized": "britse prins william woont herdenkingsdienst voor voormalige oppas bij",
-    "link": "https://www.rtl.nl/boulevard/artikel/5671442/prins-william-woont-herdenkingsdienst-voor-voormalige-oppas-bij",
-    "samenvatting": "Prins William (44) is vrijdag aanwezig geweest bij een herdenkingsdienst voor zijn oude oppas, meldt het Britse magazine HELLO!. De 84-jarige Jessie Webb overleed in november en zorgde voor William en Harry (42) sinds ze respectievelijk 7 en 5 jaar oud waren.",
-    "datum": "2026-12-18T20:07:43.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP200726164-1.jpg?itok=OsbqKgxr&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1024&amp;cropHeight=576&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Hubertustunnel Den Haag weer open na lange renovatie",
+    "normalized": "hubertustunnel den haag weer open na lange renovatie",
+    "link": "https://nos.nl/l/2644592",
+    "samenvatting": "De Hubertustunnel in Den Haag is in de nacht van vrijdag op zaterdag weer opengegaan voor verkeer. Eind juli 2025 werd de tunnel gesloten voor een grote renovatie, in eerste instantie voor zo'n negen maanden. De 1,6 kilometer lange tunnel is bijna anderhalf jaar dicht geweest. Tijdens de renovatie z",
+    "datum": "2026-12-19T00:46:35.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/F/k/v/V/V/68nsHQenUba29avrt7rAKUXmPBftEeco8psHBSx/0x0x2400x1350-1024x576.webp"
+   },
    {
     "titel": "Twee tieners aangehouden na meerdere aanrandingen in Amsterdam-Oost",
     "normalized": "twee tieners aangehouden na meerdere aanrandingen in amsterdam oost",
@@ -508,15 +517,6 @@
     "datum": "2026-12-18T07:21:44.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/2/h/h/q/5/eTEpT7tDdvfMKDycJgZwxJpcTQ9naMvvdpWdrxR/0x0x1024x576-1024x576.jpg"
-   },
-   {
-    "titel": "'Hackers van ander land maakten onderzoeksgegevens TU Delft buit'",
-    "normalized": "hackers van ander land maakten onderzoeksgegevens tu delft buit",
-    "link": "https://nos.nl/l/2644451",
-    "samenvatting": "De TU Delft heeft bekendgemaakt dat bij een hack onderzoeksdata zijn gestolen, vermoedelijk door hackers die voor een land werken. Dit gebeurde in oktober al maar de universiteit zegt in universiteitsblad Delta dat het dit om veiligheidsredenen nu pas bekendmaakt. Om de \"gerichte hack\" een halt toe ",
-    "datum": "2026-12-18T06:51:56.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/A/n/f/X/F/KiSAbGxWNUjk51hWGF3tMQtwSS8kZPpnmjfYiLT/8x4x3984x2241-1024x576.webp"
    },
    {
     "titel": "Omwonenden Schiphol hopen dat rechter ingrijpt: 'We zijn echt het afvoerputje'",
@@ -1355,13 +1355,13 @@
     "foto": "https://images.nu.nl/m/17cxj1za65bo_sqr256/1360/0/5498/5498/willem-ii-als-hekkensluiter-de-winterstop-in-ongeslagen-reeks-strandt-bij-telstar.jpg"
    },
    {
-    "titel": "Teruglezen | WK darts | Van Gerwen baalt van eigen spel én wind op podium na zege",
-    "normalized": "teruglezen wk darts van gerwen baalt van eigen spel en wind op podium na zege",
-    "link": "https://www.nu.nl/sport-overig/6420390/wk-darts-van-gerwen-baalt-van-eigen-spel-en-wind-op-podium-na-zege.html",
+    "titel": "Live | WK darts | Van Gerwen ondanks oogontsteking door tegen Portugees",
+    "normalized": "live wk darts van gerwen ondanks oogontsteking door tegen portugees",
+    "link": "https://www.nu.nl/sport-overig/6420390/wk-darts-van-gerwen-ondanks-oogontsteking-door-tegen-portugees.html",
     "samenvatting": "Welkom in dit liveblog! Mijn naam is Hein Nooijens en ik houd je op de hoogte van alle ontwikkelingen tijdens deze avondsessie op het WK darts. Michael van Gerwen treft de Portugees José Marquês. Veel plezier!",
     "datum": "2026-12-18T20:06:44.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3s1x5hcalm1e_sqr256/240/0/2094/2094/wk-darts-van-gerwen-baalt-van-eigen-spel-en-wind-op-podium-na-zege.jpg"
+    "foto": "https://images.nu.nl/m/j87xwsaajly3_sqr256/556/0/2736/2736/wk-darts-van-gerwen-ondanks-oogontsteking-door-tegen-portugees.jpg"
    },
    {
     "titel": "Live | Tussenstanden bij Telstar-Willem II en acht KKD-wedstrijden",
@@ -1493,7 +1493,7 @@
     "titel": "Hulshoff dankzij Van Bronckhorst nog bij Feyenoord: 'Adviseerde me te blijven'",
     "normalized": "hulshoff dankzij van bronckhorst nog bij feyenoord adviseerde me te blijven",
     "link": "https://www.nu.nl/voetbal/6420356/hulshoff-dankzij-van-bronckhorst-nog-bij-feyenoord-adviseerde-me-te-blijven.html",
-    "samenvatting": "Giovanni van Bronckhorst heeft een grote rol gespeeld in het aanblijven van Sipke Hulshoff als assistent-trainer bij Feyenoord. Volgens de vertrokken coach had Hulshoff nog veel energie en moest hij daarom zijn rol als interim-trainer accepteren.",
+    "samenvatting": "Giovanni van Bronckhorst heeft een grote rol gespeeld in het aanblijven van Sipke Hulshoff als assistent-trainer bij Feyenoord. Volgens de ontslagen coach had Hulshoff nog veel energie en moest hij daarom zijn rol als interim-trainer accepteren.",
     "datum": "2026-12-18T15:20:41.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/5uzxer5avcgy_sqr256/1422/0/2854/2854/hulshoff-dankzij-van-bronckhorst-nog-bij-feyenoord-adviseerde-me-te-blijven.jpg"
@@ -1946,15 +1946,6 @@
     "foto": ""
    },
    {
-    "titel": "Middelburg gaat stap verder dan Zeeuws alcoholplan: weg met alcoholreclame op straat",
-    "normalized": "middelburg gaat stap verder dan zeeuws alcoholplan weg met alcoholreclame op straat",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSXRON3NnaXpHMnBKcHlFYVhzazU4aGR1V0FLcjJCdENlQVNJSVB0bEFzNFBUVWJPcTdxLXZodUJZd3hYdy1LMl9XN3p2aWxMR3VtNUNmNXE3Qk5PeWQ2Qk01RFZVeklfV0lwRl9UY2k3aGRya3JpQ2R3Y05mTGZna0ZreHRzSnVZNDlvd3JkUG9SX1doMUtIenFMaU1uc212aks3bVJwZlJGOVI5RTFuT0VQVmg5WmhPN09xV1F0elJFMWc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T17:00:29.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Lees terug: Koeltorens zijn een no-go voor provincie • Volle tribune bij statendebat over kerncentrales",
     "normalized": "lees terug koeltorens zijn een no go voor provincie volle tribune bij statendebat over kerncentrales",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT1Fla2pleTNOV2U0azdta1B6Mkh4U2JzV3RrbURacE5STzB6RzhUV2tqTDhOZEhQSWo2WEhydGFFWTgwd20xN0RJaXE0WFZDMUFwa0RuLVNRTHpxM1NQcENwclRIXzRWTGRUN0JlVWZkbGdxWEJ5NV9rWkxMN0NKUlRpN3NnaWxLSFNubERiVGZuMFhZd182QmpEN3FzYU9tLVV6RlY2YTQxcUcyVGlVZzZwQmROb2hFRHo1QzBlR05jVEl5enJXY0l0UUdkSWJqZTlwZS1PRFZDVUJvaFE?oc=5",
@@ -1993,7 +1984,7 @@
    {
     "titel": "Politie oefent op Vliegveld Midden Zeeland ter voorbereiding op sluiting Westerscheldetunnel",
     "normalized": "politie oefent op vliegveld midden zeeland ter voorbereiding op sluiting westerscheldetunnel",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRzkwX2drUGRRVVk2bmZpV3hkSmp3aTRpOUY1bWNIWnFvemY1aGJKelNEQUVfNlpVU09oYXF2akRfQlMtUXBnRnI1cjZaZUVad3RMTF9hbjFLVERXZV9RR3dlSk8zdVJaSkxvM1VIZW83QUEzNDk0LUlXR3VIaHNMTDhOUU91RkRtVTBDU3RaV1ZRZjBoLVNnbTFLS0RhaENUNmcxOGZCNlNCYllOcEcwdFlDSjZGejBVTE96WEpZLVdCVVNFWWZzcWlMWlpldGhPSW8w?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZmtrX2xOcDNoOVJXOTZ5OFRhN2JRSWNWWDRCdzhFMklBSUU4TU5WR1pXMXdsdUZyUnRpUGZUdzRJcm9Bb3FFNk9MelJZaUtfRU5MMDlzLTB3OWYxWXZIWkc4czJJbzUtS3VQM3dUTTJTRzR0Y0l1ZHRYbVZvR2REWkVDb294WXAtSXJvQy1YcTcxZkxSeXJwTnA4dnVna1d0SGtOUXhEM2NRbGp3ZjVOWFV5ZkJnTTJXZWdBazhQYm5YVkFCeDlPaFZONl9UZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T13:51:00.000Z",
     "bron": "Google Nieuws",
@@ -2137,7 +2128,7 @@
    {
     "titel": "‘Zonder apotheek kunnen ze wel sluiten’: hoe de ruzie met VGZ dorpspraktijken in Zeeland raakt",
     "normalized": "zonder apotheek kunnen ze wel sluiten hoe de ruzie met vgz dorpspraktijken in zeeland raakt",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ08tOG9RR1JnT2JGTVN3cm9ueWRWZHJyNHpSYmlJTFRMQy1kaWw2SWhVcUNWSTBoREd1RWVsSEFwNTIySHUyZnNodmdiendXZmh0QzVSSVRDVkxPUDAzZkVDMG9HOTlSSjdOZzVoX0ROcGxYVG1QUmpHZkdBWUdyRTJaNjV1eUcxNFdFM2VOek5ob3NCeWljdExjR1ctS1FNNzdZTHZ3UEZIWVI0eU1ZSVZhVUxyNmtESVp3UkNKcFNEQQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbjBTN2ZXRzgwaC1HeUFjNFB4WmhpLUJiYUpDTVEzQUdKYUd0WTgwTWtOTEJtRzNRSFhYSkNWejZuOGg3c2pBb0dtM2Y0LVFlbFpNdUtOUU9lVlBoNVBvc0tlN0tSNS1CVnlTbXc4b01zdlowZERGV2RmaG9lNFMwTXB5dXUyYVNpZjQtYko1ZFhIN3NVZnJ5aFdtWjFpYmpWZHh3andha2tkT2prbndvbXM2bExHRWJISlhmVjdQUDhJNXVrR3d3SWVyNllVSlhf?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T05:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnRfUjNaV2NxckhmbGtqNzN4NzRwbmR6dzQyYVNJdW1mSWQwLTR6QWF3dF9FX3FmUjI1UEhtSDlYd1ZVV0Y2cVFTUS1nVmVyZXBTWUNKTVdkZ1Znc1MwVFFGdkthTWJFdDRWQXBpR25kSGQyRE84dXdDdEFUMTh4R0VSN1JBdS1jQUVNY21POEJKNV9PMTZaTnk1Qk5FeVRueUM1WDMtdk1LZUlWQ1Z4cjhiNHlqb0poOXpRcU5oRVlOdXRPSno3WkdNQzQwM2FkNDJV?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T17:23:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Ambitieus familierestaurant NOOS stopt in Terneuzen: het concept werkte niet",
+    "normalized": "ambitieus familierestaurant noos stopt in terneuzen het concept werkte niet",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbTJXaWNaTjlDclEwOWl3UHlJYWtJX3A1a1FNbWZ3S0dWN3J3dUZYTUdYd1FMc2p5eGtfdGN3ODhXR0NvMGhhSEZvYlZpMk9OYnZHRmN4RUJEZjVtZDgxSmhZZ3RxaEVZTVVXV2k1R05MOFRVTGhzRm8tOFNpM1dmMXZCWnE1ZmIxX204MlhoT1pHcGxzaHk4dFBPaEk2bUZ4VUVfWFpDaWVsc1piRnV5dXdfT2Y?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T16:56:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2652,15 +2652,6 @@
     "foto": ""
    },
    {
-    "titel": "Alle inwoners van Borsele ademen lucht die voldoet aan nieuwe Europese norm voor stikstofdioxide",
-    "normalized": "alle inwoners van borsele ademen lucht die voldoet aan nieuwe europese norm voor stikstofdioxide",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWnRIMFVTdzZ3QlVFTTZUV3hibzM2bEZlM21zLXJPcnBYSm55NXotRmlzcjd1NExzdzBQR2FLQUdGWU1PODJhaDRZaFBJSzdLT1IxRGVQQkRCcVNVWmQwdC1DdlJPdXJGenBwd3gtRzJyM3J3SG9mZFlIdWt6ZE5DWjNZdHh3RTY1SVJjNFQyY3ZwdncxcUxDSFpHNlc0TXQ5cnJEMU84b25sOEtYQVlqZmxQN3lBOVFDbWFRZ0lweWtiRVpvaVlZZVY3SE1Ydw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-09T17:11:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Nieuwe aanvraagfase voor ontheffingen Westerscheldetunnel begint maandag",
     "normalized": "nieuwe aanvraagfase voor ontheffingen westerscheldetunnel begint maandag",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHY4dmlwYzRPQXpYUmJXSERNYmlRTk40WTJVTnc1UWxES214NFNiUkRHeEZTTHJtRlF3c3VuajI0b3JzXzFaZkZLUnAyWHpOa0hVT0dZUjlrdGZYMVpFM2xIOU9YX043TDdTTHZ2TDdERDl0Z1hXclJqQmVfOUo4dFcxRTFYUUJnVVRNZGR2cFNMank3MFE4WW1Pb0dYMnFGNVl0YklmUEZZLUtvTDB5Z3ln?oc=5",
@@ -2675,6 +2666,15 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVXBuT0RQVjNHVzBoNXFkbGhjeDdfUmw2Y3A1ZVpCdHRrQ3ZNSkgzUU1pdlczbjhYSV9TVjhTYWNjcEJlSEpvREFtbzRzNm9wcjBRS2RBMWMzcW5aazY0dl9zQ3p0aVJ6WFBwRGNXTDM5Ukdlc1dBeDIyMEJ2bC1VZEd5N295SDZyM3pQY0NDU2Q4RFlPZjlqTGxJcXUwNlFra2taSFlkQ0V5YkhNLTc0bmMzYw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-09T10:01:47.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Borsele wil noodopvang langer openhouden, buurtbewoners kritisch over communicatie",
+    "normalized": "borsele wil noodopvang langer openhouden buurtbewoners kritisch over communicatie",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFhZNjV1bUlYSE1rbVlIUmVVMXNaLVBESEFTQWg1d1VDVkdDMFQyT1BPWDJoNjlNck9zSEJ6Z1dndkd0VndyMVhzd2s3MkV3bGJZNGd1Zm05ZGhSXzZvSTZFSDRfemlTN0R3aW9yUmUwSk1hVXBaclQ1aGlzelN1RmNGSllpV0ROU2Z3TXhuUVJ6OWNybjg2d3VLSE9qdmVaNlhaejFocnpWLWJkeWt6WnpoT2c1bXpxTjdDanFxUmIydnQ4?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-09T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2980,15 +2980,6 @@
     "foto": ""
    },
    {
-    "titel": "Omwonenden bezorgd om overlast met mogelijke komst van Domus: 'We willen duidelijk onze stem laten horen'",
-    "normalized": "omwonenden bezorgd om overlast met mogelijke komst van domus we willen duidelijk onze stem laten horen",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZGtWMWh4bzNEWlBxRmQ1SEl2V2t3Z2tYY291ZE5TQ091eGNUakF1NXdHQXBUVDR0V1M5cFhubnlydFhWYzh1THM3REZmTzBqYWlFNDl3NzZzVjN2QlpoQkUwZFg5QnZ3X2dIWkJOdWNENHZfbFpVQmI5Y2pVcEN4dHgzVEw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T16:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Stroomstoring in Roosendaal treft minder dan 25 adressen",
     "normalized": "stroomstoring in roosendaal treft minder dan 25 adressen",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc3dfZ2NCTmxCMmxpdDJ2Sk82cDczX1Q3QjJtRDB6ZDhCRk1LY1U3WHRnbmhpRzJCLWRvbjJWRzBjY2ZVaTFYZVduSGNzU0lRcHNnLWlWMHY0ZUxtTXl0YkJCdjROb3o3RW9OVG81cmVSNkYybllaNmFqVzVnc2x5MmR3S0NWUjJXSldhWkVYTEY0V3E1UTBleDlHSklkYnVkeEE?oc=5",
@@ -3205,9 +3196,18 @@
     "foto": ""
    },
    {
+    "titel": "Ongeval met letsel op Brugstraat in Roosendaal",
+    "normalized": "ongeval met letsel op brugstraat in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMzJoNXhnUndyYVBwdm0xcVhHSlRTNkptVG50bmRHckJPelI1TGVSSVUwZ252X1pRTkNjNk5JWEI2SzZvN2xwMkxBZzlhamNiNWRwempDWURKVllmZkMyOGFvYW5EX0NsTjZad0hxeHEzYmtkRHpNNG9XM2FaNkRzUlJMOExDZHZyWWtZdTJpd2FDdEFyakIwOWI2RmdHbUNyZ1NvQQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T21:35:12.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Volle bak bij inspraakavond over verslaafdenopvang in Roosendaal",
     "normalized": "volle bak bij inspraakavond over verslaafdenopvang in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOenJBaXg3QmxZeVdXVEt3Mmg2MUVVSGFYZ05qRVIyVjNsOXltYVJWRjVuM0RkbVpMazIxWDNyQ3BfTDRkV1BJcEsxZE56M0FDTnFKZE4zU056NnFKaXg0VGJPQU5sWWVGYl9jUkF3Y1JQeFNCNGx1ZFEwWWxqcFlnd1NpZWs1OV9GTUgwdVNjeGtjSlBMbzZnQjluSDcwclQ1T3U1eTFUUGVjcXQ4R0I4?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGRuUU1nQUJZR0VyMGlnVFQ3dWRjc3RoU3BhTFpSMFBVUnZyTTd2MkoycFMycEIybWxiYmwtbGZaUkxGaEttNFFobzhyMnhzbzAzd3IwU0NYQTNZTHhmTXJEdVN0OWpqQW1QWkxkOTA3NVlBWGhrWGRjSmxGYkhBajdzaXd5eUNDR01QdGxFc2lVNmdiU0NjRlBEWUhPWFpNaEJwVzN3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T16:01:00.000Z",
     "bron": "Google Nieuws",
