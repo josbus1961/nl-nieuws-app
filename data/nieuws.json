@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-19T02:31:28.601Z",
+ "gegenereerd": "2026-12-19T02:56:54.164Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Twee doden bij aanrijding op spoorwegovergang in Duitsland",
+    "normalized": "twee doden bij aanrijding op spoorwegovergang in duitsland",
+    "link": "https://nos.nl/l/2644593",
+    "samenvatting": "Bij een ongeluk op een spoorwegovergang in Duitsland zijn twee mensen om het leven gekomen. Rond middernacht vond er een botsing plaats tussen een auto en een ICE-hogesnelheidstrein. Twee inzittenden van de auto zijn overleden. Het ongeluk gebeurde ter hoogte van Potsdam, even ten zuidwesten van Ber",
+    "datum": "2026-12-19T02:31:46.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/9/m/Z/n/P/txLj9vyd9apdTA9Jt2nxg4kNroBNrAGak7Wkg2q/0x207x4000x2250-1024x576.webp"
+   },
+   {
+    "titel": "Channing Tatum: Patrick Stewart zal altijd een legende zijn",
+    "normalized": "channing tatum patrick stewart zal altijd een legende zijn",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671469/channing-tatum-patrick-stewart-zal-altijd-een-legende-zijn",
+    "samenvatting": "Voor acteur Channing Tatum komt er nooit meer een acteur zoals Patrick Stewart langs die de rol van Xavier in de Avengersfilms zo goed speelt als hij. Tatum, die de rol van Gambit speelt in Avengers: Doomsday, zegt in een interview met ExtraTV te zijn opgegroeid met Stewart als Xavier. \"Hij zal alti",
+    "datum": "2026-12-19T02:31:00.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226206-1.jpg?itok=gD9EoOWK&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Apps Sportlink weer bereikbaar na cyberincident",
     "normalized": "apps sportlink weer bereikbaar na cyberincident",
@@ -254,24 +272,6 @@
     "datum": "2026-12-18T20:21:11.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/18/Screenshot%202026-12-19%20at%206.52.54%E2%80%AFAM.png?itok=dXNxO1u2&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Paul de Leeuw maakt tweede seizoen Een vergetelijk mooie reis",
-    "normalized": "paul de leeuw maakt tweede seizoen een vergetelijk mooie reis",
-    "link": "https://www.rtl.nl/boulevard/artikel/5671443/paul-de-leeuw-maakt-tweede-seizoen-een-vergetelijk-mooie-reis",
-    "samenvatting": "Omroep MAX gaat een tweede seizoen maken van het programma Een vergetelijk mooie reis met presentator Paul de Leeuw (64). Dat bevestigt de omroep nadat Paul in Café DeLaMar met Cornald Maas (64) bekend had gemaakt dat er een nieuw seizoen komt. De productie is echter nog 'in een heel vroege fase', l",
-    "datum": "2026-12-18T20:20:42.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP181226188-1.jpg?itok=Ke9mLsLI&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Dove kat miauwt net zo hard als stofzuiger en zet wereldrecord",
-    "normalized": "dove kat miauwt net zo hard als stofzuiger en zet wereldrecord",
-    "link": "https://www.nu.nl/opmerkelijk/6420391/dove-kat-miauwt-net-zo-hard-als-stofzuiger-en-zet-wereldrecord.html",
-    "samenvatting": "De dove kat Donut uit de Engelse stad Nottingham mag zich de luidste huiskat ter wereld noemen. Het huisdier miauwde in het bijzijn van waarnemers van Guinness World Records. Donuts geluidsniveau is vergelijkbaar met dat van een stofzuiger.",
-    "datum": "2026-12-18T20:16:22.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/svkxly0a8i7o_sqr256/79/1/449/449/dove-kat-miauwt-net-zo-hard-als-stofzuiger-en-zet-wereldrecord.jpg"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Twee doden bij aanrijding op spoorwegovergang in Duitsland",
+    "normalized": "twee doden bij aanrijding op spoorwegovergang in duitsland",
+    "link": "https://nos.nl/l/2644593",
+    "samenvatting": "Bij een ongeluk op een spoorwegovergang in Duitsland zijn twee mensen om het leven gekomen. Rond middernacht vond er een botsing plaats tussen een auto en een ICE-hogesnelheidstrein. Twee inzittenden van de auto zijn overleden. Het ongeluk gebeurde ter hoogte van Potsdam, even ten zuidwesten van Ber",
+    "datum": "2026-12-19T02:31:46.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/9/m/Z/n/P/txLj9vyd9apdTA9Jt2nxg4kNroBNrAGak7Wkg2q/0x207x4000x2250-1024x576.webp"
+   },
+   {
     "titel": "Militair VS schuldig in zaak over gokken met voorkennis op afzetten Maduro",
     "normalized": "militair vs schuldig in zaak over gokken met voorkennis op afzetten maduro",
     "link": "https://www.nu.nl/buitenland/6420405/militair-vs-schuldig-in-zaak-over-gokken-met-voorkennis-op-afzetten-maduro.html",
@@ -807,15 +816,6 @@
     "datum": "2026-12-18T07:14:44.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/ubzxvw1ayrab_sqr256/909/2/2374/2374/vs-voert-druk-op-cuba-op-regeringsleiders-vroegen-om-hulp-bij-evacuatie.jpg"
-   },
-   {
-    "titel": "Verdachte (15) in zaak van mishandeling Chinese kok in New York vrijgelaten",
-    "normalized": "verdachte 15 in zaak van mishandeling chinese kok in new york vrijgelaten",
-    "link": "https://nos.nl/l/2644449",
-    "samenvatting": "Een 15-jarig meisje dat was gearresteerd na de fatale mishandeling van een Chinese kok op een metrostation in New York is op vrije voeten gesteld. De familierechter heeft bepaald dat ze in afwachting van de rechtszaak onder voorwaarden bij haar moeder mag verblijven in de staat Connecticut. Kok \"Jac",
-    "datum": "2026-12-18T06:28:11.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/7/V/N/f/m/F92WYcraF9PauNqUWp2WPyEJzxwJdeRRuF9Mynm/8x188x3984x2241-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1361,7 +1361,7 @@
     "samenvatting": "Welkom in dit liveblog! Mijn naam is Hein Nooijens en ik houd je op de hoogte van alle ontwikkelingen tijdens deze avondsessie op het WK darts. Michael van Gerwen treft de Portugees José Marquês. Veel plezier!",
     "datum": "2026-12-18T20:06:44.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3s1x5hcalm1e_sqr256/240/0/2094/2094/wk-darts-van-gerwen-ondanks-oogontsteking-door-tegen-portugees.jpg"
+    "foto": "https://images.nu.nl/m/j87xwsaajly3_sqr256/556/0/2736/2736/wk-darts-van-gerwen-ondanks-oogontsteking-door-tegen-portugees.jpg"
    },
    {
     "titel": "Live | Tussenstanden bij Telstar-Willem II en acht KKD-wedstrijden",
@@ -1493,7 +1493,7 @@
     "titel": "Hulshoff dankzij Van Bronckhorst nog bij Feyenoord: 'Adviseerde me te blijven'",
     "normalized": "hulshoff dankzij van bronckhorst nog bij feyenoord adviseerde me te blijven",
     "link": "https://www.nu.nl/voetbal/6420356/hulshoff-dankzij-van-bronckhorst-nog-bij-feyenoord-adviseerde-me-te-blijven.html",
-    "samenvatting": "Giovanni van Bronckhorst heeft een grote rol gespeeld in het aanblijven van Sipke Hulshoff als assistent-trainer bij Feyenoord. Volgens de vertrokken coach had Hulshoff nog veel energie en moest hij daarom zijn rol als interim-trainer accepteren.",
+    "samenvatting": "Giovanni van Bronckhorst heeft een grote rol gespeeld in het aanblijven van Sipke Hulshoff als assistent-trainer bij Feyenoord. Volgens de ontslagen coach had Hulshoff nog veel energie en moest hij daarom zijn rol als interim-trainer accepteren.",
     "datum": "2026-12-18T15:20:41.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/5uzxer5avcgy_sqr256/1422/0/2854/2854/hulshoff-dankzij-van-bronckhorst-nog-bij-feyenoord-adviseerde-me-te-blijven.jpg"
@@ -1928,6 +1928,15 @@
     "foto": ""
    },
    {
+    "titel": "Een van m’n domste vragen ooit",
+    "normalized": "een van m n domste vragen ooit",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16ZFJjZzFYZXFhVHp1OEt0LXpVMjlWTXUwR0x5TUZnem1qTGJ2QXh5dWxjcUxib0dMaXYzMzVOdVd5WklRXzd3YkJKeU9OQUYyaE1QZUFCSk1JampXTHk5bkhkUmNpbGdwNGhMVDdsY3hmSEhxeWEtUlZIWQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T18:00:15.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Man die Lindsey van den Luitgaarden doodreed op Brouwersdam moet nu definitief halfjaar de cel in",
     "normalized": "man die lindsey van den luitgaarden doodreed op brouwersdam moet nu definitief halfjaar de cel in",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU3ZONnlsemtWcEp2R2lzeS1zcnpyWmJpSjU2SmN1amxZMjl4Vk5jQXRaN3RzNTl1bUhwYmZQVjd1QUxMNDRoSGFJWWN2SHloRmZRRW9ZWTlVOW9NQ1dIdlpnQXdZbFF2RDNQTExJT20tZE55T2FQOHVJNTNKY1lJYVVZNTBjUTFGQzhILU9tTUVVUlZvaW13VWRMTWg5TVduOVgtUUplVTAwYlV1cE1KbHUyM2h2b1V5NWdvWkI3eHhjb2JfTkQ1SjMzbVE1ekU3MjMwTkRtRlV4bFZ1Unc?oc=5",
@@ -1964,18 +1973,9 @@
     "foto": ""
    },
    {
-    "titel": "Kabinet zet ‘unieke stap’ en gaat samenwerking aan met Zeeland: ‘We kunnen veel betekenen voor de energiezekerheid’",
-    "normalized": "kabinet zet unieke stap en gaat samenwerking aan met zeeland we kunnen veel betekenen voor de energiezekerheid",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObXY2VXlqX0t1b0hlUFE0c0lnTENjZXFvWEdNZ2YyWngtZEdBU3dFYWtYa0lzd0xfbkZoQmRwLWR6ZF9fZFFJbnFpM19DSWdtSlJEY0VqV1N1QmpGR3VVdmdrRlhfbHk2MkVXazYyZUp5ZW9LTW94R1oxbENlMDJ2dVdWTEhRQmJUWUZSRm9mdTF6eVlsVm4wZ3g1TGJQR09xbEVaTmxQV3hDWkRmbVUxX1VtUlNxQXM3Q0VxTHpPVUxQSm55RjEyUWZZZTJwQTdpbVh5STZGel94QUtWSnZXNEliNA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T15:23:22.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Zeeland 2050 gaat verder dan kerncentrales, zegt burgemeester Cees van den Bos: ‘Zeeland is sterker dan alleen dat’",
     "normalized": "zeeland 2050 gaat verder dan kerncentrales zegt burgemeester cees van den bos zeeland is sterker dan alleen dat",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb0tEMFhtLWpoSm5nYi01NU5HLTNBcTNIN2puME1RTEhXU1Fxa3J6LWtJYk1sVms1c1FQSmp0YzB6THN0TGdQV1FVaVVmOHg2OHZSUF9MdTRjLWVhZGVNWXRJd01WcHI4UW1QMlpkN01MMDE0emFoZ19iMWtFRWtvVEpTb1g0MGk5OFpJLXpDTmREUVlKQzJTN2owRVVUNUdxd0J5LVE5SGNuRDctNjNMRVdUYUliQ0tjVFBKZjBjUGFqMFJicDlxQjIwU0NOWXhXWFlyYk4tSUJhVGZDUFc3MW9GajN6UU1lbHh3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc3lwUGw1T1NINVFzeEVzMEdVMEtTcWZDdVU1eW5VNC15eTlacGpINF9oVFlaT1BNZGVhZlJvdHRHcFN3WUlJZ013XzlDWkdNNEJ1UTc0QzBzOEpqMTFMUEhVVExlZXRJNHdXaHZSSjFPWWluSkZ5LUVQdXJWREgxdGRfTEdwcDF2bGJZYU5FUlZvd0RXT0tVRGFobU9JRktfNUVxVGRqcXFHX2hlS3lZT3BqYlNReG1sUkdMSDFYRDZLeUlPZ0dMemQ4RllUQmVjc0phYzdTR2FMbnBoLVJZMTVCN3c?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T15:23:00.000Z",
     "bron": "Google Nieuws",
@@ -2090,15 +2090,6 @@
     "foto": ""
    },
    {
-    "titel": "Lees terug: Gemeente Sluis verdeelt asielzoekers over 5 locaties • Coalitie onder druk",
-    "normalized": "lees terug gemeente sluis verdeelt asielzoekers over 5 locaties coalitie onder druk",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUmFhUk5xWHV1Zm5YM0drS2dJS1ZUTU1MbE96ZDAyN2tkNExHSXg2aTFDcDRfaHNqM3I1YWcwam1pem95akR3eGRhUWQ5LUxGZ19sQnpvVm5DWjMwcmlIWDhRNmJkeGhIY0F3VHFVemM4OHktcjFuekp0SVp1UnJCd3hHT011THNaT1BNV3BnVVRaQVVWMU9pZVFaeUEzZEpDSTVSQTJ3T0s5OFJtcHdvR3JXcVJUcjJ6dDhKbk9rekpXWW5DUFlv?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T09:13:33.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Besluit over molen Sint Laurens: romp hersteld, pakhuis waarschijnlijk weg, maar onzekerheid over wieken",
     "normalized": "besluit over molen sint laurens romp hersteld pakhuis waarschijnlijk weg maar onzekerheid over wieken",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeDZSQXhnMlR5MlFwaGI0cFZkTG9adVlHRjBLbEFkUXpPY2llSTM5M0xtN3FPakRraE1KX3hqd3RnMXRDYXJwSmFMZExENXIyZW1jTm12NFZXWHhBUWIyM0pVbDJDYmlEcF90SEJrcHFnaXF5eU9xeDZHWnpCOFYxeS02bGdoOHhHRzRxbDFJOXJTMXdfM21YWTFXNWZ2ZG1TZnVQVWRONmZSeERDRHpZeFlEcnhORC1LMzVsV3RYc19UTVZtWVBfbFp1M1M3Mk5ib1k1MzVfN2I?oc=5",
@@ -2128,7 +2119,7 @@
    {
     "titel": "‘Zonder apotheek kunnen ze wel sluiten’: hoe de ruzie met VGZ dorpspraktijken in Zeeland raakt",
     "normalized": "zonder apotheek kunnen ze wel sluiten hoe de ruzie met vgz dorpspraktijken in zeeland raakt",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ08tOG9RR1JnT2JGTVN3cm9ueWRWZHJyNHpSYmlJTFRMQy1kaWw2SWhVcUNWSTBoREd1RWVsSEFwNTIySHUyZnNodmdiendXZmh0QzVSSVRDVkxPUDAzZkVDMG9HOTlSSjdOZzVoX0ROcGxYVG1QUmpHZkdBWUdyRTJaNjV1eUcxNFdFM2VOek5ob3NCeWljdExjR1ctS1FNNzdZTHZ3UEZIWVI0eU1ZSVZhVUxyNmtESVp3UkNKcFNEQQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbjBTN2ZXRzgwaC1HeUFjNFB4WmhpLUJiYUpDTVEzQUdKYUd0WTgwTWtOTEJtRzNRSFhYSkNWejZuOGg3c2pBb0dtM2Y0LVFlbFpNdUtOUU9lVlBoNVBvc0tlN0tSNS1CVnlTbXc4b01zdlowZERGV2RmaG9lNFMwTXB5dXUyYVNpZjQtYko1ZFhIN3NVZnJ5aFdtWjFpYmpWZHh3andha2tkT2prbndvbXM2bExHRWJISlhmVjdQUDhJNXVrR3d3SWVyNllVSlhf?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T05:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbTJXaWNaTjlDclEwOWl3UHlJYWtJX3A1a1FNbWZ3S0dWN3J3dUZYTUdYd1FMc2p5eGtfdGN3ODhXR0NvMGhhSEZvYlZpMk9OYnZHRmN4RUJEZjVtZDgxSmhZZ3RxaEVZTVVXV2k1R05MOFRVTGhzRm8tOFNpM1dmMXZCWnE1ZmIxX204MlhoT1pHcGxzaHk4dFBPaEk2bUZ4VUVfWFpDaWVsc1piRnV5dXdfT2Y?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T16:56:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Molukse hulp bij de Watersnoodramp krijgt aandacht door stageopdracht: ‘Publiekelijk blijven erkennen’",
+    "normalized": "molukse hulp bij de watersnoodramp krijgt aandacht door stageopdracht publiekelijk blijven erkennen",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS2xtNC1RdGJBS3Rkc3FhTHppLVlERnU0N0xNUVNFZ3ZweFJMVnpwdFh3VTUwTElETnpXV0tPYlp3Qk9GVThGaHNqNUs3U1lnRnRubWtvd3F1ZHpXRW9ja0k5MEpPQkt6aHlBNVZld0dKXzlQbWxQcy1rbVQ2SUROTkM4b3p5Sk53M0RSWEp4aGp1d0JXaDZPbmNLRXF5cmJvYXU2NWZPOXZpY0RKaVZBQVdub04ybGRXNHM1TUNiR0lxNm9HRWZ4ck9GMlN6c091Y1NDWVR1RE16ZkFYOFZmTA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T16:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2681,6 +2681,15 @@
   ],
   "kwadendamme": [
    {
+    "titel": "Lars Geus (27): trots en trouw aan HKW’21",
+    "normalized": "lars geus 27 trots en trouw aan hkw 21",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVZnUWpVeVBCT3FibEo1QXVoczNrbHhQTkRuNjFFY1gyMTNTaS1DR3lhajRjbUZyb01ORlhiT01wVy1Ebk5vQ0x5bHJJbW1DWWpIXzNUOHU1RFdMbjBNbkdPa2pGM3haRHBydGFTNm1hY3FQZ3diSTh4YnVfUGxLd3IzWWRvQTFUX2tFenkxb1U5RnVjWFFHM2dURTBPSjQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T17:20:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Meerdere woninginbraken in omgeving Kwadendamme en Ovezande",
     "normalized": "meerdere woninginbraken in omgeving kwadendamme en ovezande",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjVMRFdpREZhWmx3WHlEWGlzUk1YZ0NsMk1FRkl1c2g0YUZPa3NKaENWSjA3dF8wZXc2amp5X0l2RUJONFZoeDNMb2EwaXZtS21uTklFR05yOVRiTHBpV2N2anVCQW5DQkRHRzZiWVpGZ1R2bFZMUVVpaEFlWGtCc2k0SFlIQkxGdnlNNGJ2Sl80SzlUQ3hxN2w5Z3A4Yk13VndKYTBfZjMzTEFoUGln?oc=5",
@@ -2940,15 +2949,6 @@
     "datum": "2026-05-10T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Kwadendamme: Motorrijder (20) overleden na ernstig eenzijdig ongeval",
-    "normalized": "kwadendamme motorrijder 20 overleden na ernstig eenzijdig ongeval",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT1hhUUtOMWhMYjh0cVg1OVJNWHdYVkU2UFhSSFFLTldkcG41djhEbTVjb2NDR3JhTXF6NFJQcEF6aDdhdW9lSWd3RGl3UG95bXFmX2RXR3ZYWFo4bjU2aTg0dlF4Mk0zbV9sb2U2RklFYW9VSm1TQnhnZjBLWURYM0Z5ejBPSW5hbUotczlabVo?oc=5",
-    "samenvatting": "",
-    "datum": "2026-04-20T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "roosendaal": [
@@ -3012,6 +3012,15 @@
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOelZTRWM2TmkzTnNSNU5sdW9UdmNleTdweVoyQUpKTU42WWpWMS11X3hRNkI3Y0ViZTVYNUl2Y2xPUFp2MWU2c1hXdUlZTGVzeXZ2RzZZV0JlQ1ptRThZbnFGN0tqSlFXOVdFWGFFcGxrUW1VR0FFTXN3LV9rak55SFhWZURIOXlqYlEtdGpTSXJtWTc5STZ6Tk1sR3pwMnp1eUU4cjQ1QUFLUl9pcjQxODJZc05VQmx6OXNOb3RIa2lIVlVhZ0hqRGllaDFyZmhiXzROQWVuRG1uNHJZSVlOSlNB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T10:03:54.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "De Top 2000 van Roosendaal is terug",
+    "normalized": "de top 2000 van roosendaal is terug",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaDMtNTZ5Si1EVUpxVlh0VTlDcklnN3ZEUWxNNXNqdm1PZGxabTJ4MVJfN2xKZDJFRnNoTzhWWlk1cEpCRTltX1JGRWxxbUFibU1vamw4dTBJMWFJaDJzWjhYZE9UR2RsX2NjNnJCb1FpR3NLSEllN1Z2N2R2Y1ZaV1FiWEhVcDAw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T10:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnhUckN1Z21TV2NFR3V5bWdacmVWZ0Q4eGJ5T292MUk4ZlJFdWFJZHZPRkJpRDdXRzk0WmpjUkx0NXU0aEZvb3MyeUw4WE00b2RQLTY2MnlId005VXRJR2R3Qkp5SmNhU0dYTF9OdlY5UGxmdGpnRWUwT1N2VWdSZ3RKcUh0RGRsTVpFQnE5cGxvenVTQUpRWHl5SWVXRThkZ2ZSNHhIVlRGR0tXV3pLc19ubldpUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T14:55:39.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Buurtbewoners organiseren zich tegen de opvang van dak- en thuislozen in Roosendaal",
-    "normalized": "buurtbewoners organiseren zich tegen de opvang van dak en thuislozen in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYnJDbXlYUUg1X0VEa1JHYzNnOFc1N2h6ZnB0aWZtUW9KeE5PLWxrTzhqZnNldDBtb1o4XzdwWU50R3FEYlpRN0s1RjM5VDk3ZHl0bk0xdVI5QnRGMHBTTnd0WDZWNVRybjdjN0I5dmFodUNpTHA1RjNROF82VTF1YWk3RkNiblpPa2o3Skx3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-16T14:42:19.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
