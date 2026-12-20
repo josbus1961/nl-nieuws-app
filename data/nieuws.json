@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-20T20:58:39.878Z",
+ "gegenereerd": "2026-12-20T21:24:04.929Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Koploper PSV met kleine zege op PEC winterstop in",
+    "normalized": "koploper psv met kleine zege op pec winterstop in",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671701/koploper-psv-met-kleine-zege-op-pec-winterstop",
+    "samenvatting": "Winterkampioen PSV gaat de winterstop in met een kleine zege op PEC Zwolle: 1-0. Het was de zevende competitiezege op rij voor de ploeg van coach Peter Bosz, die met 41 punten de eerste seizoenshelft beëindigt. Dat zijn 5 punten meer dan eerste achtervolger Ajax. Sc Heerenveen, de verrassende nummer",
+    "datum": "2026-12-20T21:01:47.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226122-1.jpg?itok=Hqa_M8YR&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Dartster Beau Greaves dendert door op WK na spectaculaire comeback",
+    "normalized": "dartster beau greaves dendert door op wk na spectaculaire comeback",
+    "link": "https://www.nu.nl/darts/6420551/dartster-beau-greaves-dendert-door-op-wk-na-spectaculaire-comeback.html",
+    "samenvatting": "Beau Greaves heeft zondag de derde ronde van het WK darts bereikt. De Engelse speelster versloeg Gabriel Clemens dankzij een spectaculaire comeback: 3-2.",
+    "datum": "2026-12-20T21:00:24.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/3jaxpukancc2_sqr256/763/0/3388/3388/dartster-beau-greaves-dendert-door-op-wk-na-spectaculaire-comeback.jpg"
+   },
    {
     "titel": "Koploper PSV profiteert optimaal van misstap Ajax met magere zege op PEC",
     "normalized": "koploper psv profiteert optimaal van misstap ajax met magere zege op pec",
@@ -254,24 +272,6 @@
     "datum": "2026-12-20T18:29:29.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/20/Scherm%C2%ADafbeelding%202026-12-20%20om%2019.32.59.png?itok=74jGgRJC&amp;offsetX=34&amp;offsetY=-1&amp;cropWidth=535&amp;cropHeight=301&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "René le Blanc trekt zich niets aan van stempel 'Pietje playboy': 'Het is gewoon zo gelopen'",
-    "normalized": "rene le blanc trekt zich niets aan van stempel pietje playboy het is gewoon zo gelopen",
-    "link": "https://www.rtl.nl/boulevard/artikel/5671409/rene-le-blanc-trekt-zich-niets-aan-van-stempel-pietje-playboy",
-    "samenvatting": "René le Blanc (57) is al jaren gelukkig met Jolanda, maar kijkt in 'Vier Linkerhanden' ook terug op zijn liefdesverleden. De zanger kreeg drie kinderen bij drie verschillende vrouwen en werd daardoor naar eigen zeggen al snel bestempeld als 'Pietje playboy'.",
-    "datum": "2026-12-20T18:28:47.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/18/RENELEBLANC.jpg?itok=TkpwjQQH&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1920&amp;cropHeight=1080&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Ajax-trainer Míchel gelooft nog in titelstrijd met PSV",
-    "normalized": "ajax trainer michel gelooft nog in titelstrijd met psv",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671675/ajax-trainer-michel-gelooft-nog-titelstrijd-met-psv",
-    "samenvatting": "Ajax-trainer Míchel Sánchez gelooft na de eerste helft van het seizoen nog in een titelstrijd met PSV. \"We staan tweede. We moeten blijven groeien om voor het kampioenschap te kunnen strijden\", zei de trainer na afloop van het 0-0-gelijkspel tussen Go Ahead Eagles in Deventer tegen ESPN.",
-    "datum": "2026-12-20T18:24:47.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226105-1.jpg?itok=khPzEV2a&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -1274,6 +1274,15 @@
   ],
   "sport": [
    {
+    "titel": "Dartster Beau Greaves dendert door op WK na spectaculaire comeback",
+    "normalized": "dartster beau greaves dendert door op wk na spectaculaire comeback",
+    "link": "https://www.nu.nl/darts/6420551/dartster-beau-greaves-dendert-door-op-wk-na-spectaculaire-comeback.html",
+    "samenvatting": "Beau Greaves heeft zondag de derde ronde van het WK darts bereikt. De Engelse speelster versloeg Gabriel Clemens dankzij een spectaculaire comeback: 3-2.",
+    "datum": "2026-12-20T21:00:24.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/yzdxrbbag9ml_sqr256/773/0/3311/3311/dartster-beau-greaves-dendert-door-op-wk-na-spectaculaire-comeback.jpg"
+   },
+   {
     "titel": "Koploper PSV profiteert optimaal van misstap Ajax met magere zege op PEC",
     "normalized": "koploper psv profiteert optimaal van misstap ajax met magere zege op pec",
     "link": "https://www.nu.nl/voetbal/6420546/koploper-psv-profiteert-optimaal-van-misstap-ajax-met-magere-zege-op-pec.html",
@@ -1292,22 +1301,22 @@
     "foto": "https://images.cdn.nos.nl/5/5/5/Q/X/D/RMcibmAojamJizE3K5tiYVKK9FWhQ9Ff7VeARqW/313x508x3680x2070-1024x576.webp"
    },
    {
-    "titel": "Doets herstelt van gemiste negendarter en plaatst zich voor derde ronde WK darts",
-    "normalized": "doets herstelt van gemiste negendarter en plaatst zich voor derde ronde wk darts",
+    "titel": "Greaves evenaart record op WK darts na indrukwekkende comeback, ook Doets door",
+    "normalized": "greaves evenaart record op wk darts na indrukwekkende comeback ook doets door",
     "link": "https://nos.nl/l/2644827",
-    "samenvatting": "Kevin Doets heeft op overtuigende wijze de derde ronde van het WK darts bereikt. 'Hawkeye' won met 3-1 van Engelsman Connor Scutt, nadat hij even bij had moeten komen van een gemiste negendarter. Later vanavond komt Jermaine Wattimena nog in actie in Alexandra Palace. Ook Beau Greaves, die vorige we",
+    "samenvatting": "Beau Greaves heeft op het WK darts het record van Fallon Sherrock geëvenaard door de derde ronde te bereiken. Ze won na een indrukwekkende comeback in vijf sets van de Duitser Gabriel Clemens. Sherrock bereikte in 2019 de derde ronde van het WK. Vorige week werd Greaves al de tweede vrouw die een we",
     "datum": "2026-12-20T20:04:01.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/B/G/U/E/q/d914wyHTbrZiXKbHRYjDmCC6j5Sb3rdXaEN7KaG/862x57x1264x711-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/6/6/m/M/Y/N/Uf9UkxCrrNGBw5uXRJN4n7RnHQPaBmMfcS9mFoW/382x110x1920x1080-1024x576.webp"
    },
    {
-    "titel": "Kevin Doets bereikt derde ronde WK darts na missen dubbel 12 voor negendarter",
-    "normalized": "kevin doets bereikt derde ronde wk darts na missen dubbel 12 voor negendarter",
-    "link": "https://www.nu.nl/darts/6420544/kevin-doets-bereikt-derde-ronde-wk-darts-na-missen-dubbel-12-voor-negendarter.html",
+    "titel": "Doets bereikt derde ronde WK darts na missen dubbel 12 voor negendarter",
+    "normalized": "doets bereikt derde ronde wk darts na missen dubbel 12 voor negendarter",
+    "link": "https://www.nu.nl/darts/6420544/doets-bereikt-derde-ronde-wk-darts-na-missen-dubbel-12-voor-negendarter.html",
     "samenvatting": "Kevin Doets heeft zondag de derde ronde van het WK darts in Londen bereikt. De Nederlander miste de dubbel 12 om een negendarter te gooien, maar won wel van Connor Scutt.",
     "datum": "2026-12-20T20:01:22.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/zv0xu7ia5l7f_sqr256/802/0/3196/3196/kevin-doets-bereikt-derde-ronde-wk-darts-na-missen-dubbel-12-voor-negendarter.jpg"
+    "foto": "https://images.nu.nl/m/zv0xu7ia5l7f_sqr256/802/0/3196/3196/doets-bereikt-derde-ronde-wk-darts-na-missen-dubbel-12-voor-negendarter.jpg"
    },
    {
     "titel": "Franse handbalsters overklassen ongeslagen Duitsen in EK-finale",
@@ -1319,22 +1328,22 @@
     "foto": "https://images.cdn.nos.nl/7/6/p/T/P/9/Aj2YNMUZ1naNwWd6NtVvP6NeVPAECTPyWnnikcJ/53x2x3824x2151-1024x576.webp"
    },
    {
-    "titel": "Hockeysters winnen wel van Spanje na twee nederlagen op rij in Pro League",
-    "normalized": "hockeysters winnen wel van spanje na twee nederlagen op rij in pro league",
+    "titel": "Hockeyers boeken eerste zege in Pro League, ook Nederlandse vrouwen verslaan Spanje",
+    "normalized": "hockeyers boeken eerste zege in pro league ook nederlandse vrouwen verslaan spanje",
     "link": "https://nos.nl/l/2644817",
-    "samenvatting": "De Nederlandse hockeysters hebben na twee nederlagen op rij een overwinning geboekt in de Pro League. Tegen Spanje kwam de verjongde ploeg van bondscoach Raoul Ehren nauwelijks in de problemen en won met 4-0. Het is de tweede zege in vijf Pro League-duels. Voor het eerst dit Pro League-seizoen lever",
+    "samenvatting": "De Nederlandse hockeyers hebben hun eerste overwinning geboekt in de Pro League. Na vier nederlagen werd in Valencia met 4-3 gewonnen van Spanje, dat op het WK deze zomer Oranje in de halve finales uitschakelde. Eerder op de avond wonnen ook de Nederlandse vrouwen in de Pro League van het gastland: ",
     "datum": "2026-12-20T18:57:49.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/C/W/G/M/7/rjXUqAcQpmhFVaifWxncF7mdNX6v6Bft1x1ZtCp/8x4x3984x2241-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/2/B/K/R/C/h/3caw5g6yxon71vscb7qyDo2NiRi5LkDG1VuoLDv/8x237x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Live | WK darts | Fraaie comeback Greaves in vijfsetter tegen Clemens",
-    "normalized": "live wk darts fraaie comeback greaves in vijfsetter tegen clemens",
-    "link": "https://www.nu.nl/darts/6420543/wk-darts-fraaie-comeback-greaves-in-vijfsetter-tegen-clemens.html",
+    "titel": "Live | WK darts | Geweldige comeback Greaves, wachten op Littler en Wattimena",
+    "normalized": "live wk darts geweldige comeback greaves wachten op littler en wattimena",
+    "link": "https://www.nu.nl/darts/6420543/wk-darts-geweldige-comeback-greaves-wachten-op-littler-en-wattimena.html",
     "samenvatting": "Welkom in het liveblog van het WK darts! Mijn naam is Hein Nooijens en ik begeleid je bij deze bomvolle avondsessie. Veel plezier!",
     "datum": "2026-12-20T18:57:18.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/d2dxqtlaslbu_sqr256/1258/0/3355/3355/wk-darts-fraaie-comeback-greaves-in-vijfsetter-tegen-clemens.jpg"
+    "foto": "https://images.nu.nl/m/9hdxe7wavt6a_sqr256/154/0/828/828/wk-darts-geweldige-comeback-greaves-wachten-op-littler-en-wattimena.jpg"
    },
    {
     "titel": "Ter Stegen uitblinker bij Ajax: 'Heeft ons echt geholpen met wereldreddingen'",
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-20T11:01:19.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/6dmx5voa9q4n_sqr256/224/0/2362/2362/teruglezen-psv-tevreden-na-nipte-zege-op-pec-zwolle.jpg"
-   },
-   {
-    "titel": "Nederlandse judoka's met lege handen op slotdag World Masters",
-    "normalized": "nederlandse judoka s met lege handen op slotdag world masters",
-    "link": "https://nos.nl/l/2644752",
-    "samenvatting": "De derde en laatste dag van de World Masters in het Tadzjiekse Doesjanbe heeft geen medaille opgeleverd voor de Nederlandse judoka's. Het enige Nederlandse succes in Tadzjikistan kwam op naam van Amber Gersjes. Zij behaalde vrijdag brons in de klasse tot 48 kilogram,. Om deel te nemen aan het toerno",
-    "datum": "2026-12-20T10:15:13.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/2/5/d/N/S/uxtyNio12foFjsE4qUdBbbWvg6N4kuuS5mHtyuJ/242x110x2704x1521-1024x576.webp"
    }
   ],
   "cultuur": [
@@ -2185,7 +2185,7 @@
     "titel": "Winterkampioen PSV wint nipt van extreem defensief PEC Zwolle",
     "normalized": "winterkampioen psv wint nipt van extreem defensief pec zwolle",
     "link": "https://www.omroepbrabant.nl/nieuws/6039963/winterkampioen-psv-wint-nipt-van-extreem-defensief-pec-zwolle",
-    "samenvatting": "Het is PSV gelukt om haar zevende Eredivisieduel op rij te winnen. Zondagavond moest ook PEC Zwolle, wat er met zeven verdedigers alles aan probeerde te voorkomen, aan de kracht van PSV geloven. Ricardo Pepi zette de enige goal van de avond op het scorebord. PSV loopt uit op de concurrentie en gaat ",
+    "samenvatting": "Het is PSV gelukt om haar zevende Eredivisieduel op rij te winnen. Zondagavond moest ook PEC Zwolle, dat met zeven verdedigers flink tegenstribbelde, aan de kracht van PSV geloven. Ricardo Pepi zette de enige goal van de avond op het scorebord. PSV loopt uit op de concurrentie en gaat als koploper d",
     "datum": "2026-12-20T20:53:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.52/0.59/cmV2aXNpb25zLzUwMzE0NjYtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1YT0lod0xsZWFPJTJCNEliMXNuM281dkhzczFmUTkwaHh5dllWYUczJTJGdUwlMkJnJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
@@ -2200,9 +2200,9 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.46/0.42/cmV2aXNpb25zLzQ5ODk2NTAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1lekI2JTJCVHNHdlFXSHI4MSUyQnZmczlWcHJYZ1NRdVQ4SkpndWN5ajFqbm5UZyUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
    },
    {
-    "titel": "Veel schade na ongeluk met drie auto&#39;s op A59 bij Raamsdonksveer",
-    "normalized": "veel schade na ongeluk met drie auto 39 s op a59 bij raamsdonksveer",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039959/veel-schade-na-ongeluk-met-drie-autos-op-a59-bij-raamsdonksveer",
+    "titel": "Twee gewonden naar het ziekenhuis na ongeluk met drie auto&#39;s op A59",
+    "normalized": "twee gewonden naar het ziekenhuis na ongeluk met drie auto 39 s op a59",
+    "link": "https://www.omroepbrabant.nl/nieuws/6039959/twee-gewonden-naar-het-ziekenhuis-na-ongeluk-met-drie-autos-op-a59",
     "samenvatting": "Op de A59 bij knooppunt Hooipolder is zondagavond een ongeluk met drie auto's gebeurd. De schade is groot en twee mensen zijn gewond naar het ziekenhuis gebracht. &#xD;&#xA; Drie brandweerwagens, meerdere ambulances en de politie kwamen op het ongeval af. Ook een traumahelikopter landde op de snelwe",
     "datum": "2026-12-20T19:51:19.000Z",
     "bron": "Omroep Brabant",
@@ -2980,11 +2980,29 @@
     "foto": ""
    },
    {
+    "titel": "WielerExperience opent Wielerhonk",
+    "normalized": "wielerexperience opent wielerhonk",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ3N6c3haaTZtbk0yZktJTmN3ajZkY1VUREZzT1Q2Umc3aGJ0X2tjZ0FqWDZQMURkYzBqX2s3bGxiVUhsSE4tY180NmRrU0VYNzRtSWFnek9QdjVNNV80TldUajUtMVdGbEFjeE5UN1Y0OGE0R0hUVUJvblZFTVkzeTJBTi1zMjNCQ1VHQjIwQzdWeHY1dkY3VFgwSmd6Zw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-20T12:05:11.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Heb jij Smokey of Teuntje gezien? Deze twee huisdieren worden in Roosendaal vermist",
     "normalized": "heb jij smokey of teuntje gezien deze twee huisdieren worden in roosendaal vermist",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaFVpX1psV01SUjJJajVfMDU0azV5dmVENU5NTFNXYmpzelRoMVpzN1pGeDZYc216c3ZkdHJ6YU01RFJCMVBKc1FyaWQyUHNmNkY0ZWlCaVd0MzJELUhiQzVHaW9UVE1mV2lHNWl1SGh4cXEtRVpOTlVFNU45NFk0SlU2S2luVUpZelVYcmk1TkFnVkIyS1lMdjd3Q2tfRzloMXRiUzAwMUE5NXdFb2RUbXdTUXVXZ0lsSDhfN25kZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-20T10:11:30.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Cadeaukaarten al weken niet verkrijgbaar: ‘Het duurt veel langer dan gedacht’",
+    "normalized": "cadeaukaarten al weken niet verkrijgbaar het duurt veel langer dan gedacht",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZkRZX2V2SHJDelM3U0NkQVhJQ0plZFgyZXBqV0NsMVByWnJxX1NSZEJZOENWRTVnZ0VSQjk1ZnFvOVBpYjAyRDZoLU1ycGRwdmsxZ1doeWh4aHBmbktFT3F3ejJCbFhSNEMzNWJyUExJb3h0YXlxY1puSkQ0U0N1UmFQMzctRTFJWnM1YV9uVmN6RV9qWTktdmo1VnNTQW1zdTJVallyU25kc3hQX1BMUTk0cw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-20T10:10:09.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3021,6 +3039,15 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOTZsMmJqYWtncGF3cDNDRFdwN2VydWh5QmRvQzhmREVUSV9ucDFyTkF5QllaQld3VWdmdTV1MHRDd2FLemZ2MWhtVVRyNTVpUFZSNmtEcy1CZGJxQ2tpWG1pNTgwb09HNlMtbkxCZjRtdG9QVW1pQWlCOF9fMjUwaklUUkJHTzlDUkc1SC1CMGl1Y3RpNFNFTXV3SEM5SkstWmJv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-20T00:54:12.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Reanimatie op Kalsdonksestraat in Roosendaal",
+    "normalized": "reanimatie op kalsdonksestraat in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdlpUOXNjMkNhbjlxR29kaUFQR09Fa0dUQzlvSUNSWlI2RFdXLUtKazhEVUFNSHlxX3VZSTBaNkdCVHAzdWpLbEE4MHVnbndUUkp1TDZLUzFGZ2ZhM2gzM0hKQXpYZHBhNXY1a0tyMzUyTE9aNEJuZ2tnaVpwNlVXYUI1eXI3eEY3WEVJZzlRZ01wdTlLeGwwWTVQYm9JN2hDQkE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-20T00:24:51.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3066,15 +3093,6 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWW5fMEVmY0U1VFVLYUFXRHVreUE5eTZGNko2a201N00tbWFGSXY1TjIwTmRHSFloaER5WjBJdlh0cTRNOVpOYjNfV1NzWnVBUVBSUVJ0VzVvaWlFTHpYeVVDNUlEVGVXZjMwaC1fSlRIUWY3aExGQXBHR2FPaURZTllkRk9JWFh0X1BfbDAzcXFIaEw4NkpjbkhUald0RDZMZmd0UlAwb3ZVbXZ3cWFaVzg2cEFCelltZVVhMWhoVEhJQkRvSnVJdy03U3hSZlRMLTJv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-19T11:00:35.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Cadeaukaarten al weken niet verkrijgbaar: ‘Het duurt veel langer dan gedacht’",
-    "normalized": "cadeaukaarten al weken niet verkrijgbaar het duurt veel langer dan gedacht",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS2s5YnBxYnl3OVdJRWRVbWlrdzJuTm0tUUh0LVQ3c1pycmdUbG0yTW9tOUhYLXFqRHlPUndjSEV5NVRzYVhIZDg5M2dNN1lNaFZWUXY0LTJRSmQyMFp3ekNvWmJLRGxLMWI0ZXZXelVYcU1Na19VbU55RGhfREpwMDVPemVDT25qcWUtel84UjFRc0VraW9zOGRlaG1qNTBsQTBXekljNWtENDNTaXJBODdhMXNnQWZPZ1NF?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-19T11:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3187,27 +3205,9 @@
     "foto": ""
    },
    {
-    "titel": "Dronken bestuurder (78) veroorzaakt ongeluk en rijdt zich vast in bussluis",
-    "normalized": "dronken bestuurder 78 veroorzaakt ongeluk en rijdt zich vast in bussluis",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRE8yUE9qLWdtNmtUdFFWRnBVQTNsMTVGWWRMN1VXQktIaWRrTlFSdUZDTTVwNzIwZ1BnU254RW1GcDN2YVVodGxkaXlaVEZ5VEtNbXdwemNIYXRZUkU5TEtyeU1hc1JHbHFfclN6OGp0bWRldDJOUkd2cThaMFdKaU1DSnBkU2UwRGU3ZHVnUlhEVlRwYVNVR1VyVkx0eXMzZE9UYjJtM1BNcDBic0N5ZW5tS3JtOVE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T17:06:52.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Voorzichtig applaus na betoog tegen komst verslaafdenopvang: ‘Realiseren jullie de impact van deze plannen?’",
     "normalized": "voorzichtig applaus na betoog tegen komst verslaafdenopvang realiseren jullie de impact van deze plannen",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTmlQa0RGNzQyNXh0OWlodjZFRjNCc2xTRmVRX0lKSVZYaXFBb3B3QlJldExjN3JnX0NNczV4cFZqYUdVMTl4WFBYTlRmT1pZSXBneHZINGpEM3ZucElsZThaMmdWZWstRVVidFZjcVp0SEI2bk0yOV80V0J0c1dia0VfYU1xU015U3A1RkoyWXpRcWFvVjJMVUlmdWlWanpadlJITXJTeFRMdVMwdkVkdnh5RWVrTVV6ZEZnWk4xYTNWb3FMQm85TENxc1hMWkNCT2xyMFhKSlFQaXFCeEZGRTJuVQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T17:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Inspraak over mogelijke opvang voor verslaafden begonnen: ‘Hoe kan de veiligheid gegarandeerd worden?’",
-    "normalized": "inspraak over mogelijke opvang voor verslaafden begonnen hoe kan de veiligheid gegarandeerd worden",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaWlxNjRlSmlnTi1XcHdqSzdBY0tmN0tua0JhekJuV3RncTBVS0pKb3luTlNrZDNQLWNSWTJCZm1LQXNuM3hqYXNSVlU2X3dQWDhPWWNqOERvSFVmbGpGbWpvRnBwSnk3RzJZQTdPbmVwY2xJWVBoeHIyLXVYVE5fVU5jTmtjX1pHVkVoUFZPbFVpLWdsaFkyUG5OREU2OWc0Y05QU1ZKT2NjM3I3c0JBSk1aVkhUWTN2cXNkd1BEOGw5cVRhZS15dzgwZ1dBWl9oRktDQmNJTnB2dW8?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T17:00:00.000Z",
     "bron": "Google Nieuws",
