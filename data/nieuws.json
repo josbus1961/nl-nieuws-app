@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-20T02:43:15.671Z",
+ "gegenereerd": "2026-12-20T03:08:46.691Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Aanhangers Netanyahu opnieuw de straat op in Israël, meerdere agenten gewond",
+    "normalized": "aanhangers netanyahu opnieuw de straat op in israel meerdere agenten gewond",
+    "link": "https://nos.nl/l/2644721",
+    "samenvatting": "Duizenden aanhangers van de voormalige Israëlische premier Netanyahu en van andere voormalige regeringspartijen zijn zaterdagavond de straat opgegaan in Israël. Ze blokkeerden een snelweg in Tel Aviv en gooiden stenen, vuurwerk en andere voorwerpen naar de politie. Zeker 29 agenten raakten gewond. M",
+    "datum": "2026-12-20T02:53:15.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/4/6/A/s/x/1L6xsAqq4kjc6hfzhUF4Vfs9N835kuncU1ULQFg/272x586x3504x1971-1024x576.webp"
+   },
    {
     "titel": "'Man opgepakt in Marokko voor aansturen aanval Overasselt'",
     "normalized": "man opgepakt in marokko voor aansturen aanval overasselt",
@@ -263,15 +272,6 @@
     "datum": "2026-12-19T18:56:25.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/11/05/ANP-574586616.jpg?itok=2moZPg6p&amp;offsetX=0&amp;offsetY=12&amp;cropWidth=1498&amp;cropHeight=842&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Nieuwe Franse protestdag verloopt grotendeels vreedzaam, enkele honderden arrestaties",
-    "normalized": "nieuwe franse protestdag verloopt grotendeels vreedzaam enkele honderden arrestaties",
-    "link": "https://nos.nl/l/2644690",
-    "samenvatting": "In Frankrijk zijn vandaag opnieuw tienduizenden mensen de straat op gegaan om te demonstreren tegen bezuinigingen en de hoge kosten van het levensonderhoud. Volgens het ministerie van Binnenlandse zaken waren er in heel Frankrijk 73.000 mensen op de been. Er waren zeker 70.000 agenten gemobiliseerd.",
-    "datum": "2026-12-19T18:48:26.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/J/7/4/T/p/NXTA9TGAtfzm6RQRhRdbAJdpGS8JKH3rqF2DMxj/8x89x3984x2241-1024x576.webp"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Aanhangers Netanyahu opnieuw de straat op in Israël, meerdere agenten gewond",
+    "normalized": "aanhangers netanyahu opnieuw de straat op in israel meerdere agenten gewond",
+    "link": "https://nos.nl/l/2644721",
+    "samenvatting": "Duizenden aanhangers van de voormalige Israëlische premier Netanyahu en van andere voormalige regeringspartijen zijn zaterdagavond de straat opgegaan in Israël. Ze blokkeerden een snelweg in Tel Aviv en gooiden stenen, vuurwerk en andere voorwerpen naar de politie. Zeker 29 agenten raakten gewond. M",
+    "datum": "2026-12-20T02:53:15.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/4/6/A/s/x/1L6xsAqq4kjc6hfzhUF4Vfs9N835kuncU1ULQFg/272x586x3504x1971-1024x576.webp"
+   },
+   {
     "titel": "Familie mag 'vermiste' ontdekkingsreiziger mogelijk weer bezoeken na Brits vonnis",
     "normalized": "familie mag vermiste ontdekkingsreiziger mogelijk weer bezoeken na brits vonnis",
     "link": "https://nos.nl/l/2644719",
@@ -807,15 +816,6 @@
     "datum": "2026-12-19T09:44:44.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/7/j/S/Y/z/bJGP9RFvaLJ2LLvGvU3zReZgULSZEStrAHSB1k1/1x35x1888x1062-1024x576.webp"
-   },
-   {
-    "titel": "Amerikaan vrij na dertig jaar in dodencel: executie werd negen keer uitgesteld",
-    "normalized": "amerikaan vrij na dertig jaar in dodencel executie werd negen keer uitgesteld",
-    "link": "https://www.nu.nl/buitenland/6420424/amerikaan-vrij-na-dertig-jaar-in-dodencel-executie-werd-negen-keer-uitgesteld.html",
-    "samenvatting": "Richard Glossip is vrijdag door de rechtbank in de Amerikaanse staat Oklahoma definitief vrijgelaten. De 63-jarige man werd in 1998 ter dood veroordeeld vanwege moord, maar hield altijd vol onschuldig te zijn. Zijn executie werd negen keer uitgesteld.",
-    "datum": "2026-12-19T09:42:33.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/8r2xmcqajya7_sqr256/1292/0/3305/3305/amerikaan-vrij-na-dertig-jaar-in-dodencel-executie-werd-negen-keer-uitgesteld.jpg"
    }
   ],
   "politiek": [
@@ -1914,16 +1914,7 @@
     "normalized": "d66 zeeland presenteert kandidatenlijst keizer lijsttrekker bij sp",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMW80QXdYVTZXOW53X3Y5TjFEQ1BiWFRVcXowbm1zYk5fa09tQUtYMkdZOHEyWXJMaGRkajRWWjN4c3Y3RW5CcUxMNTJBaHJ1Y3FiT0pJcVkwVkNnQ2Ftem01YnFtc0V0X0ZsaDZqNzFBanpEU2MxcjFLekxXUnItbUhJcXJDdG5zWEM2d1RsQWstMm4tSnFwV29NejZfZDhjVWI3cE1pUVFCc2xrUEhVMw?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-20T02:42:24.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Div Schilderijen Zuiderzee botters in Zeeland de meeste kwamen uit Urk",
-    "normalized": "div schilderijen zuiderzee botters in zeeland de meeste kwamen uit urk",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQVdCWERnMWVXNDgyak9YWGNFUS1vSFdvQ3VTcklRVm53bzh3TlBIbUlubGl4WDVyZTl6a3hkcExlR2gwSTNUXzkzY0JHUU5ycDlKUGFOTWVESlI4TlRndkN6dGhXVU9LQVpNLUNVSVpJMjEyU2hkTlZlaUc4dlROcjFvZFpJRWpEVjlLeEtnaHVGaF91N3dldmdiYldNc2xPQTJiZGtnN3J0anJya1U4R1FWMWZIOTg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-19T22:14:13.000Z",
+    "datum": "2026-12-20T03:07:40.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1982,11 +1973,11 @@
     "foto": ""
    },
    {
-    "titel": "Ook Ikea en Kamera Express waarschuwen voor hack",
-    "normalized": "ook ikea en kamera express waarschuwen voor hack",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNmNCcHpLNDR6RWF2R2lfTGRMN21lRmFUNzFQWE1OOWdwcFpnRGlleElVZFdDY1M3bzJ2ZXN2OW5RaTdKTmFPWjl5NXdrRFNKU3pEV2FPYTF6bGtsZDZFM0FXZjZhcE9rM0dScGh6cXZEVVZvM1pOM2lhX1Z2V2FrYl9CSFE2SDBZ?oc=5",
+    "titel": "Rijbewijs bestuurder ongeval Spui ingevorderd na rijden onder invloed",
+    "normalized": "rijbewijs bestuurder ongeval spui ingevorderd na rijden onder invloed",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGRsVmtKbW1wbmViMXQxMHJBZ1hHS0RFMXp5dWN0WHJOQVJwb1F4a09KVTZfWUJjVjhHYnZ1NHByVEx5M25QMGVPVW5QNEN2TGsxTERpYVpPN1hzNkpvdk5CaDZrMnBGem9NWkRjLUFkOVNTRXJCN3hQU3V6WXRBZWVQQXBTWnhvcE51a3ZiRUtiTmJfaVpWQjBSTXdGVFcwcFBUbm5oU29uN2Ez?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-19T12:51:11.000Z",
+    "datum": "2026-12-19T11:53:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2054,6 +2045,15 @@
     "foto": ""
    },
    {
+    "titel": "Slechts 4 jaren nog warmer dan 2026, mede door warmste zomer ooit",
+    "normalized": "slechts 4 jaren nog warmer dan 2026 mede door warmste zomer ooit",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd0V4TkdyZ3JRTDNyUkZMeG11NG53bUw0Z0JhSGJ4RXFsc0k1NDFfajF0bU1WMFEyamdCeXRSVkFBUnFxRUZwYTFfanlsSWhTZkUwXzZBZExIbVd6OVdJcjlaZDktc0NHMXhuQXVtMzhneERnV3FDUm1COElIYXFZM19JLVFldUZYenlKUW93eHp0LXJ5WThwcVZxejJHZw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-19T07:11:10.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Inzet traumahelikopter voor medische noodsituatie Kloosterzande",
     "normalized": "inzet traumahelikopter voor medische noodsituatie kloosterzande",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSHVPYzNCbU9qQkVzR01IM29uRi1mYmhrRGdCVjRlTXMxUnk5ZXJLbnl1M3dib0RrV2FWSndFeVZ5NjA2SC1fN3UyakJvTnRJQm8taGxQYXBZUVVKeUJkV25tWXJfVktjem9fZ2M4dVY0aGw0S0FFMDRxU3ZWSFBHS08wTE5jRUJ6M2dwbGMwWklyTmVBX21Odlo3Z3BZZm1Bb0V0YQ?oc=5",
@@ -2072,15 +2072,6 @@
     "foto": ""
    },
    {
-    "titel": "Auto belandt op zijn kop op het Spui in Axel",
-    "normalized": "auto belandt op zijn kop op het spui in axel",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM29sQ19MS2VScHZoaWEweWphaGxSYVh2VXlpckNtb2FpM2FpSmJqcU5kNWZJV2poTVMyWVZFc29UdkRtc0xGU1NnRGc4cjZlWG9fSTlpa21SRGppUF9DbmVONDNXeWh2eTF1dlhsR0J6dVlERGNDc1pOMmRzMk5ydU45bi1vM25GelVr?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-19T02:07:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Auto belandt op zijn kop op de Spuiweg in Spui, bestuurder onder invloed",
     "normalized": "auto belandt op zijn kop op de spuiweg in spui bestuurder onder invloed",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQemZSY08zbmgzbjFDV3FwRU5nZTVGbjVnSWZ5N0JtZ01JTC1MT0U0MWVZdzk3MkRaR20xR1FvNGtpSHJXWmxnaUFxVzZkcFNLNjdhY25CT2w5R1FPaF9VNmF0TERjTGZrU0Q3cTJZVHdtVHh5MXZGOUpVNFJfNzlMYThaN1ozRDVaT2JxME9uTTJXU2poMWM4RlA4Yl95dkV3R0RlQlhQYkZvU0FzbTlR?oc=5",
@@ -2090,11 +2081,11 @@
     "foto": ""
    },
    {
-    "titel": "Lars Joosse uit Kapelle overleden: doodsoorzaak en leeftijd",
-    "normalized": "lars joosse uit kapelle overleden doodsoorzaak en leeftijd",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbVlDaUVlNXV5WktQX01aeXk4TGpMQ3hQLWQxMEhNc0xSMlpJTU9qVURUWkxaX1JES1VGd0JMSFA5Zk1qTE81ODNBSGhEc0JPWllha1pUYmJwby0xWGszdVVYQzVFR2NudGsySDNZeXM4bEtJcy1XNE9mcVdVeWZwU3dabkZ1TVFuSDN2XzNIUEN5MzByYmlYb1Bibjc?oc=5",
+    "titel": "Auto belandt op zijn kop op het Spui in Axel",
+    "normalized": "auto belandt op zijn kop op het spui in axel",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM29sQ19MS2VScHZoaWEweWphaGxSYVh2VXlpckNtb2FpM2FpSmJqcU5kNWZJV2poTVMyWVZFc29UdkRtc0xGU1NnRGc4cjZlWG9fSTlpa21SRGppUF9DbmVONDNXeWh2eTF1dlhsR0J6dVlERGNDc1pOMmRzMk5ydU45bi1vM25GelVr?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-18T21:17:52.000Z",
+    "datum": "2026-12-19T02:07:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR3I4elhCVVMzUUNNM1o5Yld6UmlWakFZWjZaYlRsS0hjelZ4QUJpdjFYWG84elhVM2E1NXlQVnA2RUZwRUg4MEI4TTNfOGNDM0FGbkkyR01FWHNLWXVfbGwzSkhSb0oxR2pxdW5vMnNJbnZycmNyeUhxWk9weS1wQWZKWE4ya3l1UkwyaDJZTFdTNV83YkRCeldZMFJkYkE5aERZVFlCenFsZXBwQzlWek5iU2VpV1pLc2ZibkVhanZTbVdJM0Z1U0F4ampiU3c?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T15:40:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Zeeland 2050 gaat verder dan kerncentrales, zegt burgemeester Cees van den Bos: ‘Zeeland is sterker dan alleen dat’",
+    "normalized": "zeeland 2050 gaat verder dan kerncentrales zegt burgemeester cees van den bos zeeland is sterker dan alleen dat",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc3lwUGw1T1NINVFzeEVzMEdVMEtTcWZDdVU1eW5VNC15eTlacGpINF9oVFlaT1BNZGVhZlJvdHRHcFN3WUlJZ013XzlDWkdNNEJ1UTc0QzBzOEpqMTFMUEhVVExlZXRJNHdXaHZSSjFPWWluSkZ5LUVQdXJWREgxdGRfTEdwcDF2bGJZYU5FUlZvd0RXT0tVRGFobU9JRktfNUVxVGRqcXFHX2hlS3lZT3BqYlNReG1sUkdMSDFYRDZLeUlPZ0dMemQ4RllUQmVjc0phYzdTR2FMbnBoLVJZMTVCN3c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T15:23:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2973,7 +2973,7 @@
    {
     "titel": "Van wegafzettingen tot bouwprojecten: er gebeurt te veel in Roosendaal om alles bij te houden, maar Lotte’s AI-tool helpt een handje",
     "normalized": "van wegafzettingen tot bouwprojecten er gebeurt te veel in roosendaal om alles bij te houden maar lotte s ai tool helpt een handje",
-    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOV0ttckJCV0V3amwyeFhlT3R0NUxzMkRQUGRuSHNrd2VLcmdlWWlFZWRhSzBJZGNSd2szZWlROGVscU9EclZCWnZjbGR4c2pRRE9uWC12aDVobEVEenhMR3c2eVRzb0t1eVlyTzh3UWFoQjJmR2lLb0hnWWNTU2pMWHh1MkFoanVYcG9KakJzemhlakpKNmIxMGc2WGYwQkphS19qMEFSWWgwVWxfMTZDaXhPTVR4Y1NNSzc4ZnI4ODd5NlJqTTJhNktqeEtGaDU4OThGV0w2QU9xSWNVUGx1UFVJOGpoemp6SGVEX2dkMmprbzM0VXVONHlfc2tVUWQ0VjJvQ19B?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbkxlVDE5dktVTHFuSkZpSEpYSGc1bzBBM1NNeGJIY3RTRUhUZC15SVp1eDh5OWxqTTNpd05uZVV3T1QtdlgtOEJLaDE3U2JhV2w2dGtmU0I4WDRWTE5VLUNZT3Y1NUY5emdJYzRTTlAyLV84ZG5GeDBxRTdIZnliQzU1S3hLODE1d3U3NXBkdl9tOWtLVHk0RW1Wb3A0aXJTb29LY0ZEWG5ZWVBLNnQzUFdldEtDT3BHNlZtRjdlcHhGTlRYOENSR0diNXh1NzM3Um1MOTd3ZncyWFl5N2Q0SjBZcVBKTkF2TUhUR1E3SGtXcFQ1UGZHYkZSZVJ0QTdRZGk5Sw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-19T16:55:00.000Z",
     "bron": "Google Nieuws",
@@ -3036,7 +3036,7 @@
    {
     "titel": "Roosendaal zoekt uitweg om eigenaar Poolse supermarkt tóch 5 miljoen te betalen",
     "normalized": "roosendaal zoekt uitweg om eigenaar poolse supermarkt toch 5 miljoen te betalen",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZEVVdUxpbHRIU0JQRHdEM3pCV0JmVmY1WUJiVmxjaGhYRFd3bE1WblVvbzlUYVdJTmNXblA3SmtWX2JLbFBuel9KTVU3R2hnaWJYSHdkZlJWcUVOazJObDJmQzRGTDdUdmUwcTFtR1hsdktMdG5SRHhfaEJMUE8tUjdtWUxrY09fQ09GeTFBLVlhMHlvUjFJNjFjUV9oa0R3SHV5cnhnclhJdTFwUVFITnFpQVpfYWtvNU92S0txa2h4d1U?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnlXdjZaZFhLMno0X2NUVXpLZUdTa1ExWTFxSzJxWXM4MUFwYm9pRmh1anc2WjQ3ajFzVE1DWVVjLUxJTDltQUMxbnJlWXlEV2JMSFpzVlJyOGFveDdzVjI4YUNFVkxUXzdDV2Q0WHdENkZJY2JOc0t2VlpRdmNSaGdiNXY3aDUtUGJ1M3RvWHB1R2pBcEk2QlJqRjViQVVVMjFWOWhMRnh2dG9CSjVEd1Y3MUExdw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T16:19:00.000Z",
     "bron": "Google Nieuws",
@@ -3160,18 +3160,18 @@
     "foto": ""
    },
    {
-    "titel": "Bewoners Tolberg spreken zich uit tegen komst van verslaafdenopvang: ‘Handel alsof het je eigen kind is’",
-    "normalized": "bewoners tolberg spreken zich uit tegen komst van verslaafdenopvang handel alsof het je eigen kind is",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYlVoNTVpcE1jdGZMM1pzYXZ6UUVtU0dKck1VRmpVNm1iT0FlWEFnS0xpbGpSaXBOcTgyWjhmREduXzI0S3Q4RUsySW1wdjVvbnJ4UTdqbXdQUUtLYkk5LTBQeGs3YldsWFBVaGJLSHpvUlgxdlVnR0d5RlRUNHc1T0ltTjhLWGpRcXFMeXlGaFVFLTJ6cWI5X1dIbnR4QWMtT1hkZlJreXRLbGtTeXdUcFMwR254eklLb2JYb2EzQTRYNG83VlNxN3BISGczXzg?oc=5",
+    "titel": "Voorzichtig applaus na betoog tegen komst verslaafdenopvang: ‘Realiseren jullie de impact van deze plannen?’",
+    "normalized": "voorzichtig applaus na betoog tegen komst verslaafdenopvang realiseren jullie de impact van deze plannen",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTmlQa0RGNzQyNXh0OWlodjZFRjNCc2xTRmVRX0lKSVZYaXFBb3B3QlJldExjN3JnX0NNczV4cFZqYUdVMTl4WFBYTlRmT1pZSXBneHZINGpEM3ZucElsZThaMmdWZWstRVVidFZjcVp0SEI2bk0yOV80V0J0c1dia0VfYU1xU015U3A1RkoyWXpRcWFvVjJMVUlmdWlWanpadlJITXJTeFRMdVMwdkVkdnh5RWVrTVV6ZEZnWk4xYTNWb3FMQm85TENxc1hMWkNCT2xyMFhKSlFQaXFCeEZGRTJuVQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T17:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Voorzichtig applaus na betoog tegen komst verslaafdenopvang: ‘Realiseren jullie de impact van deze plannen?’",
-    "normalized": "voorzichtig applaus na betoog tegen komst verslaafdenopvang realiseren jullie de impact van deze plannen",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTmlQa0RGNzQyNXh0OWlodjZFRjNCc2xTRmVRX0lKSVZYaXFBb3B3QlJldExjN3JnX0NNczV4cFZqYUdVMTl4WFBYTlRmT1pZSXBneHZINGpEM3ZucElsZThaMmdWZWstRVVidFZjcVp0SEI2bk0yOV80V0J0c1dia0VfYU1xU015U3A1RkoyWXpRcWFvVjJMVUlmdWlWanpadlJITXJTeFRMdVMwdkVkdnh5RWVrTVV6ZEZnWk4xYTNWb3FMQm85TENxc1hMWkNCT2xyMFhKSlFQaXFCeEZGRTJuVQ?oc=5",
+    "titel": "Bewoners Tolberg spreken zich uit tegen komst van verslaafdenopvang: ‘Handel alsof het je eigen kind is’",
+    "normalized": "bewoners tolberg spreken zich uit tegen komst van verslaafdenopvang handel alsof het je eigen kind is",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYlVoNTVpcE1jdGZMM1pzYXZ6UUVtU0dKck1VRmpVNm1iT0FlWEFnS0xpbGpSaXBOcTgyWjhmREduXzI0S3Q4RUsySW1wdjVvbnJ4UTdqbXdQUUtLYkk5LTBQeGs3YldsWFBVaGJLSHpvUlgxdlVnR0d5RlRUNHc1T0ltTjhLWGpRcXFMeXlGaFVFLTJ6cWI5X1dIbnR4QWMtT1hkZlJreXRLbGtTeXdUcFMwR254eklLb2JYb2EzQTRYNG83VlNxN3BISGczXzg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T17:00:00.000Z",
     "bron": "Google Nieuws",
