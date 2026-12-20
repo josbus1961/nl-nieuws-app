@@ -1,8 +1,44 @@
 {
- "gegenereerd": "2026-12-20T12:03:35.214Z",
+ "gegenereerd": "2026-12-20T12:29:02.087Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "In Duitse bunkers liggen stapels met illegaal vuurwerk voor Nederlanders",
+    "normalized": "in duitse bunkers liggen stapels met illegaal vuurwerk voor nederlanders",
+    "link": "https://nos.nl/l/2644766",
+    "samenvatting": "Schuurtjes, oude bunkers en soms zelfs woongebouwen: illegale vuurwerkhandelaren in de Duitse deelstaat Noordrijn-Westfalen maken er al te graag gebruik van. Er liggen stapels explosieven opgeslagen die vermoedelijk bestemd zijn voor Nederland. Dit jaar werd alleen al in maart zo'n 20 ton vuurwerk o",
+    "datum": "2026-12-20T12:26:22.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/5/6/R/B/K/BTRoTyQfxcKUKWhDArX9Tzc7hVHXtSmpQCAFUVX/8x119x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Guido Weijers vond 2026 een 'mislukt' jaar",
+    "normalized": "guido weijers vond 2026 een mislukt jaar",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671622/guido-weijers-vond-2026-een-mislukt-jaar",
+    "samenvatting": "Guido Weijers bestempelt het afgelopen jaar als \"mislukt\". De cabaretier had zich voorgenomen om een jaar vrij te nemen, maar dat is totaal niet gelukt.",
+    "datum": "2026-12-20T12:26:14.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226060-1.jpg?itok=51I1h-UE&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Kerstdagen worden uitzonderlijk warm: temperatuur rond de 10 graden",
+    "normalized": "kerstdagen worden uitzonderlijk warm temperatuur rond de 10 graden",
+    "link": "https://www.nu.nl/weerbericht/6420505/kerstdagen-worden-uitzonderlijk-warm-temperatuur-rond-de-10-graden.html",
+    "samenvatting": "De temperaturen zijn de komende dagen uitzonderlijk zacht. Ook met Kerst wordt het niet koud. Verder wordt het een bewolkte week, met hier en daar wat regen.",
+    "datum": "2026-12-20T12:18:01.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/bakx11kaqm5k_sqr256/562/0/3632/3632/kerstdagen-worden-uitzonderlijk-warm-temperatuur-rond-de-10-graden.jpg"
+   },
+   {
+    "titel": "Video | Monstergolven van 25 meter slaan op kust bij Portugese badplaats",
+    "normalized": "video monstergolven van 25 meter slaan op kust bij portugese badplaats",
+    "link": "https://www.nu.nl/333407/video/monstergolven-van-25-meter-slaan-op-kust-bij-portugese-badplaats.html",
+    "samenvatting": "",
+    "datum": "2026-12-20T12:07:53.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/v49xtksai8uz_sqr256/734/0/1080/1080/monstergolven-van-25-meter-slaan-op-kust-bij-portugese-badplaats.jpg"
+   },
    {
     "titel": "Van liefdesdrama tot vliegende spullen: de spraakmakende momenten van De Bondgenoten in 2026",
     "normalized": "van liefdesdrama tot vliegende spullen de spraakmakende momenten van de bondgenoten in 2026",
@@ -11,15 +47,6 @@
     "datum": "2026-12-20T12:01:28.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/15/roxy%2C%20robert%2C%20thomas%20en%20chess_0.jpg?itok=7VQDvY-C&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Van kapotgeslagen deuren tot seks in de kussenbox: dit was De Bondgenoten in 2026",
-    "normalized": "van kapotgeslagen deuren tot seks in de kussenbox dit was de bondgenoten in 2026",
-    "link": "https://www.rtl.nl/boulevard/video/video/ca7807ae-66c6-49e3-9c98-c4169b9cbaa8/van-kapotgeslagen-deuren-tot-seks-de",
-    "samenvatting": "Ook in 2026 was er in de loods van 'De Bondgenoten' weer genoeg te beleven. De deelnemers kwamen niet alleen voor de strijd om de hoofdprijs van 100.000 euro, maar zorgden ook buiten het spel om voor gespreksstof. RTL Boulevard blikt terug op de opvallende momenten van het afgelopen jaar.",
-    "datum": "2026-12-20T12:00:48.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=ca7807ae-66c6-49e3-9c98-c4169b9cbaa8"
    },
    {
     "titel": "Weinig hoop op overlevenden na mijnramp India: zeker 50 doden",
@@ -61,7 +88,7 @@
     "titel": "Iran verbiedt GTA VI vanwege geweld en naaktbeelden",
     "normalized": "iran verbiedt gta vi vanwege geweld en naaktbeelden",
     "link": "https://www.nu.nl/media/6420511/iran-verbiedt-gta-vi-vanwege-geweld-en-naaktbeelden.html",
-    "samenvatting": "Iran heeft het populaire spel GTA VI verboden. Volgens de lokale gamewaakhond is het spel te gewelddadig en zit er te veel naakt in.",
+    "samenvatting": "Iran heeft de populaire videogame GTA VI verboden. Volgens de Iraanse gamewaakhond is het spel te gewelddadig en zit er te veel naakt in.",
     "datum": "2026-12-20T11:32:30.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/7p7x2a9a7t16_sqr256/0/0/2160/2160/iran-verbiedt-gta-vi-vanwege-geweld-en-naaktbeelden.jpg"
@@ -103,13 +130,13 @@
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=c4e6f728-20dc-4534-bf3f-3ebc89978fa8"
    },
    {
-    "titel": "Live | Eredivisie | NEC-coach Schreuder in tranen bij eerbetoon voor moeder",
-    "normalized": "live eredivisie nec coach schreuder in tranen bij eerbetoon voor moeder",
-    "link": "https://www.nu.nl/voetbal/6420508/eredivisie-nec-coach-schreuder-in-tranen-bij-eerbetoon-voor-moeder.html",
-    "samenvatting": "Goedendag en welkom in dit liveblog. Hier hou ik, Suus ten Kate, je op de hoogte van de Eredivisie-wedstrijden van vandaag. Veel plezier!",
+    "titel": "Live | Eredivisie | NEC bij rust op voorsprong tegen tiental ADO, straks Feyenoord",
+    "normalized": "live eredivisie nec bij rust op voorsprong tegen tiental ado straks feyenoord",
+    "link": "https://www.nu.nl/voetbal/6420508/eredivisie-nec-bij-rust-op-voorsprong-tegen-tiental-ado-straks-feyenoord.html",
+    "samenvatting": "Goedendag en welkom in dit liveblog. Hier houden we je op de hoogte van de Eredivisie-wedstrijden van vandaag. Veel plezier!",
     "datum": "2026-12-20T11:01:19.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/l0txtoiazef5_sqr256/572/0/2366/2366/eredivisie-nec-coach-schreuder-in-tranen-bij-eerbetoon-voor-moeder.jpg"
+    "foto": "https://images.nu.nl/m/hz0xqm1afp18_sqr256/564/0/2366/2366/eredivisie-nec-bij-rust-op-voorsprong-tegen-tiental-ado-straks-feyenoord.jpg"
    },
    {
     "titel": "Online hulp voor vve's die worstelen met verduurzaming",
@@ -173,15 +200,6 @@
     "datum": "2026-12-20T10:30:29.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=408709fc-a45f-45e6-b215-d8775a554623"
-   },
-   {
-    "titel": "Video | Israëlische agenten bebloed na bekogelingen tijdens protesten",
-    "normalized": "video israelische agenten bebloed na bekogelingen tijdens protesten",
-    "link": "https://www.nu.nl/333404/video/israelische-agenten-met-bebloede-gezichten-na-bekogelingen-tijdens-protesten.html",
-    "samenvatting": "",
-    "datum": "2026-12-20T10:22:34.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/2w5xh17a6kq0_sqr256/659/0/1080/1080/israelische-agenten-met-bebloede-gezichten-na-bekogelingen-tijdens-protesten.jpg"
    },
    {
     "titel": "Kerk wordt weer aantrekkelijk voor jongeren: 'Toekomst is minder rooskleurig'",
@@ -254,27 +272,18 @@
     "datum": "2026-12-20T09:35:01.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=9840cc8f-e903-4198-af8d-b7735f58fa78"
-   },
-   {
-    "titel": "Van servetten tot kaarsen: zo creëer je de ultieme kerstsfeer aan tafel",
-    "normalized": "van servetten tot kaarsen zo creeer je de ultieme kerstsfeer aan tafel",
-    "link": "https://www.rtl.nl/boulevard/video/93a472a3-a09b-4252-b868-bcd4cfbafdd8/van-servetten-tot-kaarsen-zo-creeer-je-de",
-    "samenvatting": "Komende week is het al zo ver: kerst. Die dagen draaien natuurlijk om gezelligheid en samenzijn, maar zeer zeker ook om eten. Bij dat uitgebreide tafelen hoort dan ook een perfecte kersttafel.",
-    "datum": "2026-12-20T09:30:45.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=93a472a3-a09b-4252-b868-bcd4cfbafdd8"
-   },
-   {
-    "titel": "Amerikaanse vicepresident uitgejoeld tijdens speech voor jonge Republikeinen",
-    "normalized": "amerikaanse vicepresident uitgejoeld tijdens speech voor jonge republikeinen",
-    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5671602/jd-vance-uitgejoeld-phoenix-republikeinen",
-    "samenvatting": "Een toespraak van de Amerikaanse vicepresident JD Vance in Phoenix is erg onrustig verlopen. Vance werd onderbroken door toeschouwers die 'nooit Vance' en 'stop de oorlog' riepen.",
-    "datum": "2026-12-20T09:17:17.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/20/ANP%20VANCE%20TOESPRAAK%20%281%29.jpeg?itok=_9UMk-JE&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Kerstdagen worden uitzonderlijk warm: temperatuur rond de 10 graden",
+    "normalized": "kerstdagen worden uitzonderlijk warm temperatuur rond de 10 graden",
+    "link": "https://www.nu.nl/weerbericht/6420505/kerstdagen-worden-uitzonderlijk-warm-temperatuur-rond-de-10-graden.html",
+    "samenvatting": "De temperaturen zijn de komende dagen uitzonderlijk zacht. Ook met Kerst wordt het niet koud. Verder wordt het een bewolkte week, met hier en daar wat regen.",
+    "datum": "2026-12-20T12:18:01.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/bakx11kaqm5k_sqr256/562/0/3632/3632/kerstdagen-worden-uitzonderlijk-warm-temperatuur-rond-de-10-graden.jpg"
+   },
    {
     "titel": "Kerk wordt weer aantrekkelijk voor jongeren: 'Toekomst is minder rooskleurig'",
     "normalized": "kerk wordt weer aantrekkelijk voor jongeren toekomst is minder rooskleurig",
@@ -535,18 +544,27 @@
     "datum": "2026-12-18T15:38:04.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/B/W/c/y/5/cJQehwggQRU9Pqf4HLPRv1Q4JQ6px2QQAQVQtjK/8x421x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Man die fatale klap uitdeelde tijdens ruzie in rij voor kassa handelde uit noodweer",
-    "normalized": "man die fatale klap uitdeelde tijdens ruzie in rij voor kassa handelde uit noodweer",
-    "link": "https://www.nu.nl/binnenland/6420333/man-die-fatale-klap-uitdeelde-tijdens-ruzie-in-rij-voor-kassa-handelde-uit-noodweer.html",
-    "samenvatting": "Oussama T. is ontslagen van alle rechtsvervolging voor de dodelijke mishandeling in een Amsterdamse supermarkt in augustus 2025. Volgens het vonnis van de rechtbank was bij de mishandeling sprake van noodweer wegens een dreigende aanranding door het overleden slachtoffer.",
-    "datum": "2026-12-18T13:18:49.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/mycx63savox9_sqr256/2040/1366/2388/2388/man-die-fatale-klap-uitdeelde-tijdens-ruzie-in-rij-voor-kassa-handelde-uit-noodweer.jpg"
    }
   ],
   "buitenland": [
+   {
+    "titel": "In Duitse bunkers liggen stapels met illegaal vuurwerk voor Nederlanders",
+    "normalized": "in duitse bunkers liggen stapels met illegaal vuurwerk voor nederlanders",
+    "link": "https://nos.nl/l/2644766",
+    "samenvatting": "Schuurtjes, oude bunkers en soms zelfs woongebouwen: illegale vuurwerkhandelaren in de Duitse deelstaat Noordrijn-Westfalen maken er al te graag gebruik van. Er liggen stapels explosieven opgeslagen die vermoedelijk bestemd zijn voor Nederland. Dit jaar werd alleen al in maart zo'n 20 ton vuurwerk o",
+    "datum": "2026-12-20T12:26:22.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/5/6/R/B/K/BTRoTyQfxcKUKWhDArX9Tzc7hVHXtSmpQCAFUVX/8x119x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Franse winkeliers klagen over afname winkelend publiek door protesten",
+    "normalized": "franse winkeliers klagen over afname winkelend publiek door protesten",
+    "link": "https://www.nu.nl/economie/6420514/franse-winkeliers-klagen-over-afname-winkelend-publiek-door-protesten.html",
+    "samenvatting": "Franse winkeliers klagen over forse financiële schade door de aanhoudende protesten. Volgens hen was er de laatste zaterdag voor Kerstmis, een belangrijke verkoopdag voor winkeliers, slechts de helft van het aantal normale bezoekers in de stadscentra.",
+    "datum": "2026-12-20T12:16:27.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ez1x0x2a1slb_sqr256/909/0/2772/2772/franse-winkeliers-klagen-over-afname-winkelend-publiek-door-protesten.jpg"
+   },
    {
     "titel": "Iran verbiedt GTA VI vanwege geweld en naaktbeelden",
     "normalized": "iran verbiedt gta vi vanwege geweld en naaktbeelden",
@@ -798,24 +816,6 @@
     "datum": "2026-12-19T15:56:11.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/8/N/R/x/z/hCKnQtenbZ9SjQ6F5Cc6iZA62sPkzt37upHNRK2/2x302x896x504-896x504.webp"
-   },
-   {
-    "titel": "Belgisch postplatform Bpost gehackt, PostNL neemt deel service over",
-    "normalized": "belgisch postplatform bpost gehackt postnl neemt deel service over",
-    "link": "https://nos.nl/l/2644654",
-    "samenvatting": "Het Belgische postbedrijf Bpost is gehackt. Daardoor kunnen veel webshops in België op dit moment geen verzendlabels maken. Dat zegt een woordvoerder van Bpost tegen persbureau ANP. De webshop van het postbedrijf en het platform om postkaartjes te maken zijn ook niet beschikbaar. 'Onbevoegden toegan",
-    "datum": "2026-12-19T15:32:20.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/B/m/T/D/e/N4FcUDi31TwNUtjNCUH1FiP1ezsvMUBc7E7qzQ9/8x212x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Smokkelballonnen met sigaretten raken geparkeerd Ryanair-vliegtuig in Litouwen",
-    "normalized": "smokkelballonnen met sigaretten raken geparkeerd ryanair vliegtuig in litouwen",
-    "link": "https://nos.nl/l/2644652",
-    "samenvatting": "Smokkelballonnen met meer dan 3000 pakjes sigaretten hebben een geparkeerd vliegtuig van Ryanair geraakt in Litouwen. Het toestel stond op het vliegveld van Kaunas. Een ander vliegtuig moest de landing uitstellen door de verstoring. Smokkelaars gebruiken de ballonnen om sigaretten het land in te kri",
-    "datum": "2026-12-19T15:28:36.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/7/C/G/5/M/nuaDWknKnFHTkT8YqUCyBoU2hAYuWqD1wut7U99/8x110x3984x2241-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1002,6 +1002,15 @@
   ],
   "economie": [
    {
+    "titel": "Franse winkeliers klagen over afname winkelend publiek door protesten",
+    "normalized": "franse winkeliers klagen over afname winkelend publiek door protesten",
+    "link": "https://www.nu.nl/economie/6420514/franse-winkeliers-klagen-over-afname-winkelend-publiek-door-protesten.html",
+    "samenvatting": "Franse winkeliers klagen over forse financiële schade door de aanhoudende protesten. Volgens hen was er de laatste zaterdag voor Kerstmis, een belangrijke verkoopdag voor winkeliers, slechts de helft van het aantal normale bezoekers in de stadscentra.",
+    "datum": "2026-12-20T12:16:27.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ez1x0x2a1slb_sqr256/909/0/2772/2772/franse-winkeliers-klagen-over-afname-winkelend-publiek-door-protesten.jpg"
+   },
+   {
     "titel": "De broeikas | Hoe ziet een duurzame wereld eruit? Voor veel opties zijn we blind",
     "normalized": "de broeikas hoe ziet een duurzame wereld eruit voor veel opties zijn we blind",
     "link": "https://www.nu.nl/klimaat/6420309/hoe-ziet-een-duurzame-wereld-eruit-voor-veel-opties-zijn-we-blind.html",
@@ -1018,6 +1027,15 @@
     "datum": "2026-12-20T06:06:37.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/H/n/m/F/R/PdUmCC7hUFDmS8wHGihsw4UmJaGVbXpboGTeuxW/8x213x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Zelfs droomboeren van het kabinet worstelen met nieuwe stikstofeisen",
+    "normalized": "zelfs droomboeren van het kabinet worstelen met nieuwe stikstofeisen",
+    "link": "https://www.nu.nl/job-van-der-plicht/6419444/zelfs-droomboeren-van-het-kabinet-worstelen-met-nieuwe-stikstofeisen.html",
+    "samenvatting": "Opnieuw kregen boeren dit jaar een ingrijpend maatregelenpakket voorgeschoteld. Zelfs boeren die werken zoals de overheid graag ziet, dreigen hard te worden geraakt. Richard Pieterse, een biologische boer uit Overijssel, vertelt erover. \"Ik vraag me echt af of de overheid zelf weet wat ze willen.\"",
+    "datum": "2026-12-20T04:01:20.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/3zpx5ojah1jw_sqr256/650/0/1080/1080/zelfs-droomboeren-van-het-kabinet-worstelen-met-nieuwe-stikstofeisen.jpg"
    },
    {
     "titel": "Nog geen nieuw contract UMCG en verzekeraar Menzis, partijen praten verder",
@@ -1252,27 +1270,18 @@
     "datum": "2026-12-18T04:58:23.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/e58x1w2aqhnf_sqr256/114/0/3098/3098/tweede-kamer-stemt-in-met-inkomensafhankelijke-bijdrage-voor-hulp-aan-huis.jpg"
-   },
-   {
-    "titel": "Nike worstelt om zijn populariteit terug te winnen",
-    "normalized": "nike worstelt om zijn populariteit terug te winnen",
-    "link": "https://www.nu.nl/economie/6420281/nike-worstelt-om-zijn-populariteit-terug-te-winnen.html",
-    "samenvatting": "Sportkleding- en sneakerbedrijf Nike heeft in het afgelopen kwartaal opnieuw te maken gehad met een daling van de omzet en winst. De omzet zakte in het tweede kwartaal van het gebroken boekjaar met 11 procent, terwijl de winst 31 procent lager uitviel.",
-    "datum": "2026-12-17T22:03:22.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ls2xch8aqkxr_sqr256/298/1/695/695/nike-worstelt-om-zijn-populariteit-terug-te-winnen.jpg"
-   },
-   {
-    "titel": "Kamer steunt stikstofwet voor minder uitstoot in 2035, rechtse oppositie tegen",
-    "normalized": "kamer steunt stikstofwet voor minder uitstoot in 2035 rechtse oppositie tegen",
-    "link": "https://www.nu.nl/politiek/6420280/kamer-steunt-stikstofwet-voor-minder-uitstoot-in-2035-rechtse-oppositie-tegen.html",
-    "samenvatting": "De Tweede Kamer heeft ingestemd met de eerste stikstofwet van landbouwminister Jaimi van Essen, waarin de stikstofdoelen anders worden vastgelegd. De wet voorziet in een vermindering van de ammoniakuitstoot door de landbouw met 42 tot 46 procent in 2035.",
-    "datum": "2026-12-17T21:49:26.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/us6xb4zazz79_sqr256/170/0/682/682/kamer-steunt-stikstofwet-voor-minder-uitstoot-in-2035-rechtse-oppositie-tegen.jpg"
    }
   ],
   "sport": [
+   {
+    "titel": "De Graafschap wil na uitdelen stadionverboden in februari weer uitfans meenemen",
+    "normalized": "de graafschap wil na uitdelen stadionverboden in februari weer uitfans meenemen",
+    "link": "https://nos.nl/l/2644765",
+    "samenvatting": "De Graafschap wil vanaf begin februari weer supporters mee te nemen naar uitwedstrijden. De nummer elf van de eerste divisie had onlangs nog besloten om tot april geen uitfans meer mee te nemen. Dat besluit werd genomen na het blokkeren van de spelersbus begin vorige maand, waardoor het uitduel met ",
+    "datum": "2026-12-20T12:08:45.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/2/o/i/m/k/Z9pmKCgSvVfpfUtvsivvkZCsojfwj1api6AwSas/8x249x3984x2241-1024x576.webp"
+   },
    {
     "titel": "De Graafschap wil straf eigen fans verkorten na busblokkade: 'Samen vooruit'",
     "normalized": "de graafschap wil straf eigen fans verkorten na busblokkade samen vooruit",
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-19T17:28:18.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/cbwxrh2at3fy_sqr256/1602/149/3701/3701/az-buigt-achterstand-om-bij-excelsior-en-beeindigt-mindere-eredivisie-reeks.jpg"
-   },
-   {
-    "titel": "AZ sluit jaar af met overwinning bij Excelsior, eerste eredivisiegoal Kovács",
-    "normalized": "az sluit jaar af met overwinning bij excelsior eerste eredivisiegoal kovacs",
-    "link": "https://nos.nl/l/2644677",
-    "samenvatting": "Na drie wedstrijden zonder zege in de eredivisie heeft AZ het kalenderjaar afgesloten met een overwinning bij Excelsior. Mede dankzij de eerste eredivisiegoal van Bendegúz Kovács werd het 1-3. Coach Leeroy Echteld, terug van twee wedstrijden schorsing , koos voor de 19-jarige Kovács in de spits, ter",
-    "datum": "2026-12-19T17:22:42.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/6/1/F/Q/t/4ukW8Q8u8pxeogYzusVMyr7LipKXtT13qUVwBS1/3x147x3536x1989-1024x576.webp"
    }
   ],
   "cultuur": [
@@ -2182,8 +2182,8 @@
   ],
   "brabant": [
    {
-    "titel": "Omstreden loterij Serious Request gaat door, maar zonder parachutesprong",
-    "normalized": "omstreden loterij serious request gaat door maar zonder parachutesprong",
+    "titel": "&#39;Omstreden&#39; loterij Serious Request gaat door, maar zonder parachutesprong",
+    "normalized": "39 omstreden 39 loterij serious request gaat door maar zonder parachutesprong",
     "link": "https://www.omroepbrabant.nl/nieuws/6039933/omstreden-loterij-serious-request-gaat-door-maar-zonder-parachutesprong",
     "samenvatting": "De parachutesprong die het spectaculaire hoogtepunt moest worden van een inzamelingsactie voor 3FM Serious Request in Baarle gaat definitief niet door. Het weer gooit roet in het eten en twee parachutisten hebben zich ziek gemeld. De loterij, die eerder voor ophef zorgde vanwege de sponsoring door d",
     "datum": "2026-12-20T11:32:00.000Z",
@@ -2338,7 +2338,7 @@
     "titel": "Minderjarigen gewond bij steekpartij Den Bosch, man (69) aangehouden",
     "normalized": "minderjarigen gewond bij steekpartij den bosch man 69 aangehouden",
     "link": "https://www.omroepbrabant.nl/nieuws/6039893/minderjarigen-gewond-bij-steekpartij-den-bosch-man-69-aangehouden",
-    "samenvatting": "Twee minderjarige jongens zijn zaterdagmiddag zwaargewond geraakt bij een steekpartij aan de Nieuwe Hofstad in Den Bosch. Zij zouden elkaar hebben gestoken. Later werd een 69-jarige man aangehouden. Hij zou mogelijk ook betrokken zijn bij het conflict.&nbsp; &#xD;&#xA; De steekpartij vond plaats ron",
+    "samenvatting": "Twee minderjarige jongens zijn zaterdagmiddag zwaargewond geraakt bij een steekpartij aan de Nieuwe Hofstad in Den Bosch. Zij zouden elkaar hebben gestoken. Later werd een 69-jarige man aangehouden. Hij zou met geweld tussenbeide zijn gekomen. &#xD;&#xA; De steekpartij vond plaats rond halfzes. Een ",
     "datum": "2026-12-19T17:00:09.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzExMjctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1WdW93dmJqUksyTlV1UkJOdSUyQmRZNXBkNCUyQkQlMkY3ZU5yNlMxQTFtT3hxUlE4JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
@@ -3178,18 +3178,18 @@
     "foto": ""
    },
    {
-    "titel": "Bewoners Tolberg spreken zich uit tegen komst van verslaafdenopvang: ‘Handel alsof het je eigen kind is’",
-    "normalized": "bewoners tolberg spreken zich uit tegen komst van verslaafdenopvang handel alsof het je eigen kind is",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYlVoNTVpcE1jdGZMM1pzYXZ6UUVtU0dKck1VRmpVNm1iT0FlWEFnS0xpbGpSaXBOcTgyWjhmREduXzI0S3Q4RUsySW1wdjVvbnJ4UTdqbXdQUUtLYkk5LTBQeGs3YldsWFBVaGJLSHpvUlgxdlVnR0d5RlRUNHc1T0ltTjhLWGpRcXFMeXlGaFVFLTJ6cWI5X1dIbnR4QWMtT1hkZlJreXRLbGtTeXdUcFMwR254eklLb2JYb2EzQTRYNG83VlNxN3BISGczXzg?oc=5",
+    "titel": "Inspraak over mogelijke opvang voor verslaafden begonnen: ‘Hoe kan de veiligheid gegarandeerd worden?’",
+    "normalized": "inspraak over mogelijke opvang voor verslaafden begonnen hoe kan de veiligheid gegarandeerd worden",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaWlxNjRlSmlnTi1XcHdqSzdBY0tmN0tua0JhekJuV3RncTBVS0pKb3luTlNrZDNQLWNSWTJCZm1LQXNuM3hqYXNSVlU2X3dQWDhPWWNqOERvSFVmbGpGbWpvRnBwSnk3RzJZQTdPbmVwY2xJWVBoeHIyLXVYVE5fVU5jTmtjX1pHVkVoUFZPbFVpLWdsaFkyUG5OREU2OWc0Y05QU1ZKT2NjM3I3c0JBSk1aVkhUWTN2cXNkd1BEOGw5cVRhZS15dzgwZ1dBWl9oRktDQmNJTnB2dW8?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T17:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Inspraak over mogelijke opvang voor verslaafden begonnen: ‘Hoe kan de veiligheid gegarandeerd worden?’",
-    "normalized": "inspraak over mogelijke opvang voor verslaafden begonnen hoe kan de veiligheid gegarandeerd worden",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaWlxNjRlSmlnTi1XcHdqSzdBY0tmN0tua0JhekJuV3RncTBVS0pKb3luTlNrZDNQLWNSWTJCZm1LQXNuM3hqYXNSVlU2X3dQWDhPWWNqOERvSFVmbGpGbWpvRnBwSnk3RzJZQTdPbmVwY2xJWVBoeHIyLXVYVE5fVU5jTmtjX1pHVkVoUFZPbFVpLWdsaFkyUG5OREU2OWc0Y05QU1ZKT2NjM3I3c0JBSk1aVkhUWTN2cXNkd1BEOGw5cVRhZS15dzgwZ1dBWl9oRktDQmNJTnB2dW8?oc=5",
+    "titel": "Bewoners Tolberg spreken zich uit tegen komst van verslaafdenopvang: ‘Handel alsof het je eigen kind is’",
+    "normalized": "bewoners tolberg spreken zich uit tegen komst van verslaafdenopvang handel alsof het je eigen kind is",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYlVoNTVpcE1jdGZMM1pzYXZ6UUVtU0dKck1VRmpVNm1iT0FlWEFnS0xpbGpSaXBOcTgyWjhmREduXzI0S3Q4RUsySW1wdjVvbnJ4UTdqbXdQUUtLYkk5LTBQeGs3YldsWFBVaGJLSHpvUlgxdlVnR0d5RlRUNHc1T0ltTjhLWGpRcXFMeXlGaFVFLTJ6cWI5X1dIbnR4QWMtT1hkZlJreXRLbGtTeXdUcFMwR254eklLb2JYb2EzQTRYNG83VlNxN3BISGczXzg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T17:00:00.000Z",
     "bron": "Google Nieuws",
