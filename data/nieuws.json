@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-20T12:29:02.087Z",
+ "gegenereerd": "2026-12-20T12:54:29.316Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Olcay Gulsen stoort zich aan berichtgeving over kinderwens met Eelko van Kooten",
+    "normalized": "olcay gulsen stoort zich aan berichtgeving over kinderwens met eelko van kooten",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671623/olcay-gulsen-berichtgeving-kinderwens-eelko-van-kooten",
+    "samenvatting": "Olcay Gulsen (46) heeft in haar column voor LINDA. gereageerd op de berichtgeving rondom haar kinderwens met echtgenoot Eelko van Kooten (56). Een vraag over gezinsuitbreiding tijdens haar jaarlijkse kerstfeest leidde tot verschillende publicaties. Vooral de suggestie dat Olcay haar man zou hebben o",
+    "datum": "2026-12-20T12:54:09.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/12/WhatsApp%20Image%202026-12-12%20at%2010.34.59.jpeg?itok=tPKZi2VU&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1998&amp;cropHeight=1124&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
    {
     "titel": "In Duitse bunkers liggen stapels met illegaal vuurwerk voor Nederlanders",
     "normalized": "in duitse bunkers liggen stapels met illegaal vuurwerk voor nederlanders",
@@ -263,26 +272,17 @@
     "datum": "2026-12-20T09:46:01.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=334a0a0a-96ef-4dd7-956d-ff6be250c99f"
-   },
-   {
-    "titel": "De Gouden Kooi keert terug, maar is het nog wel van deze tijd?",
-    "normalized": "de gouden kooi keert terug maar is het nog wel van deze tijd",
-    "link": "https://www.rtl.nl/nieuws/editienl/video/9840cc8f-e903-4198-af8d-b7735f58fa78/de-gouden-kooi-keert-terug-maar-past-het",
-    "samenvatting": "Het programma De Gouden Kooi keert terug. Maar past een programma waarin deelnemers elkaar moeten wegpesten om een miljoen euro en een villa te winnen nog wel in deze tijd? Oud-deelnemer en winnaar Jaap Amesz waarschuwt nieuwe deelnemers voor de gevolgen.",
-    "datum": "2026-12-20T09:35:01.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=9840cc8f-e903-4198-af8d-b7735f58fa78"
    }
   ],
   "binnenland": [
    {
-    "titel": "Kerstdagen worden uitzonderlijk warm: temperatuur rond de 10 graden",
-    "normalized": "kerstdagen worden uitzonderlijk warm temperatuur rond de 10 graden",
-    "link": "https://www.nu.nl/weerbericht/6420505/kerstdagen-worden-uitzonderlijk-warm-temperatuur-rond-de-10-graden.html",
+    "titel": "Geen witte, maar wel een warme Kerst: temperatuur richting dubbele cijfers",
+    "normalized": "geen witte maar wel een warme kerst temperatuur richting dubbele cijfers",
+    "link": "https://www.nu.nl/weerbericht/6420505/geen-witte-maar-wel-een-warme-kerst-temperatuur-richting-dubbele-cijfers.html",
     "samenvatting": "De temperaturen zijn de komende dagen uitzonderlijk zacht. Ook met Kerst wordt het niet koud. Verder wordt het een bewolkte week, met hier en daar wat regen.",
     "datum": "2026-12-20T12:18:01.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/bakx11kaqm5k_sqr256/562/0/3632/3632/kerstdagen-worden-uitzonderlijk-warm-temperatuur-rond-de-10-graden.jpg"
+    "foto": "https://images.nu.nl/m/xkhxe6caqf2p_sqr256/2281/6/5498/5498/geen-witte-maar-wel-een-warme-kerst-temperatuur-richting-dubbele-cijfers.jpg"
    },
    {
     "titel": "Kerk wordt weer aantrekkelijk voor jongeren: 'Toekomst is minder rooskleurig'",
@@ -560,7 +560,7 @@
     "titel": "Franse winkeliers klagen over afname winkelend publiek door protesten",
     "normalized": "franse winkeliers klagen over afname winkelend publiek door protesten",
     "link": "https://www.nu.nl/economie/6420514/franse-winkeliers-klagen-over-afname-winkelend-publiek-door-protesten.html",
-    "samenvatting": "Franse winkeliers klagen over forse financiële schade door de aanhoudende protesten. Volgens hen was er de laatste zaterdag voor Kerstmis, een belangrijke verkoopdag voor winkeliers, slechts de helft van het aantal normale bezoekers in de stadscentra.",
+    "samenvatting": "Franse winkeliers klagen over forse financiële schade door de aanhoudende protesten in het land. Volgens hen was op de laatste zaterdag voor Kerstmis, een belangrijke verkoopdag voor winkeliers, slechts de helft van het aantal normale bezoekers in de stadscentra.",
     "datum": "2026-12-20T12:16:27.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/ez1x0x2a1slb_sqr256/909/0/2772/2772/franse-winkeliers-klagen-over-afname-winkelend-publiek-door-protesten.jpg"
@@ -1919,15 +1919,6 @@
     "foto": ""
    },
    {
-    "titel": "Honderden demonstranten lopen lichtjestocht tegen komst kerncentrales Biervliet",
-    "normalized": "honderden demonstranten lopen lichtjestocht tegen komst kerncentrales biervliet",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYmhPeWs5Y3FNQnpQZnlEcEFzTUtRaEJDSWd5NWx2TTN5MGxJeHlCWlJGTEY1NzdNWHQ0bWJ3bGw5RjY1V2dQV1poSl9lU3dlZmRCUl9LLXgzNUdiSUFiZ3ZmR0lSdWxRVmx2X0pHdVNiX1lUM3JId21EdWp4M09haC10V1dLTjI3Y1lFYkJiRFJET3RMbmNVOFA1VzRZRVB1THMzSjFhY091alp0VXJF?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-20T10:37:26.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Senaat VS blokkeert belangrijke defensiewet",
     "normalized": "senaat vs blokkeert belangrijke defensiewet",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR25HNEhVMGRUQ2l6bWtVc253WUdqSHdVVjU3LTRLb2dPakJZelZWclFjOUtmdnlpU3ZaY0JWOEswLXlEblgtRjRQZWItcnBabG9JRmVZd2V3ZXRHU3V6Nzl2QTJkLXhVeEI1VHA2eExBVm9TWG9ubk1HWXFEeVJ6U1pB?oc=5",
@@ -2108,15 +2099,6 @@
     "foto": ""
    },
    {
-    "titel": "'We zijn toch geen klaverjasclub?' Verbazing over lang kerstreces gemeenteraad Tholen",
-    "normalized": "we zijn toch geen klaverjasclub verbazing over lang kerstreces gemeenteraad tholen",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONFJlRkQ1UGRMenJSblZ5YVUxeVJ3bGZaWC13RmpDOUh3S09QUVdTZHJuNHJFNWMtU0pMNmtMZkNhOWxRd19ieEJZOVFvSTYzVTRJNmlYYS1XNUVrckx2RDZxTF9HbkZMaTJna2xveTdDUzhrSGJ4blBwOEIzNEZCWEdWbEZkelZSSGl4a3BTc0J6TUxGVUxRN2VuQmthSHc3SVNwWjhWemNLcHNmSFlPMXluY0MzWEtxVF9tODZuQVFUcFpQOFE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-19T12:27:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Rijbewijs bestuurder ongeval Spui ingevorderd na rijden onder invloed",
     "normalized": "rijbewijs bestuurder ongeval spui ingevorderd na rijden onder invloed",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGRsVmtKbW1wbmViMXQxMHJBZ1hHS0RFMXp5dWN0WHJOQVJwb1F4a09KVTZfWUJjVjhHYnZ1NHByVEx5M25QMGVPVW5QNEN2TGsxTERpYVpPN1hzNkpvdk5CaDZrMnBGem9NWkRjLUFkOVNTRXJCN3hQU3V6WXRBZWVQQXBTWnhvcE51a3ZiRUtiTmJfaVpWQjBSTXdGVFcwcFBUbm5oU29uN2Ez?oc=5",
@@ -2176,6 +2158,24 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcTM3eXpCa0pfWnVCUWJSSHFSMUkwR1RQR2tva2JIc1o0bmtVaHA0c1A3Ull5dlc0NmhPVW5BdWhQRmJCdV96N3Rja0Z3NWFXTU9EdXlibFR3U3ZGeXk5QjNkb211ODJsd1ZmZnp0QTQwdWFycmx4RHlPRzQ4Vmd1QzM0Z0hHb0ZqVWFoSy1mYy1KWGhnNnRTYkM5d2lpN3pKUjZlNzNKSlFOMjVyTFJzMnlGUzlBQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-19T05:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Auto belandt op zijn kop op de Spuiweg in Spui, bestuurder onder invloed",
+    "normalized": "auto belandt op zijn kop op de spuiweg in spui bestuurder onder invloed",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQemZSY08zbmgzbjFDV3FwRU5nZTVGbjVnSWZ5N0JtZ01JTC1MT0U0MWVZdzk3MkRaR20xR1FvNGtpSHJXWmxnaUFxVzZkcFNLNjdhY25CT2w5R1FPaF9VNmF0TERjTGZrU0Q3cTJZVHdtVHh5MXZGOUpVNFJfNzlMYThaN1ozRDVaT2JxME9uTTJXU2poMWM4RlA4Yl95dkV3R0RlQlhQYkZvU0FzbTlR?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-19T02:07:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Auto belandt op zijn kop op het Spui in Axel",
+    "normalized": "auto belandt op zijn kop op het spui in axel",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM29sQ19MS2VScHZoaWEweWphaGxSYVh2VXlpckNtb2FpM2FpSmJqcU5kNWZJV2poTVMyWVZFc29UdkRtc0xGU1NnRGc4cjZlWG9fSTlpa21SRGppUF9DbmVONDNXeWh2eTF1dlhsR0J6dVlERGNDc1pOMmRzMk5ydU45bi1vM25GelVr?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-19T02:07:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3079,9 +3079,18 @@
     "foto": ""
    },
    {
+    "titel": "Verkiezingen 2027: breng jouw politieke partij onder de aandacht in Roosendaal",
+    "normalized": "verkiezingen 2027 breng jouw politieke partij onder de aandacht in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTk1KbGlDb0JBd1kxVVgzdU5UOGVYS3ZCVVN0VC1uTzRsQ1U4ak50cW5YYTlPU19jR0taLWxyQ2ZmNlY1c0EzLURBMXdMUUtaZURyUzJxX2lCX0Q5bVdTRGlwUTBNVEpMOFVZQ25yV1hNOEVHSm4wa3dpZlpPdVJ2QmNkX0V0OXdhbWt0d0U1TmdPNnJyYUlJNGlQV3RUTGs0ZTRqQ2ljekpJRGRmQjZOS0c1S05Gdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T18:22:08.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Roosendaal zoekt uitweg om eigenaar Poolse supermarkt tóch 5 miljoen te betalen",
     "normalized": "roosendaal zoekt uitweg om eigenaar poolse supermarkt toch 5 miljoen te betalen",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZEVVdUxpbHRIU0JQRHdEM3pCV0JmVmY1WUJiVmxjaGhYRFd3bE1WblVvbzlUYVdJTmNXblA3SmtWX2JLbFBuel9KTVU3R2hnaWJYSHdkZlJWcUVOazJObDJmQzRGTDdUdmUwcTFtR1hsdktMdG5SRHhfaEJMUE8tUjdtWUxrY09fQ09GeTFBLVlhMHlvUjFJNjFjUV9oa0R3SHV5cnhnclhJdTFwUVFITnFpQVpfYWtvNU92S0txa2h4d1U?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUjE3c2d2bW5KNVBGaERmYTRWUVdSMHRDTVBFd0pmSGNUdGpSTTJVbVBhczFKREdBeklHb3lSTmgwYnludXVXcV9qY0FxcTFsMzRNcGRzeGhpdnZGaEt3cTNQWkoteWJyNkRtYlVIcFZIbkp1OE81WWhmNE9vOFBuVVk2ajJiUDJTUHZyWHZMZ0xDUmVRLThpN1REMTU3cEh0b2RJQllBcjUwdDRfS1RWaC1CVF9OWkE5c08zdTBfV1FNQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T16:19:00.000Z",
     "bron": "Google Nieuws",
@@ -3124,15 +3133,6 @@
     "foto": ""
    },
    {
-    "titel": "Musical over Dodger uit Oliver Twist komt naar Roosendaal",
-    "normalized": "musical over dodger uit oliver twist komt naar roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnBOU1NqdEtaQlJzRDZ4TUNUemdLY3JHRlVCSE81X1VScjJwUGlLZm5fLVFjeURsSnZuU1IyVVp6OHFHa0x6Q2VNME9WNXhZUWdKcWtzVjYwOFpIZlhkdWdOQUU5aENmU3hHTGs0WS16WWFCTzhpUjVaLVNxbENyanVfNmxpSzB1bkl1WEFfdTNCby04TXliU01rRHZUOFBYVGFNdw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T11:57:19.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Bianka Mennema (53) wil na negen jaar Bravis-bestuur weer als dokter voor mensen zorgen: ‘Dat heb ik gemist’",
     "normalized": "bianka mennema 53 wil na negen jaar bravis bestuur weer als dokter voor mensen zorgen dat heb ik gemist",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOelZTRWM2TmkzTnNSNU5sdW9UdmNleTdweVoyQUpKTU42WWpWMS11X3hRNkI3Y0ViZTVYNUl2Y2xPUFp2MWU2c1hXdUlZTGVzeXZ2RzZZV0JlQ1ptRThZbnFGN0tqSlFXOVdFWGFFcGxrUW1VR0FFTXN3LV9rak55SFhWZURIOXlqYlEtdGpTSXJtWTc5STZ6Tk1sR3pwMnp1eUU4cjQ1QUFLUl9pcjQxODJZc05VQmx6OXNOb3RIa2lIVlVhZ0hqRGllaDFyZmhiXzROQWVuRG1uNHJZSVlOSlNB?oc=5",
@@ -3156,6 +3156,15 @@
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNnlhRk00dkwzZmtHdFZfd3dqRjFhQWFoUlAtU2F6eEZRZ041ZGJVd29QRGxmUkFXQkgxV2pEdFhiU2h4NGk2TDFEdjZKZ3RvZWhjQmxxXzFQNks0M1U5YlFTelk1ODBUOTVOWDdhXzlkOURubGg4b2REMnoyZXRNeUZySjZMaVR2X1llZ1BYbWpKd3JTQU9jUkZyb2FyQkllb1N3NTctNGJPb3p0VmlMYVdVbUNTelhPNnFHZXd2dWdmMXM?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T05:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Zorgen en vragen van omwonenden over Domus-opvang in Roosendaal",
+    "normalized": "zorgen en vragen van omwonenden over domus opvang in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZzN2Vmtvb2VKa0lLVFlKUWI3dmxSdG5lckl3ZjI3bVhOQkdqMzR0emphU24wdk1DU1lpcTlwQmM5eXBRaWIydWVfaUQ1d3hjd1RZUDcwRDZxa05URVVCWDBQcThJQ0FjMlhOd19Cd2oxaXhGTXREOWxZXzkzSUtPUnhsTQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T22:03:01.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSXA5NlVVcjJYRjRrVDJZT2I5ZWhhWk02OS15c2JrSDEwSmNiczRRR1pTX0NHZmtFanRlSnVET0dkZlhoY3JuSzJqWmdjb1lELThONG4ya055ckdZSGhIRzVoeFMwYVhZR3RmOXkzS2R3a3ZGSl9iTTloMjkwUVlwdlpyU3JhUkU1c0FDQXFhS3JTYUZjY3gtRnhycDRqMUZYb3Z3cjJObk5mSTlNVEJtTDExd1N3UlBaOFlzdUdLbTkwRDRONlhzM1NuRE9zYjYwbFc3M1l3bnlSMnhVenA5aU45eGxyTUpwWnF1ZQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T16:34:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Geen extra maatregelen tegen verkeerschaos in Roosendaal",
-    "normalized": "geen extra maatregelen tegen verkeerschaos in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZlI3djkxX0pqNWVfTmJ0Nk5MMFBGaGFWOHlVTWhJc3dYLVFxczRjbnJfdDh3OFVuZHYzd3BjOF9nSGo3ZDFkUjE2Q0drYzczcm9Ub2hjWmRiUlJKOENINGxkTjliaVdabHF1Z19oM3A0UVM0QjN4aFItNU1oMzhzeFRYOF83SkF3QUdoa2c4dm9QbU54NkxmaGtfSWFFNXRmNHZJ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T16:02:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
