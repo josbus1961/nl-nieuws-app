@@ -1,22 +1,85 @@
 {
- "gegenereerd": "2026-12-20T18:00:34.488Z",
+ "gegenereerd": "2026-12-20T18:26:00.760Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
+    "titel": "Sigourney Weaver kijkt uit naar ceremonie Brits staatsburgerschap",
+    "normalized": "sigourney weaver kijkt uit naar ceremonie brits staatsburgerschap",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671674/sigourney-weaver-kijkt-uit-naar-ceremonie-brits-staatsburgerschap",
+    "samenvatting": "Sigourney Weaver kijkt ernaar uit om zich binnenkort officieel Brits staatsburger te mogen noemen. Dat zei de Amerikaanse actrice, dochter van een Britse moeder, zondag in het BBC Radio 4-programma Desert Island Discs.",
+    "datum": "2026-12-20T18:21:52.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226104-1.jpg?itok=V-BMSViQ&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Schade na sabotage op nieuwe spoorlijn tussen Drenthe en Duitsland hersteld",
+    "normalized": "schade na sabotage op nieuwe spoorlijn tussen drenthe en duitsland hersteld",
+    "link": "https://www.nu.nl/binnenland/6420538/schade-na-sabotage-op-nieuwe-spoorlijn-tussen-drenthe-en-duitsland-hersteld.html",
+    "samenvatting": "De treinen op de nieuwe spoorlijn tussen Coevorden en het Duitse Bad Bentheim rijden vanaf maandag volgens de dienstregeling. De schade op het Duitse deel van het traject is hersteld na de sabotage van vorige week.",
+    "datum": "2026-12-20T18:21:11.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/t2uxbicaodt0_sqr256/57/0/1365/1365/schade-na-sabotage-op-nieuwe-spoorlijn-tussen-drenthe-en-duitsland-hersteld.jpg"
+   },
+   {
+    "titel": "Winterkampioen PSV met verdediger Obispo tegen PEC Zwolle",
+    "normalized": "winterkampioen psv met verdediger obispo tegen pec zwolle",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671673/winterkampioen-psv-met-verdediger-obispo-tegen-pec-zwolle",
+    "samenvatting": "Koploper PSV begint de laatste wedstrijd voor de winterstop tegen PEC Zwolle met Armando Obispo in de basis. Hij neemt de plek over van de geblesseerde Yarek Gasiorowski. Verder staat Matěj Kovář weer onder de lat. De doelman stond zijn plek in het laatste bekerduel met Vitesse af aan Nick Olij.",
+    "datum": "2026-12-20T18:13:47.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226103-1.jpg?itok=OsQn7LPQ&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Gratis AI-assistent in WhatsApp: pas op met wat je deelt",
+    "normalized": "gratis ai assistent in whatsapp pas op met wat je deelt",
+    "link": "https://www.rtl.nl/nieuws/video/video/881c6fad-b94e-4929-8df3-ed87bc36f8c3/gratis-ai-assistent-whatsapp-pas-op-met-wat",
+    "samenvatting": "Het is klein, schattig en sinds kort te vinden in WhatsApp: Muse, de nieuwe AI-assistent van Meta. Die kan afspraken plannen, mails versturen en zelfs aankopen doen. Maar daarvoor moet je wel toegang geven tot behoorlijk wat persoonlijke gegevens. En dat roept vragen op over je privacy.",
+    "datum": "2026-12-20T18:11:24.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=881c6fad-b94e-4929-8df3-ed87bc36f8c3"
+   },
+   {
+    "titel": "Malediven wil Britse eilandengroep claimen die aan Mauritius wordt overgedragen",
+    "normalized": "malediven wil britse eilandengroep claimen die aan mauritius wordt overgedragen",
+    "link": "https://www.nu.nl/buitenland/6420533/malediven-wil-britse-eilandengroep-claimen-die-aan-mauritius-wordt-overgedragen.html",
+    "samenvatting": "De Malediven hebben documenten vrijgegeven die zouden aantonen dat ze een historische aanspraak maken op de Chagos-eilanden. De eilanden horen sinds 1965 bij het Verenigd Koninkrijk, maar de Britten wilden de eilanden overdragen aan Mauritius.",
+    "datum": "2026-12-20T18:08:16.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ypzxmflaus3x_sqr256/553/1/862/862/malediven-wil-britse-eilandengroep-claimen-die-aan-mauritius-wordt-overgedragen.jpg"
+   },
+   {
+    "titel": "DJ Andrew Taggart krijgt drone tegen hoofd bij optreden",
+    "normalized": "dj andrew taggart krijgt drone tegen hoofd bij optreden",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671671/dj-andrew-taggart-krijgt-drone-tegen-hoofd-bij-optreden",
+    "samenvatting": "Andrew Taggart, bekend van het dj-duo The Chainsmokers, heeft tijdens een optreden op het Indian Sneaker Festival in de Indiase stad Delhi een drone tegen zijn hoofd gekregen. De dj's delen beelden van het incident op Instagram.",
+    "datum": "2026-12-20T18:07:05.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226102-1.jpg?itok=WGH_JPd9&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Maastricht krijgt herdenkingsmonument voor zwarte Amerikaanse WO II-soldaten",
+    "normalized": "maastricht krijgt herdenkingsmonument voor zwarte amerikaanse wo ii soldaten",
+    "link": "https://nos.nl/l/2644811",
+    "samenvatting": "Het verwachte herdenkingsmonument voor zwarte soldaten die hebben geholpen bij de bevrijding van Nederland in de Tweede Wereldoorlog, komt in Maastricht. L1 Nieuws meldt dat er behoefte was aan zo'n monument nadat vorig jaar panelen over zwarte soldaten in Margraten zonder opgaaf van reden waren weg",
+    "datum": "2026-12-20T18:02:15.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/D/T/C/r/K/kKJUndwWVWhhVzXqGsR9omTPWgGft3dB114HjBf/8x263x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "René Froger pakt het zingen voorzichtig weer op: 'Ging redelijk oké'",
     "normalized": "rene froger pakt het zingen voorzichtig weer op ging redelijk oke",
-    "link": "https://www.rtl.nl/boulevard/video/video/d0f4b312-761a-429c-be81-bf33b46d3bd2/rene-froger-pakt-het-zingen-voorzichtig",
+    "link": "https://www.rtl.nl/boulevard/video/d0f4b312-761a-429c-be81-bf33b46d3bd2/rene-froger-pakt-het-zingen-voorzichtig-weer",
     "samenvatting": "2026 zit er bijna op en René Froger (66) zal daar niet rouwig om zijn. De zanger kreeg dit jaar de diagnose van een auto-immuunziekte en belandde bovendien midden in de soap rond de Toppers. In gesprek met RTL Boulevard blikt hij terug op een roerig jaar, waarin hij soms opnieuw moest uitvinden wat ",
     "datum": "2026-12-20T17:55:44.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=d0f4b312-761a-429c-be81-bf33b46d3bd2"
    },
    {
-    "titel": "Ajax als wisselvallige nummer 2 van de Eredivisie winterstop in",
+    "titel": "Ajax als wisselvallige nummer 2 van de eredivisie winterstop in",
     "normalized": "ajax als wisselvallige nummer 2 van de eredivisie winterstop in",
     "link": "https://www.rtl.nl/nieuws/sport/artikel/5671669/ajax-als-wisselvallige-nummer-2-van-de-eredivisie-winterstop",
-    "samenvatting": "Ajax gaat als de nummer 2 van de Eredivisie de winterstop in. Het elftal van trainer Míchel Sánchez kende een wisselvallige eerste helft van het seizoen waarin de resultaten aan de verwachtingen voldeden, maar het aan echt overtuigende optredens ontbrak. Wat dat betreft stond het doelpuntloze gelijk",
+    "samenvatting": "Ajax heeft de laatste wedstrijd van de eerste seizoenshelft met 0-0 gelijkgespeeld tegen Go Ahead Eagles. Het elftal van coach Míchel Sánchez kwam in Deventer dit seizoen voor het eerst in de competitie zelf niet tot scoren.",
     "datum": "2026-12-20T17:52:49.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226099-1.jpg?itok=CEokztdM&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
@@ -37,7 +100,7 @@
     "samenvatting": "Ajax heeft zondag in zijn laatste Eredivisie-duel voor de winterstop met 0-0 gelijkgespeeld tegen Go Ahead Eagles. Voor rust hield uitblinker Marc ter Stegen de Amsterdammers op de been, in de tweede helft ontsnapte Go Ahead meerdere keren.",
     "datum": "2026-12-20T17:39:40.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/9dlx5sjahara_sqr256/625/0/4000/4000/tiental-ajax-sluit-eerste-seizoenshelft-af-met-teleurstellend-gelijkspel-bij-go-ahead.jpg"
+    "foto": "https://images.nu.nl/m/c54x3m2ab5ij_sqr256/788/0/2362/2362/tiental-ajax-sluit-eerste-seizoenshelft-af-met-teleurstellend-gelijkspel-bij-go-ahead.jpg"
    },
    {
     "titel": "Dominique van de Kolk zag winst Sing With Me niet aankomen",
@@ -209,72 +272,27 @@
     "datum": "2026-12-20T15:21:16.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226083-1.jpg?itok=aV3LmlWf&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Zweedse hof deelt video van Silvia en kleinkinderen bij kerstboom",
-    "normalized": "zweedse hof deelt video van silvia en kleinkinderen bij kerstboom",
-    "link": "https://www.rtl.nl/boulevard/entertainment/artikel/5671645/zweedse-hof-deelt-video-van-silvia-en-kleinkinderen-bij",
-    "samenvatting": "Het Zweedse hof heeft op Instagram een video gedeeld waarop te zien is hoe koningin Silvia samen met haar kleinkinderen de kerstboom versiert in het Koninklijke Slot in Stockholm.",
-    "datum": "2026-12-20T15:18:05.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226081-1.jpg?itok=4L8L_hty&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Man in Berlijn opgepakt die mogelijk aanslag op kerstmarkt wilde plegen",
-    "normalized": "man in berlijn opgepakt die mogelijk aanslag op kerstmarkt wilde plegen",
-    "link": "https://nos.nl/l/2644784",
-    "samenvatting": "In de Duitse hoofdstad Berlijn is een 23-jarige man gearresteerd en preventief vastgezet. Hij wordt verdacht van het voorbereiden van een terroristische aanslag op een kerstmarkt. Volgens Duitse media is de verdachte een in Syrië geboren aanhanger van terreurorganisatie Islamitische Staat. Fayes F. ",
-    "datum": "2026-12-20T15:06:17.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/3/D/B/D/u/7NfrMqeBFbAC7jYkcQd2TzZKnkrv2HoDjdf1cHu/8x420x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Hirscher mist op reuzenslalom Alta Badia nipt tweede run",
-    "normalized": "hirscher mist op reuzenslalom alta badia nipt tweede run",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671643/hirscher-mist-op-reuzenslalom-alta-badia-nipt-tweede-run",
-    "samenvatting": "Skiër Marcel Hirscher (37) is bij zijn tweede optreden in de wereldbeker opnieuw niet verder gekomen dan de eerste run. De Oostenrijkse Nederlander klokte op de reuzenslalom van Alta Badia (Italië) 54,90 en dat was net niet genoeg om bij de eerste dertig te eindigen die ook de tweede manche mochten ",
-    "datum": "2026-12-20T15:04:34.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226080-1.jpg?itok=-3fW8UjV&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Ter Stegen aanvoerder van Ajax tegen de Eagles, Baas niet fit",
-    "normalized": "ter stegen aanvoerder van ajax tegen de eagles baas niet fit",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671641/ter-stegen-aanvoerder-van-ajax-tegen-de-eagles-baas-niet-fit",
-    "samenvatting": "Marc ter Stegen verdedigt als aanvoerder het doel van Ajax in het uitduel met Go Ahead Eagles. Davy Klaassen, de eerste captain van de Amsterdammers, zit op de bank.",
-    "datum": "2026-12-20T14:56:03.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226079-1.jpg?itok=ACtUudqZ&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Zat Rusland achter verwoesting munitiefabriek Servië? 'Zou escalatie zijn'",
-    "normalized": "zat rusland achter verwoesting munitiefabriek servie zou escalatie zijn",
-    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5671636/rusland-verdacht-sabotage-explosie-servie-wapenfabriek",
-    "samenvatting": "Ruim een week na de explosie in een wapenfabriek in Servië is nog steeds niet duidelijk wat er precies is gebeurd. De New York Times meldt dat Amerikaanse inlichtingendiensten denken dat Rusland erachter zat. Maar daadwerkelijk bewijs is er nog niet. ''Als dat bewezen kan worden, leven we in een and",
-    "datum": "2026-12-20T14:55:16.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/20/FOTO%20ONLINE%20ART%20explosie%20fabriek%20Servie.jpg?itok=zwRRaX18&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Emma Heesters 'eeuwig dankbaar' voor optreden Sunburn Festival: 'Was episch'",
-    "normalized": "emma heesters eeuwig dankbaar voor optreden sunburn festival was episch",
-    "link": "https://www.rtl.nl/boulevard/artikel/5671640/emma-heesters-eeuwig-dankbaar-voor-optreden-sunburn-festival",
-    "samenvatting": "Emma Heesters (30) is 'eeuwig dankbaar' voor haar optreden tijdens het Sunburn Festival in de Indiase stad Mumbai. 'Sunburn was episch!' schrijft de zangeres op Instagram. 'Wat een reis is het geweest.'",
-    "datum": "2026-12-20T14:54:56.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/11/12/ANP-572084684.jpg?itok=0n84Dy8j&amp;offsetX=0&amp;offsetY=53&amp;cropWidth=1997&amp;cropHeight=1123&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Twee jongeren aangehouden voor plannen aanslag op Frans partijkantoor",
-    "normalized": "twee jongeren aangehouden voor plannen aanslag op frans partijkantoor",
-    "link": "https://www.nu.nl/buitenland/6420526/twee-jongeren-aangehouden-voor-plannen-aanslag-op-frans-partijkantoor.html",
-    "samenvatting": "De Franse politie heeft twee jongeren opgepakt die plannen zouden hebben gehad om aanslagen te plegen op meerdere plekken. Het partijkantoor van de radicaal-linkse partij La France insoumise was een van de doelwitten.",
-    "datum": "2026-12-20T14:49:26.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/c6ixstva98d1_sqr256/227/0/1972/1972/twee-jongeren-aangehouden-voor-plannen-aanslag-op-frans-partijkantoor.jpg"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Schade na sabotage op nieuwe spoorlijn tussen Drenthe en Duitsland hersteld",
+    "normalized": "schade na sabotage op nieuwe spoorlijn tussen drenthe en duitsland hersteld",
+    "link": "https://www.nu.nl/binnenland/6420538/schade-na-sabotage-op-nieuwe-spoorlijn-tussen-drenthe-en-duitsland-hersteld.html",
+    "samenvatting": "De treinen op de nieuwe spoorlijn tussen Coevorden en het Duitse Bad Bentheim rijden vanaf maandag volgens de dienstregeling. De schade op het Duitse deel van het traject is hersteld na de sabotage van vorige week.",
+    "datum": "2026-12-20T18:21:11.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/t2uxbicaodt0_sqr256/57/0/1365/1365/schade-na-sabotage-op-nieuwe-spoorlijn-tussen-drenthe-en-duitsland-hersteld.jpg"
+   },
+   {
+    "titel": "Maastricht krijgt herdenkingsmonument voor zwarte Amerikaanse WO II-soldaten",
+    "normalized": "maastricht krijgt herdenkingsmonument voor zwarte amerikaanse wo ii soldaten",
+    "link": "https://nos.nl/l/2644811",
+    "samenvatting": "Het verwachte herdenkingsmonument voor zwarte soldaten die hebben geholpen bij de bevrijding van Nederland in de Tweede Wereldoorlog, komt in Maastricht. L1 Nieuws meldt dat er behoefte was aan zo'n monument nadat vorig jaar panelen over zwarte soldaten in Margraten zonder opgaaf van reden waren weg",
+    "datum": "2026-12-20T18:02:15.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/D/T/C/r/K/kKJUndwWVWhhVzXqGsR9omTPWgGft3dB114HjBf/8x263x3984x2241-1024x576.webp"
+   },
    {
     "titel": "Witte kerst? Het wordt de komende dagen juist warmer en regenachtig",
     "normalized": "witte kerst het wordt de komende dagen juist warmer en regenachtig",
@@ -526,27 +544,18 @@
     "datum": "2026-12-18T19:54:17.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/C/X/1/b/y/BWu2jf5R5Szh1YzGa9WKRcJkposXtmiipPXPVrF/8x119x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Datalek bij KNVB, apps van sportbonden lagen plat door cyberincident",
-    "normalized": "datalek bij knvb apps van sportbonden lagen plat door cyberincident",
-    "link": "https://nos.nl/l/2644556",
-    "samenvatting": "Een leverancier die de websites van de KNVB beheert is getroffen door \"een cyberincident\". Dat meldt de voetbalbond op zijn website . Het cyberincident heeft geleid tot een datalek bij de voetbalbond. Het is niet duidelijk welke gegevens op straat zijn beland en op welke schaal. De KNVB heeft 1,2 mi",
-    "datum": "2026-12-18T18:29:02.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/2/k/D/C/J/TBYDWevPXvav43DZMxbiXchgN2d3jCrRYf3VwZ7/8x212x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Zes jaar cel en tbs geëist tegen zedenverdachte: 'Zag vrouwen puur als voorwerp'",
-    "normalized": "zes jaar cel en tbs geeist tegen zedenverdachte zag vrouwen puur als voorwerp",
-    "link": "https://www.nu.nl/misdaad/6420369/zes-jaar-cel-en-tbs-geeist-tegen-zedenverdachte-zag-vrouwen-puur-als-voorwerp.html",
-    "samenvatting": "Het OM heeft zes jaar cel en tbs geëist tegen een 41-jarige man die terechtstaat voor een poging tot verkrachting in Diemen in 2025 en een verkrachting in Amsterdam-Zuidoost in 2017. Volgens de officier van justitie zag hij vrouwen \"puur als gebruiksvoorwerp\".",
-    "datum": "2026-12-18T15:56:06.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/9t2xxtlav03t_sqr256/1097/0/2362/2362/zes-jaar-cel-en-tbs-geeist-tegen-zedenverdachte-zag-vrouwen-puur-als-voorwerp.jpg"
    }
   ],
   "buitenland": [
+   {
+    "titel": "Malediven wil Britse eilandengroep claimen die aan Mauritius wordt overgedragen",
+    "normalized": "malediven wil britse eilandengroep claimen die aan mauritius wordt overgedragen",
+    "link": "https://www.nu.nl/buitenland/6420533/malediven-wil-britse-eilandengroep-claimen-die-aan-mauritius-wordt-overgedragen.html",
+    "samenvatting": "De Malediven hebben documenten vrijgegeven die zouden aantonen dat ze een historische aanspraak maken op de Chagos-eilanden. De eilanden horen sinds 1965 bij het Verenigd Koninkrijk, maar de Britten wilden de eilanden overdragen aan Mauritius.",
+    "datum": "2026-12-20T18:08:16.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ypzxmflaus3x_sqr256/553/1/862/862/malediven-wil-britse-eilandengroep-claimen-die-aan-mauritius-wordt-overgedragen.jpg"
+   },
    {
     "titel": "Prins William en gezin delen reeks nieuwe kerstfoto's, inclusief honden en kerstboom",
     "normalized": "prins william en gezin delen reeks nieuwe kerstfoto s inclusief honden en kerstboom",
@@ -807,15 +816,6 @@
     "datum": "2026-12-19T22:45:07.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/im3xjela19sk_sqr256/510/0/5126/5126/aanhangers-van-oud-premier-netanyahu-botsen-met-politie-in-tel-aviv.jpg"
-   },
-   {
-    "titel": "Russische geheime dienst in beeld als brein achter explosie in fabriek Servië",
-    "normalized": "russische geheime dienst in beeld als brein achter explosie in fabriek servie",
-    "link": "https://www.nu.nl/buitenland/6420490/russische-geheime-dienst-in-beeld-als-brein-achter-explosie-in-fabriek-servie.html",
-    "samenvatting": "De Russische geheime dienst GRU is verantwoordelijk voor de enorme ontploffing in een Servische explosievenfabriek vorige week zaterdag, meldt de Amerikaanse krant The New York Times . Bij de explosie kwamen zestien mensen om het leven.",
-    "datum": "2026-12-19T22:22:57.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/g66x426a881o_sqr256/554/0/3648/3648/russische-geheime-dienst-in-beeld-als-brein-achter-explosie-in-fabriek-servie.jpg"
    }
   ],
   "politiek": [
@@ -1001,6 +1001,15 @@
    }
   ],
   "economie": [
+   {
+    "titel": "Schade na sabotage op nieuwe spoorlijn tussen Drenthe en Duitsland hersteld",
+    "normalized": "schade na sabotage op nieuwe spoorlijn tussen drenthe en duitsland hersteld",
+    "link": "https://www.nu.nl/binnenland/6420538/schade-na-sabotage-op-nieuwe-spoorlijn-tussen-drenthe-en-duitsland-hersteld.html",
+    "samenvatting": "De treinen op de nieuwe spoorlijn tussen Coevorden en het Duitse Bad Bentheim rijden vanaf maandag volgens de dienstregeling. De schade op het Duitse deel van het traject is hersteld na de sabotage van vorige week.",
+    "datum": "2026-12-20T18:21:11.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/t2uxbicaodt0_sqr256/57/0/1365/1365/schade-na-sabotage-op-nieuwe-spoorlijn-tussen-drenthe-en-duitsland-hersteld.jpg"
+   },
    {
     "titel": "Air India-personeel verdacht van stelen vliegtuigonderdelen: 'Veiligheid in gevaar'",
     "normalized": "air india personeel verdacht van stelen vliegtuigonderdelen veiligheid in gevaar",
@@ -1261,18 +1270,18 @@
     "datum": "2026-12-18T07:57:03.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/4tsxsauawi4j_sqr256/1042/0/4000/4000/iraanse-economie-houdt-ondanks-oorlog-stand-maar-geld-raakt-op.jpg"
-   },
-   {
-    "titel": "Inkomen zzp'ers veel harder gestegen dan dat van werknemers",
-    "normalized": "inkomen zzp ers veel harder gestegen dan dat van werknemers",
-    "link": "https://www.nu.nl/economie/6420300/inkomen-zzpers-veel-harder-gestegen-dan-dat-van-werknemers.html",
-    "samenvatting": "Zzp'ers hebben hun inkomen de afgelopen vijftien jaar flink harder zien groeien dan mensen in loondienst. Toch gingen werknemers er op een ander financieel vlak juist veel sterker op vooruit: hun vermogen groeide veel harder.",
-    "datum": "2026-12-18T07:14:17.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ahgxaiyankd1_sqr256/151/0/4936/4936/inkomen-zzpers-veel-harder-gestegen-dan-dat-van-werknemers.jpg"
    }
   ],
   "sport": [
+   {
+    "titel": "Manchester United zakt naar laatste plek door nederlaag tegen koploper Arsenal",
+    "normalized": "manchester united zakt naar laatste plek door nederlaag tegen koploper arsenal",
+    "link": "https://www.nu.nl/voetbal/6420534/manchester-united-zakt-naar-laatste-plek-door-nederlaag-tegen-koploper-arsenal.html",
+    "samenvatting": "Manchester United heeft zondag een nieuwe klap gekregen. De gevallen topclub staat laatste in de Premier League na een nederlaag bij koploper Arsenal: 3-2. Toch was er een lichtpuntje voor de ploeg van trainer Mauricio Pochettino.",
+    "datum": "2026-12-20T18:24:36.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/c8oxlw7alrqy_sqr256/1300/0/2567/2567/manchester-united-zakt-naar-laatste-plek-door-nederlaag-tegen-koploper-arsenal.jpg"
+   },
    {
     "titel": "Uitblinkende doelman Ter Stegen redt punt voor tiental Ajax bij Go Ahead Eagles",
     "normalized": "uitblinkende doelman ter stegen redt punt voor tiental ajax bij go ahead eagles",
@@ -1289,7 +1298,7 @@
     "samenvatting": "Ajax heeft zondag in zijn laatste Eredivisie-duel voor de winterstop met 0-0 gelijkgespeeld tegen Go Ahead Eagles. Voor rust hield uitblinker Marc ter Stegen de Amsterdammers op de been, in de tweede helft ontsnapte Go Ahead meerdere keren.",
     "datum": "2026-12-20T17:39:40.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/9dlx5sjahara_sqr256/625/0/4000/4000/tiental-ajax-sluit-eerste-seizoenshelft-af-met-teleurstellend-gelijkspel-bij-go-ahead.jpg"
+    "foto": "https://images.nu.nl/m/c54x3m2ab5ij_sqr256/788/0/2362/2362/tiental-ajax-sluit-eerste-seizoenshelft-af-met-teleurstellend-gelijkspel-bij-go-ahead.jpg"
    },
    {
     "titel": "FC Twente Vrouwen sluit jaar af als koploper, Snoeijs scoort vijf keer voor Ajax",
@@ -1451,7 +1460,7 @@
     "samenvatting": "Goedendag en welkom in dit liveblog. Hier houden we je op de hoogte van de Eredivisie-wedstrijden van vandaag. Veel plezier!",
     "datum": "2026-12-20T11:01:19.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/iudxl0xa04j9_sqr256/633/0/2362/2362/eredivisie-ajax-baalt-na-puntenverlies-bij-go-ahead-straks-psv-pec.jpg"
+    "foto": "https://images.nu.nl/m/g8mx0ona2dtg_sqr256/657/0/2362/2362/eredivisie-ajax-baalt-na-puntenverlies-bij-go-ahead-straks-psv-pec.jpg"
    },
    {
     "titel": "Nederlandse judoka's met lege handen op slotdag World Masters",
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-19T22:02:54.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/5hlxt4vafsrv_sqr256/1196/0/2552/2552/fc-barcelona-zet-zegereeks-voort-ondanks-rode-kaart-voor-trap-in-gezicht.jpg"
-   },
-   {
-    "titel": "Heerenveen raakt zegereeks kwijt en besluit fraaie eerste seizoenshelft als derde",
-    "normalized": "heerenveen raakt zegereeks kwijt en besluit fraaie eerste seizoenshelft als derde",
-    "link": "https://www.nu.nl/voetbal/6420488/heerenveen-raakt-zegereeks-kwijt-en-besluit-fraaie-eerste-seizoenshelft-als-derde.html",
-    "samenvatting": "Sc Heerenveen heeft de sensationele eerste seizoenshelft zaterdag afgesloten met een doelpuntloos gelijkspel tegen FC Utrecht. Daardoor komt een fraaie zegereeks van de Friezen ten einde, maar ze gaan nog wel als derde de winterstop in.",
-    "datum": "2026-12-19T21:56:17.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/2hpxzazakosg_sqr256/700/68/1716/1716/heerenveen-raakt-zegereeks-kwijt-en-besluit-fraaie-eerste-seizoenshelft-als-derde.jpg"
    }
   ],
   "cultuur": [
@@ -2171,16 +2171,25 @@
     "foto": ""
    },
    {
-    "titel": "Het Zeeuwse Landschap: kerncentrales slecht nieuws voor natuur en landschap",
-    "normalized": "het zeeuwse landschap kerncentrales slecht nieuws voor natuur en landschap",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZURxM05VcDZWemF2dHg3M083WVhVRElmM0FadWxVYXFEeHVqZkVPcHY1M05BUmNKR0MwN01DUmU5UFV0cFd6QTI3M0NrMnFOTmUtTEluamkzbmllZXNJZVUyX1BMXzZzZ0FBYkZtb0dNQ3c4VDUxLUZySzFZZW1oVFItVnJnYml0WkVZb05iSkdlM3pYMlUydThVSm5zVDJ2VGhhMC1pSVppY2pxZU5UeURKUQ?oc=5",
+    "titel": "Waterschap: nieuwe inrichting Isabellaweg met fietsstroken in Zeeuws-Vlaanderen",
+    "normalized": "waterschap nieuwe inrichting isabellaweg met fietsstroken in zeeuws vlaanderen",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT0lRS2wwUGlCT0VLU0otelRJcWY4TTE0SkI5aEhMZktJR3ROVFR0TUR6YllEdWY3UmcyYlA2NWFwaWxuR1BDWU5lREU4NF9EaktObE1GY01ySEZOcUV5MWJDSFlmLWZwVVMycXdEZHhrUnBLUnZGbF9ua29MR0ttdUR0aEEyYktxMVJDYWFYcE95VndMbTdyX2RRSzJWYlJraWFzcG42LTBTT1hBb1o1MHE1eVN4bkxH?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-19T08:00:00.000Z",
+    "datum": "2026-12-19T07:38:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Vogelgriep slaat opnieuw toe, dit is wat je wil weten over het virus",
+    "normalized": "vogelgriep slaat opnieuw toe dit is wat je wil weten over het virus",
+    "link": "https://www.omroepbrabant.nl/nieuws/6039951/vogelgriep-slaat-opnieuw-toe-dit-is-wat-je-wil-weten-over-het-virus",
+    "samenvatting": "Op een kalkoenenbedrijf in Moergestel is zaterdag opnieuw vogelgriep ontdekt. 18.000 kalkoenen worden gedood om verspreiding te voorkomen. In dit artikel beantwoorden we vragen over vogelgriep.&nbsp; &#xD;&#xA; Wat is de vogelgriep? Vogelgriep is een zeer besmettelijk virus en komt bij bijna alle vo",
+    "datum": "2026-12-20T18:00:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzQ5MzE4ODItMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0lMkYzYzJYUEY4YVlobnVKems3U2clMkZ3Rml2WnJjc1htQiUyQnpBdU12Y0RDMllvJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
    {
     "titel": "Mieke verkoopt enorm huis vol herinneringen: &#39;Ons vader zou trots zijn&#39;",
     "normalized": "mieke verkoopt enorm huis vol herinneringen 39 ons vader zou trots zijn 39",
@@ -2378,15 +2387,6 @@
     "datum": "2026-12-19T17:00:09.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzExMjctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1WdW93dmJqUksyTlV1UkJOdSUyQmRZNXBkNCUyQkQlMkY3ZU5yNlMxQTFtT3hxUlE4JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Weer zijn stroomkabels doorgesneden van ijsbaan in Wouw: &#39;Levensgevaarlijk&#39;",
-    "normalized": "weer zijn stroomkabels doorgesneden van ijsbaan in wouw 39 levensgevaarlijk 39",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039882/weer-zijn-stroomkabels-doorgesneden-van-ijsbaan-in-wouw-levensgevaarlijk",
-    "samenvatting": "De schaatspret van veel kinderen in Wouw dreigde in het water te vallen, letterlijk. In de nacht van donderdag op vrijdag zijn de stroomkabels doorgesneden van de ijsbaan op de Markt. Dat is al de tweede keer in korte tijd. &#xD;&#xA; Op camerabeelden is te zien hoe de stroomkabels donderdagnacht we",
-    "datum": "2026-12-19T16:30:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzEwOTItMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1pM0lmdmRmTnhDZ2t5b2gwQWNqUEJnaUFzTmprY0ZNQUwzTW5DZFk2WVI0JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    },
    {
     "titel": "Nathalie heeft autisme, maar laat zich niet beperken: &#39;Ik ben niet minder&#39;",
