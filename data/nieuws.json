@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-20T04:50:28.609Z",
+ "gegenereerd": "2026-12-20T05:16:00.719Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
@@ -1002,7 +1002,7 @@
   ],
   "economie": [
    {
-    "titel": "Extra werk voor Menzis-klanten die naar UMCG moeten: Geen contract voor 2027",
+    "titel": "Extra werk voor Menzis-klanten die naar UMCG moeten: geen contract voor 2027",
     "normalized": "extra werk voor menzis klanten die naar umcg moeten geen contract voor 2027",
     "link": "https://www.nu.nl/economie/6420448/extra-werk-voor-menzis-klanten-die-naar-umcg-moeten-geen-contract-voor-2027.html",
     "samenvatting": "Het Universitair Medisch Centrum Groningen (UMCG) en zorgverzekeraar Menzis zijn er (nog) niet in geslaagd om een contract voor 2027 af te sluiten. Verzekerden blijven welkom en de zorg wordt vergoed, maar klanten zullen de rekening zelf moeten indienen bij Menzis.",
@@ -1274,6 +1274,15 @@
   ],
   "sport": [
    {
+    "titel": "Komst van De Bruyne is signaal: 'PSV is nu bestemming voor wereldsterren'",
+    "normalized": "komst van de bruyne is signaal psv is nu bestemming voor wereldsterren",
+    "link": "https://nos.nl/l/2644725",
+    "samenvatting": "Na Mario Götze in 2020 en Ivan Perisic in 2024 lijkt het PSV deze winter wéér te gaan lukken: een voetbalicoon naar Eindhoven halen. Kevin De Bruyne (35) kan voor anderhalf jaar, met een optie voor nog een jaar, bij de eredivisiekoploper tekenen. Hoewel PSV over een brede selectie beschikt, is er vo",
+    "datum": "2026-12-20T04:56:01.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/5/8/u/9/f/eFBLo39TGFxFJGPqYdmPmCZvWi4uzYgCG94Wa3o/851x70x2480x1395-1024x576.webp"
+   },
+   {
     "titel": "FC Barcelona wint eenvoudig van Real Sociedad na twee snelle treffers Raphinha",
     "normalized": "fc barcelona wint eenvoudig van real sociedad na twee snelle treffers raphinha",
     "link": "https://nos.nl/l/2644713",
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-19T15:11:14.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/c51xqptanyn6_sqr256/1115/790/2210/2210/van-der-poel-laat-concurrentie-kansloos-bij-indrukwekkende-rentree-op-crossfiets.jpg"
-   },
-   {
-    "titel": "Teruglezen | Eredivisie | Heerenveen baalt na gelijkspel bij FC Utrecht",
-    "normalized": "teruglezen eredivisie heerenveen baalt na gelijkspel bij fc utrecht",
-    "link": "https://www.nu.nl/voetbal/6420458/eredivisie-heerenveen-baalt-na-gelijkspel-bij-fc-utrecht.html",
-    "samenvatting": "Goedendag en welkom in dit liveblog. Hier houd ik (Thom van de Loosdrecht) je op de hoogte van de Eredivisie-wedstrijden van vanavond. Veel plezier!",
-    "datum": "2026-12-19T15:10:50.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/xl2xwe4ax3cg_sqr256/566/0/2362/2362/eredivisie-heerenveen-baalt-na-gelijkspel-bij-fc-utrecht.jpg"
    }
   ],
   "cultuur": [
@@ -1914,7 +1914,7 @@
     "normalized": "d66 zeeland presenteert kandidatenlijst keizer lijsttrekker bij sp",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMW80QXdYVTZXOW53X3Y5TjFEQ1BiWFRVcXowbm1zYk5fa09tQUtYMkdZOHEyWXJMaGRkajRWWjN4c3Y3RW5CcUxMNTJBaHJ1Y3FiT0pJcVkwVkNnQ2Ftem01YnFtc0V0X0ZsaDZqNzFBanpEU2MxcjFLekxXUnItbUhJcXJDdG5zWEM2d1RsQWstMm4tSnFwV29NejZfZDhjVWI3cE1pUVFCc2xrUEhVMw?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-20T04:48:58.000Z",
+    "datum": "2026-12-20T05:14:20.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1928,11 +1928,11 @@
     "foto": ""
    },
    {
-    "titel": "André Hazes gaat ondernemen: ‘Wil mezelf verder ontwikkelen’",
-    "normalized": "andre hazes gaat ondernemen wil mezelf verder ontwikkelen",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRHhjQVB6UVZ0dmpFdDdJam5YM1N6dTVDTHRKMGNJdVZvV1pwX2RkN1lrMXF1OUdPUFA0RlY4M2NKZWpIZVdzajJrQ0plWFkwdkpkX2hkZlhOdlZtZW53N3A0N3dlOEFib1RwVF9HektwdDVxNnVXRWg5eldyMElDRG1KbHlnaHowR0ViSmRUWlljVXpiSXc?oc=5",
+    "titel": "NYT: Russische spionnen zaten volgens VS achter explosie Servië",
+    "normalized": "nyt russische spionnen zaten volgens vs achter explosie servie",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRlNRU1pjakVFUVh2VzNqb3RySnJRcEJEblZFZ0hiQ0hrZUZNS0c5RWkzSmZpYXNBaGota05DMkVkdFVBc2ZWSnFMemlKNnNWNVZvQ0stb2tUU2M4R3NGbk1faENyWXJ1d0ZhNHU0STZVdmZPanJiVGx1b0UyOGNVamZ3N2NHd0RhQXM2ZG9KejFVdE5pTjNYcjIzUQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-19T19:44:14.000Z",
+    "datum": "2026-12-19T17:56:42.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1975,7 +1975,7 @@
    {
     "titel": "Na 36 jaar stopt ‘de klerenvent’ André Soeters op de Zeeuws-Vlaamse markt",
     "normalized": "na 36 jaar stopt de klerenvent andre soeters op de zeeuws vlaamse markt",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRU1ka1dzVkhwaUNnenhWWnNlQ0JlbnJRUll1TDJMVU13aXlTSF96RWxmQ3pmb0ZueEpzanVZS3pyeURST25pa2NJVklOSkhSMktGdlMzdWNNZ0xTR05DR2llSVNnMFhWeU9YNEVGUjQ2dTJ6UTNNZUhUald0RzkwYkUtVXkxV2QzY1E4TWxOVXlwTGFBbV9nUmVGZlowN2NYaF9RR1V2MVgyYkxMVkJNNmFGcFRCdw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdWkxTGJ4V1h0SEthZkxRanNKMTlhN1EyX24tNGlyS3l2eTlYaEhncUNrMHdRZTQycDBIdk82OEJjakFudUp2cFVaNU1HdEttUUJZZm5XeXlpQUtQcGMzNE1uR055aFM4TGVReWZOVVRENV9TWi1CMVJCMXNtZ19aZHItMFVZMTU0cjAxWTNVb3dUMGZqRWFpVVN6WGtRTHZSSl9RdXNTdGRwdGE5WFZV?oc=5",
     "samenvatting": "",
     "datum": "2026-12-19T11:00:32.000Z",
     "bron": "Google Nieuws",
@@ -2182,6 +2182,15 @@
   ],
   "brabant": [
    {
+    "titel": "Deze vuurwerkverkopers hekelen kritiek: &#39;Wij zijn óók tegen slachtoffers&#39;",
+    "normalized": "deze vuurwerkverkopers hekelen kritiek 39 wij zijn ook tegen slachtoffers 39",
+    "link": "https://www.omroepbrabant.nl/nieuws/6039134/deze-vuurwerkverkopers-hekelen-kritiek-wij-zijn-ook-tegen-slachtoffers",
+    "samenvatting": "Ze verkopen legaal vuurwerk, zeggen te investeren in het terugdringen van overlast en zien zichzelf zelfs als bondgenoten in de strijd tegen vuurwerkletsel. Toch voelen vuurwerkhandelaren Pedro Kibbing en Pieter Loots uit Baarle-Hertog zich in een kwaad daglicht gesteld. Ondertussen merken ze de gev",
+    "datum": "2026-12-20T05:00:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.46/cmV2aXNpb25zLzUwMzA0OTQtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1TdHBWS2pZSURSYm9iMEtUWkpPTlR0WG5Jc2J3RjFseWlrMW0lMkIlMkZpR3QlMkZjJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
+   {
     "titel": "Debutant Jimmy van Schie maakt indruk op WK, maar verliest van Aspinall",
     "normalized": "debutant jimmy van schie maakt indruk op wk maar verliest van aspinall",
     "link": "https://www.omroepbrabant.nl/nieuws/6039901/debutant-jimmy-van-schie-maakt-indruk-op-wk-maar-verliest-van-aspinall",
@@ -2194,7 +2203,7 @@
     "titel": "Vogelgriep vastgesteld op kalkoenbedrijf, 19.000 dieren worden afgemaakt",
     "normalized": "vogelgriep vastgesteld op kalkoenbedrijf 19 000 dieren worden afgemaakt",
     "link": "https://www.omroepbrabant.nl/nieuws/6039906/vogelgriep-vastgesteld-op-kalkoenbedrijf-19000-dieren-worden-afgemaakt",
-    "samenvatting": "De Nederlandse Voedsel- en Warenautoriteit heeft opnieuw vogelgriep aangetroffen bij een kalkoenenbedrijf aan de Floraweg in Moergestel. Het is de tweede keer dat bij hetzelfde bedrijf de vogelziekte wordt gevonden. De 19.000 kalkoenen bij het bedrijf worden gedood om verspreiding te voorkomen. &#xD",
+    "samenvatting": "De Nederlandse Voedsel- en Warenautoriteit heeft opnieuw vogelgriep aangetroffen bij een kalkoenenbedrijf aan de Floraweg in Moergestel. Het is de tweede keer binnen dit jaar dat bij hetzelfde bedrijf de vogelziekte wordt gevonden. De 19.000 kalkoenen bij het bedrijf worden gedood om verspreiding te",
     "datum": "2026-12-19T20:50:10.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzQ4Mzk5MDktMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz01ZFE3VjF1ZFcyZ3BkbkFNb0diR0NodlZwJTJGTzRkRlNhZWpBeE5rSklnUFklM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
@@ -2396,15 +2405,6 @@
     "datum": "2026-12-19T08:11:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.56/0.39/cmV2aXNpb25zLzUwMzA4ODYtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1aajBMTW9mVTZ0MW5SV3ZLbTVkU2RqWlUwME83ZHlKRXhUQVdrWnJBaENvJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Michael van Gerwen maakt geen fout en is ronde verder op WK darts",
-    "normalized": "michael van gerwen maakt geen fout en is ronde verder op wk darts",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039836/michael-van-gerwen-maakt-geen-fout-en-is-ronde-verder-op-wk-darts",
-    "samenvatting": "Michael van Gerwen is het WK darts vrijdagavond gestart met een overwinning. De Portugese debutant Jos&eacute; Marques was in het Londense Alexandra Palace de eerste twee sets lang een taaie tegenstander, maar de Vlijmenaar won toch met 3-0. &#34;De winst is het belangrijkste, maar er is ruimte voor",
-    "datum": "2026-12-18T21:46:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.24/cmV2aXNpb25zLzUwMzA4OTUtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1MajI1ZHFsMUdKJTJGOFZSN2RVWk1lZ3VjVUMxOVFqMEpwQzBYb0Q5TGRQUkUlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    }
   ],
   "borsele": [
@@ -3115,15 +3115,6 @@
     "foto": ""
    },
    {
-    "titel": "Nieuwe fase voor EKP: van tijdelijk theaternaar levendige plek in de Spoorzone",
-    "normalized": "nieuwe fase voor ekp van tijdelijk theaternaar levendige plek in de spoorzone",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV3d6OS01REJ3THZCb21jQkhSdm04d2x0U1JWX2d6RzMwVDFka05aeWNHXzVLWDlZaUxhbjFLczgxcjNPTXdvcWxkb3BUNnZMQWZSb1pXSlhSelluamUzeXJxeGV3dzhzcEhFY096Tk5fYkR2ZDVMc2liZDRGd3RYUHl6ajBVRkNZaFhQMDFFRnhyalB6a1BsOFo1aXdvSmdWWEpsbUpzbVVTNHZwX0dDNg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T08:42:06.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Grensregio krijgt steun van Tweede Kamer in strijd tegen Belgische vignetplicht",
     "normalized": "grensregio krijgt steun van tweede kamer in strijd tegen belgische vignetplicht",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNnlhRk00dkwzZmtHdFZfd3dqRjFhQWFoUlAtU2F6eEZRZ041ZGJVd29QRGxmUkFXQkgxV2pEdFhiU2h4NGk2TDFEdjZKZ3RvZWhjQmxxXzFQNks0M1U5YlFTelk1ODBUOTVOWDdhXzlkOURubGg4b2REMnoyZXRNeUZySjZMaVR2X1llZ1BYbWpKd3JTQU9jUkZyb2FyQkllb1N3NTctNGJPb3p0VmlMYVdVbUNTelhPNnFHZXd2dWdmMXM?oc=5",
@@ -3219,6 +3210,15 @@
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN3VHZGgyOVVOTDZaVVQ3Uzh0ejRLV05oYzM2a2k2dmtJVm1MOTZzanBjT0FiTVlpem9MVS1KVWJTSG8xUDh1WFY2ZUFfdTByMWppRmRKS1ptaTFLZXI3N2hNT1N0cVptZ1JmNC0tRjNoQnZ4bnNWLVFlc0JxR1VXd2M5WDI4MEpRQ2hBVWU4XzFseHVWQzgwdTlKVVY4WmNLUmVpTS1aa215RGJWZ1doaTJSNHdvREhuSTFfNjVPdmgxN1RCY2UyR3hoTHlXcEJoVzdlaTA4UmtkVkUyMUFNSg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T15:11:30.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Nieuw Bravis ziekenhuis in Roosendaal krijgt parkeergarage met plek voor 900 auto's",
+    "normalized": "nieuw bravis ziekenhuis in roosendaal krijgt parkeergarage met plek voor 900 auto s",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbk1MZVVMbS1LTTJKRkRnQ2JwT190S2lSdEN5YWF2UEFTanV6M0xnZDF0SGVHMlhIUVAxSC1tTnJVa1NJaDFZUTVtY0pxSlZ4cXp5SEpjcm5FTkY2dHE5SUt0bmUwSktfWDFtclc0SXVlVzdibTFwREtnS1pqdTltZTRWRjhKcEZjd0dvMWg3aGNNQ3Q0S0tqelRyeV9YTVRaM1VqM2VZV29uZ0ZfWVppODliRS1RdmVKdHc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T12:33:16.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
