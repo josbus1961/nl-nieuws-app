@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-20T03:59:39.305Z",
+ "gegenereerd": "2026-12-20T04:25:02.810Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Zelfs droomboeren van het kabinet worstelen met nieuwe stikstofeisen",
+    "normalized": "zelfs droomboeren van het kabinet worstelen met nieuwe stikstofeisen",
+    "link": "https://www.nu.nl/job-van-der-plicht/6419444/zelfs-droomboeren-van-het-kabinet-worstelen-met-nieuwe-stikstofeisen.html",
+    "samenvatting": "Opnieuw kregen boeren dit jaar een ingrijpend maatregelenpakket voorgeschoteld. Zelfs boeren die werken zoals de overheid graag ziet, dreigen hard te worden geraakt. Richard Pieterse, een biologische boer uit Overijssel, vertelt erover. \"Ik vraag me echt af of de overheid zelf weet wat ze willen.\"",
+    "datum": "2026-12-20T04:01:20.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/3zpx5ojah1jw_sqr256/650/0/1080/1080/zelfs-droomboeren-van-het-kabinet-worstelen-met-nieuwe-stikstofeisen.jpg"
+   },
    {
     "titel": "'Alcoholvrije' prosecco in Australië uit handel, bleek toch alcohol te bevatten",
     "normalized": "alcoholvrije prosecco in australie uit handel bleek toch alcohol te bevatten",
@@ -263,18 +272,18 @@
     "datum": "2026-12-19T19:13:26.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/jvux4fjanaoj_sqr256/809/0/2360/2360/andre-hazes-gaat-ondernemen-wil-creatief-bezig-blijven.jpg"
-   },
-   {
-    "titel": "Brein achter muntenroof stuurt vanuit Moskou chocolademunten naar Franse justitie",
-    "normalized": "brein achter muntenroof stuurt vanuit moskou chocolademunten naar franse justitie",
-    "link": "https://nos.nl/l/2644694",
-    "samenvatting": "Een Fransman die in oktober bij verstek tot vijf jaar celstraf werd veroordeeld voor zijn rol bij de diefstal van historische munten, heeft vanuit Rusland het Franse Openbaar Ministerie geprovoceerd. Hij stuurde vanuit Moskou een pakket met 103 chocolademunten naar de Franse justitie. Het gaat om de",
-    "datum": "2026-12-19T19:06:02.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/9/2/m/9/U/hnXch5mg9XQypRYpiPU78j6PMfauckokHRjjrdB/123x93x544x306-544x306.webp"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Zelfs droomboeren van het kabinet worstelen met nieuwe stikstofeisen",
+    "normalized": "zelfs droomboeren van het kabinet worstelen met nieuwe stikstofeisen",
+    "link": "https://www.nu.nl/job-van-der-plicht/6419444/zelfs-droomboeren-van-het-kabinet-worstelen-met-nieuwe-stikstofeisen.html",
+    "samenvatting": "Opnieuw kregen boeren dit jaar een ingrijpend maatregelenpakket voorgeschoteld. Zelfs boeren die werken zoals de overheid graag ziet, dreigen hard te worden geraakt. Richard Pieterse, een biologische boer uit Overijssel, vertelt erover. \"Ik vraag me echt af of de overheid zelf weet wat ze willen.\"",
+    "datum": "2026-12-20T04:01:20.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/3zpx5ojah1jw_sqr256/650/0/1080/1080/zelfs-droomboeren-van-het-kabinet-worstelen-met-nieuwe-stikstofeisen.jpg"
+   },
    {
     "titel": "'Man opgepakt in Marokko voor aansturen aanval Overasselt'",
     "normalized": "man opgepakt in marokko voor aansturen aanval overasselt",
@@ -535,15 +544,6 @@
     "datum": "2026-12-18T13:03:39.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/lg8xnnnap86t_sqr256/206/0/4000/4000/moeder-en-zus-van-bolle-jos-krijgen-voorwaardelijke-celstraf-voor-witwassen.jpg"
-   },
-   {
-    "titel": "Fusie met een van kleinste gemeenten is rond, nog geen nieuwe naam",
-    "normalized": "fusie met een van kleinste gemeenten is rond nog geen nieuwe naam",
-    "link": "https://www.nu.nl/binnenland/6420331/fusie-met-een-van-kleinste-gemeenten-is-rond-nog-geen-nieuwe-naam.html",
-    "samenvatting": "De Gelderse gemeenten Rheden en Brummen hebben ingestemd met een fusie met Rozendaal. Dat dorp, een van de kleinste gemeenten van Nederland, kon het financieel niet langer zelfstandig volhouden. De drie gemeenten denken nog na over een nieuwe naam.",
-    "datum": "2026-12-18T10:45:11.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/pt2xgchaueq6_sqr256/155/0/409/409/fusie-met-een-van-kleinste-gemeenten-is-rond-nog-geen-nieuwe-naam.jpg"
    }
   ],
   "buitenland": [
@@ -1002,13 +1002,13 @@
   ],
   "economie": [
    {
-    "titel": "Nog geen nieuw contract UMCG en verzekeraar Menzis, partijen praten verder",
-    "normalized": "nog geen nieuw contract umcg en verzekeraar menzis partijen praten verder",
-    "link": "https://www.nu.nl/economie/6420448/nog-geen-nieuw-contract-umcg-en-verzekeraar-menzis-partijen-praten-verder.html",
-    "samenvatting": "Het Universitair Medisch Centrum Groningen (UMCG) en zorgverzekeraar Menzis zijn er (nog) niet in geslaagd om een contract voor 2027 af te sluiten. Verzekerden blijven ondertussen welkom en de zorg wordt vergoed.",
+    "titel": "Extra werk voor Menzis-klanten die naar UMCG moeten: Geen contract voor 2027",
+    "normalized": "extra werk voor menzis klanten die naar umcg moeten geen contract voor 2027",
+    "link": "https://www.nu.nl/economie/6420448/extra-werk-voor-menzis-klanten-die-naar-umcg-moeten-geen-contract-voor-2027.html",
+    "samenvatting": "Het Universitair Medisch Centrum Groningen (UMCG) en zorgverzekeraar Menzis zijn er (nog) niet in geslaagd om een contract voor 2027 af te sluiten. Verzekerden blijven welkom en de zorg wordt vergoed, maar klanten zullen de rekening zelf moeten indienen bij Menzis.",
     "datum": "2026-12-19T13:31:22.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/bxyx18mas3ih_sqr256/2468/877/4048/4048/nog-geen-nieuw-contract-umcg-en-verzekeraar-menzis-partijen-praten-verder.jpg"
+    "foto": "https://images.nu.nl/m/bxyx18mas3ih_sqr256/2468/877/4048/4048/extra-werk-voor-menzis-klanten-die-naar-umcg-moeten-geen-contract-voor-2027.jpg"
    },
    {
     "titel": "IKEA, Patagonia en diverse andere bedrijven waarschuwen voor datalek na hack",
@@ -1914,7 +1914,7 @@
     "normalized": "d66 zeeland presenteert kandidatenlijst keizer lijsttrekker bij sp",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMW80QXdYVTZXOW53X3Y5TjFEQ1BiWFRVcXowbm1zYk5fa09tQUtYMkdZOHEyWXJMaGRkajRWWjN4c3Y3RW5CcUxMNTJBaHJ1Y3FiT0pJcVkwVkNnQ2Ftem01YnFtc0V0X0ZsaDZqNzFBanpEU2MxcjFLekxXUnItbUhJcXJDdG5zWEM2d1RsQWstMm4tSnFwV29NejZfZDhjVWI3cE1pUVFCc2xrUEhVMw?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-20T03:58:53.000Z",
+    "datum": "2026-12-20T04:22:09.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1937,11 +1937,11 @@
     "foto": ""
    },
    {
-    "titel": "Gezondheid dwingt geliefd raadslid in Goes al na acht maanden te stoppen: ‘Van jou kunnen we allemaal iets leren’",
-    "normalized": "gezondheid dwingt geliefd raadslid in goes al na acht maanden te stoppen van jou kunnen we allemaal iets leren",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT1BrR0h1MGhVaUVhVUhqN0JmaC1UVDV1dlBfVmE3TVdaRHZKSXNLVEVSQmdqd0VTVkhLR2pyR05hVVp0T01ESXFrMDQ1bTduQnRYcHN0bFRtLXFoZXhPa2VGcnRGZEpoblpGbnczOENHUXBYUWFDa0xpNUlyeVI1VGk0Q19ndkgtZlFlVUJDQnhDUmZUdjJuR3BVMU1oQWQ3NHBPMURWLWtJQ09RdldsYUNiZU45TEZBUVBubFJyenc2Y0VCckRRM3hhVWxLWjJHbG5FTkFjNjVqU0hz?oc=5",
+    "titel": "NYT: Russische spionnen zaten volgens VS achter explosie Servië",
+    "normalized": "nyt russische spionnen zaten volgens vs achter explosie servie",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRlNRU1pjakVFUVh2VzNqb3RySnJRcEJEblZFZ0hiQ0hrZUZNS0c5RWkzSmZpYXNBaGota05DMkVkdFVBc2ZWSnFMemlKNnNWNVZvQ0stb2tUU2M4R3NGbk1faENyWXJ1d0ZhNHU0STZVdmZPanJiVGx1b0UyOGNVamZ3N2NHd0RhQXM2ZG9KejFVdE5pTjNYcjIzUQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-19T18:30:32.000Z",
+    "datum": "2026-12-19T17:56:42.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2099,15 +2099,6 @@
     "foto": ""
    },
    {
-    "titel": "Zeeuwse Statenleden willen veel terug voor komst kerncentrales: 'Voor wat, hoort wat'",
-    "normalized": "zeeuwse statenleden willen veel terug voor komst kerncentrales voor wat hoort wat",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdklWWmhpaVNNcWhXX0haNGVNT0p0YkdiVzZBY1NEV2hqd3Q2UDRkOHkwbkFKUTFLOHRjNWhiVUdodFl4ZE1DelZsTmtyMWNpMkw4dUtaZFhSeU9VRkhkc280M1lqclNEZHJCU2pGX1JjT1p3MktVUDFOVzNHLTdnNUhLTUFYQjNZTG9SUDc2MXJiV3pndEl1RUVkNU5GUEg3czVJQnEyTENvdFdISXptb2xR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T19:54:17.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Automobilist aangehouden na botsing tussen twee auto's op N253 bij Oostburg",
     "normalized": "automobilist aangehouden na botsing tussen twee auto s op n253 bij oostburg",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0xEbFR5cVNTLTdrWTd1QmhSb19Ra2lEZEdsaFBFVFI5cFNhRzdSQ2pRMXByRkttNDJtdzU5S0lhb04zN3FiTklBc1ltN0JfQi1VeXlsZ1VodU5uRjduTGhZY1JabUgwRjFfUXZqWWk2OW15UHFHTHhhMkVGZ2xzUTNucDBQSnRwTnZ6M2NDc0JpNDUtQzR5ejVCTlN4RlVKeXphMnlSSUZOSHdsbFVLOXpPWDhldG9KN0U2Ug?oc=5",
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0RkUjBDV094MXoyS0FtN0xQX1E0bkZ4V29DNjA0TFFvN19Hb3NOVmZIU2wzNE9sN3dqemg1Y0pxblNGQXUtbl8xS2l4c2RzOFhoaVQ1b3VkSzh0dVJFN3BYOWs2RGVINkkwaUZUWUtWQWRNTWxJYzVwb0J1Q0RhMWRwN09JWmY5T1NxNmxKV3FlcmV5VGNIT011dExEcTFDZm41aks5WjdRcHdKUUtPRA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T14:46:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Wil je nog reclamefolders ontvangen? Dan moet je in Goes straks een sticker op de brievenbus plakken",
+    "normalized": "wil je nog reclamefolders ontvangen dan moet je in goes straks een sticker op de brievenbus plakken",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOXR6dGxzbFhTam5OX0lDTTl4Q29pbHJjb3VqMlRnWGh6ODVqTlVNMVhoWE1lbE53d0w5Um42SktoUWsxS0Y0NzZuMnBzYlRtYUdnOHh0SG9WaHRzOVRzeHJ0clVEbUk2RDVxUVJmNF9ObHFPcmxMRllpYmtzbmowY2RQTzlMbWVtek50YnhaZjl6c1RVUE9RaHVPS1Z3Uy05VVA0azllQ0Vkc1p2bU5YN21iTUlqM21WVXNEdFIzZjhOdmRNdFM0dEJxS3FiUQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T14:30:35.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2971,9 +2971,18 @@
     "foto": ""
    },
    {
+    "titel": "WielerExperience opent Wielerhonk",
+    "normalized": "wielerexperience opent wielerhonk",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ3N6c3haaTZtbk0yZktJTmN3ajZkY1VUREZzT1Q2Umc3aGJ0X2tjZ0FqWDZQMURkYzBqX2s3bGxiVUhsSE4tY180NmRrU0VYNzRtSWFnek9QdjVNNV80TldUajUtMVdGbEFjeE5UN1Y0OGE0R0hUVUJvblZFTVkzeTJBTi1zMjNCQ1VHQjIwQzdWeHY1dkY3VFgwSmd6Zw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-20T00:05:11.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Van wegafzettingen tot bouwprojecten: er gebeurt te veel in Roosendaal om alles bij te houden, maar Lotte’s AI-tool helpt een handje",
     "normalized": "van wegafzettingen tot bouwprojecten er gebeurt te veel in roosendaal om alles bij te houden maar lotte s ai tool helpt een handje",
-    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbkxlVDE5dktVTHFuSkZpSEpYSGc1bzBBM1NNeGJIY3RTRUhUZC15SVp1eDh5OWxqTTNpd05uZVV3T1QtdlgtOEJLaDE3U2JhV2w2dGtmU0I4WDRWTE5VLUNZT3Y1NUY5emdJYzRTTlAyLV84ZG5GeDBxRTdIZnliQzU1S3hLODE1d3U3NXBkdl9tOWtLVHk0RW1Wb3A0aXJTb29LY0ZEWG5ZWVBLNnQzUFdldEtDT3BHNlZtRjdlcHhGTlRYOENSR0diNXh1NzM3Um1MOTd3ZncyWFl5N2Q0SjBZcVBKTkF2TUhUR1E3SGtXcFQ1UGZHYkZSZVJ0QTdRZGk5Sw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOV0ttckJCV0V3amwyeFhlT3R0NUxzMkRQUGRuSHNrd2VLcmdlWWlFZWRhSzBJZGNSd2szZWlROGVscU9EclZCWnZjbGR4c2pRRE9uWC12aDVobEVEenhMR3c2eVRzb0t1eVlyTzh3UWFoQjJmR2lLb0hnWWNTU2pMWHh1MkFoanVYcG9KakJzemhlakpKNmIxMGc2WGYwQkphS19qMEFSWWgwVWxfMTZDaXhPTVR4Y1NNSzc4ZnI4ODd5NlJqTTJhNktqeEtGaDU4OThGV0w2QU9xSWNVUGx1UFVJOGpoemp6SGVEX2dkMmprbzM0VXVONHlfc2tVUWQ0VjJvQ19B?oc=5",
     "samenvatting": "",
     "datum": "2026-12-19T16:55:00.000Z",
     "bron": "Google Nieuws",
@@ -3036,7 +3045,7 @@
    {
     "titel": "Roosendaal zoekt uitweg om eigenaar Poolse supermarkt tóch 5 miljoen te betalen",
     "normalized": "roosendaal zoekt uitweg om eigenaar poolse supermarkt toch 5 miljoen te betalen",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnlXdjZaZFhLMno0X2NUVXpLZUdTa1ExWTFxSzJxWXM4MUFwYm9pRmh1anc2WjQ3ajFzVE1DWVVjLUxJTDltQUMxbnJlWXlEV2JMSFpzVlJyOGFveDdzVjI4YUNFVkxUXzdDV2Q0WHdENkZJY2JOc0t2VlpRdmNSaGdiNXY3aDUtUGJ1M3RvWHB1R2pBcEk2QlJqRjViQVVVMjFWOWhMRnh2dG9CSjVEd1Y3MUExdw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUjE3c2d2bW5KNVBGaERmYTRWUVdSMHRDTVBFd0pmSGNUdGpSTTJVbVBhczFKREdBeklHb3lSTmgwYnludXVXcV9qY0FxcTFsMzRNcGRzeGhpdnZGaEt3cTNQWkoteWJyNkRtYlVIcFZIbkp1OE81WWhmNE9vOFBuVVk2ajJiUDJTUHZyWHZMZ0xDUmVRLThpN1REMTU3cEh0b2RJQllBcjUwdDRfS1RWaC1CVF9OWkE5c08zdTBfV1FNQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T16:19:00.000Z",
     "bron": "Google Nieuws",
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSUNZS2JCXy1QSWt3WGV5X093Z2o5dzNXclRHVHF3c1diUGlndlo4RGN5akJqSENJUHNDMm5YeW5veDFET2lwcDJiblFucjl6NzN1V2pqSFpRRFdWd0N0Um1RYm1mSmFQOWZsRXdNRm9iR0ZuRWNxcWxlYjFDQ3NQNkw5WDRQakFjLUpBdEdkVUIteTlhcU81VEhyOXVlSE51T3FTc3JfN3Q?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T15:30:46.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Schade aan bovenleiding in Essen verstoort treinverkeer richting Nederland: hinder tot einde van de dag",
-    "normalized": "schade aan bovenleiding in essen verstoort treinverkeer richting nederland hinder tot einde van de dag",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN3VHZGgyOVVOTDZaVVQ3Uzh0ejRLV05oYzM2a2k2dmtJVm1MOTZzanBjT0FiTVlpem9MVS1KVWJTSG8xUDh1WFY2ZUFfdTByMWppRmRKS1ptaTFLZXI3N2hNT1N0cVptZ1JmNC0tRjNoQnZ4bnNWLVFlc0JxR1VXd2M5WDI4MEpRQ2hBVWU4XzFseHVWQzgwdTlKVVY4WmNLUmVpTS1aa215RGJWZ1doaTJSNHdvREhuSTFfNjVPdmgxN1RCY2UyR3hoTHlXcEJoVzdlaTA4UmtkVkUyMUFNSg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T15:11:30.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
