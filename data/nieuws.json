@@ -1,8 +1,44 @@
 {
- "gegenereerd": "2026-12-21T05:29:31.919Z",
+ "gegenereerd": "2026-12-21T05:54:54.360Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Twee doden in woning Rotterdam, politie gaat uit van misdrijf",
+    "normalized": "twee doden in woning rotterdam politie gaat uit van misdrijf",
+    "link": "https://www.nu.nl/binnenland/6420561/twee-doden-in-woning-rotterdam-politie-gaat-uit-van-misdrijf.html",
+    "samenvatting": "In een woning in de Rotterdamse wijk Delfshaven zijn twee overleden personen aangetroffen, schrijft de politie op X . De politie gaat uit van een misdrijf en doet onderzoek. Over de identiteit van de slachtoffers is nog niets duidelijk.",
+    "datum": "2026-12-21T05:43:53.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/0rbx55faq9ub_sqr256/365/0/1080/1080/twee-doden-in-woning-rotterdam-politie-gaat-uit-van-misdrijf.jpg"
+   },
+   {
+    "titel": "Honderd paleizen van Saddam Hoessein te koop in Irak",
+    "normalized": "honderd paleizen van saddam hoessein te koop in irak",
+    "link": "https://www.rtl.nl/nieuws/buitenland/video/21d39ff4-7835-429a-99f5-c34441ebc82c/honderd-paleizen-van-saddam-hoessein",
+    "samenvatting": "De ooit luxueuze paleizen van de Iraakse dictator Saddam Hoessein staan nu te koop. Irak hoopt dat er hotels en musea in komen, om zo meer toeristen naar het land te trekken.",
+    "datum": "2026-12-21T05:35:33.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=21d39ff4-7835-429a-99f5-c34441ebc82c"
+   },
+   {
+    "titel": "Hoge gebouwen zijn in Nederland niet brandveilig genoeg, waarschuwt brandweer",
+    "normalized": "hoge gebouwen zijn in nederland niet brandveilig genoeg waarschuwt brandweer",
+    "link": "https://www.rtl.nl/nieuws/artikel/5671085/hoge-gebouwen-niet-brandveilig-volgens-brandweer-nederland",
+    "samenvatting": "De brandweer en onderzoekers luiden de noodklok over de brandveiligheid van onze hoge gebouwen. Specifiek voor de verdiepingen tussen de 20 en 70 meter. Dat is grofweg hoger dan de zevende etage en lager dan 25e etage. De regelgeving is verouderd en moet worden aangepast, stellen de brandweer en ond",
+    "datum": "2026-12-21T05:31:22.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/19/Brand%20flat%20Bergen%20op%20Zoom.jpeg?itok=kxYci-ju&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Netflix-docu laat zien hoe koning Charles acteur Idris Elba op weg hielp naar Hollywood",
+    "normalized": "netflix docu laat zien hoe koning charles acteur idris elba op weg hielp naar hollywood",
+    "link": "https://www.rtl.nl/boulevard/video/636849cb-99ca-47c4-92cc-32061594ba01/netflix-docu-laat-zien-hoe-koning-charles",
+    "samenvatting": "Op tweede kerstdag is koning Charles (78) te zien in de Netflix-documentaire 'The Trust'. Samen met acteur Idris Elba (54) duikt hij in de geschiedenis van The King's Trust, dat dit jaar vijftig jaar bestaat. De liefdadigheidsinstelling hielp Idris als tiener aan een beurs, waarmee hij naar de theat",
+    "datum": "2026-12-21T05:30:41.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=636849cb-99ca-47c4-92cc-32061594ba01"
+   },
    {
     "titel": "Plaatselijk dichte mist, aanhoudend zacht met mogelijk 13 graden tijdens kerst",
     "normalized": "plaatselijk dichte mist aanhoudend zacht met mogelijk 13 graden tijdens kerst",
@@ -31,6 +67,15 @@
     "foto": "https://images.nu.nl/m/tjwxuxma1gkl_sqr256/962/0/2362/2362/drie-jaar-na-het-wonder-van-hercules-geen-enkele-ajax-speler-keek-ons-aan.jpg"
    },
    {
+    "titel": "Frankie Valli (92) overleden, bekend van The Four Seasons en Grease-titelsong",
+    "normalized": "frankie valli 92 overleden bekend van the four seasons en grease titelsong",
+    "link": "https://nos.nl/l/2644849",
+    "samenvatting": "Frankie Valli, leadzanger van de Amerikaanse popgroep The Four Seasons, is op 92-jarige leeftijd overleden. Dat meldt zijn familie in een verklaring gedeeld met het Amerikaanse tijdschrift People. Valli overleed gisteren thuis, omringd door familie en vrienden. Eerder deze maand werd hij nog opgenom",
+    "datum": "2026-12-21T04:50:22.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/A/y/Y/M/5/SkS2i5a4ZeNntAQx4CCdUKUt45edEatkPXzX9eC/0x0x3552x1998-1024x576.webp"
+   },
+   {
     "titel": "Nog meer cyberaanvallen in België, ook Carrefour en Argenta geraakt",
     "normalized": "nog meer cyberaanvallen in belgie ook carrefour en argenta geraakt",
     "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5671720/meer-cyberaanvallen-belgie-carrefour-argenta",
@@ -43,7 +88,7 @@
     "titel": "Twaalf automobilisten op de bon na kerstlichtjestocht in Sappemeer",
     "normalized": "twaalf automobilisten op de bon na kerstlichtjestocht in sappemeer",
     "link": "https://nos.nl/l/2644848",
-    "samenvatting": "Met hun auto's vol kerstlampjes wilden de deelnemers aan de zogenoemde Lichtjestour mensen een hart onder de riem steken. Maar de rit door het Groningse Sappemeer eindigde vrijdagavond in mineur. Alle twaalf de automobilisten kregen een boete van 200 euro, schrijft RTV Noord . De stoet van met kerst",
+    "samenvatting": "Met hun auto's vol kerstlampjes wilden de deelnemers tijdens een lichtjestocht mensen een hart onder de riem steken. Maar de rit door het Groningse Sappemeer eindigde vrijdagavond in mineur. Alle twaalf de automobilisten kregen een boete van 200 euro, schrijft RTV Noord . De stoet van met kerstlampj",
     "datum": "2026-12-21T04:16:38.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/4/s/8/v/t/unKyv2Gu3eyoKVddjntJAx8pBveQ5ZrWpE8XhhJ/7x3x1088x612-1024x576.webp"
@@ -83,15 +128,6 @@
     "datum": "2026-12-21T02:49:41.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/3/G/E/i/2/m/cwzfmiEzkqXjT7TZPiCjoeLqftSmoLp8F5KErR6/4x14x2992x1683-1024x576.webp"
-   },
-   {
-    "titel": "Twee doden in woning Rotterdam, politie houdt rekening met misdrijf",
-    "normalized": "twee doden in woning rotterdam politie houdt rekening met misdrijf",
-    "link": "https://nos.nl/l/2644845",
-    "samenvatting": "In een woning aan de Gijsinglaan in Rotterdam zijn twee overleden mensen aangetroffen. De politie gaat uit van een misdrijf. De ruime omgeving van het appartementencomplex in stadsdeel Delfshaven is afgezet. De politie zegt in een bericht op sociale media onderzoek te doen. Getuigen worden opgeroepe",
-    "datum": "2026-12-21T02:40:59.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/C/f/c/c/j/Mpw9q5e2tL3WCaXb8LMWsVZrQPNVfaWyaNRQhQU/8x420x3984x2241-1024x576.webp"
    },
    {
     "titel": "SpaceX stelt lancering Starship-raket uit vanwege brandstoflek",
@@ -166,13 +202,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226130-1.jpg?itok=9lGhy-Jg&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Dartster Beau Greaves doet het weer op WK: 'Dit vergeet ik nooit meer'",
-    "normalized": "dartster beau greaves doet het weer op wk dit vergeet ik nooit meer",
-    "link": "https://www.nu.nl/darts/6420552/dartster-beau-greaves-doet-het-weer-op-wk-dit-vergeet-ik-nooit-meer.html",
+    "titel": "Dartster Beau Greaves wint weer op WK: 'Dit vergeet ik nooit meer'",
+    "normalized": "dartster beau greaves wint weer op wk dit vergeet ik nooit meer",
+    "link": "https://www.nu.nl/darts/6420552/dartster-beau-greaves-wint-weer-op-wk-dit-vergeet-ik-nooit-meer.html",
     "samenvatting": "Beau Greaves straalde zondag na haar bijzondere comeback tegen Gabriel Clemens (3-2). Voor 'Beau 'n Arrow' is er met de zege een last van haar schouders gevallen, ook al mag ze waarschijnlijk niet meer op de vrouwentour spelen.",
     "datum": "2026-12-20T22:30:23.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/if4x1e9a9enn_sqr256/602/0/1598/1598/dartster-beau-greaves-doet-het-weer-op-wk-dit-vergeet-ik-nooit-meer.jpg"
+    "foto": "https://images.nu.nl/m/if4x1e9a9enn_sqr256/602/0/1598/1598/dartster-beau-greaves-wint-weer-op-wk-dit-vergeet-ik-nooit-meer.jpg"
    },
    {
     "titel": "Lecce zevende ploeg in Serie A die trainer voortijdig ontslaat",
@@ -184,13 +220,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226129-1.jpg?itok=v1Wbm3ol&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Van Nieuwkerk lag in ziekenhuis door 'ongemak' aan hart",
-    "normalized": "van nieuwkerk lag in ziekenhuis door ongemak aan hart",
+    "titel": "Matthijs van Nieuwkerk lag in ziekenhuis door 'ongemak' aan hart: 'Alles schiet door je hoofd'",
+    "normalized": "matthijs van nieuwkerk lag in ziekenhuis door ongemak aan hart alles schiet door je hoofd",
     "link": "https://www.rtl.nl/boulevard/artikel/5671707/van-nieuwkerk-lag-ziekenhuis-door-ongemak-aan-hart",
-    "samenvatting": "Matthijs van Nieuwkerk heeft in het ziekenhuis gelegen door een \"ongemak\" dat iets met zijn hart te maken had. Dat vertelt de presentator in het SBS6-programma Matthijs & Shirma: A Tribute to Aretha.",
+    "samenvatting": "Matthijs van Nieuwkerk (66) heeft in het ziekenhuis gelegen door een 'ongemak' dat iets met zijn hart te maken had. Dat vertelt de presentator in het SBS6-programma 'Matthijs & Shirma: A Tribute to Aretha'.",
     "datum": "2026-12-20T21:50:14.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226128-1.jpg?itok=4Nbg-_la&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/10/07/ANP-565392123.jpg?itok=ddc3QnL_&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Amerikaanse Senaat akkoord met exportregels die ASML kunnen dwarszitten",
@@ -236,50 +272,23 @@
     "datum": "2026-12-20T21:31:15.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/34oxoggaajst_sqr256/1267/0/3667/3667/drie-mensen-in-gaza-omgekomen-bij-israelische-luchtaanval-baby-sterft-door-kou.jpg"
-   },
-   {
-    "titel": "Hockeyers boeken na vier nederlagen winst op Spanje in Pro League",
-    "normalized": "hockeyers boeken na vier nederlagen winst op spanje in pro league",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671704/hockeyers-boeken-na-vier-nederlagen-winst-op-spanje-pro-league",
-    "samenvatting": "De Nederlandse hockeyers hebben na vier nederlagen hun eerste overwinning in de Pro League binnen. De ploeg van bondscoach Jeroen Delmee won in Valencia met 4-3 van Spanje.",
-    "datum": "2026-12-20T21:24:03.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226125-1.jpg?itok=v23EqWd9&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Koploper PSV met kleine zege op PEC winterstop in",
-    "normalized": "koploper psv met kleine zege op pec winterstop in",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671701/koploper-psv-met-kleine-zege-op-pec-winterstop",
-    "samenvatting": "Winterkampioen PSV gaat de winterstop in met een kleine zege op PEC Zwolle: 1-0.",
-    "datum": "2026-12-20T21:01:47.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP201226122-1.jpg?itok=Hqa_M8YR&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Dartster Beau Greaves dendert door op WK, ook gemaskerde Luke Littler wint",
-    "normalized": "dartster beau greaves dendert door op wk ook gemaskerde luke littler wint",
-    "link": "https://www.nu.nl/darts/6420551/dartster-beau-greaves-dendert-door-op-wk-ook-gemaskerde-luke-littler-wint.html",
-    "samenvatting": "Beau Greaves heeft zondag de derde ronde van het WK darts bereikt. De Engelse speelster versloeg Gabriel Clemens dankzij een sensationele comeback: 3-2. Ook titelverdediger Luke Littler boekte een overwinning. Hij had een opvallende opkomst.",
-    "datum": "2026-12-20T21:00:24.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/tnsxkykatpj7_sqr256/119/0/709/709/dartster-beau-greaves-dendert-door-op-wk-ook-gemaskerde-luke-littler-wint.jpg"
-   },
-   {
-    "titel": "Koploper PSV profiteert optimaal van misstap Ajax met magere zege op PEC",
-    "normalized": "koploper psv profiteert optimaal van misstap ajax met magere zege op pec",
-    "link": "https://www.nu.nl/voetbal/6420546/koploper-psv-profiteert-optimaal-van-misstap-ajax-met-magere-zege-op-pec.html",
-    "samenvatting": "PSV heeft zondag de koppositie in de Eredivisie verstevigd. De ploeg van trainer Peter Bosz won met 1-0 van PEC Zwolle. Ricardo Pepi maakte het enige doelpunt van de wedstrijd.",
-    "datum": "2026-12-20T20:53:35.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/udqx9hkadj3u_sqr256/454/0/2852/2852/koploper-psv-profiteert-optimaal-van-misstap-ajax-met-magere-zege-op-pec.jpg"
    }
   ],
   "binnenland": [
    {
+    "titel": "Twee doden gevonden in Rotterdamse woning, politie gaat uit van misdrijf",
+    "normalized": "twee doden gevonden in rotterdamse woning politie gaat uit van misdrijf",
+    "link": "https://www.nu.nl/binnenland/6420561/twee-doden-gevonden-in-rotterdamse-woning-politie-gaat-uit-van-misdrijf.html",
+    "samenvatting": "In een woning in de Rotterdamse wijk Delfshaven zijn twee overleden personen aangetroffen, schrijft de politie op X . De politie gaat uit van een misdrijf en doet onderzoek. Over de identiteit van de slachtoffers is nog niets duidelijk.",
+    "datum": "2026-12-21T05:43:53.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/0rbx55faq9ub_sqr256/365/0/1080/1080/twee-doden-gevonden-in-rotterdamse-woning-politie-gaat-uit-van-misdrijf.jpg"
+   },
+   {
     "titel": "Twaalf automobilisten op de bon na kerstlichtjestocht in Sappemeer",
     "normalized": "twaalf automobilisten op de bon na kerstlichtjestocht in sappemeer",
     "link": "https://nos.nl/l/2644848",
-    "samenvatting": "Met hun auto's vol kerstlampjes wilden de deelnemers aan de zogenoemde Lichtjestour mensen een hart onder de riem steken. Maar de rit door het Groningse Sappemeer eindigde vrijdagavond in mineur. Alle twaalf de automobilisten kregen een boete van 200 euro, schrijft RTV Noord . De stoet van met kerst",
+    "samenvatting": "Met hun auto's vol kerstlampjes wilden de deelnemers tijdens een lichtjestocht mensen een hart onder de riem steken. Maar de rit door het Groningse Sappemeer eindigde vrijdagavond in mineur. Alle twaalf de automobilisten kregen een boete van 200 euro, schrijft RTV Noord . De stoet van met kerstlampj",
     "datum": "2026-12-21T04:16:38.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/4/s/8/v/t/unKyv2Gu3eyoKVddjntJAx8pBveQ5ZrWpE8XhhJ/7x3x1088x612-1024x576.webp"
@@ -291,7 +300,7 @@
     "samenvatting": "In een woning aan de Gijsinglaan in Rotterdam zijn twee overleden mensen aangetroffen. De politie gaat uit van een misdrijf. De ruime omgeving van het appartementencomplex in stadsdeel Delfshaven is afgezet. De politie zegt in een bericht op sociale media onderzoek te doen. Getuigen worden opgeroepe",
     "datum": "2026-12-21T02:40:59.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/C/f/c/c/j/Mpw9q5e2tL3WCaXb8LMWsVZrQPNVfaWyaNRQhQU/8x420x3984x2241-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/4/C/2/e/b/k/VF9aF7vhfVrtse76HV1iQRyKavnz8kx5tsZKkXX/8x163x3984x2241-1024x576.webp"
    },
    {
     "titel": "Spoor tussen Coevorden en Bad Bentheim hersteld na sabotage, dienstregeling normaal",
@@ -535,21 +544,12 @@
     "datum": "2026-12-19T00:46:35.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/F/k/v/V/V/68nsHQenUba29avrt7rAKUXmPBftEeco8psHBSx/0x0x2400x1350-1024x576.webp"
-   },
-   {
-    "titel": "OM onderzoekt vervolging Van der Sloot in Nederland voor moord op Holloway",
-    "normalized": "om onderzoekt vervolging van der sloot in nederland voor moord op holloway",
-    "link": "https://nos.nl/l/2644589",
-    "samenvatting": "Het Openbaar Ministerie van Amsterdam heeft een onderzoeksteam naar de VS en Aruba gestuurd om te kijken of Joran van der Sloot in Nederland vervolgd kan worden voor de moord op Natalee Holloway. Dat meldt het OM na berichtgeving door RTL Boulevard . De moeder van Holloway deed afgelopen maart in Ne",
-    "datum": "2026-12-18T23:23:33.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/9/w/g/W/L/LDobnxFNUQuKAFwTUxMinCRj3R91YNqKarKYyzT/4x447x2928x1647-1024x576.webp"
    }
   ],
   "buitenland": [
    {
-    "titel": "Frankie Valli, leadzanger van The Four Seasons, op 92-jarige leeftijd overleden",
-    "normalized": "frankie valli leadzanger van the four seasons op 92 jarige leeftijd overleden",
+    "titel": "Frankie Valli (92) overleden, bekend van The Four Seasons en Grease-titelsong",
+    "normalized": "frankie valli 92 overleden bekend van the four seasons en grease titelsong",
     "link": "https://nos.nl/l/2644849",
     "samenvatting": "Frankie Valli, leadzanger van de Amerikaanse popgroep The Four Seasons, is op 92-jarige leeftijd overleden. Dat meldt zijn familie in een verklaring gedeeld met het Amerikaanse tijdschrift People. Valli overleed gisteren thuis, omringd door familie en vrienden. Eerder deze maand werd hij nog opgenom",
     "datum": "2026-12-21T04:50:22.000Z",
@@ -2027,15 +2027,6 @@
     "foto": ""
    },
    {
-    "titel": "Tesla wil duizenden werknemers aannemen in fabriek bij Berlijn",
-    "normalized": "tesla wil duizenden werknemers aannemen in fabriek bij berlijn",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTG5wbFBNX2pnRUszNFdfSU5QcjZ5c2RmMGYwTG9URkpQTjBCeElMUmhJOGVGTWtER3d6WElJdHVVUmdiZ0s0UFNCTEpUWFBOWTBaVEVPLWpYNkthaG4yV1doUGJMT1pTZVgxTGF0V2pOVnh1TlRwcXBOY3o4NS1qMzB5NDUyNEdQbllpek1aYkVZOHFxeC1YVldhMA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-20T08:23:47.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Mogelijk honderdduizenden gedupeerden na cyberaanval Canada",
     "normalized": "mogelijk honderdduizenden gedupeerden na cyberaanval canada",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOXNLZzdVOUdaV1JLbVNDX2JGejZVa3VadEU5dkFPdGVFZXdBUHJfbWl3enY1MGVIcHZHcWdGMUVJSEZodDJJMUJDSjl6N0RUX3lsWTNZUE1xRVFDYWJ4Z1BBM2lMeklmTWpmOHg0NDhOM3dGREMtSE1xTTlLOU1vMjdXRDF3aUFUNDREdnNNWWhJYmhwWXRB?oc=5",
@@ -2178,6 +2169,15 @@
     "datum": "2026-12-19T11:00:32.000Z",
     "bron": "Google Nieuws",
     "foto": ""
+   },
+   {
+    "titel": "Ouders van Lindsey sluiten juridische strijd af na uitspraak Hoge Raad: ‘Nu kunnen we met een gerust hart naar haar monument’",
+    "normalized": "ouders van lindsey sluiten juridische strijd af na uitspraak hoge raad nu kunnen we met een gerust hart naar haar monument",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcUlVeDdBLTVJTm1WTUNMeGgyQlQ4RjRteFhLWW1zSmVlMkJFRVllYmczTnFBM2k0MFRTYmY0NnNFUjN4c2NMMkdwaWdzWGpEdUZrdllZVEFlUzBqQzRFLXlMWWtUclowbS15U3l2YkRxdEpBYjJxU0wtZllyYU83U0JrTlllRFFfUE5jWjM5VzZJb2sxcmprSl9paDBucnN3OHNEbmwyRTJjQ1RicG03Qjd5eGU4a3BKdFRYbnZMM1U5WUFvN2NCSHRWMFhlUFlYRFJzWUE3SXZhT2MxX3J2c25EeVpPNmFlWWpBWkJJMkl5dnhJMHVpM0pfM1lJR3c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-19T10:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
    }
   ],
   "brabant": [
@@ -2200,9 +2200,9 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzE1MTUtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz05aWVHZHhraW94a1JGOVlybmZLbHdNZVpra0kwdnROeUd5VXNFZW5lT2dzJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    },
    {
-    "titel": "Steekpartij in Den Bosch na conflict: man naar ziekenhuis",
-    "normalized": "steekpartij in den bosch na conflict man naar ziekenhuis",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039970/steekpartij-in-den-bosch-na-conflict-man-naar-ziekenhuis",
+    "titel": "Steekpartij Den Bosch na conflict: man naar ziekenhuis, twee mannen gepakt",
+    "normalized": "steekpartij den bosch na conflict man naar ziekenhuis twee mannen gepakt",
+    "link": "https://www.omroepbrabant.nl/nieuws/6039970/steekpartij-den-bosch-na-conflict-man-naar-ziekenhuis-twee-mannen-gepakt",
     "samenvatting": "Een man is zondagnacht lichtgewond geraakt bij een steekpartij op de Troelstradreef in Den Bosch. De steekpartij vond plaats na een conflict met een andere man, meldt de politie. &#xD;&#xA; &ldquo;Beide personen gebruikten geweld en zijn aangehouden. De gewonde man is overgebracht naar het ziekenhui",
     "datum": "2026-12-21T03:17:07.000Z",
     "bron": "Omroep Brabant",
@@ -2973,7 +2973,7 @@
    {
     "titel": "Eerst Gorinchem, toen Bergen op Zoom en nu Roosendaal: hoe de Santa Run ineens een kerstmannenborrel werd",
     "normalized": "eerst gorinchem toen bergen op zoom en nu roosendaal hoe de santa run ineens een kerstmannenborrel werd",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR1otSVpva3VEUllKYXc1UFloOHhKdGczTjgtZkoyeVRHR0h3UDV2czB3SmhoVkEwa3hfOGtsdjRGSVUyNjZvUjdjMzNiS0VCWmJBUGl4MjVSb1BFQ2ZaTlA2R2dPVV9SV0ZUVkdRazQ3SFlaZ0hZZ2pmX0JOVE84SUY3WV9XVmpkSkt4bThEckJxOFhJdnZ2LUIxS0pkQnZZNVlLbGdXM25fcFhEUVdUQlMtUUNyNG5HX1R3d3VCTk5MbVpfOEhTZlBOLTl1b3ctNi13MlJUSzJmQQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONzdKM3poZWxIVlpMbHlsS0NWalZLMDZzZTRiN1hJRUtWUzdjbDMxakd5TU4tZW11X0JucXJVZ2ZQSmpiNTdmU05UaGlJZjg0Tkd0YzROS19XX0dUam9jOFpBNE0zWW5ERWZ0NXJ3T3lONXFoTGx0Q1U2VTJfVHVDOFp4Sm5uWHFXQXllX1hWU0t1SjFfMDdKcDFHWTgxTjVrcVFYU3F2dEVfcHpNZFdjM05ZQ05RWHVjUEFwZmFnbVZGZ3NhanVfeUNyR1pkekNKWmRCMVhRTVlMSEk?oc=5",
     "samenvatting": "",
     "datum": "2026-12-20T18:54:00.000Z",
     "bron": "Google Nieuws",
@@ -3036,7 +3036,7 @@
    {
     "titel": "Defect op spoor tussen Roosendaal en Vlissingen opgelost, treinen rijden weer volgens dienstregeling",
     "normalized": "defect op spoor tussen roosendaal en vlissingen opgelost treinen rijden weer volgens dienstregeling",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVk5pRFVENnI5R0JudF9jMmw2R1k2LXJGcnhnYXlnZUxBYnZiT3ZPcWFBZUdnLVBmSDhmWEU2OFQtbkM1cTBMdVVQdm1jZWhxR3RaUEV3NGc3Q2NsY29tb0tQS3d2Q01iSGlZYkhXZlJWT1hZb1piNW9PWjVwaW92SHZRZmVjcHRBUlVmUGtiMldiNklzSnN3LVp5S19mNG9MZ1d0Yk5KcVhfZjBCRzV3Y1JjVUY3blM5MlhobHNZQ1FNbEFaT00wTGZiTktrVG51aU9GbUc4OA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOF9PcDY1M045ZVlMVUFoVGlGXzF1MXhEM1VwNjRjNUJGa1FLaVBxNzZyam52aGhWcTRoZHpkVy12WHBiZ0M4OGlOSUVxdC1qRjhrdV9nOW1weVhzS3JRUlZFUkZaNGZualNDZGhYNS1yeTEtZnVjZC11dXZvUXM1QkFsVHZYaVZfSDc3OTE3VWlBWkdiSUIzWVBOSFhhVTVBcndCcWd0eGNEODlSX2lKX0ZrMmxFUkVJWDJvRk1Ub2hNaWxlQXlNdXU3X216QQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-20T10:10:00.000Z",
     "bron": "Google Nieuws",
@@ -3045,18 +3045,9 @@
    {
     "titel": "Bouw nieuwe Jumbo in Roosendaal loopt vertraging op: supermarkt opent deuren pas volgend jaar",
     "normalized": "bouw nieuwe jumbo in roosendaal loopt vertraging op supermarkt opent deuren pas volgend jaar",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRFd5eE9CWGZjQURXbFA5SVZmMU93azYtMUphZUtlSURRc3dOaXJvSGd0dDlWWVFKVGNDeVJ5R0JjT2pndzczVkplZWVhX2dIOUJWVndNTWVXa3RaZ09zYXlqN0s4WG55cmdtbXE5OFBPTE5KMjEwR0FXNFZKMnNYeHFXazItTE1KcU1QUmZzeFpiMExWXzZXQ1UtR01YY1hzSGQwdEk0MWpkenhmMUZqcFl6MnpfaXJsbk9jRWdySUdlMDBRcUUzZnRuR1Eyczl3N2lv?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT2ZUaXNOWFN0a3pMdVNLRkdGVHRJcjhBNG9ESlFab3I5SjJySXhoOVJsNzZEc2FienVzMUtfUXc4N1c1d2pHaGplblNDWXdycVFtMzhVcTVJUk9yTklZXzUtY01qZFpEVGtLUzhjOG4wRnpXdDllVDJ3blkyNS1VZ1U2ZF9KelZ0YUVSaEFSTmJWRVd4OVpKZTRGdndORzhJTEFKMmZLYmIxZFdQZ3hoY1JsU3NXcTlNT2VZLUtRdE9YdzlwQ05j?oc=5",
     "samenvatting": "",
     "datum": "2026-12-20T10:00:16.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Uilentocht en knutselmiddag bij Wouwse Plantage",
-    "normalized": "uilentocht en knutselmiddag bij wouwse plantage",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOTU1Yll4WFRTanI1T2VNME5aYkJIY3Z4ZTNQVnYyUUN4aFVkZmI5RFhYNC1MNVdHSDJUZS1nal9Oc0VCbFhZZmFqZG5uSkJZNnRsd2N3R1VYUElhdXV5MWJDTFRCc2JnTVNaaHo2SUFNRmEzS2lscXJndDNkNnNwaVpkQ19qbzdTNlBBSVlQUGxxZktGaTBtUw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-20T08:03:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3151,18 +3142,9 @@
     "foto": ""
    },
    {
-    "titel": "Leerlingen Gertrudis strijden tijdens jaarlijkse kerstquiz om de winst",
-    "normalized": "leerlingen gertrudis strijden tijdens jaarlijkse kerstquiz om de winst",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX2h0Ylp1bW5FZTM3Z00yLXROMHNZRlBaa09ZdUxpcWZNNFp1d3dBY1g3R3dIX09PMTI3SVcwbFpsNnhGdFRpUkJQOXEtdFVJOHNmb0N6aHVSeGRval9oZ3dLTlZTdGZUQ2VEQXd5enVuLW43RnVmcjZWOFRNTnBaSVBzbko3LW5JNHYyTjNR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T18:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Roosendaal zoekt uitweg om eigenaar Poolse supermarkt tóch 5 miljoen te betalen",
     "normalized": "roosendaal zoekt uitweg om eigenaar poolse supermarkt toch 5 miljoen te betalen",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnlXdjZaZFhLMno0X2NUVXpLZUdTa1ExWTFxSzJxWXM4MUFwYm9pRmh1anc2WjQ3ajFzVE1DWVVjLUxJTDltQUMxbnJlWXlEV2JMSFpzVlJyOGFveDdzVjI4YUNFVkxUXzdDV2Q0WHdENkZJY2JOc0t2VlpRdmNSaGdiNXY3aDUtUGJ1M3RvWHB1R2pBcEk2QlJqRjViQVVVMjFWOWhMRnh2dG9CSjVEd1Y3MUExdw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUjE3c2d2bW5KNVBGaERmYTRWUVdSMHRDTVBFd0pmSGNUdGpSTTJVbVBhczFKREdBeklHb3lSTmgwYnludXVXcV9qY0FxcTFsMzRNcGRzeGhpdnZGaEt3cTNQWkoteWJyNkRtYlVIcFZIbkp1OE81WWhmNE9vOFBuVVk2ajJiUDJTUHZyWHZMZ0xDUmVRLThpN1REMTU3cEh0b2RJQllBcjUwdDRfS1RWaC1CVF9OWkE5c08zdTBfV1FNQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T16:19:00.000Z",
     "bron": "Google Nieuws",
@@ -3219,6 +3201,24 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaDMtNTZ5Si1EVUpxVlh0VTlDcklnN3ZEUWxNNXNqdm1PZGxabTJ4MVJfN2xKZDJFRnNoTzhWWlk1cEpCRTltX1JGRWxxbUFibU1vamw4dTBJMWFJaDJzWjhYZE9UR2RsX2NjNnJCb1FpR3NLSEllN1Z2N2R2Y1ZaV1FiWEhVcDAw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T10:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Klemmend beroep op Roosendaalse raadsleden: ‘Verhuis verslaafdenopvang niet naar buurtschap Haiink’",
+    "normalized": "klemmend beroep op roosendaalse raadsleden verhuis verslaafdenopvang niet naar buurtschap haiink",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOXzI1YVpjQk9zR2tlUV9rODRkSVBQSnJ3Q1BlSXZDamNya2hKcHgxNXNhazEtaXROSmZRQmlMYi1rOUExd3lOa00wbGgwa2NXQXpoNG8tbk0yRi0wVnBwSlpBcElPYU9xZmc2RXZOWnU2SDFpQ2l5SlhxX0M2MndOZUpHUF82eW5xUkNTWlplWlAySGE5eDR6OGU0Q2xkQlRZeWZSTWlxRkJXQXhHNUtjMGhNN1U1U2EwaUpQN3MwY2RqLUM2SzJNSGFvXzN1NG5nRGc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T09:58:18.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Nieuwe fase voor EKP: van tijdelijk theaternaar levendige plek in de Spoorzone",
+    "normalized": "nieuwe fase voor ekp van tijdelijk theaternaar levendige plek in de spoorzone",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV3d6OS01REJ3THZCb21jQkhSdm04d2x0U1JWX2d6RzMwVDFka05aeWNHXzVLWDlZaUxhbjFLczgxcjNPTXdvcWxkb3BUNnZMQWZSb1pXSlhSelluamUzeXJxeGV3dzhzcEhFY096Tk5fYkR2ZDVMc2liZDRGd3RYUHl6ajBVRkNZaFhQMDFFRnhyalB6a1BsOFo1aXdvSmdWWEpsbUpzbVVTNHZwX0dDNg?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-18T08:42:06.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
