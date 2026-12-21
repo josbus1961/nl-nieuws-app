@@ -1,8 +1,35 @@
 {
- "gegenereerd": "2026-12-21T16:34:58.837Z",
+ "gegenereerd": "2026-12-21T17:00:26.246Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Roermond vernietigde per ongeluk honderden mappen met persoonsgegevens",
+    "normalized": "roermond vernietigde per ongeluk honderden mappen met persoonsgegevens",
+    "link": "https://nos.nl/l/2644923",
+    "samenvatting": "De gemeente Roermond heeft per ongeluk honderden fysieke archiefmappen met persoonsgegevens te vroeg vernietigd. Dat gebeurde al tijdens het opruimen van het gemeentearchief in de zomer van 2025, maar is recent pas ontdekt. Omdat één archiefmap meerdere (individuele) dossiers kan bevatten, weet de g",
+    "datum": "2026-12-21T16:58:00.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/8/P/v/q/3/tfYHzqw8zm1CEaPWHMsa4UYCH8Pywqw2jeV2h85/4x158x2992x1683-1024x576.webp"
+   },
+   {
+    "titel": "December is het nieuwe november: nooit was het zoveel warmer",
+    "normalized": "december is het nieuwe november nooit was het zoveel warmer",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5671838/december-nieuwe-november-warmer",
+    "samenvatting": "De maand is nog niet voorbij, maar het lijkt er nu al op dat december nog nooit zoveel warmer is geweest dan november. Het heeft de hele maand niet gevroren en er wordt voorlopig geen vorst verwacht.",
+    "datum": "2026-12-21T16:45:44.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/ANP-579090479.jpg?itok=0Fya6OWI&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Jake Paul hervindt plezier in boksen na tijd met Jutta Leerdam en zijn familie",
+    "normalized": "jake paul hervindt plezier in boksen na tijd met jutta leerdam en zijn familie",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671840/jake-paul-hervindt-plezier-boksen-jutta-leerdam",
+    "samenvatting": "Na weken van vroeg opstaan, kilometers hardlopen en zware trainingen is Jake Paul (29) naar eigen zeggen opnieuw verliefd geworden op het boksen. Op Instagram vertelt de Amerikaan welke rol zijn verloofde Jutta Leerdam (27) en zijn familie daarin speelden.",
+    "datum": "2026-12-21T16:34:41.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/08/18/GettyImages-2286718108.jpg?itok=uabLL6_b&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1997&amp;cropHeight=1123&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
    {
     "titel": "Moeder en dochter (4) uit Syrië verblijven al weken in luchthaven van München",
     "normalized": "moeder en dochter 4 uit syrie verblijven al weken in luchthaven van munchen",
@@ -31,13 +58,13 @@
     "foto": "https://images.cdn.nos.nl/8/2/2/m/8/6/iDUdkRujoCPxrejw83s3Wyjm6KLTowW6LzSW5Yr/8x6x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Vrouw bevalt in vliegtuig, baby krijgt gratis jaarlijkse vlucht gedurende zijn jeugd",
-    "normalized": "vrouw bevalt in vliegtuig baby krijgt gratis jaarlijkse vlucht gedurende zijn jeugd",
-    "link": "https://www.nu.nl/buitenland/6420623/vrouw-bevalt-in-vliegtuig-baby-krijgt-gratis-jaarlijkse-vlucht-gedurende-zijn-jeugd.html",
+    "titel": "Vrouw bevalt in vliegtuig, baby krijgt tot achttiende verjaardag elk jaar gratis vlucht",
+    "normalized": "vrouw bevalt in vliegtuig baby krijgt tot achttiende verjaardag elk jaar gratis vlucht",
+    "link": "https://www.nu.nl/buitenland/6420623/vrouw-bevalt-in-vliegtuig-baby-krijgt-tot-achttiende-verjaardag-elk-jaar-gratis-vlucht.html",
     "samenvatting": "Een vrouw is vorige week bevallen aan boord van een vlucht van Guadeloupe naar Parijs. De baby krijgt tot zijn achttiende verjaardag elk jaar een gratis langeafstandsvlucht cadeau van luchtvaartmaatschappij Air Caraïbes.",
     "datum": "2026-12-21T16:03:36.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/58rx003a5dvo_sqr256/1392/0/2476/2476/vrouw-bevalt-in-vliegtuig-baby-krijgt-gratis-jaarlijkse-vlucht-gedurende-zijn-jeugd.jpg"
+    "foto": "https://images.nu.nl/m/58rx003a5dvo_sqr256/1392/0/2476/2476/vrouw-bevalt-in-vliegtuig-baby-krijgt-tot-achttiende-verjaardag-elk-jaar-gratis-vlucht.jpg"
    },
    {
     "titel": "Floris Göbel blikt terug op overwinning in Waar de F*ck is Stuk?: 'We gingen absoluut voor de winst'",
@@ -124,7 +151,7 @@
     "titel": "Bus in Rotterdam valt meters naar beneden, chauffeur gewond",
     "normalized": "bus in rotterdam valt meters naar beneden chauffeur gewond",
     "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5671830/gewonde-rotterdam-bus-meters",
-    "samenvatting": "Een lijnbus is bij Rotterdam Zuidplein van een schuine helling afgereden, een paar meter naar beneden gevallen en op de zijkant terechtgekomen. De buschauffeur is daarbij gewond geraakt.",
+    "samenvatting": "Een lijnbus is bij Rotterdam Zuidplein van een schuine helling afgereden, drie tot vier meter naar beneden gevallen en op de zijkant terechtgekomen. De buschauffeur is daarbij gewond geraakt.",
     "datum": "2026-12-21T15:19:56.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/ANP-579373146.jpg?itok=J8qhw11d&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
@@ -245,36 +272,18 @@
     "datum": "2026-12-21T14:32:58.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/C/M/E/5/t/1DxdhQLnkTmevNTqTunnD8CuV7EBz5t6mQPsK8d/8x191x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "De Bondgenoten-kandidaat betrapt vriend met 'MILF' in camper",
-    "normalized": "de bondgenoten kandidaat betrapt vriend met milf in camper",
-    "link": "https://www.rtl.nl/boulevard/video/256a2ad6-dbf5-47a1-850e-3db1230aab87/de-bondgenoten-kandidaat-betrapt-vriend-met",
-    "samenvatting": "De term 'MILF' vliegt door de loods van 'De Bondgenoten' nadat iemands partner ermee is betrapt in een camper. Van een gezellig kampeeruitje lijkt weinig sprake te zijn… Maar hoe maak je van zo'n ongemakkelijke situatie toch nog iets leuks? Juist: door er gewoon een liedje over te schrijven. Meer zi",
-    "datum": "2026-12-21T14:30:44.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=256a2ad6-dbf5-47a1-850e-3db1230aab87"
-   },
-   {
-    "titel": "Moordopdracht van Nederlandse hacker (24) was gericht op Google-onderzoeker",
-    "normalized": "moordopdracht van nederlandse hacker 24 was gericht op google onderzoeker",
-    "link": "https://nos.nl/l/2644903",
-    "samenvatting": "Een van de moordopdrachten waarvoor in september een 24-jarige Nederlandse hacker is aangehouden was gericht tegen een onderzoeker die tot deze maand voor Google werkte. Dat maakte het Openbaar Ministerie vandaag bekend in de rechtbank Rotterdam. Bij Google deed de man onderzoek naar criminele hacke",
-    "datum": "2026-12-21T14:24:09.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/2/A/A/C/N/8vsP8oH2CFkcnr8QiwmuNYUmbLwvvBVUsMUL9ZW/4x55x2992x1683-1024x576.webp"
-   },
-   {
-    "titel": "Groenlandse premier vreesde ontvoering door VS vanwege belangstelling Trump",
-    "normalized": "groenlandse premier vreesde ontvoering door vs vanwege belangstelling trump",
-    "link": "https://www.nu.nl/buitenland/6420612/groenlandse-premier-vreesde-ontvoering-door-vs-vanwege-belangstelling-trump.html",
-    "samenvatting": "Premier Jens-Frederik Nielsen van Groenland was begin dit jaar bang dat hij gevangengenomen zou worden tijdens een Amerikaanse militaire operatie, vergelijkbaar met de actie tegen de Venezolaanse leider Nicolás Maduro. Daar had Groenland een plan voor klaarliggen.",
-    "datum": "2026-12-21T14:21:46.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/y52x3sbax2wf_sqr256/656/0/3262/3262/groenlandse-premier-vreesde-ontvoering-door-vs-vanwege-belangstelling-trump.jpg"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Politie vindt 75 kilo zwaar vuurwerk in Almeerse flat, deels verstopt in bank",
+    "normalized": "politie vindt 75 kilo zwaar vuurwerk in almeerse flat deels verstopt in bank",
+    "link": "https://www.nu.nl/binnenland/6420628/politie-vindt-75-kilo-zwaar-vuurwerk-in-almeerse-flat-deels-verstopt-in-bank.html",
+    "samenvatting": "De politie heeft maandag 75 kilo aan zwaar vuurwerk gevonden in een flat in Almere. Een deel daarvan zat verstopt in een bank. De politie kwam het adres op het spoor in een onderzoek naar vuurwerk.",
+    "datum": "2026-12-21T16:59:23.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/exwx6zdazdy5_sqr256/55/0/576/576/politie-vindt-75-kilo-zwaar-vuurwerk-in-almeerse-flat-deels-verstopt-in-bank.jpg"
+   },
    {
     "titel": "Lijnbus stort meters naar beneden van viaduct in Rotterdam-Charlois",
     "normalized": "lijnbus stort meters naar beneden van viaduct in rotterdam charlois",
@@ -285,13 +294,13 @@
     "foto": "https://images.cdn.nos.nl/3/B/v/6/k/h/YigdLByJsZhgZEYdtExePTF2tHZfUNPYY88K2Yi/0x200x1920x1080-1024x576.webp"
    },
    {
-    "titel": "Na ruim honderd jaar een supermaan rond Kerst: 'Hopen dat we 'm te zien krijgen'",
-    "normalized": "na ruim honderd jaar een supermaan rond kerst hopen dat we m te zien krijgen",
-    "link": "https://www.nu.nl/binnenland/6420580/na-ruim-honderd-jaar-een-supermaan-rond-kerst-hopen-dat-we-m-te-zien-krijgen.html",
+    "titel": "Eerste supermaan met Kerst in ruim een eeuw: 'Hopen op gaatje in wolkendek'",
+    "normalized": "eerste supermaan met kerst in ruim een eeuw hopen op gaatje in wolkendek",
+    "link": "https://www.nu.nl/binnenland/6420580/eerste-supermaan-met-kerst-in-ruim-een-eeuw-hopen-op-gaatje-in-wolkendek.html",
     "samenvatting": "Voor het eerst in ruim honderd jaar verschijnt rond de Kerst een volle supermaan aan de hemel. Toch is het spannend of we hem met het blote oog kunnen zien: de weersverwachtingen wijzen op veel bewolking.",
     "datum": "2026-12-21T15:33:14.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/t6axkyfaeg6h_sqr256/1274/0/3331/3331/na-ruim-honderd-jaar-een-supermaan-rond-kerst-hopen-dat-we-m-te-zien-krijgen.jpg"
+    "foto": "https://images.nu.nl/m/t6axkyfaeg6h_sqr256/1274/0/3331/3331/eerste-supermaan-met-kerst-in-ruim-een-eeuw-hopen-op-gaatje-in-wolkendek.jpg"
    },
    {
     "titel": "Bommelerwaard zwaar vervuild met verboden dichloorvos: 'Nieuw dieptepunt'",
@@ -327,7 +336,7 @@
     "samenvatting": "Een lijnbus is van een viaduct gereden en meters naar beneden gevallen bij busstation Zuidplein in Rotterdam. In de bus zat alleen een chauffeur, die gewond is geraakt.",
     "datum": "2026-12-21T14:46:33.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/h04x2eja82os_sqr256/2030/0/4672/4672/bus-valt-meters-omlaag-van-viaduct-in-rotterdam-chauffeur-gewond.jpg"
+    "foto": "https://images.nu.nl/m/h04x2eja82os_sqr256/1565/0/4672/4672/bus-valt-meters-omlaag-van-viaduct-in-rotterdam-chauffeur-gewond.jpg"
    },
    {
     "titel": "Celstraffen tot 20 jaar voor mislukte moordaanslag op Iraanse activist in Haarlem",
@@ -535,15 +544,6 @@
     "datum": "2026-12-20T06:02:19.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/7/Z/G/2/3/4K8wzKfozgGUBQDouiNnQrXrvdJZ8k2E9nNHYte/0x0x1920x1080-1024x576.webp"
-   },
-   {
-    "titel": "Zelfs droomboeren van het kabinet worstelen met nieuwe stikstofeisen",
-    "normalized": "zelfs droomboeren van het kabinet worstelen met nieuwe stikstofeisen",
-    "link": "https://www.nu.nl/job-van-der-plicht/6419444/zelfs-droomboeren-van-het-kabinet-worstelen-met-nieuwe-stikstofeisen.html",
-    "samenvatting": "Opnieuw kregen boeren dit jaar een ingrijpend maatregelenpakket voorgeschoteld. Zelfs boeren die werken zoals de overheid graag ziet, dreigen hard te worden geraakt. Richard Pieterse, een biologische boer uit Overijssel, vertelt erover. \"Ik vraag me echt af of de overheid zelf weet wat ze willen.\"",
-    "datum": "2026-12-20T04:01:20.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3zpx5ojah1jw_sqr256/650/0/1080/1080/zelfs-droomboeren-van-het-kabinet-worstelen-met-nieuwe-stikstofeisen.jpg"
    }
   ],
   "buitenland": [
@@ -575,13 +575,13 @@
     "foto": "https://images.cdn.nos.nl/8/2/2/m/8/6/iDUdkRujoCPxrejw83s3Wyjm6KLTowW6LzSW5Yr/8x6x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Vrouw bevalt in vliegtuig, baby krijgt gratis jaarlijkse vlucht gedurende zijn jeugd",
-    "normalized": "vrouw bevalt in vliegtuig baby krijgt gratis jaarlijkse vlucht gedurende zijn jeugd",
-    "link": "https://www.nu.nl/buitenland/6420623/vrouw-bevalt-in-vliegtuig-baby-krijgt-gratis-jaarlijkse-vlucht-gedurende-zijn-jeugd.html",
+    "titel": "Vrouw bevalt in vliegtuig, baby krijgt tot achttiende verjaardag elk jaar gratis vlucht",
+    "normalized": "vrouw bevalt in vliegtuig baby krijgt tot achttiende verjaardag elk jaar gratis vlucht",
+    "link": "https://www.nu.nl/buitenland/6420623/vrouw-bevalt-in-vliegtuig-baby-krijgt-tot-achttiende-verjaardag-elk-jaar-gratis-vlucht.html",
     "samenvatting": "Een vrouw is vorige week bevallen aan boord van een vlucht van Guadeloupe naar Parijs. De baby krijgt tot zijn achttiende verjaardag elk jaar een gratis langeafstandsvlucht cadeau van luchtvaartmaatschappij Air Caraïbes.",
     "datum": "2026-12-21T16:03:36.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/58rx003a5dvo_sqr256/1392/0/2476/2476/vrouw-bevalt-in-vliegtuig-baby-krijgt-gratis-jaarlijkse-vlucht-gedurende-zijn-jeugd.jpg"
+    "foto": "https://images.nu.nl/m/58rx003a5dvo_sqr256/1392/0/2476/2476/vrouw-bevalt-in-vliegtuig-baby-krijgt-tot-achttiende-verjaardag-elk-jaar-gratis-vlucht.jpg"
    },
    {
     "titel": "Oud-premier van Servië opgepakt in corruptieonderzoek",
@@ -1002,19 +1002,28 @@
   ],
   "economie": [
    {
-    "titel": "OpenAI legt AI-experiment stil omdat bots virtuele wereld bouwen en trouwen",
-    "normalized": "openai legt ai experiment stil omdat bots virtuele wereld bouwen en trouwen",
-    "link": "https://www.nu.nl/economie/6420621/openai-legt-ai-experiment-stil-omdat-bots-virtuele-wereld-bouwen-en-trouwen.html",
+    "titel": "EU en Verenigd Koninkrijk stellen importheffing op elektrische auto's opnieuw uit",
+    "normalized": "eu en verenigd koninkrijk stellen importheffing op elektrische auto s opnieuw uit",
+    "link": "https://www.nu.nl/economie/6420629/eu-en-verenigd-koninkrijk-stellen-importheffing-op-elektrische-autos-opnieuw-uit.html",
+    "samenvatting": "Autofabrikanten hoeven voorlopig geen extra belasting te betalen op elektrische auto's die ze tussen de Europese Unie en het Verenigd Koninkrijk verkopen. De twee partijen stellen die regels opnieuw uit, omdat in Europa nog te weinig batterijen worden gemaakt.",
+    "datum": "2026-12-21T16:38:06.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/1l0xgnwarrb2_sqr256/1853/0/3477/3477/eu-en-verenigd-koninkrijk-stellen-importheffing-op-elektrische-autos-opnieuw-uit.jpg"
+   },
+   {
+    "titel": "OpenAI legt experiment stil omdat bots 'bruiloft' organiseren en 'dochter' maken",
+    "normalized": "openai legt experiment stil omdat bots bruiloft organiseren en dochter maken",
+    "link": "https://www.nu.nl/economie/6420621/openai-legt-experiment-stil-omdat-bots-bruiloft-organiseren-en-dochter-maken.html",
     "samenvatting": "OpenAI heeft een experiment stilgelegd omdat een groep AI-bots zijn eigen gang ging. De bots moesten onderzoek doen naar computerchips, maar maakten muziek en gedichten, trainden een eigen AI-model en bouwden een virtuele wereld waarin ze een bruiloft organiseerden.",
     "datum": "2026-12-21T15:39:19.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/5eax2pna99vc_sqr256/289/0/3079/3079/openai-legt-ai-experiment-stil-omdat-bots-virtuele-wereld-bouwen-en-trouwen.jpg"
+    "foto": "https://images.nu.nl/m/5eax2pna99vc_sqr256/289/0/3079/3079/openai-legt-experiment-stil-omdat-bots-bruiloft-organiseren-en-dochter-maken.jpg"
    },
    {
     "titel": "Sportschool Saints &amp; Stars krijgt boete van 150.000 euro, taakstraf voor oprichter",
     "normalized": "sportschool saints amp stars krijgt boete van 150 000 euro taakstraf voor oprichter",
     "link": "https://www.nu.nl/economie/6420602/sportschool-saints-stars-krijgt-boete-van-150000-euro-taakstraf-voor-oprichter.html",
-    "samenvatting": "De Amsterdamse sportschoolketen Saints &amp; Stars en oprichter Tom Moos krijgen straffen voor mensensmokkel en illegaal werk. Het bedrijf krijgt 150.000 euro boete, Moos krijgt 180 uur taakstraf en 25.000 euro boete. Ze accepteren de straffen die het OM heeft opgelegd.",
+    "samenvatting": "De Amsterdamse sportschoolketen Saints &amp; Stars krijgt een boete van 150.000 euro voor mensensmokkel. Oprichter Tom Moos krijgt een taakstraf van 180 uur en een boete van 25.000 euro voor het faciliteren van illegaal verblijf. Ze accepteren de straffen die het OM heeft opgelegd.",
     "datum": "2026-12-21T13:26:40.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/bb9xlj3ahz67_sqr256/2005/3/3445/3445/sportschool-saints-stars-krijgt-boete-van-150000-euro-taakstraf-voor-oprichter.jpg"
@@ -1261,15 +1270,6 @@
     "datum": "2026-12-18T12:59:55.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/g32xmn4apz17_sqr256/414/0/3429/3429/theranos-oprichter-elizabeth-holmes-wil-dat-rechtbank-haar-celstraf-vernietigt.jpg"
-   },
-   {
-    "titel": "Miljardair geeft Schotse landgoederen ter waarde van 46 miljoen euro weg",
-    "normalized": "miljardair geeft schotse landgoederen ter waarde van 46 miljoen euro weg",
-    "link": "https://www.nu.nl/economie/6420344/miljardair-geeft-schotse-landgoederen-ter-waarde-van-46-miljoen-euro-weg.html",
-    "samenvatting": "De Britse miljardair en filantroop Alex Gerko heeft drie grote landgoederen in de Schotse Highlands geschonken aan natuurorganisatie Scottish Wildlife Trust. Dat heeft hij gedaan zodat de natuur kan herstellen. Het land is volgens de organisatie 40 miljoen pond (46 miljoen euro) waard.",
-    "datum": "2026-12-18T12:51:33.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/p4txcuaae45x_sqr256/0/0/3836/3836/miljardair-geeft-schotse-landgoederen-ter-waarde-van-46-miljoen-euro-weg.jpg"
    }
   ],
   "sport": [
@@ -1734,7 +1734,7 @@
     "samenvatting": "Een van de moordopdrachten waarvoor in september een 24-jarige Nederlandse hacker is aangehouden was gericht tegen een onderzoeker die tot deze maand voor Google werkte. Dat maakte het Openbaar Ministerie vandaag bekend in de rechtbank Rotterdam. Bij Google deed de man onderzoek naar criminele hacke",
     "datum": "2026-12-21T14:24:09.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/2/A/A/C/N/8vsP8oH2CFkcnr8QiwmuNYUmbLwvvBVUsMUL9ZW/4x55x2992x1683-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/4/F/E/U/H/e/kLWDbwDaMoAp31UsRP1B9ic9D1xs65oQB1qAqzs/6x144x2320x1305-1024x576.webp"
    },
    {
     "titel": "'Hackers van ander land maakten onderzoeksgegevens TU Delft buit'",
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Terugblik op een bijzonder jaar amateurvoetbal in Zeeland",
+    "normalized": "terugblik op een bijzonder jaar amateurvoetbal in zeeland",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSjFxWm1ybXBsWW54MTVtRE9YMHhHVldfS1V5X1BxN3pFeEhWb2JnNjZVN1U0Y1RQNm1CeGxCQVI4WG93WDFoUDRlcmRoY1JKeE1nRG9IYW50ZWYtZkJ5bGhiLWJlUk1uRjRpRjlnVkt0anNDM2NiSjN2aFVoTWR1Tk1UOFFMZkdjY0FTTVBpbEtiaFRIc2N5bDJMdU5pUQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T16:26:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Vuurwerk en de jaarwisseling: verwacht u meer of minder overlast door verbod?",
     "normalized": "vuurwerk en de jaarwisseling verwacht u meer of minder overlast door verbod",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2pqel9Tb0lyYWVOb3VNaVFIbDdNNUxZRE5fbTJ4OXBHeDhtWW85OWlsRVhJOVBGSnpSdlNHX25ZUURkWmZ6aGlQSGVZbjFXNTE1T0I4T0NWZDBfcjBDV2FFRFpSMnlKWVRjNEFaMm5QN0FoT1I0eDd2QTZyZzlvbmRwbW03UUU3REt6cE5tX1htNGV5NTVkUnphU3NPYzI5WU9zMVZPUkhOckZUWkRjU1R1RFA?oc=5",
@@ -1933,15 +1942,6 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGJ5bnFYM01sQXlEUnhEUWJKajE4N004S095aHd2NHJyRG1FY1ViX0pXa0I4UzdOV0lseFRna0hyNzVXWFIxaTc3ekxuTDZFTlpubWRNdjVJNUhfSnhCT3RQMHpvNk1WT012aGdWOUhZME9CSUpMRDhnZjRHQnE4UHNOTFB4Zms3cVdheUx4bnF4c0VVMmdn?oc=5",
     "samenvatting": "",
     "datum": "2026-12-21T13:25:51.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "KNRM Breskens opent nieuw reddingstation na jaren van ruimtegebrek",
-    "normalized": "knrm breskens opent nieuw reddingstation na jaren van ruimtegebrek",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0RkYjZ3UHFXemFpTFlhd2dfSUJRYWlZRU5md0hfME9KT24yZ253cEVOcGk3YzRhVS0wbUF1Vm4zQzE0QVNNV0NYdzhabjR6SzlMSXEtMHJIVGVjeXRFWHB2WngyZkgtd28ySW01d1VjeFc3Y25pMjZNN1BuR1hjY2RHOTBYRHdwVjdqWGdFdWx4Z3hRcWN3d1ZJMWtmX1U?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-21T13:03:03.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2072,6 +2072,15 @@
     "foto": ""
    },
    {
+    "titel": "Laatste kans om te stemmen voor de Kerst Top 30",
+    "normalized": "laatste kans om te stemmen voor de kerst top 30",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT1BiaEVRS1NKVWxiS1JjMjdyMXNlaFh3SmRqb0hFd1hYNF9qOENaZ2pvNzBLd3hKQjlZSEJnaGpyTVFlQnBza0drUkdiY3gtaGRiZmR5WmlTX05nWUx6alZUWUhWR1prdTVWOGFHMzkwZW01MFloTDV2dV9sSDJZM2JvVjFFaGl0cFByY0RzVXBxUlFqRTNj?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T06:36:28.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Kerstavond 2026: dit is er in Middelburg te doen",
     "normalized": "kerstavond 2026 dit is er in middelburg te doen",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ29oX2Q5emRtV3RCVGNFVS1wQWFUeDM5MkNkUzRfcGY2S1BOZkE5ZUhSQzl3WG5pT0ZSNUtWZjRJLW5ick9rc0lvQWU1eW01b3loNXlTbHE0WjJiTFFLc0dOZUpKTUZ5VjZFV1J3U2J2cXNFRlM1WG96TDlFdnFiaVkyZDNwS1o4YkdrWlRNNkw?oc=5",
@@ -2081,11 +2090,11 @@
     "foto": ""
    },
    {
-    "titel": "Frankie Valli, zanger van The Four Seasons, overleden",
-    "normalized": "frankie valli zanger van the four seasons overleden",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1oyeEk0MDNKUTVMN01VSTZsVHl0bjM5Z0NSX0ItNHFwRmhNR3NMYXZiOWlYRk56YVZkdWZQaWlYckhQTlpmbklBdXFJeHlGcXBqQ09NajRpRnV2dktOOHNvWEhKazZlUm9xRW02bWQtYmFMbWc1RVBnalhEWUFJd055cEkySzVnMWVPag?oc=5",
+    "titel": "Nieuws Vrije Tijd en Recreatie over zeeland met kinderen op 21 december 2026",
+    "normalized": "nieuws vrije tijd en recreatie over zeeland met kinderen op 21 december 2026",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KOXE5ZW5ySVE1bTZkTFd4V3VyUUlrU2hJcDVVVXU4UlNuSl9JQzcxNHd2MWlEM1NzdWpBVGhjVU53OWppdm1OMmdZUldRVkRyR3kxY1dtejdtZ3UwOHV2UEZyNE0yOFAtUjk0enpoM2NjQQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-21T05:16:52.000Z",
+    "datum": "2026-12-21T00:50:23.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2169,18 +2178,27 @@
     "datum": "2026-12-20T09:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Vrijwillige verkoop, geen onteigening: Goes trekt 7,5 miljoen euro uit voor grond rond nieuw ziekenhuis",
-    "normalized": "vrijwillige verkoop geen onteigening goes trekt 7 5 miljoen euro uit voor grond rond nieuw ziekenhuis",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU0VLU0lIN3ZoRllzTUEtdGtsV3lWbDQ5N3BudnhrSnRXd3R5dnpzU0lNSzFhajVNN2NNX1ZPOF85R2RDMkd5aWJIRjFnanlkTTVpQ2I3d1lSQzN4VEE1dk5ySEFybHRKeVl6aUtrSWVBUTNmVzRUU1ZxOHZXakVJRVJGbjUyNHhPd1hndnp3eW92NjBaY01BbklTMzVkd2pYQVliNzBmS2syb0k1YTM4R2puNFpvNmlzUEU3aWFNQnNhLVpTTHhzbFdzWTB6Tmp5SWc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-20T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Willy en René: &#39;PEC parkeerde de spelersbus en de supportersbus&#39;",
+    "normalized": "willy en rene 39 pec parkeerde de spelersbus en de supportersbus 39",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040185/willy-en-rene-pec-parkeerde-de-spelersbus-en-de-supportersbus",
+    "samenvatting": "PSV liep uit op Ajax en werd voor de derde keer op rij winterkampioen van Nederland, maar toch overheerst er chagrijn bij de gebroeders Van de Kerkhof na de magere 1-0 zege op PEC Zwolle. &#xD;&#xA; &#34;Ze hadden niet alleen de spelersbus geparkeerd maar ook nog de supportersbus&#34;, zegt Ren&eacu",
+    "datum": "2026-12-21T16:52:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.39/0.26/cmV2aXNpb25zLzQxNDI1NzQtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz11QmhPaTlKN1JTV0JHJTJCMTYwZyUyRk1BbWhDdjdVMiUyRktXYzZ0c1F6bkthejlZJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
+   {
+    "titel": "Twee touringcars botsen op A50: 130 passagiers langs de snelweg",
+    "normalized": "twee touringcars botsen op a50 130 passagiers langs de snelweg",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040211/twee-touringcars-botsen-op-a50-130-passagiers-langs-de-snelweg",
+    "samenvatting": "Twee touringcars zijn maandag rond half zes op elkaar gebotst op de A50 bij Son en Breugel. Zo'n 130 passagiers moesten de bussen uit en kwamen met hun koffers en kinderwagens langs de snelweg terecht. De bussen werden door de NS ingezet als vervangend vervoer tussen Boxtel en Eindhoven. &#xD;&#xA; ",
+    "datum": "2026-12-21T16:45:08.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzIwODktMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1sNlklMkZLdCUyQklCekd3RnBjJTJGZXNVbGVRc1I5a3JOTFFtWlpvTndTT25idE4wJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
    {
     "titel": "Tijn stal onze harten met zijn nagellak-actie, vandaag 10 jaar geleden",
     "normalized": "tijn stal onze harten met zijn nagellak actie vandaag 10 jaar geleden",
@@ -2194,7 +2212,7 @@
     "titel": "Joep en konijn Kees al 17 jaar onafscheidelijk: &#39;Altijd spannend met kerst&#39;",
     "normalized": "joep en konijn kees al 17 jaar onafscheidelijk 39 altijd spannend met kerst 39",
     "link": "https://www.omroepbrabant.nl/nieuws/6040131/joep-en-konijn-kees-al-17-jaar-onafscheidelijk-altijd-spannend-met-kerst",
-    "samenvatting": "Heeft Joep de Gans uit Dorst het oudste konijn van Nederland? Het zou zo maar kunnen. Toen de 22-jarige student afgelopen weekend eens ging tellen, kwam hij erachter dat konijn Kees ondertussen 17 is. &#34;Ik heb hem gekregen toen ik vijf was.&#34; &#xD;&#xA; Tijdens een ritje met vrienden naar Gent",
+    "samenvatting": "Heeft Joep de Gans uit Dorst het oudste konijn van Nederland? Het zou zo maar kunnen. Toen de 22-jarige student afgelopen weekend eens ging tellen, kwam hij erachter dat konijn Kees ondertussen 17 is. &#34;Ik heb haar gekregen toen ik vijf was.&#34; &#xD;&#xA; Tijdens een ritje met vrienden naar Gen",
     "datum": "2026-12-21T15:30:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzE5OTAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1Zb2U4NTQlMkZLVXhKMWZlaWNKcnZ2bDZSU203Sm82b1VDaG4lMkIlMkIlMkJlQUM2OXclM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
@@ -2387,24 +2405,6 @@
     "datum": "2026-12-20T20:53:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.52/0.59/cmV2aXNpb25zLzUwMzE0NjYtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1YT0lod0xsZWFPJTJCNEliMXNuM281dkhzczFmUTkwaHh5dllWYUczJTJGdUwlMkJnJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Twee mensen naar ziekenhuis na ongeluk met drie auto&#39;s op A59",
-    "normalized": "twee mensen naar ziekenhuis na ongeluk met drie auto 39 s op a59",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039959/twee-mensen-naar-ziekenhuis-na-ongeluk-met-drie-autos-op-a59",
-    "samenvatting": "Op de A59 bij knooppunt Hooipolder is zondagavond een ongeluk met drie auto's gebeurd. De schade is groot en twee mensen zijn gewond naar het ziekenhuis gebracht. &#xD;&#xA; Drie brandweerwagens, meerdere ambulances en de politie kwamen op het ongeval af. Ook een traumahelikopter landde op de snelwe",
-    "datum": "2026-12-20T19:51:19.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzE0NTMtMi5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1BcTclMkZYYnNaRWhkMUFIJTJCek9TVThsNW9kRkxBRWpRSlhCWllndHlvaGVkayUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
-   },
-   {
-    "titel": "Nieuw schilderij kan niet in klamme tent van boulesclub: &#39;Het is triest&#39;",
-    "normalized": "nieuw schilderij kan niet in klamme tent van boulesclub 39 het is triest 39",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039953/nieuw-schilderij-kan-niet-in-klamme-tent-van-boulesclub-het-is-triest",
-    "samenvatting": "Een schilderij dat eindelijk wat kleur moest geven aan de grijze, barre jeu de boules-tenten van P&eacute;tanque Union Bois le Duc in Den Bosch. Al langere tijd smeekt de vereniging de gemeente om een nieuwe accommodatie waar de sporters droog en warm hun balletjes kunnen gooien. De gemeente gaat da",
-    "datum": "2026-12-20T19:00:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzE0MzctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1jclNMRE11UW4yS0xJMkQ2RDloc1lHcyUyQmwzTUZjNUVJVTlvbXRxUHNMUE0lM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    }
   ],
   "borsele": [
@@ -2468,15 +2468,6 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeFlzdWNtNGRpMHdXMnNxVFlpNWNLdXVZbXhrd2FBVFZodzUxUm5NNE5sZ2dfUTRMTU5pNDUwT004Y2ZZSDdPWnZDNzRvczMzR1FTQ2RoS1JXVkRBZEY3QVN0clJmbXZ3Y3dfcHBnck5ZT2NNb1pMWEwxWjUtRF9JS3RXeXphYVVERlZlRVQ1TkZ3SHhFVXdaTk95OVhZdnAyZi1CX3Npb2EzbFN0ZXllYlJvS01wSWFrdWt6UHNR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T12:33:18.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Lionsclub zamelt DE-punten in voor voedselbank",
-    "normalized": "lionsclub zamelt de punten in voor voedselbank",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLTVaem55aDAxMDFkOEpwRFR4eDRqSkUyamY5Sk1aSWtRVnVLUnJiTjRXODdCczJ5RV9JUWRsbi1kbVBZTWVpVC10anJiVW5vZ1lHbkM0OFhVemg3bGh5V3p2cXRPeEpVcEV1UEczT0FPU1FKb2UyZGpGRk5FU3Ywc2RMOFJEd2RnWDdkYjBRY2t6Q3RHZHFXaklJMGxnUQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T09:59:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2673,6 +2664,15 @@
     "titel": "Borsele houdt informatieavonden over nieuw subsidieportaal in Heinkenszand",
     "normalized": "borsele houdt informatieavonden over nieuw subsidieportaal in heinkenszand",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUZEWWFPbWtOcHp5T1BNbEV2bFdxeTF2NV9LN0k4T25tS2VPbzFYcGFJV1RVeWhtZEU3MmYyNy11Y2ticE1sU3NuaWZyRGNyUlhqUDlaVjhicVVEWWg1YUZVUHRGSnZOYXZ0MUJJejdiWlpUNUpvVmhuU1NxZnNpMVFBNGtOSk1URmlHbzNzVDJsNVpURUpCNHVfT2Q3NXQxanpWMDZ4OU1LUGxuMHJMSA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Warmtepompverplichting komt dichterbij",
+    "normalized": "warmtepompverplichting komt dichterbij",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3JtWmxBN1hnUmpUR2dHYkNMWEVMRTg5bllvZmM4eW9MWWdZUm1qcHNEYkFZQXhtQkVJSzVNSUpEam8wWUpQS29LbFBVbkNWV0Z4b09zVVZ4QTRlMlhvZ21IMGpGUmNPWThrbXY4TWs0c0VfRng2NWZHSExtZWpTWEt5ZGUwaG9uY3d1bU80X3BPcTQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T08:00:00.000Z",
     "bron": "Google Nieuws",
