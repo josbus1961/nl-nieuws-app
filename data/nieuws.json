@@ -1,8 +1,35 @@
 {
- "gegenereerd": "2026-12-21T16:09:28.992Z",
+ "gegenereerd": "2026-12-21T16:34:58.837Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Moeder en dochter (4) uit Syrië verblijven al weken in luchthaven van München",
+    "normalized": "moeder en dochter 4 uit syrie verblijven al weken in luchthaven van munchen",
+    "link": "https://nos.nl/l/2644920",
+    "samenvatting": "Een vrouw en haar kind uit Syrië verblijven al meer dan een maand in een opvangcentrum op de luchthaven van München omdat ze Duitsland niet in mogen. Zaterdag mislukte een poging om hen terug te sturen naar Syrië omdat de piloot weigerde hen aan boord te nemen. Het is niet bekend waarom de piloot we",
+    "datum": "2026-12-21T16:27:06.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/5/d/G/R/s/GDeKaYBZr66zNELjfKEcpTzekN5fCp6BeDtpWj1/8x58x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Brit die zijn vrouw drogeerde en liet verkrachten krijgt levenslange celstraf",
+    "normalized": "brit die zijn vrouw drogeerde en liet verkrachten krijgt levenslange celstraf",
+    "link": "https://www.nu.nl/buitenland/6420622/brit-die-zijn-vrouw-drogeerde-en-liet-verkrachten-krijgt-levenslange-celstraf.html",
+    "samenvatting": "De Brit Philip Young heeft maandag een levenslange celstraf gekregen omdat hij zijn toenmalige echtgenote dertien jaar lang drogeerde en door andere mannen liet verkrachten. De zaak doet denken aan die van Gisèle Pelicot in Frankrijk.",
+    "datum": "2026-12-21T16:21:42.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/q6vxd59aptf2_sqr256/2453/960/2707/2707/brit-die-zijn-vrouw-drogeerde-en-liet-verkrachten-krijgt-levenslange-celstraf.jpg"
+   },
+   {
+    "titel": "Zestien nieuwe slachtoffers van fatbike-aanranding in Amsterdam melden zich bij politie",
+    "normalized": "zestien nieuwe slachtoffers van fatbike aanranding in amsterdam melden zich bij politie",
+    "link": "https://nos.nl/l/2644919",
+    "samenvatting": "Nog eens zestien slachtoffers en een getuige hebben zich bij de politie in Amsterdam gemeld nadat eind vorige week een jongen van 17 en een man 18 jaar werden aangehouden op verdenking van een serie aanrandingen in Amsterdam-Oost. Eerder hadden al elf slachtoffers aangifte gedaan van aanranding in d",
+    "datum": "2026-12-21T16:12:38.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/2/2/m/8/6/iDUdkRujoCPxrejw83s3Wyjm6KLTowW6LzSW5Yr/8x6x3984x2241-1024x576.webp"
+   },
    {
     "titel": "Vrouw bevalt in vliegtuig, baby krijgt gratis jaarlijkse vlucht gedurende zijn jeugd",
     "normalized": "vrouw bevalt in vliegtuig baby krijgt gratis jaarlijkse vlucht gedurende zijn jeugd",
@@ -58,13 +85,22 @@
     "foto": "https://images.cdn.nos.nl/3/B/v/6/k/h/YigdLByJsZhgZEYdtExePTF2tHZfUNPYY88K2Yi/0x200x1920x1080-1024x576.webp"
    },
    {
-    "titel": "Phoebe Bridgers vindt telefoonvrije concerten 'veel beter'",
-    "normalized": "phoebe bridgers vindt telefoonvrije concerten veel beter",
+    "titel": "Phoebe Bridgers dolblij met telefoonverbod tijdens concerten: 'Ik vond het zo geweldig'",
+    "normalized": "phoebe bridgers dolblij met telefoonverbod tijdens concerten ik vond het zo geweldig",
     "link": "https://www.rtl.nl/boulevard/artikel/5671834/phoebe-bridgers-vindt-telefoonvrije-concerten-veel-beter",
-    "samenvatting": "Phoebe Bridgers is tevreden met haar besluit om haar optredens tijdens de Lost Weekend-tournee telefoonvrij te maken. Dat vertelt de zangeres in een interview met Rolling Stone.",
+    "samenvatting": "Phoebe Bridgers (32) is tevreden met haar besluit om haar optredens tijdens de 'Lost Weekend'-tournee telefoonvrij te maken. Dat vertelt de zanger in een interview met Rolling Stone.",
     "datum": "2026-12-21T15:42:42.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP211226100-1.jpg?itok=I1wumDaj&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/ANP-567244551%20%281%29.jpg?itok=QqPwTNyy&amp;offsetX=0&amp;offsetY=74&amp;cropWidth=1998&amp;cropHeight=1124&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "OpenAI legt AI-experiment stil omdat bots virtuele wereld bouwen en trouwen",
+    "normalized": "openai legt ai experiment stil omdat bots virtuele wereld bouwen en trouwen",
+    "link": "https://www.nu.nl/economie/6420621/openai-legt-ai-experiment-stil-omdat-bots-virtuele-wereld-bouwen-en-trouwen.html",
+    "samenvatting": "OpenAI heeft een experiment stilgelegd omdat een groep AI-bots zijn eigen gang ging. De bots moesten onderzoek doen naar computerchips, maar maakten muziek en gedichten, trainden een eigen AI-model en bouwden een virtuele wereld waarin ze een bruiloft organiseerden.",
+    "datum": "2026-12-21T15:39:19.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/5eax2pna99vc_sqr256/289/0/3079/3079/openai-legt-ai-experiment-stil-omdat-bots-virtuele-wereld-bouwen-en-trouwen.jpg"
    },
    {
     "titel": "Na ruim honderd jaar een supermaan rond Kerst: 'Hopen dat we 'm te zien krijgen'",
@@ -76,19 +112,19 @@
     "foto": "https://images.nu.nl/m/t6axkyfaeg6h_sqr256/1274/0/3331/3331/na-ruim-honderd-jaar-een-supermaan-rond-kerst-hopen-dat-we-m-te-zien-krijgen.jpg"
    },
    {
-    "titel": "Water in Bommelerwaard zwaar vervuild met verboden bestrijdingsmiddel",
-    "normalized": "water in bommelerwaard zwaar vervuild met verboden bestrijdingsmiddel",
-    "link": "https://www.nu.nl/binnenland/6420616/water-in-bommelerwaard-zwaar-vervuild-met-verboden-bestrijdingsmiddel.html",
+    "titel": "Bommelerwaard zwaar vervuild met verboden dichloorvos: 'Nieuw dieptepunt'",
+    "normalized": "bommelerwaard zwaar vervuild met verboden dichloorvos nieuw dieptepunt",
+    "link": "https://www.nu.nl/binnenland/6420616/bommelerwaard-zwaar-vervuild-met-verboden-dichloorvos-nieuw-dieptepunt.html",
     "samenvatting": "In het water in de Bommelerwaard is een verboden bestrijdingsmiddel gevonden. Volgens waterschap Rivierenland lag de gemeten hoeveelheid zesduizend keer boven de toegestane norm. Het waterschap denkt dat het middel uit kassen komt en spreekt van een \"nieuw dieptepunt\".",
     "datum": "2026-12-21T15:29:10.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/qbdx26laar5l_sqr256/0/0/3917/3917/water-in-bommelerwaard-zwaar-vervuild-met-verboden-bestrijdingsmiddel.jpg"
+    "foto": "https://images.nu.nl/m/qbdx26laar5l_sqr256/0/0/3917/3917/bommelerwaard-zwaar-vervuild-met-verboden-dichloorvos-nieuw-dieptepunt.jpg"
    },
    {
     "titel": "Bus in Rotterdam valt meters naar beneden, chauffeur gewond",
     "normalized": "bus in rotterdam valt meters naar beneden chauffeur gewond",
     "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5671830/gewonde-rotterdam-bus-meters",
-    "samenvatting": "Een lijnbus is bij Rotterdam Zuidplein van een schuine helling af gereden, een paar meter naar beneden gevallen en op de zijkant terechtgekomen. De buschauffeur is daarbij gewond geraakt.",
+    "samenvatting": "Een lijnbus is bij Rotterdam Zuidplein van een schuine helling afgereden, een paar meter naar beneden gevallen en op de zijkant terechtgekomen. De buschauffeur is daarbij gewond geraakt.",
     "datum": "2026-12-21T15:19:56.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/ANP-579373146.jpg?itok=J8qhw11d&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
@@ -236,42 +272,6 @@
     "datum": "2026-12-21T14:21:46.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/y52x3sbax2wf_sqr256/656/0/3262/3262/groenlandse-premier-vreesde-ontvoering-door-vs-vanwege-belangstelling-trump.jpg"
-   },
-   {
-    "titel": "Cast van Emily in Paris ziet film in Amsterdam wel zitten",
-    "normalized": "cast van emily in paris ziet film in amsterdam wel zitten",
-    "link": "https://www.rtl.nl/boulevard/video/d92c3880-9603-4a6a-8fbe-3227165da58c/verruilt-de-cast-van-emily-paris-parijs",
-    "samenvatting": "De cast van 'Emily in Paris' blikt terug op zes prachtige seizoenen vol liefde, drama, mode en onvergetelijke momenten. RTL Boulevard entertainmentdeskundige Laïs van Niel spreekt de cast over hun bijzondere herinneringen. Ook kijkt ze met de acteurs vooruit naar de toekomst. Want hoe zien zij een e",
-    "datum": "2026-12-21T14:16:54.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/emi.jpg?itok=dLcsyBGE&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "240 migranten gered van Thaise eilanden, politie start onderzoek naar mensensmokkel",
-    "normalized": "240 migranten gered van thaise eilanden politie start onderzoek naar mensensmokkel",
-    "link": "https://nos.nl/l/2644901",
-    "samenvatting": "De Thaise politie heeft op onbewoonde eilanden inmiddels 240 migranten aangetroffen uit Bangladesh en Myanmar. Gisteren stond het aantal nog op 120 . De autoriteiten onderzoeken of er een netwerk van mensenhandelaren achter zit. Volgens Thaise media wijzen de eerste bevindingen erop dat Thailand mog",
-    "datum": "2026-12-21T14:16:42.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/E/n/j/Q/g/PrZwpWeX3zJdTVeDNdbm6WU4CeuRtSEaLvMkfTM/2x162x1472x828-1024x576.webp"
-   },
-   {
-    "titel": "Enzo Knol na zwaar ongeluk per medisch vliegtuig naar huis: 'Engste wat ik ooit heb gedaan'",
-    "normalized": "enzo knol na zwaar ongeluk per medisch vliegtuig naar huis engste wat ik ooit heb gedaan",
-    "link": "https://www.rtl.nl/boulevard/artikel/5671806/snowboardongeluk-medisch-vliegtuig-enzo-knol",
-    "samenvatting": "Enzo Knol (33) is weer thuis na zijn zware snowboardongeluk in Oostenrijk. De youtuber deelt maandag op Instagram beelden van zijn terugreis. Op advies van zijn artsen werd daarvoor een medisch vliegtuig ingezet.",
-    "datum": "2026-12-21T14:16:00.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/enzo1.png?itok=D9J6FCvQ&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1200&amp;cropHeight=675&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Dode bij ernstig ongeluk met laadkraan bij bedrijf in Kesteren",
-    "normalized": "dode bij ernstig ongeluk met laadkraan bij bedrijf in kesteren",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5671812/persoon-overleden-bedrijfsongeluk-kesteren",
-    "samenvatting": "Een persoon is vanochtend overleden bij een bedrijfsongeluk aan de Spoorstraat in Kesteren. Het slachtoffer werd geraakt door een laadkraan en overleed ter plaatse, meldt de Arbeidsinspectie.",
-    "datum": "2026-12-21T14:16:00.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/HEITINK_20261221_Dode_bij_ongeval_bij_werkzaamheden_in_Kesteren_15.JPG?itok=fDDk4YHw&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -294,13 +294,13 @@
     "foto": "https://images.nu.nl/m/t6axkyfaeg6h_sqr256/1274/0/3331/3331/na-ruim-honderd-jaar-een-supermaan-rond-kerst-hopen-dat-we-m-te-zien-krijgen.jpg"
    },
    {
-    "titel": "Water in Bommelerwaard zwaar vervuild met verboden bestrijdingsmiddel",
-    "normalized": "water in bommelerwaard zwaar vervuild met verboden bestrijdingsmiddel",
-    "link": "https://www.nu.nl/binnenland/6420616/water-in-bommelerwaard-zwaar-vervuild-met-verboden-bestrijdingsmiddel.html",
+    "titel": "Bommelerwaard zwaar vervuild met verboden dichloorvos: 'Nieuw dieptepunt'",
+    "normalized": "bommelerwaard zwaar vervuild met verboden dichloorvos nieuw dieptepunt",
+    "link": "https://www.nu.nl/binnenland/6420616/bommelerwaard-zwaar-vervuild-met-verboden-dichloorvos-nieuw-dieptepunt.html",
     "samenvatting": "In het water in de Bommelerwaard is een verboden bestrijdingsmiddel gevonden. Volgens waterschap Rivierenland lag de gemeten hoeveelheid zesduizend keer boven de toegestane norm. Het waterschap denkt dat het middel uit kassen komt en spreekt van een \"nieuw dieptepunt\".",
     "datum": "2026-12-21T15:29:10.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/qbdx26laar5l_sqr256/0/0/3917/3917/water-in-bommelerwaard-zwaar-vervuild-met-verboden-bestrijdingsmiddel.jpg"
+    "foto": "https://images.nu.nl/m/qbdx26laar5l_sqr256/0/0/3917/3917/bommelerwaard-zwaar-vervuild-met-verboden-dichloorvos-nieuw-dieptepunt.jpg"
    },
    {
     "titel": "Taakstraf voor eigenaar Saints & Stars na illegaal laten werken schoonmakers",
@@ -548,6 +548,33 @@
   ],
   "buitenland": [
    {
+    "titel": "Moeder en dochter (4) uit Syrië verblijven al weken in luchthaven van München",
+    "normalized": "moeder en dochter 4 uit syrie verblijven al weken in luchthaven van munchen",
+    "link": "https://nos.nl/l/2644920",
+    "samenvatting": "Een vrouw en haar kind uit Syrië verblijven al meer dan een maand in een opvangcentrum op de luchthaven van München omdat ze Duitsland niet in mogen. Zaterdag mislukte een poging om hen terug te sturen naar Syrië omdat de piloot weigerde hen aan boord te nemen. Het is niet bekend waarom de piloot we",
+    "datum": "2026-12-21T16:27:06.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/5/d/G/R/s/GDeKaYBZr66zNELjfKEcpTzekN5fCp6BeDtpWj1/8x58x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Brit die zijn vrouw drogeerde en liet verkrachten krijgt levenslange celstraf",
+    "normalized": "brit die zijn vrouw drogeerde en liet verkrachten krijgt levenslange celstraf",
+    "link": "https://www.nu.nl/buitenland/6420622/brit-die-zijn-vrouw-drogeerde-en-liet-verkrachten-krijgt-levenslange-celstraf.html",
+    "samenvatting": "De Brit Philip Young heeft maandag een levenslange celstraf gekregen omdat hij zijn toenmalige echtgenote dertien jaar lang drogeerde en door andere mannen liet verkrachten. De zaak doet denken aan die van Gisèle Pelicot in Frankrijk.",
+    "datum": "2026-12-21T16:21:42.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/q6vxd59aptf2_sqr256/2453/960/2707/2707/brit-die-zijn-vrouw-drogeerde-en-liet-verkrachten-krijgt-levenslange-celstraf.jpg"
+   },
+   {
+    "titel": "Zestien nieuwe slachtoffers van fatbike-aanranding in Amsterdam melden zich bij politie",
+    "normalized": "zestien nieuwe slachtoffers van fatbike aanranding in amsterdam melden zich bij politie",
+    "link": "https://nos.nl/l/2644919",
+    "samenvatting": "Nog eens zestien slachtoffers en een getuige hebben zich bij de politie in Amsterdam gemeld nadat eind vorige week een jongen van 17 en een man 18 jaar werden aangehouden op verdenking van een serie aanrandingen in Amsterdam-Oost. Eerder hadden al elf slachtoffers aangifte gedaan van aanranding in d",
+    "datum": "2026-12-21T16:12:38.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/2/2/m/8/6/iDUdkRujoCPxrejw83s3Wyjm6KLTowW6LzSW5Yr/8x6x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Vrouw bevalt in vliegtuig, baby krijgt gratis jaarlijkse vlucht gedurende zijn jeugd",
     "normalized": "vrouw bevalt in vliegtuig baby krijgt gratis jaarlijkse vlucht gedurende zijn jeugd",
     "link": "https://www.nu.nl/buitenland/6420623/vrouw-bevalt-in-vliegtuig-baby-krijgt-gratis-jaarlijkse-vlucht-gedurende-zijn-jeugd.html",
@@ -789,33 +816,6 @@
     "datum": "2026-12-20T16:52:36.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/7/S/S/4/e/x/Ly3urmdkq193zgtMAAGSBkfoDMhnpweCnSDUQT/8x420x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Twee doden bij schietpartij na grootste Hezbollah-demonstratie tegen ontwapening",
-    "normalized": "twee doden bij schietpartij na grootste hezbollah demonstratie tegen ontwapening",
-    "link": "https://www.nu.nl/midden-oostenconflict/6420531/twee-doden-bij-schietpartij-na-grootste-hezbollah-demonstratie-tegen-ontwapening.html",
-    "samenvatting": "Bij een schietpartij na een demonstratie van Hezbollah in de Libanese hoofdstad Beiroet zijn zondag twee mensen omgekomen. De demonstratie was de grootste van de afgelopen weken. Aanhangers van Hezbollah demonstreren tegen de regering die de ontwapening van Hezbollah wil doorzetten.",
-    "datum": "2026-12-20T16:28:13.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/9w7xrkpa4vv3_sqr256/1487/0/5462/5462/twee-doden-bij-schietpartij-na-grootste-hezbollah-demonstratie-tegen-ontwapening.jpg"
-   },
-   {
-    "titel": "Twee tieners die plannen hadden om aanslagen te plegen opgepakt in Frankrijk",
-    "normalized": "twee tieners die plannen hadden om aanslagen te plegen opgepakt in frankrijk",
-    "link": "https://nos.nl/l/2644800",
-    "samenvatting": "De Franse autoriteiten hebben twee tieners met extreemrechtse ideeën opgepakt omdat ze plannen zouden hebben om aanslagen te plegen op meerdere locaties in het land. Een van de doelwitten zou het hoofdkantoor van de radicaal-linkse politieke partij La France insoumise (LFI) zijn, schrijven Franse me",
-    "datum": "2026-12-20T16:28:11.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/D/s/P/E/J/a96XSKBEqoA5tLpph3veUXkcdC3p78TruHfPnCX/8x188x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Doden en gewonden bij beschieting rond protest Hezbollah-aanhangers in Beiroet",
-    "normalized": "doden en gewonden bij beschieting rond protest hezbollah aanhangers in beiroet",
-    "link": "https://nos.nl/l/2644792",
-    "samenvatting": "Bij een beschieting in de Libanese hoofdstad Beiroet rond een demonstratie van aanhangers van Hezbollah zijn twee mensen om het leven gekomen en meerdere gewonden gevallen. De dader is aangehouden. Het motief van de schutter is nog onduidelijk. Het incident gebeurde toen het protest ten einde liep i",
-    "datum": "2026-12-20T15:56:53.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/2/4/e/T/x/e3f4GHs5wtoHdBKEfGaNxqBrixkjocm279EQjGb/8x404x3984x2241-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1331,7 +1331,7 @@
     "titel": "Bijeninvasie op voetbalveld in Benin: spelers kruipen en rollen naar zijlijn",
     "normalized": "bijeninvasie op voetbalveld in benin spelers kruipen en rollen naar zijlijn",
     "link": "https://nos.nl/l/2644875",
-    "samenvatting": "In Benin is een voetbalwedstrijd gestaakt vanwege een invasie van een zwerm bijen. Het duel tussen Espoir de Savalou en Djaffa FC in de Ligue 1 van het Afrikaanse land werd in de 40ste minuut stilgelegd, waarna alle spelers en scheidsrechters zich op de grond wierpen, om bijensteken te voorkomen. Ee",
+    "samenvatting": "In Benin is een voetbalwedstrijd gestaakt vanwege een invasie van een zwerm bijen. Het duel tussen Espoir de Savalou en Djaffa FC in de Ligue 1 van het Afrikaanse land werd in de 40ste minuut stilgelegd, waarna alle spelers en scheidsrechters zich op de grond wierpen om bijensteken te voorkomen. Een",
     "datum": "2026-12-21T10:48:12.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/3/m/7/W/A/H4f4uxiQ5htSkEq4mM3rRnyuv3aJ1wt8iAhy2sk/1x0x2336x1314-1024x576.webp"
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Vuurwerk en de jaarwisseling: verwacht u meer of minder overlast door verbod?",
+    "normalized": "vuurwerk en de jaarwisseling verwacht u meer of minder overlast door verbod",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2pqel9Tb0lyYWVOb3VNaVFIbDdNNUxZRE5fbTJ4OXBHeDhtWW85OWlsRVhJOVBGSnpSdlNHX25ZUURkWmZ6aGlQSGVZbjFXNTE1T0I4T0NWZDBfcjBDV2FFRFpSMnlKWVRjNEFaMm5QN0FoT1I0eDd2QTZyZzlvbmRwbW03UUU3REt6cE5tX1htNGV5NTVkUnphU3NPYzI5WU9zMVZPUkhOckZUWkRjU1R1RFA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T15:11:23.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Lege bus van helling in Rotterdam gereden, chauffeur gewond",
     "normalized": "lege bus van helling in rotterdam gereden chauffeur gewond",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMl95Ym1zVmMtQW1vR2NlTl9uZXhzOFliSHdIaFE3M2k3enFkUDJpY1d4VFJ3OEpQOGM5MG9ONGJST2pjTmN4U1dMMnRyRXp2Z2dQUDRDUzZwZTZIa0JURGhhaEpNWFZiMnVFNjBQdWVudExjMU5iQmN1b1BjRl9Ec0pKeEVRaXN1a2duUG5fNFNnZWF2Y1E?oc=5",
@@ -1919,20 +1928,20 @@
     "foto": ""
    },
    {
-    "titel": "Man krijgt 146.000 euro van Wehkamp op zijn rekening, dan maakt hij een grote fout",
-    "normalized": "man krijgt 146 000 euro van wehkamp op zijn rekening dan maakt hij een grote fout",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOenRLVEZkUkRsNmZ6T2s2ckFSblkyYmR0NElqaENXN2pLUHY0cWRrWUtiN21jTmMtT0lFaVRleFZuNkVOenNxUVItUXVLRjV5OGozMlZrTExnSVdCN1hGQndvY1hnWFlXRHloWWIwTEpfWFBzbl8tS2NlWjEzblhWLTcxbTAtLWJBRVNHM2RJcGY1RG9LdXhvYmVSV2EzM3lPd0lVWnRPZXpKanNBclJqLVYyV096VW1OYjB2VWNR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-21T15:00:14.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Overledenen Rotterdam zijn 28-jarige vrouw en 29-jarige man",
     "normalized": "overledenen rotterdam zijn 28 jarige vrouw en 29 jarige man",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGJ5bnFYM01sQXlEUnhEUWJKajE4N004S095aHd2NHJyRG1FY1ViX0pXa0I4UzdOV0lseFRna0hyNzVXWFIxaTc3ekxuTDZFTlpubWRNdjVJNUhfSnhCT3RQMHpvNk1WT012aGdWOUhZME9CSUpMRDhnZjRHQnE4UHNOTFB4Zms3cVdheUx4bnF4c0VVMmdn?oc=5",
     "samenvatting": "",
     "datum": "2026-12-21T13:25:51.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "KNRM Breskens opent nieuw reddingstation na jaren van ruimtegebrek",
+    "normalized": "knrm breskens opent nieuw reddingstation na jaren van ruimtegebrek",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0RkYjZ3UHFXemFpTFlhd2dfSUJRYWlZRU5md0hfME9KT24yZ253cEVOcGk3YzRhVS0wbUF1Vm4zQzE0QVNNV0NYdzhabjR6SzlMSXEtMHJIVGVjeXRFWHB2WngyZkgtd28ySW01d1VjeFc3Y25pMjZNN1BuR1hjY2RHOTBYRHdwVjdqWGdFdWx4Z3hRcWN3d1ZJMWtmX1U?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T13:03:03.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1991,6 +2000,15 @@
     "foto": ""
    },
    {
+    "titel": "Protest tegen nieuwe busdienstregeling in Zeeland: scholieren willen oude lijnen terug",
+    "normalized": "protest tegen nieuwe busdienstregeling in zeeland scholieren willen oude lijnen terug",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTmhRR1V6M2FlbGlBT2tzN3Y2ZXZ0R0Zpdnk4ZXVvOXgtLV9Cb2lTR21CcVRmSmhtZ2xuNnVERU1QUmhWWkY0Q1BadXFOd0hQbGNHenFqMzZTVmdyM0xYRnVfVWJWbWJzOW04WXlraHJQY1JYSFhJUlJsdTZ1STVfdXAtSWRBOXdpZkYwVkx5MGN3UzU5bVNxLUZHS3RtcEYxOHNPTFJnVndneHBjR2Zsd20xZHE1R0xPNURFTVY3NVRZME0?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T10:25:08.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Overleden personen Rotterdam zijn man en vrouw",
     "normalized": "overleden personen rotterdam zijn man en vrouw",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPamhKT2Utc2xQNlI0YnVIckcyNHo2Q3RfN1lEbTdsbVNVYWNOYXdhb25NRGVOWm4zWWlmSU13bkpxTUMwQ1hKaG4yQ01VUDBQR3h2Y0NFU0lsNUR0VFlqcGM2RV9SQU1FS3l4bXhvd21BRWs5ZDkxdERYNkl3cmFxOFhBcUFxdw?oc=5",
@@ -2002,7 +2020,7 @@
    {
     "titel": "Bart en Jennifer leverden flink wat woonruimte in voor een plek dichter bij het water: ‘Je moet Zeeland gewoon ervaren’",
     "normalized": "bart en jennifer leverden flink wat woonruimte in voor een plek dichter bij het water je moet zeeland gewoon ervaren",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTldRUkRRa19wSG1rSUpZYndDVkt4Yk53QlVkSmhFSHhfODJjY1prTzJ4SlhXUmR5VFNSbmUxZHREX0ZDX2d0NXBPLXA5elMzclE0UU5sRUpqMGFGeVJ1Zk4xZGFaTjU3N3VFTWFkSDVTcnNaYXQ3bWVMZ2w5NUJPODc0bnkydmc0alZxWTRpbXV3SkNjWVRPTlcydVFsSVNZYlljQnNNZl9URlNwUUozQ0FzU0g4YnJYWDJHNy1CdmNUMHZRdEF4M1pwN0lVTkxkX2ROVXc5b05QQnFOd3Blc0g0NVVROVhsazlURlRrSQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTE8wcExEY0k4clVTQ1Q0bnR2NHhzUEhpTEFlWmpDMDdBX0d2ZS0xTlV3N0RnR1YxSlVQMWNicExLbk1RMlJBcVBHbl90ZTZVeG1nV0dRRkVTak9KV3dEV2lsTWFUT1FVNjloVS1QR2ZBV0V1THlSSkE5Qk1lTEdSM3k0aUJCLVlzNFVqQVpEVk9vZmJWRTU4VzE3a0ZQR3N6cTRVd3VXN0poN1BmZHdMWGFUZTM0cXI4V25tdml5Q2IwSGY0RkdSX2t3UVJzLThhNDlVM3JNcVcySGxtMk9PcERvaFlpV1Jwa2k0ejhseERQd3ZYeXQw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-21T09:00:31.000Z",
     "bron": "Google Nieuws",
@@ -2090,6 +2108,15 @@
     "foto": ""
    },
    {
+    "titel": "vondst dode man Zeeland",
+    "normalized": "vondst dode man zeeland",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Kd2FoTzBVZjhjRnBCX0tiQ1JsdUZRdWFYYjNRVjhteHBtWHZWU3F4NUFNbmdmUmNxMlJVcVREd1VOMC1UMTNKYnJQNG4yOVUtTjBWN1dDZw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-20T15:42:20.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Zeldzame postzegel uit Waterlandkerkje wisselt voor 2625 euro van eigenaar",
     "normalized": "zeldzame postzegel uit waterlandkerkje wisselt voor 2625 euro van eigenaar",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUW1OSUxXVllQeEY0MXE0OGlEOE1UMklJYVlab2UtaWpLdmVHNFQyNEFPcmRROTlNaFVnZU4taTZYRUR5ZXJaVEU0ZFZWNEM0TFZNS2puak0xSDNrZHpGY3RYUXM1Zld3QkNVckNobGEtZklYLWgySnhBRnhsekNycGxGMUpHREgxUXh1bkE1OS1iQVZhVnQ3MHJJb1dPdVNjMWNyM2s3YjYxV2dNUFE?oc=5",
@@ -2151,36 +2178,18 @@
     "datum": "2026-12-20T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Auto belandt onderaan dijk langs de N59 bij Zierikzee, bestuurder gewond",
-    "normalized": "auto belandt onderaan dijk langs de n59 bij zierikzee bestuurder gewond",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVTlJa1VuQmNKTlF0QXBFbFhYZlFhb3MybGUyOXhjd0x1Wmp1VWc0UVZMTkxjYXBpaHA3cEg2akVwZ2hNdjM4VVo1RmUwZ0wzMXRqZnAtWVQtMTNXeGxORWhoNzM5V3pUamJTbHdhVm5WZlRpU3UyNThSTml6NDFHUGcxQ1pXNmF0ZmNwNzBlY285SEtwYlFoS1Zfa0hlNXdJOEU1LWdvVGtnd3UzdlBfci1mbXE2TGhRdkln?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-20T00:18:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "RBVM blij met Japanse verrassing: 'Ik was meteen verliefd op haar spel'",
-    "normalized": "rbvm blij met japanse verrassing ik was meteen verliefd op haar spel",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV0VKQngwcTQ4MEJWTTMzdENDTEZYVV9fb1p2UXk0dS1QYm9XOHN3RlN0SmxJZlJRcHNvTFIyZV8wNnQyUlpWaFFmVDZMRlhIRzlNZUJHZnBwWF8yWkk4OGtGOTByWkxhbl9PNTdJcXdOSldQT3BMUmZoVFJDUXZzZmpPVThHUk1tQWpIbTc5dE4xVk5pZzhoMzllX3RNS082QTRyQ1k1OHRWdDRyZkdfd0hSSQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-19T20:49:45.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "1800 mensen naar Biervliet voor protest tegen kerncentrales: ‘Ik ben bang dat het een spookdorp wordt’",
-    "normalized": "1800 mensen naar biervliet voor protest tegen kerncentrales ik ben bang dat het een spookdorp wordt",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQkw2Zi03MUlGakV6RDM4LXdJQm01RF9mYWQzaVU3Tlp1bl9LNUpUZXBmdF96Y1A4bkRvWFc5WFZaOUtPMkpIdlZIdFhsVzNiWmtVTDdXRHpZUEVPWl94cDJGc3dQMzF0VmZMZ1BIZU1TTjZGZnUtTDZYZmxsRlIyOTBlbmpXM3FYaW4yT0g0NE5CZmF5QmIxRTV3eTBJTXk5SDJBMkFBNVVGclJlLXNCSUl6QUo0NUFSVjBVeGctNTR0a2FHS2ZjWUZSQ0VOd296aUs0dw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-19T20:23:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Tijn stal onze harten met zijn nagellak-actie, vandaag 10 jaar geleden",
+    "normalized": "tijn stal onze harten met zijn nagellak actie vandaag 10 jaar geleden",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040178/tijn-stal-onze-harten-met-zijn-nagellak-actie-vandaag-10-jaar-geleden",
+    "samenvatting": "Precies tien jaar na de bijzondere nagellakactie van Tijn Kolsteren uit Hapert wordt zijn initiatief een nieuw leven ingeblazen. De ongeneeslijk zieke Tijn (6) maakte op 21 december 2016 veel indruk tijdens Serious Request in Breda. Met het lakken van nagels wilde hij geld inzamelen voor het Rode Kr",
+    "datum": "2026-12-21T16:30:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.48/0.41/cmV2aXNpb25zLzMzMTQ2MjEtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1CNWI0empBQldqdE1NSzc2Mlh0M3klMkZEUGhpMkNmY0Z2aWtKc1d2cGtwbWslM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
    {
     "titel": "Joep en konijn Kees al 17 jaar onafscheidelijk: &#39;Altijd spannend met kerst&#39;",
     "normalized": "joep en konijn kees al 17 jaar onafscheidelijk 39 altijd spannend met kerst 39",
@@ -2396,15 +2405,6 @@
     "datum": "2026-12-20T19:00:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzE0MzctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1jclNMRE11UW4yS0xJMkQ2RDloc1lHcyUyQmwzTUZjNUVJVTlvbXRxUHNMUE0lM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
-   },
-   {
-    "titel": "Vogelgriep slaat opnieuw toe, dit is wat je wil weten over het virus",
-    "normalized": "vogelgriep slaat opnieuw toe dit is wat je wil weten over het virus",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039951/vogelgriep-slaat-opnieuw-toe-dit-is-wat-je-wil-weten-over-het-virus",
-    "samenvatting": "Op een kalkoenenbedrijf in Moergestel is zaterdag opnieuw vogelgriep ontdekt. 18.000 kalkoenen worden gedood om verspreiding te voorkomen. In dit artikel beantwoorden we vragen over vogelgriep.&nbsp; &#xD;&#xA; Wat is de vogelgriep? Vogelgriep is een zeer besmettelijk virus en komt bij bijna alle vo",
-    "datum": "2026-12-20T18:00:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzQ5MzE4ODItMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0lMkYzYzJYUEY4YVlobnVKems3U2clMkZ3Rml2WnJjc1htQiUyQnpBdU12Y0RDMllvJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    }
   ],
   "borsele": [
@@ -3180,7 +3180,7 @@
    {
     "titel": "Voertuigbrand op Vroenhoutseweg in Roosendaal",
     "normalized": "voertuigbrand op vroenhoutseweg in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOTZsMmJqYWtncGF3cDNDRFdwN2VydWh5QmRvQzhmREVUSV9ucDFyTkF5QllaQld3VWdmdTV1MHRDd2FLemZ2MWhtVVRyNTVpUFZSNmtEcy1CZGJxQ2tpWG1pNTgwb09HNlMtbkxCZjRtdG9QVW1pQWlCOF9fMjUwaklUUkJHTzlDUkc1SC1CMGl1Y3RpNFNFTXV3SEM5SkstWmJv?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeE9fMW5vYkR5T1BPR2xCVW1vdjBBSDhpSGRWNGxTS083cnhaMGxmS2FkQi15MWRFMWhac2E2aV9Lblh2TU1MUzZWSU5ySl9YMHZ5SENIU1Z0NnRqcWxyRHlydU9STkJUS2k2d1l2Z1hYS19iNGdyODY1MkdMMW1QcW5mNmJrdDVhWmVUcndVaE1vY0lYTXd2cnNJQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-20T00:54:12.000Z",
     "bron": "Google Nieuws",
