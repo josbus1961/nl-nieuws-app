@@ -1,12 +1,75 @@
 {
- "gegenereerd": "2026-12-21T14:02:11.777Z",
+ "gegenereerd": "2026-12-21T14:27:38.768Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
+    "titel": "Moordopdracht van Nederlandse hacker (24) was gericht op Google-onderzoeker",
+    "normalized": "moordopdracht van nederlandse hacker 24 was gericht op google onderzoeker",
+    "link": "https://nos.nl/l/2644903",
+    "samenvatting": "Een van de moordopdrachten waarvoor in september een 24-jarige Nederlandse hacker is aangehouden was gericht tegen een onderzoeker die tot deze maand voor Google werkte. Dat maakte het Openbaar Ministerie vandaag bekend in de rechtbank Rotterdam. Bij Google deed de man onderzoek naar criminele hacke",
+    "datum": "2026-12-21T14:24:09.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/2/A/A/C/N/8vsP8oH2CFkcnr8QiwmuNYUmbLwvvBVUsMUL9ZW/4x55x2992x1683-1024x576.webp"
+   },
+   {
+    "titel": "Groenlandse premier vreesde ontvoering door VS vanwege belangstelling Trump",
+    "normalized": "groenlandse premier vreesde ontvoering door vs vanwege belangstelling trump",
+    "link": "https://www.nu.nl/buitenland/6420612/groenlandse-premier-vreesde-ontvoering-door-vs-vanwege-belangstelling-trump.html",
+    "samenvatting": "Premier Jens-Frederik Nielsen van Groenland was begin dit jaar bang dat hij gevangengenomen zou worden tijdens een Amerikaanse militaire operatie, vergelijkbaar met de actie tegen de Venezolaanse leider Nicolás Maduro. Daar had Groenland een plan voor klaarliggen.",
+    "datum": "2026-12-21T14:21:46.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/y52x3sbax2wf_sqr256/656/0/3262/3262/groenlandse-premier-vreesde-ontvoering-door-vs-vanwege-belangstelling-trump.jpg"
+   },
+   {
+    "titel": "Cast van Emily in Paris ziet film in Amsterdam wel zitten",
+    "normalized": "cast van emily in paris ziet film in amsterdam wel zitten",
+    "link": "https://www.rtl.nl/boulevard/video/d92c3880-9603-4a6a-8fbe-3227165da58c/verruilt-de-cast-van-emily-paris-parijs",
+    "samenvatting": "De cast van 'Emily in Paris' blikt terug op zes prachtige seizoenen vol liefde, drama, mode en onvergetelijke momenten. RTL Boulevard entertainmentdeskundige Laïs van Niel spreekt de cast over hun bijzondere herinneringen. Ook kijkt ze met de acteurs vooruit naar de toekomst. Want hoe zien zij een e",
+    "datum": "2026-12-21T14:16:54.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=d92c3880-9603-4a6a-8fbe-3227165da58c"
+   },
+   {
+    "titel": "240 migranten gered van Thaise eilanden, politie start onderzoek naar mensensmokkel",
+    "normalized": "240 migranten gered van thaise eilanden politie start onderzoek naar mensensmokkel",
+    "link": "https://nos.nl/l/2644901",
+    "samenvatting": "De Thaise politie heeft op onbewoonde eilanden 240 migranten aangetroffen uit Bangladesh en Myanmar. De autoriteiten onderzoeken of er een netwerk van mensenhandelaren achter zit. Volgens Thaise media wijzen de eerste bevindingen erop dat Thailand mogelijk als doorvoerland werd gebruikt. De politie ",
+    "datum": "2026-12-21T14:16:42.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/E/n/j/Q/g/PrZwpWeX3zJdTVeDNdbm6WU4CeuRtSEaLvMkfTM/2x162x1472x828-1024x576.webp"
+   },
+   {
+    "titel": "Enzo Knol na zwaar ongeluk per medisch vliegtuig naar huis: 'Engste wat ik ooit heb gedaan'",
+    "normalized": "enzo knol na zwaar ongeluk per medisch vliegtuig naar huis engste wat ik ooit heb gedaan",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671806/snowboardongeluk-medisch-vliegtuig-enzo-knol",
+    "samenvatting": "Enzo Knol (33) is weer thuis na zijn zware snowboardongeluk in Oostenrijk. De youtuber deelt maandag op Instagram beelden van zijn terugreis. Op advies van zijn artsen werd daarvoor een medisch vliegtuig ingezet.",
+    "datum": "2026-12-21T14:16:00.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/enzo1.png?itok=D9J6FCvQ&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1200&amp;cropHeight=675&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Dode bij ernstig ongeluk met laadkraan bij bedrijf in Kesteren",
+    "normalized": "dode bij ernstig ongeluk met laadkraan bij bedrijf in kesteren",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5671812/persoon-overleden-bedrijfsongeluk-kesteren",
+    "samenvatting": "Een persoon is vanochtend overleden bij een bedrijfsongeluk aan de Spoorstraat in Kesteren. Het slachtoffer werd geraakt door een laadkraan en overleed ter plaatse, meldt de Arbeidsinspectie.",
+    "datum": "2026-12-21T14:16:00.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/HEITINK_20261221_Dode_bij_ongeval_bij_werkzaamheden_in_Kesteren_15.JPG?itok=fDDk4YHw&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Saints & Stars krijgt 150.000 euro boete voor mensensmokkel",
+    "normalized": "saints stars krijgt 150 000 euro boete voor mensensmokkel",
+    "link": "https://www.rtl.nl/nieuws/economie/artikel/5671809/saints-stars-krijgt-150000-euro-boete-voor-mensensmokkel",
+    "samenvatting": "Het Openbaar Ministerie heeft de Amsterdamse sportschoolketen Saints & Stars een boete van 150.000 euro opgelegd voor mensensmokkel. Daarnaast krijgt oprichter en bestuurder Tom Moos een taakstraf van 180 uur en een boete van 25.000 euro. De sportschoolketen en Moos accepteren hun straf.",
+    "datum": "2026-12-21T14:04:19.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/ANP-532249410.jpg?itok=KrXM6Weo&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
     "titel": "240 migranten bevrijd uit junglekampen op Thais eiland",
     "normalized": "240 migranten bevrijd uit junglekampen op thais eiland",
-    "link": "https://www.rtl.nl/nieuws/video/video/016a2272-4b68-4029-8168-afb5c8cda8b7/240-migranten-bevrijd-uit-junglekampen-op",
+    "link": "https://www.rtl.nl/nieuws/buitenland/video/016a2272-4b68-4029-8168-afb5c8cda8b7/migranten-bevrijd-thais-eiland",
     "samenvatting": "In Thailand zijn honderden migranten gered uit afgelegen kampen. Ze kregen nauwelijks eten en werden volgens de politie mishandeld.",
     "datum": "2026-12-21T13:59:48.000Z",
     "bron": "RTL Nieuws",
@@ -22,19 +85,19 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP211226085-1.jpg?itok=CsQjME0-&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Serious Request blaast nagellak-actie Tijn nieuw leven in",
-    "normalized": "serious request blaast nagellak actie tijn nieuw leven in",
-    "link": "https://www.rtl.nl/boulevard/artikel/5671811/serious-request-blaast-nagellak-actie-tijn-nieuw-leven",
+    "titel": "Nagellakactie van Tijn keert na tien jaar terug bij Serious Request",
+    "normalized": "nagellakactie van tijn keert na tien jaar terug bij serious request",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671811/serious-request-nagellak-actie-tijn-glazen-huis",
     "samenvatting": "3FM Serious Request heeft tien jaar nadat de toen 6-jarige Tijn indruk maakte met zijn nagellak-actie zijn bijzondere actie nieuw leven ingeblazen. In 2016 maakte de ongeneeslijk zieke jongen veel indruk toen hij met het lakken van nagels geld wilde inzamelen voor Serious Request. De familie van Tij",
     "datum": "2026-12-21T13:43:12.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP211226084-1.jpg?itok=HMJzo-Lj&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/tijn.png?itok=HRFgLv_7&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1200&amp;cropHeight=675&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
     "titel": "OM: Pepijn van der S. (24) wilde oud-lid ShinyHunters laten vermoorden",
     "normalized": "om pepijn van der s 24 wilde oud lid shinyhunters laten vermoorden",
     "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5671788/pepijn-shinyhunters-pro-forma-zitting-rechtbank",
-    "samenvatting": "De 24-jarige Pepijn van der S. zou volgens het Openbaar Ministerie één van de leiders van de beruchte hackersgroep ShinyHunters zijn. Hij zou sinds maart 2025 een belangrijke rol hebben gespeeld in de groep en twee moordopdrachten hebben gegeven. Van der S. zat toen nog vast voor het hacken en afper",
+    "samenvatting": "De 24-jarige Pepijn van der S. zou volgens het Openbaar Ministerie (OM) een belangrijke rol hebben gespeeld binnen de beruchte hackersgroep ShinyHunters. Hij zou sinds maart 2025 onderdeel van de groep zijn geweest en ook twee moordopdrachten hebben gegeven. Van der S. zat toen nog vast voor het hac",
     "datum": "2026-12-21T13:36:24.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/09/29/MONTAGE%20FOTO%20Pepijn.jpg?itok=VPjfghan&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
@@ -49,15 +112,6 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/ANP-574843598.jpg?itok=U1LB8RpW&amp;offsetX=0&amp;offsetY=45&amp;cropWidth=1279&amp;cropHeight=719&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Turkije heropent onderzoek naar moord op journalist in 2007",
-    "normalized": "turkije heropent onderzoek naar moord op journalist in 2007",
-    "link": "https://www.rtl.nl/boulevard/artikel/5671805/turkije-heropent-onderzoek-naar-moord-op-journalist-2007",
-    "samenvatting": "Turkse aanklagers hebben een nieuw onderzoek geopend naar de moord op de Turks-Armeense journalist Hrant Dink in 2007. Vier jaar later werd een man veroordeeld tot 23 jaar cel, maar de familie van Dink betwijfelt nu of hij de enige schutter was, of überhaupt wel zelf geschoten heeft.",
-    "datum": "2026-12-21T13:23:59.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP211226079-1.jpg?itok=WrACgHZN&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
     "titel": "Cadeaukaarten pas volgend jaar weer te gebruiken: 'Teleurstellend'",
     "normalized": "cadeaukaarten pas volgend jaar weer te gebruiken teleurstellend",
     "link": "https://www.rtl.nl/nieuws/economie/artikel/5671801/cadeaukaarten-pas-volgend-jaar-weer-te-gebruiken-teleurstellend",
@@ -67,13 +121,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/ANP-578740077.jpg?itok=IMgMzpxk&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Cadeaukaarten zijn waarschijnlijk pas na jaarwisseling weer te verzilveren na hack",
-    "normalized": "cadeaukaarten zijn waarschijnlijk pas na jaarwisseling weer te verzilveren na hack",
-    "link": "https://www.nu.nl/economie/6420604/cadeaukaarten-zijn-waarschijnlijk-pas-na-jaarwisseling-weer-te-verzilveren-na-hack.html",
-    "samenvatting": "Cadeaukaarten van onder meer bol, HEMA en Rituals zijn waarschijnlijk pas volgend jaar weer in te wisselen door een hack bij verwerker Intersolve. Het platform ligt al sinds 2 december plat.",
+    "titel": "Cadeaukaarten waarschijnlijk pas na jaarwisseling weer te verzilveren na hack",
+    "normalized": "cadeaukaarten waarschijnlijk pas na jaarwisseling weer te verzilveren na hack",
+    "link": "https://www.nu.nl/economie/6420604/cadeaukaarten-waarschijnlijk-pas-na-jaarwisseling-weer-te-verzilveren-na-hack.html",
+    "samenvatting": "Cadeaukaarten van onder meer bol, HEMA en Rituals zijn waarschijnlijk pas volgend jaar weer in te wisselen na de hack bij verwerker Intersolve. Het platform ligt al sinds 2 december plat.",
     "datum": "2026-12-21T13:18:33.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/zjhxwm7ars4y_sqr256/250/0/4000/4000/cadeaukaarten-zijn-waarschijnlijk-pas-na-jaarwisseling-weer-te-verzilveren-na-hack.jpg"
+    "foto": "https://images.nu.nl/m/zjhxwm7ars4y_sqr256/250/0/4000/4000/cadeaukaarten-waarschijnlijk-pas-na-jaarwisseling-weer-te-verzilveren-na-hack.jpg"
    },
    {
     "titel": "Gerard Joling en Mart Hoogkamer slaan de handen ineen voor muzikale samenwerking",
@@ -218,60 +272,6 @@
     "datum": "2026-12-21T11:58:26.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/7/C/E/F/A/L/z8scGwjfnwvsY3PK7BewwfRsUMheNcfXLXL7MH1/730x123x2496x1404-1024x576.webp"
-   },
-   {
-    "titel": "15 mensen in China aangehouden voor leveren varkensvlees van zieke dieren",
-    "normalized": "15 mensen in china aangehouden voor leveren varkensvlees van zieke dieren",
-    "link": "https://www.nu.nl/buitenland/6420592/15-mensen-in-china-aangehouden-voor-leveren-varkensvlees-van-zieke-dieren.html",
-    "samenvatting": "In China wordt gevreesd voor een voedselschandaal. Een slachthuis in de noordoostelijke stad Harbin blijkt vlees van terminaal zieke en stervende varkens te hebben geleverd voor consumptie. Vijftien mensen zijn opgepakt en tientallen anderen riskeren vervolging, melden lokale autoriteiten.",
-    "datum": "2026-12-21T11:40:50.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hnwx9gqaf8rq_sqr256/461/0/3684/3684/15-mensen-in-china-aangehouden-voor-leveren-varkensvlees-van-zieke-dieren.jpg"
-   },
-   {
-    "titel": "Spelersvakbond waarschuwt voor toenemende werkdruk voetbalsters",
-    "normalized": "spelersvakbond waarschuwt voor toenemende werkdruk voetbalsters",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5671784/spelersvakbond-waarschuwt-voor-toenemende-werkdruk-voetbalsters",
-    "samenvatting": "HOOFDDORP (ANP/RTR) - Spelersvakbond FIFPro waarschuwt voor toenemende werkdruk bij voetbalsters. Uit een analyse blijkt dat een Europese topspeelster in de twaalf maanden voor het komende wereldkampioenschap in Brazilië tot 54 wedstrijden kan komen, waarvan er maar liefst 21 gepland staan in de per",
-    "datum": "2026-12-21T11:38:10.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP211226066-1.jpg?itok=7lIuGuW4&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Polen verijdelt Russische brandstichting in bandenopslag voor Oekraïens leger",
-    "normalized": "polen verijdelt russische brandstichting in bandenopslag voor oekraiens leger",
-    "link": "https://www.nu.nl/spanningen-oekraine/6420590/polen-verijdelt-russische-brandstichting-in-bandenopslag-voor-oekraiens-leger.html",
-    "samenvatting": "De Poolse inlichtingendienst heeft een door Rusland aangestuurd complot verijdeld om een magazijn in Gdansk in brand te steken. In het pand lagen banden opgeslagen die bestemd waren voor het Oekraïense leger. Vier verdachten zijn aangehouden.",
-    "datum": "2026-12-21T11:33:05.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/rtdxwnhazklq_sqr256/1794/0/4480/4480/polen-verijdelt-russische-brandstichting-in-bandenopslag-voor-oekraiens-leger.jpg"
-   },
-   {
-    "titel": "Zeldzame dubbele knockdown bij bokswedstrijd in Engeland",
-    "normalized": "zeldzame dubbele knockdown bij bokswedstrijd in engeland",
-    "link": "https://www.rtl.nl/nieuws/buitenland/video/b60ba9d0-0723-4d2a-8487-aed98db0c26e/zeldzaam-dubbele-knockdown-bij",
-    "samenvatting": "De boksers Tim Healey en Ashley Small maken elkaar het leven zuur in de boksring in Wolverhampton, Engeland. De kemphanen slagen er zelfs in om elkaar tegelijk tegen het canvas te slaan. Small wint nadat de scheidsrechter de wedstrijd na een technische knockout stopt.",
-    "datum": "2026-12-21T11:21:05.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=b60ba9d0-0723-4d2a-8487-aed98db0c26e"
-   },
-   {
-    "titel": "Koning Willem-Alexander op werkbezoek over herstel kinderopvangtoeslag",
-    "normalized": "koning willem alexander op werkbezoek over herstel kinderopvangtoeslag",
-    "link": "https://www.rtl.nl/boulevard/artikel/5671780/werkbezoek-koning-kinderopvangtoeslag-hersteloperatie",
-    "samenvatting": "Koning Willem-Alexander (59) brengt op dinsdagochtend 19 januari een werkbezoek dat in het teken staat van de hersteloperatie kinderopvangtoeslag. Samen met Sandra Palmen-Schlangen (54), staatssecretaris Herstel Toeslagen, gaat hij onder meer met gedupeerde ouders in gesprek over hun ervaringen.",
-    "datum": "2026-12-21T11:11:42.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/04/WhatsApp%20Image%202026-12-04%20at%2011.11.09.jpeg?itok=l1DT4LPF&amp;offsetX=0&amp;offsetY=99&amp;cropWidth=1254&amp;cropHeight=705&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Frans Bauer glundert van trots door succes zoons: 'Trotse vader en opa'",
-    "normalized": "frans bauer glundert van trots door succes zoons trotse vader en opa",
-    "link": "https://www.rtl.nl/boulevard/video/1a144c51-94ad-4f2b-acc6-c36a0196eaef/frans-bauer-glundert-van-trots-door-succes",
-    "samenvatting": "Heb je even voor mij? Jazeker! Frans Bauer (52) neemt een paar dagen vrij om volop van zijn rol als opa te genieten. En dat doet hij maar al te graag. De zanger straalt van trots en kan zijn geluk niet op door het succes van zijn zoons.",
-    "datum": "2026-12-21T11:00:30.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=1a144c51-94ad-4f2b-acc6-c36a0196eaef"
    }
   ],
   "binnenland": [
@@ -294,13 +294,13 @@
     "foto": "https://images.nu.nl/m/qw3xeilatnzl_sqr256/428/0/1049/1049/twee-lichamen-in-rotterdam-zijn-van-twintigers-schoten-gelost-in-woning.jpg"
    },
    {
-    "titel": "Online worden tieners de kindsoldaten van onderwereld: 'sleutelrol' voor vrouwen",
-    "normalized": "online worden tieners de kindsoldaten van onderwereld sleutelrol voor vrouwen",
-    "link": "https://www.nu.nl/misdaad/6419929/online-worden-tieners-de-kindsoldaten-van-onderwereld-sleutelrol-voor-vrouwen.html",
+    "titel": "Online veranderen tieners in kindsoldaten van onderwereld: 'sleutelrol' voor vrouwen",
+    "normalized": "online veranderen tieners in kindsoldaten van onderwereld sleutelrol voor vrouwen",
+    "link": "https://www.nu.nl/misdaad/6419929/online-veranderen-tieners-in-kindsoldaten-van-onderwereld-sleutelrol-voor-vrouwen.html",
     "samenvatting": "Het Openbaar Ministerie maakt zich in toenemende mate zorgen over het inzetten van \"kindsoldaten\" voor geweldsklussen door de onderwereld. Daarbij valt op dat jonge vrouwen een steeds prominentere rol spelen.",
     "datum": "2026-12-21T10:59:46.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/eibx5mka4c7k_sqr256/855/0/1614/1614/online-worden-tieners-de-kindsoldaten-van-onderwereld-sleutelrol-voor-vrouwen.jpg"
+    "foto": "https://images.nu.nl/m/eibx5mka4c7k_sqr256/855/0/1614/1614/online-veranderen-tieners-in-kindsoldaten-van-onderwereld-sleutelrol-voor-vrouwen.jpg"
    },
    {
     "titel": "Doden in Rotterdam zijn man en vrouw van eind twintig",
@@ -547,6 +547,24 @@
    }
   ],
   "buitenland": [
+   {
+    "titel": "Groenlandse premier vreesde ontvoering door VS vanwege belangstelling Trump",
+    "normalized": "groenlandse premier vreesde ontvoering door vs vanwege belangstelling trump",
+    "link": "https://www.nu.nl/buitenland/6420612/groenlandse-premier-vreesde-ontvoering-door-vs-vanwege-belangstelling-trump.html",
+    "samenvatting": "Premier Jens-Frederik Nielsen van Groenland was begin dit jaar bang dat hij gevangengenomen zou worden tijdens een Amerikaanse militaire operatie, vergelijkbaar met de actie tegen de Venezolaanse leider Nicolás Maduro. Daar had Groenland een plan voor klaarliggen.",
+    "datum": "2026-12-21T14:21:46.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/y52x3sbax2wf_sqr256/656/0/3262/3262/groenlandse-premier-vreesde-ontvoering-door-vs-vanwege-belangstelling-trump.jpg"
+   },
+   {
+    "titel": "240 migranten gered van Thaise eilanden, politie start onderzoek naar mensensmokkel",
+    "normalized": "240 migranten gered van thaise eilanden politie start onderzoek naar mensensmokkel",
+    "link": "https://nos.nl/l/2644901",
+    "samenvatting": "De Thaise politie heeft op onbewoonde eilanden 240 migranten aangetroffen uit Bangladesh en Myanmar. De autoriteiten onderzoeken of er een netwerk van mensenhandelaren achter zit. Volgens Thaise media wijzen de eerste bevindingen erop dat Thailand mogelijk als doorvoerland werd gebruikt. De politie ",
+    "datum": "2026-12-21T14:16:42.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/E/n/j/Q/g/PrZwpWeX3zJdTVeDNdbm6WU4CeuRtSEaLvMkfTM/2x162x1472x828-1024x576.webp"
+   },
    {
     "titel": "Drie doden doordat Israëlische granaten voormalig VN-gebouw in Gaza treffen",
     "normalized": "drie doden doordat israelische granaten voormalig vn gebouw in gaza treffen",
@@ -798,24 +816,6 @@
     "datum": "2026-12-20T13:46:49.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/m98x6v3a7t9b_sqr256/0/0/5483/5483/oekraine-valt-krimbrug-aan-voor-tweede-keer-in-drie-dagen-tijd.jpg"
-   },
-   {
-    "titel": "Air India-personeel verdacht van stelen vliegtuigonderdelen: 'Veiligheid in gevaar'",
-    "normalized": "air india personeel verdacht van stelen vliegtuigonderdelen veiligheid in gevaar",
-    "link": "https://www.nu.nl/buitenland/6420517/air-india-personeel-verdacht-van-stelen-vliegtuigonderdelen-veiligheid-in-gevaar.html",
-    "samenvatting": "Medewerkers van Air India zouden vliegtuigonderdelen van de luchtvaartmaatschappij hebben gestolen en doorverkocht aan helers. De maatschappij heeft na eigen onderzoek aangifte gedaan bij de politie.",
-    "datum": "2026-12-20T13:46:35.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ewcx2pma2pxd_sqr256/0/0/1452/1452/air-india-personeel-verdacht-van-stelen-vliegtuigonderdelen-veiligheid-in-gevaar.jpg"
-   },
-   {
-    "titel": "Zeker vier doden bij Russische aanvallen op Oekraïne, Krimbrug weer geraakt",
-    "normalized": "zeker vier doden bij russische aanvallen op oekraine krimbrug weer geraakt",
-    "link": "https://nos.nl/l/2644768",
-    "samenvatting": "Bij Russische aanvallen op het zuidoosten van Oekraïne zijn zeker vier mensen gedood. Ook raakten 65 anderen gewond, zegt de Oekraïense president Zelensky. Oekraïne voerde op zijn beurt weer aanvallen uit op de Krimbrug. De aanvallen waren volgens Zelensky in zeven regio's, waaronder Zaporizja, Niko",
-    "datum": "2026-12-20T13:05:09.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/k/3/3/A/g/aSpYDmmHVSwU7xq98ZJgpFyuM37gZk21weGxe9/502x151x3216x1809-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1728,6 +1728,15 @@
   ],
   "tech": [
    {
+    "titel": "Moordopdracht van Nederlandse hacker (24) was gericht op Google-onderzoeker",
+    "normalized": "moordopdracht van nederlandse hacker 24 was gericht op google onderzoeker",
+    "link": "https://nos.nl/l/2644903",
+    "samenvatting": "Een van de moordopdrachten waarvoor in september een 24-jarige Nederlandse hacker is aangehouden was gericht tegen een onderzoeker die tot deze maand voor Google werkte. Dat maakte het Openbaar Ministerie vandaag bekend in de rechtbank Rotterdam. Bij Google deed de man onderzoek naar criminele hacke",
+    "datum": "2026-12-21T14:24:09.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/2/A/A/C/N/8vsP8oH2CFkcnr8QiwmuNYUmbLwvvBVUsMUL9ZW/4x55x2992x1683-1024x576.webp"
+   },
+   {
     "titel": "'Hackers van ander land maakten onderzoeksgegevens TU Delft buit'",
     "normalized": "hackers van ander land maakten onderzoeksgegevens tu delft buit",
     "link": "https://nos.nl/l/2644451",
@@ -1897,18 +1906,18 @@
     "datum": "2026-11-30T15:21:54.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/6/R/Y/y/Z/2a3acSoacyirMzPE6WF6KSPKAbjpqR9PPk61x2Z/0x407x4000x2250-1024x576.webp"
-   },
-   {
-    "titel": "Pushberichten met rare teksten door storing Telegraaf-app",
-    "normalized": "pushberichten met rare teksten door storing telegraaf app",
-    "link": "https://nos.nl/l/2641623",
-    "samenvatting": "Gebruikers van de Telegraaf-app hebben vannacht meerdere pushberichten ontvangen met onbegrijpelijke teksten. Zo verschenen berichten met meldingen als 'p138-aid' en 'CUE-test' en meer van zulke teksten. Het lijkt om test- en foutmeldingen te gaan. Het zijn in ieder geval berichten die niet verstuur",
-    "datum": "2026-11-30T06:57:52.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/D/Z/n/L/z/Z8h9gaWrohmZuFH5k4nfgCgavuCnXwGzRdxuoXs/2x931x1200x675-1024x576.webp"
    }
   ],
   "zeeland": [
+   {
+    "titel": "Overledenen Rotterdam zijn 28-jarige vrouw en 29-jarige man",
+    "normalized": "overledenen rotterdam zijn 28 jarige vrouw en 29 jarige man",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGJ5bnFYM01sQXlEUnhEUWJKajE4N004S095aHd2NHJyRG1FY1ViX0pXa0I4UzdOV0lseFRna0hyNzVXWFIxaTc3ekxuTDZFTlpubWRNdjVJNUhfSnhCT3RQMHpvNk1WT012aGdWOUhZME9CSUpMRDhnZjRHQnE4UHNOTFB4Zms3cVdheUx4bnF4c0VVMmdn?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T13:25:51.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
    {
     "titel": "Politie zoekt getuigen woninginbraak in Goes",
     "normalized": "politie zoekt getuigen woninginbraak in goes",
@@ -2169,22 +2178,13 @@
     "datum": "2026-12-20T00:18:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "RBVM blij met Japanse verrassing: 'Ik was meteen verliefd op haar spel'",
-    "normalized": "rbvm blij met japanse verrassing ik was meteen verliefd op haar spel",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV0VKQngwcTQ4MEJWTTMzdENDTEZYVV9fb1p2UXk0dS1QYm9XOHN3RlN0SmxJZlJRcHNvTFIyZV8wNnQyUlpWaFFmVDZMRlhIRzlNZUJHZnBwWF8yWkk4OGtGOTByWkxhbl9PNTdJcXdOSldQT3BMUmZoVFJDUXZzZmpPVThHUk1tQWpIbTc5dE4xVk5pZzhoMzllX3RNS082QTRyQ1k1OHRWdDRyZkdfd0hSSQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-19T20:49:45.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
    {
-    "titel": "Kat zit vast op grote hoogte in Hintham, brandweer schiet te hulp",
-    "normalized": "kat zit vast op grote hoogte in hintham brandweer schiet te hulp",
-    "link": "https://www.omroepbrabant.nl/nieuws/6040160/kat-zit-vast-op-grote-hoogte-in-hintham-brandweer-schiet-te-hulp",
+    "titel": "Kat manoeuvreert zich in benarde positie: brandweer komt in actie",
+    "normalized": "kat manoeuvreert zich in benarde positie brandweer komt in actie",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040160/kat-manoeuvreert-zich-in-benarde-positie-brandweer-komt-in-actie",
     "samenvatting": "Een kat is maandagmiddag door de brandweer in Hintham van grote hoogte gered. Het beestje had zich waarschijnlijk via een balkon van een flat aan De Engstoep in een benarde positie op een richel gemanoeuvreerd en durfde niet meer zelf naar beneden te komen.&nbsp;&nbsp; &#xD;&#xA; Buurtbewoners probe",
     "datum": "2026-12-21T13:16:16.000Z",
     "bron": "Omroep Brabant",
@@ -2200,9 +2200,9 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzE4NjMtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz12SjJwUjlFZHFucGpscGI4UVIyVjNKM1VmUlFQVm5USU5WV3A3c2l0TTNFJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    },
    {
-    "titel": "Deze nepagent steelt sieraden en geld van vrouw (68), politie deelt beelden",
-    "normalized": "deze nepagent steelt sieraden en geld van vrouw 68 politie deelt beelden",
-    "link": "https://www.omroepbrabant.nl/nieuws/6040162/deze-nepagent-steelt-sieraden-en-geld-van-vrouw-68-politie-deelt-beelden",
+    "titel": "Vrouw (68) opgelicht door deze nepagent: politie deelt beelden",
+    "normalized": "vrouw 68 opgelicht door deze nepagent politie deelt beelden",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040162/vrouw-68-opgelicht-door-deze-nepagent-politie-deelt-beelden",
     "samenvatting": "Een vrouw (68) in Deurne werd in september opgelicht door een nepagent. De man maakte haar meerdere sieraden en geld afhandig. Maandag deelt de politie beelden van de nepagent. &#xD;&#xA; Op 23 september stond de nepagent om 17.45 uur voor de deur van het slachtoffer. Hij stelde zich voor als agent ",
     "datum": "2026-12-21T13:12:46.000Z",
     "bron": "Omroep Brabant",
@@ -2409,11 +2409,11 @@
   ],
   "borsele": [
    {
-    "titel": "Auto botst tegen boom in Heinkenszand",
-    "normalized": "auto botst tegen boom in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0dTNmJoR0xkbDZLQjVlOWdMNE1XeE52dkx5WmtPMUs5a2dBeExDLW4tYTZHNjJfNG9qRlpXUUhuLXA0ajFWbkU2Rms5ZTVEQXFCU2ZFNWE4YWV6bVVEWXVkbHdabXlWVmsxYUpZdGx0S21zZlFtTl9HS2R0ZXlwLTVlYUkzRHRsV3p4cVJLclFmdw?oc=5",
+    "titel": "Minder armoede, vaker een (bij)baan: zo gaat het met de kinderen in Borsele",
+    "normalized": "minder armoede vaker een bij baan zo gaat het met de kinderen in borsele",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcno1UlFPU1hTUDZkMDJCMVdNLUZGOV81Y3VLMXNxdGVKMzdMbURpeDczX0dBZS1ZRU5kNnN1MEJwOUhyR0VKaU4zT3ZJamhCT1hkY1JWU2pIbThsLW1fMFpxRS1iamw2LU1BeEFYOEVwUjlCOXdPN1ZSRU1ReFlMVWh3YURDcnJmQkxvUUExWGNPOFprLURXRUZLMmt2b1Z2V2o0V0pnV2RmN3By?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-21T07:49:00.000Z",
+    "datum": "2026-12-21T13:59:48.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2953,6 +2953,33 @@
   ],
   "roosendaal": [
    {
+    "titel": "Huurprijs van Essense riksjafiets blijft behouden na amendement van cd&amp;v",
+    "normalized": "huurprijs van essense riksjafiets blijft behouden na amendement van cd amp v",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNmhfYWdlc0N0Y0Ytb1lEb3hmTW5hSEFlQ1lyOUxDTW5DT3ExaEhQTGxWNHdRSlRqWFY0WE8wRzJtYjE0b1JzZHVJYW42V1ktenpGbFhVV1k3aHBpdHlIU0EzaUxVZDVobm52anZVaW0wZ2pUYUgxakhMc2t1RVFJQVNTNzNkS2hlcnJ5T1RKX2haMXI3aUtZaGVJVm1JX2xnZ1pTVzdPdWFhS2ZOOEU4MGViTQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T14:01:51.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Roosendaal voert vaste afvalstoffenheffing in: meer restafval betekent bijbetalen",
+    "normalized": "roosendaal voert vaste afvalstoffenheffing in meer restafval betekent bijbetalen",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbUx4d0RDYXlhbFpfRDUzbDJ3cWd5TWx5eWM3UFI0UVhmX0RIT1lwS2o0U1BHYTBqM3BQZFkyNk9IMzh2N0NfRzBYUGM0THZUdDJLOTI5TkRuSklrdTdvY2I5MU5mYzhPcjZJMGRlVUVSU0ZBUXVTcTFyWnVjRDN5SmNiR1VCSlVvTFE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T14:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Minder armoede, vaker een (bij)baan: zo gaat het met de kinderen in Roosendaal",
+    "normalized": "minder armoede vaker een bij baan zo gaat het met de kinderen in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdjFOLXJrWFpfai03RnpJcV9EeU9uVU9wdzZjd0xPYURYY2R3VTVqRFFCYXpIcHF6aWl6VFFBbTU3d1N3OFR2cG4zR1RtRWJFdWQ5SzZQMlhhc0Q2OHc1Y0hwY1MtcmFLV3o0YU5TM0M2ZmljWFVrUldjTkV6ajVMbE4ycjJvQ2h5dUxBSGRmZDU2YnlPWV9qZ0s1bTU4eTRYeWVZYjUxQ25jWmNTWWxtMzVBTWI?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T13:59:48.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Ongeval met letsel op De Meeten in Roosendaal",
     "normalized": "ongeval met letsel op de meeten in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaVdnUFF5Yy1CdFZjY2ZSaE1vT0sya0FFcEhhZHpYM1pNVVlZdThEVXlTLWJnMTEwTmFiRjZJa19DSUF5Y25ENmJUTlJRZFBLVVNIVlpEdzFIZGZqMWMtWTRyeC1ldW51TmpUYTE3MFdBQkhmeDd2aXI3RkZTQnBMaTZ4Wl85TlFvREZJV2t4enhJZ01pUXA4THZibmhMbmJ1UWVV?oc=5",
@@ -3108,7 +3135,7 @@
    {
     "titel": "Bouw nieuwe Jumbo in Roosendaal loopt vertraging op: supermarkt opent deuren pas volgend jaar",
     "normalized": "bouw nieuwe jumbo in roosendaal loopt vertraging op supermarkt opent deuren pas volgend jaar",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT2ZUaXNOWFN0a3pMdVNLRkdGVHRJcjhBNG9ESlFab3I5SjJySXhoOVJsNzZEc2FienVzMUtfUXc4N1c1d2pHaGplblNDWXdycVFtMzhVcTVJUk9yTklZXzUtY01qZFpEVGtLUzhjOG4wRnpXdDllVDJ3blkyNS1VZ1U2ZF9KelZ0YUVSaEFSTmJWRVd4OVpKZTRGdndORzhJTEFKMmZLYmIxZFdQZ3hoY1JsU3NXcTlNT2VZLUtRdE9YdzlwQ05j?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRFd5eE9CWGZjQURXbFA5SVZmMU93azYtMUphZUtlSURRc3dOaXJvSGd0dDlWWVFKVGNDeVJ5R0JjT2pndzczVkplZWVhX2dIOUJWVndNTWVXa3RaZ09zYXlqN0s4WG55cmdtbXE5OFBPTE5KMjEwR0FXNFZKMnNYeHFXazItTE1KcU1QUmZzeFpiMExWXzZXQ1UtR01YY1hzSGQwdEk0MWpkenhmMUZqcFl6MnpfaXJsbk9jRWdySUdlMDBRcUUzZnRuR1Eyczl3N2lv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-20T10:00:16.000Z",
     "bron": "Google Nieuws",
@@ -3192,33 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZkRZX2V2SHJDelM3U0NkQVhJQ0plZFgyZXBqV0NsMVByWnJxX1NSZEJZOENWRTVnZ0VSQjk1ZnFvOVBpYjAyRDZoLU1ycGRwdmsxZ1doeWh4aHBmbktFT3F3ejJCbFhSNEMzNWJyUExJb3h0YXlxY1puSkQ0U0N1UmFQMzctRTFJWnM1YV9uVmN6RV9qWTktdmo1VnNTQW1zdTJVallyU25kc3hQX1BMUTk0cw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-19T11:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Verkiezingen 2027: breng jouw politieke partij onder de aandacht in Roosendaal",
-    "normalized": "verkiezingen 2027 breng jouw politieke partij onder de aandacht in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTk1KbGlDb0JBd1kxVVgzdU5UOGVYS3ZCVVN0VC1uTzRsQ1U4ak50cW5YYTlPU19jR0taLWxyQ2ZmNlY1c0EzLURBMXdMUUtaZURyUzJxX2lCX0Q5bVdTRGlwUTBNVEpMOFVZQ25yV1hNOEVHSm4wa3dpZlpPdVJ2QmNkX0V0OXdhbWt0d0U1TmdPNnJyYUlJNGlQV3RUTGs0ZTRqQ2ljekpJRGRmQjZOS0c1S05Gdw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T18:22:08.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Roosendaal zoekt uitweg om eigenaar Poolse supermarkt tóch 5 miljoen te betalen",
-    "normalized": "roosendaal zoekt uitweg om eigenaar poolse supermarkt toch 5 miljoen te betalen",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnlXdjZaZFhLMno0X2NUVXpLZUdTa1ExWTFxSzJxWXM4MUFwYm9pRmh1anc2WjQ3ajFzVE1DWVVjLUxJTDltQUMxbnJlWXlEV2JMSFpzVlJyOGFveDdzVjI4YUNFVkxUXzdDV2Q0WHdENkZJY2JOc0t2VlpRdmNSaGdiNXY3aDUtUGJ1M3RvWHB1R2pBcEk2QlJqRjViQVVVMjFWOWhMRnh2dG9CSjVEd1Y3MUExdw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T16:19:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Omwonenden bezorgd om overlast met mogelijke komst van Domus: 'We willen duidelijk onze stem laten horen'",
-    "normalized": "omwonenden bezorgd om overlast met mogelijke komst van domus we willen duidelijk onze stem laten horen",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZGtWMWh4bzNEWlBxRmQ1SEl2V2t3Z2tYY291ZE5TQ091eGNUakF1NXdHQXBUVDR0V1M5cFhubnlydFhWYzh1THM3REZmTzBqYWlFNDl3NzZzVjN2QlpoQkUwZFg5QnZ3X2dIWkJOdWNENHZfbFpVQmI5Y2pVcEN4dHgzVEw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-18T16:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
