@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-22T02:21:01.885Z",
+ "gegenereerd": "2026-12-22T02:46:26.675Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Catherine Pollard voorgedragen als interim-secretaris-generaal VN, eerste vrouw",
+    "normalized": "catherine pollard voorgedragen als interim secretaris generaal vn eerste vrouw",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5671910/catherine-pollard-interim-secretaris-generaal-vn",
+    "samenvatting": "De Verenigde Naties slagen er nog niet in om het eens te worden over de definitieve opvolger van VN-chef António Guterres. De raad heeft daarom de uit Guyana afkomstige diplomaat Catherine Pollard voorgedragen als interim-secretaris-generaal. Dat meldt de VN-Veiligheidsraad, die gaat over de selecti",
+    "datum": "2026-12-22T02:21:38.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/22/ANP-579356674.jpg?itok=uuRX_G5p&amp;offsetX=0&amp;offsetY=70&amp;cropWidth=1279&amp;cropHeight=719&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
    {
     "titel": "Amerikaanse 'momfluencer' die haar kinderen mishandelde, komt voorlopig niet vrij",
     "normalized": "amerikaanse momfluencer die haar kinderen mishandelde komt voorlopig niet vrij",
@@ -263,15 +272,6 @@
     "datum": "2026-12-21T20:29:51.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/Roxeanne%20en%20Rachel%20Hazes.jpg?itok=gx7dbCMr&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Shania Gooris zet opa Jean-Marie Pfaff voor het blok: 'Wie is je favoriete kleinkind?'",
-    "normalized": "shania gooris zet opa jean marie pfaff voor het blok wie is je favoriete kleinkind",
-    "link": "https://www.rtl.nl/boulevard/artikel/5671868/shania-gooris-zet-opa-jean-marie-pfaff-voor-het-blok",
-    "samenvatting": "Wie is het favoriete kleinkind van Jean-Marie Pfaff (73)? Shania Gooris (26) besluit haar opa tijdens een liveopname van de podcast 'Efkes onder ons' stevig aan de tand te voelen. Haar vijf neven en nichten zitten op dat moment gewoon in de zaal.",
-    "datum": "2026-12-21T20:23:25.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/shani.jpg?itok=2P8r7geP&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1200&amp;cropHeight=675&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
@@ -279,7 +279,7 @@
     "titel": "Politie houdt verdachte aan na verkeersincident Friesland waarbij kind omkwam",
     "normalized": "politie houdt verdachte aan na verkeersincident friesland waarbij kind omkwam",
     "link": "https://www.nu.nl/binnenland/6420642/politie-houdt-verdachte-aan-na-verkeersincident-friesland-waarbij-kind-omkwam.html",
-    "samenvatting": "In het Friese dorp Noordwolde is dinsdagavond op straat een kind omgekomen. Volgens de politie is dat mogelijk gebeurd bij een verkeersongeval. Er is een verdachte aangehouden.",
+    "samenvatting": "In het Friese dorp Noordwolde is op straat een kind omgekomen. Volgens de politie is dat mogelijk gebeurd bij een verkeersongeval. Er zijn alleen nog geen getuigen bekend.",
     "datum": "2026-12-21T20:30:47.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/oo8xu41asivz_sqr256/170/0/530/530/politie-houdt-verdachte-aan-na-verkeersincident-friesland-waarbij-kind-omkwam.jpg"
@@ -1928,6 +1928,24 @@
     "foto": ""
    },
    {
+    "titel": "Kunstenaars mogen niet meer exposeren in voormalige school in Middelburg",
+    "normalized": "kunstenaars mogen niet meer exposeren in voormalige school in middelburg",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1BNaUhyVTYxNzBYQ2gzMTVyaXUwMlM1NlBfUjZFVkNaWWZBaW9xWlJGcVU3VVczcWQtOEhKVU9fbXo2SWNOUEtfTkpuWDA4azNCRHdtc2dsVkhFOHJmZHBpbkNUT2FRWllLMkVGU2V0WkpoVy1LUkFWNzhWLWNoZGNhQVd5SHV6UjhxVncydlpEWE1PZVNVelpGSVdEa3lpcFhZaWU1VzhzNHcwSlFhODR5WDVDRUJY?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T19:38:31.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Nieuwdorp vroeg om meer sport: nu liggen de pilatesmatjes klaar",
+    "normalized": "nieuwdorp vroeg om meer sport nu liggen de pilatesmatjes klaar",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaGh0d2JfZ2pvd0hXQVJscnRtNHlBZjFHQm5Ta0NTVVdEbFRkTUUteFZ4OVNtN3ZEZlBTcW1RSXRxSE5kYkM2LUdDbVRCSTZ0NzVRMUdPVkRVUFN1VFVlR2tISXFkZUFKMENJeUdrSl9UY2FUSEFnQ05sU2w2ejVPajZKY0pnNklCdEtQTzlqSmdQYWdzdDhFd0t3S0NwOWVhTjdoa0phN0xSN0U?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T18:48:18.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Kerstman en muziek komen naar binnenstad van Zierikzee",
     "normalized": "kerstman en muziek komen naar binnenstad van zierikzee",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd210MDhqaFRDWS1oMnFzZ1RFOUVvWnBPX0t2aUVqVHUzdFp5R2tfaEtkNHc1Z0gxZEZ6V2JoZ3FRZnRJQzNUVmpvU1M0NFlwZ0I5QUdRM0lzaGI2R3ZWejBTcFNxYUNpTUhqZUhrWGkyelZoQV8tM0hNZWRha3psdGZYUEdSZkZ6WHhjY2c3Y0ZTcU1MQzJnUkN2bGhTYkkzS2dCYg?oc=5",
@@ -1939,9 +1957,9 @@
    {
     "titel": "Geen bureauwerk, maar vooral de straat op: nieuwe politiebaas in Zeeland geeft zelf het goede voorbeeld",
     "normalized": "geen bureauwerk maar vooral de straat op nieuwe politiebaas in zeeland geeft zelf het goede voorbeeld",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVVF4QTdTWjRVWXppelhCaXpZX0d1NFJMOHVMbVhwMVgwSTZOLVRJT3NTQ1Uxbk9VQXJCRmdXUm40TVZpa0dTa2VUVlV6TEdwcDgzbnEzZzJfWFpLRnVrZlBhVGlRblN6c1RxWmk2MURjNGhybUVIZlQxemdfeHRwamtjR3RKcUV0OTlKNnFxZXp3M09sb2ZRdi1TUVBrMVBWaEJRc2hXZzg?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNS1LU3B0bmJfYkg2N1ByZmRJZ1NFY1F4NUgwVGtyYWZCVjh0bTBfcmxwVDhQZ0RUM0tuSk9LTURSUlZ3Y1JkY0dlanlqZlRxNXdTd0lVc3NZMXhkamYtbkZWYzYzVWw1LThRWllpOFJiWFRVSnZaUEVWUmVqc1VsZnhWa1VSbkhDY3ZjaWFla1dFUlMxamZQWEg5ajc5MU1VeHZLR0t3SlFTR29mQmFET2ZQZmR5MVVkYkoyWVZ6bnM1RFB2ZWVmTWFuME4xYVVEalMtUEdfcDQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-21T18:05:49.000Z",
+    "datum": "2026-12-21T18:05:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1987,15 +2005,6 @@
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSG1hNVJQd3FfQzZXMFNRanJJWEFRdHp2R29XVGlrNDdzYXFOMGJuUUN0ZEtvMnN5LVJtVFRkVHgxUEJ2cHEzbHRZeWNHR3JtZGlmT1ducmhMaEdIamliUHJaNjJyVmJMdFpkZ0hqbjk4czhla2FwWENkLVE5QWVtdGV4a3V4ZFFnMTZF?oc=5",
     "samenvatting": "",
     "datum": "2026-12-21T15:53:03.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Bewoners zorgcentrum De Duinen verdrietig door wijziging, Allévo spreekt van misverstand",
-    "normalized": "bewoners zorgcentrum de duinen verdrietig door wijziging allevo spreekt van misverstand",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ29wdVhic2Q4VURLX2g4UHNwSGxpbUI5N2VIRXE0bWtrclJibFBBN0FOdmQ2NG81Q1FSZWlFVDZOMG4zZE15RGphMTA5U3o0Z3pxdzQycHZ1SGVpUnREUzdYVjUxLXJvbVU5eHIybkVvaVNubkgtVUVlWnRZekl3bUJxT3ltV3ZKSlJfV3hXV0RTTjFORWcxR2VCWXVXNHN2Y0J0V1Y1blF1NzdMU2pFb0N3ZTlVcW4yZE15OXU5Mm1ueXlvTHcwTG9lblRJbV9k?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-21T15:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY2tIcXJSOUhJTzI0LTBBZDFYaGhLTDJ6T3M5RGhCWXFtMW5EYWRjTGxYQkVCNFUtQ1UyeVJlN2lBdVRKdk5GaDFqWFNoeXNhX01IUVhJdHZDZEdDOVZfWGljUzdkRWRZQUhwMEtVaUlHc3puTF9nQlplbkdkaTZqMloyZWJ6d2RMWWQtNkRnTmw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-20T18:43:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Ruth (42) biedt plek aan wie met kerst niemand heeft: ‘Soms is het enige wat iemand nodig heeft dat hij welkom is’",
-    "normalized": "ruth 42 biedt plek aan wie met kerst niemand heeft soms is het enige wat iemand nodig heeft dat hij welkom is",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYll4ZGZ1YUdvbmtaOGdFOF9MOFZDVnB6dm4wd0UzR2QtR0x4cnNtLW02RElCVW9yOC12MS1fV1VGWEdUdTFJNVlYdWdWanBxNmpKZE9sZ2hSTlAyLWU3aUxMMEVtTFliUGowSkxxOVR3c0J4dkdDc2Z3Y0hIUUNRSU94bnNJNWw5dmFvTXJTaWlGSXpYcnp4cG9LMXNTR2ROVjFCUGN5RG5iLXZkeVpuTEJpbU9NNm9wS09MdURObElxQ1JIMXhiWHVzdE9HUGFSUWI4SC1DZ2hSb2UxdFRuOEdLOA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-20T18:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3142,6 +3142,15 @@
     "foto": ""
    },
    {
+    "titel": "UPDATE | Vermiste 82-jarige man gezocht in Roosendaal",
+    "normalized": "update vermiste 82 jarige man gezocht in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSllHb2FxTlkxa0w4VEQ0ZTdXZEdXR1N5YThHcXhOY3NmakNubVBiWk9YUFN2NzFuWUJfMlVmd0k0ZFQ4aUtYM0NFUTAybllrYkZFUlYwbkEwX09Lb3J5cldBYXIwb19hYi0zZU1PazlNYkVWSGhPNGdhSlBXdFhqRVYwX0NCcFFJQW9FeUlpRQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T07:01:25.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Eerst Gorinchem, toen Bergen op Zoom en nu Roosendaal: hoe de Santa Run ineens een kerstmannenborrel werd",
     "normalized": "eerst gorinchem toen bergen op zoom en nu roosendaal hoe de santa run ineens een kerstmannenborrel werd",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTzU4YTg0MkNMZUVicGFneWx0Ql9XYUJ5MjhRd2lvS2l2LUlaM2NWb1RNanFjTDIwWl9MWHRKVVVJUFVKN2MySUhaVzdJZjUxS1ZVOEJmcWQ0dUNQblRLQlo4dXJGOXRKby1McHlzaWt0MXJ2RGlza1RUUUVTRWhjU2NCbDI0MjRaTElqYTg2OWpJcERfclhqamZQSUdxUmhLZW92aExjSzdQLS1vdGhUekpYdWtMRjhSWkxmQnMxdk54cXpPWGlJVW9ER28tdWZISTlOVjNyeGRYajZYbjc0TzlB?oc=5",
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeE9fMW5vYkR5T1BPR2xCVW1vdjBBSDhpSGRWNGxTS083cnhaMGxmS2FkQi15MWRFMWhac2E2aV9Lblh2TU1MUzZWSU5ySl9YMHZ5SENIU1Z0NnRqcWxyRHlydU9STkJUS2k2d1l2Z1hYS19iNGdyODY1MkdMMW1QcW5mNmJrdDVhWmVUcndVaE1vY0lYTXd2cnNJQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-20T00:54:12.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Reanimatie op Kalsdonksestraat in Roosendaal",
-    "normalized": "reanimatie op kalsdonksestraat in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR0pxdC1QbWplbGZUMHZMWVU2dnVnQ0FOOGNDSERuSkFxcV9wVW5RTkFQT0Nxa3dGZnhJdjVCdlZ3NW5jQVJUX0JqYVZxNTBuVGdnTFhtTy1lbzl1cFVQQXV3VzZNem55WWVfRS01Skk1OUdVR1lyRmgwOGNYLTBob3RHZjhpWUdYQlJTMVZjbDRrVThWcm55QmhR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-20T00:24:51.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
