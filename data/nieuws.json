@@ -1,11 +1,56 @@
 {
- "gegenereerd": "2026-12-22T05:44:32.262Z",
+ "gegenereerd": "2026-12-22T06:10:02.014Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Wekdienst 22/2: Trump ontvangt Israëlische premier Eisenkot • Uitspraak in zaak over dood Maradona",
-    "normalized": "wekdienst 22 2 trump ontvangt israelische premier eisenkot uitspraak in zaak over dood maradona",
+    "titel": "Podcast De Dag: Het jaar van... Nicolaas Veul",
+    "normalized": "podcast de dag het jaar van nicolaas veul",
+    "link": "https://nos.nl/l/2644963",
+    "samenvatting": "\"Het beste NPO-programma van het afgelopen jaar\", \"een must see\". Recensenten reageerden jubelend op de laaste '100 dagen'-serie van Nicolaas Veul. Hij liep stage in de verstandelijk gehandicaptenzorg en raakte een snaar. Ook bij Marco en Elisabeth, die Nicolaas opzoeken bij uitgeverij De Bezige Bij",
+    "datum": "2026-12-22T06:00:01.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/7/x/c/K/Y/unoLMrL4QZP7fn6k2xz3jqsAvaCiWGry6jxTNJW/0x0x1920x1080-1024x576.webp"
+   },
+   {
+    "titel": "Yolanthe Cabau overweldigd door reacties op realityserie",
+    "normalized": "yolanthe cabau overweldigd door reacties op realityserie",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671921/yolanthe-cabau-overweldigd-door-reacties-op-realityserie",
+    "samenvatting": "Yolanthe Cabau vindt de reacties die ze krijgt op het tweede seizoen van haar realityserie op Netflix \"een beetje overweldigend op een positieve manier\", vertelt ze in gesprek met het ANP. In de serie deelt Cabau voor het eerst dat ze op 8-jarige leeftijd seksueel is misbruikt. \"Ik krijg superveel l",
+    "datum": "2026-12-22T06:00:00.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP211226125-1.jpg?itok=93dGzSjs&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Koelsysteem van ruimtestation ISS uitgevallen, bemanning veilig",
+    "normalized": "koelsysteem van ruimtestation iss uitgevallen bemanning veilig",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5671920/iss-koelsysteem-uitgevallen",
+    "samenvatting": "Een van de twee externe koelsystemen van het internationale ruimtestation ISS is gisteren uitgevallen. Volgens ruimtevaartorganisatie NASA functioneert het andere koelsysteem normaal en is de bemanning veilig.",
+    "datum": "2026-12-22T05:50:27.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/22/ANP-576221654.jpg?itok=PSawoIvG&amp;offsetX=0&amp;offsetY=59&amp;cropWidth=1277&amp;cropHeight=718&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "De band tussen 'Barney' en Van Duijvenbode: 'Dirk zat met mijn shirt in de zaal'",
+    "normalized": "de band tussen barney en van duijvenbode dirk zat met mijn shirt in de zaal",
+    "link": "https://www.nu.nl/darts/6420593/de-band-tussen-barney-en-van-duijvenbode-dirk-zat-met-mijn-shirt-in-de-zaal.html",
+    "samenvatting": "De partij tussen Raymond van Barneveld (59) en Dirk van Duijvenbode (34) van dinsdag op het WK darts is voor beiden speciaal. 'Barney' is de held van Van Duijvenbode, die ooit werd gesponsord door de Hagenaar.",
+    "datum": "2026-12-22T05:48:22.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/84hxsogahkz7_sqr256/498/2/1598/1598/de-band-tussen-barney-en-van-duijvenbode-dirk-zat-met-mijn-shirt-in-de-zaal.jpg"
+   },
+   {
+    "titel": "Huizenprijzen stijgen minder hard: gemiddelde verkoopprijs net onder half miljoen",
+    "normalized": "huizenprijzen stijgen minder hard gemiddelde verkoopprijs net onder half miljoen",
+    "link": "https://www.nu.nl/economie/6420625/huizenprijzen-stijgen-minder-hard-gemiddelde-verkoopprijs-net-onder-half-miljoen.html",
+    "samenvatting": "Bestaande koopwoningen waren in november 2,3 procent duurder dan een jaar eerder, maar de prijsstijging vlakt verder af. Volgens CBS-hoofdeconoom Pieter Hein van Mulligen komt dat onder meer door de hogere hypotheekrente, waardoor kopers minder kunnen lenen.",
+    "datum": "2026-12-22T05:47:43.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/2jmx0s5aya9w_sqr256/1663/0/5504/5504/huizenprijzen-stijgen-minder-hard-gemiddelde-verkoopprijs-net-onder-half-miljoen.jpg"
+   },
+   {
+    "titel": "Wekdienst 22/12: Trump ontvangt Israëlische premier Eisenkot • Uitspraak in zaak over dood Maradona",
+    "normalized": "wekdienst 22 12 trump ontvangt israelische premier eisenkot uitspraak in zaak over dood maradona",
     "link": "https://nos.nl/l/2644962",
     "samenvatting": "Goedemorgen! De Amerikaanse president Trump ontvangt voor het eerst de nieuwe Israëlische premier Eisenkot, in Florida. En in Argentinië doet de rechtbank uitspraak in een zaak over de dood van voetballegende Maradona. Eerst het weer: Er is veel bewolking met zo nu en dan wat regen of motregen. Op e",
     "datum": "2026-12-22T05:38:45.000Z",
@@ -15,7 +60,7 @@
    {
     "titel": "Is iemand schuldig aan dood Maradona? 'Zaak van de eeuw' in Argentinië",
     "normalized": "is iemand schuldig aan dood maradona zaak van de eeuw in argentinie",
-    "link": "https://www.rtl.nl/nieuws/video/video/2a2c6000-553e-419f-b213-8194a7f5d9e9/iemand-schuldig-aan-dood-maradona-zaak-van",
+    "link": "https://www.rtl.nl/nieuws/buitenland/video/2a2c6000-553e-419f-b213-8194a7f5d9e9/iemand-schuldig-aan-dood-maradona-zaak",
     "samenvatting": "Argentinië zit in spanning: vandaag is de uitspraak in de zaak rond de dood van voetballer Diego Maradona. Mogelijk draaien zijn artsen jaren de bak in voor nalatigheid. \"Er moet iemand hangen voor zijn dood.\"",
     "datum": "2026-12-22T05:38:17.000Z",
     "bron": "RTL Nieuws",
@@ -40,15 +85,6 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2022/05/14/Xander%20de%20Buisonje%20en%20partner%20Sophie%20Steger.jpg?itok=qVPcBn2w&amp;offsetX=0&amp;offsetY=41&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Een van de twee koelsystemen in ruimtestation ISS uitgevallen, bemanning veilig",
-    "normalized": "een van de twee koelsystemen in ruimtestation iss uitgevallen bemanning veilig",
-    "link": "https://www.nu.nl/tech/6420652/een-van-de-twee-koelsystemen-in-ruimtestation-iss-uitgevallen-bemanning-veilig.html",
-    "samenvatting": "Een van de twee koelsystemen van het internationale ruimtestation ISS is uitgevallen, meldt NASA dinsdag. De aanwezige bemanning loopt geen gevaar en er wordt gewerkt aan een oplossing, aldus de Amerikaanse ruimtevaartorganisatie.",
-    "datum": "2026-12-22T05:13:18.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/705xz10a2hcx_sqr256/2757/0/5504/5504/een-van-de-twee-koelsystemen-in-ruimtestation-iss-uitgevallen-bemanning-veilig.jpg"
-   },
-   {
     "titel": "'Gebruik Muse niet', adviseert Consumentenbond na test in WhatsApp en Instagram",
     "normalized": "gebruik muse niet adviseert consumentenbond na test in whatsapp en instagram",
     "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5671787/ai-muse-meta-afraden-consumentenbond-fouten",
@@ -58,8 +94,8 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/Scherm_afbeelding%202026-12-21%20om%2016.15.49.png?itok=OHXvL8Sz&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Opnieuw een grijze zachte dag, nog hogere temperaturen tijdens de kerstdagen",
-    "normalized": "opnieuw een grijze zachte dag nog hogere temperaturen tijdens de kerstdagen",
+    "titel": "Opnieuw een grijze zachte dag, hogere temperaturen tijdens de kerstdagen",
+    "normalized": "opnieuw een grijze zachte dag hogere temperaturen tijdens de kerstdagen",
     "link": "https://www.rtl.nl/nieuws/weer/artikel/5671914/weer-grijze-zachte-dag-hoge-temperaturen-kerst",
     "samenvatting": "De dag begint bewolkt met vooral in het zuidwesten wat regen of motregen. De temperatuur loopt op tot een graad of 8. In de aanloop naar de kerstdagen wordt het nog wat zachter.",
     "datum": "2026-12-22T05:04:33.000Z",
@@ -67,8 +103,8 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/22/Joost%20Mooij%20-%20Alpen%20aan%20den%20Rijn.jpg?itok=CpL8lB6e&amp;offsetX=0&amp;offsetY=16&amp;cropWidth=1501&amp;cropHeight=845&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Zorgen over persoonlijke AI-agents: 'Verleidelijk, maar je privacy is weg'",
-    "normalized": "zorgen over persoonlijke ai agents verleidelijk maar je privacy is weg",
+    "titel": "Zorgen over persoonlijke AI-assistenten: 'Verleidelijk, maar je privacy is weg'",
+    "normalized": "zorgen over persoonlijke ai assistenten verleidelijk maar je privacy is weg",
     "link": "https://nos.nl/l/2644959",
     "samenvatting": "Het is je wellicht al opgevallen, maar sinds deze maand popt een extra icoon omhoog in WhatsApp. Het gaat om een persoonlijke AI-agent genaamd Muse. Deze assistent kan alle tijdrovende zaken voor je overnemen. Heerlijk volgens sommigen, maar de Autoriteit Persoonsgegevens en de Consumentenbond maken",
     "datum": "2026-12-22T05:01:59.000Z",
@@ -83,6 +119,15 @@
     "datum": "2026-12-22T04:32:41.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/20axr1kab4jw_sqr256/220/97/3399/3399/japanner-veroordeeld-tot-anderhalf-jaar-cel-voor-doden-van-55-hamsters.jpg"
+   },
+   {
+    "titel": "Een van twee koelsystemen ruimtestation ISS uitgevallen",
+    "normalized": "een van twee koelsystemen ruimtestation iss uitgevallen",
+    "link": "https://nos.nl/l/2644958",
+    "samenvatting": "Een van de twee externe koelsystemen van het internationale ruimtestation ISS is gisteren uitgevallen. Ruimtevaartorganisatie NASA meldt dat het andere koelsysteem nog werkt en dat de bemanning ongedeerd is. Op dit moment zijn er zeven mensen aan boord van het ISS. Teams op aarde werken eraan om het",
+    "datum": "2026-12-22T04:27:52.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/7/y/E/W/Y/NLis73P8jB9gLVA2zP23mLy6FRoAhPw5E9Xfosy/8x212x3984x2241-1024x576.webp"
    },
    {
     "titel": "Japanner krijgt achttien maanden celstraf voor het doodtrappen van 55 hamsters",
@@ -115,7 +160,7 @@
     "titel": "Richard Portnow (79), bekend van rol als advocaat in serie The Sopranos, overleden",
     "normalized": "richard portnow 79 bekend van rol als advocaat in serie the sopranos overleden",
     "link": "https://nos.nl/l/2644957",
-    "samenvatting": "De Amerikaanse acteur Richard Portnow, die met name bekend was van zijn rol als advocaat in de serie The Sopranos , is op 79-jarige leeftijd overleden. Zijn familie heeft zijn overlijden bevestigd aan het Duitse persbureau DPA. Entertainment-nieuwssite TMZ meldt op basis van bronnen dat hij op zonda",
+    "samenvatting": "De Amerikaanse acteur Richard Portnow, die met name bekend was van zijn rol als advocaat in de serie The Sopranos , is op 79-jarige leeftijd overleden. Zijn familie heeft zijn overlijden bevestigd. Entertainment-nieuwssite TMZ meldt op basis van bronnen dat hij op zondag door zelfdoding om het leven",
     "datum": "2026-12-22T03:26:58.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/H/h/6/B/V/W85GJ7k2KPkxLgkcdirVfBhSzZktfa2QCMCK9Yv/0x247x2400x1350-1024x576.webp"
@@ -139,13 +184,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/22/ANP-579356674.jpg?itok=uuRX_G5p&amp;offsetX=0&amp;offsetY=70&amp;cropWidth=1279&amp;cropHeight=719&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Amerikaanse 'momfluencer' die haar kinderen mishandelde, komt voorlopig niet vrij",
-    "normalized": "amerikaanse momfluencer die haar kinderen mishandelde komt voorlopig niet vrij",
+    "titel": "Amerikaanse 'momfluencer' die haar kinderen mishandelde, voorlopig niet vrij",
+    "normalized": "amerikaanse momfluencer die haar kinderen mishandelde voorlopig niet vrij",
     "link": "https://nos.nl/l/2644955",
-    "samenvatting": "Ruby Franke, een Amerikaanse 'momfluencer' die bekend was van haar YouTube-video's over het opvoeden van kinderen, blijft nog zeker tot 2032 in de gevangenis vastzitten. In 2024 kreeg ze een gevangenisstraf van vier tot 30 jaar opgelegd wegens kindermishandeling. De reclassering van de staat Utah he",
+    "samenvatting": "Ruby Franke, een Amerikaanse 'momfluencer' die bekend was van haar YouTube-video's over het opvoeden van kinderen, moet nog zeker tot 2032 in de gevangenis blijven. In 2024 kreeg ze een gevangenisstraf van 4 tot 30 jaar opgelegd wegens kindermishandeling. De reclassering van de staat Utah heeft bepa",
     "datum": "2026-12-22T01:21:52.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/F/F/5/j/U/fFaLnRwdo5JxUC2g71jqQgR3Xmt7UPvd4fDjFZn/0x75x1440x810-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/3/G/F/m/9/a/qDynGrXP1nZA61sieAABqofAaPRVPhhmudmTHqQ/8x286x3984x2241-1024x576.webp"
    },
    {
     "titel": "In Den Haag neergestoken man buiten levensgevaar, lijkt willekeurige aanval",
@@ -227,57 +272,12 @@
     "datum": "2026-12-21T21:24:48.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/rncxznxaxl9k_sqr256/327/82/763/763/archeologen-ontdekken-mozaiek-in-griekenland-op-plek-waar-aristoteles-lesgaf.jpg"
-   },
-   {
-    "titel": "Voetbalwedstrijd gestaakt om zwerm bijen, spelers gaan rollend het veld af",
-    "normalized": "voetbalwedstrijd gestaakt om zwerm bijen spelers gaan rollend het veld af",
-    "link": "https://www.rtl.nl/nieuws/buitenland/video/758c79d4-12f2-482f-bc68-44af8fdf18b5/voetbalwedstrijd-gestaakt-om-zwerm",
-    "samenvatting": "Een voetbalwedstrijd in Benin, in West-Afrika, moeten worden gestaakt door een zwerm bijen. De spelers duiken naar de grond en verlaten vervolgens al rollend en kruipend het veld.",
-    "datum": "2026-12-21T21:24:09.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/gifjerollen--ezgif.com-video-to-gif-converter.gif?itok=-jHeGgkQ&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "VS zet streep door online wedden op oorlog: 'Brengt nationale veiligheid in gevaar'",
-    "normalized": "vs zet streep door online wedden op oorlog brengt nationale veiligheid in gevaar",
-    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5671895/politiek-vs-zet-streep-online-speculeren-oorlog",
-    "samenvatting": "Het Amerikaanse Huis van Afgevaardigden heeft wetgeving aangenomen die bepaalde handelsplatforms, waaronder de razend populaire voorspellingsmarkten, verbiedt om voorspellingen toe te staan die gericht zijn op terrorisme, moordaanslagen, oorlog, Amerikaanse militaire operaties of vergelijkbare activ",
-    "datum": "2026-12-21T21:13:54.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/ANP-578739774.jpg?itok=DVleOeeg&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Bob Sikkes lacht om barre woonomstandigheden in De Moeite Waard?!",
-    "normalized": "bob sikkes lacht om barre woonomstandigheden in de moeite waard",
-    "link": "https://www.rtl.nl/boulevard/artikel/5671771/bob-sikkes-leefomstandigheden-de-moeite-waard",
-    "samenvatting": "Een klushuis verbouwen is één ding, maar in de winter in een schuur wonen is andere koek. Dat ondervindt Pim in 'De Moeite Waard?!' aan den lijve. Hij probeert een woning in Wassenaar met winst te verkopen, maar moet daarvoor eerst genoegen nemen met een ijskoude tijdelijke woonplek in de tuin.",
-    "datum": "2026-12-21T21:12:03.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/BobPim.png?itok=WSdb-WiY&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1200&amp;cropHeight=675&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "The Four Seasons-zanger Frankie Valli overleed aan longontsteking",
-    "normalized": "the four seasons zanger frankie valli overleed aan longontsteking",
-    "link": "https://www.rtl.nl/boulevard/artikel/5671891/doodsorzaak-frankie-valli-overleed-aan-longontsteking",
-    "samenvatting": "De Amerikaanse zanger Frankie Valli, bekend als frontman van The Four Seasons, is overleden aan een longontsteking. Dat bevestigt een woordvoerder van de zanger aan People. Valli overleed zondag op 92-jarige leeftijd.",
-    "datum": "2026-12-21T21:07:44.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP300526063-1.jpg?itok=Zr8520bW&amp;offsetX=0&amp;offsetY=53&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Koning Charles zet zingend kersttraditie van zijn moeder voort",
-    "normalized": "koning charles zet zingend kersttraditie van zijn moeder voort",
-    "link": "https://www.rtl.nl/boulevard/entertainment/artikel/5671889/koning-charles-zet-zingend-kersttraditie-van-zijn-moeder",
-    "samenvatting": "De Britse koning Charles (78) heeft op Windsor Castle kerstliedjes gezongen met mensen die kerkelijk verbonden zijn aan Windsor Castle en de St George's Chapel. Dat deelt het Britse hof op Instagram.",
-    "datum": "2026-12-21T21:03:22.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/sdjvnb%3Balwkj.jpg?itok=6ufSgT9Q&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1200&amp;cropHeight=675&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
    {
-    "titel": "Wekdienst 22/2: Trump ontvangt Israëlische premier Eisenkot • Uitspraak in zaak over dood Maradona",
-    "normalized": "wekdienst 22 2 trump ontvangt israelische premier eisenkot uitspraak in zaak over dood maradona",
+    "titel": "Wekdienst 22/12: Trump ontvangt Israëlische premier Eisenkot • Uitspraak in zaak over dood Maradona",
+    "normalized": "wekdienst 22 12 trump ontvangt israelische premier eisenkot uitspraak in zaak over dood maradona",
     "link": "https://nos.nl/l/2644962",
     "samenvatting": "Goedemorgen! De Amerikaanse president Trump ontvangt voor het eerst de nieuwe Israëlische premier Eisenkot, in Florida. En in Argentinië doet de rechtbank uitspraak in een zaak over de dood van voetballegende Maradona. Eerst het weer: Er is veel bewolking met zo nu en dan wat regen of motregen. Op e",
     "datum": "2026-12-22T05:38:45.000Z",
@@ -327,7 +327,7 @@
     "samenvatting": "De verwachting dat het migratiepact de problemen in het landelijke aanmeldcentrum voor asielzoekers in Ter Apel zou verlichten, is uitgelopen op een teleurstelling. Dat zegt Jaap Velema (D66), burgemeester van de gemeente Westerwolde, waar Ter Apel onder valt. Volgens de afspraken in het pact krijge",
     "datum": "2026-12-21T18:12:59.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/3/G/H/X/H/aEXtUptDbUvL4fRrBnEHRN1eqe5AtTrn8TsfLXL/0x208x4000x2250-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/2/3/G/H/X/H/aEXtUptDbUvL4fRrBnEHRN1eqe5AtTrn8TsfLXL/179x709x3008x1692-1024x576.webp"
    },
    {
     "titel": "Nog eens 16 meldingen van aanranding na arrestatie jongeren in Amsterdam",
@@ -548,8 +548,8 @@
   ],
   "buitenland": [
    {
-    "titel": "Wekdienst 22/2: Trump ontvangt Israëlische premier Eisenkot • Uitspraak in zaak over dood Maradona",
-    "normalized": "wekdienst 22 2 trump ontvangt israelische premier eisenkot uitspraak in zaak over dood maradona",
+    "titel": "Wekdienst 22/12: Trump ontvangt Israëlische premier Eisenkot • Uitspraak in zaak over dood Maradona",
+    "normalized": "wekdienst 22 12 trump ontvangt israelische premier eisenkot uitspraak in zaak over dood maradona",
     "link": "https://nos.nl/l/2644962",
     "samenvatting": "Goedemorgen! De Amerikaanse president Trump ontvangt voor het eerst de nieuwe Israëlische premier Eisenkot, in Florida. En in Argentinië doet de rechtbank uitspraak in een zaak over de dood van voetballegende Maradona. Eerst het weer: Er is veel bewolking met zo nu en dan wat regen of motregen. Op e",
     "datum": "2026-12-22T05:38:45.000Z",
@@ -566,19 +566,19 @@
     "foto": "https://images.nu.nl/m/705xz10a2hcx_sqr256/2757/0/5504/5504/een-van-de-twee-koelsystemen-in-ruimtestation-iss-uitgevallen-bemanning-veilig.jpg"
    },
    {
-    "titel": "Japanner veroordeeld tot anderhalf jaar cel voor doden van 55 hamsters",
-    "normalized": "japanner veroordeeld tot anderhalf jaar cel voor doden van 55 hamsters",
-    "link": "https://www.nu.nl/opmerkelijk/6420651/japanner-veroordeeld-tot-anderhalf-jaar-cel-voor-doden-van-55-hamsters.html",
-    "samenvatting": "Een 36-jarige man in Japan is veroordeeld tot achttien maanden celstraf omdat hij 55 hamsters doodde. De man trapte de dieren dood en maakte daar beelden van die hij verkocht.",
+    "titel": "Anderhalf jaar cel voor Japanner die geld verdiende met doden van hamsters",
+    "normalized": "anderhalf jaar cel voor japanner die geld verdiende met doden van hamsters",
+    "link": "https://www.nu.nl/opmerkelijk/6420651/anderhalf-jaar-cel-voor-japanner-die-geld-verdiende-met-doden-van-hamsters.html",
+    "samenvatting": "Een 36-jarige man in Japan is veroordeeld tot anderhalf jaar cel voor het doden van 55 hamsters. De man verdiende tienduizenden euro's met video's waarin hij zelf hamsters doodtrapte of dat door anderen liet doen.",
     "datum": "2026-12-22T04:32:41.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/20axr1kab4jw_sqr256/220/97/3399/3399/japanner-veroordeeld-tot-anderhalf-jaar-cel-voor-doden-van-55-hamsters.jpg"
+    "foto": "https://images.nu.nl/m/20axr1kab4jw_sqr256/220/97/3399/3399/anderhalf-jaar-cel-voor-japanner-die-geld-verdiende-met-doden-van-hamsters.jpg"
    },
    {
     "titel": "Richard Portnow (79), bekend van rol als advocaat in serie The Sopranos, overleden",
     "normalized": "richard portnow 79 bekend van rol als advocaat in serie the sopranos overleden",
     "link": "https://nos.nl/l/2644957",
-    "samenvatting": "De Amerikaanse acteur Richard Portnow, die met name bekend was van zijn rol als advocaat in de serie The Sopranos , is op 79-jarige leeftijd overleden. Zijn familie heeft zijn overlijden bevestigd aan het Duitse persbureau DPA. Entertainment-nieuwssite TMZ meldt op basis van bronnen dat hij op zonda",
+    "samenvatting": "De Amerikaanse acteur Richard Portnow, die met name bekend was van zijn rol als advocaat in de serie The Sopranos , is op 79-jarige leeftijd overleden. Zijn familie heeft zijn overlijden bevestigd. Entertainment-nieuwssite TMZ meldt op basis van bronnen dat hij op zondag door zelfdoding om het leven",
     "datum": "2026-12-22T03:26:58.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/H/h/6/B/V/W85GJ7k2KPkxLgkcdirVfBhSzZktfa2QCMCK9Yv/0x247x2400x1350-1024x576.webp"
@@ -593,13 +593,13 @@
     "foto": "https://images.cdn.nos.nl/3/G/D/p/D/L/roRkF2Pt52uDcLKEywNgKGPe6H8YvnYFACGFi2R/6x1x3008x1692-1024x576.webp"
    },
    {
-    "titel": "Amerikaanse 'momfluencer' die haar kinderen mishandelde, komt voorlopig niet vrij",
-    "normalized": "amerikaanse momfluencer die haar kinderen mishandelde komt voorlopig niet vrij",
+    "titel": "Amerikaanse 'momfluencer' die haar kinderen mishandelde, voorlopig niet vrij",
+    "normalized": "amerikaanse momfluencer die haar kinderen mishandelde voorlopig niet vrij",
     "link": "https://nos.nl/l/2644955",
-    "samenvatting": "Ruby Franke, een Amerikaanse 'momfluencer' die bekend was van haar YouTube-video's over het opvoeden van kinderen, blijft nog zeker tot 2032 in de gevangenis vastzitten. In 2024 kreeg ze een gevangenisstraf van vier tot 30 jaar opgelegd wegens kindermishandeling. De reclassering van de staat Utah he",
+    "samenvatting": "Ruby Franke, een Amerikaanse 'momfluencer' die bekend was van haar YouTube-video's over het opvoeden van kinderen, moet nog zeker tot 2032 in de gevangenis blijven. In 2024 kreeg ze een gevangenisstraf van 4 tot 30 jaar opgelegd wegens kindermishandeling. De reclassering van de staat Utah heeft bepa",
     "datum": "2026-12-22T01:21:52.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/F/F/5/j/U/fFaLnRwdo5JxUC2g71jqQgR3Xmt7UPvd4fDjFZn/0x75x1440x810-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/3/G/F/m/9/a/qDynGrXP1nZA61sieAABqofAaPRVPhhmudmTHqQ/8x286x3984x2241-1024x576.webp"
    },
    {
     "titel": "Drie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'",
@@ -1002,8 +1002,17 @@
   ],
   "economie": [
    {
-    "titel": "Zorgen over persoonlijke AI-agents: 'Verleidelijk, maar je privacy is weg'",
-    "normalized": "zorgen over persoonlijke ai agents verleidelijk maar je privacy is weg",
+    "titel": "Huizenprijzen stijgen minder hard: gemiddelde verkoopprijs net onder half miljoen",
+    "normalized": "huizenprijzen stijgen minder hard gemiddelde verkoopprijs net onder half miljoen",
+    "link": "https://www.nu.nl/economie/6420625/huizenprijzen-stijgen-minder-hard-gemiddelde-verkoopprijs-net-onder-half-miljoen.html",
+    "samenvatting": "Bestaande koopwoningen waren in november 2,3 procent duurder dan een jaar eerder, maar de prijsstijging vlakt verder af. Volgens CBS-hoofdeconoom Pieter Hein van Mulligen komt dat onder meer door de hogere hypotheekrente, waardoor kopers minder kunnen lenen.",
+    "datum": "2026-12-22T05:47:43.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/2jmx0s5aya9w_sqr256/1663/0/5504/5504/huizenprijzen-stijgen-minder-hard-gemiddelde-verkoopprijs-net-onder-half-miljoen.jpg"
+   },
+   {
+    "titel": "Zorgen over persoonlijke AI-assistenten: 'Verleidelijk, maar je privacy is weg'",
+    "normalized": "zorgen over persoonlijke ai assistenten verleidelijk maar je privacy is weg",
     "link": "https://nos.nl/l/2644959",
     "samenvatting": "Het is je wellicht al opgevallen, maar sinds deze maand popt een extra icoon omhoog in WhatsApp. Het gaat om een persoonlijke AI-agent genaamd Muse. Deze assistent kan alle tijdrovende zaken voor je overnemen. Heerlijk volgens sommigen, maar de Autoriteit Persoonsgegevens en de Consumentenbond maken",
     "datum": "2026-12-22T05:01:59.000Z",
@@ -1261,18 +1270,18 @@
     "datum": "2026-12-19T05:00:19.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/mwdxnxxan9dv_sqr256/182/0/1000/1000/rotterdamse-haven-vangt-crisis-na-crisis-op-maar-de-rek-is-er-niet-onbeperkt.jpg"
-   },
-   {
-    "titel": "Franse begroting na veertien moties van wantrouwen goedgekeurd",
-    "normalized": "franse begroting na veertien moties van wantrouwen goedgekeurd",
-    "link": "https://www.nu.nl/buitenland/6420399/franse-begroting-na-veertien-moties-van-wantrouwen-goedgekeurd.html",
-    "samenvatting": "De begroting van de Franse regering voor 2027 is rond. Vrijdagavond overleefde de regering de laatste vier moties van wantrouwen en werden daarmee alle begrotingsonderdelen goedgekeurd. De regering van premier Sébastien Lecornu kreeg tijdens het proces veertien moties van wantrouwen te verduren.",
-    "datum": "2026-12-18T21:09:42.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/11exvtuam9gd_sqr256/0/0/3996/3996/franse-begroting-na-veertien-moties-van-wantrouwen-goedgekeurd.jpg"
    }
   ],
   "sport": [
+   {
+    "titel": "De band tussen 'Barney' en Van Duijvenbode: 'Dirk zat met mijn shirt in de zaal'",
+    "normalized": "de band tussen barney en van duijvenbode dirk zat met mijn shirt in de zaal",
+    "link": "https://www.nu.nl/darts/6420593/de-band-tussen-barney-en-van-duijvenbode-dirk-zat-met-mijn-shirt-in-de-zaal.html",
+    "samenvatting": "De partij tussen Raymond van Barneveld (59) en Dirk van Duijvenbode (34) van dinsdag op het WK darts is voor beiden speciaal. 'Barney' is de held van Van Duijvenbode, die ooit werd gesponsord door de Hagenaar.",
+    "datum": "2026-12-22T05:48:22.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/84hxsogahkz7_sqr256/498/2/1598/1598/de-band-tussen-barney-en-van-duijvenbode-dirk-zat-met-mijn-shirt-in-de-zaal.jpg"
+   },
    {
     "titel": "Het succes van Heerenveen ontleed: 'gedragen' risico's, karakterschetsen en data",
     "normalized": "het succes van heerenveen ontleed gedragen risico s karakterschetsen en data",
@@ -1533,23 +1542,23 @@
     "datum": "2026-12-20T18:57:49.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/B/K/R/C/h/3caw5g6yxon71vscb7qyDo2NiRi5LkDG1VuoLDv/8x237x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Live | WK darts | Jermaine Wattimena na zege boos op jonge toeschouwer",
-    "normalized": "live wk darts jermaine wattimena na zege boos op jonge toeschouwer",
-    "link": "https://www.nu.nl/darts/6420543/wk-darts-jermaine-wattimena-na-zege-boos-op-jonge-toeschouwer.html",
-    "samenvatting": "Welkom in het liveblog van het WK darts! Mijn naam is Hein Nooijens en ik begeleid je bij deze bomvolle avondsessie. Veel plezier!",
-    "datum": "2026-12-20T18:57:18.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/8w0x8dqav0qs_sqr256/208/0/800/800/wk-darts-jermaine-wattimena-na-zege-boos-op-jonge-toeschouwer.jpg"
    }
   ],
   "cultuur": [
    {
+    "titel": "Podcast De Dag: Het jaar van... Nicolaas Veul",
+    "normalized": "podcast de dag het jaar van nicolaas veul",
+    "link": "https://nos.nl/l/2644963",
+    "samenvatting": "\"Het beste NPO-programma van het afgelopen jaar\", \"een must see\". Recensenten reageerden jubelend op de laaste '100 dagen'-serie van Nicolaas Veul. Hij liep stage in de verstandelijk gehandicaptenzorg en raakte een snaar. Ook bij Marco en Elisabeth, die Nicolaas opzoeken bij uitgeverij De Bezige Bij",
+    "datum": "2026-12-22T06:00:01.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/7/x/c/K/Y/unoLMrL4QZP7fn6k2xz3jqsAvaCiWGry6jxTNJW/0x0x1920x1080-1024x576.webp"
+   },
+   {
     "titel": "Richard Portnow (79), bekend van rol als advocaat in serie The Sopranos, overleden",
     "normalized": "richard portnow 79 bekend van rol als advocaat in serie the sopranos overleden",
     "link": "https://nos.nl/l/2644957",
-    "samenvatting": "De Amerikaanse acteur Richard Portnow, die met name bekend was van zijn rol als advocaat in de serie The Sopranos , is op 79-jarige leeftijd overleden. Zijn familie heeft zijn overlijden bevestigd aan het Duitse persbureau DPA. Entertainment-nieuwssite TMZ meldt op basis van bronnen dat hij op zonda",
+    "samenvatting": "De Amerikaanse acteur Richard Portnow, die met name bekend was van zijn rol als advocaat in de serie The Sopranos , is op 79-jarige leeftijd overleden. Zijn familie heeft zijn overlijden bevestigd. Entertainment-nieuwssite TMZ meldt op basis van bronnen dat hij op zondag door zelfdoding om het leven",
     "datum": "2026-12-22T03:26:58.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/H/h/6/B/V/W85GJ7k2KPkxLgkcdirVfBhSzZktfa2QCMCK9Yv/0x247x2400x1350-1024x576.webp"
@@ -1715,15 +1724,6 @@
     "datum": "2026-12-13T10:59:14.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/J/4/i/J/x/YqKeqS1TWKXEKS9d9PZdVgRJDmfjbBvGzu7J5Fr/0x0x1920x1080-1024x576.webp"
-   },
-   {
-    "titel": "Gotye eist miljoenen van zangeres Doechii voor sample uit megahit",
-    "normalized": "gotye eist miljoenen van zangeres doechii voor sample uit megahit",
-    "link": "https://nos.nl/l/2643541",
-    "samenvatting": "Zanger Gotye, bekend van het nummer Somebody That I Used to Know , sleept de Amerikaanse zangeres Doechii en haar platenlabel voor de rechter. Zij zou zonder de toestemming van Gotye gebruik hebben gemaakt van een sample uit zijn megahit. De Belgisch-Australische zanger zegt \"geen cent\" te hebben ge",
-    "datum": "2026-12-12T18:25:07.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/B/t/6/y/5/CKL7pgEmhZ5yyy8A1heUFgE9uTbT4CxwJZNQqS4/0x0x1920x1080-1024x576.webp"
    }
   ],
   "tech": [
@@ -1915,15 +1915,6 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDlIUkZmS0Rzamp2ZDBWQjhfdHpuNzl0XzFackUtb3huM1hBcVhLYWliNU1jNGJrOV8ycnphV2g2Qi1weWZMMUVZd0pSQ3JxdWhLM3poZmNUOFl5YVVoa2NRSzFzOGpWZ213OHVsUjVXdXJUdjRoMlFWZWdUaV9jcEpnU3ZKM0s4NC1hUkV0bjB1VHdIRHMw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T05:01:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Nieuws Vrije Tijd en Recreatie over buitenactiviteit outdoor op 22 december 2026 in Zeeland",
-    "normalized": "nieuws vrije tijd en recreatie over buitenactiviteit outdoor op 22 december 2026 in zeeland",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FS2tvRWxGbGVzNk1MNk55dEMxMXBiTW9Pd2ljU3F3T1JiZTBCTDNxRFNuTGY3eU1Nb2tFaThtZmZNLUV6bExrVGdzZTVBTXM1RUFoWHRLal9ZLXRkQXUwbTB4TFNIbVVwRF9HRWRXQWg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T01:59:58.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2178,9 +2169,27 @@
     "datum": "2026-12-20T18:43:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
+   },
+   {
+    "titel": "Ruth (42) biedt plek aan wie met kerst niemand heeft: ‘Soms is het enige wat iemand nodig heeft dat hij welkom is’",
+    "normalized": "ruth 42 biedt plek aan wie met kerst niemand heeft soms is het enige wat iemand nodig heeft dat hij welkom is",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYll4ZGZ1YUdvbmtaOGdFOF9MOFZDVnB6dm4wd0UzR2QtR0x4cnNtLW02RElCVW9yOC12MS1fV1VGWEdUdTFJNVlYdWdWanBxNmpKZE9sZ2hSTlAyLWU3aUxMMEVtTFliUGowSkxxOVR3c0J4dkdDc2Z3Y0hIUUNRSU94bnNJNWw5dmFvTXJTaWlGSXpYcnp4cG9LMXNTR2ROVjFCUGN5RG5iLXZkeVpuTEJpbU9NNm9wS09MdURObElxQ1JIMXhiWHVzdE9HUGFSUWI4SC1DZ2hSb2UxdFRuOEdLOA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-20T18:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Inbreker steelt spullen van emotionele waarde uit moestuin van Tiny",
+    "normalized": "inbreker steelt spullen van emotionele waarde uit moestuin van tiny",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040224/inbreker-steelt-spullen-van-emotionele-waarde-uit-moestuin-van-tiny",
+    "samenvatting": "Een vernield hekwerk, opengebroken schuurtjes en gestolen gereedschap. Bij tuinvereniging De Hoessenhof in Berghem is in de nacht van vrijdag op zaterdag ingebroken. Van alles is meegenomen. Voor Tiny Mulders is vooral de diefstal van twee spullen met emotionele waarde een flinke klap. &#34;De stoel",
+    "datum": "2026-12-22T06:00:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzIxMTktMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0yRnhHM0NJUGdNYVl0MnJvcW5BQWwlMkJmQ1JwbE9EenpxZDFmQ2RZd1VhNHMlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
    {
     "titel": "Nog paar dagen om te kiezen, maar zorgcontracten zijn niet rond: wat nu?",
     "normalized": "nog paar dagen om te kiezen maar zorgcontracten zijn niet rond wat nu",
@@ -2198,6 +2207,15 @@
     "datum": "2026-12-22T05:15:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzE5MzAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1SakYxVHQ0JTJCWnFLVmhacTZJdFZVZ2FGeWFVamZPSUp1djNVSVF1dUhRUTAlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
+   {
+    "titel": "Mini volledig uitgebrand op parkeerplaats in Vlijmen waar vaker overlast is",
+    "normalized": "mini volledig uitgebrand op parkeerplaats in vlijmen waar vaker overlast is",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040252/mini-volledig-uitgebrand-op-parkeerplaats-in-vlijmen-waar-vaker-overlast-is",
+    "samenvatting": "De voorkant van een Mini Cooper is op maandagavond in brand gevlogen op de parkeerplaats aan het Van Greunsvenpark in Vlijmen. Er werd eerst gemeld dat er nog iemand in de auto zou zitten, maar dat bleek niet het geval. De politie sluit brandstichting niet uit. &#xD;&#xA; De auto stond volledig in b",
+    "datum": "2026-12-22T05:11:43.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzIyNjAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1iS2YxeHBrNGtPdEpweVlnVnh5NXBRUFZxcWdzM0d4diUyQkhBMGplczV1aWclM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
     "titel": "Achter deze slagboom houden duizend bewoners zelf hun broek op",
@@ -2371,15 +2389,6 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzIwMTEtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1DSGtwVHhMWkJXVTFVak5NZVlvZjZLYVBVNDNONjU5RVNRcWsyRzhqSjFNJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    },
    {
-    "titel": "Kat manoeuvreert zich in benarde positie: brandweer komt in actie",
-    "normalized": "kat manoeuvreert zich in benarde positie brandweer komt in actie",
-    "link": "https://www.omroepbrabant.nl/nieuws/6040160/kat-manoeuvreert-zich-in-benarde-positie-brandweer-komt-in-actie",
-    "samenvatting": "Een kat is maandagmiddag door de brandweer in Hintham van grote hoogte gered. Het beestje had zich waarschijnlijk via een balkon van een flat aan De Engstoep in een benarde positie op een richel gemanoeuvreerd en durfde niet meer zelf naar beneden te komen.&nbsp;&nbsp; &#xD;&#xA; Buurtbewoners probe",
-    "datum": "2026-12-21T13:16:16.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzE4ODYtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1zNjNhZUhpTHclMkZCWk9FZnA3VVUlMkZ2SFJkQ2tia2l3QVlVanlHZyUyRjlOSmlJJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
     "titel": "Feestdagen zorgen voor &#39;vet probleem&#39; bij waterschap, daarom deze oproep",
     "normalized": "feestdagen zorgen voor 39 vet probleem 39 bij waterschap daarom deze oproep",
     "link": "https://www.omroepbrabant.nl/nieuws/6040127/feestdagen-zorgen-voor-vet-probleem-bij-waterschap-daarom-deze-oproep",
@@ -2387,15 +2396,6 @@
     "datum": "2026-12-21T12:55:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzE4MTgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1MWEYyVGN6SWVLNmYyZnVWNXpVYkRROFY5ZlFvSllNQ3h1NWlEbVhBdkg0JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "600 liter nepwasmiddel gevonden bij controle in Uden",
-    "normalized": "600 liter nepwasmiddel gevonden bij controle in uden",
-    "link": "https://www.omroepbrabant.nl/nieuws/6040156/600-liter-nepwasmiddel-gevonden-bij-controle-in-uden",
-    "samenvatting": "Bij een controle in een bedrijfspand aan de Erfstraat in Uden is maandagochtend ongeveer 600 liter nepwasmiddel gevonden. De producten zijn in beslag genomen en worden vernietigd, omdat er schadelijke stoffen in kunnen zitten. &#xD;&#xA; De controle werd uitgevoerd door het Interventieteam Maas &amp",
-    "datum": "2026-12-21T12:48:29.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzE4NDgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1keXFXQ1lMQUdaTmU4SWVRbUwyZDNxVVZTYWV4bVdrN3dsNTE0ZiUyQjhsd3clM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
     "titel": "Man scheldt medewerkers KFC uit omdat hij geen extra saus krijgt: taakstraf",
@@ -2661,18 +2661,18 @@
     "foto": ""
    },
    {
-    "titel": "Borsele houdt informatieavonden over nieuw subsidieportaal in Heinkenszand",
-    "normalized": "borsele houdt informatieavonden over nieuw subsidieportaal in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUZEWWFPbWtOcHp5T1BNbEV2bFdxeTF2NV9LN0k4T25tS2VPbzFYcGFJV1RVeWhtZEU3MmYyNy11Y2ticE1sU3NuaWZyRGNyUlhqUDlaVjhicVVEWWg1YUZVUHRGSnZOYXZ0MUJJejdiWlpUNUpvVmhuU1NxZnNpMVFBNGtOSk1URmlHbzNzVDJsNVpURUpCNHVfT2Q3NXQxanpWMDZ4OU1LUGxuMHJMSA?oc=5",
+    "titel": "Heer van Borsele voor brandweermannen na ingrijpend ongeval",
+    "normalized": "heer van borsele voor brandweermannen na ingrijpend ongeval",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZFNxc2pKQ05TU2ZsR0hkVEJzY1ZtMlNETGJWNUViSXl3LVlEUHdNS3RDRmlsUElvTXZoNXJreXV1elI2c19ZdGRtektzUFF2X3NpU3o3R1Z4b2FRdmRIQ2N2TGRmS2JHUmhFUkxGTXNWTWxzUV9DeXlXZmNBMHlrWnRDUTlYT0JhMmIzN0YxSkNaSHhHU0x6bi1iUFdqaDRGb0FpdzdxT2VzNXZmVXFF?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-08T08:00:00.000Z",
+    "datum": "2026-12-08T08:14:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Aantal arme inwoners Borsele daalt sinds 2022 amper nog",
-    "normalized": "aantal arme inwoners borsele daalt sinds 2022 amper nog",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYW5CMnVXWk4wZHhLY2NSVTByNFVOWUJqV3hlTVZHWk5NR0Z6ZWxCRDgyM1dVekVTeFE1TzVZeDNoeTBYYkxpWmY4ZXFBQVpBZEE5dVJhR09QdzFURlNTX2J2NEF5MC1zT1praloybzExMkRCdjgtamtzblFrWVBRdHNYc19KT2ZYSjRpbkhPQWF4NHdKRl9UZw?oc=5",
+    "titel": "Borsele houdt informatieavonden over nieuw subsidieportaal in Heinkenszand",
+    "normalized": "borsele houdt informatieavonden over nieuw subsidieportaal in heinkenszand",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUZEWWFPbWtOcHp5T1BNbEV2bFdxeTF2NV9LN0k4T25tS2VPbzFYcGFJV1RVeWhtZEU3MmYyNy11Y2ticE1sU3NuaWZyRGNyUlhqUDlaVjhicVVEWWg1YUZVUHRGSnZOYXZ0MUJJejdiWlpUNUpvVmhuU1NxZnNpMVFBNGtOSk1URmlHbzNzVDJsNVpURUpCNHVfT2Q3NXQxanpWMDZ4OU1LUGxuMHJMSA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2998,6 +2998,24 @@
     "foto": ""
    },
    {
+    "titel": "Cadeaukaarten pas na jaarwisseling in te wisselen",
+    "normalized": "cadeaukaarten pas na jaarwisseling in te wisselen",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX0RKb2lCcm9UWUo1VHlWUVRBd2VueVl5YXBOZjRVLWp1UFVIbzFDYXlycmtHazFvUlpGZlRDVVkzdmRLTUQ3TkQ4RnA1SUpoaGRYajBDNHJad2YxOVBHM0VjUnJGbnhfZVhRdXBtOUZTTG9DWURESmFzUkJSci1wcGFXV2RfT3BjZHhjb2kzaDc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T18:14:57.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Dansend het nieuwe jaar in bij Danscentrum Goetjaer",
+    "normalized": "dansend het nieuwe jaar in bij danscentrum goetjaer",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOVdPbWxoWXRrUVlNYTk1dXBoX2J6VzVCZ1pDWTZYVXJ5TkR6SHhZbTg0bWxQRlpzVEVkRUJMSmNNdTJhSHRrTHNEOW92UENNOHZMOHpseVAzcERweXVGZXBPSmt3UUpWUHRING5UWmVDdVVJSUNqNDFPM3FJTnRsTHFCT2RiTGM4VHYtQWhmR0dJUWM?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T17:45:31.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Ervaar jij dit jaar meer of minder vuurwerkoverlast in vergelijking met voorgaande jaren?",
     "normalized": "ervaar jij dit jaar meer of minder vuurwerkoverlast in vergelijking met voorgaande jaren",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORHVPQzZsTTNTbTFwUHB1VlhSVDNwdHBDS0F3QnlSbkhPTlFkLWtnYnB2VDEtSXJaYkE5SFlTNk9PdHJXelpaNk1mU01EOUZaVTlOT2pyODNaejJVVlRqWER6bXlnLWhnNDM2QkdTdW5OU3QwMncwYmJ5MHN0TFh0Y2NQUDBiazBFMDQtZ3FEVXhvUjExQkNPQWQ1S0JNLUFBV2o3Q3hOZDFITXQ1UTZ2aXdMRFg4WEprRnp3ZDNVZXhoczg2VGtINlZEczBwUQ?oc=5",
@@ -3201,24 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVk5pRFVENnI5R0JudF9jMmw2R1k2LXJGcnhnYXlnZUxBYnZiT3ZPcWFBZUdnLVBmSDhmWEU2OFQtbkM1cTBMdVVQdm1jZWhxR3RaUEV3NGc3Q2NsY29tb0tQS3d2Q01iSGlZYkhXZlJWT1hZb1piNW9PWjVwaW92SHZRZmVjcHRBUlVmUGtiMldiNklzSnN3LVp5S19mNG9MZ1d0Yk5KcVhfZjBCRzV3Y1JjVUY3blM5MlhobHNZQ1FNbEFaT00wTGZiTktrVG51aU9GbUc4OA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-20T10:10:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Bouw nieuwe Jumbo in Roosendaal loopt vertraging op: supermarkt opent deuren pas volgend jaar",
-    "normalized": "bouw nieuwe jumbo in roosendaal loopt vertraging op supermarkt opent deuren pas volgend jaar",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWG5MV3lzRUlqOHpLVkh3QVI3N1hOdXBVZDB1WG1EMkVVZWNhN2hmLWllLXY0M0VyMU5YM1kwQ1U0LTJHU0dwdEprYTNUd2ZlQUg2bXJaOGk4ZkpuZlFCNkI5dUVVVm5vZXpJaEhNbmJzRU14V3lvOHQ2RVZ2OTNkV19qTXZ3Nngta191UXZncUY3WGRxVjhGQUttZzhFb0htWjNVcVY0REJtMmpSMTM0S0x4RmtrUTdXTU42eWdDNlVWNHhKQTFYeGw2clpkVkF4RkFVNg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-20T10:00:16.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "In twee jaar tijd 200 minder leegstaande woningen in Roosendaal",
-    "normalized": "in twee jaar tijd 200 minder leegstaande woningen in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWFnM250ajZBc2R1cjJEWjdvYTR1cTVPY0YzWG10S1JUZDZUaXVibnQwcUhqTWdLZE1uZVMwdEJZaHkzdllYRGpPS3BMWGhTRXhobDVYd2pERU5Wcy1MYkszeVUxS2xVb1ZnREdqMkQxblJGOHZhTmVaU3kydkNjc3Z4UDFRMVNVUG8zLTIwQlJJSGJFdG04dDd6cFp2V2hhX2R3RUFNQVAtNXc5?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-20T07:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
