@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-23T00:27:37.338Z",
+ "gegenereerd": "2026-12-23T00:53:12.520Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "In beeld: SpaceX vangt Starship-raket op",
+    "normalized": "in beeld spacex vangt starship raket op",
+    "link": "https://www.rtl.nl/nieuws/video/video/97eb859b-d0dd-4f01-903d-ad6dbf60bad7/beeld-spacex-vangt-starship-raket-op",
+    "samenvatting": "Ruimtevaartorganisatie SpaceX heeft voor het eerst beide delen van de Starship-raket opgevangen. Het bovenste deel van de raket, dat 52 meter hoog is, draaide in de lucht om en werd in Texas door twee mechanische armen uit de lucht gepakt.",
+    "datum": "2026-12-23T00:30:40.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=97eb859b-d0dd-4f01-903d-ad6dbf60bad7"
+   },
    {
     "titel": "NBA keurt komst van nieuwe basketbalploeg in Las Vegas goed",
     "normalized": "nba keurt komst van nieuwe basketbalploeg in las vegas goed",
@@ -263,15 +272,6 @@
     "datum": "2026-12-22T20:13:01.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/tm8xbf1apjpm_sqr256/342/0/682/682/ai-model-anthropic-liegt-en-speelt-vaker-vals-dan-makers-doorhebben.jpg"
-   },
-   {
-    "titel": "Van Barneveld ten koste van Van Duijvenbode door op WK darts",
-    "normalized": "van barneveld ten koste van van duijvenbode door op wk darts",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5672086/van-barneveld-ten-koste-van-van-duijvenbode-door-op-wk-darts",
-    "samenvatting": "Oud-wereldkampioen Raymond van Barneveld heeft ten koste van landgenoot Dirk van Duijvenbode de derde ronde van het WK darts gehaald: 3-1. De 59-jarige Hagenaar haalde een veel hoger niveau dan in zijn eerste wedstrijd in Londen, die hij moeizaam won van de Engelse Gemma Hayter (3-1). Van Duijvenbod",
-    "datum": "2026-12-22T20:11:48.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP221226173-1.jpg?itok=9ccJ35sx&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -1002,13 +1002,13 @@
   ],
   "economie": [
    {
-    "titel": "Voor het eerst keren twee delen van Starship-raket succesvol terug op basis",
-    "normalized": "voor het eerst keren twee delen van starship raket succesvol terug op basis",
-    "link": "https://www.nu.nl/tech/6420745/voor-het-eerst-keren-twee-delen-van-starship-raket-succesvol-terug-op-basis.html",
+    "titel": "SpaceX slaagt er voor het eerst in om twee delen van dezelfde raket te landen",
+    "normalized": "spacex slaagt er voor het eerst in om twee delen van dezelfde raket te landen",
+    "link": "https://www.nu.nl/tech/6420745/spacex-slaagt-er-voor-het-eerst-in-om-twee-delen-van-dezelfde-raket-te-landen.html",
     "samenvatting": "Het is SpaceX voor het eerst gelukt om een volledige raket te laten landen. Het tweede deel van een Starship-ruimtevaartuig landde dinsdag op een lanceerinstallatie in de Amerikaanse staat Texas.",
     "datum": "2026-12-22T20:43:46.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hbjxp80a5f48_sqr256/1582/0/4160/4160/voor-het-eerst-keren-twee-delen-van-starship-raket-succesvol-terug-op-basis.jpg"
+    "foto": "https://images.nu.nl/m/hbjxp80a5f48_sqr256/1582/0/4160/4160/spacex-slaagt-er-voor-het-eerst-in-om-twee-delen-van-dezelfde-raket-te-landen.jpg"
    },
    {
     "titel": "AI-model Anthropic liegt en speelt vaker vals dan makers doorhebben",
@@ -1373,13 +1373,13 @@
     "foto": "https://images.cdn.nos.nl/4/G/J/L/E/z/jE5NxM5H1GKRW1k4aPBQqnSh8Z9SmoSuCLgKuxR/280x90x3712x2088-1024x576.webp"
    },
    {
-    "titel": "Live | WK darts | Van Veen maakt indruk, winnende 'Barney' richting Eurodisney",
-    "normalized": "live wk darts van veen maakt indruk winnende barney richting eurodisney",
-    "link": "https://www.nu.nl/darts/6420733/wk-darts-van-veen-maakt-indruk-winnende-barney-richting-eurodisney.html",
+    "titel": "Live | Teruglezen | Zo bereikten 'Barney' en Van Veen de volgende ronde op het WK darts",
+    "normalized": "live teruglezen zo bereikten barney en van veen de volgende ronde op het wk darts",
+    "link": "https://www.nu.nl/darts/6420733/teruglezen-zo-bereikten-barney-en-van-veen-de-volgende-ronde-op-het-wk-darts.html",
     "samenvatting": "Goedenavond en welkom in dit liveblog! Hier houden we je op de hoogte van de avondsessie op het WK darts. Veel plezier!",
     "datum": "2026-12-22T18:40:43.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hb8xjzzays1q_sqr256/751/0/3738/3738/wk-darts-van-veen-maakt-indruk-winnende-barney-richting-eurodisney.jpg"
+    "foto": "https://images.nu.nl/m/hb8xjzzays1q_sqr256/751/0/3738/3738/teruglezen-zo-bereikten-barney-en-van-veen-de-volgende-ronde-op-het-wk-darts.jpg"
    },
    {
     "titel": "Bondscoach schrikt niet van nederlagen hockeysters: 'Een doel voor ogen: goud in LA'",
@@ -2000,6 +2000,15 @@
     "foto": ""
    },
    {
+    "titel": "Jeroen Pauw ‘ernstig gewond’ bij ongeluk, langere tijd afwezig op tv",
+    "normalized": "jeroen pauw ernstig gewond bij ongeluk langere tijd afwezig op tv",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdjdQSUJ0UVJqYlktRUtVUFE0dkVUeGpfZ094Y3FpQTBqS0I4a1lRX1lNM3BFNjRZbWEzTFBEN2JRRXNzUjFuLW9DX0JBN2pyWHNJNnNDdl9mc1prdlhZNjJ1NEU5NE1xZkw0bERDYnZaZFBUWS0wQXlHUjVIYldxYjJPclZfTmpLd0hLdjJsZXlpZUxXa1ZYdnoyMU5qM1BS?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-22T16:06:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Adviesgroep Rijk-Regiopakket kerncentrales gaat nu opnieuw om tafel voor strengere eisen",
     "normalized": "adviesgroep rijk regiopakket kerncentrales gaat nu opnieuw om tafel voor strengere eisen",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUdVVEJnQjJ4SndIZDhOTVRVN0ZEQnVINXhXNU5zalRDTEpnSG5xLTFxdXlZNTZXSl9zM0I1QW53clpUNVRnQ01US2pQYU9PQkxFVmkwN2c5dlZJSG15RUVGRVV5VXVSM2NlbVRkWUFjZVJoZXJ4Wm5HakdqRGhNbzhLQVRTUDVGTVV6S3ctNWVheEFKYl9ObDRVYUNRZDNiVFRsbU9MeFd2N3FQYlBoMmNza1FLeDdxd3o2STRRU3BsV3ZyMEE?oc=5",
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQUUyVzYyX0VTa2JkZklPemlYNmhKNWR4Rlp1VUNJXzNudFJYQzQ4VmN1aDEtR2VxMXlOX2hTNE9kTTBlVzZPRkpTZ3JkTXJfUWlFdDVweWVXWGt5Z21BQkttVk8xQjZDcENMbHNLU0VaNXZNUlVKeUhqb0RtQ2RKTTRpLWttejlMVUp3dHp2TGRWOWxnV0pBMDh6T3A5WUt3Y3lkWWs2M1Rnb0JnbG8yRjVQRldmdw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Sluis Lokaal is ‘verbolgen’ over de koers van de VVD in het debat over asielopvang",
-    "normalized": "sluis lokaal is verbolgen over de koers van de vvd in het debat over asielopvang",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYmtacVpBWTNrS0dSdnRRNkhpRlRETGZ0bGhUWlJGaENDR2Z1anF2Y1JSVEZwc24wNDZwQ2VQVUdueERHYXBsTVltaVpnUVc3cncyR3FqSFpaYXNnMk9oZm54T29xWVpXeGwxN2xKYlZYMHJrVjFnT3Q1cXUxaWtNX1E0blZkZ0JNY2FYWU0zc1ZMSThEVTBoMkhocjE3a2hQUzFjOG8xd3FVMHdUMkpBSzFmQTFzdw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T07:00:38.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3018,7 +3018,7 @@
    {
     "titel": "Roosendaal moet dé skatestad van Brabant worden: ‘We wilden het klein houden, maar dat is niet gelukt’",
     "normalized": "roosendaal moet de skatestad van brabant worden we wilden het klein houden maar dat is niet gelukt",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQektfX1luT1UyVWtyeDdxLXhrZlJ4T3MtMllhNUh1MWZHNmc3YVZjbkpWWTJVMzZnVk50SS0xanM1TlRyN3ZDMjNLR3o2RWo2eERvY2MySXBVTk5PY0lxQlpVZWF6MXBoRVVaT2hTdy1GRGYwYkp5YkxKZnZTS2xUaF90dC1SZS1BSm42cUhLcDkxdllqeUU4bi0tbE0td1hQMkF4T1F2anYxUkFVUmUyczdqaXlUSjFfRUl6RjFaUzNmNEM5RzZ5dWJMRm5kX2NBUEVDbA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPalZOa2V0cldEMDJhMUhqcWY1MGtMZlNQdURnSmxvel9rb0xhamVuWUJUQUdxTGQ0R0M2T0xkQVJGa0FuZXRFaDlmNEJLQ19Wck4xMWprZU5ZNTQtME1oYlRlSGhFazdBR09WTXlzbF9Sa0ZOSmtlVV9RUGFTTXcxSXpWWnFzeE96c082Z3pXRWVVZFpNNFd4cTJrMFFYZXBwcG0wdGtka0xTYzhqeVBXdl9zMEpjNkcwM3ZxSjVmamZkMGRnVld0N0NhSWFJTWc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T12:04:00.000Z",
     "bron": "Google Nieuws",
@@ -3036,7 +3036,7 @@
    {
     "titel": "Familiemusical Pieter Konijn komt naar Roosendaal",
     "normalized": "familiemusical pieter konijn komt naar roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWWpkWXk5bDlYQnVfRUVicnFleFFYX3hCLUVqcVdiLTdYY044UFlWMU5uSjJ2N0J3U2ZqSXVNNWdCY3dWdkt6RmJDNWdmSnlETzV0RUlHS1BMdkJQbmwwb0h3cnh5dXNDd1NTdC1XX1BaUUtOVmNrcHV0MG15S3pGYlZGUExYc29LRmY3ZXBpTmpoMF9oU0Q4OEF0QzNZZw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQekVxNDFCb2dhTVJVZGx0cUx3MU1pWjdoaFNzZ1ZUdHhWbV92ZzQyX0RUYmFiaE90VEFNcDN2TFhBX0g3THlvOGpJcUktQ1VSdVU1NXdYV0s1bzJXd3F5b3VLUFJoMDF2WU45RnVfZW5lT09TTWpGMF9BYmNYbjVXYm9tb1hkNk1kbVU5c19KakZiU1ZMMml5QlR0aHpPSmM?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T10:02:00.000Z",
     "bron": "Google Nieuws",
