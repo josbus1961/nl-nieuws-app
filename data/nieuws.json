@@ -1,8 +1,53 @@
 {
- "gegenereerd": "2026-12-23T00:02:01.729Z",
+ "gegenereerd": "2026-12-23T00:27:37.338Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "NBA keurt komst van nieuwe basketbalploeg in Las Vegas goed",
+    "normalized": "nba keurt komst van nieuwe basketbalploeg in las vegas goed",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5672109/nba-keurt-komst-van-nieuwe-basketbalploeg-las-vegas-goed",
+    "samenvatting": "De NBA heeft dinsdag ingestemd met de komst van een nieuwe ploeg in Las Vegas, zo meldt de professionele basketbalbond in een verklaring. Het is de bedoeling dat het 31e team in 2029 zijn debuut maakt in de Noord-Amerikaanse basketbalcompetitie.",
+    "datum": "2026-12-23T00:16:55.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP231226003-1.jpg?itok=r-GqEpmJ&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Aanklachten voor havenexplosie Beiroet tegen oud-premier en ministers",
+    "normalized": "aanklachten voor havenexplosie beiroet tegen oud premier en ministers",
+    "link": "https://www.nu.nl/buitenland/6420746/aanklachten-voor-havenexplosie-beiroet-tegen-oud-premier-en-ministers.html",
+    "samenvatting": "Een Libanese onderzoeksrechter heeft meer dan vijftig personen aangeklaagd voor hun rol bij de explosie in de haven van Beiroet in 2020. Er zijn arrestatiebevelen uitgevaardigd tegen onder meer oud-premier Hassan Diab, voormalige ministers, de oud-legerleider en de toenmalige veiligheidschef.",
+    "datum": "2026-12-23T00:11:12.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/0r8xk8eac1lj_sqr256/0/0/669/669/aanklachten-voor-havenexplosie-beiroet-tegen-oud-premier-en-ministers.jpg"
+   },
+   {
+    "titel": "Passagier zit vast in Singapore voor slaan van man die stoel achterover liet staan",
+    "normalized": "passagier zit vast in singapore voor slaan van man die stoel achterover liet staan",
+    "link": "https://www.nu.nl/buitenland/6420755/passagier-zit-vast-in-singapore-voor-slaan-van-man-die-stoel-achterover-liet-staan.html",
+    "samenvatting": "Een 29-jarige Indiër is aangeklaagd voor het mishandelen van een medepassagier die in het vliegtuig voor hem zat. Dat gebeurde na een akkefietje over de stoel die de medepassagier naar achteren zette.",
+    "datum": "2026-12-23T00:07:36.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ms1x0ffagvmz_sqr256/1766/0/3533/3533/passagier-zit-vast-in-singapore-voor-slaan-van-man-die-stoel-achterover-liet-staan.jpg"
+   },
+   {
+    "titel": "NYT: explosies munitiefabriek Servië vermoedelijk veroorzaakt door drones",
+    "normalized": "nyt explosies munitiefabriek servie vermoedelijk veroorzaakt door drones",
+    "link": "https://nos.nl/l/2645074",
+    "samenvatting": "De verwoestende explosies bij een Servische munitiefabriek op 12 december zijn vermoedelijk veroorzaakt door een aanval met drones. Dat melden bronnen bij Westerse inlichtingendiensten aan de New York Times . Eerder meldde de krant al dat volgens Amerikaanse inlichtingendiensten Rusland achter de on",
+    "datum": "2026-12-23T00:07:31.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/4/e/k/9/9/4LyNHeSBgded5BH7jNeZzV3m2y3ExLfBEvELRGM/0x160x4000x2250-1024x576.webp"
+   },
+   {
+    "titel": "SpaceX vangt voor het eerst beide delen van Starship op: 'Absolute perfectie'",
+    "normalized": "spacex vangt voor het eerst beide delen van starship op absolute perfectie",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672107/spacex-slaagt-erin-volledige-raket-weer-op-te-vangen",
+    "samenvatting": "SpaceX heeft gisteravond ruimtevaartgeschiedenis geschreven. Beide delen van de Starship-raket zijn in de Amerikaanse staat Texas opgevangen. Op beelden van het ruimtevaartbedrijf is te zien hoe twee enorme mechanische armen de raket uit de lucht 'pakken'.",
+    "datum": "2026-12-23T00:05:55.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/23/ANP-579433767.jpg?itok=hlEg_xiL&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1024&amp;cropHeight=577&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
    {
     "titel": "Avengers: Doomsday passeert binnen week grens van 1 miljard",
     "normalized": "avengers doomsday passeert binnen week grens van 1 miljard",
@@ -227,51 +272,6 @@
     "datum": "2026-12-22T20:11:48.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP221226173-1.jpg?itok=9ccJ35sx&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Oekraïense frontsoldaten zaten bijna een jaar in bunker van 2 bij 2 meter",
-    "normalized": "oekraiense frontsoldaten zaten bijna een jaar in bunker van 2 bij 2 meter",
-    "link": "https://www.nu.nl/spanningen-oekraine/6420718/oekraiense-frontsoldaten-zaten-bijna-een-jaar-in-bunker-van-2-bij-2-meter.html",
-    "samenvatting": "Een viertal Oekraïense militairen heeft het afgelopen jaar 320 dagen in een bunker van 2 bij 2 meter doorgebracht aan het front, blijkt uit een reportage van The Guardian . Het aflossen van de militairen bleek maandenlang te gevaarlijk.",
-    "datum": "2026-12-22T20:07:37.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/6u4x4f5ax7t2_sqr256/176/1/682/682/oekraiense-frontsoldaten-zaten-bijna-een-jaar-in-bunker-van-2-bij-2-meter.jpg"
-   },
-   {
-    "titel": "Van Barneveld overleeft Kerst op WK darts na knappe zege op Van Duijvenbode",
-    "normalized": "van barneveld overleeft kerst op wk darts na knappe zege op van duijvenbode",
-    "link": "https://www.nu.nl/darts/6420738/van-barneveld-overleeft-kerst-op-wk-darts-na-knappe-zege-op-van-duijvenbode.html",
-    "samenvatting": "Raymond van Barneveld heeft dinsdag de derde ronde van het WK darts bereikt. De vijfvoudig wereldkampioen won de Nederlandse clash tegen Dirk van Duijvenbode: 3-1.",
-    "datum": "2026-12-22T20:05:16.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3z4x2b9anlwd_sqr256/274/0/3001/3001/van-barneveld-overleeft-kerst-op-wk-darts-na-knappe-zege-op-van-duijvenbode.jpg"
-   },
-   {
-    "titel": "Kerstkaart blijft populair, maar we versturen 'm naar minder mensen",
-    "normalized": "kerstkaart blijft populair maar we versturen m naar minder mensen",
-    "link": "https://www.rtl.nl/nieuws/binnenland/video/a1c55856-6274-498a-b8cc-0c66d385566d/kerstkaart-populair-den-bosch-panel",
-    "samenvatting": "Het zijn drukke dagen voor postbezorgers. Naast pakketjes worden er nog altijd een hoop kerstkaarten op de bus gedaan. Het worden er ieder jaar wel minder, maar nog altijd verstuurt de helft van de Nederlanders een kerstkaart. Dat blijkt uit een peiling onder leden van het RTL Nieuws-panel.",
-    "datum": "2026-12-22T20:03:12.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=a1c55856-6274-498a-b8cc-0c66d385566d"
-   },
-   {
-    "titel": "Spaanse stad met 34.000 inwoners viert winst in grootste loterij van het land",
-    "normalized": "spaanse stad met 34 000 inwoners viert winst in grootste loterij van het land",
-    "link": "https://www.nu.nl/buitenland/6420735/spaanse-stad-met-34000-inwoners-viert-winst-in-grootste-loterij-van-het-land.html",
-    "samenvatting": "Na de trekking van de Spaanse kerstloterij El Gordo is een feest uitgebarsten in de straten van Aranda de Duero. De hoofdprijs van 4 miljoen euro per lot viel op loten die in de stad met 34.000 inwoners zijn verkocht.",
-    "datum": "2026-12-22T20:01:02.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/szyxcjya93nx_sqr256/604/0/2000/2000/spaanse-stad-met-34000-inwoners-viert-winst-in-grootste-loterij-van-het-land.jpg"
-   },
-   {
-    "titel": "Bevolking Gaza lijdt onder de winter, terwijl oplossing voor de hand ligt",
-    "normalized": "bevolking gaza lijdt onder de winter terwijl oplossing voor de hand ligt",
-    "link": "https://www.nu.nl/midden-oostenconflict/6420696/bevolking-gaza-lijdt-onder-de-winter-terwijl-oplossing-voor-de-hand-ligt.html",
-    "samenvatting": "Slechte huisvesting, koude nachten en beperkte toegang tot zorg vormen ook deze winter een dodelijke combinatie in de Gazastrook. Deze maand zijn al vijf baby's omgekomen door onderkoeling. Dat aantal stijgt als er niets verandert.",
-    "datum": "2026-12-22T19:21:55.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/z5wxal0acrs6_sqr256/975/490/1990/1990/bevolking-gaza-lijdt-onder-de-winter-terwijl-oplossing-voor-de-hand-ligt.jpg"
    }
   ],
   "binnenland": [
@@ -548,6 +548,33 @@
   ],
   "buitenland": [
    {
+    "titel": "Aanklachten voor havenexplosie Beiroet tegen oud-premier en ministers",
+    "normalized": "aanklachten voor havenexplosie beiroet tegen oud premier en ministers",
+    "link": "https://www.nu.nl/buitenland/6420746/aanklachten-voor-havenexplosie-beiroet-tegen-oud-premier-en-ministers.html",
+    "samenvatting": "Een Libanese onderzoeksrechter heeft meer dan vijftig personen aangeklaagd voor hun rol bij de explosie in de haven van Beiroet in 2020. Er zijn arrestatiebevelen uitgevaardigd tegen onder meer oud-premier Hassan Diab, voormalige ministers, de oud-legerleider en de toenmalige veiligheidschef.",
+    "datum": "2026-12-23T00:11:12.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/0r8xk8eac1lj_sqr256/0/0/669/669/aanklachten-voor-havenexplosie-beiroet-tegen-oud-premier-en-ministers.jpg"
+   },
+   {
+    "titel": "Passagier zit vast in Singapore voor slaan van man die stoel achterover liet staan",
+    "normalized": "passagier zit vast in singapore voor slaan van man die stoel achterover liet staan",
+    "link": "https://www.nu.nl/buitenland/6420755/passagier-zit-vast-in-singapore-voor-slaan-van-man-die-stoel-achterover-liet-staan.html",
+    "samenvatting": "Een 29-jarige Indiër is aangeklaagd voor het mishandelen van een medepassagier die in het vliegtuig voor hem zat. Dat gebeurde na een akkefietje over de stoel die de medepassagier naar achteren zette.",
+    "datum": "2026-12-23T00:07:36.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ms1x0ffagvmz_sqr256/1766/0/3533/3533/passagier-zit-vast-in-singapore-voor-slaan-van-man-die-stoel-achterover-liet-staan.jpg"
+   },
+   {
+    "titel": "NYT: explosies munitiefabriek Servië vermoedelijk veroorzaakt door drones",
+    "normalized": "nyt explosies munitiefabriek servie vermoedelijk veroorzaakt door drones",
+    "link": "https://nos.nl/l/2645074",
+    "samenvatting": "De verwoestende explosies bij een Servische munitiefabriek op 12 december zijn vermoedelijk veroorzaakt door een aanval met drones. Dat melden bronnen bij Westerse inlichtingendiensten aan de New York Times . Eerder meldde de krant al dat volgens Amerikaanse inlichtingendiensten Rusland achter de on",
+    "datum": "2026-12-23T00:07:31.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/4/e/k/9/9/4LyNHeSBgded5BH7jNeZzV3m2y3ExLfBEvELRGM/0x160x4000x2250-1024x576.webp"
+   },
+   {
     "titel": "Bijna 300.000 ID-kaartgegevens gestolen bij cyberaanval op Belgisch postbedrijf",
     "normalized": "bijna 300 000 id kaartgegevens gestolen bij cyberaanval op belgisch postbedrijf",
     "link": "https://nos.nl/l/2645068",
@@ -789,33 +816,6 @@
     "datum": "2026-12-22T08:24:53.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/3/H/q/f/B/F/pJYfcSBrqFJ3BJqcsmzKiUun6B8e63igw1zZ3gR/0x56x4000x2250-1024x576.webp"
-   },
-   {
-    "titel": "Japanse hamstermoordenaar moet 18 maanden de cel in",
-    "normalized": "japanse hamstermoordenaar moet 18 maanden de cel in",
-    "link": "https://nos.nl/l/2644968",
-    "samenvatting": "In Japan moet een man anderhalf jaar naar de gevangenis voor het laten doden van hamsters. De man van 36 liet in totaal 55 hamsters vertrappen. De zaak speelde zich af in het noordoosten van Japan. De medewerker van een middelbare school produceerde volgens de aanklagers jarenlang crush videos , zoa",
-    "datum": "2026-12-22T07:05:01.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/G/h/g/Z/H/fVb1Uvpghzu9bJkkhSTJMqF1BTXjyuRjWokdowG/3x174x3312x1863-1024x576.webp"
-   },
-   {
-    "titel": "VN krijgt door impasse mogelijk voor het eerst vrouwelijke secretaris-generaal",
-    "normalized": "vn krijgt door impasse mogelijk voor het eerst vrouwelijke secretaris generaal",
-    "link": "https://www.nu.nl/buitenland/6420654/vn-krijgt-door-impasse-mogelijk-voor-het-eerst-vrouwelijke-secretaris-generaal.html",
-    "samenvatting": "De Guyanese diplomaat Catherine Pollard is voorgedragen als interim-secretaris-generaal van de Verenigde Naties. Als ze wordt benoemd, is ze de eerste vrouw die de hoogste post binnen de VN bekleedt. De Algemene Vergadering moet nog stemmen over de voordracht.",
-    "datum": "2026-12-22T06:29:28.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/oc4x82ba258c_sqr256/736/0/2667/2667/vn-krijgt-door-impasse-mogelijk-voor-het-eerst-vrouwelijke-secretaris-generaal.jpg"
-   },
-   {
-    "titel": "Wekdienst 22/12: Trump ontvangt Israëlische premier Eisenkot • Uitspraak in zaak over dood Maradona",
-    "normalized": "wekdienst 22 12 trump ontvangt israelische premier eisenkot uitspraak in zaak over dood maradona",
-    "link": "https://nos.nl/l/2644962",
-    "samenvatting": "Goedemorgen! De Amerikaanse president Trump ontvangt voor het eerst de nieuwe Israëlische premier Eisenkot, in Florida. En in Argentinië doet de rechtbank uitspraak in een zaak over de dood van voetballegende Maradona. Eerst het weer: Er is veel bewolking met zo nu en dan wat regen of motregen. Op e",
-    "datum": "2026-12-22T05:38:45.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/7/J/s/1/H/YAnQiE5BjCVzvG6ePucs4yYeMGRDmfqTjLqxFMt/0x0x1920x1080-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1002,13 +1002,13 @@
   ],
   "economie": [
    {
-    "titel": "SpaceX slaagt er voor het eerst in om twee delen van dezelfde raket te landen",
-    "normalized": "spacex slaagt er voor het eerst in om twee delen van dezelfde raket te landen",
-    "link": "https://www.nu.nl/tech/6420745/spacex-slaagt-er-voor-het-eerst-in-om-twee-delen-van-dezelfde-raket-te-landen.html",
+    "titel": "Voor het eerst keren twee delen van Starship-raket succesvol terug op basis",
+    "normalized": "voor het eerst keren twee delen van starship raket succesvol terug op basis",
+    "link": "https://www.nu.nl/tech/6420745/voor-het-eerst-keren-twee-delen-van-starship-raket-succesvol-terug-op-basis.html",
     "samenvatting": "Het is SpaceX voor het eerst gelukt om een volledige raket te laten landen. Het tweede deel van een Starship-ruimtevaartuig landde dinsdag op een lanceerinstallatie in de Amerikaanse staat Texas.",
     "datum": "2026-12-22T20:43:46.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hbjxp80a5f48_sqr256/1582/0/4160/4160/spacex-slaagt-er-voor-het-eerst-in-om-twee-delen-van-dezelfde-raket-te-landen.jpg"
+    "foto": "https://images.nu.nl/m/hbjxp80a5f48_sqr256/1582/0/4160/4160/voor-het-eerst-keren-twee-delen-van-starship-raket-succesvol-terug-op-basis.jpg"
    },
    {
     "titel": "AI-model Anthropic liegt en speelt vaker vals dan makers doorhebben",
@@ -1373,13 +1373,13 @@
     "foto": "https://images.cdn.nos.nl/4/G/J/L/E/z/jE5NxM5H1GKRW1k4aPBQqnSh8Z9SmoSuCLgKuxR/280x90x3712x2088-1024x576.webp"
    },
    {
-    "titel": "Live | Teruglezen | Zo bereikten 'Barney' en Van Veen de volgende ronde op het WK darts",
-    "normalized": "live teruglezen zo bereikten barney en van veen de volgende ronde op het wk darts",
-    "link": "https://www.nu.nl/darts/6420733/teruglezen-zo-bereikten-barney-en-van-veen-de-volgende-ronde-op-het-wk-darts.html",
+    "titel": "Live | WK darts | Van Veen maakt indruk, winnende 'Barney' richting Eurodisney",
+    "normalized": "live wk darts van veen maakt indruk winnende barney richting eurodisney",
+    "link": "https://www.nu.nl/darts/6420733/wk-darts-van-veen-maakt-indruk-winnende-barney-richting-eurodisney.html",
     "samenvatting": "Goedenavond en welkom in dit liveblog! Hier houden we je op de hoogte van de avondsessie op het WK darts. Veel plezier!",
     "datum": "2026-12-22T18:40:43.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hb8xjzzays1q_sqr256/751/0/3738/3738/teruglezen-zo-bereikten-barney-en-van-veen-de-volgende-ronde-op-het-wk-darts.jpg"
+    "foto": "https://images.nu.nl/m/hb8xjzzays1q_sqr256/751/0/3738/3738/wk-darts-van-veen-maakt-indruk-winnende-barney-richting-eurodisney.jpg"
    },
    {
     "titel": "Bondscoach schrikt niet van nederlagen hockeysters: 'Een doel voor ogen: goud in LA'",
@@ -3018,7 +3018,7 @@
    {
     "titel": "Roosendaal moet dé skatestad van Brabant worden: ‘We wilden het klein houden, maar dat is niet gelukt’",
     "normalized": "roosendaal moet de skatestad van brabant worden we wilden het klein houden maar dat is niet gelukt",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM0d5YUNiSVZXdHhaTVd5em1IUFdsbm9wMl9Yd1Z2UlQ1WlhGYXdXRHdXb1VNUUhIWUtCSzgzVGU3T0MzN2tpVmsycXZDSlJrWWtoeXBRS2lKMG1UWl9OYjlOcFZrYjRGOEpDZ1lSdVhON2RhWXp4aERQeE9wUmpNVWxjTHMxSkNpT21zV0pRQjAwMlVZNlN6Y2tLRkNtMEdWeGRYNFNjZFNJVndRdWN1Ymh6cTY3TXdScUdPU01UYkVmLVZud0FiVlFzMlRIUjN2UzRJ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQektfX1luT1UyVWtyeDdxLXhrZlJ4T3MtMllhNUh1MWZHNmc3YVZjbkpWWTJVMzZnVk50SS0xanM1TlRyN3ZDMjNLR3o2RWo2eERvY2MySXBVTk5PY0lxQlpVZWF6MXBoRVVaT2hTdy1GRGYwYkp5YkxKZnZTS2xUaF90dC1SZS1BSm42cUhLcDkxdllqeUU4bi0tbE0td1hQMkF4T1F2anYxUkFVUmUyczdqaXlUSjFfRUl6RjFaUzNmNEM5RzZ5dWJMRm5kX2NBUEVDbA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T12:04:00.000Z",
     "bron": "Google Nieuws",
@@ -3079,6 +3079,15 @@
     "foto": ""
    },
    {
+    "titel": "Roosendaal stelt reclamebelasting voor de binnenstad vast",
+    "normalized": "roosendaal stelt reclamebelasting voor de binnenstad vast",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlJJcnhGYnNBVFZQMENHZ2NCZ1ZDcFk0WXREVTNoUGFWRXhtNHBqTy01RkFrdnpqMm85VUt3dHBZUDhldC14X1Nyb3ZGckIzcnlqSmhUZE5kTFZCSm9yX2JvNTkwVHNXVng0VmoxbHU4a3lYOExmRllSWG00T3BpcE9lUk5qZGt4TlZSZ2ZOSEJZNXREempGeEJqUkN0am13d2JZ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-22T08:55:04.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Roosendaal stelt tarieven voor marktgeld in 2027 vast",
     "normalized": "roosendaal stelt tarieven voor marktgeld in 2027 vast",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM3l5b28yT0xhMmxwNW45cWZqNFlJVXVncUx5Uk5VcnFpdmo5QzhjUDNyLVV4dXA1UndkaW9Lb3luX0FCMjdYRE5TVTlKQ29FN3dkazVFdDlMVEFZS282N1paRXlVZlI3Nk1JZEZtWWZrNmxhY2hWeDVSNFcyRGpnTnZFaFl5aFdJNTNQQ2hVMHJnellTbk5ISld2d2hEdw?oc=5",
@@ -3091,15 +3100,6 @@
     "titel": "Roosendaal stelt nieuwe verordening voor rekenkamer vast",
     "normalized": "roosendaal stelt nieuwe verordening voor rekenkamer vast",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2MtYjNoUHdTdHpkN0dKaW1xejNlYTVDQVpoekg5emtYc2tQTFJxVWVSRUEyc3hqVFV1d202VTJVTlNKVmhYX2hqenpNdFZjdVpBaTVpSHktVlFJeW94NU5EUVRndE90MzJYVENrT0d5SUp6RGx4emEtamJtQTdyVjlIZmQ3ek9abVdzOVdrcUtBbWtOVlpYN0RkbWNiQVdPaFE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T08:55:04.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Roosendaal stelt reclamebelasting voor de binnenstad vast",
-    "normalized": "roosendaal stelt reclamebelasting voor de binnenstad vast",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlJJcnhGYnNBVFZQMENHZ2NCZ1ZDcFk0WXREVTNoUGFWRXhtNHBqTy01RkFrdnpqMm85VUt3dHBZUDhldC14X1Nyb3ZGckIzcnlqSmhUZE5kTFZCSm9yX2JvNTkwVHNXVng0VmoxbHU4a3lYOExmRllSWG00T3BpcE9lUk5qZGt4TlZSZ2ZOSEJZNXREempGeEJqUkN0am13d2JZ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T08:55:04.000Z",
     "bron": "Google Nieuws",
