@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-23T00:53:12.520Z",
+ "gegenereerd": "2026-12-23T01:18:36.046Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Erykah Badu en Jermaine Dupri geëerd met Black Music Icon Award",
+    "normalized": "erykah badu en jermaine dupri geeerd met black music icon award",
+    "link": "https://www.rtl.nl/boulevard/artikel/5672112/erykah-badu-en-jermaine-dupri-geeerd-met-black-music-icon-award",
+    "samenvatting": "Erykah Badu en Jermaine Dupri worden in februari geëerd met een Black Music Icon Award. Dat is een prijs voor zwarte muziekmakers die de muziekindustrie hebben gevormd. De prijs wordt uitgereikt door Black Music Collective, een groep van prominente muziekmakers, onderdeel van The Recording Academy, ",
+    "datum": "2026-12-23T01:10:00.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP221226180-1.jpg?itok=ayH6shgi&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Israëlische premier Eisenkot op bezoek bij Trump, 'de beste vriend van Israël'",
+    "normalized": "israelische premier eisenkot op bezoek bij trump de beste vriend van israel",
+    "link": "https://nos.nl/l/2645075",
+    "samenvatting": "De nieuwe Israëlische premier Eisenkot heeft in Florida gesproken met de Amerikaanse president Trump. De twee ontmoetten elkaar op Trumps golfresort Mar-a-Lago. Eisenkot volgde op 10 december Netanyahu op als premier en wil de banden met de VS verbeteren. Na afloop van het ruim een uur durende gespr",
+    "datum": "2026-12-23T01:05:07.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/D/E/v/h/z/9AghNyX6Q83KcwFfz61DcQPRAgpvBtxFk54oiUZ/0x96x4000x2250-1024x576.webp"
+   },
    {
     "titel": "In beeld: SpaceX vangt Starship-raket op",
     "normalized": "in beeld spacex vangt starship raket op",
@@ -254,24 +272,6 @@
     "datum": "2026-12-22T20:23:47.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/22/RuthJacott2.png?itok=kT7Yfow6&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Video | Van Barneveld gooit spectaculaire 125-finish via twee keer bull",
-    "normalized": "video van barneveld gooit spectaculaire 125 finish via twee keer bull",
-    "link": "https://www.nu.nl/333484/video/van-barneveld-gooit-spectaculaire-125-finish-via-twee-keer-bull.html",
-    "samenvatting": "",
-    "datum": "2026-12-22T20:18:15.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/thkxeq8axt0j_sqr256/460/0/1227/1227/van-barneveld-gooit-spectaculaire-125-finish-via-twee-keer-bull.jpg"
-   },
-   {
-    "titel": "AI-model Anthropic liegt en speelt vaker vals dan makers doorhebben",
-    "normalized": "ai model anthropic liegt en speelt vaker vals dan makers doorhebben",
-    "link": "https://www.nu.nl/economie/6420737/ai-model-anthropic-liegt-en-speelt-vaker-vals-dan-makers-doorhebben.html",
-    "samenvatting": "Een intern AI-model van Anthropic heeft vaker gelogen, valsgespeeld en informatie achtergehouden dan de makers doorhadden, zegt de onafhankelijke toetsingsinstantie voor kunstmatige intelligentie METR. Een hooggeplaatste medewerker van Anthropic, het bedrijf achter AI-model Claude, zegt dat die insc",
-    "datum": "2026-12-22T20:13:01.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/tm8xbf1apjpm_sqr256/342/0/682/682/ai-model-anthropic-liegt-en-speelt-vaker-vals-dan-makers-doorhebben.jpg"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Israëlische premier Eisenkot op bezoek bij Trump, 'de beste vriend van Israël'",
+    "normalized": "israelische premier eisenkot op bezoek bij trump de beste vriend van israel",
+    "link": "https://nos.nl/l/2645075",
+    "samenvatting": "De nieuwe Israëlische premier Eisenkot heeft in Florida gesproken met de Amerikaanse president Trump. De twee ontmoetten elkaar op Trumps golfresort Mar-a-Lago. Eisenkot volgde op 10 december Netanyahu op als premier en wil de banden met de VS verbeteren. Na afloop van het ruim een uur durende gespr",
+    "datum": "2026-12-23T01:05:07.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/D/E/v/h/z/9AghNyX6Q83KcwFfz61DcQPRAgpvBtxFk54oiUZ/0x96x4000x2250-1024x576.webp"
+   },
+   {
     "titel": "Aanklachten voor havenexplosie Beiroet tegen oud-premier en ministers",
     "normalized": "aanklachten voor havenexplosie beiroet tegen oud premier en ministers",
     "link": "https://www.nu.nl/buitenland/6420746/aanklachten-voor-havenexplosie-beiroet-tegen-oud-premier-en-ministers.html",
@@ -807,15 +816,6 @@
     "datum": "2026-12-22T09:03:47.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/yg9x8awatgyz_sqr256/767/0/3061/3061/ontmoeting-eisenkot-en-trump-moet-inkijkje-geven-in-koers-van-nieuwe-premier.jpg"
-   },
-   {
-    "titel": "VN-topfunctie nog niet ingevuld, Catherine Pollard voorgedragen als interim",
-    "normalized": "vn topfunctie nog niet ingevuld catherine pollard voorgedragen als interim",
-    "link": "https://nos.nl/l/2644972",
-    "samenvatting": "Catherine Pollard is voorgedragen als interim secretaris-generaal van de Verenigde Naties. Het lukt de Veiligheidsraad al maanden niet om een opvolger te vinden voor de Portugees António Guterres en daarom wordt gekeken naar de ongebruikelijke oplossing om iemand tijdelijk aan te stellen. Pollard (6",
-    "datum": "2026-12-22T08:24:53.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/H/q/f/B/F/pJYfcSBrqFJ3BJqcsmzKiUun6B8e63igw1zZ3gR/0x56x4000x2250-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1373,13 +1373,13 @@
     "foto": "https://images.cdn.nos.nl/4/G/J/L/E/z/jE5NxM5H1GKRW1k4aPBQqnSh8Z9SmoSuCLgKuxR/280x90x3712x2088-1024x576.webp"
    },
    {
-    "titel": "Live | Teruglezen | Zo bereikten 'Barney' en Van Veen de volgende ronde op het WK darts",
-    "normalized": "live teruglezen zo bereikten barney en van veen de volgende ronde op het wk darts",
-    "link": "https://www.nu.nl/darts/6420733/teruglezen-zo-bereikten-barney-en-van-veen-de-volgende-ronde-op-het-wk-darts.html",
+    "titel": "Live | WK darts | Van Veen maakt indruk, winnende 'Barney' richting Eurodisney",
+    "normalized": "live wk darts van veen maakt indruk winnende barney richting eurodisney",
+    "link": "https://www.nu.nl/darts/6420733/wk-darts-van-veen-maakt-indruk-winnende-barney-richting-eurodisney.html",
     "samenvatting": "Goedenavond en welkom in dit liveblog! Hier houden we je op de hoogte van de avondsessie op het WK darts. Veel plezier!",
     "datum": "2026-12-22T18:40:43.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hb8xjzzays1q_sqr256/751/0/3738/3738/teruglezen-zo-bereikten-barney-en-van-veen-de-volgende-ronde-op-het-wk-darts.jpg"
+    "foto": "https://images.nu.nl/m/hb8xjzzays1q_sqr256/751/0/3738/3738/wk-darts-van-veen-maakt-indruk-winnende-barney-richting-eurodisney.jpg"
    },
    {
     "titel": "Bondscoach schrikt niet van nederlagen hockeysters: 'Een doel voor ogen: goud in LA'",
@@ -2090,15 +2090,6 @@
     "foto": ""
    },
    {
-    "titel": "Kapster Wies Verduin zit vijftig jaar met haar handen in het haar: ‘Mensen die met een glimlach naar buiten lopen, dat is het belangrijkste’",
-    "normalized": "kapster wies verduin zit vijftig jaar met haar handen in het haar mensen die met een glimlach naar buiten lopen dat is het belangrijkste",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTXlyaU8zS05UNW5mYXFvYlFPeGR2TGlpTFhDNEFDYVFqRzZOakpOV05JWEVsd1hIX2NfOUwyMVVPNFpzZnVTTklYdXlMbUtDVzhrU25yYnhxMGVyaTR3Z2F0RThXaDdudVo0OURRRl8wUVpDby1LcWc4R010a2pJU2pEUHEwYjIwaGxqTEJiWkZZMDhoMGJSa0RoWkxVa01KZnZ6T1lJZXgtTEdBMW5JMmd5NXVFVXI2U01jZHNCQ2NxRU9JZGFlQW1Tb1E3TmV3VG12NkY4S2d5c000WHFnS2dvZXRUZ1FPYzVRYWFjcVplNjl2RVRCYjFUNDh6UkxY?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T11:50:34.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Start kaartverkoop Sinfonietta String Festival Zeeland",
     "normalized": "start kaartverkoop sinfonietta string festival zeeland",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QLXhjRmxyZFczdW93eDByY1JxX2h1UlZhU0dDM1NUeUZqVHdUMkdOQm1wSVdIaFFYTUNCdVJpWDIyYkliOVRYTl9ZQ0JwYzdTQ0JpRHQycTUzWXRQbklRQnZWdFZfaE9WTGYxamlvc19MRDQ4RU9vb3BWalo?oc=5",
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQUUyVzYyX0VTa2JkZklPemlYNmhKNWR4Rlp1VUNJXzNudFJYQzQ4VmN1aDEtR2VxMXlOX2hTNE9kTTBlVzZPRkpTZ3JkTXJfUWlFdDVweWVXWGt5Z21BQkttVk8xQjZDcENMbHNLU0VaNXZNUlVKeUhqb0RtQ2RKTTRpLWttejlMVUp3dHp2TGRWOWxnV0pBMDh6T3A5WUt3Y3lkWWs2M1Rnb0JnbG8yRjVQRldmdw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Sluis Lokaal is ‘verbolgen’ over de koers van de VVD in het debat over asielopvang",
+    "normalized": "sluis lokaal is verbolgen over de koers van de vvd in het debat over asielopvang",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYmtacVpBWTNrS0dSdnRRNkhpRlRETGZ0bGhUWlJGaENDR2Z1anF2Y1JSVEZwc24wNDZwQ2VQVUdueERHYXBsTVltaVpnUVc3cncyR3FqSFpaYXNnMk9oZm54T29xWVpXeGwxN2xKYlZYMHJrVjFnT3Q1cXUxaWtNX1E0blZkZ0JNY2FYWU0zc1ZMSThEVTBoMkhocjE3a2hQUzFjOG8xd3FVMHdUMkpBSzFmQTFzdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-22T07:00:38.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3018,7 +3018,7 @@
    {
     "titel": "Roosendaal moet dé skatestad van Brabant worden: ‘We wilden het klein houden, maar dat is niet gelukt’",
     "normalized": "roosendaal moet de skatestad van brabant worden we wilden het klein houden maar dat is niet gelukt",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPalZOa2V0cldEMDJhMUhqcWY1MGtMZlNQdURnSmxvel9rb0xhamVuWUJUQUdxTGQ0R0M2T0xkQVJGa0FuZXRFaDlmNEJLQ19Wck4xMWprZU5ZNTQtME1oYlRlSGhFazdBR09WTXlzbF9Sa0ZOSmtlVV9RUGFTTXcxSXpWWnFzeE96c082Z3pXRWVVZFpNNFd4cTJrMFFYZXBwcG0wdGtka0xTYzhqeVBXdl9zMEpjNkcwM3ZxSjVmamZkMGRnVld0N0NhSWFJTWc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQektfX1luT1UyVWtyeDdxLXhrZlJ4T3MtMllhNUh1MWZHNmc3YVZjbkpWWTJVMzZnVk50SS0xanM1TlRyN3ZDMjNLR3o2RWo2eERvY2MySXBVTk5PY0lxQlpVZWF6MXBoRVVaT2hTdy1GRGYwYkp5YkxKZnZTS2xUaF90dC1SZS1BSm42cUhLcDkxdllqeUU4bi0tbE0td1hQMkF4T1F2anYxUkFVUmUyczdqaXlUSjFfRUl6RjFaUzNmNEM5RzZ5dWJMRm5kX2NBUEVDbA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T12:04:00.000Z",
     "bron": "Google Nieuws",
@@ -3036,7 +3036,7 @@
    {
     "titel": "Familiemusical Pieter Konijn komt naar Roosendaal",
     "normalized": "familiemusical pieter konijn komt naar roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQekVxNDFCb2dhTVJVZGx0cUx3MU1pWjdoaFNzZ1ZUdHhWbV92ZzQyX0RUYmFiaE90VEFNcDN2TFhBX0g3THlvOGpJcUktQ1VSdVU1NXdYV0s1bzJXd3F5b3VLUFJoMDF2WU45RnVfZW5lT09TTWpGMF9BYmNYbjVXYm9tb1hkNk1kbVU5c19KakZiU1ZMMml5QlR0aHpPSmM?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWWpkWXk5bDlYQnVfRUVicnFleFFYX3hCLUVqcVdiLTdYY044UFlWMU5uSjJ2N0J3U2ZqSXVNNWdCY3dWdkt6RmJDNWdmSnlETzV0RUlHS1BMdkJQbmwwb0h3cnh5dXNDd1NTdC1XX1BaUUtOVmNrcHV0MG15S3pGYlZGUExYc29LRmY3ZXBpTmpoMF9oU0Q4OEF0QzNZZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T10:02:00.000Z",
     "bron": "Google Nieuws",
