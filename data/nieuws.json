@@ -1,13 +1,22 @@
 {
- "gegenereerd": "2026-12-23T02:09:29.726Z",
+ "gegenereerd": "2026-12-23T02:34:56.351Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
+    "titel": "Clint Eastwood op 96-jarige leeftijd overleden",
+    "normalized": "clint eastwood op 96 jarige leeftijd overleden",
+    "link": "https://www.rtl.nl/boulevard/artikel/5672114/clint-eastwood-op-96-jarige-leeftijd-overleden",
+    "samenvatting": "De Amerikaanse acteur, regisseur en producent Clint Eastwood is op 96-jarige leeftijd overleden in zijn woonplaats Carmel, aan de Californische kust. Dat meldt onder meer The New York Times op gezag van een familiewoordvoerder.",
+    "datum": "2026-12-23T02:29:11.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP231226006-1.jpg?itok=y9gsUstW&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
     "titel": "Acteur en regisseur Clint Eastwood (96) overleden",
     "normalized": "acteur en regisseur clint eastwood 96 overleden",
     "link": "https://nos.nl/l/2645077",
-    "samenvatting": "De Amerikaanse acteur en regisseur Clint Eastwood is overleden, meldt The New York Times op basis van een woordvoerder van de familie. De acteur, regisseur en producent werd 96 jaar oud. Eastwood drukte meer dan een halve eeuw zijn stempel op de filmwereld. Hij debuteerde in 1955 in de film Francis ",
+    "samenvatting": "De Amerikaanse acteur en regisseur Clint Eastwood is overleden, meldt een woordvoerder van de familie. De acteur, regisseur en producent overleed thuis, op zijn ranch in Californië. Hij werd 96 jaar oud. Eastwood drukte meer dan een halve eeuw zijn stempel op de filmwereld. Hij debuteerde in 1955 in",
     "datum": "2026-12-23T01:58:46.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/6/k/i/X/d/pQuF4jq3obdBEQxrRauBV7eBs4b9BaTKgM3uXif/2x210x2880x1620-1024x576.webp"
@@ -263,15 +272,6 @@
     "datum": "2026-12-22T20:40:44.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/ljsdbn%3Bakjre.jpg?itok=ny1aPTQd&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Jet de Nijs verrast met bijzondere herinnering aan bruiloft met Rob in Het waren 2 fantastische dagen",
-    "normalized": "jet de nijs verrast met bijzondere herinnering aan bruiloft met rob in het waren 2 fantastische dagen",
-    "link": "https://www.rtl.nl/boulevard/video/9144101e-bcef-4083-86fe-c2b7b27d2b4c/jet-de-nijs-verrast-met-bijzondere-herinnering",
-    "samenvatting": "Jet de Nijs (58) wordt verrast met een wel heel bijzondere taart: een exacte kopie van de bruidstaart van haar bruiloft met Rob. Ze blikt terug op hun trouwdag en vertelt hoe Rob haar met een ring in een champagneglas ten huwelijk vroeg. Ook haar ouders speelden een rol bij het aanzoek: Rob vroeg ee",
-    "datum": "2026-12-22T20:36:38.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=9144101e-bcef-4083-86fe-c2b7b27d2b4c"
    }
   ],
   "binnenland": [
@@ -551,7 +551,7 @@
     "titel": "Acteur en regisseur Clint Eastwood (96) overleden",
     "normalized": "acteur en regisseur clint eastwood 96 overleden",
     "link": "https://nos.nl/l/2645077",
-    "samenvatting": "De Amerikaanse acteur en regisseur Clint Eastwood is overleden, meldt The New York Times op basis van een woordvoerder van de familie. De acteur, regisseur en producent werd 96 jaar oud. Eastwood drukte meer dan een halve eeuw zijn stempel op de filmwereld. Hij debuteerde in 1955 in de film Francis ",
+    "samenvatting": "De Amerikaanse acteur en regisseur Clint Eastwood is overleden, meldt een woordvoerder van de familie. De acteur, regisseur en producent overleed thuis, op zijn ranch in Californië. Hij werd 96 jaar oud. Eastwood drukte meer dan een halve eeuw zijn stempel op de filmwereld. Hij debuteerde in 1955 in",
     "datum": "2026-12-23T01:58:46.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/6/k/i/X/d/pQuF4jq3obdBEQxrRauBV7eBs4b9BaTKgM3uXif/2x210x2880x1620-1024x576.webp"
@@ -1002,13 +1002,13 @@
   ],
   "economie": [
    {
-    "titel": "Voor het eerst keren twee delen van Starship-raket succesvol terug op basis",
-    "normalized": "voor het eerst keren twee delen van starship raket succesvol terug op basis",
-    "link": "https://www.nu.nl/tech/6420745/voor-het-eerst-keren-twee-delen-van-starship-raket-succesvol-terug-op-basis.html",
+    "titel": "SpaceX slaagt er voor het eerst in om twee delen van dezelfde raket te landen",
+    "normalized": "spacex slaagt er voor het eerst in om twee delen van dezelfde raket te landen",
+    "link": "https://www.nu.nl/tech/6420745/spacex-slaagt-er-voor-het-eerst-in-om-twee-delen-van-dezelfde-raket-te-landen.html",
     "samenvatting": "Het is SpaceX voor het eerst gelukt om een volledige raket te laten landen. Het tweede deel van een Starship-ruimtevaartuig landde dinsdag op een lanceerinstallatie in de Amerikaanse staat Texas.",
     "datum": "2026-12-22T20:43:46.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hbjxp80a5f48_sqr256/1582/0/4160/4160/voor-het-eerst-keren-twee-delen-van-starship-raket-succesvol-terug-op-basis.jpg"
+    "foto": "https://images.nu.nl/m/hbjxp80a5f48_sqr256/1582/0/4160/4160/spacex-slaagt-er-voor-het-eerst-in-om-twee-delen-van-dezelfde-raket-te-landen.jpg"
    },
    {
     "titel": "AI-model Anthropic liegt en speelt vaker vals dan makers doorhebben",
@@ -1373,13 +1373,13 @@
     "foto": "https://images.cdn.nos.nl/4/G/J/L/E/z/jE5NxM5H1GKRW1k4aPBQqnSh8Z9SmoSuCLgKuxR/280x90x3712x2088-1024x576.webp"
    },
    {
-    "titel": "Live | WK darts | Van Veen maakt indruk, winnende 'Barney' richting Eurodisney",
-    "normalized": "live wk darts van veen maakt indruk winnende barney richting eurodisney",
-    "link": "https://www.nu.nl/darts/6420733/wk-darts-van-veen-maakt-indruk-winnende-barney-richting-eurodisney.html",
+    "titel": "Live | Teruglezen | Zo bereikten 'Barney' en Van Veen de volgende ronde op het WK darts",
+    "normalized": "live teruglezen zo bereikten barney en van veen de volgende ronde op het wk darts",
+    "link": "https://www.nu.nl/darts/6420733/teruglezen-zo-bereikten-barney-en-van-veen-de-volgende-ronde-op-het-wk-darts.html",
     "samenvatting": "Goedenavond en welkom in dit liveblog! Hier houden we je op de hoogte van de avondsessie op het WK darts. Veel plezier!",
     "datum": "2026-12-22T18:40:43.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hb8xjzzays1q_sqr256/751/0/3738/3738/wk-darts-van-veen-maakt-indruk-winnende-barney-richting-eurodisney.jpg"
+    "foto": "https://images.nu.nl/m/hb8xjzzays1q_sqr256/751/0/3738/3738/teruglezen-zo-bereikten-barney-en-van-veen-de-volgende-ronde-op-het-wk-darts.jpg"
    },
    {
     "titel": "Bondscoach schrikt niet van nederlagen hockeysters: 'Een doel voor ogen: goud in LA'",
@@ -2099,24 +2099,6 @@
     "foto": ""
    },
    {
-    "titel": "Start kaartverkoop Sinfonietta String Festival Zeeland",
-    "normalized": "start kaartverkoop sinfonietta string festival zeeland",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QLXhjRmxyZFczdW93eDByY1JxX2h1UlZhU0dDM1NUeUZqVHdUMkdOQm1wSVdIaFFYTUNCdVJpWDIyYkliOVRYTl9ZQ0JwYzdTQ0JpRHQycTUzWXRQbklRQnZWdFZfaE9WTGYxamlvc19MRDQ4RU9vb3BWalo?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T11:22:43.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Tafeltennissers uit het dorpje Langenboom mogen na promotie naar uithoeken van Limburg en Zeeland",
-    "normalized": "tafeltennissers uit het dorpje langenboom mogen na promotie naar uithoeken van limburg en zeeland",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOb0dPXzBHTnBYYXRZTHp0QnNJWmJEWUNZSmNXZ0pCM2tRbXNveVhjM2E5N3ZkTGFVVElLbnBXcUVoRG14WE55dEpJdWFrdktSYkV6S1g0VElRSkxlWUxXUGstNFJoeXdiTTBteGhrNDVDLW9MWVVCSnZ4aHFhMnc1c3BxODluWEMydzNKWmUtTDZKd0ZJTTJCaHpHSlFtc1NRZGNiUm8wVjNiRDR6dU9hd0FzR1BpUGYxSl9senJnMThwMWRIOFY3ZHlFYlNSalJGSDVQRGQ4b09kUzhtRDhCbldQRXI?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T11:00:22.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Inloophuis in Goes blijkt een schot in de roos, deuren gaan ook open met kerst: ‘Mensen voelen zich hier veilig’",
     "normalized": "inloophuis in goes blijkt een schot in de roos deuren gaan ook open met kerst mensen voelen zich hier veilig",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMTMzQjJFRGVaNGkwT2c2NG5yVkg0cGJISU1ELS1ZaHpadVRLVE1NTkY0QUp4enVsYnpUREtuQWlZU2lkd3hucTBocTVsRkg4UUJvMllSeUNaQmtLTXVVLTlOZEtUd1ZDTzZXZEJoTnZ4bjUxTTJBTE16SUYwaXVVWldoZzZfV0dHTm03Mk8yTEkyRUpndEloT3M2UGdDOEtzNU9TdUE0OWdGbDVoWmtMajFlbTVYRERsR2FlZUhJOTV0T1ExbkR3bm96cEtrbWg2aUV6QUpRdGVLZw?oc=5",
@@ -2176,6 +2158,24 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQURIMzVqeUxyUUxjZWVtNllIY0lTMFoyb0w5M09SVVplajdhMnM3LW83NWZwUjFSWEo3SGEyTXhUUmpPcG0wR3d4cHptRW9jUDFHNkhTRUEybk9ISFBUUFJ2WVdnS1pKMlQ1S3BvdlVWdENsbHE5VGY3V1NBazdjdjdnQjFacEN0cmtmWUdIMnlpbk1ZOTA2UGtWdU9KTy13OVVOMGxSX2d3bF9ZUEE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T08:18:50.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Hulst veranderde in een wielerwalhalla, en Isabel zat er met haar terras middenin",
+    "normalized": "hulst veranderde in een wielerwalhalla en isabel zat er met haar terras middenin",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQUUyVzYyX0VTa2JkZklPemlYNmhKNWR4Rlp1VUNJXzNudFJYQzQ4VmN1aDEtR2VxMXlOX2hTNE9kTTBlVzZPRkpTZ3JkTXJfUWlFdDVweWVXWGt5Z21BQkttVk8xQjZDcENMbHNLU0VaNXZNUlVKeUhqb0RtQ2RKTTRpLWttejlMVUp3dHp2TGRWOWxnV0pBMDh6T3A5WUt3Y3lkWWs2M1Rnb0JnbG8yRjVQRldmdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-22T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Sluis Lokaal is ‘verbolgen’ over de koers van de VVD in het debat over asielopvang",
+    "normalized": "sluis lokaal is verbolgen over de koers van de vvd in het debat over asielopvang",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYmtacVpBWTNrS0dSdnRRNkhpRlRETGZ0bGhUWlJGaENDR2Z1anF2Y1JSVEZwc24wNDZwQ2VQVUdueERHYXBsTVltaVpnUVc3cncyR3FqSFpaYXNnMk9oZm54T29xWVpXeGwxN2xKYlZYMHJrVjFnT3Q1cXUxaWtNX1E0blZkZ0JNY2FYWU0zc1ZMSThEVTBoMkhocjE3a2hQUzFjOG8xd3FVMHdUMkpBSzFmQTFzdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-22T07:00:38.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3018,7 +3018,7 @@
    {
     "titel": "Roosendaal moet dé skatestad van Brabant worden: ‘We wilden het klein houden, maar dat is niet gelukt’",
     "normalized": "roosendaal moet de skatestad van brabant worden we wilden het klein houden maar dat is niet gelukt",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQektfX1luT1UyVWtyeDdxLXhrZlJ4T3MtMllhNUh1MWZHNmc3YVZjbkpWWTJVMzZnVk50SS0xanM1TlRyN3ZDMjNLR3o2RWo2eERvY2MySXBVTk5PY0lxQlpVZWF6MXBoRVVaT2hTdy1GRGYwYkp5YkxKZnZTS2xUaF90dC1SZS1BSm42cUhLcDkxdllqeUU4bi0tbE0td1hQMkF4T1F2anYxUkFVUmUyczdqaXlUSjFfRUl6RjFaUzNmNEM5RzZ5dWJMRm5kX2NBUEVDbA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPalZOa2V0cldEMDJhMUhqcWY1MGtMZlNQdURnSmxvel9rb0xhamVuWUJUQUdxTGQ0R0M2T0xkQVJGa0FuZXRFaDlmNEJLQ19Wck4xMWprZU5ZNTQtME1oYlRlSGhFazdBR09WTXlzbF9Sa0ZOSmtlVV9RUGFTTXcxSXpWWnFzeE96c082Z3pXRWVVZFpNNFd4cTJrMFFYZXBwcG0wdGtka0xTYzhqeVBXdl9zMEpjNkcwM3ZxSjVmamZkMGRnVld0N0NhSWFJTWc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T12:04:00.000Z",
     "bron": "Google Nieuws",
@@ -3036,7 +3036,7 @@
    {
     "titel": "Familiemusical Pieter Konijn komt naar Roosendaal",
     "normalized": "familiemusical pieter konijn komt naar roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWWpkWXk5bDlYQnVfRUVicnFleFFYX3hCLUVqcVdiLTdYY044UFlWMU5uSjJ2N0J3U2ZqSXVNNWdCY3dWdkt6RmJDNWdmSnlETzV0RUlHS1BMdkJQbmwwb0h3cnh5dXNDd1NTdC1XX1BaUUtOVmNrcHV0MG15S3pGYlZGUExYc29LRmY3ZXBpTmpoMF9oU0Q4OEF0QzNZZw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQekVxNDFCb2dhTVJVZGx0cUx3MU1pWjdoaFNzZ1ZUdHhWbV92ZzQyX0RUYmFiaE90VEFNcDN2TFhBX0g3THlvOGpJcUktQ1VSdVU1NXdYV0s1bzJXd3F5b3VLUFJoMDF2WU45RnVfZW5lT09TTWpGMF9BYmNYbjVXYm9tb1hkNk1kbVU5c19KakZiU1ZMMml5QlR0aHpPSmM?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T10:02:00.000Z",
     "bron": "Google Nieuws",
@@ -3133,15 +3133,6 @@
     "foto": ""
    },
    {
-    "titel": "Man forceert kassa van drogisterij in Dijkcentrum Roosendaal en duwt medewerkster weg",
-    "normalized": "man forceert kassa van drogisterij in dijkcentrum roosendaal en duwt medewerkster weg",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0ZLMVlFQTl6RGFJU2loc0xDdDJfaHNia1laM1ZrUmtTTV83Ni04b1B2T2F5WkZTckduc0lWZGYxYURZbHNqYURpUmJwRXpKT2FVTF8tTlVaeTEwVkJ1WDNXdzhqMHJTLTFxV1lkTVFMck1heDA2c0ozeFc1YW43R2NiQjQ1ZTNoa3dlQS1JMDRfY3dVRmFJOGZwTzlzQUhGOFVLam5iTE8taWxORU96OU9wZEpGaE5Sd0FCdkN2LUs5U1VTY3h0YnN4WQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T08:24:37.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Na meer dan 50 jaar Citroën verkoopt Garage Loos nu ook Peugeot: “We blijven een familiegarage met service als prioriteit”",
     "normalized": "na meer dan 50 jaar citroen verkoopt garage loos nu ook peugeot we blijven een familiegarage met service als prioriteit",
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZFR5VjVTVFEzUWpIQ291WERadExDU2liRThoZ1JCWU43OTg3amQ5bG1JSG9BU2c2YXJzQklRYUpYMktwZ3kwdmI0WHBwRlM4UVV4bDZpY3Q1SVlaemEzVU9yZy1hY1BrdVBrZU1fX1pSSWNVcXlQdkNxQkdHZWxzdFlSVkwxajVfSTV0TW00YVZEWG5acjVYMFdOTHF0d0R0X1ZDcFdfbGl3dEtmNTVhdTZPUS0yZUJhRE1DSDJxS3lLWXozR3VaTVRzTEtQWXhWSm9Vb1VBVHBpdklzLVJVSTZZb092SXJ6R2dHS216eDJDTHFKOXU0?oc=5",
@@ -3219,6 +3210,15 @@
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbk1paVpSNWp0akJuQnZ6R0RDdk43LVVBeGRrODNLS0l1enJOYXNfUkJPZnB6YWhCTHRqb3M2MmQxWHVwYzVEb3NYekRXWG15M2FvRmZ5SjZLYUt3Q0RTNWxuSWg2YU83dk5PR0pYeGRWa3ZfalhuSXFhUUp3Qk9JR3ZhSTctNE9GVnoyWlRoN0dxd2xjdW5waG1YdDBWUmdlcnlHQXBEa2UtVGlmcUQ2dVJRRVFoSlVYY0cxTw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-21T13:59:48.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Audax Klub Nederland houdt winterwandeltochten in Roosendaal",
+    "normalized": "audax klub nederland houdt winterwandeltochten in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeE1rSVAtUGl5Z2NiR05Tdlo5QUc5YnlVR01temlzb3VhelNpUE1hV1ZBdXRXNzhZNUx5RDc3ZUg2TWJ5RlNROVQ2Q01iMG0wWUZQdEpuTmtIZEk2LTh2TVFJWUNsTmN2MWZ1VHIxOEc0VVRwNTVveHFXSnNfUjdFRTM1Y0pOX1VCaGJ1eDJhQjkwazRmYk1zWUNqb3pzWjMySmNrbFBkQ1Y?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T09:56:13.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
