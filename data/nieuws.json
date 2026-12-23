@@ -1,16 +1,52 @@
 {
- "gegenereerd": "2026-12-23T18:18:02.904Z",
+ "gegenereerd": "2026-12-23T18:43:29.170Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Rauw Alejandro deelt onverwachts babynieuws met foto van zoontje",
-    "normalized": "rauw alejandro deelt onverwachts babynieuws met foto van zoontje",
+    "titel": "Roos Moggré staat stil bij moeilijke periode van Jeroen Pauw",
+    "normalized": "roos moggre staat stil bij moeilijke periode van jeroen pauw",
+    "link": "https://www.rtl.nl/boulevard/video/video/65b2817a-ce0e-4375-a349-0810b73696c0/roos-moggre-staat-stil-bij-moeilijke",
+    "samenvatting": "Het was dinsdag even flink schrikken na het statement van BNNVARA dat Jeroen Pauw (66) vanwege een ernstig fietsongeluk de komende tijd moet herstellen en hij dus afwezig is bij ‘Pauw & De Wit’.",
+    "datum": "2026-12-23T18:39:03.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=65b2817a-ce0e-4375-a349-0810b73696c0"
+   },
+   {
+    "titel": "Ferri Somogyi sluit terugkeer naar GTST niet uit: 'Mogen me altijd bellen'",
+    "normalized": "ferri somogyi sluit terugkeer naar gtst niet uit mogen me altijd bellen",
+    "link": "https://www.rtl.nl/boulevard/video/6847e2e2-d0b3-46c2-8fa0-cb9755236085/ferri-somogyi-sluit-terugkeer-naar-gtst-niet",
+    "samenvatting": "Groot nieuws vanuit Meerdijk. Ferri Somogyi (53) gaat 'Goede Tijden, Slechte Tijden' verlaten. Hiermee neemt hij 31 jaar na zijn debuut als Rik de Jong afscheid van de serie. Zijn exit komt voor de acteur ook als een enorme schok.",
+    "datum": "2026-12-23T18:27:59.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/23/Ferri.jpg?itok=jvEEHYrs&amp;offsetX=35&amp;offsetY=0&amp;cropWidth=1930&amp;cropHeight=1086&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Politie vindt ruim 420 kilo illegaal vuurwerk in bedrijfspand Enschede",
+    "normalized": "politie vindt ruim 420 kilo illegaal vuurwerk in bedrijfspand enschede",
+    "link": "https://www.nu.nl/binnenland/6420825/politie-vindt-ruim-420-kilo-illegaal-vuurwerk-in-bedrijfspand-enschede.html",
+    "samenvatting": "De politie heeft maandag 427 kilo illegaal vuurwerk in beslag genomen op een bedrijfslocatie in Enschede, meldt ze woensdag. Het gaat om vuurwerk uit de zwaarste categorie professioneel vuurwerk. De politie spreekt van explosieven.",
+    "datum": "2026-12-23T18:27:49.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/sv7xs8nac8nk_sqr256/344/0/673/673/politie-vindt-ruim-420-kilo-illegaal-vuurwerk-in-bedrijfspand-enschede.jpg"
+   },
+   {
+    "titel": "VS kampt met hevig winterweer voor feestdagen, duizenden zonder stroom",
+    "normalized": "vs kampt met hevig winterweer voor feestdagen duizenden zonder stroom",
+    "link": "https://www.nu.nl/buitenland/6420844/vs-kampt-met-hevig-winterweer-voor-feestdagen-duizenden-zonder-stroom.html",
+    "samenvatting": "Een zware winterstorm veroorzaakt problemen in de Verenigde Staten. Door hevige sneeuwval, wind, regen en tornado's is het verkeer op veel plekken ontregeld. Miljoenen Amerikanen hebben last van het extreme weer tijdens de drukste reisdagen van het jaar.",
+    "datum": "2026-12-23T18:24:59.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ms7x8ekajmqi_sqr256/607/0/2766/2766/vs-kampt-met-hevig-winterweer-voor-feestdagen-duizenden-zonder-stroom.jpg"
+   },
+   {
+    "titel": "Zanger Rauw Alejandro deelt onverwacht babynieuws: 'Deze liefde is voor altijd'",
+    "normalized": "zanger rauw alejandro deelt onverwacht babynieuws deze liefde is voor altijd",
     "link": "https://www.rtl.nl/boulevard/artikel/5672273/rauw-alejandro-deelt-onverwachts-babynieuws-met-foto-van-zoontje",
-    "samenvatting": "De Puerto Ricaanse zanger Rauw Alejandro heeft verrassend babynieuws gedeeld. Hij en zijn vriendin Valeria Alejandra hebben op Instagram een foto geplaatst met hun zoontje. De 32-jarige Alejandro had niet eerder bekendgemaakt dat hij een kind verwachtte.",
+    "samenvatting": "De Puerto Ricaanse zanger Rauw Alejandro (33) heeft verrassend babynieuws gedeeld. Hij en zijn vriendin Valeria Alejandra hebben op Instagram een foto geplaatst met hun zoontje. Rauw had niet eerder bekendgemaakt dat hij een kind verwachtte.",
     "datum": "2026-12-23T18:12:06.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP231226132-1.jpg?itok=MSLAlSp_&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/23/ANP-556605401.jpg?itok=-lqfqrzV&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1997&amp;cropHeight=1123&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
     "titel": "Hongkongse activist Jimmy Lai (79) opgenomen in het ziekenhuis",
@@ -236,15 +272,26 @@
     "datum": "2026-12-23T15:54:31.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=6dd95164-ecae-4c9e-8988-a9279a4967b0"
+   }
+  ],
+  "binnenland": [
+   {
+    "titel": "Politie vindt ruim 420 kilo illegaal vuurwerk in bedrijfspand Enschede",
+    "normalized": "politie vindt ruim 420 kilo illegaal vuurwerk in bedrijfspand enschede",
+    "link": "https://www.nu.nl/binnenland/6420825/politie-vindt-ruim-420-kilo-illegaal-vuurwerk-in-bedrijfspand-enschede.html",
+    "samenvatting": "De politie heeft maandag 427 kilo illegaal vuurwerk in beslag genomen op een bedrijfslocatie in Enschede, meldt ze woensdag. Het gaat om vuurwerk uit de zwaarste categorie professioneel vuurwerk. De politie spreekt van explosieven.",
+    "datum": "2026-12-23T18:27:49.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/sv7xs8nac8nk_sqr256/344/0/673/673/politie-vindt-ruim-420-kilo-illegaal-vuurwerk-in-bedrijfspand-enschede.jpg"
    },
    {
-    "titel": "Cabaretier Jay Francis breekt door in Amerika, maar niet zoals gehoopt: 'Iedereen denkt dat we een gay koppel zijn'",
-    "normalized": "cabaretier jay francis breekt door in amerika maar niet zoals gehoopt iedereen denkt dat we een gay koppel zijn",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672238/cabaretier-jay-francis-amerika-foto-vader",
-    "samenvatting": "Cabaretier Jay Francis (32) heeft onverwacht zijn internationale doorbraak te pakken. Een grappige foto met zijn vader gaat momenteel viraal in Amerika. Alleen niet helemaal op de manier waarop Jay had gehoopt: online denken mensen massaal dat de twee een stel zijn.",
-    "datum": "2026-12-23T15:54:05.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/23/JAY.jpg?itok=2C1cLtsn&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "titel": "Gerechtshof: Nederland moet Gazaanse Ghaith naar Nederland helpen komen",
+    "normalized": "gerechtshof nederland moet gazaanse ghaith naar nederland helpen komen",
+    "link": "https://nos.nl/l/2645154",
+    "samenvatting": "Het gerechtshof in Den Haag verplicht de Nederlandse staat om het Gazaanse jongetje Ghaith te helpen om naar Nederland te komen voor een hartoperatie. Dat bepaalde het hof vandaag in een spoedzitting. Vorige week kreeg een voorstel om de 6-jarige jongen in Nederland te laten komen voor zijn operatie",
+    "datum": "2026-12-23T17:11:06.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/F/g/a/R/2/HBT7vi3sime3Df5MK1vNqd8QVhnyDzGnbxpADUa/0x0x1920x1080-1024x576.webp"
    },
    {
     "titel": "Alcohol leidt tot kerstdrukte bij 112-centrale: 'Maag draait om bij dodelijk ongeluk'",
@@ -256,51 +303,13 @@
     "foto": "https://images.nu.nl/m/2u8xyjfavu4n_sqr256/33/0/1200/1200/alcohol-leidt-tot-kerstdrukte-bij-112-centrale-maag-draait-om-bij-dodelijk-ongeluk.jpg"
    },
    {
-    "titel": "Video | Weging van Jake Paul en Cédric Doumbé eindigt in schermutseling",
-    "normalized": "video weging van jake paul en cedric doumbe eindigt in schermutseling",
-    "link": "https://www.nu.nl/333510/video/weging-van-jake-paul-en-cedric-doumbe-eindigt-in-schermutseling.html",
-    "samenvatting": "",
-    "datum": "2026-12-23T15:50:30.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/k93xt1tacyuw_sqr256/424/0/1080/1080/weging-van-jake-paul-en-cedric-doumbe-eindigt-in-schermutseling.jpg"
-   },
-   {
-    "titel": "Koningin Mette-Marit ontbreekt bij traditionele kerstdienst in Noorwegen",
-    "normalized": "koningin mette marit ontbreekt bij traditionele kerstdienst in noorwegen",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672244/koningin-mette-marit-meldt-zich-af-voor-kerstdienst",
-    "samenvatting": "Koningin Mette-Marit (53) van Noorwegen gaat donderdag op kerstavond niet naar de kerk. De vorstin staat sinds woensdagmiddag niet meer op de lijst van familieleden die de dienst in Asker bijwonen, melden Noorse media.",
-    "datum": "2026-12-23T15:48:35.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/02/06/ANP-530364321.jpg?itok=4wUF8_WM&amp;offsetX=0&amp;offsetY=16&amp;cropWidth=1997&amp;cropHeight=1123&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   }
-  ],
-  "binnenland": [
-   {
-    "titel": "Gerechtshof: Nederland moet Gazaanse Ghaith naar Nederland helpen komen",
-    "normalized": "gerechtshof nederland moet gazaanse ghaith naar nederland helpen komen",
-    "link": "https://nos.nl/l/2645154",
-    "samenvatting": "Het gerechtshof in Den Haag verplicht de Nederlandse staat om het Gazaanse jongetje Ghaith te helpen om naar Nederland te komen voor een hartoperatie. Dat bepaalde het hof vandaag in een spoedzitting. Vorige week kreeg een voorstel om de 6-jarige jongen in Nederland te laten komen voor zijn operatie",
-    "datum": "2026-12-23T17:11:06.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/F/g/a/R/2/HBT7vi3sime3Df5MK1vNqd8QVhnyDzGnbxpADUa/0x0x1920x1080-1024x576.webp"
-   },
-   {
-    "titel": "Ook met Kerst is het druk bij 112: 'Veel problemen op Tweede Kerstdag'",
-    "normalized": "ook met kerst is het druk bij 112 veel problemen op tweede kerstdag",
-    "link": "https://www.nu.nl/binnenland/6419235/ook-met-kerst-is-het-druk-bij-112-veel-problemen-op-tweede-kerstdag.html",
-    "samenvatting": "De meeste Nederlanders brengen Kerst door met vrienden en familie, maar bij de meldkamer is het er niet rustiger op. 112-centralist Brian Valkestijn vertelt wat hem opvalt tijdens een kerstdienst. \"Op Tweede Kerstdag hebben we meer problemen dan op Kerstavond.\"",
-    "datum": "2026-12-23T15:51:02.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/2u8xyjfavu4n_sqr256/33/0/1200/1200/ook-met-kerst-is-het-druk-bij-112-veel-problemen-op-tweede-kerstdag.jpg"
-   },
-   {
-    "titel": "Veldhovenaar krijgt twaalf jaar cel voor doodslaan ex-partner op verjaardag",
-    "normalized": "veldhovenaar krijgt twaalf jaar cel voor doodslaan ex partner op verjaardag",
-    "link": "https://www.nu.nl/binnenland/6420827/veldhovenaar-krijgt-twaalf-jaar-cel-voor-doodslaan-ex-partner-op-verjaardag.html",
+    "titel": "Man krijgt twaalf jaar cel voor doodslaan van jarige ex-partner met hamer",
+    "normalized": "man krijgt twaalf jaar cel voor doodslaan van jarige ex partner met hamer",
+    "link": "https://www.nu.nl/binnenland/6420827/man-krijgt-twaalf-jaar-cel-voor-doodslaan-van-jarige-ex-partner-met-hamer.html",
     "samenvatting": "Een 35-jarige man is woensdag door de rechtbank veroordeeld tot een celstraf van twaalf jaar en tbs met dwangverpleging voor het doden van zijn ex-partner in Veldhoven. De man sloeg de moeder van zijn kinderen op haar verjaardag met een hamer.",
     "datum": "2026-12-23T15:44:39.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/90rxcutay8ha_sqr256/938/0/3264/3264/veldhovenaar-krijgt-twaalf-jaar-cel-voor-doodslaan-ex-partner-op-verjaardag.jpg"
+    "foto": "https://images.nu.nl/m/90rxcutay8ha_sqr256/938/0/3264/3264/man-krijgt-twaalf-jaar-cel-voor-doodslaan-van-jarige-ex-partner-met-hamer.jpg"
    },
    {
     "titel": "Podcast De Monarchie: achter de schermen bij de kersttoespraak",
@@ -535,18 +544,18 @@
     "datum": "2026-12-22T14:01:03.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/yqtxp8patcp0_sqr256/28/124/956/956/deze-bekende-mensen-en-dieren-overleden-in-2026.jpg"
-   },
-   {
-    "titel": "40 verwaarloosde katten uit ondergepoepte woning Eindhoven gehaald",
-    "normalized": "40 verwaarloosde katten uit ondergepoepte woning eindhoven gehaald",
-    "link": "https://nos.nl/l/2645000",
-    "samenvatting": "Veertig katten zijn uit een zwaar vervuilde woning in Eindhoven gehaald. De vloer van de woning zat helemaal onder de uitwerpselen, is te zien op beelden die gedeeld zijn door de Landelijke Inspectiedienst Dierenwelzijn. De politie en de dienst haalden de katten afgelopen donderdag op in Eindhoven. ",
-    "datum": "2026-12-22T13:12:03.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/8/q/q/r/w/rAtK2d1jQsiPJj8vsZi6YFPgJ6KoYTWhHAw14xF/60x3x1632x918-1024x576.webp"
    }
   ],
   "buitenland": [
+   {
+    "titel": "VS kampt met hevig winterweer voor feestdagen, duizenden zonder stroom",
+    "normalized": "vs kampt met hevig winterweer voor feestdagen duizenden zonder stroom",
+    "link": "https://www.nu.nl/buitenland/6420844/vs-kampt-met-hevig-winterweer-voor-feestdagen-duizenden-zonder-stroom.html",
+    "samenvatting": "Een zware winterstorm veroorzaakt problemen in de Verenigde Staten. Door hevige sneeuwval, wind, regen en tornado's is het verkeer op veel plekken ontregeld. Miljoenen Amerikanen hebben last van het extreme weer tijdens de drukste reisdagen van het jaar.",
+    "datum": "2026-12-23T18:24:59.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ms7x8ekajmqi_sqr256/607/0/2766/2766/vs-kampt-met-hevig-winterweer-voor-feestdagen-duizenden-zonder-stroom.jpg"
+   },
    {
     "titel": "Hongkongse activist Jimmy Lai (79) opgenomen in het ziekenhuis",
     "normalized": "hongkongse activist jimmy lai 79 opgenomen in het ziekenhuis",
@@ -807,15 +816,6 @@
     "datum": "2026-12-22T19:21:55.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/z5wxal0acrs6_sqr256/975/490/1990/1990/bevolking-gaza-lijdt-onder-de-winter-terwijl-oplossing-voor-de-hand-ligt.jpg"
-   },
-   {
-    "titel": "Europa kan 'bazooka' inzetten als laatste redmiddel tegen ASML-beperkende wet",
-    "normalized": "europa kan bazooka inzetten als laatste redmiddel tegen asml beperkende wet",
-    "link": "https://www.nu.nl/economie/6420719/europa-kan-bazooka-inzetten-als-laatste-redmiddel-tegen-asml-beperkende-wet.html",
-    "samenvatting": "ASML verkeert in zwaar weer nu het Amerikaanse Congres de MATCH Act heeft aangenomen. Daarmee wordt de Nederlandse chipmachinebouwer gedwongen om de export naar China aan banden te leggen. Nederland kán dat nog voorkomen. \"De EU heeft een blokkeerstatuut.\"",
-    "datum": "2026-12-22T18:11:20.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ca9xq70alpx2_sqr256/1720/0/5390/5390/europa-kan-bazooka-inzetten-als-laatste-redmiddel-tegen-asml-beperkende-wet.jpg"
    }
   ],
   "politiek": [
@@ -1274,6 +1274,24 @@
   ],
   "sport": [
    {
+    "titel": "Turnster Eythora Thorsdottir (28) stopt: 'Trots, ook al is de manier waarop pijnlijk'",
+    "normalized": "turnster eythora thorsdottir 28 stopt trots ook al is de manier waarop pijnlijk",
+    "link": "https://www.nu.nl/sport-overig/6420845/turnster-eythora-thorsdottir-28-stopt-trots-ook-al-is-de-manier-waarop-pijnlijk.html",
+    "samenvatting": "Eythora Thorsdottir (28) heeft besloten te stoppen met turnen. Dat maakte ze woensdag bekend via Instagram.",
+    "datum": "2026-12-23T18:25:56.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/z81x7vravooe_sqr256/327/0/3535/3535/turnster-eythora-thorsdottir-28-stopt-trots-ook-al-is-de-manier-waarop-pijnlijk.jpg"
+   },
+   {
+    "titel": "Live | WK darts | Nijman direct in actie, Van Duijvenbode grapt over 'nieuwe baan'",
+    "normalized": "live wk darts nijman direct in actie van duijvenbode grapt over nieuwe baan",
+    "link": "https://www.nu.nl/darts/6420842/wk-darts-nijman-direct-in-actie-van-duijvenbode-grapt-over-nieuwe-baan.html",
+    "samenvatting": "Goedenavond en welkom in dit liveblog. Hier houden we je op de hoogte van de avondsessie van het WK darts. Veel plezier!",
+    "datum": "2026-12-23T18:25:14.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/mxwxyiha4fp8_sqr256/1104/0/3904/3904/wk-darts-nijman-direct-in-actie-van-duijvenbode-grapt-over-nieuwe-baan.jpg"
+   },
+   {
     "titel": "Hongkongse darter Leung schrijft geschiedenis door derde ronde WK te halen",
     "normalized": "hongkongse darter leung schrijft geschiedenis door derde ronde wk te halen",
     "link": "https://www.nu.nl/sport-overig/6420840/hongkongse-darter-leung-schrijft-geschiedenis-door-derde-ronde-wk-te-halen.html",
@@ -1524,24 +1542,6 @@
     "datum": "2026-12-22T20:22:05.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/2edxzv2adhup_sqr256/0/0/1040/1040/van-barneveld-blijft-kalm-en-wint-nederlands-onderonsje-op-wk-darts.jpg"
-   },
-   {
-    "titel": "Van Barneveld laat oude tijden herleven met verrassende zege, ook Van Veen door op WK",
-    "normalized": "van barneveld laat oude tijden herleven met verrassende zege ook van veen door op wk",
-    "link": "https://nos.nl/l/2645058",
-    "samenvatting": "Raymond van Barneveld heeft voor een grote verrassing gezorgd door in de tweede ronde van het WK darts Dirk van Duijvenbode te verslaan. De 59-jarige vijfvoudig wereldkampioen won met 3-1 in sets van de als 23ste geplaatste Van Duijvenbode. Ook Gian van Veen bereikte de derde ronde van het WK. De fi",
-    "datum": "2026-12-22T20:08:52.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/N/B/b/b/V/8ZzCmja3gPjrbzBNUetnWBuh6eNMjRDMkwmzc5/238x1077x1360x765-1024x576.webp"
-   },
-   {
-    "titel": "Van Barneveld overleeft Kerst op WK darts na knappe zege op Van Duijvenbode",
-    "normalized": "van barneveld overleeft kerst op wk darts na knappe zege op van duijvenbode",
-    "link": "https://www.nu.nl/darts/6420738/van-barneveld-overleeft-kerst-op-wk-darts-na-knappe-zege-op-van-duijvenbode.html",
-    "samenvatting": "Raymond van Barneveld heeft dinsdag de derde ronde van het WK darts bereikt. De vijfvoudig wereldkampioen won de Nederlandse clash tegen Dirk van Duijvenbode: 3-1.",
-    "datum": "2026-12-22T20:05:16.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3z4x2b9anlwd_sqr256/274/0/3001/3001/van-barneveld-overleeft-kerst-op-wk-darts-na-knappe-zege-op-van-duijvenbode.jpg"
    }
   ],
   "cultuur": [
@@ -1928,15 +1928,6 @@
     "foto": ""
    },
    {
-    "titel": "GGZ-verpleegkundige begeleidt vanuit Spanje: 'De cliënten die ik in Zeeland al hielp, help ik nu ook'",
-    "normalized": "ggz verpleegkundige begeleidt vanuit spanje de clienten die ik in zeeland al hielp help ik nu ook",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdzI0SmxjYXVqa0JnYzE3clpKdFhkelFJdmd4TUZyM2Jwbkhpcm9ZczlhR0p1dVBRQVRfeExHRUNWS1QwcHRmbkF4T185ZlBORmpCMnQ2VjFmRXpNNFZQd1kydTNrUFhXeUQ4Y0xza3NVYUs5NTRkQU1JNkxUOERjZHJZTU02dmh0Ym1vX1pDYklBQ3BZclJJdzJjY0tzVHNJaFNhSEk1YTlVMEppR0tBa0FMZllDRFVZUnltZWc4dWxSazRKR3N4ZHhUb2dicUpZSHdCRU9GUHdWdw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T17:06:47.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Laatste kerst voor hengelsportwinkel Janpeter door pfas in de Westerschelde",
     "normalized": "laatste kerst voor hengelsportwinkel janpeter door pfas in de westerschelde",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORDV2RXYxZy14bGVvc2tnV1U2WkxheEM0OXNfSWdRcE1VQXFvNFBDZG90UHpGSVV3T1VWZ1lHMEF4T1NYTC14ajMzblpFSnpUN3JVMzRUOHhxUE5ndEN4R1dCTXlYTno3U1huLTBvd2JtU1EySU4yRzdUbHFzYXZNQ2ZaVmstaFBzQVZCalZ0bWFNWE9veTlQSDNsOWgtSm1pWURVbHFfTm1DVlE2aHNyQnRSaHpWdw?oc=5",
@@ -1973,6 +1964,15 @@
     "foto": ""
    },
    {
+    "titel": "Auto belandt tegen boom na botsing met vrachtwagen",
+    "normalized": "auto belandt tegen boom na botsing met vrachtwagen",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdWZsNVROeWZleTIwVTFMNElYRmFNY1pJYjlTc3g2UUk5eERtazktTVFUM1hQa0FCamNsYzQzTlZoNVBSRzU5ZFFUUm1LQ0x3NWwxYk9HMTNGN3lNV2xKTXpsUGpCaVRHX3dOVnV2Ymg2UDJMeEJwTXRUQjRWcnlJV3hDSmJmV2RjZXhybmFCM3d6ZnZyZnl5eEt3TQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T15:00:40.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Strenge toegangscontrole in Terneuzen werkt: herrieschoppers weg en ouders sturen kinderen weer alleen",
     "normalized": "strenge toegangscontrole in terneuzen werkt herrieschoppers weg en ouders sturen kinderen weer alleen",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM0g4TE5RblVCbDhaOU9ESy1CQ0t1X0YzUjFHdm9oT25taE1oVEptbUxOMHpqaEdtbUVBYXNmUXp6M2tqckx5cnlrUFVlYk1KU3RPQk9xcXZZRElrNUMtTHZMMUZNZWhWT2YtWDNzTkM4WWo4eVYyaVl2aVo0VHJKTUZ0UHZXTjlCNlloMTBWOXZEaklpcXNjNnBhLU8yNU9oV0pRQ1RLNS1jSVRSd2hnRTc4cFYzRF9hbVpjSmRIbWl3Q0pOSGgtVGUxWjUxcENEeU5FV3hIdw?oc=5",
@@ -1987,6 +1987,15 @@
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNHE5OEdjemJrc2NrMUNWN2VGRC13UEQ1N3pCdm96aTcwTWtCbjhrbjNKTHF3UjFMVnZ5ckZhdTYtTzRxOXpYTi1vQWI2ZWFEaXE5YXJTS0xFbVRNU1pCNmhZTGtfM2FINjdUZzc4UDdzaV9iWlgyb3ZFYmh5WVlfU2F3d0hkLWEwMkRFcEtWNmpUZ215WFZPWFlxWURFMzJmMjVCbkcwenI?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T14:55:12.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "GGZ-verpleegkundige begeleidt vanuit Spanje",
+    "normalized": "ggz verpleegkundige begeleidt vanuit spanje",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdkIwYncwZmdXdGNxNGNyYm9vSUE3Q09qUEhTRHRJa2dHc3RFVUZDYl9PWk9aYXVRaWpEMmNSVjVUN1lRdUVILXlRUGN6T3pxMFBLWEFLZUcwcDZrb2ZMWlRvaTlfZ3dvUWUxeGI5akpqaVJwSTdBcUQwZWF0OEpnSXVEOGszT3RNOVNNRlZZSEczak1w?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T14:54:52.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2032,6 +2041,15 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT1k5WWtLYmVaSW5ERFZmTVRwTGEtRkFFTVZySFRwUzY1Nm1JMDVZaUVYcXlDRkl1bmtja3FUSl9UaVh3bFQ1LWNaU1BDRm05SGZqMjZxVDlNLUhicVFVQUphU3l1TEFQRmRMdDg3Z0xHdnVENUhubENwRk50Z3hXV2JleTNkelViVEFBX1ZJMnU4NnZRb19NUmZn?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T12:17:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Rozemarijn beleeft een avondje stappen nu anders: 'Het zou nog een keer kunnen gebeuren'",
+    "normalized": "rozemarijn beleeft een avondje stappen nu anders het zou nog een keer kunnen gebeuren",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTHNETmlfSk40TGk4MjlsTGp1NnQyRkZFZWptVnl0bHpEZndwR0NKMWktTUN4bzd3SlZXbE94bTY5cmtIanV6NDVwOWtKSTF3ZEJsZ295ZmZ2Y25CQzVjMzdHaFBRLXl4UDhWdGd1bzJjSTRxN2xqMFdlNXlpeUhUTDF6LVkzczM1SzZEcmFrYkVfdUdfMmpGQWF3blJwdVlYNk9CM3pCMmE5Y01ydWxWWTV1SkNSZHgxaGZQVlZXNnBSQkVvNnVWbDZB?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T11:50:36.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2099,6 +2117,15 @@
     "foto": ""
    },
    {
+    "titel": "Hollywoodicoon en viervoudig Oscarwinnaar Clint Eastwood (96) overleden",
+    "normalized": "hollywoodicoon en viervoudig oscarwinnaar clint eastwood 96 overleden",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUHBISzY4Nlc1WGJlaHh2S0tGWm81bUs2QTVPSGxOM0I2el9hMWM3LTF2Ukpudkl3TXRSWU1QRXhBWFVpRmJvTk5BYlhsVTE4NkJHaEd5ZFN0QVBwODBaNmlvRURrRG9tRzR2MkQtRm9FcmVGbUlSRlJ3ZFF6NUFPY1hibXAxcHFpMlAxQkFDN0xBcWJqQktOTUZZTTloWHlhYVp1TmNB?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T02:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Gevaarlijke medicatie verloren in Oost-Souburg",
     "normalized": "gevaarlijke medicatie verloren in oost souburg",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOG04ejFjcUJXdTlTUWpxQTBsR1o0X20yeEZTUVJRaGhVMUlVdFl3WkNubkhqcFBPUW9PQ1FkYTBqZ2VCTjNfcVZndGU3cURPQkFHOXNiS2ZjOHIyU0VxLXNyNTJ4YXBYc01xUFVUUUdhdHdiemVuU1B3VjY5QUF5VFZKRktUUEpfQzUxQ2tB?oc=5",
@@ -2151,36 +2178,18 @@
     "datum": "2026-12-22T18:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Begeleider regelt droomdag voor politiefan John op het bureau in Vlissingen: 'Hij fleurt helemaal op'",
-    "normalized": "begeleider regelt droomdag voor politiefan john op het bureau in vlissingen hij fleurt helemaal op",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNckg3bVF6YTg2bnlPbXdHTjBfUHZrbVRaWFpnRTcyTFc1R1NPVXZVeEhxSmZwOHdWVWRKQWVaN2RadTY1aW9PYjZ5QkQ3T2U0N1pWZlNZMEhoRFk5ZUU0RXR2MEdXYkhBQThzRXBycmstT2FUSk0tSVNMT2dFS201TU5WMHlTOG1PR0tiUmVEQy1QeUZZSjhENFVGZndZRFFwYnhONVJMT2lhVl9ScFFwQU83czNuVFNZQm1qVGRVRXBmTG9ULXR2c1YxT09HTTEtb3JJWk4yRFhGUE0?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T17:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Walcheren moet niet alleen nieuwe huizen bouwen, maar het ook aantrekkelijk maken om er te wonen: ‘Sociale cohesie heel belangrijk’",
-    "normalized": "walcheren moet niet alleen nieuwe huizen bouwen maar het ook aantrekkelijk maken om er te wonen sociale cohesie heel belangrijk",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRzcyWnNJWnVrbG80U2RnSDdtQ2pfQW9yRGJKMUVrdmpxaFFoU2FhSVdxWG1Dc2luZDdQQ0pBU2ViQkM2Q2tqN1pRLVFxemZVenRWMGhGdVdzU3B2STFLUnNMSV9ZMmVyMWtiNV9hcUhPaU8wREY4RmNJRG45NzhDc0VybDZNRWtCYW8tV0tNR0dBTUdmT0JORW9LWU5reDlBSWRWbElVdFo3d2tVaEdDeWo2NkxJdlgxXy14UW1vbTktRm9hWjhVU0VCZFEwNk1XSUhLWERZVm02WV94RVFwOEc0SlJsdlV6WWRTUndQS1cwOFNVamRZRGhKbw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T17:12:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Rotonde bij Omnium Goes komt er ondanks verzet toch: ‘Pleister plakken op de toch al hopeloze verkeersafwikkeling in Goes’",
-    "normalized": "rotonde bij omnium goes komt er ondanks verzet toch pleister plakken op de toch al hopeloze verkeersafwikkeling in goes",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUHRLYmd1M0dhMGxtUkpEQ0YwalJSWHU2WjBKdGRtVGJIX1g0eUpsbmY1b3l4VmF1U3hRZWZ6anBSeHJ1R2R3TXAtS3NTX0ItTExLTkpqZlVnSUlFemFXdFFEeG5OTGxnS0lKVkxTdjFOdldTcnNVSkR3cG0weC1PUzJodUk4U0cyRGVXc0pPYXl6Q19kLUh3R21Mancxbk5ZaHJYNnhSeF9qeUxuNFBvbmtZU1JZRDB4LUxyMTEwZXhtTnRvb3B2SWJpMmpSMG5vUGJQMXJkYzJRNWFzRUQ1bGM3WEVPbEhz?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T16:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Grote vuurwerkcontrole bij de grens: 100 agenten van beide kanten ingezet",
+    "normalized": "grote vuurwerkcontrole bij de grens 100 agenten van beide kanten ingezet",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040699/grote-vuurwerkcontrole-bij-de-grens-100-agenten-van-beide-kanten-ingezet",
+    "samenvatting": "Bij een grootschalige vuurwerkcontrole bij de grens met Belgi&euml; is woensdag 200 kilo vuurwerk aangetroffen. Zo'n 100 mensen van zowel de Nederlandse als de Belgische politie zetten zich voor de controle in. De politie is nog aan het tellen. &#xD;&#xA; Al rijdend over b-wegen &eacute;n met speurh",
+    "datum": "2026-12-23T18:29:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzM4MjYtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1DYUhKRm9ZVDBGNEJXQ3ZGVmlkZE1yUnRrN1hCUGRyQTU5WGF5eTZrZUVVJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
    {
     "titel": "Vuurwerkwinkels onder druk en het drugsjaar 2026: dit gebeurde vandaag",
     "normalized": "vuurwerkwinkels onder druk en het drugsjaar 2026 dit gebeurde vandaag",
@@ -2389,15 +2398,6 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzI2NDU3MjctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0yMVhPS1Zlbkh4YXpOSXA0eUpQNHMlMkZBSVJvRzhMVVFCa0NsRTBHMWxTcDAlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
-    "titel": "Chipzorgen bij ASML en huisje van 30.000 euro: dit gebeurde vandaag",
-    "normalized": "chipzorgen bij asml en huisje van 30 000 euro dit gebeurde vandaag",
-    "link": "https://www.omroepbrabant.nl/nieuws/6040425/chipzorgen-bij-asml-en-huisje-van-30000-euro-dit-gebeurde-vandaag",
-    "samenvatting": "Een tiny house van Bo uit Eindhoven, Amerikaanse chipregels voor ASML in Veldhoven en onzekerheid over ziekenhuiscontracten. Deze vijf verhalen moet je dinsdag gelezen hebben. &#xD;&#xA; ASML maakt zich zorgen over nieuwe Amerikaanse regels voor de export van chips. De wetten kunnen de aanvoer van b",
-    "datum": "2026-12-22T18:15:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzE5MzAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1SakYxVHQ0JTJCWnFLVmhacTZJdFZVZ2FGeWFVamZPSUp1djNVSVF1dUhRUTAlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
-   },
-   {
     "titel": "Sint-Michielsgestel wil &#39;stille midden&#39; betrekken bij plannen asielopvang",
     "normalized": "sint michielsgestel wil 39 stille midden 39 betrekken bij plannen asielopvang",
     "link": "https://www.omroepbrabant.nl/nieuws/6040410/sint-michielsgestel-wil-stille-midden-betrekken-bij-plannen-asielopvang",
@@ -2571,15 +2571,6 @@
     "foto": ""
    },
    {
-    "titel": "Botsing tussen twee personenauto’s op de Havenweg",
-    "normalized": "botsing tussen twee personenauto s op de havenweg",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVdhOC1CaUtPNWZJSUltZ1lzMFpuT2tPaVE4U0pzS1NHOGRnVUZoWVdqekJEWDhHdHl2aEVaQVdSVjJyQ3JqT2pkQWwxZmVEc2FsVnI0SzBJOEtITE9GcFdNVEJ5U2w3MmZUTUVQOGpyMU9TZVJkQjRuMzFSWDY1QkNEVDgxRDU3b0JPTlE4QjhWaUlXSnVVWXNHZHB0d0JU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-15T07:07:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Borsele verlengt opvang Oekraïners op vakantiepark Hof van Zeeland",
     "normalized": "borsele verlengt opvang oekrainers op vakantiepark hof van zeeland",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUkV6dWp1QXE4S1BDd010RG1hNHlFVV83c1o2YlMyNzlkS1c4clhobjZ4YS1selUyY2p4bmxvVS0zekVlTWVmNzZEemFOckZlU0w5Qm5JMTNwRWVUbHFFYUppMHNGRGM4N3lKckxUdjU5cndqaXRrci1kRU5mM1dLSmJlbXl3YmJDTnhoM014RFc3eWg2U1pIWUF4cmZ2Yzd2R3dEaHB3?oc=5",
@@ -2661,11 +2652,11 @@
     "foto": ""
    },
    {
-    "titel": "Borsele houdt informatieavonden over nieuw subsidieportaal in Heinkenszand",
-    "normalized": "borsele houdt informatieavonden over nieuw subsidieportaal in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUZEWWFPbWtOcHp5T1BNbEV2bFdxeTF2NV9LN0k4T25tS2VPbzFYcGFJV1RVeWhtZEU3MmYyNy11Y2ticE1sU3NuaWZyRGNyUlhqUDlaVjhicVVEWWg1YUZVUHRGSnZOYXZ0MUJJejdiWlpUNUpvVmhuU1NxZnNpMVFBNGtOSk1URmlHbzNzVDJsNVpURUpCNHVfT2Q3NXQxanpWMDZ4OU1LUGxuMHJMSA?oc=5",
+    "titel": "Gewonde brandweerlieden benoemd tot Heer van Borsele",
+    "normalized": "gewonde brandweerlieden benoemd tot heer van borsele",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSjJQRGtOM1MwN29NNWljeDJXdUlfWDI2WWh1bzZKbFZ0N01wMVNkc01FLWhXeUVPS0g0QURBcWhjVmpNLUQ4VXdRT0N3VnJNT2hoSGVYOWxvc21lYVRIRHdlUjkxX3RxSG1aN2xPV1A4V0NtdVlTMFlRZXJPWTlXdEctNTdRR08yTWoyTVdTRW5wZ2o2TUE?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-08T08:00:00.000Z",
+    "datum": "2026-12-08T09:35:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2673,6 +2664,15 @@
     "titel": "Heer van Borsele voor brandweermannen na ingrijpend ongeval",
     "normalized": "heer van borsele voor brandweermannen na ingrijpend ongeval",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZFNxc2pKQ05TU2ZsR0hkVEJzY1ZtMlNETGJWNUViSXl3LVlEUHdNS3RDRmlsUElvTXZoNXJreXV1elI2c19ZdGRtektzUFF2X3NpU3o3R1Z4b2FRdmRIQ2N2TGRmS2JHUmhFUkxGTXNWTWxzUV9DeXlXZmNBMHlrWnRDUTlYT0JhMmIzN0YxSkNaSHhHU0x6bi1iUFdqaDRGb0FpdzdxT2VzNXZmVXFF?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-08T08:14:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Borsele houdt informatieavonden over nieuw subsidieportaal in Heinkenszand",
+    "normalized": "borsele houdt informatieavonden over nieuw subsidieportaal in heinkenszand",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUZEWWFPbWtOcHp5T1BNbEV2bFdxeTF2NV9LN0k4T25tS2VPbzFYcGFJV1RVeWhtZEU3MmYyNy11Y2ticE1sU3NuaWZyRGNyUlhqUDlaVjhicVVEWWg1YUZVUHRGSnZOYXZ0MUJJejdiWlpUNUpvVmhuU1NxZnNpMVFBNGtOSk1URmlHbzNzVDJsNVpURUpCNHVfT2Q3NXQxanpWMDZ4OU1LUGxuMHJMSA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-08T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2695,6 +2695,15 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVZnUWpVeVBCT3FibEo1QXVoczNrbHhQTkRuNjFFY1gyMTNTaS1DR3lhajRjbUZyb01ORlhiT01wVy1Ebk5vQ0x5bHJJbW1DWWpIXzNUOHU1RFdMbjBNbkdPa2pGM3haRHBydGFTNm1hY3FQZ3diSTh4YnVfUGxLd3IzWWRvQTFUX2tFenkxb1U5RnVjWFFHM2dURTBPSjQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T17:20:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Meerdere woninginbraken in omgeving Kwadendamme en Ovezande",
+    "normalized": "meerdere woninginbraken in omgeving kwadendamme en ovezande",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjVMRFdpREZhWmx3WHlEWGlzUk1YZ0NsMk1FRkl1c2g0YUZPa3NKaENWSjA3dF8wZXc2amp5X0l2RUJONFZoeDNMb2EwaXZtS21uTklFR05yOVRiTHBpV2N2anVCQW5DQkRHRzZiWVpGZ1R2bFZMUVVpaEFlWGtCc2k0SFlIQkxGdnlNNGJ2Sl80SzlUQ3hxN2w5Z3A4Yk13VndKYTBfZjMzTEFoUGln?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T12:46:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2940,27 +2949,9 @@
     "datum": "2026-05-10T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Al 32 jaar vaste prik: Jan ontwerpt affiches, tapt bier én geniet op het Bluesfestival Kwadendamme",
-    "normalized": "al 32 jaar vaste prik jan ontwerpt affiches tapt bier en geniet op het bluesfestival kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa0lVbzZlZktpN09vNEF5dk1YOU56WkJvZHNram41RDRvaGZEend1LUxPSklqeHEtRDltbnV1cU9nNk4yS25LaFBwTkJhaG1yWUkxWjQ1dDNmTHRWeTRsdGo4aDZBWTlFMm1hczJESWthaElEZFpCbGZpYlNLZFNxT1A1VnBaM2Y4QU5DMURUTjJEVU1OMG11QlF5NkI0bjFCNl9STTd3SWt0T28yVnZuV3p3UzJvZnloSGRiZFAxaHBIeGtXeU1TQ0hBSW9ZQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-05-10T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "roosendaal": [
-   {
-    "titel": "Sint-Jansstraat in Essen bijna drie maanden afgesloten voor nutswerken: dit verandert er voor het verkeer",
-    "normalized": "sint jansstraat in essen bijna drie maanden afgesloten voor nutswerken dit verandert er voor het verkeer",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdzVxVW5wU09NeWktbUFiZWRBSXZNc2hWY19TX0d1MGo0NWk0UUtHaU55NEp4d1IzQWNBR2NUeG5wNm1qN1BCQWZKZzlUbHBqZTJCSDZoMVJtWXhuYW11SWhuUUctNGMyaVM0MHZpclFELUFVVTl3RzdlZkQxNFdxR0VZM2wxWVZJNFdxbUNxTklQb2dDUXlCRVdodlRndjBleUdtM29NaHhXMnkzVUFqOXFhd1RCUFdseFZOd3RWSmdBcXluR0Fxa0Y0MUYxZDBnMGw0OGxfRDNlZWs?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T16:56:19.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
    {
     "titel": "Roosendaal gaat zaterdagmarkt op de Nieuwe Markt een jaar lang op twee proefplekken uitproberen",
     "normalized": "roosendaal gaat zaterdagmarkt op de nieuwe markt een jaar lang op twee proefplekken uitproberen",
@@ -2973,7 +2964,7 @@
    {
     "titel": "Roosendaal test in 2027 twee locaties voor de zaterdagmarkt op Nieuwe Markt",
     "normalized": "roosendaal test in 2027 twee locaties voor de zaterdagmarkt op nieuwe markt",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUDVrVld6UkwtbVlqRmNodUQtRUFEOG5Nb1I3cndiTHo0eHhLYnhpTzNrY3BBUjZ3LTJpWUpfTWVaR0xtOHhxVlNVZl9xU0thNVQxWGpqbFd4anBwMU56ODJ3NzRXNXBQSkNXSVdIeFlJQ1Vzd3czX2dqSEtvc1dGLUk2dnhqTTRTLUdEZGtobzM2dWVOSVE0Z3JILU14elhPVUh3LXRubGhiM1hOanphTw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRlU1LWRYUkk0UmZrd3BhVGVfQUVRYnNDcVJxMmRPc0stTEh2MWZRdHJzWkNmeFFBTkVFY1ZweDE4eEhrY1JkMkN4RDhIbHE1cThrRjBOVnJIQUdFbU53UklrdUNhc2hmQjhHZElZMl8ydEVHWTVnN0NQeE9QU1NBbUtXQldVdEU4NktJRjRMc3MxWTQzN3Z1M2tZYnNPX2xNSVhOOEdRcFdTX2pCQlhKQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T16:54:00.000Z",
     "bron": "Google Nieuws",
@@ -3012,6 +3003,15 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSXBsYzdIZVR6VFhOS3RUWEFiNEZmRmdORW5xQ01jb2M4bTQwR1lFNmw5VlpMbVZCUEhXeXJzVHpHdThUem1nWHF2anBIYVVocnU4TGVKSkEtNUpaVjRWUTUybHRLbFA2T0trV3VicWNwcGFBMHIwVnZmWkU1VzhQSlhiaTd5Ql9FVmxTbHBHdnlmdE51WVliRzdjbDJzbjlNdjlYWlVPam8tZHVQbE9VdjJRYlpyN0JzQlAxcTNqSEFLYzcxTnE4RUpTNA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T11:34:03.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Van fabriekshal naar appartementencomplex: bedrijventerreinen worden steeds vaker woonwijken",
+    "normalized": "van fabriekshal naar appartementencomplex bedrijventerreinen worden steeds vaker woonwijken",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSDZTU2dRQzdiWGNmNnlnWldlWE5CaWZfb3hYWHpuajI4bEtEdzdhcEZ4dFhKNjZwc1FyWVg3eUZvU0RZaWVnVmJCRTg3Zk0yWkd4VjhKdWFKcWkteWpkN2hGb3pnWlg5SVNaZHlJQ3NLOWpFbUNuRlRfem9MdEZCb2pzOV82T25OLUVQT19Ma0hCb0hZMUd1R1VoWTFHWnZCRTk4dHF3S3V1dXJnbkhnRGNxQ2diZ2E0bVhHM3ExTzNMb3dBeEpaU1gtbC1SM2hpTy1Z?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T10:58:26.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3088,9 +3088,18 @@
     "foto": ""
    },
    {
+    "titel": "Annika Smeulders wordt interim-bestuurder bij Bravis ziekenhuis",
+    "normalized": "annika smeulders wordt interim bestuurder bij bravis ziekenhuis",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEFDWC1maHdYX210aVZ3NEszclJfbF82UnFmR0Z2Y2dKTVg2SzlhUDJUQnNxVEZqMGJabUxqSmxnYzdHWGpUMlVvU3V6NmhIZkp1cUJFbkREY044Z1dCUDdLQVU5MVp2UjhBYmFOYmdKMmRqNjdURGM5cXAtdklUTGYzV3owWGs4UFF4US1abFN3Vy1QVnVvOG5obHNYOEgtWEFPRDdfSy1MSFpVMDYyNHVB?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-22T14:22:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Roosendaal moet dé skatestad van Brabant worden: ‘We wilden het klein houden, maar dat is niet gelukt’",
     "normalized": "roosendaal moet de skatestad van brabant worden we wilden het klein houden maar dat is niet gelukt",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPalZOa2V0cldEMDJhMUhqcWY1MGtMZlNQdURnSmxvel9rb0xhamVuWUJUQUdxTGQ0R0M2T0xkQVJGa0FuZXRFaDlmNEJLQ19Wck4xMWprZU5ZNTQtME1oYlRlSGhFazdBR09WTXlzbF9Sa0ZOSmtlVV9RUGFTTXcxSXpWWnFzeE96c082Z3pXRWVVZFpNNFd4cTJrMFFYZXBwcG0wdGtka0xTYzhqeVBXdl9zMEpjNkcwM3ZxSjVmamZkMGRnVld0N0NhSWFJTWc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRl9xWjlJSFBvRGQ1X1hBeFB6T09GTXYtc2tJYjFJU25qOFliVjZscEJWOGpxQ1Eya01OZ1lHSnBVOXZXeklJaE9VOW5IYW9Ic0xGQ2VXeHJ4b0owM1VuRmwwRUxXYjEtZkJVRUtnbkZyOFVic2dhMUtjb0NUNFdhdjFvalYyQV83T2dDa3RfLWRONEVvYVV4T1JiSmcybTVXMlA4XzVJYUQ4emtCem5vTWhQTzJpaUM2eUU0Z19wUnZsYjQ0cExValhJbU5Rc1VHM0JlZ2pEeG02VkE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T12:04:00.000Z",
     "bron": "Google Nieuws",
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOUZyZW9OazJHck1EX2x4QmpsTzJETC10dC1RTDNiSzZCYVhGb2Y3aGJFRE9lc2hzTFRpTDJSUXBUeThVTnJTUVZaM2ExT0xxSjlYcnkyZlMwM2xxRHd6dFFEN0V5S0kxajFGVFU5YmVVOUZCS3ZJdEhlVjNNclNkT2ZFT2hBMVhxTHZPUlpjS2NBSWRLNkllZzdFV3lmU2dVYndneVJrUFhZWGM?oc=5",
     "samenvatting": "",
     "datum": "2026-12-21T22:12:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Nepbankmedewerker steelt bankpas en koopt drie iPhones met pas van Oudenbosschenaar",
-    "normalized": "nepbankmedewerker steelt bankpas en koopt drie iphones met pas van oudenbosschenaar",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSWw4SlJYYTk0aUpDY1N2Q3h4YkdaTEp4VTJOODNjRURkNTBoOUhvcVFqaGRySnE4UVVtNGpuaENQX3VhdlJkMzVtZWRLUWlpQVJWblpJdExZRW5BWHdrRTVUT3kxREs0azlPR3JfMHhvZklhVnVlRU82SEQ5RTc4cWhTM1JWRlJobl9GYUVNN0xIdDlnb3A5TTZubFdldzJwbEV1NFdOZGtQc0N0aVJKY1RDRUVxbWhiSnEwLWo4U0ZXQVhRd2tN?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-21T19:00:54.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
