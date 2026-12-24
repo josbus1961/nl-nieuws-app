@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-24T17:13:47.665Z",
+ "gegenereerd": "2026-12-24T17:39:21.443Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Minivariant carbidschieten populair, maar oogartsen waarschuwen",
+    "normalized": "minivariant carbidschieten populair maar oogartsen waarschuwen",
+    "link": "https://www.rtl.nl/nieuws/video/video/84102ca7-c760-48d9-a9a4-aa3fa9c52f8b/minivariant-carbidschieten-populair-maar",
+    "samenvatting": "Carbidschieten wordt steeds populairder. Oogartsen vrezen dat daardoor deze jaarwisseling meer mensen oogletsel oplopen. Ook bij de minivariant is oppassen geblazen.",
+    "datum": "2026-12-24T17:37:25.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=84102ca7-c760-48d9-a9a4-aa3fa9c52f8b"
+   },
+   {
+    "titel": "Australië krijgt ondanks hittegolf mogelijk eerste witte Kerst in twintig jaar",
+    "normalized": "australie krijgt ondanks hittegolf mogelijk eerste witte kerst in twintig jaar",
+    "link": "https://www.nu.nl/buitenland/6420936/australie-krijgt-ondanks-hittegolf-mogelijk-eerste-witte-kerst-in-twintig-jaar.html",
+    "samenvatting": "Het zuidoosten van Australië krijgt mogelijk voor het eerst in twintig jaar een witte Kerst. In Australië is het momenteel zomer en was er enkele dagen geleden nog sprake van een hittegolf. Toch is er donderdag sneeuw gevallen.",
+    "datum": "2026-12-24T17:34:14.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/nhtxo1uasqo6_sqr256/42/0/157/157/australie-krijgt-ondanks-hittegolf-mogelijk-eerste-witte-kerst-in-twintig-jaar.jpg"
+   },
    {
     "titel": "Oekraïners zoeken troost in muziek tijdens kerstbestand",
     "normalized": "oekrainers zoeken troost in muziek tijdens kerstbestand",
@@ -254,24 +272,6 @@
     "datum": "2026-12-24T14:48:55.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/24/Splitscreen%202025%20%281%29%20%2813%29.jpg?itok=1ivULN1Q&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=2000&amp;cropHeight=1125&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Zeker negentien doden door aanslag op begrafenis in Pakistan",
-    "normalized": "zeker negentien doden door aanslag op begrafenis in pakistan",
-    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672435/aanslag-pakistan-doden-negentien-begrafenis",
-    "samenvatting": "Bij een vermoedelijke zelfmoordaanslag op een begrafenis in Pakistan zijn zeker negentien mensen om het leven gekomen. Er raakten ook meer dan twaalf mensen gewond, meldt persbureau Reuters op basis van de lokale politie.",
-    "datum": "2026-12-24T14:41:42.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/24/ANP-579509872.jpg?itok=Jf0Kr-Bx&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Ghaith (6) komt uit Gaza naar Nederland: zo verloopt zijn evacuatie",
-    "normalized": "ghaith 6 komt uit gaza naar nederland zo verloopt zijn evacuatie",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5672368/hoe-komt-ghaith-naar-nederland",
-    "samenvatting": "De rechtbank heeft gisteren bepaald dat de Nederlandse overheid het doodzieke jongetje Ghaith (6) uit Gaza naar Nederland moet halen, zodat hij een operatie kan ondergaan die zijn leven kan redden. Hoe verloopt zijn evacuatie? Hoe komt hij naar Nederland? En maakt hij eigenlijk kans om te mogen blij",
-    "datum": "2026-12-24T14:34:57.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/23/gaza.jpg?itok=ZStv4YzA&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Australië krijgt ondanks hittegolf mogelijk eerste witte Kerst in twintig jaar",
+    "normalized": "australie krijgt ondanks hittegolf mogelijk eerste witte kerst in twintig jaar",
+    "link": "https://www.nu.nl/buitenland/6420936/australie-krijgt-ondanks-hittegolf-mogelijk-eerste-witte-kerst-in-twintig-jaar.html",
+    "samenvatting": "Het zuidoosten van Australië krijgt mogelijk voor het eerst in twintig jaar een witte Kerst. In Australië is het momenteel zomer en was er enkele dagen geleden nog sprake van een hittegolf. Toch is er donderdag sneeuw gevallen.",
+    "datum": "2026-12-24T17:34:14.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/nhtxo1uasqo6_sqr256/42/0/157/157/australie-krijgt-ondanks-hittegolf-mogelijk-eerste-witte-kerst-in-twintig-jaar.jpg"
+   },
+   {
     "titel": "Astronauten 'aan de wandel' om kapotte pomp van ruimtestation ISS te repareren",
     "normalized": "astronauten aan de wandel om kapotte pomp van ruimtestation iss te repareren",
     "link": "https://nos.nl/l/2645259",
@@ -566,19 +575,19 @@
     "foto": "https://images.cdn.nos.nl/3/A/K/V/S/s/M1cPygw71bfkTJAaUbKvGdNfcerWQUWuzsza25L/1289x181x2192x1233-1024x576.webp"
    },
    {
-    "titel": "Oekraïne beschuldigt Rusland direct van schenden kerstbestand en gaat beelden delen met VS",
-    "normalized": "oekraine beschuldigt rusland direct van schenden kerstbestand en gaat beelden delen met vs",
-    "link": "https://www.nu.nl/spanningen-oekraine/6420922/oekraine-beschuldigt-rusland-direct-van-schenden-kerstbestand-en-gaat-beelden-delen-met-vs.html",
+    "titel": "Oekraïne beschuldigt Rusland van schenden kerstbestand en toont VS beelden",
+    "normalized": "oekraine beschuldigt rusland van schenden kerstbestand en toont vs beelden",
+    "link": "https://www.nu.nl/spanningen-oekraine/6420922/oekraine-beschuldigt-rusland-van-schenden-kerstbestand-en-toont-vs-beelden.html",
     "samenvatting": "Zowel Rusland als Oekraïne beschuldigt de ander donderdag van het schenden van het kerstbestand. Volgens de Oekraïense president Volodymyr Zelensky heeft het Russische leger aanvallen uitgevoerd met kleine drones en artilleriegranaten. Daarbij zouden doden en gewonden zijn gevallen. Rusland beschuld",
     "datum": "2026-12-24T13:10:24.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/cjuxgm5ae07o_sqr256/173/1/682/682/oekraine-beschuldigt-rusland-direct-van-schenden-kerstbestand-en-gaat-beelden-delen-met-vs.jpg"
+    "foto": "https://images.nu.nl/m/cjuxgm5ae07o_sqr256/173/1/682/682/oekraine-beschuldigt-rusland-van-schenden-kerstbestand-en-toont-vs-beelden.jpg"
    },
    {
     "titel": "'Scheiding van de eeuw' afgerond: Zuid-Koreaanse krijgt 660 miljoen euro van ex",
     "normalized": "scheiding van de eeuw afgerond zuid koreaanse krijgt 660 miljoen euro van ex",
     "link": "https://www.nu.nl/buitenland/6420876/scheiding-van-de-eeuw-afgerond-zuid-koreaanse-krijgt-660-miljoen-euro-van-ex.html",
-    "samenvatting": "Een uitspraak van het Zuid-Koreaanse hooggerechtshof heeft een einde gemaakt aan een scheidingszaak die negen jaar duurde. De topman van een multinational bedroog zijn ex-vrouw en bleek een kind te hebben met zijn minnares. Hij moet omgerekend 660 miljoen euro betalen.",
+    "samenvatting": "Een uitspraak van het Zuid-Koreaanse hooggerechtshof heeft een einde gemaakt aan een scheidingszaak die negen jaar duurde. De topman van een multinational bedroog zijn toenmalige vrouw en bleek een kind te hebben met zijn minnares. Hij moet omgerekend 660 miljoen euro betalen.",
     "datum": "2026-12-24T13:04:25.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/k18xcdiauw35_sqr256/908/0/2723/2723/scheiding-van-de-eeuw-afgerond-zuid-koreaanse-krijgt-660-miljoen-euro-van-ex.jpg"
@@ -807,15 +816,6 @@
     "datum": "2026-12-23T18:24:59.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/ms7x8ekajmqi_sqr256/607/0/2766/2766/zware-winterstorm-teistert-miljoenen-amerikanen-in-aanloop-naar-kerst.jpg"
-   },
-   {
-    "titel": "Hongkongse activist Jimmy Lai (79) opgenomen in het ziekenhuis",
-    "normalized": "hongkongse activist jimmy lai 79 opgenomen in het ziekenhuis",
-    "link": "https://www.nu.nl/buitenland/6420841/hongkongse-activist-jimmy-lai-79-opgenomen-in-het-ziekenhuis.html",
-    "samenvatting": "De Hongkongse activist Jimmy Lai is opgenomen in het ziekenhuis. De 79-jarige Lai werd bekend door zijn strijd voor democratie en zit momenteel een twintigjarige gevangenisstraf uit. Verschillende westerse landen hebben opgeroepen tot zijn vrijlating.",
-    "datum": "2026-12-23T18:06:11.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/48vxd9waea5a_sqr256/472/0/3835/3835/hongkongse-activist-jimmy-lai-79-opgenomen-in-het-ziekenhuis.jpg"
    }
   ],
   "politiek": [
@@ -2490,6 +2490,15 @@
     "foto": ""
    },
    {
+    "titel": "Minder armoede, vaker een (bij)baan: zo gaat het met de kinderen in Borsele",
+    "normalized": "minder armoede vaker een bij baan zo gaat het met de kinderen in borsele",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRENPTGpqS2VJeEM2V09hUFVJLVA5NmFrSk1UNVpEaVRMQ3BqOFliNUdCOHcwYURBNkN6bE0xMGl2OVh5QWNvVGNVbVJwaWJmRUlkT21oVkp0cFdqeVNPejZOalZGLWxpdVdZNFdHdXNUaEJzOUQyZ3pUbWZUS256c2pIZXNVNXFQRkpuckhwQjh3Mk90R2c4NldocC00cmhkb25LTXdZVUhyaHJCNHc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T13:59:48.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Rijk neemt meerderheid kerncentrale Borssele over",
     "normalized": "rijk neemt meerderheid kerncentrale borssele over",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGUzdTVpSlRIdDNMeUFpcEE0dnNrNW5aM2Zac04zYVpveU9kNnQtRDY4TWNKeEF3TURSeUFtYVpTMjFIcUxtV2RUZ21JemlxZXZ6R2VVcVZORGJjeWtWTUNoX3liU213Rm84TVZpRjU3aHdoYm5rSzE5eHk5MDd5TktkUm1JU3IzVVNNeEd3SFk3U0d2elZSZnN4MkZ5OW0zcHc?oc=5",
@@ -2508,11 +2517,11 @@
     "foto": ""
    },
    {
-    "titel": "Aantal leegstaande huizen in Borsele neemt iets toe",
-    "normalized": "aantal leegstaande huizen in borsele neemt iets toe",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGtxVi02X2JHSXdieVAxUTFNOW5TR1BBRy0wTzBLT004UXhmcG9BZ2FNQ2tiRzAycVl2aVlyOVJVWldvYUVrelRYWEFpZ250OHpqVjktNFBDaU9tZXFMZmhjbmtoTDByTmdkRDJ2cTMxVVhUUFl4d3dwWi1ldEZEZmVsTkRyQmdFMHljdlhvODJGcVFs?oc=5",
+    "titel": "Aantal leegstaande woningen in Borsele neemt iets toe",
+    "normalized": "aantal leegstaande woningen in borsele neemt iets toe",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUlR3X1BONGlrbERGekdvR29naFNielhydUZhSTF1WkVRREtRQlA4akJnSTdjMUVjRmRvYnlkRGdwNmRJX29DS1BRVE5OcGM3ZVVCUjgxME00OWI4SGFiUjVJemRhbGhDR2ppQkZjakJkMTl5ZnA0eEhzS05IZEZpeHpzeVQxQnROZHhWcC1FZEMyTFU?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-20T07:30:00.000Z",
+    "datum": "2026-12-20T09:24:22.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2528,7 +2537,7 @@
    {
     "titel": "Stroomnet in Borsele is rond etenstijd 61 procent drukker dan gemiddeld: zo piekt het in jouw buurt",
     "normalized": "stroomnet in borsele is rond etenstijd 61 procent drukker dan gemiddeld zo piekt het in jouw buurt",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUzRINE04TkR5ZlZIbF9oemhLNFRFbk11bFBXeWtIUUo3cVhheG50M1hqdEhwUFJaeU5tLXBmanQ3U1YtSi1YOTdXc3JrMnhmR2Mwcmwxb2UxQmFGVkNTUVd4WWxxbUJYbDFKZlljLVpPOGdxbm82X2piSUxzNGdWbWxod1VjVlhCRWdmSUpBNFZ4TER0RWRLVVFlU1VkM3lJUXpxY0tHTm9mQWlrbmFZd1JpdkJiZ3BRWXZCYkdZTFZ4eFNsaS04TXZtckFmeVk?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeFlyRzcxUHAxeW1iOFRwNVhqQnVWdXhOMVB3WGtVVzJIQk5Tc1dNNkJfNnM1QWtlVHRkSEh4cjhKVU9kZHJSWDRFbUNPbG1zWnBVYVB5SWZVMFlwQ2k4MFBkSjF1dUxzTHlBNW1Nd09wWExxaFdfM1N0NGU3THVBeXFva3c5UWk0XzJ5d1pFT3JjdzktVS1MWU05VVpvWTBSR09BNXVtdF9ja3NnNDBvek1tYXRxWmZXeEI4bVFGSGtjOUhQUC1YaHotZDd5RlM5?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T16:34:00.000Z",
     "bron": "Google Nieuws",
@@ -2643,18 +2652,18 @@
     "foto": ""
    },
    {
-    "titel": "Diamanten huwelijk in Borsele",
-    "normalized": "diamanten huwelijk in borsele",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk9uSFVnTVBPZ1NDTEJraDhsSXAwZ2sxZkN1NF9WMDl2S3VjOTNGR1M4elFSbDc3SjVJY0NXUmd1SXhzcmM3R3ZueU1xeUVyelF0YlpTLXVVYXJzRnh2Y2RKdVA2bDBhWVJNOTdlNGpCek5aTW1qa3pTbk0xWVJrTWZBWHJzbUk?oc=5",
+    "titel": "Borsele schrapt adviesrecht over noodopvang Heinkenszand en maakt verlenging sneller mogelijk",
+    "normalized": "borsele schrapt adviesrecht over noodopvang heinkenszand en maakt verlenging sneller mogelijk",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMkdodTZZemlTN1pMNC1TbkhIM0xCS3NUQUZoYjJEWlVGelZ5UkM4S1I3RVB1QWRGbzlLRG5uRE5WNW4xb29Cc2FJTHM3V3R6WWUtOUR1WkFIajNoTDZXbEpBWmVlQmNaVm1LM2JfdHlfUkdPOVJmcHZZMU9rN2NlUURYR1lTTmd1ZnVUZmx5ZE4wS3piZlVkb2otUnRCeGFVZTNaMWdnYVZOTVU3TlNmUTF5X21HMWx1QzhIYnQxWWhyT3MtbmFNQm9R?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Borsele schrapt adviesrecht over noodopvang Heinkenszand en maakt verlenging sneller mogelijk",
-    "normalized": "borsele schrapt adviesrecht over noodopvang heinkenszand en maakt verlenging sneller mogelijk",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMkdodTZZemlTN1pMNC1TbkhIM0xCS3NUQUZoYjJEWlVGelZ5UkM4S1I3RVB1QWRGbzlLRG5uRE5WNW4xb29Cc2FJTHM3V3R6WWUtOUR1WkFIajNoTDZXbEpBWmVlQmNaVm1LM2JfdHlfUkdPOVJmcHZZMU9rN2NlUURYR1lTTmd1ZnVUZmx5ZE4wS3piZlVkb2otUnRCeGFVZTNaMWdnYVZOTVU3TlNmUTF5X21HMWx1QzhIYnQxWWhyT3MtbmFNQm9R?oc=5",
+    "titel": "Diamanten huwelijk in Borsele",
+    "normalized": "diamanten huwelijk in borsele",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk9uSFVnTVBPZ1NDTEJraDhsSXAwZ2sxZkN1NF9WMDl2S3VjOTNGR1M4elFSbDc3SjVJY0NXUmd1SXhzcmM3R3ZueU1xeUVyelF0YlpTLXVVYXJzRnh2Y2RKdVA2bDBhWVJNOTdlNGpCek5aTW1qa3pTbk0xWVJrTWZBWHJzbUk?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ3lqczNsX0tyejBiNWNXZUJrX3J5VE1BaHd6M1Z1NmszMDVERndQRWZUZWJqckhYSGkwbWJJNEdSUlhDWHcxUmZRRVhIVnJybWFYb1VNa3prY2pRMnAwVEptaEZiOXJYQ3Zob041TUh4Z1l0dTdkay1WSFozWmVsVGYtU3EtV3dJTnZWNTl2bWpBbUtLaml4NVpOSjZSRlY0R2RpSkZB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Humanitas Zeeland zoekt gastgezinnen voor vakantieweek",
-    "normalized": "humanitas zeeland zoekt gastgezinnen voor vakantieweek",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaElDMnREMTZzYVRoSG5LRjRmSzJmYmVkTEJEaEFrN2hKNEIxeHNGQlFTVEZxaUdWN0o0bkRaNV9aWTMxZXF0REtoUjVvRzJyOHpzZHp0VEJOYXcwenJXUk0yQmE5b09XbUItQVB0Z1A2WnJIUkNhQWUyLThOallDVXpTT1pBd0Jzb0l3QWRQOC1seDlrWkMwRG1nT0ZiREhGWS1Hc20xYjM?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-10T11:44:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3007,15 +3007,6 @@
     "foto": ""
    },
    {
-    "titel": "Speurtocht in de bieb | Jij &amp; Ik",
-    "normalized": "speurtocht in de bieb jij amp ik",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2U5aGRMUUNiNTFaVlBWYXRyS1M1TktubjN1OGNQaTJ0TzJpN1BvaDhYT19PanVMZEtCYmRlaHVMRDduMmwtckRCWERSbWE5STdSTEFWODdhNEFWUERSSnhST0E5U28xeUZrQmo5SEpraVZSLXUzTmZLTlZaWTFWRUkwWXRnc2Z0M0ttQjNlUm1EZ0VEU1BxZDZkOE8?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T12:02:25.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Objectvergunning voor betonblok en truss in Roosendaal",
     "normalized": "objectvergunning voor betonblok en truss in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRTBTSXhpeHQ2alF1VzBRU1E4bzJYNTIzaUczVTJ2NzhXaTZBRTk0VmstS051RlI4T1VlenBfdGdOaFB4UXZZbXI5ZERMaE9ITUQ4MTJFOUxtMUpON05CQ0NWUkY1RFI0M0NWeDRiWGpFUTEtY0NVbjVRNGNZQUJGLXl6dFd5QnJvUTR3ZEJHRWlwOC1YVzlYT053WVJCWnc?oc=5",
@@ -3115,15 +3106,6 @@
     "foto": ""
    },
    {
-    "titel": "Afgelopen week 24 meldingen van de gemeente over sloop en verkeer in Roosendaal",
-    "normalized": "afgelopen week 24 meldingen van de gemeente over sloop en verkeer in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZHhhOFJYTU54Z0NWZFZodGcyVEJCVU1LbEw5VjFvWWRtY1BjVnZGdWZvSzRRcnlrQ2plV25vaEd0UWg4bTlURnN3U0RIQ0JNN2FQb3pVY3U2XzJqQzNscDhQM1dyRHVsQkVtYThQWGdWOXAyZzh0SkxHUk13cF9mSldFNWRqTmlvaDlWT0thRHUtbVNNQmZTNVN2cVhiQkVXT2t4TE1LNFlwVWRXeXhubVpFR09KQ29SZV9hRlk1X0FIQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T10:04:32.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Roosendaal wijzigt regels over mandaten en bevoegdheden",
     "normalized": "roosendaal wijzigt regels over mandaten en bevoegdheden",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVWl4czU3UndveTdENEtqTWE0NGFua0FGYnE4V2NaRGVnYXpEYUVJQmFlZm5ZRjg0RG51LWwzcUhDZ1ZDY29Sb2xtS2lOb2dJb0JSNkE2VjNoRXJaRVBDbmkydURJeUw5bzZKOTJIWUJpaHZPYmxXUWpqcHhKcE9hNm1xZmQ5OC0zVXl2bzJ2U2tqclNhVFlBaWJjM0h5dnlN?oc=5",
@@ -3217,6 +3199,24 @@
     "titel": "Roosendaal stelt tarieven voor marktgeld in 2027 vast",
     "normalized": "roosendaal stelt tarieven voor marktgeld in 2027 vast",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM3l5b28yT0xhMmxwNW45cWZqNFlJVXVncUx5Uk5VcnFpdmo5QzhjUDNyLVV4dXA1UndkaW9Lb3luX0FCMjdYRE5TVTlKQ29FN3dkazVFdDlMVEFZS282N1paRXlVZlI3Nk1JZEZtWWZrNmxhY2hWeDVSNFcyRGpnTnZFaFl5aFdJNTNQQ2hVMHJnellTbk5ISld2d2hEdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-22T08:55:04.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Roosendaal stelt tarieven onroerendezaakbelasting voor 2027 vast",
+    "normalized": "roosendaal stelt tarieven onroerendezaakbelasting voor 2027 vast",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOG5SQmxXQ0JseU5iZjI0emhXU0w1OHR1eGEzLVNNT1hzamtRQjlMN3NmRlhOZWlUei1lbWJLQ2ZfQVVxVGtuYVFxN3dIOFIyLWFlbU5xMEhBNmgzTVVhUDhoY1RxejZ5ZHM3dWxjYk5FaUVpeHdERmJJSTlEeHViV3ExbFhvR2Z5NkRMd19rWHc2eEZZYnpySzZYZnVjSEYwUE1ncVE2OHB6M2dX?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-22T08:55:04.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Roosendaal stelt nieuwe regels voor kwijtschelding vast",
+    "normalized": "roosendaal stelt nieuwe regels voor kwijtschelding vast",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdW03VjFxZmFXV0J0SWhXa294TzItZGVWT0YwXzN3LTRoM0U4RW1RN2xlR184T0NDczRwcDZ3S29sMGJnWUkwQmNfa0k2SVdXTlhFR19mZEdYUmRlZTRoSG13VmFOM3hWaUloa0plYTdaSU9CY1hzWUlQNk5abjRHc2RycXl3bWhwREJWLTU3M0lJLWVyV1dXeDN6WlY3S3gy?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T08:55:04.000Z",
     "bron": "Google Nieuws",
