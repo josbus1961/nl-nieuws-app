@@ -1,8 +1,53 @@
 {
- "gegenereerd": "2026-12-24T19:20:59.815Z",
+ "gegenereerd": "2026-12-24T19:46:23.628Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Spaanse koning bedankt hulpverleners op kerstavond voor inzet",
+    "normalized": "spaanse koning bedankt hulpverleners op kerstavond voor inzet",
+    "link": "https://www.rtl.nl/boulevard/entertainment/artikel/5672485/spaanse-koning-bedankt-hulpverleners-op-kerstavond-voor",
+    "samenvatting": "Koning Felipe heeft donderdag op kerstavond de rol en het belang van hulpdiensten en hulpverleners benadrukt. De Spaanse vorst sprak zijn dankbaarheid uit in een statement op sociale media. \"Deze avond is een moment om samen te zijn met onze dierbaren, maar ook om stil te staan bij degenen die ervoo",
+    "datum": "2026-12-24T19:44:11.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP241226141-1.jpg?itok=jW3h2tEV&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Zes doden door blikseminslag tijdens voetbalwedstrijd in Zuid-Afrika",
+    "normalized": "zes doden door blikseminslag tijdens voetbalwedstrijd in zuid afrika",
+    "link": "https://nos.nl/l/2645276",
+    "samenvatting": "In Zuid-Afrika zijn zes doden gevallen door een blikseminslag tijdens een voetbalwedstrijd. Zeker tien mensen raakten gewond bij het sportevenement in Raphahlelo, een dorp in het uiterste noordoosten van het land. De autoriteiten melden dat in een verklaring. Meerdere amateurvoetballers werden dodel",
+    "datum": "2026-12-24T19:32:28.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/2/M/W/H/p/d35CbLyWT7cRMgVstY9HWMNqQ5Bqi75wiF6oM2k/2x70x3776x2124-1024x576.webp"
+   },
+   {
+    "titel": "Rik de Jong draait door en Nina Sanders ontdekt halfbroer in GTST",
+    "normalized": "rik de jong draait door en nina sanders ontdekt halfbroer in gtst",
+    "link": "https://www.rtl.nl/boulevard/artikel/5671807/rik-de-jong-aanrijding-shanti-vening-gtst",
+    "samenvatting": "Het is kerstavond, maar in Meerdijk staat dat niet garant voor gezelligheid. Terwijl Rik de Jong (Ferri Somogyi, 53) zich laat meeslepen door zijn emoties in 'Goede Tijden, Slechte Tijden, wordt Shanti Vening (Jolijn Henneman, 35) daar bijna het slachtoffer van. Ook krijgt de familie Sanders er een ",
+    "datum": "2026-12-24T19:30:19.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/21/gttst.jpg?itok=P6sP7fOA&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1200&amp;cropHeight=675&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Met een politieke campagne wil China de Ryukyu-eilanden wegtrekken bij Japan",
+    "normalized": "met een politieke campagne wil china de ryukyu eilanden wegtrekken bij japan",
+    "link": "https://nos.nl/l/2645274",
+    "samenvatting": "Nu de relatie met Japan verslechtert, wordt in China steeds openlijker de vraag gesteld of de Ryukyu-eilanden wel bij Japan horen. Sommigen pleiten voor onafhankelijkheid van de strategisch gelegen eilandengroep in de Oost-Chinese Zee. Met tienduizenden Amerikaanse soldaten op hun eilanden en China ",
+    "datum": "2026-12-24T19:25:55.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/3/u/a/G/8/vvLpXWznxxyEGRfWBS3sijS8MijrZohJ2DSKE78/0x0x1920x1080-1024x576.webp"
+   },
+   {
+    "titel": "NASA doet mee aan kerstgedachte met foto van 'kerstboomsterrenstelsel'",
+    "normalized": "nasa doet mee aan kerstgedachte met foto van kerstboomsterrenstelsel",
+    "link": "https://www.nu.nl/wetenschap/6420946/nasa-doet-mee-aan-kerstgedachte-met-foto-van-kerstboomsterrenstelsel.html",
+    "samenvatting": "NASA heeft op Kerstavond een foto gedeeld van een cluster sterren die samen de vorm van een kerstboom aannemen. De sterren staan op zo'n 2.500 lichtjaar van de aarde.",
+    "datum": "2026-12-24T19:18:18.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/b5qx3dxalmfo_sqr256/0/25/862/862/nasa-doet-mee-aan-kerstgedachte-met-foto-van-kerstboomsterrenstelsel.jpg"
+   },
    {
     "titel": "Vogelaars in de ban van zeldzame vogel in Breukelen: 'Daar móét ik heen'",
     "normalized": "vogelaars in de ban van zeldzame vogel in breukelen daar moet ik heen",
@@ -22,22 +67,31 @@
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=5411767c-e7d2-40fc-b996-501355cef7c3"
    },
    {
-    "titel": "Donald Trump gaat wetten over chipbeperkingen die ASML kunnen raken ondertekenen",
-    "normalized": "donald trump gaat wetten over chipbeperkingen die asml kunnen raken ondertekenen",
-    "link": "https://www.nu.nl/verkiezingen-vs/6420948/donald-trump-gaat-wetten-over-chipbeperkingen-die-asml-kunnen-raken-ondertekenen.html",
+    "titel": "Trump gaat wetten ondertekenen over chipbeperkingen die ASML kunnen raken",
+    "normalized": "trump gaat wetten ondertekenen over chipbeperkingen die asml kunnen raken",
+    "link": "https://www.nu.nl/verkiezingen-vs/6420948/trump-gaat-wetten-ondertekenen-over-chipbeperkingen-die-asml-kunnen-raken.html",
     "samenvatting": "De Amerikaanse president Donald Trump gaat de verschillende wetten om de export van chips te beperken, waaronder de zogenoemde MATCH Act, ondertekenen. Trump liet eerder weten dat hij nog niet wist of hij de aangenomen wet ging ondertekenen.",
     "datum": "2026-12-24T18:58:19.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/fj9xl0sa59tk_sqr256/117/0/3744/3744/donald-trump-gaat-wetten-over-chipbeperkingen-die-asml-kunnen-raken-ondertekenen.jpg"
+    "foto": "https://images.nu.nl/m/fj9xl0sa59tk_sqr256/117/0/3744/3744/trump-gaat-wetten-ondertekenen-over-chipbeperkingen-die-asml-kunnen-raken.jpg"
    },
    {
-    "titel": "Trump twijfelde nog, maar gaat toch 'anti-ASML wet' ondertekenen",
-    "normalized": "trump twijfelde nog maar gaat toch anti asml wet ondertekenen",
+    "titel": "Trump gaat wet ondertekenen die ASML hard kan raken",
+    "normalized": "trump gaat wet ondertekenen die asml hard kan raken",
     "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672475/trump-gaat-chipwetten-die-asml-kunnen-raken-ondertekenen",
     "samenvatting": "President Donald Trump gaat de verschillende wetten om de export van chips te beperken, waaronder de zogenoemde Match Act, ondertekenen. De wet heeft waarschijnlijk grote gevolgen voor de Nederlandse chipmachinemaker ASML.",
     "datum": "2026-12-24T18:56:26.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/24/ANP-579489274%20%281%29.jpg?itok=aytcrAWt&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Video | Radio-dj’s uit hun dak na bekendmaking recordbedrag Serious Request",
+    "normalized": "video radio dj s uit hun dak na bekendmaking recordbedrag serious request",
+    "link": "https://www.nu.nl/333550/video/radio-djs-uit-hun-dak-na-bekendmaking-nieuw-recordbedrag-serious-request.html",
+    "samenvatting": "",
+    "datum": "2026-12-24T18:54:00.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/cjjx0c1ajdui_sqr256/773/55/1025/1025/radio-djs-uit-hun-dak-na-bekendmaking-nieuw-recordbedrag-serious-request.jpg"
    },
    {
     "titel": "Harry Potter-acteurs vullen grote schoenen en waken over jonge collega's",
@@ -55,7 +109,7 @@
     "samenvatting": "3FM Serious Request heeft dit jaar een recordbedrag opgehaald. In het Glazen Huis in Arnhem is in totaal 18.647.121 euro ingezameld voor de Nederlandse Brandwonden Stichting. Dat is ruim 200.000 euro meer dan het record van vorig jaar.",
     "datum": "2026-12-24T18:34:30.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/aelxheaar6df_sqr256/1607/0/5464/5464/serious-request-haalt-recordbedrag-op-na-enorme-eindsprint-op-kerstavond.jpg"
+    "foto": "https://images.nu.nl/m/h17xw3tacuzr_sqr256/1157/299/3591/3591/serious-request-haalt-recordbedrag-op-na-enorme-eindsprint-op-kerstavond.jpg"
    },
    {
     "titel": "3FM Serious Request breekt opnieuw record: 18,6 miljoen voor Brandwonden Stichting",
@@ -64,7 +118,7 @@
     "samenvatting": "Opnieuw heeft Nederland massaal gedoneerd aan geldinzamelingsactie Serious Request . Het recordbedrag van vorig jaar is namelijk alweer gebroken. Op de Markt in Arnhem werd zojuist de eindstand onthuld: 18.647.121 euro. Van 18 tot en met 24 december maakten de 3FM-dj's Barend van Deelen (PowNed), Ne",
     "datum": "2026-12-24T18:33:52.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/C/a/X/S/G/FVnoKBQHEwaxZnzvgY3QTwLcxzhtHyoL2N3skcQ/8x194x3984x2241-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/3/2/E/A/1/V/PjXWvvsQMYLQAM1F3Zd63zh9b65PJFF4K3VGrjc/8x4x3984x2241-1024x576.webp"
    },
    {
     "titel": "20 jaar na doorbraak is Bianca Ryan nog altijd te horen tijdens kerst",
@@ -218,60 +272,6 @@
     "datum": "2026-12-24T17:02:31.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/4/F/R/y/e/PtZHWeE5hr7a6Xw1PtPFfiMGvG2Rrh94v27W8MQ/0x0x1024x576-1024x576.jpg"
-   },
-   {
-    "titel": "Drukte in winkels voor kerstinkopen, vooral de klassiekers zijn weer populair",
-    "normalized": "drukte in winkels voor kerstinkopen vooral de klassiekers zijn weer populair",
-    "link": "https://www.rtl.nl/nieuws/binnenland/video/0255e8cd-e091-4149-a481-65a060354e59/drukte-winkels-voor-kerstinkopen",
-    "samenvatting": "Topdrukte in de winkels vandaag. Veel mensen deden de laatste inkopen voor alle kerstbrunches, lunches en diners. Op het menu dit jaar: veel klassiekers.",
-    "datum": "2026-12-24T17:02:00.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=0255e8cd-e091-4149-a481-65a060354e59"
-   },
-   {
-    "titel": "Verloofde van Walter uit B&B Vol Liefde over leeftijdsverschil: 'Ik zal wat korter bij hem zijn'",
-    "normalized": "verloofde van walter uit b b vol liefde over leeftijdsverschil ik zal wat korter bij hem zijn",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672458/verloofde-van-bb-vol-liefde-walter-over-leeftijdsverschil",
-    "samenvatting": "Walter, bekend van 'B&B Vol Liefde', heeft zijn grote liefde Anna Linde tijdens een romantische vakantie ten huwelijk gevraagd. Hoewel de twee dolgelukkig zijn met hun verloving, beseft Anna Linde maar al te goed dat ze vanwege hun leeftijdsverschil mogelijk een deel van haar leven zonder Walter zal",
-    "datum": "2026-12-24T16:56:09.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/23/IMG_6140.jpg?itok=3XBf7vdK&amp;offsetX=0&amp;offsetY=1&amp;cropWidth=1179&amp;cropHeight=663&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Daklozen en eenzamen uitnodigen voor kerstdiner: 'Hij had drugs gebruikt'",
-    "normalized": "daklozen en eenzamen uitnodigen voor kerstdiner hij had drugs gebruikt",
-    "link": "https://www.nu.nl/nujij/6420932/daklozen-en-eenzamen-uitnodigen-voor-kerstdiner-hij-had-drugs-gebruikt.html",
-    "samenvatting": "Voor mensen die alleen of dakloos zijn, is het samenzijn met dierbaren in een warm huis niet vanzelfsprekend. NU.nl sprak lezers die weleens eenzamen of daklozen uitnodigden voor een kerstdiner. \"Dit bleek later zijn laatste Kerst.\"",
-    "datum": "2026-12-24T16:51:16.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/552x8l4aqxyf_sqr256/607/0/3234/3234/daklozen-en-eenzamen-uitnodigen-voor-kerstdiner-hij-had-drugs-gebruikt.jpg"
-   },
-   {
-    "titel": "Tomasson vervangt zieke coach Clement bij Norwich City",
-    "normalized": "tomasson vervangt zieke coach clement bij norwich city",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5672460/tomasson-vervangt-zieke-coach-clement-bij-norwich-city",
-    "samenvatting": "Jon Dahl Tomasson maakt het seizoen af als trainer van de Engelse club Norwich City. De voormalig Deens international en oud-spits van onder meer Feyenoord vervangt de Belg Philippe Clement, die lijdt aan alvleesklierkanker.",
-    "datum": "2026-12-24T16:48:29.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP241226123-1.jpg?itok=QBWB1clE&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Dit zijn de genomineerden voor de weerfoto van 2026: breng je stem uit",
-    "normalized": "dit zijn de genomineerden voor de weerfoto van 2026 breng je stem uit",
-    "link": "https://www.rtl.nl/nieuws/weer/artikel/5672428/genomineerden-weerfoto-buienradar-2026",
-    "samenvatting": "Het einde van het jaar betekent ook de verkiezing van dé weerfoto van 2026. Hieronder kun je de twaalf genomineerde foto's alvast zien, en op de website van Buienradar breng je je stem uit.",
-    "datum": "2026-12-24T16:48:10.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/24/Scherm%C2%ADafbeelding%202026-12-24%20om%2014.33.39.png?itok=1XjwfCcn&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Derde arrestatie voor dood man (29) en vrouw (28) in Rotterdam",
-    "normalized": "derde arrestatie voor dood man 29 en vrouw 28 in rotterdam",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5672456/arrestatie-schietpartij-misdrijf-rotterdam",
-    "samenvatting": "De Belgische politie heeft vanmiddag een derde verdachte aangehouden in het onderzoek naar de schietpartij in een woning in Rotterdam, waarbij een man en vrouw overleden. Het gaat om een 29-jarige Nederlander zonder vaste woon- of verblijfplaats. Hij werd aangehouden in het Belgische Turnhout.",
-    "datum": "2026-12-24T16:27:13.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/24/ANP-579368047%20%281%29.jpg?itok=TG2tuDXt&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -291,7 +291,7 @@
     "samenvatting": "Opnieuw heeft Nederland massaal gedoneerd aan geldinzamelingsactie Serious Request . Het recordbedrag van vorig jaar is namelijk alweer gebroken. Op de Markt in Arnhem werd zojuist de eindstand onthuld: 18.647.121 euro. Van 18 tot en met 24 december maakten de 3FM-dj's Barend van Deelen (PowNed), Ne",
     "datum": "2026-12-24T18:33:52.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/C/a/X/S/G/FVnoKBQHEwaxZnzvgY3QTwLcxzhtHyoL2N3skcQ/8x194x3984x2241-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/3/2/E/A/1/V/PjXWvvsQMYLQAM1F3Zd63zh9b65PJFF4K3VGrjc/8x4x3984x2241-1024x576.webp"
    },
    {
     "titel": "Man uit Syrië in Ede aangehouden vanwege mogelijke voorbereiding van aanslag",
@@ -548,6 +548,24 @@
   ],
   "buitenland": [
    {
+    "titel": "Zes doden door blikseminslag tijdens voetbalwedstrijd in Zuid-Afrika",
+    "normalized": "zes doden door blikseminslag tijdens voetbalwedstrijd in zuid afrika",
+    "link": "https://nos.nl/l/2645276",
+    "samenvatting": "In Zuid-Afrika zijn zes doden gevallen door een blikseminslag tijdens een voetbalwedstrijd. Zeker tien mensen raakten gewond bij het sportevenement in Raphahlelo, een dorp in het uiterste noordoosten van het land. De autoriteiten melden dat in een verklaring. Meerdere amateurvoetballers werden dodel",
+    "datum": "2026-12-24T19:32:28.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/2/M/W/H/p/d35CbLyWT7cRMgVstY9HWMNqQ5Bqi75wiF6oM2k/2x70x3776x2124-1024x576.webp"
+   },
+   {
+    "titel": "Met een politieke campagne wil China de Ryukyu-eilanden wegtrekken bij Japan",
+    "normalized": "met een politieke campagne wil china de ryukyu eilanden wegtrekken bij japan",
+    "link": "https://nos.nl/l/2645274",
+    "samenvatting": "Nu de relatie met Japan verslechtert, wordt in China steeds openlijker de vraag gesteld of de Ryukyu-eilanden wel bij Japan horen. Sommigen pleiten voor onafhankelijkheid van de strategisch gelegen eilandengroep in de Oost-Chinese Zee. Met tienduizenden Amerikaanse soldaten op hun eilanden en China ",
+    "datum": "2026-12-24T19:25:55.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/3/u/a/G/8/vvLpXWznxxyEGRfWBS3sijS8MijrZohJ2DSKE78/0x0x1920x1080-1024x576.webp"
+   },
+   {
     "titel": "Trump gaat wetten ondertekenen over chipbeperkingen die ASML kunnen raken",
     "normalized": "trump gaat wetten ondertekenen over chipbeperkingen die asml kunnen raken",
     "link": "https://www.nu.nl/verkiezingen-vs/6420948/trump-gaat-wetten-ondertekenen-over-chipbeperkingen-die-asml-kunnen-raken.html",
@@ -782,15 +800,6 @@
     "foto": "https://images.cdn.nos.nl/5/J/1/g/r/R/qJmaLas197aH6x8aKQ18ehRjd2E4o69QtZrJPV/8x219x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Geen Nieuwsuur tijdens de feestdagen",
-    "normalized": "geen nieuwsuur tijdens de feestdagen",
-    "link": "https://nos.nl/l/2645182",
-    "samenvatting": "De redactie van Nieuwsuur wenst iedereen fijne feestdagen. Tijdens de kerstdagen zijn er geen uitzendingen. Zondag 27 december zijn we er weer: 22.00 uur op NPO2. Bekijk ondertussen onze verhalen op YouTube , zoals de nieuwste video over het kerstbestand in tussen Rusland en Oekraïne:",
-    "datum": "2026-12-23T22:13:00.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/3/V/f/f/m/iagQEgCcVfjzWBtXSFZpKNybLuvEUmWMWsDwig6/0x187x4000x2250-1024x576.webp"
-   },
-   {
     "titel": "VN krijgt met Catherine Pollard voor het eerst vrouwelijke secretaris-generaal",
     "normalized": "vn krijgt met catherine pollard voor het eerst vrouwelijke secretaris generaal",
     "link": "https://www.nu.nl/buitenland/6420855/vn-krijgt-met-catherine-pollard-voor-het-eerst-vrouwelijke-secretaris-generaal.html",
@@ -798,15 +807,6 @@
     "datum": "2026-12-23T20:50:05.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/hbyxld1apxj0_sqr256/557/0/2000/2000/vn-krijgt-met-catherine-pollard-voor-het-eerst-vrouwelijke-secretaris-generaal.jpg"
-   },
-   {
-    "titel": "Frankrijk vervroegt presidentsverkiezingen vanwege beladen Dag van de Arbeid",
-    "normalized": "frankrijk vervroegt presidentsverkiezingen vanwege beladen dag van de arbeid",
-    "link": "https://nos.nl/l/2645169",
-    "samenvatting": "De Franse presidentsverkiezingen volgend jaar zijn met een week vervroegd. Dat heeft het Élysée, het presidentiële paleis in Parijs, besloten . De eerste ronde is op zondag 11 april, de tweede volgt op zondag 25 april. Aanvankelijk stonden de twee verkiezingsrondes gepland op 17 april en 2 mei. Dat ",
-    "datum": "2026-12-23T19:48:27.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/J/4/p/k/C/QeUxBQtBXFBKhcwc5e6743VpcgGH3ZYEhF7JuWx/8x212x3984x2241-1024x576.webp"
    },
    {
     "titel": "Kerstbestand tussen Oekraïne en Rusland van start na bloedige dag",
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Wat een eindstand! Serious Request haalt recordbedrag op voor Brandwondenstichting",
+    "normalized": "wat een eindstand serious request haalt recordbedrag op voor brandwondenstichting",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMy14cVBwUUlsc0thR1NTTHhfVE8tWXNJWWpXWkhRQjhBUlhyX1MwR1FQbzZ4TnhKdWNydjF1XzQ2ajlObDk3c1ZZUk15VmtxRGV3eVhoSlhhamhOaTlxSmtSV24zeEVXTHBiZDlMbXFmaWhva1FVaTVDVXM2bXVHMDIzeWtOS19IN2QzREJ5Mi04VmRCbmJIVVpMNkJIRHBwM3otX2VjdEFULW9jTk1yMHpoU3VtWk1Mb0JqY2F3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-24T18:31:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Jarenlang icoon in de Vlissingse Buitenhaven belandt nu onder de slopershamer in Turkije",
     "normalized": "jarenlang icoon in de vlissingse buitenhaven belandt nu onder de slopershamer in turkije",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb3M3VmEtMTVGTFg1aDdhbDQxRDNFQUhEdExTT196VTJyNDZmY2FIbjFfOXRsSkY4T1Z2M3RSSlM4YS1PNlNFYUYxeE0yS2RXeTBIX3BUMEtsWjNyNDdETVpyY3JFam9Ed0Z6SXZWZzV6amIzVngwWmZzc2ZteDlvYjBxYWlzVUQ2XzFrb0VJbnpneHQzMkJNN21Gbjhvb2FZMVFnV3FYZ0JpbUQxUkVGWnJGRjBkOE1aaXpQWDVQS1hBSU1MWGpV?oc=5",
@@ -2072,6 +2081,15 @@
     "foto": ""
    },
    {
+    "titel": "Na 6,5 jaar zag Rezan zijn gezin terug: ‘Ze was nog mooier dan in mijn herinnering’",
+    "normalized": "na 6 5 jaar zag rezan zijn gezin terug ze was nog mooier dan in mijn herinnering",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTHNCMW95aHhzVnA0c0V0bVB2VEhsMFEtSC1LVHN2ZEIwWDRVaUZ6a2tqX3pCM3FybW9VY3NEcFB6ZU5COXVIVlJfR0xTcGVZcGRfZzFqaXhUalMwWG1FM0tRMF9RZ3JrOXZRTlhNTmh2ZW1qZVZwRGdydUl1c3FPQlUxM1FmVFhxajVJR2ZnUkZGTWFvME1IX2RhZWlXTllVSUdxS1J4UDJOcE1fOUw0cmYxVE5wUVUzNzVYdA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-24T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "KNRM Breskens blij met nieuw station: ‘Stonden in de gang met vergaderingen’",
     "normalized": "knrm breskens blij met nieuw station stonden in de gang met vergaderingen",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDhadThsNEJ1cUtJV3NQZW5fWTBua0JncFJnYkEyaFpVeU53Tm5uaU8zbkFQOFEtX0cxUk04V3VpQzVESDRIU05FQzBJaHRnaUFsX0hnUFd3aHhkZ05RYXljeEhUSlpHb3Q3akI2anE2eXFIOVdDRXI4Slh3VlFmVkV3a0tKNndObDNsU1VjckhFUkZRNUdVbE1fUU5kS1JYX1pfTF9pOE9BejRsSHc?oc=5",
@@ -2160,27 +2178,18 @@
     "datum": "2026-12-23T20:09:43.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Melding woningbrand Veer bij Zaamslag",
-    "normalized": "melding woningbrand veer bij zaamslag",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZlB0OWtNYjNZRnp6SXUxT0J6dFFVbXlPSlMwdUZWM2oyNU95N0VPYU0tWjNMbXRIVUlUN2FaTGZydjlTdmN6dWRHSXE1R1l2THFpdzJ3TF94cjhJX2R3RXhfS1ExTllGV09RckZxdlpBUlRvVXlTdGZ0emlCdHY2U2RR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T19:26:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Flinke lading vuurwerk aangetroffen in woning Gemeente Veere",
-    "normalized": "flinke lading vuurwerk aangetroffen in woning gemeente veere",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWXRLbkFQQWZzWXNRQ0xVTzVqOUFfSGR5NzZyZzRwUHMwR1hDenotNTlFZ09vQzdYeG1uenRfTGZGZ3dMM1pMazV4X01BTUpjRVBSLVNWOVpyVWJJUXhxVkJCOU5pcTZITzN6U1k4VEZOWWpCTjV4S0NVNjhHVHJ4MzNsVXROdHFqTnUxUTV4SVZPMjJrZG5hbEpCU185X2tm?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T19:02:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Trump gaat chipwetten die ASML kunnen raken ondertekenen",
+    "normalized": "trump gaat chipwetten die asml kunnen raken ondertekenen",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040916/trump-gaat-chipwetten-die-asml-kunnen-raken-ondertekenen",
+    "samenvatting": "President Donald Trump gaat de verschillende wetten om de export van chips te beperken, waaronder de zogenoemde Match Act, ondertekenen. Dat laat hij weten aan NBC News. De Amerikaanse president zei eerder nog niet te hebben besloten of hij de maandag door het Congres aangenomen wetten over exportbe",
+    "datum": "2026-12-24T19:21:42.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjA4ODAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1yS0NMT0pUMk1kRFJnR2JlcjJ2VCUyRlRYUW81SGtVT2RqMlZqNmwySWIzQzglM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
    {
     "titel": "Jack en Janine redden Marylene (81), die nu kerst kan vieren met haar gezin",
     "normalized": "jack en janine redden marylene 81 die nu kerst kan vieren met haar gezin",
@@ -2396,15 +2405,6 @@
     "datum": "2026-12-24T07:30:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzM4NTAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz04aFpUUjc5eUZ0RzQ5NCUyRnJ3VW43TEgycVE1MTBmS09GczVMcTY2UUtDYmclM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
-   },
-   {
-    "titel": "Goirle raakt buitenbad kwijt en mogelijk straks het hele zwembad",
-    "normalized": "goirle raakt buitenbad kwijt en mogelijk straks het hele zwembad",
-    "link": "https://www.omroepbrabant.nl/nieuws/6040720/goirle-raakt-buitenbad-kwijt-en-mogelijk-straks-het-hele-zwembad",
-    "samenvatting": "Het buitenbad van zwembad Waterspoor in Goirle gaat in 2027 niet meer open. Het is waarschijnlijk het begin van het einde, want de gemeente houdt er rekening mee dat het hele zwembadcomplex in 2028 sluit. “We begrijpen dat dit een teleurstelling is voor inwoners”, laat de gemeente weten. &#xD;&#xA; ",
-    "datum": "2026-12-24T07:14:08.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzM5MjAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1iSEhtNldMN0w5ZFI0WXRkJTJGeWxlJTJGJTJCcGIwbDg3aUpWMzZZd3hNYmtBOHFJJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    }
   ],
   "borsele": [
@@ -2517,11 +2517,11 @@
     "foto": ""
    },
    {
-    "titel": "Aantal leegstaande woningen in Borsele neemt iets toe",
-    "normalized": "aantal leegstaande woningen in borsele neemt iets toe",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUlR3X1BONGlrbERGekdvR29naFNielhydUZhSTF1WkVRREtRQlA4akJnSTdjMUVjRmRvYnlkRGdwNmRJX29DS1BRVE5OcGM3ZVVCUjgxME00OWI4SGFiUjVJemRhbGhDR2ppQkZjakJkMTl5ZnA0eEhzS05IZEZpeHpzeVQxQnROZHhWcC1FZEMyTFU?oc=5",
+    "titel": "Aantal leegstaande huizen in Borsele neemt iets toe",
+    "normalized": "aantal leegstaande huizen in borsele neemt iets toe",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHNhTTJGR2RxZGppcU81SmVMQ2lVTGtwYndPRDFJV291NTZ0Z05oMl9JUWJTLXZfeGZQREs5YUp2Zm04ODVlMVhYZkFWSGY3OFhfY3ZGeE9zd0pLeGlxSzdibkRyM1pkOGNVemR1YUdPeTVjX0NIdUhrWDZGUnZIQ0pGd3BUSzViZ01WVTRNZ2M?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-20T09:24:22.000Z",
+    "datum": "2026-12-20T07:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
