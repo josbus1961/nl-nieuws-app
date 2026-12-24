@@ -1,8 +1,35 @@
 {
- "gegenereerd": "2026-12-24T20:11:49.843Z",
+ "gegenereerd": "2026-12-24T20:37:31.285Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Britse tennishoop Draper mist Australian Open",
+    "normalized": "britse tennishoop draper mist australian open",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5672489/britse-tennishoop-draper-mist-australian-open",
+    "samenvatting": "De Britse tennisser Jack Draper laat de Australian Open aan zich voorbijgaan. De voormalig nummer 4 van de wereld is nog altijd herstellende van blessures. De Australian Open, het eerste grandslamtoernooi van het jaar, duurt van 17 tot en met 31 januari.",
+    "datum": "2026-12-24T20:26:00.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP241226148-1.jpg?itok=ySDKrili&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Groot feest in Arnhem na recordopbrengst Serious Request",
+    "normalized": "groot feest in arnhem na recordopbrengst serious request",
+    "link": "https://www.rtl.nl/nieuws/binnenland/video/ecd3b03d-c699-454a-bdca-f10a2a395843/groot-feest-arnhem-na-recordopbrengst",
+    "samenvatting": "3FM Serious Request heeft in Arnhem een recordbedrag van 18.647.121 euro opgehaald voor de Nederlandse Brandwondenstichting. Alleen al in de laatste twee uur van de actie kwam er ruim 4,2 miljoen euro bij. Daarmee is het record van vorig jaar in Den Bosch verbroken.",
+    "datum": "2026-12-24T20:24:11.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=ecd3b03d-c699-454a-bdca-f10a2a395843"
+   },
+   {
+    "titel": "Trump gaat ondanks eerdere kritiek wetten ondertekenen die ASML kunnen raken",
+    "normalized": "trump gaat ondanks eerdere kritiek wetten ondertekenen die asml kunnen raken",
+    "link": "https://nos.nl/l/2645280",
+    "samenvatting": "De Amerikaanse president Trump gaat verschillende wetten om de export van chips te beperken ondertekenen. Dat heeft hij laten weten aan NBC News . Onder die wetten valt ook de zogeheten Match Act, die grote gevolgen heeft voor de Nederlandse chipmachinemaker ASML. Eerder deze week werd bekend dat na",
+    "datum": "2026-12-24T20:21:50.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/2/a/g/t/a/pCDhbagREzsCHy2xKNDTWSfmgMgdG9CRyRNpGqf/0x337x4000x2250-1024x576.webp"
+   },
    {
     "titel": "Russische judoka's boycotten Grand Slam van Parijs",
     "normalized": "russische judoka s boycotten grand slam van parijs",
@@ -38,6 +65,15 @@
     "datum": "2026-12-24T19:50:53.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/B/Y/3/E/3/3Dgjnmc2ux5Z2CCqKjEetnChuiCR5ugMayWZREi/8x337x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Video | Jutta Leerdam loopt achter in Batmobile rijdende Jake Paul in Dubai",
+    "normalized": "video jutta leerdam loopt achter in batmobile rijdende jake paul in dubai",
+    "link": "https://www.nu.nl/333551/video/jutta-leerdam-loopt-achter-in-batmobile-rijdende-jake-paul-in-dubai.html",
+    "samenvatting": "",
+    "datum": "2026-12-24T19:41:06.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/g3oxp8qa8o40_sqr256/576/0/1264/1264/jutta-leerdam-loopt-achter-in-batmobile-rijdende-jake-paul-in-dubai.jpg"
    },
    {
     "titel": "Zes doden door blikseminslag tijdens voetbalwedstrijd in Zuid-Afrika",
@@ -94,15 +130,6 @@
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=5411767c-e7d2-40fc-b996-501355cef7c3"
    },
    {
-    "titel": "Trump gaat wetten ondertekenen over chipbeperkingen die ASML kunnen raken",
-    "normalized": "trump gaat wetten ondertekenen over chipbeperkingen die asml kunnen raken",
-    "link": "https://www.nu.nl/verkiezingen-vs/6420948/trump-gaat-wetten-ondertekenen-over-chipbeperkingen-die-asml-kunnen-raken.html",
-    "samenvatting": "De Amerikaanse president Donald Trump gaat de verschillende wetten om de export van chips te beperken, waaronder de zogenoemde MATCH Act, ondertekenen. Trump liet eerder weten dat hij nog niet wist of hij de aangenomen wet ging ondertekenen.",
-    "datum": "2026-12-24T18:58:19.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/fj9xl0sa59tk_sqr256/117/0/3744/3744/trump-gaat-wetten-ondertekenen-over-chipbeperkingen-die-asml-kunnen-raken.jpg"
-   },
-   {
     "titel": "Trump gaat wet ondertekenen die ASML hard kan raken",
     "normalized": "trump gaat wet ondertekenen die asml hard kan raken",
     "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672475/trump-gaat-chipwetten-die-asml-kunnen-raken-ondertekenen",
@@ -112,22 +139,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/24/ANP-579489274%20%281%29.jpg?itok=aytcrAWt&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Video | Radio-dj’s uit hun dak na bekendmaking recordbedrag Serious Request",
-    "normalized": "video radio dj s uit hun dak na bekendmaking recordbedrag serious request",
-    "link": "https://www.nu.nl/333550/video/radio-djs-uit-hun-dak-na-bekendmaking-nieuw-recordbedrag-serious-request.html",
-    "samenvatting": "",
-    "datum": "2026-12-24T18:54:00.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/cjjx0c1ajdui_sqr256/773/55/1025/1025/radio-djs-uit-hun-dak-na-bekendmaking-nieuw-recordbedrag-serious-request.jpg"
-   },
-   {
-    "titel": "Harry Potter-acteurs vullen grote schoenen en waken over jonge collega's",
-    "normalized": "harry potter acteurs vullen grote schoenen en waken over jonge collega s",
-    "link": "https://www.nu.nl/film/6420332/harry-potter-acteurs-vullen-grote-schoenen-en-waken-over-jonge-collegas.html",
+    "titel": "Harry Potter-acteurs willen voorgangers eren en jonge collega's beschermen",
+    "normalized": "harry potter acteurs willen voorgangers eren en jonge collega s beschermen",
+    "link": "https://www.nu.nl/film/6420332/harry-potter-acteurs-willen-voorgangers-eren-en-jonge-collegas-beschermen.html",
     "samenvatting": "De volwassen acteurs in de nieuwe Harry Potter-serie hebben de nodige verwachtingen waar te maken. Terwijl ze proberen hun eigen draai te geven aan de geliefde personages, bekommeren ze zich ook om hun jonge collega's. Het leven van die kinderen zal door de HBO-serie waarschijnlijk voorgoed verander",
     "datum": "2026-12-24T18:44:53.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/if7xipzatmvf_sqr256/1165/0/4661/4661/harry-potter-acteurs-vullen-grote-schoenen-en-waken-over-jonge-collegas.jpg"
+    "foto": "https://images.nu.nl/m/if7xipzatmvf_sqr256/1165/0/4661/4661/harry-potter-acteurs-willen-voorgangers-eren-en-jonge-collegas-beschermen.jpg"
    },
    {
     "titel": "Serious Request haalt recordbedrag op na enorme eindsprint op Kerstavond",
@@ -226,7 +244,7 @@
     "samenvatting": "Een week lang stond Nederland in het teken van 3FM 'Serious Request'. Vanuit het Glazen Huis werd dag en nacht radio gemaakt, werden verzoekplaten aangevraagd en kwamen mensen op allerlei manieren in actie om geld in te zamelen voor de Nederlandse Brandwondenstichting. Dat heeft een indrukwekkend re",
     "datum": "2026-12-24T18:01:42.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/24/ANP-579519774.jpg?itok=CviQQjVD&amp;offsetX=0&amp;offsetY=108&amp;cropWidth=1279&amp;cropHeight=719&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/24/ANP-579519887.jpg?itok=khKusfPW&amp;offsetX=0&amp;offsetY=23&amp;cropWidth=1279&amp;cropHeight=719&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
     "titel": "Aran Bade stapt opnieuw in kerstbus bij Robert ten Brink voor All You Need Is Love",
@@ -254,24 +272,6 @@
     "datum": "2026-12-24T17:42:56.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/01/02/Scherm%C2%ADafbeelding%202026-01-02%20om%2020.54.48.png?itok=Mx1Z0xS6&amp;offsetX=0&amp;offsetY=29&amp;cropWidth=1902&amp;cropHeight=1070&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Man uit Syrië in Ede aangehouden vanwege mogelijke voorbereiding van aanslag",
-    "normalized": "man uit syrie in ede aangehouden vanwege mogelijke voorbereiding van aanslag",
-    "link": "https://www.nu.nl/binnenland/6420945/man-uit-syrie-in-ede-aangehouden-vanwege-mogelijke-voorbereiding-van-aanslag.html",
-    "samenvatting": "De politie heeft maandagmiddag een 21-jarige man uit Syrië aangehouden in een onderzoek naar terrorisme, meldt het Openbaar Ministerie. Dat gebeurde op de openbare weg in het Gelderse Ede. De man zit in beperkingen.",
-    "datum": "2026-12-24T17:42:30.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/8ppxcj1a1n01_sqr256/936/13/4009/4009/man-uit-syrie-in-ede-aangehouden-vanwege-mogelijke-voorbereiding-van-aanslag.jpg"
-   },
-   {
-    "titel": "Minivariant carbidschieten populair, maar oogartsen waarschuwen",
-    "normalized": "minivariant carbidschieten populair maar oogartsen waarschuwen",
-    "link": "https://www.rtl.nl/nieuws/video/video/84102ca7-c760-48d9-a9a4-aa3fa9c52f8b/minivariant-carbidschieten-populair-maar",
-    "samenvatting": "Carbidschieten wordt steeds populairder. Oogartsen vrezen dat daardoor deze jaarwisseling meer mensen oogletsel oplopen. Ook bij de minivariant is oppassen geblazen.",
-    "datum": "2026-12-24T17:37:25.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=84102ca7-c760-48d9-a9a4-aa3fa9c52f8b"
    }
   ],
   "binnenland": [
@@ -1002,13 +1002,13 @@
   ],
   "economie": [
    {
-    "titel": "Donald Trump gaat wetten over chipbeperkingen die ASML kunnen raken ondertekenen",
-    "normalized": "donald trump gaat wetten over chipbeperkingen die asml kunnen raken ondertekenen",
-    "link": "https://www.nu.nl/verkiezingen-vs/6420948/donald-trump-gaat-wetten-over-chipbeperkingen-die-asml-kunnen-raken-ondertekenen.html",
-    "samenvatting": "De Amerikaanse president Donald Trump gaat de verschillende wetten om de export van chips te beperken, waaronder de zogenoemde MATCH Act, ondertekenen. Trump liet eerder weten dat hij nog niet wist of hij de aangenomen wet ging ondertekenen.",
-    "datum": "2026-12-24T18:58:19.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/fj9xl0sa59tk_sqr256/117/0/3744/3744/donald-trump-gaat-wetten-over-chipbeperkingen-die-asml-kunnen-raken-ondertekenen.jpg"
+    "titel": "Trump gaat ondanks eerdere kritiek wetten ondertekenen die ASML kunnen raken",
+    "normalized": "trump gaat ondanks eerdere kritiek wetten ondertekenen die asml kunnen raken",
+    "link": "https://nos.nl/l/2645280",
+    "samenvatting": "De Amerikaanse president Trump gaat verschillende wetten om de export van chips te beperken ondertekenen. Dat heeft hij laten weten aan NBC News . Onder die wetten valt ook de zogeheten Match Act, die grote gevolgen heeft voor de Nederlandse chipmachinemaker ASML. Eerder deze week werd bekend dat na",
+    "datum": "2026-12-24T20:21:50.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/2/a/g/t/a/pCDhbagREzsCHy2xKNDTWSfmgMgdG9CRyRNpGqf/0x337x4000x2250-1024x576.webp"
    },
    {
     "titel": "Mag je nog op straat filmen met een Meta-bril? Zes vragen over het verbod",
@@ -1274,13 +1274,22 @@
   ],
   "sport": [
    {
-    "titel": "Boksen | Jake Paul maakt rentree in de ring, eerst Alistair Overeem",
-    "normalized": "boksen jake paul maakt rentree in de ring eerst alistair overeem",
-    "link": "https://www.nu.nl/sport-overig/6420950/boksen-jake-paul-maakt-rentree-in-de-ring-eerst-alistair-overeem.html",
+    "titel": "'Dicki-taka' in de USA? 'Zwakke plekken MLS kunnen door Schreuder worden uitgebuit'",
+    "normalized": "dicki taka in de usa zwakke plekken mls kunnen door schreuder worden uitgebuit",
+    "link": "https://nos.nl/l/2645281",
+    "samenvatting": "Dick Schreuder gaat bij Sporting Kansas City in de Major League Soccer zijn American Dream verwezenlijken. In 2018 en 2019 genoot hij al als assistent bij Philadelphia Union en een terugkeer bleef sindsdien altijd zijn wens. \"In de VS heerst een echte sportcultuur\", weet oud-MLS-speler Kelvin Leerda",
+    "datum": "2026-12-24T20:28:38.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/D/Y/p/h/5/iCP8zyfwmYemHjyiK1aeZgDpgpZGjTxAhiBACSU/8x195x3520x1980-1024x576.webp"
+   },
+   {
+    "titel": "Boksen | Jake Paul arriveert in Batmobile bij rentree, eerst Alistair Overeem",
+    "normalized": "boksen jake paul arriveert in batmobile bij rentree eerst alistair overeem",
+    "link": "https://www.nu.nl/sport-overig/6420950/boksen-jake-paul-arriveert-in-batmobile-bij-rentree-eerst-alistair-overeem.html",
     "samenvatting": "Welkom in dit liveblog. Hier houden we je op de hoogte van de boksavond in Dubai, waar Jake Paul zijn rentree in de ring maakt. Veel plezier!",
     "datum": "2026-12-24T19:13:54.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/pzfx2dwa636s_sqr256/268/113/3673/3673/boksen-jake-paul-maakt-rentree-in-de-ring-eerst-alistair-overeem.jpg"
+    "foto": "https://images.nu.nl/m/pzfx2dwa636s_sqr256/268/113/3673/3673/boksen-jake-paul-arriveert-in-batmobile-bij-rentree-eerst-alistair-overeem.jpg"
    },
    {
     "titel": "Sparta is na ruim kwart eeuw weer volledig eigenaar van Het Kasteel",
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-23T10:48:58.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/d7mxff5ar876_sqr256/1501/0/3196/3196/wessel-nijman-wil-tv-vloek-doorbreken-op-wk-darts-iedereen-praat-erover.jpg"
-   },
-   {
-    "titel": "Vaessen leert bij psycholoog omgaan met onrecht: 'Club heeft me goed op m'n plek gezet'",
-    "normalized": "vaessen leert bij psycholoog omgaan met onrecht club heeft me goed op m n plek gezet",
-    "link": "https://nos.nl/l/2645105",
-    "samenvatting": "FC Groningen-doelman Etienne Vaessen is na verschillende incidenten en woede-uitbarstingen in het veld aan de slag gegaan met professionele hulp. \"Niet alleen voor mijn carrière, maar ook voor mijn gezin.\" Hij praat nu twee keer per week met een psycholoog, zegt Vaessen bij RTV Noord . \"We praten ov",
-    "datum": "2026-12-23T10:25:53.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/A/G/Y/8/8/huBNXnCxDACYpTxhSmxC6QRE8gsPYfng57K52D4/56x391x3344x1881-1024x576.webp"
    }
   ],
   "cultuur": [
@@ -1919,6 +1919,15 @@
     "foto": ""
    },
    {
+    "titel": "Na 50 jaar voor ouderen zorgen neemt Suzan afscheid, maar toch niet helemaal: ‘Ik kan de bewoners gewoon niet missen’",
+    "normalized": "na 50 jaar voor ouderen zorgen neemt suzan afscheid maar toch niet helemaal ik kan de bewoners gewoon niet missen",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNek1QdFhYcl9HYnl4N1UtVGVWdXBob2FjUFRiaGtHU2JCQlZDNjQzV3pHTnJZdjI2b1R1RlRaNEV6dHhiWVZmSTlEVlVwQWJqM3MwajFOZjNocGtrejBvdG9pZWI3eWFNSHZpUDlZN1lwZDhwaWlwUnNOc1NDUDBpNDA2R2RKaUM2X29CSFZUR01yZDJkYmFtVE1odlBKdG5ScUVoQnBlNTlyR2E5LTJVX3VJeFFRT25pa0dkRk9FQktnUjJWbzVJZjJvVEJqRXowYVNNdWVtRWtMNWpubjRfcFV5YkZoRmhx?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-24T18:30:18.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Suzan (67) neemt na een halve eeuw afscheid van de ouderen die haar lief zijn: ‘Ik heb het hier altijd naar mijn zin gehad’",
     "normalized": "suzan 67 neemt na een halve eeuw afscheid van de ouderen die haar lief zijn ik heb het hier altijd naar mijn zin gehad",
     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOVBKdjBzemNnSXpUeEVtTWpBVU5SZUhsUlNIZnNWbGJVbWxFNXhvZWgxejJuRXFuX2NBNHVKWnRvbzg1d2wzbDVpcWxCLXdLalRPWkVjYzNEZVBnYVNGbXpNUVJfVl9XUEVzc2N1SlZONzFRTHRyeF91TmJObGhWZ0FmU3VfbkJzc3RBME5kQ0VNOXRPVE80MWJqREZvcU1lb3VtdDhUQ0ZwZTNQcVhUZkNHMTZXZl9NbjkxUmo5VTNuWWxTMmFOcVMxRUNRc2dEUWRXMWNGRW00YlU5S2FVMlRhUVdwZW5hUHBIZ3lxZw?oc=5",
@@ -2135,15 +2144,6 @@
     "foto": ""
    },
    {
-    "titel": "Mountainbike gevonden in Vlissingen, politie zoekt eigenaar",
-    "normalized": "mountainbike gevonden in vlissingen politie zoekt eigenaar",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSHFnT29pdzhPc3NMclp0ZmgyTUwtS2JSMUo4WU1nZTZPWHNKN2dPYUpXb3JKcU5KMGhoSjVpMTZYMUs4UkZ5eTlYVER1TFppaTRsa2Fwbk5QZk1EbmZ2NE5HMnhOUV80dDZPck5UeFVhWDhvQm12aXg3TjlFUlVwREpIMWZSRy1kZ1RuWnRTNW1zZHJTWS0yN05aWHdodw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T21:50:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Politie treft 130 kg aan illegaal vuurwerk in garage aan",
     "normalized": "politie treft 130 kg aan illegaal vuurwerk in garage aan",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU1NaHRIdGpHNkZpcWpOeGxFTHM0dF9vamRJLXpGdVZEWkhlR2RJVTNwaGZHa1NaQXNqaTFfcmstM2swcU1lSGxteDVNeHV6aExvaEQwSzZnZUNQSm1JZ0l4LTZ3SmZheFNGZVJwM3NiZUtnS2owc3BiT3VRV3ZfR1g5aUw3M3NhODBORjIyNE9kUW1QMGtWZ1dnUQ?oc=5",
@@ -2181,6 +2181,15 @@
    }
   ],
   "brabant": [
+   {
+    "titel": "Auto op de kop langs de A73 na ongeluk, twee bestuurders gewond",
+    "normalized": "auto op de kop langs de a73 na ongeluk twee bestuurders gewond",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040917/auto-op-de-kop-langs-de-a73-na-ongeluk-twee-bestuurders-gewond",
+    "samenvatting": "Twee automobilisten zijn donderdagavond gewond geraakt bij een botsing op de A73 bij Groeningen. Een van de auto's belandde op de kop langs de sloot. &#xD;&#xA; De andere auto is ook beschadigd geraakt bij het ongeluk. Twee ambulances kwamen op het ongeluk af. Beide bestuurders zijn met verwondingen",
+    "datum": "2026-12-24T20:10:50.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.56/cmV2aXNpb25zLzUwMzQzNjEtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1BQ3BkUlpya3hUOGNMU25oTGJVVkltMGI5dFFLUkowMGxJOGdGTkx1ZXk0JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
    {
     "titel": "Trump gaat chipwetten die ASML kunnen raken ondertekenen",
     "normalized": "trump gaat chipwetten die asml kunnen raken ondertekenen",
@@ -2396,15 +2405,6 @@
     "datum": "2026-12-24T09:18:50.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzMyNDc1MTgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz05Q3dFJTJGTkNSeEwlMkJ3VjNZTHo5UGhyYVRBOGwlMkZmazJrN1RJQTJRVG4ya1lzJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Kerst in het ziekenhuis? Ook daar pakt de keuken uit met het diner",
-    "normalized": "kerst in het ziekenhuis ook daar pakt de keuken uit met het diner",
-    "link": "https://www.omroepbrabant.nl/nieuws/6040702/kerst-in-het-ziekenhuis-ook-daar-pakt-de-keuken-uit-met-het-diner",
-    "samenvatting": "Een mooi opgedekte tafel, prachtig bestek, bijzonder servies: we pakken doorgaans flink uit met het kerstdiner. Maar hoe zit het eigenlijk met die feestelijke maaltijd als je tijdens de feestdagen in het ziekenhuis ligt? Ook daar proberen de koks iedereen extra te verwennen. &#xD;&#xA; Margot van Vu",
-    "datum": "2026-12-24T07:30:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzM4NTAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz04aFpUUjc5eUZ0RzQ5NCUyRnJ3VW43TEgycVE1MTBmS09GczVMcTY2UUtDYmclM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    }
   ],
   "borsele": [
@@ -2517,11 +2517,11 @@
     "foto": ""
    },
    {
-    "titel": "Aantal leegstaande huizen in Borsele neemt iets toe",
-    "normalized": "aantal leegstaande huizen in borsele neemt iets toe",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHNhTTJGR2RxZGppcU81SmVMQ2lVTGtwYndPRDFJV291NTZ0Z05oMl9JUWJTLXZfeGZQREs5YUp2Zm04ODVlMVhYZkFWSGY3OFhfY3ZGeE9zd0pLeGlxSzdibkRyM1pkOGNVemR1YUdPeTVjX0NIdUhrWDZGUnZIQ0pGd3BUSzViZ01WVTRNZ2M?oc=5",
+    "titel": "Aantal leegstaande woningen in Borsele neemt iets toe",
+    "normalized": "aantal leegstaande woningen in borsele neemt iets toe",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUlR3X1BONGlrbERGekdvR29naFNielhydUZhSTF1WkVRREtRQlA4akJnSTdjMUVjRmRvYnlkRGdwNmRJX29DS1BRVE5OcGM3ZVVCUjgxME00OWI4SGFiUjVJemRhbGhDR2ppQkZjakJkMTl5ZnA0eEhzS05IZEZpeHpzeVQxQnROZHhWcC1FZEMyTFU?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-20T07:30:00.000Z",
+    "datum": "2026-12-20T09:24:22.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2537,7 +2537,7 @@
    {
     "titel": "Stroomnet in Borsele is rond etenstijd 61 procent drukker dan gemiddeld: zo piekt het in jouw buurt",
     "normalized": "stroomnet in borsele is rond etenstijd 61 procent drukker dan gemiddeld zo piekt het in jouw buurt",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUzRINE04TkR5ZlZIbF9oemhLNFRFbk11bFBXeWtIUUo3cVhheG50M1hqdEhwUFJaeU5tLXBmanQ3U1YtSi1YOTdXc3JrMnhmR2Mwcmwxb2UxQmFGVkNTUVd4WWxxbUJYbDFKZlljLVpPOGdxbm82X2piSUxzNGdWbWxod1VjVlhCRWdmSUpBNFZ4TER0RWRLVVFlU1VkM3lJUXpxY0tHTm9mQWlrbmFZd1JpdkJiZ3BRWXZCYkdZTFZ4eFNsaS04TXZtckFmeVk?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeFlyRzcxUHAxeW1iOFRwNVhqQnVWdXhOMVB3WGtVVzJIQk5Tc1dNNkJfNnM1QWtlVHRkSEh4cjhKVU9kZHJSWDRFbUNPbG1zWnBVYVB5SWZVMFlwQ2k4MFBkSjF1dUxzTHlBNW1Nd09wWExxaFdfM1N0NGU3THVBeXFva3c5UWk0XzJ5d1pFT3JjdzktVS1MWU05VVpvWTBSR09BNXVtdF9ja3NnNDBvek1tYXRxWmZXeEI4bVFGSGtjOUhQUC1YaHotZDd5RlM5?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T16:34:00.000Z",
     "bron": "Google Nieuws",
@@ -3007,6 +3007,15 @@
     "foto": ""
    },
    {
+    "titel": "Speurtocht in de bieb | Jij &amp; Ik",
+    "normalized": "speurtocht in de bieb jij amp ik",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2U5aGRMUUNiNTFaVlBWYXRyS1M1TktubjN1OGNQaTJ0TzJpN1BvaDhYT19PanVMZEtCYmRlaHVMRDduMmwtckRCWERSbWE5STdSTEFWODdhNEFWUERSSnhST0E5U28xeUZrQmo5SEpraVZSLXUzTmZLTlZaWTFWRUkwWXRnc2Z0M0ttQjNlUm1EZ0VEU1BxZDZkOE8?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-24T12:02:25.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Wolf gespot in Wildert: “We weten zeker dat het een wolf is, maar nog niet welke”",
     "normalized": "wolf gespot in wildert we weten zeker dat het een wolf is maar nog niet welke",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbW9UbnVIczhKRzBlemN2RGZ4R2RMcmQyOXJlNWRFVTFnXzA3NzEzUy1pN1FWYzlXVVZ0N2c0V0c0YjhVZjBMdjZvQ0twaUM1eTZJTVdsa2NockFtcEJsa3hsOTRNN2c1TWItQTlqQVNMTUVBc1FuTzdaQ0JGbENsalViSjFVQkRlWUtGTFhXeEZpSl9pVUpYbnM3ZklvdXVVbnRsVVVaVjR1YjFMT0g2VEJKeHBSMXRvSmtQZ0VjWQ?oc=5",
@@ -3025,6 +3034,15 @@
     "foto": ""
    },
    {
+    "titel": "Nieuw Bravis krijgt parkeergarage van vijf verdiepingen, plek voor 900 auto’s",
+    "normalized": "nieuw bravis krijgt parkeergarage van vijf verdiepingen plek voor 900 auto s",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa1dSYzYtSWFtUUJpX1F2a282NjVfeHM1eFNwSTB4bzJGWURrRkJqeEItSWs4V21HVU5Oa0NQZUkxbnI4QjVLamR5aGFseDdXY1JDajdIRjZ0YVpYeG5scVgzRE1IX3RCWERyNTgxODJxM1pIOXEyZHdpeHUwTWRUTXFuWm9YOHZRVnAtSDJfLTFkSlJIbk5ralgxZTZBeXczcmxrN3FTMHhvZ3ltNmN1eHVtSTB2R1BGaG5WWkd3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-24T09:44:06.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Energieopslagsysteem aan Atoomweg in Roosendaal krijgt vergunning",
     "normalized": "energieopslagsysteem aan atoomweg in roosendaal krijgt vergunning",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR21aOWtmd3JEbGs5VVk2cktfTEc5M3Y4VDVrcDh1czBMQWJxRGFKUndUTkExM1RSZmVsX2stbmhlcnIxMlR6WHJmRnF6WURxT2ppUlI5VzZHVzh6TVl1VE5MVmZRWVNGZGpEY2toTi1VSmhEUFBUY01hNkRpYXJFVW5jMDdEMFVHbk9lVGRDOUxKenhsSUVxRUZJc2R1R2x6NUloM2FUdnBtU0M2QUE?oc=5",
@@ -3037,6 +3055,15 @@
     "titel": "Vergunning voor 161 woningen aan Jan van Eijckplein in Roosendaal",
     "normalized": "vergunning voor 161 woningen aan jan van eijckplein in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd3luRVpNWHlXMFcwanBrcWR3WUlXU0dIYWoxRDUzLUFIMFQxTm9JTGRsUk8zOGpBR0hlVXJRdkF4RWk2azNVNXJsQTR5QkM3dEZrZ25SVGVyTXpJVm9FUEx1MVpyT3REU0M3S0FmbFdCUVF3Q1dhdlZfeUpSY2tBdUlRVmNoQVNEblBEbE9rcERPOExIOGE3RHo5aVdSSjJhQlU0cTI5cjd4NTNSbGc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-24T08:49:53.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Vergunning voor bedrijfswoning aan De Hoogt in Wouw",
+    "normalized": "vergunning voor bedrijfswoning aan de hoogt in wouw",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXJtdFZ6ZnhMUV8xTTNPdllsNmkzMFZBY3hZNnpFR1pCTGxEWWtJb1FQWUNRREpFaHRxZ0NEOGQ3RUU5NHJwb2pEc0pQVDkzV2F5cTBJeWlDTDZrQko5SGZDWWtDSHd3cGUzMU1TcDdlWTdsbEN4OFRRZGpveXJ1cUlWcVRKdk9ocVBoeWlDbEN1aG1NZUxJWm56QQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-24T08:49:53.000Z",
     "bron": "Google Nieuws",
@@ -3070,15 +3097,6 @@
     "foto": ""
    },
    {
-    "titel": "Sint-Jansstraat in Essen bijna drie maanden afgesloten voor nutswerken: dit verandert er voor het verkeer",
-    "normalized": "sint jansstraat in essen bijna drie maanden afgesloten voor nutswerken dit verandert er voor het verkeer",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQUx6U0JPWkU1OGUwVG5qMVlZRFJVNkVXNnM3X0lhTFVmQzlkcmNyMTVhb2tTOFlNX1Q3TFhuQUduYXlxMThWX3FhMkZySVF5blNNeERvcXpnMF9LOVJMQzNCbXBqVDZ1R2tCckNxTGFQXzVzeTk1MHdTT0FwalJzeXc3dUh6OUwwbWQ4VDh6a184Tzl0OUhmNmZPSGNEX0RacGJLVDhBcHpfUE03T1BpSkFKNF9xcG5zZXAwUmtTdTBLeVhHeFBBa1RmUjN5N19WNUhDNHVJM2xmU2lMVmZOckVtaw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T16:56:19.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Roosendaal gaat zaterdagmarkt op de Nieuwe Markt een jaar lang op twee proefplekken uitproberen",
     "normalized": "roosendaal gaat zaterdagmarkt op de nieuwe markt een jaar lang op twee proefplekken uitproberen",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOXVyQVRrYUZDbzB6VE4tUk5fLWZ0dExYVENTOExBUUM0MlpydWVjTzM2cVlPN2xHdHNPcUpxaVp3bUNlNVBNc0ZkRXhkSC0zeU1xYUpGR3dkVVE0Zmhabl96TXRKVUFKRUFsOEtpOXM0dW8wU2k2VDI3QmpkV2htS3Rod2VSa1pQajdDNnhnSkFRRkFnTVZpTzBVeUFaRktmMTgzM0xZRmZtX25kR19FWmdPN3lhYkVyR21iVkg5aTRudDRrNWFVcDJBQ05hZXc?oc=5",
@@ -3097,6 +3115,15 @@
     "foto": ""
    },
    {
+    "titel": "Ongeval met letsel op A58 in Roosendaal",
+    "normalized": "ongeval met letsel op a58 in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHBUVGczcUJ5aTZlYTYzNXY3LVBVa3haMGktZ3dGSTJNc3k5Rl9NRmZtcHNCaFNuMlNyYVNISFFweEJudHB0SWhMVzQ0d1RpMmtOc2w2VVJkRjhhQWs2a3V0UVdNdy1FX2tNN0hfNXY4Q21uZ2pXWDBHdXhyN2hEcU9kdy1pM2NqNWV5aUpjSEdhd0k?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T12:28:13.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Vuurwerkoverlast? Bel vanaf 27 december het regionale meldpunt",
     "normalized": "vuurwerkoverlast bel vanaf 27 december het regionale meldpunt",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYnJvcXVOUjhTVFRtVjZvMnRNWFZvcGRjZlM1TXdScnVkQ3J0NmQtNmtkaUE5TUZiVFhQanl1d3VMcEhSN2hnem9hS2w2NXo5bjhpWDMyTURoa09vekY1eElIQm5DLXRaUHhBSHYwdHhCQUxhZ2xWTHAtQm53ekZSYndmQ0cwT0Z6OURlOVVLMWVpWVBlcHoteEVXNA?oc=5",
@@ -3106,9 +3133,18 @@
     "foto": ""
    },
    {
+    "titel": "Kerstwandeling KNNV Roosendaal Kalmthoutse Heide",
+    "normalized": "kerstwandeling knnv roosendaal kalmthoutse heide",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS2ZmZlg4aFFiZF9pRHlLd3BCSU0yNXpFd0FUZXdOMEliMXd6RUEyTERiV1NkM0hMSjFwSURtc2MzWF9CS0xfZUUwdUVmLVJnSEpWLWNlZ0JSMHBPVXNuZ29QRklwTkxCaFpFSnB6Q09fY0VXa2JKYmpNXzVpc2dydEhpT2lQbmEtUEY0VTd0T3hXMExTZ0pIUTZ3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T12:05:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Vuurwerktelefoon opent voor overlastmeldingen in Halderberge, Roosendaal, Moerdijk en Rucphen",
     "normalized": "vuurwerktelefoon opent voor overlastmeldingen in halderberge roosendaal moerdijk en rucphen",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTFZXWXdnUkUtMFliRWZ1M215OWVodU90NXZnX0RzM3o1YTVXQWc1SXViWUllUmp1aVhQdFBKWXg0Y2RpMVdva241ZEg5T29uVFpqM1BkUjIwdW5Ca3c5TWxaNTF6ZkJBMnlINXc3RGRJQlp5NnBTMlpmUlhjRUgzbGlhNDdRUDhiTXd3NldRdmhPQTlmc2FQa0t2am1QblRzanZwcGNOUGFFbjNTQWg0QkFhUjFlOXBrRHQwYWNyUHU2VnU3R0E?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSXBsYzdIZVR6VFhOS3RUWEFiNEZmRmdORW5xQ01jb2M4bTQwR1lFNmw5VlpMbVZCUEhXeXJzVHpHdThUem1nWHF2anBIYVVocnU4TGVKSkEtNUpaVjRWUTUybHRLbFA2T0trV3VicWNwcGFBMHIwVnZmWkU1VzhQSlhiaTd5Ql9FVmxTbHBHdnlmdE51WVliRzdjbDJzbjlNdjlYWlVPam8tZHVQbE9VdjJRYlpyN0JzQlAxcTNqSEFLYzcxTnE4RUpTNA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T11:34:03.000Z",
     "bron": "Google Nieuws",
@@ -3133,6 +3169,15 @@
     "foto": ""
    },
    {
+    "titel": "Inval Roosendaal: politie onderzoekt woning aan Jan Vermeerlaan",
+    "normalized": "inval roosendaal politie onderzoekt woning aan jan vermeerlaan",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeUJaMVhNcFJBM0VwZzdHTFRYQ3hVd3ZzWFlsSEU1NkdQTUw2SjJpY1hPdDZCZG9QdW5HbnI2ckxFaDNwZFg1Y2pzQVdwVUhwWkI2NFFGVm1wNjlBMDVYSnlmTXE3YmVtMVZEZFdGVWh0cFJqVnFKRGVaZnpjUWkzNndSUEQwNDlZd0dkTlV0WmNZR2J2QUZwYUN0U05zX2xLVjFLUDM4YmRFWTQ5?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-22T16:17:17.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Politie doet onderzoek in woning aan Jan Vermeerlaan Roosendaal",
     "normalized": "politie doet onderzoek in woning aan jan vermeerlaan roosendaal",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qQTZiZEUyVnhrWkFoN3BXd2wxem1jRDctQ214aTMxUjVYenFhbko1d25FZGtySkJxUk52a3ZxZ2VvMEg3RXp1RFE2cElvOEc5QlBQWkNTLXV2cDhXQmtYU3ltQTJMR2IwVTc5QWRtQTI5bDh3VFRpekNuR2tqNTA?oc=5",
@@ -3151,18 +3196,9 @@
     "foto": ""
    },
    {
-    "titel": "Annika Smeulders wordt interim-bestuurder bij Bravis ziekenhuis",
-    "normalized": "annika smeulders wordt interim bestuurder bij bravis ziekenhuis",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEFDWC1maHdYX210aVZ3NEszclJfbF82UnFmR0Z2Y2dKTVg2SzlhUDJUQnNxVEZqMGJabUxqSmxnYzdHWGpUMlVvU3V6NmhIZkp1cUJFbkREY044Z1dCUDdLQVU5MVp2UjhBYmFOYmdKMmRqNjdURGM5cXAtdklUTGYzV3owWGs4UFF4US1abFN3Vy1QVnVvOG5obHNYOEgtWEFPRDdfSy1MSFpVMDYyNHVB?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T14:22:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Roosendaal moet dé skatestad van Brabant worden: ‘We wilden het klein houden, maar dat is niet gelukt’",
     "normalized": "roosendaal moet de skatestad van brabant worden we wilden het klein houden maar dat is niet gelukt",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPalZOa2V0cldEMDJhMUhqcWY1MGtMZlNQdURnSmxvel9rb0xhamVuWUJUQUdxTGQ0R0M2T0xkQVJGa0FuZXRFaDlmNEJLQ19Wck4xMWprZU5ZNTQtME1oYlRlSGhFazdBR09WTXlzbF9Sa0ZOSmtlVV9RUGFTTXcxSXpWWnFzeE96c082Z3pXRWVVZFpNNFd4cTJrMFFYZXBwcG0wdGtka0xTYzhqeVBXdl9zMEpjNkcwM3ZxSjVmamZkMGRnVld0N0NhSWFJTWc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRl9xWjlJSFBvRGQ1X1hBeFB6T09GTXYtc2tJYjFJU25qOFliVjZscEJWOGpxQ1Eya01OZ1lHSnBVOXZXeklJaE9VOW5IYW9Ic0xGQ2VXeHJ4b0owM1VuRmwwRUxXYjEtZkJVRUtnbkZyOFVic2dhMUtjb0NUNFdhdjFvalYyQV83T2dDa3RfLWRONEVvYVV4T1JiSmcybTVXMlA4XzVJYUQ4emtCem5vTWhQTzJpaUM2eUU0Z19wUnZsYjQ0cExValhJbU5Rc1VHM0JlZ2pEeG02VkE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T12:04:00.000Z",
     "bron": "Google Nieuws",
@@ -3171,18 +3207,9 @@
    {
     "titel": "Familiemusical Pieter Konijn komt naar Roosendaal",
     "normalized": "familiemusical pieter konijn komt naar roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQekVxNDFCb2dhTVJVZGx0cUx3MU1pWjdoaFNzZ1ZUdHhWbV92ZzQyX0RUYmFiaE90VEFNcDN2TFhBX0g3THlvOGpJcUktQ1VSdVU1NXdYV0s1bzJXd3F5b3VLUFJoMDF2WU45RnVfZW5lT09TTWpGMF9BYmNYbjVXYm9tb1hkNk1kbVU5c19KakZiU1ZMMml5QlR0aHpPSmM?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWWpkWXk5bDlYQnVfRUVicnFleFFYX3hCLUVqcVdiLTdYY044UFlWMU5uSjJ2N0J3U2ZqSXVNNWdCY3dWdkt6RmJDNWdmSnlETzV0RUlHS1BMdkJQbmwwb0h3cnh5dXNDd1NTdC1XX1BaUUtOVmNrcHV0MG15S3pGYlZGUExYc29LRmY3ZXBpTmpoMF9oU0Q4OEF0QzNZZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T10:02:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Matthijs en Sjef (13) timmeren aan de weg met parfummerk Jachtolie",
-    "normalized": "matthijs en sjef 13 timmeren aan de weg met parfummerk jachtolie",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPandURWtVa3QwQ2xocktINkJzWTJ4WDFIYllvd1F0LTN5Zi1Kak9hWlgwYTczR3ZIMFc2Z3Qza1IweG00eFBnLVBaR1prenFjSXBZZEllQmdoa1RWQmIxZ29Pd195dzVhWHlMZjR2TEJkME9jZFNmeG9tSmplUzBQMENySEZzcEU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T10:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3192,33 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYkJfU0t2cXJ5ZmxwdVhvSVFSQmJUaVAxWUpUQ0tyYzhyWXUwZHN6eFZOS0xpOENnQm12UGRvc3JXU2t0ZlBqb05hNHBTelg4NjM2SlhkNExGRG5ERjB5TWhtNFA0T3pQZFhUNzJuSUZ2b3BPT212NlNFVnJZZW15cGVHWGRGa1hG?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T09:17:33.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Roosendaal zet met nieuwe afvaltarieven in op een schonere leefomgeving",
-    "normalized": "roosendaal zet met nieuwe afvaltarieven in op een schonere leefomgeving",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMkx2YzlORVp5dS1tOFB3VnpVQzBvWVRkSU9pX2NJTElZMGpZV0V0X3JNMW9Zd21oRWRqUXRfM0YwWHlpZTNRNF9ERVRvckR6cDhVTWFSY25EcWVaWTR4aVFuSW5mb1c5YmpLTGtnM0dUWW1Ea1d2WFlEdnZsa2tPLTlXbGNXOFh6S21TNDdnLWlYdnBpYUZMSWNNSHQzaGtEalIwMWNudVpWXzg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T09:00:45.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Roosendaal stelt toeristenbelasting voor 2027 vast",
-    "normalized": "roosendaal stelt toeristenbelasting voor 2027 vast",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVmpDdF8yVEtaLXBmWGVOV01ONk9zNEVPbm1sMmFwRzdnNVBBNDVIQWdncTZoYU9QWTZpYU9NTUo1X1pxaU5YcFFSa3Z2ODI2ZkVZQUlGWlh1YjRSXzJnSFQ3TmJiR0ZNbFdPR0VOU24weUw4NlJPa2haMVczQXIyY3IxV05LTEVGRGYwM3pTR0E4YnhsU2xUem5B?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T08:55:04.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Roosendaal stelt tarieven voor marktgeld in 2027 vast",
-    "normalized": "roosendaal stelt tarieven voor marktgeld in 2027 vast",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM3l5b28yT0xhMmxwNW45cWZqNFlJVXVncUx5Uk5VcnFpdmo5QzhjUDNyLVV4dXA1UndkaW9Lb3luX0FCMjdYRE5TVTlKQ29FN3dkazVFdDlMVEFZS282N1paRXlVZlI3Nk1JZEZtWWZrNmxhY2hWeDVSNFcyRGpnTnZFaFl5aFdJNTNQQ2hVMHJnellTbk5ISld2d2hEdw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T08:55:04.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
