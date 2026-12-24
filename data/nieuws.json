@@ -1,11 +1,20 @@
 {
- "gegenereerd": "2026-12-24T01:06:16.635Z",
+ "gegenereerd": "2026-12-24T01:31:46.073Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Tweeling van drie maanden uit raam derde etage gegooid bij Parijs, baby's in levensgevaar",
-    "normalized": "tweeling van drie maanden uit raam derde etage gegooid bij parijs baby s in levensgevaar",
+    "titel": "Door personeelstekort vanochtend minder treinen rondom Den Haag",
+    "normalized": "door personeelstekort vanochtend minder treinen rondom den haag",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5672281/minder-treinen-randstad-personeelstekort",
+    "samenvatting": "Reizigers van en naar Den Haag moeten vanochtend rekening houden met minder treinen, meldt ProRail. Door personeelsuitval bij de spoorbeheerder wordt de dienstregeling aangepast. Het gaat om twaalf treinen die vroeg in de ochtend zouden rijden.",
+    "datum": "2026-12-24T01:26:00.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/23/ANP-577771366.jpg?itok=YxOtG9GI&amp;offsetX=0&amp;offsetY=114&amp;cropWidth=1280&amp;cropHeight=720&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Tweeling van derde verdieping uit raam gegooid in Parijs, baby's in levensgevaar",
+    "normalized": "tweeling van derde verdieping uit raam gegooid in parijs baby s in levensgevaar",
     "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672314/man-gooit-tweeling-uit-raam-van-derde-verdieping-pantin-parijs",
     "samenvatting": "Een afschuwelijk voorval net buiten Parijs gisteren. Een man heeft daar een tweeling van drie maanden oud uit het raam gegooid. De baby's zijn in levensgevaar.",
     "datum": "2026-12-24T01:02:45.000Z",
@@ -263,15 +272,6 @@
     "datum": "2026-12-23T19:48:27.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/J/4/p/k/C/QeUxBQtBXFBKhcwc5e6743VpcgGH3ZYEhF7JuWx/8x212x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Kerstbestand tussen Oekraïne en Rusland van start na bloedige dag",
-    "normalized": "kerstbestand tussen oekraine en rusland van start na bloedige dag",
-    "link": "https://www.nu.nl/spanningen-oekraine/6420814/kerstbestand-tussen-oekraine-en-rusland-van-start-na-bloedige-dag.html",
-    "samenvatting": "Het kerstbestand tussen Rusland en Oekraïne is woensdagavond ingegaan. Het idee van het bestand is dat beide landen tijdens de feestdagen geen geweld plegen. De dag voordat het bestand van kracht werd, verliep nog bijzonder bloedig.",
-    "datum": "2026-12-23T19:43:50.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/80mx1z4aqgip_sqr256/1365/0/5182/5182/kerstbestand-tussen-oekraine-en-rusland-van-start-na-bloedige-dag.jpg"
    }
   ],
   "binnenland": [
@@ -593,13 +593,13 @@
     "foto": "https://images.cdn.nos.nl/6/J/4/p/k/C/QeUxBQtBXFBKhcwc5e6743VpcgGH3ZYEhF7JuWx/8x212x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Rusland slaat uren voor ingaan kerstbestand nog genadeloos toe in Oekraïne",
-    "normalized": "rusland slaat uren voor ingaan kerstbestand nog genadeloos toe in oekraine",
-    "link": "https://www.nu.nl/spanningen-oekraine/6420814/rusland-slaat-uren-voor-ingaan-kerstbestand-nog-genadeloos-toe-in-oekraine.html",
-    "samenvatting": "Rusland en Oekraïne staan op het punt van een kerstbestand. Het idee van het bestand is dat beide landen tijdens de feestdagen geen geweld plegen. De dag voordat het bestand van kracht werd, verliep nog bijzonder bloedig.",
+    "titel": "Kerstbestand tussen Oekraïne en Rusland van start na bloedige dag",
+    "normalized": "kerstbestand tussen oekraine en rusland van start na bloedige dag",
+    "link": "https://www.nu.nl/spanningen-oekraine/6420814/kerstbestand-tussen-oekraine-en-rusland-van-start-na-bloedige-dag.html",
+    "samenvatting": "Het kerstbestand tussen Rusland en Oekraïne is woensdagavond ingegaan. Het idee van het bestand is dat beide landen tijdens de feestdagen geen geweld plegen. De dag voordat het bestand van kracht werd, verliep nog bijzonder bloedig.",
     "datum": "2026-12-23T19:43:50.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/80mx1z4aqgip_sqr256/1365/0/5182/5182/rusland-slaat-uren-voor-ingaan-kerstbestand-nog-genadeloos-toe-in-oekraine.jpg"
+    "foto": "https://images.nu.nl/m/80mx1z4aqgip_sqr256/1365/0/5182/5182/kerstbestand-tussen-oekraine-en-rusland-van-start-na-bloedige-dag.jpg"
    },
    {
     "titel": "AfD maakt veroordeelde die over linkse betoger reed stafchef in Saksen-Anhalt",
@@ -1337,13 +1337,13 @@
     "foto": "https://images.nu.nl/m/z81x7vravooe_sqr256/327/0/3535/3535/turnster-eythora-thorsdottir-moet-twee-jaar-na-missen-spelen-carriere-beeindigen.jpg"
    },
    {
-    "titel": "Live | WK darts | Van Gerwen viert zege op Barry in tweede ronde",
-    "normalized": "live wk darts van gerwen viert zege op barry in tweede ronde",
-    "link": "https://www.nu.nl/darts/6420842/wk-darts-van-gerwen-viert-zege-op-barry-in-tweede-ronde.html",
+    "titel": "Live | WK darts | Van Gerwen slaat afspraak met oogarts over na zege op Barry",
+    "normalized": "live wk darts van gerwen slaat afspraak met oogarts over na zege op barry",
+    "link": "https://www.nu.nl/darts/6420842/wk-darts-van-gerwen-slaat-afspraak-met-oogarts-over-na-zege-op-barry.html",
     "samenvatting": "Goedenavond en welkom in dit liveblog. Hier houden we je op de hoogte van de avondsessie van het WK darts. Veel plezier!",
     "datum": "2026-12-23T18:25:14.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/m6lxoefaaoah_sqr256/887/0/3528/3528/wk-darts-van-gerwen-viert-zege-op-barry-in-tweede-ronde.jpg"
+    "foto": "https://images.nu.nl/m/m6lxoefaaoah_sqr256/887/0/3528/3528/wk-darts-van-gerwen-slaat-afspraak-met-oogarts-over-na-zege-op-barry.jpg"
    },
    {
     "titel": "Hongkongse darter Leung schrijft geschiedenis door derde ronde WK te halen",
@@ -1991,6 +1991,15 @@
     "foto": ""
    },
    {
+    "titel": "Jongeren zonder diploma bouwen hier aan hun toekomst: ‘Ik had niks te verliezen’",
+    "normalized": "jongeren zonder diploma bouwen hier aan hun toekomst ik had niks te verliezen",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQTBrNnYycHhTYk1CVGt0cERFTW1ZQk5ETTdDRXFhMWVFcEtZZVZNbkQxLTVaWk9UVllscXpYYl9mMlk2U2k5UG0zSk9lMDhFS3JXVmlPSFpqRDd4cnNlMjRnVjYya1hvVUZvSXkxQURIcjRvZGcwSkFBbXVPM3lnRmtJVmk2UmxHVUl1TTh0NGk0b1NTeUJDN3dGeGVmbE80QXlHNWlNWU4xcU10Q0duZg?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T18:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "200 euro boete voor deelname aan lichtjestocht: ‘Je wordt compleet leeggemolken door de overheid’",
     "normalized": "200 euro boete voor deelname aan lichtjestocht je wordt compleet leeggemolken door de overheid",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYTViUlhaSEM1cEpEM3dnckkxN1g3d3ZhbmdaR1dZR2JzTHZxRHllMTFvbmZqX2x4b2pRaEw2UDhzeFJDeGVKdG9jOTFHeEtpejRpazR3R1hDbmJHVlJqSlJsbW04dE9GNWxXZGtlempqYVYzTXVId2tDeWpQNFY2dzNlcEd3c1RWMXdneE5uMVNRcnNyYmZmY1BvcjJiZkhDY3pyMXJ2X1dNc0c4Uk1YN2FRQzF5MjNrbTJzd2ctM3pnbHlnUE1vVEVsTENzdw?oc=5",
@@ -2014,15 +2023,6 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS1kydXpFb2lCNHVqeHBfMFhFWVUwSTYxVXVVMDczNmlIa2ltUDF5Q3NITFFaRkdjMGF0aTcwcWN3TEt3cEhiZlVUQ0QxT242NUZXVzYyUDlDRlh2VVh3SUc0S0R4UDhhUGJNdE9jREZNUEF4RFVpaF81bmpmRk1NTGN6R3JIbGV1ejFLQjRNZ2pENk0xRXNQQnBZWVBOM0tuNENwWVhHdGxhdnF5?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T17:45:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Goesenaar (34) naar rechtbank om rijbewijs terug te vragen, rijdt daarna onder invloed naar huis",
-    "normalized": "goesenaar 34 naar rechtbank om rijbewijs terug te vragen rijdt daarna onder invloed naar huis",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaVZ0N3paajVYa09WWTFGZlhuZkwxa3B1RmVpM0NOY2ktWDdpSDRDUVJCNm9fbXV1T3Y5RjJvQ2V6endVRmUzcE10YTZjQWVMclVfZDlxVkFZVFpYZWx3OENETFlWZlVqS2JFS0dGd0tDeXlwak1kVE1Ld2t4WXZpT3hUOGw1THFCR05jYTN2ZW8zRUNsTFI4b05JSnAwNkZyWTlfVm1ueUk4OGdoRmdpdHVFRGVuYkJXaG43eTI3X2RUQkQxVUE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T17:23:32.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
