@@ -1,11 +1,29 @@
 {
- "gegenereerd": "2026-12-25T19:34:43.845Z",
+ "gegenereerd": "2026-12-25T20:00:09.370Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Dooft de kaars door het succes van de ledkaars? 'Wel zo veilig'",
-    "normalized": "dooft de kaars door het succes van de ledkaars wel zo veilig",
+    "titel": "Hilary Swank opnieuw moeder: 'Beste kerstgeschenk ooit'",
+    "normalized": "hilary swank opnieuw moeder beste kerstgeschenk ooit",
+    "link": "https://www.rtl.nl/boulevard/artikel/5672587/hilary-swank-opnieuw-moeder-beste-kerstgeschenk-ooit",
+    "samenvatting": "Hilary Swank is moeder geworden van haar derde kind. Dat maakte de actrice vrijdag via sociale media bekend. \"Eindelijk thuis\", schreef de actrice bij een foto waarop ze haar kind vasthield. Ze plaatste er ook een blauw hartje bij.",
+    "datum": "2026-12-25T19:52:21.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP251226106-1.jpg?itok=H84sgP6I&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Man (40) overleden na steekincident Lelystad",
+    "normalized": "man 40 overleden na steekincident lelystad",
+    "link": "https://nos.nl/l/2645359",
+    "samenvatting": "In Lelystad is een man van 40 overleden na een steekincident. De man werd afgelopen nacht zwaargewond op straat aangetroffen. Hulpdiensten kwamen ter plaatse, maar konden niet voorkomen dat de man aan zijn verwondingen overleed. Een man van 30 is vandaag opgepakt vanwege mogelijke betrokkenheid bij ",
+    "datum": "2026-12-25T19:47:48.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/A/j/P/t/1/eWcovy8ta4QAh9424sc4xiwHGq8YKtx29yYULjX/8x212x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Dooft de echte kaars door het succes van de ledvariant? 'Wel zo veilig'",
+    "normalized": "dooft de echte kaars door het succes van de ledvariant wel zo veilig",
     "link": "https://nos.nl/l/2645357",
     "samenvatting": "Duizenden kaarsen verlichten de verder donkere Sint Joriskerk op een decemberavond in Amersfoort. De zee van licht heeft weinig te maken met een religieuze bijeenkomst. In de kerk is deze avond een candlelightconcert: een klassiek concert vergezeld van kaarslicht. En de kaarsen in kwestie? Die bevat",
     "datum": "2026-12-25T19:30:01.000Z",
@@ -254,27 +272,18 @@
     "datum": "2026-12-25T16:12:27.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/zs0xmmta1crw_sqr256/58/0/682/682/feyenoord-stelt-pascal-jansen-aan-als-opvolger-van-giovanni-van-bronckhorst.jpg"
-   },
-   {
-    "titel": "Rijpma-de Jong maakt lastige keuze voor NK in Thialf: 'Niet leuk, wel verstandig'",
-    "normalized": "rijpma de jong maakt lastige keuze voor nk in thialf niet leuk wel verstandig",
-    "link": "https://www.nu.nl/schaatsen/6420942/rijpma-de-jong-maakt-lastige-keuze-voor-nk-in-thialf-niet-leuk-wel-verstandig.html",
-    "samenvatting": "Alleen Stien Kaiser werd vaker Nederlands kampioene allround dan Antoinette Rijpma-de Jong. Toch kiest de 31-jarige schaatsster na een paar lastige maanden voor het NK sprint in plaats van het NK allround. \"Het is mooi om wat terug te geven aan mijn familie.\"",
-    "datum": "2026-12-25T16:02:06.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/b9jxjngaxega_sqr256/0/0/4719/4719/rijpma-de-jong-maakt-lastige-keuze-voor-nk-in-thialf-niet-leuk-wel-verstandig.jpg"
-   },
-   {
-    "titel": "Door zeldzame wapenstilstand kan in Zaporizhzhia enorme kerstboom schijnen",
-    "normalized": "door zeldzame wapenstilstand kan in zaporizhzhia enorme kerstboom schijnen",
-    "link": "https://www.nu.nl/spanningen-oekraine/6420999/door-zeldzame-wapenstilstand-kan-in-zaporizhzhia-enorme-kerstboom-schijnen.html",
-    "samenvatting": "Het staakt-het-vuren tussen Rusland en Oekraïne houdt stand, concluderen ook Amerikaanse waarnemers. Voor het eerst in vijf jaar zijn tijdelijk geen langeafstandsaanvallen gemeld. Het leidt in frontstad Zaporizhzhia tot zeldzame winterse taferelen.",
-    "datum": "2026-12-25T15:56:51.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/0c1xgb8aodjb_sqr256/1691/0/3591/3591/door-zeldzame-wapenstilstand-kan-in-zaporizhzhia-enorme-kerstboom-schijnen.jpg"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Man (40) overleden na steekincident Lelystad",
+    "normalized": "man 40 overleden na steekincident lelystad",
+    "link": "https://nos.nl/l/2645359",
+    "samenvatting": "In Lelystad is een man van 40 overleden na een steekincident. De man werd afgelopen nacht zwaargewond op straat aangetroffen. Hulpdiensten kwamen ter plaatse, maar konden niet voorkomen dat de man aan zijn verwondingen overleed. Een man van 30 is vandaag opgepakt vanwege mogelijke betrokkenheid bij ",
+    "datum": "2026-12-25T19:47:48.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/A/j/P/t/1/eWcovy8ta4QAh9424sc4xiwHGq8YKtx29yYULjX/8x212x3984x2241-1024x576.webp"
+   },
    {
     "titel": "Eerste Kerstdag is op twee na warmste ooit gemeten",
     "normalized": "eerste kerstdag is op twee na warmste ooit gemeten",
@@ -535,15 +544,6 @@
     "datum": "2026-12-24T16:18:57.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/7/C/k/N/W/7Qk7PbXvtBu69wUiBG3VbDeebZnRCMgM76tscwr/6x58x224x126-224x126.webp"
-   },
-   {
-    "titel": "Wolkendek verhult zeldzame supermaan, alleen kerstwonder kan nog helpen",
-    "normalized": "wolkendek verhult zeldzame supermaan alleen kerstwonder kan nog helpen",
-    "link": "https://www.nu.nl/binnenland/6420933/wolkendek-verhult-zeldzame-supermaan-alleen-kerstwonder-kan-nog-helpen.html",
-    "samenvatting": "De zeldzame supermaan die voor het eerst in een eeuw tijdens Kerst plaatsvindt, is vanavond zo goed als nergens te zien vanwege bewolking. Alleen in het zuiden van het land is nog een kleine kans, maar ook dat zou een klein kerstwonder zijn.",
-    "datum": "2026-12-24T15:46:52.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/qdfxlliaq349_sqr256/672/0/3000/3000/wolkendek-verhult-zeldzame-supermaan-alleen-kerstwonder-kan-nog-helpen.jpg"
    }
   ],
   "buitenland": [
@@ -1002,8 +1002,8 @@
   ],
   "economie": [
    {
-    "titel": "Dooft de kaars door het succes van de ledkaars? 'Wel zo veilig'",
-    "normalized": "dooft de kaars door het succes van de ledkaars wel zo veilig",
+    "titel": "Dooft de echte kaars door het succes van de ledvariant? 'Wel zo veilig'",
+    "normalized": "dooft de echte kaars door het succes van de ledvariant wel zo veilig",
     "link": "https://nos.nl/l/2645357",
     "samenvatting": "Duizenden kaarsen verlichten de verder donkere Sint Joriskerk op een decemberavond in Amersfoort. De zee van licht heeft weinig te maken met een religieuze bijeenkomst. In de kerk is deze avond een candlelightconcert: een klassiek concert vergezeld van kaarslicht. En de kaarsen in kwestie? Die bevat",
     "datum": "2026-12-25T19:30:01.000Z",
@@ -1295,7 +1295,7 @@
     "titel": "Pascal Jansen nieuwe hoofdtrainer van Feyenoord",
     "normalized": "pascal jansen nieuwe hoofdtrainer van feyenoord",
     "link": "https://nos.nl/l/2645343",
-    "samenvatting": "Feyenoord heeft in Pascal Jansen een nieuwe hoofdtrainer gevonden. De 53-jarige trainer heeft een contract getekend voor anderhalf jaar. Jansen volgt daarmee Giovanni van Bronckhorst op. Die stapte anderhalve week geleden op als hoofdtrainer na de tegenvallende resultaten van de Rotterdamse club. Ma",
+    "samenvatting": "Feyenoord heeft in Pascal Jansen een nieuwe hoofdtrainer gevonden. De 53-jarige trainer heeft een contract getekend tot medio 2028. Jansen volgt daarmee Giovanni van Bronckhorst op. Die stapte anderhalve week geleden op als hoofdtrainer na de tegenvallende resultaten van de Rotterdamse club. De drup",
     "datum": "2026-12-25T16:15:34.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/G/y/d/Y/D/vgJjQA3LEpdEMRQELLmxCaFdMqF7e7mZnex7c4Z/1x425x3904x2196-1024x576.webp"
@@ -1982,6 +1982,15 @@
     "foto": ""
    },
    {
+    "titel": "President Finland: neergehaald object waarschijnlijk een raket",
+    "normalized": "president finland neergehaald object waarschijnlijk een raket",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmJPOFMwYnVYQVVCbWVwemJtY0hlU3gycmYtRWtiUUR2V1gwbG1zMkpwWFBTR1Q3Nm1yYmM2blcyTVlHQVdDcjVGSnY0M0J3Ylg4SE84Mml6b25SejVqX1ZYQTJwS2FURmQ3SnZ4SXJ4cDkwaTdKRklMWnI2MGQzLS1fWWlPbFRvTk9MWVZxTDREZWs3R1c2MDB3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T16:12:20.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Sligro roept rundercarpaccio terug om E. coli-bacterie",
     "normalized": "sligro roept rundercarpaccio terug om e coli bacterie",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3k3RGJXWmlWdElSQ2hOWG1taE5xRnl4bG1jZjRFMktSOUh3ME5ld3FhZHd5LTRzOFlCc1VfbmFKbFVhR05PY0xpcVRZTHFRZkJXazVxeVRFb2FOZ0hLS0dYMldwSndKZGV4YzBxUFA3bjhCQU9rRjUzZTRtQ0h6Zl83SEtuLXpkaktULVJqcw?oc=5",
@@ -2090,6 +2099,15 @@
     "foto": ""
    },
    {
+    "titel": "Japan gaat meer meebetalen voor aanwezigheid troepen uit VS",
+    "normalized": "japan gaat meer meebetalen voor aanwezigheid troepen uit vs",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2N0QlV4WkpwaHBVY2tLNkw2MzRsOFVZa1VKZEFKX3JpQ0ctYzZFWFBGSWprMzJSZ2hHalp0R1NndnhtdU1DOExRdzlpMXdTRGMxMkV2WE53aEU3cnBMY2IycUs1OEg2SGFLQjFBMjV1c0JrcGV2ZGZvUGpRZWQtWExmczdpbDUzOFBEY0U1N0ZIeHpZdHpJ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T07:11:21.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Grote woningbrand in Assen, bewoners geëvacueerd",
     "normalized": "grote woningbrand in assen bewoners geevacueerd",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcTI3NmJrZHpnU1lGUmNud3BWYXRXSmE0R3diZmduOUtua3VPQ2N1enVOUVE4ZVdhNWdzZlp5d1VINUF1UFlZVzd2Q3o3ejNvTUxnLUVnLXNwT3dVdlRmNkFMRG5TdVdCSjExaFpqRGFDZE5WX3htbHlfN3dMbnhIaDlZcjB1bzA?oc=5",
@@ -2104,15 +2122,6 @@
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0NYcHc0ZGV5R1RZOFZ0V1JDNkVBTVl1d3JieFZfNVdGMmVLRGpVc0hFNExXSGlOMm1ZZ0FVVTRUNVdEY3diZTBDOWRyRzBKd3NTcFd4YUlXNk9BbDdQTk13OVE3QnhudTRPMUlwWnVtTUh0MTZ3OHc3T0lSc0hjS1V1WWdSdWtTNzNmUGxzdEw0VmdtZGZ4Z0Q3eGpfeFlXU1JFSlZtSEg4Mlg5cnBnZ0t1dDEtOGFBeTNIUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-24T22:31:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Slachtoffer naar ziekenhuis na mogelijke schietpartij Vlissingen",
-    "normalized": "slachtoffer naar ziekenhuis na mogelijke schietpartij vlissingen",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc2lTUzdKWXpCS3dyV2hDVjJncmtLUmR4VVZ0Zl8tVkdqcmxCYVdScXFNQkxpeHFmQ1J1bktCcHBYRG9CSm56V1NPYk5EaHo2TlgyeVVtZUE0R1lPOUtRNTRWYlh5Q1drR3JNQ01hMTFTMktWN0VsSERJc1BIWDNKdnRDWElIcnJ5bm44eWJfQTIxOWd4WXI4X0R2SjJhMEZFdjZXUktR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T22:29:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb3M3VmEtMTVGTFg1aDdhbDQxRDNFQUhEdExTT196VTJyNDZmY2FIbjFfOXRsSkY4T1Z2M3RSSlM4YS1PNlNFYUYxeE0yS2RXeTBIX3BUMEtsWjNyNDdETVpyY3JFam9Ed0Z6SXZWZzV6amIzVngwWmZzc2ZteDlvYjBxYWlzVUQ2XzFrb0VJbnpneHQzMkJNN21Gbjhvb2FZMVFnV3FYZ0JpbUQxUkVGWnJGRjBkOE1aaXpQWDVQS1hBSU1MWGpV?oc=5",
     "samenvatting": "",
     "datum": "2026-12-24T17:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Honderden mensen in de rij bij café Seventy-Seven tijdens 'kerstnacht': 'We vieren het met heel Middelburg'",
-    "normalized": "honderden mensen in de rij bij cafe seventy seven tijdens kerstnacht we vieren het met heel middelburg",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRDk2QmZwdjVFUDBqSXBBWXZGSkpZZ0EweE90QUZKWFpXbVcwd2lFTzdmRTJ6dmJGNWdMWEZObE1CWnplbGRHQ0ZXLVc5V2E4OVhxU05laXN2bWJsZWo4cGZJc1dzOGtHSmVOa3BTZFNzd1lOTDdnTlZrYnhoNmdfY01vVTBWV29sdWJuTTQwUGlfcGhMdzdjUm1fX1loeDBPTkV0ck4wRTQ0VXQ2clFXTzZyam9adkFUNVZOUmg1bDVHSS13cklsbC1sSlM1S3U0aGI2SEV4NjV6UWt1WWtWOQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T16:23:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2483,7 +2483,7 @@
    {
     "titel": "Platina echtpaar: hij ligt op zijn 91e nog onder een oldtimer, zij schenkt perenlikeur van 41 procent",
     "normalized": "platina echtpaar hij ligt op zijn 91e nog onder een oldtimer zij schenkt perenlikeur van 41 procent",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbm9XY2lwM2VZU19rQTNRUmp4RUhoWDV2RUU2VWJ1cGs4aGhMY3hOMEZhbUJvcTlENHpXMzJzVy1KakVxR1h5ZVBsRnQ0QlRUeDItT2FnMElVRldzV1VPUmlUcE45bnhVX2o0T2tjNjNBZjJGcE5kTlN3WTR1anlvOGFTV2NlR0hLcXVadi0wWl9Hc2ZwWUxUdHNqa1QxNF94Q0NjaVhGN3pma1dWVFJXMjhWcW8yNkZFbktDWThINXIzZWd5dHdCdmZwUGFCOHpk?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYWZMaUl1NC1YemlkSVJrOGNZOWxJNWQ0Z3BLUHVJbm9WenFPZVBwWG1KY0xENXJzd0o0Y255NjlZX2hSa1RFc05Jd1dLUXlReFN2eDZkdlJHcTlfYzY4dmtKWmNoZEtNYUZJYjhGdWhfLXR5cVJjYVJreE9pN3Q2ZDlGT0ZHNUpGeVkyQjMzZGtCdVRQZlM4aUpvZHMwc3dYenlNaGZBQllNRWZJbmRoRVVlZTNfUmt6WHN4MkdVZUtBbnBxWHlKZnlCOTZuY0R1THc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T09:00:08.000Z",
     "bron": "Google Nieuws",
@@ -2571,15 +2571,6 @@
     "foto": ""
    },
    {
-    "titel": "Auto botst tegen boom in Heinkenszand",
-    "normalized": "auto botst tegen boom in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0dTNmJoR0xkbDZLQjVlOWdMNE1XeE52dkx5WmtPMUs5a2dBeExDLW4tYTZHNjJfNG9qRlpXUUhuLXA0ajFWbkU2Rms5ZTVEQXFCU2ZFNWE4YWV6bVVEWXVkbHdabXlWVmsxYUpZdGx0S21zZlFtTl9HS2R0ZXlwLTVlYUkzRHRsV3p4cVJLclFmdw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-21T07:49:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Aantal leegstaande huizen in Borsele neemt iets toe",
     "normalized": "aantal leegstaande huizen in borsele neemt iets toe",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHNhTTJGR2RxZGppcU81SmVMQ2lVTGtwYndPRDFJV291NTZ0Z05oMl9JUWJTLXZfeGZQREs5YUp2Zm04ODVlMVhYZkFWSGY3OFhfY3ZGeE9zd0pLeGlxSzdibkRyM1pkOGNVemR1YUdPeTVjX0NIdUhrWDZGUnZIQ0pGd3BUSzViZ01WVTRNZ2M?oc=5",
@@ -2612,15 +2603,6 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeW5jQ2lfYTJYRUViOE43RWZ5Mk1sVmhKakNuX0FjbjRQTElvUjRmUFhOVzB3dE1Bc292cVpwTng4Y001M21jTWZvSzB4VnQ2cU5kdFhHMFFKVERjUmtnNExvOXdoYmhLUjRoNThfLWNtZ1NFNWlzLWdRdnlLZmxaNnk3czFnZFFUQlMwOU16akpPWTF4UXhLX3YweGk5LXZRRldZQ0dxZ19ES1FHb01raWV3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T14:55:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Toegang en eten zijn gratis bij nieuwjaarsbal in Baarland, aanmelden is nodig",
-    "normalized": "toegang en eten zijn gratis bij nieuwjaarsbal in baarland aanmelden is nodig",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeFlzdWNtNGRpMHdXMnNxVFlpNWNLdXVZbXhrd2FBVFZodzUxUm5NNE5sZ2dfUTRMTU5pNDUwT004Y2ZZSDdPWnZDNzRvczMzR1FTQ2RoS1JXVkRBZEY3QVN0clJmbXZ3Y3dfcHBnck5ZT2NNb1pMWEwxWjUtRF9JS3RXeXphYVVERlZlRVQ1TkZ3SHhFVXdaTk95OVhZdnAyZi1CX3Npb2EzbFN0ZXllYlJvS01wSWFrdWt6UHNR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T12:33:18.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2661,6 +2643,15 @@
     "foto": ""
    },
    {
+    "titel": "Botsing tussen twee personenauto’s op de Havenweg",
+    "normalized": "botsing tussen twee personenauto s op de havenweg",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVdhOC1CaUtPNWZJSUltZ1lzMFpuT2tPaVE4U0pzS1NHOGRnVUZoWVdqekJEWDhHdHl2aEVaQVdSVjJyQ3JqT2pkQWwxZmVEc2FsVnI0SzBJOEtITE9GcFdNVEJ5U2w3MmZUTUVQOGpyMU9TZVJkQjRuMzFSWDY1QkNEVDgxRDU3b0JPTlE4QjhWaUlXSnVVWXNHZHB0d0JU?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-15T07:07:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Nieuwdorp behoort tot koplopers met zonnepanelen",
     "normalized": "nieuwdorp behoort tot koplopers met zonnepanelen",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3g3THN2ZTlXQ0pINDN6T2dVa0FrT1pTUG9Cck8zMDl1ZEp5eUExLThIUkNldHdDVzN1UFJUamVmM3JRdnJMSE40c0RaX2wzUkctVTdBWDVIenhaNm9lLS0yemZvdVkwX3VsN3NaTlhWU2pieDFmcUhQRWRzOWVLVXM0SnVxd2NFc0d0MkJidER0U2hwckhiX1dQYVYyLXls?oc=5",
@@ -2675,6 +2666,15 @@
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDI5aFg1WXpXaURKRVZQUXZxUFVJVkRPRTNIZ0lEMi0xZ0QwMDBnMURvTFdBVFVfYW5TR3lDaU13Wm1FaFQxbVk2SVR1RVVIQWdEcm5IU2c2Uk5uUTl0aE9jM18zQ2VxTjJHYzRPNWYwbGp5SWZmdldvUzhHbkgzTXc5bGtabkZrRHVGOFFrYWZGR3cwWGJNZy1OTGw5aVNreE9iUA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-14T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Maaltijd Thuis Borsele zoekt bezorgers in Heinkenszand",
+    "normalized": "maaltijd thuis borsele zoekt bezorgers in heinkenszand",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVpoT2ZEdVFNdGpxMVlMdTFlLTBZUklOeWNQRjgtVnpCTVBsdHM5UHRZeTJicmNPbzJBYng2aFdOS2JJOWJQdTVTdXFyNlk0VVVURU5GOU5BOHo0OWoyYm8yU0Q2UkFuMUlpRXBJVlM3c3dGcmJFXzlZQmUyVGtCZEVOeVRQdlVCdV9VZGF6ZTZxUkpTaXc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T18:51:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2953,6 +2953,15 @@
   ],
   "roosendaal": [
    {
+    "titel": "Volle banken en kinderwagens in de gangpaden: de nachtmis trekt nog altijd jong en oud in Oudenbosch",
+    "normalized": "volle banken en kinderwagens in de gangpaden de nachtmis trekt nog altijd jong en oud in oudenbosch",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeUh2bmd0d2wySEVjci02ZWxpNzEzQ3Y2ZG1kbVlQcVpYQlRzY09JWFUzWmkyN0d5WFN4dlVfYm1oUVMzNjhJN25wNGVJd1QtQ0hjc2RmY2xtaWFoNDBVdW5aSzVySWhHc1Vfd3lQVWluRG9BbHZTYmJUODk2enZyMDBZMUgzb3d4TzRpM2hVTGpyR2UwN1o4a3FxZlZZUVF0MFphUjg5MGh3TTR5WUdwcA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T13:41:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Comedyshow Girls on Fire 3 in EKP-gebouw in Roosendaal",
     "normalized": "comedyshow girls on fire 3 in ekp gebouw in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdS02Z0FnV0JjOTFhNDQ1aGxYYnRWbjcwZlV2T0J5NHF6UUtQOEtMbmJXSm5QeDR1aEJGa1JXWC1CMWR4SXRMR05lU1BvSHhlVXlWdEpGQWtiQlVoODNaQWx6UWxIRHlIcHphNmR2Qk9zalF5MEp0TmtvOFQwcEU2b1pnOEh3UTMxZFEyZGZBUXNTQi1fZ18ydzFZRjc1SmJt?oc=5",
@@ -2982,7 +2991,7 @@
    {
     "titel": "Reanimatie op Gerard Doustraat in Roosendaal, traumahelikopter gealarmeerd",
     "normalized": "reanimatie op gerard doustraat in roosendaal traumahelikopter gealarmeerd",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLXQ3X0pNWVRGRllBREJqZ1NqVV9TMHg1YzlQcERHMlJxTTVhUXJPZVFwMTJCX2ZKLTlfYkIyV0Qycl94eW9TaDNySjFqQm9PMG1RYjZhWHp2dldadUN4QU5zN2o0ek8zbnVnWXcwN2tsa3ZSNl9xdHhsYmxsbnVYNmdPRmlPVGxyZlh3UURpWldJcG8yZE5fVDJna1ZGNTFqeFR2Rkg2emd4cFhfSnE0TEt5aUt2U185Ullqa0hHYzJsMDdETWtlcA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZVlUWk5MTFh2bnd0YmhzMTRPbW9LeWk4VDI2V0J1TDI3RTBuU0cxTVdIYk51SzM1SzBWN216MWR1bW9WWUpwVV9oSG5oRmlHb2c5UTRnT2hXcUFrNFhfZHo2V1MtUkQzMTFmVTRlbmV0SUVHb2xpcjJLd3lyRGtUV3d3bWh3cjBVX0F0NVhISWdXc1dlNEk5YWdTb3NiYnZHcHh5aGk1bGZKVzI0TXZtN2dwWnVKaWo4YXBsVU13RGVTZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T11:28:48.000Z",
     "bron": "Google Nieuws",
@@ -3088,24 +3097,6 @@
     "foto": ""
    },
    {
-    "titel": "Objectvergunning voor betonblok en truss in Roosendaal",
-    "normalized": "objectvergunning voor betonblok en truss in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRTBTSXhpeHQ2alF1VzBRU1E4bzJYNTIzaUczVTJ2NzhXaTZBRTk0VmstS051RlI4T1VlenBfdGdOaFB4UXZZbXI5ZERMaE9ITUQ4MTJFOUxtMUpON05CQ0NWUkY1RFI0M0NWeDRiWGpFUTEtY0NVbjVRNGNZQUJGLXl6dFd5QnJvUTR3ZEJHRWlwOC1YVzlYT053WVJCWnc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T09:50:02.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Energieopslagsysteem aan Atoomweg in Roosendaal krijgt vergunning",
-    "normalized": "energieopslagsysteem aan atoomweg in roosendaal krijgt vergunning",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR21aOWtmd3JEbGs5VVk2cktfTEc5M3Y4VDVrcDh1czBMQWJxRGFKUndUTkExM1RSZmVsX2stbmhlcnIxMlR6WHJmRnF6WURxT2ppUlI5VzZHVzh6TVl1VE5MVmZRWVNGZGpEY2toTi1VSmhEUFBUY01hNkRpYXJFVW5jMDdEMFVHbk9lVGRDOUxKenhsSUVxRUZJc2R1R2x6NUloM2FUdnBtU0M2QUE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T08:49:53.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Vergunning voor 161 woningen aan Jan van Eijckplein in Roosendaal",
     "normalized": "vergunning voor 161 woningen aan jan van eijckplein in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd3luRVpNWHlXMFcwanBrcWR3WUlXU0dIYWoxRDUzLUFIMFQxTm9JTGRsUk8zOGpBR0hlVXJRdkF4RWk2azNVNXJsQTR5QkM3dEZrZ25SVGVyTXpJVm9FUEx1MVpyT3REU0M3S0FmbFdCUVF3Q1dhdlZfeUpSY2tBdUlRVmNoQVNEblBEbE9rcERPOExIOGE3RHo5aVdSSjJhQlU0cTI5cjd4NTNSbGc?oc=5",
@@ -3162,7 +3153,7 @@
    {
     "titel": "Gemiddeld 177.000 euro overwaarde op een huis in Roosendaal",
     "normalized": "gemiddeld 177 000 euro overwaarde op een huis in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZzFPcXZ0czI1S29OZnp6VHh2ODBReXlNMVY1NHF4R3BXcTQ2cG5JemdPOEp6WDNoREZCQkg5UWxGRUU0Y1VQMElkbVk0bDlZQmxaQW1nb1NJYW5sSnV3R1g4cFVTLXhjM0R6UVlabU14UG5QdHRSZXoxbmdTV2QzaGtWX2txSTVHRUZQa2tuNUR3U2Y5YjYwVWltVFlQdE55?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHhfZ000Ui1RN3h3X3Y5eGMxYjI0bFpGbzNfT09KNjZGMWNOUk5teUY4UmtwT0V3dlNwYmJlZXFPejU2NU1kNDRZY0Z6UHFzdzlHLWNHVU4xelhlZHVzd2FiRTB4bkNpemJaN0pPYzl3TGhEVGFBVmdTSHdzSldBcVJzX1NkaE5ILXVnVF9iM2VoNmp4ck5fdjVpUDVrc0FOS1h6R184VQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T16:34:00.000Z",
     "bron": "Google Nieuws",
@@ -3201,6 +3192,15 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS2ZmZlg4aFFiZF9pRHlLd3BCSU0yNXpFd0FUZXdOMEliMXd6RUEyTERiV1NkM0hMSjFwSURtc2MzWF9CS0xfZUUwdUVmLVJnSEpWLWNlZ0JSMHBPVXNuZ29QRklwTkxCaFpFSnB6Q09fY0VXa2JKYmpNXzVpc2dydEhpT2lQbmEtUEY0VTd0T3hXMExTZ0pIUTZ3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T12:05:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Kapel van Saint Louis opent deuren tijdens de kerstdagen",
+    "normalized": "kapel van saint louis opent deuren tijdens de kerstdagen",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV2I3NTJUVXZGTXQxTjhpQlpaQ09ISU5hVEJXSlpRcThwRFNqYWVpQk9PM2hJVmhwN2FhX1ZfdUZCQ1FtNV9lTjlZZy1PaTR2QWpDenlfU1B2ajAybTdtQ29BbEFXNUU4TW96WTQ3emVsdC1PVWFQYnh6Vk1Db1hsdkpaaUN4eVA3V09kRF9LMlJnQ3UtMk16eDYwZjU?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T12:02:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
