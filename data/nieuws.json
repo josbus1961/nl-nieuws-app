@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-25T22:07:24.207Z",
+ "gegenereerd": "2026-12-25T22:32:47.501Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Gijzeling gaande in tbs-kliniek Nijmegen",
+    "normalized": "gijzeling gaande in tbs kliniek nijmegen",
+    "link": "https://nos.nl/l/2645364",
+    "samenvatting": "In de Nijmeegse tbs-instelling Pompekliniek is een gijzeling aan de gang, bevestigt de politie. Er zijn veel hulpdiensten ter plekke. Een NOS-medewerker zag eerder op de avond veel politieauto's richting Nijmegen rijden. De politie doet geen verdere mededelingen. Later meer",
+    "datum": "2026-12-25T22:29:45.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/D/A/r/q/o/JYczs1smgTDgz5sr6AFBNvXXAtLDVpLS9qyWRh/8x260x2544x1431-1024x576.webp"
+   },
    {
     "titel": "Te vroeg voor conclusies over Russische raket in Fins luchtruim, 'opzet niet uitsluiten'",
     "normalized": "te vroeg voor conclusies over russische raket in fins luchtruim opzet niet uitsluiten",
@@ -38,6 +47,15 @@
     "datum": "2026-12-25T21:03:48.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP251226110-1.jpg?itok=pUwjUd1Y&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Fay, Dovydas en Veronika zingen Marry You tijdens battle van The Voice Kids",
+    "normalized": "fay dovydas en veronika zingen marry you tijdens battle van the voice kids",
+    "link": "https://www.rtl.nl/boulevard/video/5559b3f9-d037-4469-829a-94c7757c4ed3/fay-dovydas-veronika-zingen-marry-you-tijdens",
+    "samenvatting": "Meer zien uit aflevering 7? 'The Voice Kids' is elke vrijdagavond om 20.00 uur te zien bij RTL 4 en vooruit te streamen bij Videoland.",
+    "datum": "2026-12-25T21:00:59.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=5559b3f9-d037-4469-829a-94c7757c4ed3"
    },
    {
     "titel": "Emma Heesters krijgt spontaan trouwkriebels in The Voice Kids",
@@ -254,27 +272,18 @@
     "datum": "2026-12-25T18:01:56.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/frtx9vlag3ni_sqr256/100/0/533/533/de-films-van-2026-van-een-mythisch-epos-tot-een-overvloed-aan-vervolgen.jpg"
-   },
-   {
-    "titel": "'Ik wil naar Gouda!': treinstoring raakt reizigers op eerste kerstdag",
-    "normalized": "ik wil naar gouda treinstoring raakt reizigers op eerste kerstdag",
-    "link": "https://www.rtl.nl/nieuws/video/video/69a5f029-fa59-416a-84f4-936071f0f6a5/ik-wil-naar-gouda-treinstoring-raakt",
-    "samenvatting": "Door een brand bij een ProRail-verkeersleidingspost in Den Haag was het op eerste kerstdag lastig reizen met de trein. Het vuur ontstond vanochtend in een transformatorhuisje op een afgesloten terrein, bevestigt de veiligheidsregio aan RTL Nieuws.",
-    "datum": "2026-12-25T17:56:38.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=69a5f029-fa59-416a-84f4-936071f0f6a5"
-   },
-   {
-    "titel": "Doomsday haalt in Amerika na week al half miljard dollar op",
-    "normalized": "doomsday haalt in amerika na week al half miljard dollar op",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672572/doomsday-haalt-amerika-na-week-al-half-miljard-dollar-op",
-    "samenvatting": "De nieuwe superheldenfilm Avengers: Doomsday heeft na een week de grens van 500 miljoen dollar geslecht in Noord-Amerika, meldt Deadline. De Marvelfilm komt daarmee op gelijke hoogte met een andere film van de studio, Spider-Man: Brand New Day, die afgelopen zomer ook na zeven dagen al een half milj",
-    "datum": "2026-12-25T17:42:19.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP251226099-1.jpg?itok=yDky7ELS&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Gijzeling gaande in tbs-kliniek Nijmegen",
+    "normalized": "gijzeling gaande in tbs kliniek nijmegen",
+    "link": "https://nos.nl/l/2645364",
+    "samenvatting": "In de Nijmeegse tbs-instelling Pompekliniek is een gijzeling aan de gang, bevestigt de politie. Er zijn veel hulpdiensten ter plekke. Een NOS-medewerker zag eerder op de avond veel politieauto's richting Nijmegen rijden. De politie doet geen verdere mededelingen. Later meer",
+    "datum": "2026-12-25T22:29:45.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/D/A/r/q/o/JYczs1smgTDgz5sr6AFBNvXXAtLDVpLS9qyWRh/8x260x2544x1431-1024x576.webp"
+   },
    {
     "titel": "40 jaar Wereldkerstcircus in Carré: 'Kinderen van toen komen nu met hun eigen kinderen'",
     "normalized": "40 jaar wereldkerstcircus in carre kinderen van toen komen nu met hun eigen kinderen",
@@ -535,15 +544,6 @@
     "datum": "2026-12-24T16:51:16.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/552x8l4aqxyf_sqr256/607/0/3234/3234/daklozen-en-eenzamen-uitnodigen-voor-kerstdiner-hij-had-drugs-gebruikt.jpg"
-   },
-   {
-    "titel": "Syriër (21) opgepakt in Ede, wilde mogelijk aanslag plegen",
-    "normalized": "syrier 21 opgepakt in ede wilde mogelijk aanslag plegen",
-    "link": "https://nos.nl/l/2645260",
-    "samenvatting": "De politie in Ede heeft maandag een 21-jarige man uit Syrië aangehouden in een onderzoek naar terrorisme, meldt het Openbaar Ministerie (OM). De man verbleef in een opvanglocatie van het Centraal Orgaan opvang asielzoekers (COA). De man had mogelijk plannen om een aanslag te plegen, blijkt uit infor",
-    "datum": "2026-12-24T16:24:40.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/7/5/R/E/f/XnPvEumm4tvtJWhySFK936GcEqri6B9MTN5xMKt/0x0x1920x1080-1024x576.webp"
    }
   ],
   "buitenland": [
@@ -1382,6 +1382,15 @@
     "foto": "https://images.cdn.nos.nl/5/7/k/f/q/Q/9RqMLFHChPruLpvtqzdwc9a3a1JE8W629okRNRJ/170x1x1600x900-1024x576.webp"
    },
    {
+    "titel": "Video | Doumbé slaat Jake Paul knock-out met snoeiharde linkerhoek",
+    "normalized": "video doumbe slaat jake paul knock out met snoeiharde linkerhoek",
+    "link": "https://www.nu.nl/333552/video/doumbe-slaat-jake-paul-knock-out-met-snoeiharde-linkerhoek.html",
+    "samenvatting": "",
+    "datum": "2026-12-24T23:08:03.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/091x7keak7ww_sqr256/324/0/1196/1196/doumbe-slaat-jake-paul-knock-out-met-snoeiharde-linkerhoek.jpg"
+   },
+   {
     "titel": "Jake Paul gaat knock-out tegen tweevoudig GLORY-wereldkampioen bij rentree",
     "normalized": "jake paul gaat knock out tegen tweevoudig glory wereldkampioen bij rentree",
     "link": "https://www.nu.nl/sport/6420947/jake-paul-gaat-knock-out-tegen-tweevoudig-glory-wereldkampioen-bij-rentree.html",
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-23T20:01:22.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/D/B/t/3/Z/Vveb2wkK8SS4Q7HNXNdd2j1G8L1Zpy5gsNwb649/8x211x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Parijs-Roubaix op de tocht door verkiezingen, ruil met Amstel Gold Race kan niet",
-    "normalized": "parijs roubaix op de tocht door verkiezingen ruil met amstel gold race kan niet",
-    "link": "https://www.nu.nl/sport-overig/6420852/parijs-roubaix-op-de-tocht-door-verkiezingen-ruil-met-amstel-gold-race-kan-niet.html",
-    "samenvatting": "De komende editie van Parijs-Roubaix staat op de tocht door de Franse presidentsverkiezingen. De eerste stemronde van de verkiezingen is op zondag 11 april. Daardoor is het de vraag of de wielerklassieker op dezelfde dag kan doorgaan.",
-    "datum": "2026-12-23T19:58:48.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/yhrxu4hallos_sqr256/849/0/2717/2717/parijs-roubaix-op-de-tocht-door-verkiezingen-ruil-met-amstel-gold-race-kan-niet.jpg"
    }
   ],
   "cultuur": [
@@ -1932,7 +1932,7 @@
     "normalized": "persoon door helikopter uit verdronken land van saeftinghe gered",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZEE0SW9LZGpSM1pfR25YaG1JTU1zZFRTTWFpbEVFM2Z3dGpuZk5FUXl4RjZ4MWlEemFjLVBPX0lhaVlucDVobmpwdGtQakRwMlQ1X29LQ0JNMnhmXzNpX0pLVFNpOV9YaENHMjBZeGktTWxaWjhPOHYxdmVKRVNqYnVBSFZxcE1IRjlkQmVIS1o4M21SNU12UHFMY05lLUw4?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-25T18:41:19.000Z",
+    "datum": "2026-12-25T18:41:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1955,11 +1955,29 @@
     "foto": ""
    },
    {
+    "titel": "Dat is dan weer een nieuwe kerstervaring",
+    "normalized": "dat is dan weer een nieuwe kerstervaring",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbllacHJYVWlCQWl5c253UmNBQlZXTGR0N00xa2tYWlRXWGRoOHpnWjZyd0JXZ21mNDItUFVPaUtiNDMwZndLdDMzWURoYjFBSEREM2RZR2cyY19jSlJyRUlONmZIZnZSQXcwRG5YTElPUjBsWnNzU2NXa3FVNEZyTzhvVEdXRktjR3c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T18:00:45.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Geniet vandaag nog maar van deze vrije dag, volgend jaar valt Kerstmis volledig in het weekend (en in 2032 is het nog erger)",
     "normalized": "geniet vandaag nog maar van deze vrije dag volgend jaar valt kerstmis volledig in het weekend en in 2032 is het nog erger",
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZ1k4VXVqSTR6OFJzRjNLVG9zMklqOEpFY3AyZUNSZExxcDhQSVo5czY1OUlWYWtxbW9FcjNlZE5meTB5ZkFXaGdkX3JzZjk2M29kYUFrbGczX2wxbnFiVFhSbVVJbVR1MW9vNFlhX1FNaEk1aFBuX01jbTdfS0VtUGM0OW9pczRNWWNSaEpYYm1XaWxlZktVX3RFdXQzLThmb1ViSEFXWmFULUVXRk5VQi1MczgtVExpTXRfcHVjMjZOYkQ5Mk9ZUFh4RHNhQmoxZWtoaU44U1lVQjg3dHBhaklyVDI1YWNDSXNjbTdvTXNOYTA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T17:51:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Belgische vrouw met Kustwachthelikopter uit Verdronken Land van Saeftinghe gered",
+    "normalized": "belgische vrouw met kustwachthelikopter uit verdronken land van saeftinghe gered",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWC1tUDZEamdIVFlVZWNPWnYzYW8wSnFiTjI3RndmZzJLaUNKc3ZCTllvaE9Wc19PaWM2SWFSTDF6RGVUNENBLXdsRHdUcG5FRXk0OWxDVDFLQTQzYmdZSzZMZzlzYTFTT2w0akl1cVlXYlVvbU1ZbG93c0RzaGVnUkxacHVtM2liNmJ1T3hXWndRZ0tISHpTc2RMS0lpYzkzQXZwTERPaUVWZjJpUGN3ZUdB?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T17:26:50.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1996,6 +2014,15 @@
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbl95R1VSS3ZobDVEczlDb1REX0ZRX0k2RUNKQnpiX1lmOFY5OHNjT2hwUXI1MXVEa0hWMXpiMUNDNXAzNjkwQkNoMnpCeW1zMDU2dm1kX3RYRVVwazE0SURVLW05UmFSbVhXV2lXZ09xUkhzc19hdlNheDhSMzZhb2lWaHFNeDJ6LUtJNndn?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T16:28:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "President Finland: neergehaald object waarschijnlijk een raket",
+    "normalized": "president finland neergehaald object waarschijnlijk een raket",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmJPOFMwYnVYQVVCbWVwemJtY0hlU3gycmYtRWtiUUR2V1gwbG1zMkpwWFBTR1Q3Nm1yYmM2blcyTVlHQVdDcjVGSnY0M0J3Ylg4SE84Mml6b25SejVqX1ZYQTJwS2FURmQ3SnZ4SXJ4cDkwaTdKRklMWnI2MGQzLS1fWWlPbFRvTk9MWVZxTDREZWs3R1c2MDB3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T16:12:20.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2045,6 +2072,15 @@
     "foto": ""
    },
    {
+    "titel": "Canadese media: sommige banken door cash heen na grote vraag",
+    "normalized": "canadese media sommige banken door cash heen na grote vraag",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVTlONGJNTTc5UUpVSHhjNlVIQjY0WERRdGstSkdMaDJHcnZlNWNXZGNDY3lSckNOcDFwZU1aeF9wSno4ZHM4cTh5b2NOako4c1VJTllCeGQ3M0ZtVW91d09LaVVGWUdDV0hzaG5RRFpIQ1NDM2o5N3hWQmZsR1RZQ3NuNkdWbU9wUlVLRVY0TGhsaEdNTThZ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T12:06:02.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Van den Brink (CDA) dwingt Zeeland maar faalt, stuurt Kamer 252 asielplekken en Terneuzen 200",
     "normalized": "van den brink cda dwingt zeeland maar faalt stuurt kamer 252 asielplekken en terneuzen 200",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY1VnUGFINnhIWGFEbzFKUElUbzI5MEF4UVVwN0drU09ya1I0MXlDWnZET3VNZ1Q5UGlfd1dRSkloakc0YzU5NWZjSk1xbzF5N1daVzQxaUl5eHV6QzVLbGVIME5XZTVBVUdXMTF3NktGZmhJeWFtTnBGalIwTUd6ZXJFeFBoeVd6VGRoQnRNLUdnbHUycmdUNzNDdmhBSkNmU3F5SQ?oc=5",
@@ -2066,15 +2102,6 @@
     "titel": "Hey, die ken ik! Deze Middelburger zag je in 2026 op tv",
     "normalized": "hey die ken ik deze middelburger zag je in 2026 op tv",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZV9CcWVHMndwdU5EOW5yaTllQmdQZkJXc09RcWN4VWF3dHh0YlhpUEVUVEN5dGlWMVFQSXBWRWE1Y1pKUHNaeTNkYkpnWnp4NkN1NmZoZzE1Zk9IYWNxcHBrbzMzaDR0ME1fbkdWYzQxSTNSMTJZbE1CakcyTy1qbTJzNTN4Q0tx?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T09:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Geen GTA, maar Slabberjan: broers Bosselaar brengen vergeten spel terug naar het dorp",
-    "normalized": "geen gta maar slabberjan broers bosselaar brengen vergeten spel terug naar het dorp",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQkFTR25lNjhKWElGYlJDYml5aXh3TWR0cVpxWWdteS1GQzVvY0xHNldXVnFrLXpyc1p4XzdObkxaOGRZTEtHbFJNMWlfZE91M2QzTGstZEF2VW03a2dFbFJuOUxmbEtaV2dWcmxkQ25DaFdwV2hjM0QzeVdXTi1QUExHQkV4aXB1djZSLUk1RXc1Q0lNN0s1S3Zybi1Xa2dHT0tEb3hYUzVXdkNpY3Zna2VpMEZNYnhEaG16Yw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T09:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2117,6 +2144,15 @@
     "foto": ""
    },
    {
+    "titel": "Politie houdt rekening met 'tegenreactie' vanwege vuurwerkverbod",
+    "normalized": "politie houdt rekening met tegenreactie vanwege vuurwerkverbod",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcnJuRmptaTFGUkdiZHR0UU5BXzJvRGFqemhzbEo0X0VtZTdxRDY2NG5SenFTQ0RvaUFuWm9sWEh2bWdKRFg2OVhBSHdPRVhLWDJGY0doNXo1OVRMXzhvR0NDbjhnekJmY01vaFJaZ0p3WGcyaERPdkYwMHc4ZkVxNFgxNm5UQUE2S0RiNmhhNGxseGhKbE1QczFYRQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T06:21:20.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Grote woningbrand in Assen, bewoners geëvacueerd",
     "normalized": "grote woningbrand in assen bewoners geevacueerd",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcTI3NmJrZHpnU1lGUmNud3BWYXRXSmE0R3diZmduOUtua3VPQ2N1enVOUVE4ZVdhNWdzZlp5d1VINUF1UFlZVzd2Q3o3ejNvTUxnLUVnLXNwT3dVdlRmNkFMRG5TdVdCSjExaFpqRGFDZE5WX3htbHlfN3dMbnhIaDlZcjB1bzA?oc=5",
@@ -2135,47 +2171,11 @@
     "foto": ""
    },
    {
-    "titel": "Slachtoffer naar ziekenhuis na mogelijke schietpartij Vlissingen",
-    "normalized": "slachtoffer naar ziekenhuis na mogelijke schietpartij vlissingen",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc2lTUzdKWXpCS3dyV2hDVjJncmtLUmR4VVZ0Zl8tVkdqcmxCYVdScXFNQkxpeHFmQ1J1bktCcHBYRG9CSm56V1NPYk5EaHo2TlgyeVVtZUE0R1lPOUtRNTRWYlh5Q1drR3JNQ01hMTFTMktWN0VsSERJc1BIWDNKdnRDWElIcnJ5bm44eWJfQTIxOWd4WXI4X0R2SjJhMEZFdjZXUktR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T22:29:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Sneeuw in Australië tijdens kerstavond, en dat terwijl het zomer is",
     "normalized": "sneeuw in australie tijdens kerstavond en dat terwijl het zomer is",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYktOM1RmVElfb3ZSVkphWHJSSi1fc2xZMTRPTVNJZ0tTQXJacTJKZUxjc3hpZFJjN0E4Q0FqMGdkQjdJWlJVZlRDQW4wQU84QzhXcjFSZnJUZEwxV1VMNHdOZXNNYVFPOUNfcDUwbEQyQ0lBejNVNk8xeWtYc29WT3J4b2Zrc2hlNHlhNF8tcGpCTEhiTXJuWkxFYjA2YzltcVdLMURjZk9ldw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-24T21:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Twee gewonden bij ongeluk bij Sint-Philipsland",
-    "normalized": "twee gewonden bij ongeluk bij sint philipsland",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU2xOUVA2c0JLbG1Kb0FxT3dnT1MwV2J3VmpZMUtUYUNqQWZCTTBua1hrcEM4STRNM1ZSaVJOMGtGNjU5UmVfNEdWeGNmZ2hQWHZJTVNYLU5KMTBTaHlCTGNJTXdkbG1DbnRmYlYzSGpQLW9DUTJrV09aeXY4RUVYUi1SUGpGd1J6WmFpdkdCNVc1ZDgtckE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T19:48:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Brandweer blust brandje in Graauw",
-    "normalized": "brandweer blust brandje in graauw",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LYnRfRVFvZTJzNURTdXNrM001UTBWTXg3UDFHUlBpdmVLMHFydWZyZ0Q1cEFPaXpjWG9yZDRZd0VlSW5TX2NTYThPbTdoczM1UXg3NjZGOUNEaUhoMF9DZVlfUTVOZFNjSGtvbWpaMWdUQkFkcHZOdDJZdWM?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T19:32:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "KNRM vaart uit met kerstbroden om bemanningsleden fijne kerst te wensen",
-    "normalized": "knrm vaart uit met kerstbroden om bemanningsleden fijne kerst te wensen",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT2pWdTVTclRoNVdiakNlaGVWeGxVdnF5TEZPMC1nek5KYWQ3aklMdm9MMEo5MjB0Q25rb2EzblNTSjI5ZU8tU0pKOWpvNTQta3FpdENEVl9QZUo1QnRLVzRoR1lzYVpFV1dNNExIaUh4bF93NVl2MHpWa0Q3b3hhamQ4OGdJajhOTVRmcDhNUUhuNl9iMldwNkc3VFNKREhUano1TkJPbDduWUxnQWJuVzV5aXRkVEE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T18:54:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2598,15 +2598,6 @@
     "foto": ""
    },
    {
-    "titel": "Toegang en eten zijn gratis bij nieuwjaarsbal in Baarland, aanmelden is nodig",
-    "normalized": "toegang en eten zijn gratis bij nieuwjaarsbal in baarland aanmelden is nodig",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeFlzdWNtNGRpMHdXMnNxVFlpNWNLdXVZbXhrd2FBVFZodzUxUm5NNE5sZ2dfUTRMTU5pNDUwT004Y2ZZSDdPWnZDNzRvczMzR1FTQ2RoS1JXVkRBZEY3QVN0clJmbXZ3Y3dfcHBnck5ZT2NNb1pMWEwxWjUtRF9JS3RXeXphYVVERlZlRVQ1TkZ3SHhFVXdaTk95OVhZdnAyZi1CX3Npb2EzbFN0ZXllYlJvS01wSWFrdWt6UHNR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T12:33:18.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Positief beeld voor Zeeuws hoogspanningsnet",
     "normalized": "positief beeld voor zeeuws hoogspanningsnet",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX2JSdWVOY1BwMWswUFJ3OWpmOWhNcmJmcmlOTnpvcVZTNkJZM0daajVIcnJtOUVteXIyYi1UVG83Z0JvbFdXYjZQVXQxM0o5WlVJaVdhZlhuSFFCRzlOZmN1c0U4T2hma1U4Vk5pLWs5aTNyZFJhVTZ2TlJMQXdKN09ucUpmWGVzd29uMWJDdENpTFVRYnZScE9n?oc=5",
@@ -2675,6 +2666,15 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVpoT2ZEdVFNdGpxMVlMdTFlLTBZUklOeWNQRjgtVnpCTVBsdHM5UHRZeTJicmNPbzJBYng2aFdOS2JJOWJQdTVTdXFyNlk0VVVURU5GOU5BOHo0OWoyYm8yU0Q2UkFuMUlpRXBJVlM3c3dGcmJFXzlZQmUyVGtCZEVOeVRQdlVCdV9VZGF6ZTZxUkpTaXc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T18:51:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Tientallen overtredingen bij controles in havens, ook Borsele deed mee",
+    "normalized": "tientallen overtredingen bij controles in havens ook borsele deed mee",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX0FEYXlJc1dnWkJTT014T3hDLXVEZjQyNEY5anZsTG9TOG9zUjhEQzJrVXBUN2FPZ2NuTy1RMU85QkljeUFSanA4Ri02V01RZ2ZRMDdQMzljVUo2dlZSUGZpQXZ4V1pwS1YxMkptVGR3QlR6S2JSS0diX3AxTkVOdUYzUER3OUh6OWMxTUxDeGp6SzVZQXVwLTVVeEdZNXVta1FrZ2tfSERxT0ctc2pjMDRR?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T12:24:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
