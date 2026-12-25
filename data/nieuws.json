@@ -1,8 +1,44 @@
 {
- "gegenereerd": "2026-12-25T20:25:30.327Z",
+ "gegenereerd": "2026-12-25T20:50:59.610Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Noodweer VS houdt aan tot Kerst met overstromingen en stroomuitval",
+    "normalized": "noodweer vs houdt aan tot kerst met overstromingen en stroomuitval",
+    "link": "https://www.nu.nl/buitenland/6421011/noodweer-vs-houdt-aan-tot-kerst-met-overstromingen-en-stroomuitval.html",
+    "samenvatting": "Het aanhoudende noodweer in de Verenigde Staten zorgt ook met Kerst voor grote verstoringen. Zeker 200.000 huishoudens zitten zonder stroom, ruim 340 vluchten zijn vrijdag geannuleerd en op meerdere plekken zijn overstromingen.",
+    "datum": "2026-12-25T20:41:23.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/komxkixa8zf4_sqr256/242/0/5145/5145/noodweer-vs-houdt-aan-tot-kerst-met-overstromingen-en-stroomuitval.jpg"
+   },
+   {
+    "titel": "Fragiel kerstbestand Oekraïne loopt af, doden en gewonden aan beide kanten",
+    "normalized": "fragiel kerstbestand oekraine loopt af doden en gewonden aan beide kanten",
+    "link": "https://nos.nl/l/2645362",
+    "samenvatting": "Het eerste kerstbestand tussen Rusland en Oekraïne sinds het begin van de Russische invasie loopt vanavond om 22.01 uur af. Sinds woensdagavond geldt er een staakt-het-vuren. Grote aanvallen bleven uit. Toch werden er de afgelopen dagen ook schendingen van het bestand gemeld, waarbij aan beide kante",
+    "datum": "2026-12-25T20:38:19.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/8/F/b/F/W/jnc88BrvbiFueSCVYxujSP3pCVs59SpGiZnuALB/8x115x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Israëlisch leger: eigen luchtaanval doodde waarschijnlijk gijzelaar Tamir (18)",
+    "normalized": "israelisch leger eigen luchtaanval doodde waarschijnlijk gijzelaar tamir 18",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672588/idf-israel-leger-tamir-nimrodi-luchtaanval-gijzelaar-gaza",
+    "samenvatting": "De Israëlische militair Tamir Nimrodi was nog in leven toen Hamas hem op 7 oktober 2023 meenam naar Gaza. Twee dagen later kwam hij zeer waarschijnlijk om bij een Israëlische luchtaanval. Dat concludeert het Israëlische leger, dat eerder al erkende dat het ook andere gijzelaars heeft gedood.",
+    "datum": "2026-12-25T20:31:24.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/25/ANP-513850775.jpg?itok=pysn3Nmi&amp;offsetX=0&amp;offsetY=81&amp;cropWidth=1280&amp;cropHeight=720&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Hilary Swank op 52-jarige leeftijd opnieuw moeder: 'Beste kerstgeschenk ooit'",
+    "normalized": "hilary swank op 52 jarige leeftijd opnieuw moeder beste kerstgeschenk ooit",
+    "link": "https://www.nu.nl/film/6421010/hilary-swank-op-52-jarige-leeftijd-opnieuw-moeder-beste-kerstgeschenk-ooit.html",
+    "samenvatting": "Hilary Swank is moeder geworden van haar derde kind. Dat maakte de actrice vrijdag via sociale media bekend. \"Eindelijk thuis\", schreef de actrice bij een foto waarop ze haar kind vasthield. Ze plaatste er ook een blauw hartje bij.",
+    "datum": "2026-12-25T20:07:48.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/81kxw6bac7fj_sqr256/112/0/729/729/hilary-swank-op-52-jarige-leeftijd-opnieuw-moeder-beste-kerstgeschenk-ooit.jpg"
+   },
    {
     "titel": "40 jaar Wereldkerstcircus in Carré: 'Kinderen van toen komen nu met hun eigen kinderen'",
     "normalized": "40 jaar wereldkerstcircus in carre kinderen van toen komen nu met hun eigen kinderen",
@@ -20,15 +56,6 @@
     "datum": "2026-12-25T20:01:46.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/zlcxtt1a7usw_sqr256/20/1/1413/1413/dorpen-in-tirol-van-buitenwereld-afgesloten-na-forse-sneeuwval.jpg"
-   },
-   {
-    "titel": "Hilary Swank opnieuw moeder: 'Beste kerstgeschenk ooit'",
-    "normalized": "hilary swank opnieuw moeder beste kerstgeschenk ooit",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672587/hilary-swank-opnieuw-moeder-beste-kerstgeschenk-ooit",
-    "samenvatting": "Hilary Swank is moeder geworden van haar derde kind. Dat maakte de actrice vrijdag via sociale media bekend. \"Eindelijk thuis\", schreef de actrice bij een foto waarop ze haar kind vasthield. Ze plaatste er ook een blauw hartje bij.",
-    "datum": "2026-12-25T19:52:21.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP251226106-1.jpg?itok=H84sgP6I&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Man (40) overleden na steekincident Lelystad",
@@ -94,15 +121,6 @@
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=10b1f5be-4f99-4a08-a5cd-73507bc3de09"
    },
    {
-    "titel": "Deze muziekmomenten kleurden 2026 en de Top 2000",
-    "normalized": "deze muziekmomenten kleurden 2026 en de top 2000",
-    "link": "https://www.rtl.nl/boulevard/video/video/7e3a95df-9517-446b-bd85-11b20474e917/deze-muziekmomenten-kleurden-2026-en-de",
-    "samenvatting": "Het jaar zit er bijna op en dat vraagt natuurlijk om een feestelijke afsluiter! Sinds eerste kerstdag klinkt de Top 2000 weer overal uit de speakers. En dat is natuurlijk de perfecte timing om de muzikale hoogtepunten van 2026 eens onder de loep te nemen.",
-    "datum": "2026-12-25T19:05:30.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=7e3a95df-9517-446b-bd85-11b20474e917"
-   },
-   {
     "titel": "Armin van Buuren mag met kerst 50 kaarsjes uitblazen: ‘heb heel veel om dankbaar voor te zijn’",
     "normalized": "armin van buuren mag met kerst 50 kaarsjes uitblazen heb heel veel om dankbaar voor te zijn",
     "link": "https://www.rtl.nl/boulevard/video/video/2d1129c0-1396-43c9-8d48-a66b3ffff65a/armin-van-buuren-mag-met-kerst-50",
@@ -110,6 +128,15 @@
     "datum": "2026-12-25T19:05:30.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=2d1129c0-1396-43c9-8d48-a66b3ffff65a"
+   },
+   {
+    "titel": "Deze muziekmomenten kleurden 2026 en de Top 2000",
+    "normalized": "deze muziekmomenten kleurden 2026 en de top 2000",
+    "link": "https://www.rtl.nl/boulevard/video/video/7e3a95df-9517-446b-bd85-11b20474e917/deze-muziekmomenten-kleurden-2026-en-de",
+    "samenvatting": "Het jaar zit er bijna op en dat vraagt natuurlijk om een feestelijke afsluiter! Sinds eerste kerstdag klinkt de Top 2000 weer overal uit de speakers. En dat is natuurlijk de perfecte timing om de muzikale hoogtepunten van 2026 eens onder de loep te nemen.",
+    "datum": "2026-12-25T19:05:30.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=7e3a95df-9517-446b-bd85-11b20474e917"
    },
    {
     "titel": "Coureur Loek Hartog werd 'grootste superheld ooit': 'Ik deed iets doodnormaals'",
@@ -245,33 +272,6 @@
     "datum": "2026-12-25T16:37:18.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/4u3xtpmagn5a_sqr256/2435/7/4856/4856/treinverkeer-rondom-den-haag-hervat-onderzoek-naar-brand-kan-weken-duren.jpg"
-   },
-   {
-    "titel": "Armin van Buuren viert vijftigste verjaardag",
-    "normalized": "armin van buuren viert vijftigste verjaardag",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672568/armin-van-buuren-viert-vijftigste-verjaardag",
-    "samenvatting": "Armin van Buuren viert vrijdag niet alleen kerst, de wereldberoemde dj is ook jarig. De Nederlander staat op Instagram kort stil bij zijn vijftigste verjaardag. \"50 jaar oud, 30 jaar achter de draaitafels en nog steeds aan het wachten om op te groeien\", schrijft Van Buuren met een knipoog.",
-    "datum": "2026-12-25T16:37:05.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP251226096-1.jpg?itok=BsGxVP8R&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Ook kersttoespraak koning Charles gaat over AI, Filip hekelt kabinetscrisis België",
-    "normalized": "ook kersttoespraak koning charles gaat over ai filip hekelt kabinetscrisis belgie",
-    "link": "https://www.nu.nl/koningshuis/6420996/ook-kersttoespraak-koning-charles-gaat-over-ai-filip-hekelt-kabinetscrisis-belgie.html",
-    "samenvatting": "Het belang van samenwerken en de ontwikkeling van kunstmatige intelligentie stonden centraal in de kersttoespraken van Europese koningen. De Belgische koning Filip was bovendien kritisch op de chaotische politieke situatie in zijn land.",
-    "datum": "2026-12-25T16:35:44.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/w6wxl6gafvqb_sqr256/661/0/2472/2472/ook-kersttoespraak-koning-charles-gaat-over-ai-filip-hekelt-kabinetscrisis-belgie.jpg"
-   },
-   {
-    "titel": "Pascal Jansen volgt Giovanni van Bronckhorst op bij Feyenoord",
-    "normalized": "pascal jansen volgt giovanni van bronckhorst op bij feyenoord",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5672567/trainer-jansen-volgt-van-bronckhorst-op-bij-feyenoord",
-    "samenvatting": "Feyenoord heeft Pascal Jansen aangesteld als nieuwe trainer. De oud-coach van onder meer AZ en New York City FC tekent een contract voor anderhalf seizoen bij de huidige nummer 6 van de Eredivisie.",
-    "datum": "2026-12-25T16:17:50.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/25/ANP-523394108.jpg?itok=uWhgEEXw&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1277&amp;cropHeight=718&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
@@ -548,6 +548,24 @@
   ],
   "buitenland": [
    {
+    "titel": "Noodweer VS houdt aan tot Kerst met overstromingen en stroomuitval",
+    "normalized": "noodweer vs houdt aan tot kerst met overstromingen en stroomuitval",
+    "link": "https://www.nu.nl/buitenland/6421011/noodweer-vs-houdt-aan-tot-kerst-met-overstromingen-en-stroomuitval.html",
+    "samenvatting": "Het aanhoudende noodweer in de Verenigde Staten zorgt ook met Kerst voor grote verstoringen. Zeker 200.000 huishoudens zitten zonder stroom, ruim 340 vluchten zijn vrijdag geannuleerd en op meerdere plekken zijn overstromingen.",
+    "datum": "2026-12-25T20:41:23.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/komxkixa8zf4_sqr256/242/0/5145/5145/noodweer-vs-houdt-aan-tot-kerst-met-overstromingen-en-stroomuitval.jpg"
+   },
+   {
+    "titel": "Fragiel kerstbestand Oekraïne loopt af, doden en gewonden aan beide kanten",
+    "normalized": "fragiel kerstbestand oekraine loopt af doden en gewonden aan beide kanten",
+    "link": "https://nos.nl/l/2645362",
+    "samenvatting": "Het eerste kerstbestand tussen Rusland en Oekraïne sinds het begin van de Russische invasie loopt vanavond om 22.01 uur af. Sinds woensdagavond geldt er een staakt-het-vuren. Grote aanvallen bleven uit. Toch werden er de afgelopen dagen ook schendingen van het bestand gemeld, waarbij aan beide kante",
+    "datum": "2026-12-25T20:38:19.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/8/F/b/F/W/jnc88BrvbiFueSCVYxujSP3pCVs59SpGiZnuALB/8x115x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Dorpen in Tirol van buitenwereld afgesloten na forse sneeuwval",
     "normalized": "dorpen in tirol van buitenwereld afgesloten na forse sneeuwval",
     "link": "https://www.nu.nl/buitenland/6421007/dorpen-in-tirol-van-buitenwereld-afgesloten-na-forse-sneeuwval.html",
@@ -798,24 +816,6 @@
     "datum": "2026-12-24T19:58:20.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/3/7/e/5/y/h/dp9SnQ88s12zXnJFp6DWv9uRiswd5wQzguQTDY3/4x31x2992x1683-1024x576.webp"
-   },
-   {
-    "titel": "Zes doden door blikseminslag tijdens voetbalwedstrijd in Zuid-Afrika",
-    "normalized": "zes doden door blikseminslag tijdens voetbalwedstrijd in zuid afrika",
-    "link": "https://nos.nl/l/2645276",
-    "samenvatting": "In Zuid-Afrika zijn zes doden gevallen door een blikseminslag tijdens een voetbalwedstrijd op een amateurtoernooi. Zeker tien mensen raakten gewond bij het sportevenement in Raphahlelo, een dorp in het uiterste noordoosten van het land. De autoriteiten melden dat in een verklaring. Meerdere amateurv",
-    "datum": "2026-12-24T19:32:28.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/2/M/W/H/p/d35CbLyWT7cRMgVstY9HWMNqQ5Bqi75wiF6oM2k/2x70x3776x2124-1024x576.webp"
-   },
-   {
-    "titel": "Met een politieke campagne wil China de Ryukyu-eilanden wegtrekken bij Japan",
-    "normalized": "met een politieke campagne wil china de ryukyu eilanden wegtrekken bij japan",
-    "link": "https://nos.nl/l/2645274",
-    "samenvatting": "Nu de relatie met Japan verslechtert, wordt in China steeds openlijker de vraag gesteld of de Ryukyu-eilanden wel bij Japan horen. Sommigen pleiten voor onafhankelijkheid van de strategisch gelegen eilandengroep in de Oost-Chinese Zee. Met tienduizenden Amerikaanse soldaten op hun eilanden en China ",
-    "datum": "2026-12-24T19:25:55.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/A/3/e/o/z/bjL9um3xHAfKJ7f487CrT7YHneE8SaQQo8xVwAU/0x0x1920x1080-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1328,13 +1328,13 @@
     "foto": "https://images.cdn.nos.nl/4/3/t/z/r/v/EjJwsqvKQVbp1Fda6fbUmVfjxBZteryUxETMqHh/6x3x1984x1116-1024x576.webp"
    },
    {
-    "titel": "Pech imponerende Puck Pieterse bezorgt Aniek van Alphen zege in kerstcross",
-    "normalized": "pech imponerende puck pieterse bezorgt aniek van alphen zege in kerstcross",
-    "link": "https://www.nu.nl/sport-overig/6420997/pech-imponerende-puck-pieterse-bezorgt-aniek-van-alphen-zege-in-kerstcross.html",
+    "titel": "Lekke band Puck Pieterse bezorgt Aniek van Alphen zege in kerstcross",
+    "normalized": "lekke band puck pieterse bezorgt aniek van alphen zege in kerstcross",
+    "link": "https://www.nu.nl/sport-overig/6420997/lekke-band-puck-pieterse-bezorgt-aniek-van-alphen-zege-in-kerstcross.html",
     "samenvatting": "Puck Pieterse heeft vrijdag naast de zege gegrepen bij haar eerste veldrit van het seizoen. De Nederlandse maakte indruk in de kerstcross in Heusden-Zolder, maar kreeg pech. Haar landgenoot Aniek van Alphen ging met de winst aan de haal.",
     "datum": "2026-12-25T14:55:25.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hm3xo5jauzke_sqr256/929/0/2310/2310/pech-imponerende-puck-pieterse-bezorgt-aniek-van-alphen-zege-in-kerstcross.jpg"
+    "foto": "https://images.nu.nl/m/hm3xo5jauzke_sqr256/929/0/2310/2310/lekke-band-puck-pieterse-bezorgt-aniek-van-alphen-zege-in-kerstcross.jpg"
    },
    {
     "titel": "Lekke band verpest rentree Pieterse, Van Alphen wint veldrit Heusden-Zolder",
@@ -1928,11 +1928,29 @@
     "foto": ""
    },
    {
+    "titel": "Partij: ter dood veroordeelde oud-premier terug naar Bangladesh",
+    "normalized": "partij ter dood veroordeelde oud premier terug naar bangladesh",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR0h1RDg4TzhzYm1XTS1ZM1Vtb3RCTllsa2x6eFYxckpxN3h1aWJ2X09RM1BjTjg1NXpHbnZhNHdrYmdPMTBsT2pRdU1mYXdPZGJubHBHSnZVZXo3cE5FMXhFM0dTQ0UtVjU0cGJuVkVXSzljR2FJaWJ1SmFtcnVIVHVkV0NwOHk2dENvNHNuNjBlWVJ2elM4MjlGNA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T18:36:19.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Helikopter pikt persoon op in Verdronken Land van Saeftinghe",
     "normalized": "helikopter pikt persoon op in verdronken land van saeftinghe",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYkI1c000VV8zOG5PR1l4aktLN1V0OW1DZWoxNTFqclc5Mk0zUUV6SGI2VFBqVE96cFZ6NW5NMjg3bC1LWWQ3bmZJOU00cjhJNnBIOG5lZTIyVlF1bjY1VG5ONUVrMUZBSHg1eFd5dURHdEFIS1VxbXBDOFdMWDJoaEFZWmIzNUVXWXZacjg4T1JBdEQzS0JkeTZIX09Rckh4?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T18:03:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Geniet vandaag nog maar van deze vrije dag, volgend jaar valt Kerstmis volledig in het weekend (en in 2032 is het nog erger)",
+    "normalized": "geniet vandaag nog maar van deze vrije dag volgend jaar valt kerstmis volledig in het weekend en in 2032 is het nog erger",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZ1k4VXVqSTR6OFJzRjNLVG9zMklqOEpFY3AyZUNSZExxcDhQSVo5czY1OUlWYWtxbW9FcjNlZE5meTB5ZkFXaGdkX3JzZjk2M29kYUFrbGczX2wxbnFiVFhSbVVJbVR1MW9vNFlhX1FNaEk1aFBuX01jbTdfS0VtUGM0OW9pczRNWWNSaEpYYm1XaWxlZktVX3RFdXQzLThmb1ViSEFXWmFULUVXRk5VQi1MczgtVExpTXRfcHVjMjZOYkQ5Mk9ZUFh4RHNhQmoxZWtoaU44U1lVQjg3dHBhaklyVDI1YWNDSXNjbTdvTXNOYTA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T17:51:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1964,15 +1982,6 @@
     "foto": ""
    },
    {
-    "titel": "Partij: ter dood veroordeelde oud-premier terug naar Bangladesh",
-    "normalized": "partij ter dood veroordeelde oud premier terug naar bangladesh",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR0h1RDg4TzhzYm1XTS1ZM1Vtb3RCTllsa2x6eFYxckpxN3h1aWJ2X09RM1BjTjg1NXpHbnZhNHdrYmdPMTBsT2pRdU1mYXdPZGJubHBHSnZVZXo3cE5FMXhFM0dTQ0UtVjU0cGJuVkVXSzljR2FJaWJ1SmFtcnVIVHVkV0NwOHk2dENvNHNuNjBlWVJ2elM4MjlGNA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T16:52:30.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Man (59) vermist omgeving Goes, Burgernet ingezet",
     "normalized": "man 59 vermist omgeving goes burgernet ingezet",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbl95R1VSS3ZobDVEczlDb1REX0ZRX0k2RUNKQnpiX1lmOFY5OHNjT2hwUXI1MXVEa0hWMXpiMUNDNXAzNjkwQkNoMnpCeW1zMDU2dm1kX3RYRVVwazE0SURVLW05UmFSbVhXV2lXZ09xUkhzc19hdlNheDhSMzZhb2lWaHFNeDJ6LUtJNndn?oc=5",
@@ -1987,15 +1996,6 @@
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRDJkdXR2cmZzc09TNFFFcERsd2xTRFVhT0JUQmExeGRpbUZad1hyckhHdGJVcllSS3VkdW1NVmptdzlIdzZDc3RyNDlITS1tOHdlRDAxXzI4Y2N5cTZkalBrOFlwQURJdExDMmxmZ2tqVUNNYURJelB1Q3lkd2pGOThrWkc0Z0ZaUDQyaU1GSQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T16:25:34.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "President Finland: neergehaald object waarschijnlijk een raket",
-    "normalized": "president finland neergehaald object waarschijnlijk een raket",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmJPOFMwYnVYQVVCbWVwemJtY0hlU3gycmYtRWtiUUR2V1gwbG1zMkpwWFBTR1Q3Nm1yYmM2blcyTVlHQVdDcjVGSnY0M0J3Ylg4SE84Mml6b25SejVqX1ZYQTJwS2FURmQ3SnZ4SXJ4cDkwaTdKRklMWnI2MGQzLS1fWWlPbFRvTk9MWVZxTDREZWs3R1c2MDB3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T16:12:20.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2090,24 +2090,6 @@
     "foto": ""
    },
    {
-    "titel": "Rusland meldt hervatting wegverkeer op Krimbrug na aanvallen",
-    "normalized": "rusland meldt hervatting wegverkeer op krimbrug na aanvallen",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRTNOZFVodG1qUHBMRDZwbmZwcXpnSGtIYWFyVlJVa1B1X2FsZk9URHhQdDEteVd2SUlxRkU1d0YwQXhBNnVYX09NRXB6ZG5KbjhvTHFhZ2RxZEpBWVlldng4WG1YR0UtZnpPNEJDWkNEZzhzQVduQ2JaWmpiYXNGcUdIc1piUndRNmwxMGdSVG15V0lTejducA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T08:23:39.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Influencer Paul knock-out in boksgevecht met Doumbé in Dubai",
-    "normalized": "influencer paul knock out in boksgevecht met doumbe in dubai",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZzhoNXEycEpvVmtUeDFpNHkxRS0zZTNFY2NsaG45Nk5HSW5YVUFPQktlME5Mc3lCQnBpRkRWeUdGS3J4eTBTYXpQMXhkM19oMFRZNDZCa08zbkszTU0zQzUwMnNNdnJVd1UtclNzMnNMU0ZBeXpOajZXRWZCa051WmxUcmNta2twVFFZUVZ5aWJIMFRlRnA0bQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T08:23:39.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Grote woningbrand in Assen, bewoners geëvacueerd",
     "normalized": "grote woningbrand in assen bewoners geevacueerd",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcTI3NmJrZHpnU1lGUmNud3BWYXRXSmE0R3diZmduOUtua3VPQ2N1enVOUVE4ZVdhNWdzZlp5d1VINUF1UFlZVzd2Q3o3ejNvTUxnLUVnLXNwT3dVdlRmNkFMRG5TdVdCSjExaFpqRGFDZE5WX3htbHlfN3dMbnhIaDlZcjB1bzA?oc=5",
@@ -2176,6 +2158,24 @@
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLTBRNTNoTFVjSElNMDh3M1JnS1FPMlFmX3BFWlFjZWl3bmdkdnpoVzJQRlhWTGdsSGtoLUQtWUZiUDdSX1VfOWhsVHhFOTNDaVZpNHBBdmxyMHJxVmFza3BwYjlxNGh0Z3U4SDhwVzZMVmlyYks0LU9idmFwdUc1cmxRd0tMOWE3bWFYLWhJWVUxNEZBN3ZhZVpqMmJmRFkxT0xOY2VNVENkTTVMbFRnQ2YxM0QyVHU4TUEwc2Q1dE9HY0dfZ0w3V1N4dGlfQ2wyWmc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-24T18:02:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Sem uit Burgh-Haamstede richt triatlonploeg op waarmee hij wereldkampioenen wil afleveren",
+    "normalized": "sem uit burgh haamstede richt triatlonploeg op waarmee hij wereldkampioenen wil afleveren",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa2NPOVhhNGhHX251cEZuclhJX2NKa25WQ3o4UTBONTc4aGdkckV0YVRoNENjLVliMnN6bXJUVlNkWk5Rc1V6ekJ6bzl1dmxQSndmQlZjQVZXNmVZMUFFUkN3N2EydnVrTl96LTlKbkd4cXRIQVZXX19YOUp3cXZ2YmJscVZZbTV5UXBETlZad2F3bEhnc2pYMm5YanVac0ZXbTMybWdfVm4tUWltNVlZYV9aVFlFUXBKUnNSRVlNWTFqckZWVHgzNzhXaGxQbm8?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-24T17:02:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Jarenlang icoon in de Vlissingse Buitenhaven belandt nu onder de slopershamer in Turkije",
+    "normalized": "jarenlang icoon in de vlissingse buitenhaven belandt nu onder de slopershamer in turkije",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb3M3VmEtMTVGTFg1aDdhbDQxRDNFQUhEdExTT196VTJyNDZmY2FIbjFfOXRsSkY4T1Z2M3RSSlM4YS1PNlNFYUYxeE0yS2RXeTBIX3BUMEtsWjNyNDdETVpyY3JFam9Ed0Z6SXZWZzV6amIzVngwWmZzc2ZteDlvYjBxYWlzVUQ2XzFrb0VJbnpneHQzMkJNN21Gbjhvb2FZMVFnV3FYZ0JpbUQxUkVGWnJGRjBkOE1aaXpQWDVQS1hBSU1MWGpV?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-24T17:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2418,6 +2418,15 @@
     "foto": ""
    },
    {
+    "titel": "Geen GTA, maar Slabberjan: broers Bosselaar brengen vergeten spel terug naar het dorp",
+    "normalized": "geen gta maar slabberjan broers bosselaar brengen vergeten spel terug naar het dorp",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelRXdzhBZmJfdFA4M2sxdEdOQTlWbW9kZmllM2hiczFvRnJ1TF85bTZKclpxMndhN2FfcEttbElaSXpQYWd4MDdGUldkWjc3RW5KbTVKWS1nZE1xclpDWDBicldBWkI3Q2VEMVRxR2IzZWI3SXVMU2VGLVRkYWNLWjNWTzl3M2xuUzV4MUkyS2V3SXVIMjdDc0pLLUw0T1B1Ukg0TkF5M2N5V2NWbkFuZHZldmFaYW9FM3JR?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T09:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Verschuiving bij Top 2000-favorieten in Borsele: Queen zakt twee plekken",
     "normalized": "verschuiving bij top 2000 favorieten in borsele queen zakt twee plekken",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOUVhVjNDR2NBVW1lVEpMS2tYQ2RCLXppaHMwblYtcndSNEE3dE9GUTV0bmJEU2dKQW5iTkFIUUhXNUc3THBRVjF5UUJVWkxJZUpqQVVod3dwSHhaSjg5UVlyS3BHQ3NlT2dRU3VLOW9JUzFhVnNSc1lFeDNsa0pRNjhjZHhpM0VvSU1WQlJ0MmFhblQxb1RVdlZYenktOUpvSm5CV3ZxOWxKdG1z?oc=5",
@@ -2562,6 +2571,15 @@
     "foto": ""
    },
    {
+    "titel": "Auto botst tegen boom in Heinkenszand",
+    "normalized": "auto botst tegen boom in heinkenszand",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0dTNmJoR0xkbDZLQjVlOWdMNE1XeE52dkx5WmtPMUs5a2dBeExDLW4tYTZHNjJfNG9qRlpXUUhuLXA0ajFWbkU2Rms5ZTVEQXFCU2ZFNWE4YWV6bVVEWXVkbHdabXlWVmsxYUpZdGx0S21zZlFtTl9HS2R0ZXlwLTVlYUkzRHRsV3p4cVJLclFmdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T07:49:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Aantal leegstaande huizen in Borsele neemt iets toe",
     "normalized": "aantal leegstaande huizen in borsele neemt iets toe",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHNhTTJGR2RxZGppcU81SmVMQ2lVTGtwYndPRDFJV291NTZ0Z05oMl9JUWJTLXZfeGZQREs5YUp2Zm04ODVlMVhYZkFWSGY3OFhfY3ZGeE9zd0pLeGlxSzdibkRyM1pkOGNVemR1YUdPeTVjX0NIdUhrWDZGUnZIQ0pGd3BUSzViZ01WVTRNZ2M?oc=5",
@@ -2634,15 +2652,6 @@
     "foto": ""
    },
    {
-    "titel": "Botsing tussen twee personenauto’s op de Havenweg",
-    "normalized": "botsing tussen twee personenauto s op de havenweg",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVdhOC1CaUtPNWZJSUltZ1lzMFpuT2tPaVE4U0pzS1NHOGRnVUZoWVdqekJEWDhHdHl2aEVaQVdSVjJyQ3JqT2pkQWwxZmVEc2FsVnI0SzBJOEtITE9GcFdNVEJ5U2w3MmZUTUVQOGpyMU9TZVJkQjRuMzFSWDY1QkNEVDgxRDU3b0JPTlE4QjhWaUlXSnVVWXNHZHB0d0JU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-15T07:07:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Nieuwdorp behoort tot koplopers met zonnepanelen",
     "normalized": "nieuwdorp behoort tot koplopers met zonnepanelen",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3g3THN2ZTlXQ0pINDN6T2dVa0FrT1pTUG9Cck8zMDl1ZEp5eUExLThIUkNldHdDVzN1UFJUamVmM3JRdnJMSE40c0RaX2wzUkctVTdBWDVIenhaNm9lLS0yemZvdVkwX3VsN3NaTlhWU2pieDFmcUhQRWRzOWVLVXM0SnVxd2NFc0d0MkJidER0U2hwckhiX1dQYVYyLXls?oc=5",
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVpoT2ZEdVFNdGpxMVlMdTFlLTBZUklOeWNQRjgtVnpCTVBsdHM5UHRZeTJicmNPbzJBYng2aFdOS2JJOWJQdTVTdXFyNlk0VVVURU5GOU5BOHo0OWoyYm8yU0Q2UkFuMUlpRXBJVlM3c3dGcmJFXzlZQmUyVGtCZEVOeVRQdlVCdV9VZGF6ZTZxUkpTaXc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T18:51:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Tientallen overtredingen bij controles in havens, ook Borsele deed mee",
-    "normalized": "tientallen overtredingen bij controles in havens ook borsele deed mee",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX0FEYXlJc1dnWkJTT014T3hDLXVEZjQyNEY5anZsTG9TOG9zUjhEQzJrVXBUN2FPZ2NuTy1RMU85QkljeUFSanA4Ri02V01RZ2ZRMDdQMzljVUo2dlZSUGZpQXZ4V1pwS1YxMkptVGR3QlR6S2JSS0diX3AxTkVOdUYzUER3OUh6OWMxTUxDeGp6SzVZQXVwLTVVeEdZNXVta1FrZ2tfSERxT0ctc2pjMDRR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T12:24:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
