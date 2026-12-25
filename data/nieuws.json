@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-25T04:16:15.627Z",
+ "gegenereerd": "2026-12-25T04:41:40.744Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Syrische topmilitair ter dood veroordeeld voor martelingen in beruchte gevangenis",
+    "normalized": "syrische topmilitair ter dood veroordeeld voor martelingen in beruchte gevangenis",
+    "link": "https://nos.nl/l/2645291",
+    "samenvatting": "In Syrië is een voormalige hoge militair ter dood veroordeeld vanwege martelingen. Akram al-Abdullah was tussen 2013 en 2016 een van de hoofdverantwoordelijken voor de beruchte militaire Sednaya-gevangenis ten noorden van Damascus, die bekendstond als het 'menselijk slachthuis'. Duizenden gevangenen",
+    "datum": "2026-12-25T04:21:38.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/A/B/Y/h/r/Smkw3bYbnKJn1QgJ6e7KTWeLjMVGp71LQ783hL2/0x17x512x288-512x288.webp"
+   },
    {
     "titel": "Vier woningen voorlopig onbewoonbaar na grote brand in Assen",
     "normalized": "vier woningen voorlopig onbewoonbaar na grote brand in assen",
@@ -34,7 +43,7 @@
     "titel": "Verhoogde kans op hooikoorts door recordaantal elzenpollen in week voor Kerst",
     "normalized": "verhoogde kans op hooikoorts door recordaantal elzenpollen in week voor kerst",
     "link": "https://www.nu.nl/binnenland/6420959/verhoogde-kans-op-hooikoorts-door-recordaantal-elzenpollen-in-week-voor-kerst.html",
-    "samenvatting": "Nooit eerder zijn in de week voor Kerst in Nederland zoveel elzenpollen gemeten als dit jaar. Door de uitzonderlijk vroege bloei van elzen kunnen mensen met een pollenallergie nu al last krijgen van hooikoortsklachten.",
+    "samenvatting": "Nooit eerder zijn in de week voor Kerst zoveel elzenpollen gemeten als dit jaar. Door de uitzonderlijk vroege bloei kunnen mensen met een pollenallergie nu al last krijgen van hooikoortsklachten.",
     "datum": "2026-12-24T23:50:39.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/mfgxqf5a5ua4_sqr256/1738/0/3734/3734/verhoogde-kans-op-hooikoorts-door-recordaantal-elzenpollen-in-week-voor-kerst.jpg"
@@ -263,15 +272,6 @@
     "datum": "2026-12-24T19:55:37.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP241226142-1.jpg?itok=pf0jlURs&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Verkeerschaos, drukte en geduld, het hoort er allemaal bij op de dag voor kerst",
-    "normalized": "verkeerschaos drukte en geduld het hoort er allemaal bij op de dag voor kerst",
-    "link": "https://nos.nl/l/2645277",
-    "samenvatting": "Wie vandaag nog kerstinkopen moest doen, kwam waarschijnlijk terecht in een overvolle supermarkt. Drukte op de parkeerplaats, soms zoeken naar een winkelkar en hopen dat de schappen nog gevuld zijn: het hoort er allemaal bij. Veel mensen lijken de kerstboodschappen nog altijd in de dagen voor kerst ",
-    "datum": "2026-12-24T19:50:53.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/B/Y/3/E/3/3Dgjnmc2ux5Z2CCqKjEetnChuiCR5ugMayWZREi/8x337x3984x2241-1024x576.webp"
    }
   ],
   "binnenland": [
@@ -303,8 +303,8 @@
     "foto": "https://images.nu.nl/m/mo9xjksambtg_sqr256/695/0/3666/3666/cafe-in-brabantse-valkenswaard-op-kerstavond-ontruimd-door-explosie-in-keuken.jpg"
    },
    {
-    "titel": "Verkeerschaos, drukte en geduld, het hoort er allemaal bij op de dag voor kerst",
-    "normalized": "verkeerschaos drukte en geduld het hoort er allemaal bij op de dag voor kerst",
+    "titel": "Verkeerschaos, drukte en geduld, het hoort er allemaal tijdens de kerstdagen",
+    "normalized": "verkeerschaos drukte en geduld het hoort er allemaal tijdens de kerstdagen",
     "link": "https://nos.nl/l/2645277",
     "samenvatting": "Wie vandaag nog kerstinkopen moest doen, kwam waarschijnlijk terecht in een overvolle supermarkt. Drukte op de parkeerplaats, soms zoeken naar een winkelkar en hopen dat de schappen nog gevuld zijn: het hoort er allemaal bij. Veel mensen lijken de kerstboodschappen nog altijd in de dagen voor kerst ",
     "datum": "2026-12-24T19:50:53.000Z",
@@ -547,6 +547,15 @@
    }
   ],
   "buitenland": [
+   {
+    "titel": "Syrische topmilitair ter dood veroordeeld voor martelingen in beruchte gevangenis",
+    "normalized": "syrische topmilitair ter dood veroordeeld voor martelingen in beruchte gevangenis",
+    "link": "https://nos.nl/l/2645291",
+    "samenvatting": "In Syrië is een voormalige hoge militair ter dood veroordeeld vanwege martelingen. Akram al-Abdullah was tussen 2013 en 2016 een van de hoofdverantwoordelijken voor de beruchte militaire Sednaya-gevangenis ten noorden van Damascus, die bekendstond als het 'menselijk slachthuis'. Duizenden gevangenen",
+    "datum": "2026-12-25T04:21:38.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/A/B/Y/h/r/Smkw3bYbnKJn1QgJ6e7KTWeLjMVGp71LQ783hL2/0x17x512x288-512x288.webp"
+   },
    {
     "titel": "Stormachtige witte kerst ontregelt vliegverkeer in VS, duizenden vluchten vertraagd",
     "normalized": "stormachtige witte kerst ontregelt vliegverkeer in vs duizenden vluchten vertraagd",
@@ -798,15 +807,6 @@
     "datum": "2026-12-24T06:11:46.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/7/X/C/d/J/73V4HebgGrHaLHL8gF9D3HWVWd5GaqLPFA8K9dm/4x2x2992x1683-1024x576.webp"
-   },
-   {
-    "titel": "Wekdienst 24/12: Ontknoping Serious Request • Uitspraak over AI-brillen",
-    "normalized": "wekdienst 24 12 ontknoping serious request uitspraak over ai brillen",
-    "link": "https://nos.nl/l/2645198",
-    "samenvatting": "Goedemorgen! Het is de dag van kerstavond en dat betekent dat de drie 3FM-dj's vanavond het Glazen Huis in Arnhem verlaten. En in Amsterdam doet de rechtbank uitspraak over een eventueel verbod op AI-brillen. Eerst het weer: Het is bewolkt en regionaal valt een tijd regen of motregen. Elders is het ",
-    "datum": "2026-12-24T05:49:58.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/6/x/B/K/2/aDjj72toCcaDkomiZWESbeLGPgu2uT8NMW1M58A/0x0x1920x1080-1024x576.webp"
    },
    {
     "titel": "SpaceX geeft beperken van Starlink in Oekraïne toe vanwege gebruik drones",
@@ -1310,13 +1310,13 @@
     "foto": "https://images.cdn.nos.nl/3/D/Y/p/h/5/iCP8zyfwmYemHjyiK1aeZgDpgpZGjTxAhiBACSU/8x195x3520x1980-1024x576.webp"
    },
    {
-    "titel": "Teruglezen | Boksen | Jake Paul gaat onder toeziend oog Jutta Leerdam knock-out",
-    "normalized": "teruglezen boksen jake paul gaat onder toeziend oog jutta leerdam knock out",
-    "link": "https://www.nu.nl/sport-overig/6420950/boksen-jake-paul-gaat-onder-toeziend-oog-jutta-leerdam-knock-out.html",
+    "titel": "Boksen | Jake Paul gaat onder toeziend oog van Jutta Leerdam knock-out",
+    "normalized": "boksen jake paul gaat onder toeziend oog van jutta leerdam knock out",
+    "link": "https://www.nu.nl/sport-overig/6420950/boksen-jake-paul-gaat-onder-toeziend-oog-van-jutta-leerdam-knock-out.html",
     "samenvatting": "Welkom in dit liveblog. Hier houden we je op de hoogte van de boksavond in Dubai, waar Jake Paul zijn rentree in de ring maakt. Veel plezier!",
     "datum": "2026-12-24T19:13:54.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/m1rxhhcaq1xx_sqr256/379/0/2895/2895/boksen-jake-paul-gaat-onder-toeziend-oog-jutta-leerdam-knock-out.jpg"
+    "foto": "https://images.nu.nl/m/m1rxhhcaq1xx_sqr256/379/0/2895/2895/boksen-jake-paul-gaat-onder-toeziend-oog-van-jutta-leerdam-knock-out.jpg"
    },
    {
     "titel": "Sparta is na ruim kwart eeuw weer volledig eigenaar van Het Kasteel",
@@ -2409,15 +2409,6 @@
   ],
   "borsele": [
    {
-    "titel": "Reisinstructies voor rijden door Westerscheldetunnel",
-    "normalized": "reisinstructies voor rijden door westerscheldetunnel",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPREdrWGxBNjF2NG1oNjdWdGZDYUtnYXFNZG1FZEZqa0l5c2Z3T2VGNmpLNnNqUGtzQjhKeVg1MHBjZ3pianlqelI3U0d5VkpoZEFSdzBMckZ6eWozNk84UzZINnl6VlBzZF9fd0NLcDN3SURXanFubFlycmhzc0dtaTFDU1NfUjRtakpmM2k4LTNYMXowNTF4eFlsQ2toOUoxMWRaR09R?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T18:07:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Waterongeval Venkel in Heinkenszand",
     "normalized": "waterongeval venkel in heinkenszand",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOTZZalk5dHB4dzRGMy1CRy1VTjg5SF9NaGdGVTBGX1JYS3ZuMVZyMzdqSHpjZTNSdjZFVVVFekdxaF9kbEZqcE5hM1A5T2JodFloLUxfMG56bnVDcjJTR0oxUFNWQ052UV8wdUxMa3JIVlJIdWFTTnlENnExZ3kzRmJPSVI2bjNFanc?oc=5",
@@ -2535,11 +2526,11 @@
     "foto": ""
    },
    {
-    "titel": "Aantal leegstaande woningen in Borsele neemt iets toe",
-    "normalized": "aantal leegstaande woningen in borsele neemt iets toe",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUlR3X1BONGlrbERGekdvR29naFNielhydUZhSTF1WkVRREtRQlA4akJnSTdjMUVjRmRvYnlkRGdwNmRJX29DS1BRVE5OcGM3ZVVCUjgxME00OWI4SGFiUjVJemRhbGhDR2ppQkZjakJkMTl5ZnA0eEhzS05IZEZpeHpzeVQxQnROZHhWcC1FZEMyTFU?oc=5",
+    "titel": "Aantal leegstaande huizen in Borsele neemt iets toe",
+    "normalized": "aantal leegstaande huizen in borsele neemt iets toe",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHNhTTJGR2RxZGppcU81SmVMQ2lVTGtwYndPRDFJV291NTZ0Z05oMl9JUWJTLXZfeGZQREs5YUp2Zm04ODVlMVhYZkFWSGY3OFhfY3ZGeE9zd0pLeGlxSzdibkRyM1pkOGNVemR1YUdPeTVjX0NIdUhrWDZGUnZIQ0pGd3BUSzViZ01WVTRNZ2M?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-20T09:24:22.000Z",
+    "datum": "2026-12-20T07:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2677,6 +2668,15 @@
     "datum": "2026-12-11T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
+   },
+   {
+    "titel": "Diamanten huwelijk in Borsele",
+    "normalized": "diamanten huwelijk in borsele",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk9uSFVnTVBPZ1NDTEJraDhsSXAwZ2sxZkN1NF9WMDl2S3VjOTNGR1M4elFSbDc3SjVJY0NXUmd1SXhzcmM3R3ZueU1xeUVyelF0YlpTLXVVYXJzRnh2Y2RKdVA2bDBhWVJNOTdlNGpCek5aTW1qa3pTbk0xWVJrTWZBWHJzbUk?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
    }
   ],
   "kwadendamme": [
@@ -2719,7 +2719,7 @@
    {
     "titel": "Oppas (38) uit Kwadendamme die jongen misbruikte hoeft niet terug de cel in: wel taakstraf en strenge voorwaarden",
     "normalized": "oppas 38 uit kwadendamme die jongen misbruikte hoeft niet terug de cel in wel taakstraf en strenge voorwaarden",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbDZJbXgwcUl4SnFaQmpMN1BoWnROaDR4SU0tLWpyQWhTWXg2Y2NvSjlGcFBzb1B6RGhraVVFek5jUGFTNHM2ZUFmV1oydUkxSmRiTU45Q3ozTDZJM1hqV2tQcUhhSDkwazNkMXNBSkFnR2kwTkVxX0NXTmc3RjIybFpuZnF4LXcyUHEybGhEUE1TRzhqeHVaQ3c1bUxLeV92UzZfeFR3eUhFWm9UZVNkSFNOUVZzbGFqYVJiWHBwb1dzam1kOTlPWS1VVlQ0Wi1lWklNN3VZd0Z1dThzMzU1NVF2TzRIU1E?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWTNpSERTUVNiRl9Rc0RaLXFDU3RGcnNaMlRHd3EzNG5mRjZxTjBfdi1VX20zVjNpd0kzZXZrSVhyMkJ5WGRxYVlhQzZVWmI2NHBFZFRodmtLcHNCcEtNcS1wVmxLbGpvdlk3T0RJM19KWkRmQnVSMkx2UkZ4aDZtdnh4ZjRERk9mZ3FGZHJJTXQ1LXFuOGYzS01mR3Jmb2d4ZnlZZlVsQkUtZ0h0ZE1zZDdNZnFCRHNYdi1jMGpBanhXWnVSWmVsOGJvRWxobktGZ19qUjJYRVlRdmV4VVlVaA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2794,15 +2794,6 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaDZWdlRQREFkdUkzbEI3eDMyNGQ4amw4OWxleXVTWEFoNVBEWG8zR05FMFR3aDdVanZLb3RwdVk2NlhXMnpueHlYMFFJZ0huZmFPOVVxYXBxNGJnbnNaQ0Nselo1eWhXbC16Z3hLTS1mbDJYdHVTZzhYNXRMeFlBYWZBOGVIR19YQTFDUlkyb2k0bEotZ2I3dmtWTmRNX1Q0U0R5Y0hEZHpNcWFxemlmaFFuVF9Ydk5Cd0ZRRXY2RGZ3NmFjVldfWUFZTQ?oc=5",
     "samenvatting": "",
     "datum": "2026-10-29T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Drie carnavalsdorpen in Borsele werken samen aan toekomst van optochten",
-    "normalized": "drie carnavalsdorpen in borsele werken samen aan toekomst van optochten",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDJ3SGVwUUpGdFhrWmJKUTRiemxCdVpOa0pETm5WRlBycmlwMHpfQ2dSQVJRVlU3b3cyMFdjWGZGZGpYZkYyQkVxNTREMzQ0LThGQmF4RGwxRDR2VTNkYWprcnQtMFlNSjh3dTFZUl9xckY1SDIzanJUTWgtQ0hrQmNzbks1MWRURjk2bjhUV0szX2hlclFOV2VsWTc3WmRXdkZCd0hFaUYta0ky?oc=5",
-    "samenvatting": "",
-    "datum": "2026-10-21T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2949,18 +2940,18 @@
     "datum": "2026-05-11T21:57:48.000Z",
     "bron": "Google Nieuws",
     "foto": ""
+   },
+   {
+    "titel": "Trouwe bluesfan Joop (84) slaapt in tent van 60 jaar oud in Kwadendamme: 'Ik ga er altijd met open vizier in'",
+    "normalized": "trouwe bluesfan joop 84 slaapt in tent van 60 jaar oud in kwadendamme ik ga er altijd met open vizier in",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2w1RWFEUE1LSzlkaUZuWnJUeTlZYTRDVlh6SlRmVkg0akdtNVFka2c0ZFYwTy1FbVk1N05DYmdlRFhCc3NZbE9tWE53RlpTN2x6aXZtaWpCaThVSF9CeVNlTWJaa1dWdFhCSEdmOEFJbmR5ZlRnc050MF9mRXNrNVBpNmdGa2Y1bXNXSVFSa2dKT0VNQlVzMDMtM0JjZUdlaFhIRmhYX0ZBWWFNd3p0VGI2UkQ4ZHVYWFNhajg1V0YyRVpQQjY3WEpIYWlBd01iZmtpVkZKSFM?oc=5",
+    "samenvatting": "",
+    "datum": "2026-05-10T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
    }
   ],
   "roosendaal": [
-   {
-    "titel": "Nieuws Vrije Tijd en Recreatie op 25 december 2026 in Roosendaal",
-    "normalized": "nieuws vrije tijd en recreatie op 25 december 2026 in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBNGNYSTFhcm5qTUhfLTBmNXR5XzJyUnJDZlEtVnhVaTN1ek9iSFk4MkR5ajJHSi1nOGNocWd2a0NIUVVSd0xxYm8xQmVIYlhQUnZnY1hIWnBCMmNxM05KSmU0NDI4cmhhVUE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T23:12:08.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
    {
     "titel": "Symmachia Heren 1 bereikt laatste acht bekertoernooi",
     "normalized": "symmachia heren 1 bereikt laatste acht bekertoernooi",
@@ -3129,6 +3120,15 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYnJvcXVOUjhTVFRtVjZvMnRNWFZvcGRjZlM1TXdScnVkQ3J0NmQtNmtkaUE5TUZiVFhQanl1d3VMcEhSN2hnem9hS2w2NXo5bjhpWDMyTURoa09vekY1eElIQm5DLXRaUHhBSHYwdHhCQUxhZ2xWTHAtQm53ekZSYndmQ0cwT0Z6OURlOVVLMWVpWVBlcHoteEVXNA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T12:11:11.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Kerstwandeling KNNV Roosendaal Kalmthoutse Heide",
+    "normalized": "kerstwandeling knnv roosendaal kalmthoutse heide",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS2ZmZlg4aFFiZF9pRHlLd3BCSU0yNXpFd0FUZXdOMEliMXd6RUEyTERiV1NkM0hMSjFwSURtc2MzWF9CS0xfZUUwdUVmLVJnSEpWLWNlZ0JSMHBPVXNuZ29QRklwTkxCaFpFSnB6Q09fY0VXa2JKYmpNXzVpc2dydEhpT2lQbmEtUEY0VTd0T3hXMExTZ0pIUTZ3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T12:05:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
