@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-25T13:38:01.082Z",
+ "gegenereerd": "2026-12-25T14:03:37.050Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Vandaag geen treinen meer rond Den Haag, herstel stroomstation duurt nog dagen",
+    "normalized": "vandaag geen treinen meer rond den haag herstel stroomstation duurt nog dagen",
+    "link": "https://nos.nl/l/2645328",
+    "samenvatting": "Het duurt nog dagen voordat het onderstation van ProRail in Den Haag weer is gerepareerd. Een brand in een transformatorhuisje bij de verkeersleiding daar zorgt sinds vanochtend voor grote problemen met het treinverkeer. Er rijden de rest van de dag geen treinen meer rond Den Haag. De herstelwerkzaa",
+    "datum": "2026-12-25T13:56:28.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/A/B/R/k/T/r7aoNJPx7hFK3GiTosdu1XqZz2hGFiaLKM8gmEA/0x418x4000x2250-1024x576.webp"
+   },
+   {
+    "titel": "Sligro roept op rundercarpaccio niet te eten vanwege ziekmakende poepbacterie",
+    "normalized": "sligro roept op rundercarpaccio niet te eten vanwege ziekmakende poepbacterie",
+    "link": "https://www.nu.nl/economie/6420994/sligro-roept-op-rundercarpaccio-niet-te-eten-vanwege-ziekmakende-poepbacterie.html",
+    "samenvatting": "Sligro waarschuwt dat er mogelijk ziekmakende poepbacterieën in rundercarpaccio van huisslagerij Kaldenberg kan zitten. De groothandel adviseert de carpaccio niet te eten en het product terug te brengen naar de winkel.",
+    "datum": "2026-12-25T13:44:10.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/y50x3hraexj6_sqr256/753/0/3192/3192/sligro-roept-op-rundercarpaccio-niet-te-eten-vanwege-ziekmakende-poepbacterie.jpg"
+   },
    {
     "titel": "Oorlog verdeelt Libanon, maar Hani brengt aan de kersttafel mensen samen",
     "normalized": "oorlog verdeelt libanon maar hani brengt aan de kersttafel mensen samen",
@@ -20,6 +38,24 @@
     "datum": "2026-12-25T13:08:03.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/zfkx2amabs2h_sqr256/1707/0/5463/5463/man-die-tientallen-jaren-was-verlamd-kan-weer-bewegen-dankzij-rugimplantaat.jpg"
+   },
+   {
+    "titel": "Hackers zien betaalgegevens in van honderdduizenden verzekerden",
+    "normalized": "hackers zien betaalgegevens in van honderdduizenden verzekerden",
+    "link": "https://www.nu.nl/tech/6420992/hackers-zien-betaalgegevens-in-van-honderdduizenden-verzekerden.html",
+    "samenvatting": "Onbevoegden hebben de betalingsgegevens kunnen inzien van zo'n 200.000 verzekerden bij Achmea of een dochterbedrijf zoals Zilveren Kruis, Centraal Beheer en FBTO. Dat komt door een beveiligingsincident bij IT-toeleverancier Serrala, een bedrijf dat betaalverzoeken maakt en bevestigingen stuurt na ee",
+    "datum": "2026-12-25T13:02:51.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/md2xxx9awb6k_sqr256/2088/0/5274/5274/hackers-zien-betaalgegevens-in-van-honderdduizenden-verzekerden.jpg"
+   },
+   {
+    "titel": "Standbeeld FC Twente-icoon Brama afgelopen nacht 'onherstelbaar beschadigd'",
+    "normalized": "standbeeld fc twente icoon brama afgelopen nacht onherstelbaar beschadigd",
+    "link": "https://www.nu.nl/voetbal/6420989/standbeeld-fc-twente-icoon-brama-afgelopen-nacht-onherstelbaar-beschadigd.html",
+    "samenvatting": "Het standbeeld van FC Twente-icoon Wout Brama is in de nacht van donderdag op vrijdag gemolesteerd. De Enschedese club doet aangifte.",
+    "datum": "2026-12-25T13:01:03.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/audxn7da6d3r_sqr256/399/0/3400/3400/standbeeld-fc-twente-icoon-brama-afgelopen-nacht-onherstelbaar-beschadigd.jpg"
    },
    {
     "titel": "Geert-Jan Knoops dankbaar voor vrouw Carry tijdens kerst: 'Meer in het leven dan werken'",
@@ -112,13 +148,13 @@
     "foto": "https://images.nu.nl/m/0a3xtmmazm3a_sqr256/821/0/3750/3750/zeldzame-papegaaieneieren-hebben-smokkel-overleefd-en-zijn-uitgekomen.jpg"
    },
    {
-    "titel": "Koning roept in kersttoespraak op om positief te blijven: ‘We zijn geen biologische computers’",
-    "normalized": "koning roept in kersttoespraak op om positief te blijven we zijn geen biologische computers",
-    "link": "https://www.nu.nl/koningshuis/6420986/koning-roept-in-kersttoespraak-op-om-positief-te-blijven-we-zijn-geen-biologische-computers.html",
+    "titel": "Koning in kersttoespraak: 'Lijkt alsof wereld die we kennen omver wordt geblazen'",
+    "normalized": "koning in kersttoespraak lijkt alsof wereld die we kennen omver wordt geblazen",
+    "link": "https://www.nu.nl/koningshuis/6420986/koning-in-kersttoespraak-lijkt-alsof-wereld-die-we-kennen-omver-wordt-geblazen.html",
     "samenvatting": "Koning Willem-Alexander stond vrijdag tijdens zijn kersttoespraak stil bij de ongemakken, maar ook bij de kansen rond technologische ontwikkelingen zoals kunstmatige intelligentie. Hij moedigde mensen aan zelf te blijven denken en creatief te zijn. \"We zitten niet in een doemscenario.\"",
     "datum": "2026-12-25T12:10:15.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/e8nxiesalaqq_sqr256/967/0/5479/5479/koning-roept-in-kersttoespraak-op-om-positief-te-blijven-we-zijn-geen-biologische-computers.jpg"
+    "foto": "https://images.nu.nl/m/e8nxiesalaqq_sqr256/967/0/5479/5479/koning-in-kersttoespraak-lijkt-alsof-wereld-die-we-kennen-omver-wordt-geblazen.jpg"
    },
    {
     "titel": "FC Twente doet aangifte na onherstelbaar beschadigen beeld Brama",
@@ -146,15 +182,6 @@
     "datum": "2026-12-25T12:06:18.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/8/7/x/U/6/e/CFCJoKejRpjMH1v8SGsLM2LUpoghMNdWmBV6kBv/0x97x4000x2250-1024x576.webp"
-   },
-   {
-    "titel": "Teruglezen | Koning: 'Het lijkt alsof wereld die we kennen omver wordt geblazen'",
-    "normalized": "teruglezen koning het lijkt alsof wereld die we kennen omver wordt geblazen",
-    "link": "https://www.nu.nl/koningshuis/6420980/koning-het-lijkt-alsof-wereld-die-we-kennen-omver-wordt-geblazen.html",
-    "samenvatting": "Goedemiddag en welkom in dit liveblog. Hier houd ik, Nienke Groenewoud, je op de hoogte van de kersttoespraak van koning Willem-Alexander die op Eerste Kerstdag wordt uitgezonden.",
-    "datum": "2026-12-25T11:52:14.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/e7vxu2masosl_sqr256/546/191/834/834/koning-het-lijkt-alsof-wereld-die-we-kennen-omver-wordt-geblazen.jpg"
    },
    {
     "titel": "Pickup-truck ramt gasmeter van appartementencomplex: explosie en ravage",
@@ -245,36 +272,18 @@
     "datum": "2026-12-25T10:51:22.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/24/HemrnaElisabeth%20%281%29.jpg?itok=N_dFbSb1&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Trump blijft vaag over aanval op Cuba: 'Gaan we de komende tijd bekijken'",
-    "normalized": "trump blijft vaag over aanval op cuba gaan we de komende tijd bekijken",
-    "link": "https://nos.nl/l/2645313",
-    "samenvatting": "De Amerikaanse president Trump heeft gezegd dat zijn regering de komende weken de noodzaak van een militaire actie op Cuba onderzoekt. \"We weten het niet, maar de komende weken zullen we het uitzoeken\", zei Trump tegen NBC News. \"We weten niet of ze wapens maken of zoiets, maar we zullen het bekijke",
-    "datum": "2026-12-25T10:48:51.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/4/g/N/K/e/o6BEEHijbBaq8qb9BWrjBRYFfLN8RtAto1AfUay/8x76x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Koningin Camilla mist traditionele kerstdienst door griep",
-    "normalized": "koningin camilla mist traditionele kerstdienst door griep",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672536/koningin-camilla-mist-kerstdienst-sandringham-door-griep",
-    "samenvatting": "Koningin Camilla (79) is vrijdag niet bij de traditionele kerstdienst in Sandringham, die wordt bijgewoond door een groot deel van de Britse koninklijke familie. De vrouw van koning Charles (78) herstelt momenteel van de griep, meldt Buckingham Palace. Op advies van artsen doet ze het daarom rustig ",
-    "datum": "2026-12-25T10:40:12.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP070726169-1.jpg?itok=KnmTYCYv&amp;offsetX=0&amp;offsetY=54&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Acteur Hendrik Jan Bökkers greep na scheiding naar de fles: 'Was een halve zwerver'",
-    "normalized": "acteur hendrik jan bokkers greep na scheiding naar de fles was een halve zwerver",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672537/boerderij-van-dorst-raven-van-dorst-hendrik-jan-bokkers-alcohol",
-    "samenvatting": "Waar 'Woeste Grond'-acteur Hendrik Jan Bökkers (49) tegenwoordig dolgelukkig is met zijn vrouw Martine en hun gezin, heeft zijn leven er ook weleens heel anders uitgezien. In de kerstspecial van 'Boerderij van Dorst' vertelt de zanger en acteur openhartig over het drankprobleem dat hij na de scheidi",
-    "datum": "2026-12-25T10:34:21.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/11/12/WhatsApp%20Image%202026-11-12%20at%2011.24.06.jpeg?itok=Y93XmehV&amp;offsetX=0&amp;offsetY=56&amp;cropWidth=1279&amp;cropHeight=719&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Vandaag geen treinen meer rond Den Haag, herstel stroomstation duurt nog dagen",
+    "normalized": "vandaag geen treinen meer rond den haag herstel stroomstation duurt nog dagen",
+    "link": "https://nos.nl/l/2645328",
+    "samenvatting": "Het duurt nog dagen voordat het onderstation van ProRail in Den Haag weer is gerepareerd. Een brand in een transformatorhuisje bij de verkeersleiding daar zorgt sinds vanochtend voor grote problemen met het treinverkeer. Er rijden de rest van de dag geen treinen meer rond Den Haag. De herstelwerkzaa",
+    "datum": "2026-12-25T13:56:28.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/A/B/R/k/T/r7aoNJPx7hFK3GiTosdu1XqZz2hGFiaLKM8gmEA/0x418x4000x2250-1024x576.webp"
+   },
    {
     "titel": "Zeldzame papegaaieneieren hebben smokkel overleefd en zijn uitgekomen",
     "normalized": "zeldzame papegaaieneieren hebben smokkel overleefd en zijn uitgekomen",
@@ -283,15 +292,6 @@
     "datum": "2026-12-25T12:16:05.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/0a3xtmmazm3a_sqr256/821/0/3750/3750/zeldzame-papegaaieneieren-hebben-smokkel-overleefd-en-zijn-uitgekomen.jpg"
-   },
-   {
-    "titel": "Koning roept in kersttoespraak op om positief te blijven: ‘We zijn geen biologische computers’",
-    "normalized": "koning roept in kersttoespraak op om positief te blijven we zijn geen biologische computers",
-    "link": "https://www.nu.nl/koningshuis/6420986/koning-roept-in-kersttoespraak-op-om-positief-te-blijven-we-zijn-geen-biologische-computers.html",
-    "samenvatting": "Koning Willem-Alexander stond vrijdag tijdens zijn kersttoespraak stil bij de ongemakken, maar ook bij de kansen rond technologische ontwikkelingen zoals kunstmatige intelligentie. Hij moedigde mensen aan zelf te blijven denken en creatief te zijn. \"We zitten niet in een doemscenario.\"",
-    "datum": "2026-12-25T12:10:15.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/e8nxiesalaqq_sqr256/967/0/5479/5479/koning-roept-in-kersttoespraak-op-om-positief-te-blijven-we-zijn-geen-biologische-computers.jpg"
    },
    {
     "titel": "Koning in kersttoespraak: 'Kracht putten uit wat ons mensen bijzonder maakt'",
@@ -1002,6 +1002,15 @@
   ],
   "economie": [
    {
+    "titel": "Sligro roept op rundercarpaccio niet te eten vanwege ziekmakende poepbacterie",
+    "normalized": "sligro roept op rundercarpaccio niet te eten vanwege ziekmakende poepbacterie",
+    "link": "https://www.nu.nl/economie/6420994/sligro-roept-op-rundercarpaccio-niet-te-eten-vanwege-ziekmakende-poepbacterie.html",
+    "samenvatting": "Sligro waarschuwt dat er mogelijk ziekmakende poepbacterieën in rundercarpaccio van huisslagerij Kaldenberg kan zitten. De groothandel adviseert de carpaccio niet te eten en het product terug te brengen naar de winkel.",
+    "datum": "2026-12-25T13:44:10.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/y50x3hraexj6_sqr256/753/0/3192/3192/sligro-roept-op-rundercarpaccio-niet-te-eten-vanwege-ziekmakende-poepbacterie.jpg"
+   },
+   {
     "titel": "Hackers zien betaalgegevens in van honderdduizenden verzekerden",
     "normalized": "hackers zien betaalgegevens in van honderdduizenden verzekerden",
     "link": "https://www.nu.nl/tech/6420992/hackers-zien-betaalgegevens-in-van-honderdduizenden-verzekerden.html",
@@ -1261,15 +1270,6 @@
     "datum": "2026-12-22T20:13:01.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/tm8xbf1apjpm_sqr256/342/0/682/682/ai-model-anthropic-liegt-en-speelt-vaker-vals-dan-makers-doorhebben.jpg"
-   },
-   {
-    "titel": "Europa kan 'bazooka' inzetten als laatste redmiddel tegen ASML-beperkende wet",
-    "normalized": "europa kan bazooka inzetten als laatste redmiddel tegen asml beperkende wet",
-    "link": "https://www.nu.nl/economie/6420719/europa-kan-bazooka-inzetten-als-laatste-redmiddel-tegen-asml-beperkende-wet.html",
-    "samenvatting": "ASML verkeert in zwaar weer nu het Amerikaanse Congres de MATCH Act heeft aangenomen. Daarmee wordt de Nederlandse chipmachinebouwer gedwongen om de export naar China aan banden te leggen. Nederland kán dat nog voorkomen. \"De EU heeft een blokkeerstatuut.\"",
-    "datum": "2026-12-22T18:11:20.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ca9xq70alpx2_sqr256/1720/0/5390/5390/europa-kan-bazooka-inzetten-als-laatste-redmiddel-tegen-asml-beperkende-wet.jpg"
    }
   ],
   "sport": [
@@ -1277,7 +1277,7 @@
     "titel": "Standbeeld FC Twente-icoon Brama afgelopen nacht 'onherstelbaar beschadigd'",
     "normalized": "standbeeld fc twente icoon brama afgelopen nacht onherstelbaar beschadigd",
     "link": "https://www.nu.nl/voetbal/6420989/standbeeld-fc-twente-icoon-brama-afgelopen-nacht-onherstelbaar-beschadigd.html",
-    "samenvatting": "Het standbeeld van FC Twente-icoon Wout Brama is in de nacht van donderdag op vrijdag gemolesteerd. De Enschedese club doet aangifte.",
+    "samenvatting": "Vandalen hebben in de nacht van donderdag op vrijdag het standbeeld van FC Twente-icoon Wout Brama gemolesteerd. De Enschedese club doet aangifte.",
     "datum": "2026-12-25T13:01:03.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/audxn7da6d3r_sqr256/399/0/3400/3400/standbeeld-fc-twente-icoon-brama-afgelopen-nacht-onherstelbaar-beschadigd.jpg"
@@ -1910,6 +1910,24 @@
   ],
   "zeeland": [
    {
+    "titel": "Zeeland krijgt overdagkoor in Nieuw- en Sint Joosland",
+    "normalized": "zeeland krijgt overdagkoor in nieuw en sint joosland",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQazFVTDZ2R0xnVFhScThhdlBpaHZtNGZHU1lpQmpsUzVoRExzNTIxSlZpSmpjbUhJRGtZemdoLXdhUjc4ZE9uMlNkcnZSeHo3U0RvY0pqYTR0eTNPQ29lQXQwT3dkcmVqWjZvai0zOWVwTmFyY3Y2WTUtTlRvNjlsRTF3QTBJYkxhUXhCRW9jX282UTVzUUlz?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T13:48:33.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "China waarschuwt voor 'enorme schokken' bij chipbeperkingen VS",
+    "normalized": "china waarschuwt voor enorme schokken bij chipbeperkingen vs",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSHlKZHE3b0JDdk1wRHpVdjJlQVEtNlVFUDlRWDVUdjdWS3VjQjBVUzBuVFptSG1lZ2lhekVCWkl2a2lOcmtPeHhQRXFTTjkzOWZmSDJNbjQ0a3dObUxCSXlZVzBsZFlCTVlxUU9YcFkyX3MwaWJtQXNFdkl0TEUzWjdiRG9WajFIT3R6b3djZ3RwOW9Jd0FKbA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T13:00:33.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Hackers zien betaalgegevens in van honderdduizenden verzekerden",
     "normalized": "hackers zien betaalgegevens in van honderdduizenden verzekerden",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMzdaT2p1ZzNQWUNTNFFwc0RCeC00Y0lEVmotYVNaTmU1T010N3V0bTlZTEFIampSd2lOUWZja2IyOEdYaDladW12bkpyWmNrWDRWZW9LYWZsWTJoMGhjT2JndlFVVXM5NE5zRXRRMUc4Ung1UG8tN0pHY19KV3ptU2JQVWNqS2N1QnVCNEQtcDNrTWxFdmlkLXJacU8?oc=5",
@@ -2045,24 +2063,6 @@
     "foto": ""
    },
    {
-    "titel": "Ieder jaar belt Ben (82) in december het ziekenhuis, dit keer bleef het pijnlijk lang stil",
-    "normalized": "ieder jaar belt ben 82 in december het ziekenhuis dit keer bleef het pijnlijk lang stil",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ2RRcHE1Q3NvM3p6QnA3MUg5bGZxYXlUdmIzVjctWTZvQlZEXzRuTDVOSUlyajZwV1hwWjRGWDNpaDRyUXJQTEczY3lHS2hnYXRtQ2FLVnFZaGNqRHBYRHl5aTN3RXdiOTZ4Qk51ZGozRS1LRF9vdk5tVkNqUWt4ckF3amNUVm9zZFJLc2h0eTBNelVQUmpDMHMxMGR0cUFxQWNKZjUwNEdPSEdwMEwxYTB3blZlV0w4VlhCODY2WUtvbm0xdFE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T06:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Trump: Oekraïne krijgt Patriots via NAVO-bondgenoten",
-    "normalized": "trump oekraine krijgt patriots via navo bondgenoten",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUVoNV94bmoxbVQtUjZQUzUxeWc4ZFBQaFRkZjBCVGMyY3Q1bk92bjM5TXRWYzM4ZUFxSjF5YVRXQ3p0REs1dWxDUkFxME9BS0p4SWVDNjFHbGw4c3E5RDFCZmZBZ3pMWGg2OE1Cdk5KazRrX1lka1VpaFZ5ZmYxNkNmLVFTOVY0VnBRbg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T01:42:35.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Politie doet onderzoek naar schietincident in Vlissingen, een persoon gewond",
     "normalized": "politie doet onderzoek naar schietincident in vlissingen een persoon gewond",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0NYcHc0ZGV5R1RZOFZ0V1JDNkVBTVl1d3JieFZfNVdGMmVLRGpVc0hFNExXSGlOMm1ZZ0FVVTRUNVdEY3diZTBDOWRyRzBKd3NTcFd4YUlXNk9BbDdQTk13OVE3QnhudTRPMUlwWnVtTUh0MTZ3OHc3T0lSc0hjS1V1WWdSdWtTNzNmUGxzdEw0VmdtZGZ4Z0Q3eGpfeFlXU1JFSlZtSEg4Mlg5cnBnZ0t1dDEtOGFBeTNIUQ?oc=5",
@@ -2182,6 +2182,24 @@
   ],
   "brabant": [
    {
+    "titel": "Dorpsbewoners boos na in brand steken kerstboom Andel: &#39;Doe even normaal!&#39;",
+    "normalized": "dorpsbewoners boos na in brand steken kerstboom andel 39 doe even normaal 39",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040945/dorpsbewoners-boos-na-in-brand-steken-kerstboom-andel-doe-even-normaal",
+    "samenvatting": "Dat de grote dorpskerstboom in brand is gestoken, is bijna niemand in Andel ontgaan. Veel mensen komen op eerste kerstdag even kijken om te zien wat de schade is. Die valt mee, maar de boosheid en de verontwaardiging zijn groot.&nbsp; &#xD;&#xA; Al vroeg in de ochtend komt Renske (11) met haar moede",
+    "datum": "2026-12-25T13:50:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzQ1MDctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1YNXowRFFENFRjWjBQQ0xma25FeHJNTHlvWUFKT1YwJTJCZlhjSTZaOGluUHclM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
+   {
+    "titel": "Auto slaat over de kop op de A2 bij Rosmalen, twee personen naar ziekenhuis",
+    "normalized": "auto slaat over de kop op de a2 bij rosmalen twee personen naar ziekenhuis",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040955/auto-slaat-over-de-kop-op-de-a2-bij-rosmalen-twee-personen-naar-ziekenhuis",
+    "samenvatting": "Een auto is vrijdagmiddag over de kop geslagen op de A2 bij Rosmalen. Twee personen zaten in de auto. Zij zijn ter controle naar het ziekenhuis gebracht. &#xD;&#xA; Het ongeluk gebeurde in de bocht van de verbindingsweg tussen de A59 vanuit Oss en de A2 richting Utrecht. Hoe het ongeluk is gebeurd, ",
+    "datum": "2026-12-25T13:42:11.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzQ1NTYtMi5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0wOFZFRWg5clRsSkgwTVhNd2olMkZCeDMyWVFBM1FleFJ4cXdjZmR6SjJsOUklM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
+   {
     "titel": "Fietsster gewond na aanrijding met auto in Den Bosch",
     "normalized": "fietsster gewond na aanrijding met auto in den bosch",
     "link": "https://www.omroepbrabant.nl/nieuws/6040949/fietsster-gewond-na-aanrijding-met-auto-in-den-bosch",
@@ -2194,7 +2212,7 @@
     "titel": "Sligro roept rundercarpaccio terug vanwege ziekmakende poepbacterie",
     "normalized": "sligro roept rundercarpaccio terug vanwege ziekmakende poepbacterie",
     "link": "https://www.omroepbrabant.nl/nieuws/6040947/sligro-roept-rundercarpaccio-terug-vanwege-ziekmakende-poepbacterie",
-    "samenvatting": "De Veghelse groothandel Sligro roept zijn Kaldenberg rundercarpaccio terug, omdat er mogelijk E. colibacterie inzit. Dat laat het bedrijf vrijdag weten. &#34;Wij adviseren je het betreffende product niet te consumeren.&#34; &#xD;&#xA; In de rundercarpaccio kan STEC zitten, een ziekteverwekkende vari",
+    "samenvatting": "De Veghelse groothandel Sligro roept de Kaldenberg rundercarpaccio terug, omdat er mogelijk E. colibacterie inzit. Dat laat het bedrijf vrijdag weten. &#34;Wij adviseren je het betreffende product niet te consumeren.&#34; &#xD;&#xA; In de rundercarpaccio kan STEC zitten, een ziekteverwekkende varian",
     "datum": "2026-12-25T13:12:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzQ1MjQtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1VUHcwTDJrUHdjY1A5QjlCTEI4R2NCOTVTR3plb0RYOHE5ekNxa1BrUmVJJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
@@ -2207,6 +2225,15 @@
     "datum": "2026-12-25T12:00:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzQ0OTMtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1XWEJhY2NOa0xJTDNFNnpYbDg2Q3BrMHJyNHRoU0ZJd2RlTG9QQjJkMkF3JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
+   {
+    "titel": "Datalek bij uitvaartverzekeraar Dela: gevoelige gegevens gestolen",
+    "normalized": "datalek bij uitvaartverzekeraar dela gevoelige gegevens gestolen",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040944/datalek-bij-uitvaartverzekeraar-dela-gevoelige-gegevens-gestolen",
+    "samenvatting": "Hackers hebben woensdag toegang gekregen tot de gegevens van 35.000 klanten van de uitvaartverzekeraar DELA uit Eindhoven. Criminelen kregen toegang tot de gegevens via softwarebedrijf Serrala, dat de betalingen voor de verzekeraar verwerkt. &#34;We hebben iedereen die hierdoor getroffen is een mail",
+    "datum": "2026-12-25T11:41:25.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzEwMzMyNTItMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1IYnRZdzA5akVpY3ZuZ3NtZzlWaFcwbWY5clNnbkUlMkZUcTV5aWlSRW5qNmMlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
     "titel": "Dit is de Brabander van het Jaar 2026: &#39;Een fantastisch gevoel&#39;",
@@ -2263,9 +2290,9 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzQ0NjAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1BMEszaVFHJTJGdGZFT0thdWJqTFglMkI1ZnYyanNSSlg0eG1uY2c5Q2p5OE1GQSUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
    },
    {
-    "titel": "Kerstboom in brand gestoken in Andel, dorpsbewoners boos",
-    "normalized": "kerstboom in brand gestoken in andel dorpsbewoners boos",
-    "link": "https://www.omroepbrabant.nl/nieuws/6040925/kerstboom-in-brand-gestoken-in-andel-dorpsbewoners-boos",
+    "titel": "Kerstboom in brand gestoken in Andel tijdens kerstnacht",
+    "normalized": "kerstboom in brand gestoken in andel tijdens kerstnacht",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040925/kerstboom-in-brand-gestoken-in-andel-tijdens-kerstnacht",
     "samenvatting": "De dorpskerstboom op het Romboutsplein in Andel is donderdagnacht in brand gestoken. Dorpsbewoners reageerden boos en verdrietig op de brandstichting, die uitgerekend op kerstnacht plaatsgevond.&nbsp; &#xD;&#xA; De brandweer kreeg rond middernacht een melding. Het lijkt erop dat er eerst een autoban",
     "datum": "2026-12-25T07:09:50.000Z",
     "bron": "Omroep Brabant",
@@ -2353,15 +2380,6 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzQyMjctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz04YUY4WmJ4Q3ViRmd6Um14b1BiVlRESWYlMkJ3S0txQnhXNU95UFFLMkd2MkElM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
-    "titel": "Duivelse legende houdt dit dorp al eeuwen bezig: &#39;Leeft hier ontzettend&#39;",
-    "normalized": "duivelse legende houdt dit dorp al eeuwen bezig 39 leeft hier ontzettend 39",
-    "link": "https://www.omroepbrabant.nl/nieuws/6040359/duivelse-legende-houdt-dit-dorp-al-eeuwen-bezig-leeft-hier-ontzettend",
-    "samenvatting": "Een bronzen duivel in Sambeek herinnert aan de legende van het Duvelsklökske. In dat eeuwenoude volksverhaal steelt de duivel tijdens de kerstnacht een kerkklok uit de Sint-Janstoren, omdat die niet was gezegend. En die klok is nog altijd te horen, zegt dorpsbewoner Cees Kroef. “Als je heel goed lui",
-    "datum": "2026-12-24T17:00:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzI0NzctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1ISG0wUWlSUElyNFJRVzUxYk91cjdMTjNTcENZblZweHklMkJXRjNSViUyQjI1QSUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
-   },
-   {
     "titel": "Eigenaren van kroeg zwaar mishandeld na boerenovertrek: &#39;Uit het niets&#39;",
     "normalized": "eigenaren van kroeg zwaar mishandeld na boerenovertrek 39 uit het niets 39",
     "link": "https://www.omroepbrabant.nl/nieuws/6040906/eigenaren-van-kroeg-zwaar-mishandeld-na-boerenovertrek-uit-het-niets",
@@ -2371,15 +2389,6 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzQyODgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0lMkZaU1JNTW9iaUtYU0wyUTRrRHNmYk1pMkJxVnNrWElZcE54WjJsbE1GaUklM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
-    "titel": "Taxichauffeur misbruikt kwetsbare kinderen tijdens ritten: 2,5 jaar cel",
-    "normalized": "taxichauffeur misbruikt kwetsbare kinderen tijdens ritten 2 5 jaar cel",
-    "link": "https://www.omroepbrabant.nl/nieuws/6040908/taxichauffeur-misbruikt-kwetsbare-kinderen-tijdens-ritten-25-jaar-cel",
-    "samenvatting": "Een taxichauffeur die meerdere jonge, kwetsbare kinderen seksueel misbruikte tijdens zijn werk in Tilburg, moet 2,5 jaar de gevangenis in. De man maakte zich schuldig aan meerdere aanrandingen en het maken van kinderporno. De man mag naast een gevangenisstraf vijf jaar niet meer als taxichauffeur we",
-    "datum": "2026-12-24T16:05:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.61/cmV2aXNpb25zLzUwMzQyODAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz12Wk5uWDQ4dHNCSjhPZVB0JTJGeDlTYVl4SSUyQnpaRzJKTVl6SVJLRyUyRk5wWXFNJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
     "titel": "Ronny reed vrouw dood en probeerde dat te verhullen: zeven maanden celstraf",
     "normalized": "ronny reed vrouw dood en probeerde dat te verhullen zeven maanden celstraf",
     "link": "https://www.omroepbrabant.nl/nieuws/6040898/ronny-reed-vrouw-dood-en-probeerde-dat-te-verhullen-zeven-maanden-celstraf",
@@ -2387,15 +2396,6 @@
     "datum": "2026-12-24T15:17:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzQ3MTg4NDgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1IUnJONFpGTjRhdlFsZGtHRmhoMUthU0RIWGFqeFNDMWVnRlJFTXNGdDRRJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Bijna jaar na onrustige jaarwisseling in Rijswijk is man (30) opgepakt",
-    "normalized": "bijna jaar na onrustige jaarwisseling in rijswijk is man 30 opgepakt",
-    "link": "https://www.omroepbrabant.nl/nieuws/6040894/bijna-jaar-na-onrustige-jaarwisseling-in-rijswijk-is-man-30-opgepakt",
-    "samenvatting": "Een 30-jarige man uit Klundert is woensdag opgepakt omdat hij ervan wordt verdacht tijdens de afgelopen nieuwjaarsnacht meerdere voertuigen in brand te hebben gestoken. Dat gebeurde in Rijswijk, gemeente Altena. &#xD;&#xA; Kort na middernacht gingen meerdere auto's, scooters en fietsen in vlammen op",
-    "datum": "2026-12-24T14:16:36.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjY4OTMtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1RUm5FN2ElMkZnRklGVlVmUExCSVBBdW9FcTdSSDloTkk4blBodjVaYWRweWclM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
     "titel": "Dierenkliniek denkt dat hond met opzet is vergiftigd in dit bosgebied",
@@ -2571,6 +2571,15 @@
     "foto": ""
    },
    {
+    "titel": "Auto botst tegen boom in Heinkenszand",
+    "normalized": "auto botst tegen boom in heinkenszand",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0dTNmJoR0xkbDZLQjVlOWdMNE1XeE52dkx5WmtPMUs5a2dBeExDLW4tYTZHNjJfNG9qRlpXUUhuLXA0ajFWbkU2Rms5ZTVEQXFCU2ZFNWE4YWV6bVVEWXVkbHdabXlWVmsxYUpZdGx0S21zZlFtTl9HS2R0ZXlwLTVlYUkzRHRsV3p4cVJLclFmdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T07:49:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Aantal leegstaande woningen in Borsele neemt iets toe",
     "normalized": "aantal leegstaande woningen in borsele neemt iets toe",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUlR3X1BONGlrbERGekdvR29naFNielhydUZhSTF1WkVRREtRQlA4akJnSTdjMUVjRmRvYnlkRGdwNmRJX29DS1BRVE5OcGM3ZVVCUjgxME00OWI4SGFiUjVJemRhbGhDR2ppQkZjakJkMTl5ZnA0eEhzS05IZEZpeHpzeVQxQnROZHhWcC1FZEMyTFU?oc=5",
@@ -2639,15 +2648,6 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2hDeWtvQmxlMnZ2QUptQVlTV1RzMlg2VlpBenU5aVJVSXQ1QjJrTU80N2l4RDJTZjhPMS1VTloxRjZ1azBNWGN5ejU4a2NOOXdiSjlOcGtZdmNsLWZ6em5Sd1Atb01IMFJ6TkFkcEFLblBadXBHY0hmTnhwSFhrX2owOGNfS2VZSmZ6SS1DQi1jdk5zUE90OG9jMEN0QWd2Rm50VC1NQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-15T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Botsing tussen twee personenauto’s op de Havenweg",
-    "normalized": "botsing tussen twee personenauto s op de havenweg",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVdhOC1CaUtPNWZJSUltZ1lzMFpuT2tPaVE4U0pzS1NHOGRnVUZoWVdqekJEWDhHdHl2aEVaQVdSVjJyQ3JqT2pkQWwxZmVEc2FsVnI0SzBJOEtITE9GcFdNVEJ5U2w3MmZUTUVQOGpyMU9TZVJkQjRuMzFSWDY1QkNEVDgxRDU3b0JPTlE4QjhWaUlXSnVVWXNHZHB0d0JU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-15T07:07:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2955,7 +2955,7 @@
    {
     "titel": "Comedyshow Girls on Fire 3 in EKP-gebouw in Roosendaal",
     "normalized": "comedyshow girls on fire 3 in ekp gebouw in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMjUxcVBmb2l6djFmWjJLQWthRE43a001RUFYSmxQbUdkU1pmWnJiZ2E0dE9wTHpIVDBOMlYwRU4yc3d4dzlPd3FaQnFDX3I5cFZYek8yNlBMLU5BRFE1MlRfOWptR0NvRG1yZEZ1ZE5COWVMRTdNSGxfOVhUWHF4Zk9nQTBxTlRZVzBJRGdsXy1kMURBRlg2dVZ3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdS02Z0FnV0JjOTFhNDQ1aGxYYnRWbjcwZlV2T0J5NHF6UUtQOEtMbmJXSm5QeDR1aEJGa1JXWC1CMWR4SXRMR05lU1BvSHhlVXlWdEpGQWtiQlVoODNaQWx6UWxIRHlIcHphNmR2Qk9zalF5MEp0TmtvOFQwcEU2b1pnOEh3UTMxZFEyZGZBUXNTQi1fZ18ydzFZRjc1SmJt?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T13:32:39.000Z",
     "bron": "Google Nieuws",
@@ -2982,7 +2982,7 @@
    {
     "titel": "Reanimatie op Gerard Doustraat in Roosendaal, traumahelikopter gealarmeerd",
     "normalized": "reanimatie op gerard doustraat in roosendaal traumahelikopter gealarmeerd",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLXQ3X0pNWVRGRllBREJqZ1NqVV9TMHg1YzlQcERHMlJxTTVhUXJPZVFwMTJCX2ZKLTlfYkIyV0Qycl94eW9TaDNySjFqQm9PMG1RYjZhWHp2dldadUN4QU5zN2o0ek8zbnVnWXcwN2tsa3ZSNl9xdHhsYmxsbnVYNmdPRmlPVGxyZlh3UURpWldJcG8yZE5fVDJna1ZGNTFqeFR2Rkg2emd4cFhfSnE0TEt5aUt2U185Ullqa0hHYzJsMDdETWtlcA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZVlUWk5MTFh2bnd0YmhzMTRPbW9LeWk4VDI2V0J1TDI3RTBuU0cxTVdIYk51SzM1SzBWN216MWR1bW9WWUpwVV9oSG5oRmlHb2c5UTRnT2hXcUFrNFhfZHo2V1MtUkQzMTFmVTRlbmV0SUVHb2xpcjJLd3lyRGtUV3d3bWh3cjBVX0F0NVhISWdXc1dlNEk5YWdTb3NiYnZHcHh5aGk1bGZKVzI0TXZtN2dwWnVKaWo4YXBsVU13RGVTZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T11:28:48.000Z",
     "bron": "Google Nieuws",
@@ -3009,7 +3009,7 @@
    {
     "titel": "Roosendaal heeft gestemd voor de Top 2000: Dolly Parton voor het eerst in de top tien",
     "normalized": "roosendaal heeft gestemd voor de top 2000 dolly parton voor het eerst in de top tien",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbElFcGp6aC1jeGNMTm5HUVBWaVpqZVV0LVkxYm9uNzU3OHFhMGJ4Y3hZcFFuTWFiVVhPOGZpZTBwcHU0a2tfWFBFQ3RTRmxTaXZzbVFPLV9adnhSbUFXSVVYSWtyeDFFTjlRTjdMVWozSTRNZWtBMnJpMHhlR0ZQYjBtLXRuZUYwYUt4cmlDU2QzTi1XRHowZ0JudWZrNmJUeGZlVjljX2VLQW1CYTF3bG5IY2NfakM2M3Z4bkd0Q0h5a3RQaUprNg?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMkNPbEM3bnZLckk0akEzSEpYMEVXRW1PMUZhaDctVjdsYkxvN2VqYTBXd25JYTZKSjJ4UThFOUx2czJDNXpNbDQwcldmTzRlYVJ1UmpQVHRqMFRiM01XWFgxb2gta0RfMkpSazNUWENsR2pfYjRUaVRld0EtRThESjVBX2tjUzlNTmY0ZzB5QmdhMWxIVmk1VXdLVjhOMURCZFJna1ZCRV9iMF9KcVp6U2xWRXkxVDZpdDFsNEd2UDM?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -3097,6 +3097,15 @@
     "foto": ""
    },
    {
+    "titel": "Vergunning voor 161 woningen aan Jan van Eijckplein in Roosendaal",
+    "normalized": "vergunning voor 161 woningen aan jan van eijckplein in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd3luRVpNWHlXMFcwanBrcWR3WUlXU0dIYWoxRDUzLUFIMFQxTm9JTGRsUk8zOGpBR0hlVXJRdkF4RWk2azNVNXJsQTR5QkM3dEZrZ25SVGVyTXpJVm9FUEx1MVpyT3REU0M3S0FmbFdCUVF3Q1dhdlZfeUpSY2tBdUlRVmNoQVNEblBEbE9rcERPOExIOGE3RHo5aVdSSjJhQlU0cTI5cjd4NTNSbGc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-24T08:49:53.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Roosendaalse senioren dansen als engelen in Cultuurhuis Bovendonk",
     "normalized": "roosendaalse senioren dansen als engelen in cultuurhuis bovendonk",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQTVZT2I0ZC1DVjlqV1ZXR0UyWjdXaWpXbm4yZkUzUkNxMXppLXNIeUVUbjBqVFhEeXN6TV81WlNSM0lpSFZBRHBwSW9qY2t2bm5MME1IOXdkZ3BaWEJ0RHQyUkF0YVRMYWk2TTdlSXRCY2syT0IzcUFRaWkxcnZsdi1B?oc=5",
@@ -3174,15 +3183,6 @@
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTFZXWXdnUkUtMFliRWZ1M215OWVodU90NXZnX0RzM3o1YTVXQWc1SXViWUllUmp1aVhQdFBKWXg0Y2RpMVdva241ZEg5T29uVFpqM1BkUjIwdW5Ca3c5TWxaNTF6ZkJBMnlINXc3RGRJQlp5NnBTMlpmUlhjRUgzbGlhNDdRUDhiTXd3NldRdmhPQTlmc2FQa0t2am1QblRzanZwcGNOUGFFbjNTQWg0QkFhUjFlOXBrRHQwYWNyUHU2VnU3R0E?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T11:34:03.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Kerstboom bij St. Jan: inwoners geven elkaar iets moois",
-    "normalized": "kerstboom bij st jan inwoners geven elkaar iets moois",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0Voamk0dmt0ZEl6Tl84RkdIWGM0UjhmeFhTc0VSbFE0d0ZxanpnRGpiZ0w0VHNzYW5NMC1yWFlMM2lXeGFGZmJ2ZVhSNFFPS01veE1JZk9oN18taVY2enhVQS12VjY5OVF1aGFRNEdxUVhMZWhUeU02OTFyU1JIRnZVcHM3a2F3U29pZXpMRkZZRXFtUWFDdk5iQkg4aVBT?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T07:03:51.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
