@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-25T23:23:54.497Z",
+ "gegenereerd": "2026-12-25T23:49:18.533Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
@@ -22,10 +22,10 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP140822072-1.jpg?itok=CQgO5BQq&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Gijzeling in Nijmeegse tbs-kliniek, speciale politie-eenheid ter plaatse",
-    "normalized": "gijzeling in nijmeegse tbs kliniek speciale politie eenheid ter plaatse",
+    "titel": "Gijzelnemers Nijmeegse tbs-kliniek zeggen gewapend te zijn en vier mensen vast te houden",
+    "normalized": "gijzelnemers nijmeegse tbs kliniek zeggen gewapend te zijn en vier mensen vast te houden",
     "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5672598/gijzeling-tbs-kliniek-pompekliniek-nijmegen",
-    "samenvatting": "In de Pompekliniek in Nijmegen is sinds gisteravond een gijzeling gaande. Dat laat de politie weten aan RTL Nieuws. Het is nog onduidelijk hoeveel mensen worden vastgehouden.",
+    "samenvatting": "In de Pompekliniek in Nijmegen is sinds gisteravond een gijzeling gaande. Dat laat de politie weten aan RTL Nieuws. De vermeende gijzelnemers laten weten gewapend te zijn met een granaat en een vuurwapen. Ze zeggen dat ze vier mensen in gijzeling houden.",
     "datum": "2026-12-25T22:36:45.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/26/ANP-579550932.jpg?itok=N9LTraJQ&amp;offsetX=0&amp;offsetY=89&amp;cropWidth=1280&amp;cropHeight=720&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
@@ -276,22 +276,13 @@
   ],
   "binnenland": [
    {
-    "titel": "Grote politie-inzet wegens gijzelingssituatie in tbs-kliniek Nijmegen",
-    "normalized": "grote politie inzet wegens gijzelingssituatie in tbs kliniek nijmegen",
-    "link": "https://www.nu.nl/binnenland/6421013/grote-politie-inzet-wegens-gijzelingssituatie-in-tbs-kliniek-nijmegen.html",
-    "samenvatting": "De politie meldt dat er in een kliniek in Nijmegen een gijzelingssituatie aan de gang is. Het zou gaan om de tbs-kliniek aan de Weg door Jonkerbos. De politie is met meerdere eenheden aanwezig.",
+    "titel": "Gijzeling gaande in tbs-kliniek Nijmegen, politie massaal aanwezig",
+    "normalized": "gijzeling gaande in tbs kliniek nijmegen politie massaal aanwezig",
+    "link": "https://www.nu.nl/binnenland/6421013/gijzeling-gaande-in-tbs-kliniek-nijmegen-politie-massaal-aanwezig.html",
+    "samenvatting": "De politie meldt dat er in een kliniek in Nijmegen een gijzelingssituatie aan de gang is. Het zou gaan om de tbs-kliniek aan de Weg door Jonkerbos. De politie is met meerdere eenheden aanwezig, maar kan op dit moment niet meer informatie delen.",
     "datum": "2026-12-25T22:34:58.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/qxlxt0ga213a_sqr256/1150/550/4798/4798/grote-politie-inzet-wegens-gijzelingssituatie-in-tbs-kliniek-nijmegen.jpg"
-   },
-   {
-    "titel": "Gijzeling gaande in tbs-kliniek Nijmegen, politiediensten massaal aanwezig",
-    "normalized": "gijzeling gaande in tbs kliniek nijmegen politiediensten massaal aanwezig",
-    "link": "https://nos.nl/l/2645364",
-    "samenvatting": "In de Nijmeegse tbs-instelling Pompekliniek is een gijzeling aan de gang, bevestigt de politie. Er zijn veel zwaarbewapende agenten ter plekke en meerdere ambulances. Een NOS-medewerker zag eerder op de avond veel politieauto's richting Nijmegen rijden. De politie doet geen verdere mededelingen. Het",
-    "datum": "2026-12-25T22:29:45.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/D/A/r/q/o/JYczs1smgTDgz5sr6AFBNvXXAtLDVpLS9qyWRh/8x260x2544x1431-1024x576.webp"
+    "foto": "https://images.nu.nl/m/dalxg7la3iug_sqr256/609/6/5636/5636/gijzeling-gaande-in-tbs-kliniek-nijmegen-politie-massaal-aanwezig.jpg"
    },
    {
     "titel": "40 jaar Wereldkerstcircus in Carré: 'Kinderen van toen komen nu met hun eigen kinderen'",
@@ -544,6 +535,15 @@
     "datum": "2026-12-24T17:02:31.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/4/F/R/y/e/PtZHWeE5hr7a6Xw1PtPFfiMGvG2Rrh94v27W8MQ/0x0x1024x576-1024x576.jpg"
+   },
+   {
+    "titel": "Daklozen en eenzamen uitnodigen voor kerstdiner: 'Hij had drugs gebruikt'",
+    "normalized": "daklozen en eenzamen uitnodigen voor kerstdiner hij had drugs gebruikt",
+    "link": "https://www.nu.nl/nujij/6420932/daklozen-en-eenzamen-uitnodigen-voor-kerstdiner-hij-had-drugs-gebruikt.html",
+    "samenvatting": "Voor mensen die alleen of dakloos zijn, is het samenzijn met dierbaren in een warm huis niet vanzelfsprekend. NU.nl sprak lezers die weleens eenzamen of daklozen uitnodigden voor een kerstdiner. \"Dit bleek later zijn laatste Kerst.\"",
+    "datum": "2026-12-24T16:51:16.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/552x8l4aqxyf_sqr256/607/0/3234/3234/daklozen-en-eenzamen-uitnodigen-voor-kerstdiner-hij-had-drugs-gebruikt.jpg"
    }
   ],
   "buitenland": [
@@ -1382,6 +1382,15 @@
     "foto": "https://images.cdn.nos.nl/5/7/k/f/q/Q/9RqMLFHChPruLpvtqzdwc9a3a1JE8W629okRNRJ/170x1x1600x900-1024x576.webp"
    },
    {
+    "titel": "Video | Doumbé slaat Jake Paul knock-out met snoeiharde linkerhoek",
+    "normalized": "video doumbe slaat jake paul knock out met snoeiharde linkerhoek",
+    "link": "https://www.nu.nl/333552/video/doumbe-slaat-jake-paul-knock-out-met-snoeiharde-linkerhoek.html",
+    "samenvatting": "",
+    "datum": "2026-12-24T23:08:03.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/091x7keak7ww_sqr256/324/0/1196/1196/doumbe-slaat-jake-paul-knock-out-met-snoeiharde-linkerhoek.jpg"
+   },
+   {
     "titel": "Jake Paul gaat knock-out tegen tweevoudig GLORY-wereldkampioen bij rentree",
     "normalized": "jake paul gaat knock out tegen tweevoudig glory wereldkampioen bij rentree",
     "link": "https://www.nu.nl/sport/6420947/jake-paul-gaat-knock-out-tegen-tweevoudig-glory-wereldkampioen-bij-rentree.html",
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-23T20:01:22.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/D/B/t/3/Z/Vveb2wkK8SS4Q7HNXNdd2j1G8L1Zpy5gsNwb649/8x211x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Parijs-Roubaix op de tocht door verkiezingen, ruil met Amstel Gold Race kan niet",
-    "normalized": "parijs roubaix op de tocht door verkiezingen ruil met amstel gold race kan niet",
-    "link": "https://www.nu.nl/sport-overig/6420852/parijs-roubaix-op-de-tocht-door-verkiezingen-ruil-met-amstel-gold-race-kan-niet.html",
-    "samenvatting": "De komende editie van Parijs-Roubaix staat op de tocht door de Franse presidentsverkiezingen. De eerste stemronde van de verkiezingen is op zondag 11 april. Daardoor is het de vraag of de wielerklassieker op dezelfde dag kan doorgaan.",
-    "datum": "2026-12-23T19:58:48.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/yhrxu4hallos_sqr256/849/0/2717/2717/parijs-roubaix-op-de-tocht-door-verkiezingen-ruil-met-amstel-gold-race-kan-niet.jpg"
    }
   ],
   "cultuur": [
@@ -2027,6 +2027,15 @@
     "foto": ""
    },
    {
+    "titel": "President Finland: neergehaald object waarschijnlijk een raket",
+    "normalized": "president finland neergehaald object waarschijnlijk een raket",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmJPOFMwYnVYQVVCbWVwemJtY0hlU3gycmYtRWtiUUR2V1gwbG1zMkpwWFBTR1Q3Nm1yYmM2blcyTVlHQVdDcjVGSnY0M0J3Ylg4SE84Mml6b25SejVqX1ZYQTJwS2FURmQ3SnZ4SXJ4cDkwaTdKRklMWnI2MGQzLS1fWWlPbFRvTk9MWVZxTDREZWs3R1c2MDB3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T16:12:20.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Treinverkeer rondom Den Haag hervat, naar stad zelf nog niet",
     "normalized": "treinverkeer rondom den haag hervat naar stad zelf nog niet",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYmZjY3VxRF9hc0RaQkMtSXFyZ2JsTEw4WWxqN2FpZVVqdUVSaUtGUmN5QVoyNDBnNU52eUhJTDVJMnAtUmJuQ3M5T3h0eWdOdWVtSS0zcjRlUUx6UUc3SkxxOEVadmR4ZGJJd3FEYThlam9YNFA3STdGMFBzbXJuM21qR3V0aUxVSUhvZEtoQWdkaGpqMnpj?oc=5",
@@ -2099,29 +2108,11 @@
     "foto": ""
    },
    {
-    "titel": "Geen GTA, maar Slabberjan: broers Bosselaar brengen vergeten spel terug naar het dorp",
-    "normalized": "geen gta maar slabberjan broers bosselaar brengen vergeten spel terug naar het dorp",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQkFTR25lNjhKWElGYlJDYml5aXh3TWR0cVpxWWdteS1GQzVvY0xHNldXVnFrLXpyc1p4XzdObkxaOGRZTEtHbFJNMWlfZE91M2QzTGstZEF2VW03a2dFbFJuOUxmbEtaV2dWcmxkQ25DaFdwV2hjM0QzeVdXTi1QUExHQkV4aXB1djZSLUk1RXc1Q0lNN0s1S3Zybi1Xa2dHT0tEb3hYUzVXdkNpY3Zna2VpMEZNYnhEaG16Yw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T09:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Hey, die ken ik! Deze Middelburger zag je in 2026 op tv",
     "normalized": "hey die ken ik deze middelburger zag je in 2026 op tv",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZV9CcWVHMndwdU5EOW5yaTllQmdQZkJXc09RcWN4VWF3dHh0YlhpUEVUVEN5dGlWMVFQSXBWRWE1Y1pKUHNaeTNkYkpnWnp4NkN1NmZoZzE1Zk9IYWNxcHBrbzMzaDR0ME1fbkdWYzQxSTNSMTJZbE1CakcyTy1qbTJzNTN4Q0tx?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T09:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Gewonde bij schietincident in Vlissingen, politie zoekt nog naar verdachte",
-    "normalized": "gewonde bij schietincident in vlissingen politie zoekt nog naar verdachte",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTTZReVJ0ZjBGV1FNQ29zMWhsQzhmMUtONS1yN1F5VThic0hkeVZwenZ0RWRITndpSUNLQWRrNUNKN2poY094SkdrWUpJcDQ5N3d3dmlaUFJTS0x1M1lIN19TMTFvZC0tWk02SUlRdThpMWFGV1F0MngxRnBPWFpFek9ndTVESWhacmNzaHZJYXpmakg4MUFIWktoNWFJUHNoWjFKRExyTks2dHNnUFQzUjNfVQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T08:44:51.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2135,11 +2126,20 @@
     "foto": ""
    },
    {
-    "titel": "Politie houdt rekening met 'tegenreactie' vanwege vuurwerkverbod",
-    "normalized": "politie houdt rekening met tegenreactie vanwege vuurwerkverbod",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcnJuRmptaTFGUkdiZHR0UU5BXzJvRGFqemhzbEo0X0VtZTdxRDY2NG5SenFTQ0RvaUFuWm9sWEh2bWdKRFg2OVhBSHdPRVhLWDJGY0doNXo1OVRMXzhvR0NDbjhnekJmY01vaFJaZ0p3WGcyaERPdkYwMHc4ZkVxNFgxNm5UQUE2S0RiNmhhNGxseGhKbE1QczFYRQ?oc=5",
+    "titel": "Rusland meldt hervatting wegverkeer op Krimbrug na aanvallen",
+    "normalized": "rusland meldt hervatting wegverkeer op krimbrug na aanvallen",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRTNOZFVodG1qUHBMRDZwbmZwcXpnSGtIYWFyVlJVa1B1X2FsZk9URHhQdDEteVd2SUlxRkU1d0YwQXhBNnVYX09NRXB6ZG5KbjhvTHFhZ2RxZEpBWVlldng4WG1YR0UtZnpPNEJDWkNEZzhzQVduQ2JaWmpiYXNGcUdIc1piUndRNmwxMGdSVG15V0lTejducA?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-25T06:21:20.000Z",
+    "datum": "2026-12-25T08:23:39.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Influencer Paul knock-out in boksgevecht met Doumbé in Dubai",
+    "normalized": "influencer paul knock out in boksgevecht met doumbe in dubai",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZzhoNXEycEpvVmtUeDFpNHkxRS0zZTNFY2NsaG45Nk5HSW5YVUFPQktlME5Mc3lCQnBpRkRWeUdGS3J4eTBTYXpQMXhkM19oMFRZNDZCa08zbkszTU0zQzUwMnNNdnJVd1UtclNzMnNMU0ZBeXpOajZXRWZCa051WmxUcmNta2twVFFZUVZ5aWJIMFRlRnA0bQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T08:23:39.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2162,20 +2162,20 @@
     "foto": ""
    },
    {
+    "titel": "Gewonde bij schietincident in Vlissingen, politie zoekt nog naar verdachte",
+    "normalized": "gewonde bij schietincident in vlissingen politie zoekt nog naar verdachte",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTTZReVJ0ZjBGV1FNQ29zMWhsQzhmMUtONS1yN1F5VThic0hkeVZwenZ0RWRITndpSUNLQWRrNUNKN2poY094SkdrWUpJcDQ5N3d3dmlaUFJTS0x1M1lIN19TMTFvZC0tWk02SUlRdThpMWFGV1F0MngxRnBPWFpFek9ndTVESWhacmNzaHZJYXpmakg4MUFIWktoNWFJUHNoWjFKRExyTks2dHNnUFQzUjNfVQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-24T22:12:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Sneeuw in Australië tijdens kerstavond, en dat terwijl het zomer is",
     "normalized": "sneeuw in australie tijdens kerstavond en dat terwijl het zomer is",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYktOM1RmVElfb3ZSVkphWHJSSi1fc2xZMTRPTVNJZ0tTQXJacTJKZUxjc3hpZFJjN0E4Q0FqMGdkQjdJWlJVZlRDQW4wQU84QzhXcjFSZnJUZEwxV1VMNHdOZXNNYVFPOUNfcDUwbEQyQ0lBejNVNk8xeWtYc29WT3J4b2Zrc2hlNHlhNF8tcGpCTEhiTXJuWkxFYjA2YzltcVdLMURjZk9ldw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-24T21:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Twee gewonden bij ongeluk bij Sint-Philipsland",
-    "normalized": "twee gewonden bij ongeluk bij sint philipsland",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU2xOUVA2c0JLbG1Kb0FxT3dnT1MwV2J3VmpZMUtUYUNqQWZCTTBua1hrcEM4STRNM1ZSaVJOMGtGNjU5UmVfNEdWeGNmZ2hQWHZJTVNYLU5KMTBTaHlCTGNJTXdkbG1DbnRmYlYzSGpQLW9DUTJrV09aeXY4RUVYUi1SUGpGd1J6WmFpdkdCNVc1ZDgtckE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T19:48:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2420,7 +2420,7 @@
    {
     "titel": "Geen GTA, maar Slabberjan: broers Bosselaar brengen vergeten spel terug naar het dorp",
     "normalized": "geen gta maar slabberjan broers bosselaar brengen vergeten spel terug naar het dorp",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelRXdzhBZmJfdFA4M2sxdEdOQTlWbW9kZmllM2hiczFvRnJ1TF85bTZKclpxMndhN2FfcEttbElaSXpQYWd4MDdGUldkWjc3RW5KbTVKWS1nZE1xclpDWDBicldBWkI3Q2VEMVRxR2IzZWI3SXVMU2VGLVRkYWNLWjNWTzl3M2xuUzV4MUkyS2V3SXVIMjdDc0pLLUw0T1B1Ukg0TkF5M2N5V2NWbkFuZHZldmFaYW9FM3JR?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQkFTR25lNjhKWElGYlJDYml5aXh3TWR0cVpxWWdteS1GQzVvY0xHNldXVnFrLXpyc1p4XzdObkxaOGRZTEtHbFJNMWlfZE91M2QzTGstZEF2VW03a2dFbFJuOUxmbEtaV2dWcmxkQ25DaFdwV2hjM0QzeVdXTi1QUExHQkV4aXB1djZSLUk1RXc1Q0lNN0s1S3Zybi1Xa2dHT0tEb3hYUzVXdkNpY3Zna2VpMEZNYnhEaG16Yw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T09:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2429,7 +2429,7 @@
    {
     "titel": "Verschuiving bij Top 2000-favorieten in Borsele: Queen zakt twee plekken",
     "normalized": "verschuiving bij top 2000 favorieten in borsele queen zakt twee plekken",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOUVhVjNDR2NBVW1lVEpMS2tYQ2RCLXppaHMwblYtcndSNEE3dE9GUTV0bmJEU2dKQW5iTkFIUUhXNUc3THBRVjF5UUJVWkxJZUpqQVVod3dwSHhaSjg5UVlyS3BHQ3NlT2dRU3VLOW9JUzFhVnNSc1lFeDNsa0pRNjhjZHhpM0VvSU1WQlJ0MmFhblQxb1RVdlZYenktOUpvSm5CV3ZxOWxKdG1z?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTlA3MVByU20xNlB5SHVyQ0NGNzMzRVB4ZjQ5d2dyZVc1TDFsa2h4eWE5VzNVcDRXcFUxRS1NV0Y0dW1KeHRpdlZwUWdtN0xQdFlORk9QUUs1bDF5aFZUU0FMeXVUdmo5a2JIMVRIaXRFejR1czRYOFh1VEVVa3YxbW5DdFAtdTBlcFZYUkhfWFFXSDN6UTItVWVlSU01d1BEZV9IVlB5T0NBbDA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2483,7 +2483,7 @@
    {
     "titel": "Platina echtpaar: hij ligt op zijn 91e nog onder een oldtimer, zij schenkt perenlikeur van 41 procent",
     "normalized": "platina echtpaar hij ligt op zijn 91e nog onder een oldtimer zij schenkt perenlikeur van 41 procent",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbm9XY2lwM2VZU19rQTNRUmp4RUhoWDV2RUU2VWJ1cGs4aGhMY3hOMEZhbUJvcTlENHpXMzJzVy1KakVxR1h5ZVBsRnQ0QlRUeDItT2FnMElVRldzV1VPUmlUcE45bnhVX2o0T2tjNjNBZjJGcE5kTlN3WTR1anlvOGFTV2NlR0hLcXVadi0wWl9Hc2ZwWUxUdHNqa1QxNF94Q0NjaVhGN3pma1dWVFJXMjhWcW8yNkZFbktDWThINXIzZWd5dHdCdmZwUGFCOHpk?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYWZMaUl1NC1YemlkSVJrOGNZOWxJNWQ0Z3BLUHVJbm9WenFPZVBwWG1KY0xENXJzd0o0Y255NjlZX2hSa1RFc05Jd1dLUXlReFN2eDZkdlJHcTlfYzY4dmtKWmNoZEtNYUZJYjhGdWhfLXR5cVJjYVJreE9pN3Q2ZDlGT0ZHNUpGeVkyQjMzZGtCdVRQZlM4aUpvZHMwc3dYenlNaGZBQllNRWZJbmRoRVVlZTNfUmt6WHN4MkdVZUtBbnBxWHlKZnlCOTZuY0R1THc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T09:00:08.000Z",
     "bron": "Google Nieuws",
@@ -2562,20 +2562,20 @@
     "foto": ""
    },
    {
+    "titel": "Auto botst tegen boom in Heinkenszand",
+    "normalized": "auto botst tegen boom in heinkenszand",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0dTNmJoR0xkbDZLQjVlOWdMNE1XeE52dkx5WmtPMUs5a2dBeExDLW4tYTZHNjJfNG9qRlpXUUhuLXA0ajFWbkU2Rms5ZTVEQXFCU2ZFNWE4YWV6bVVEWXVkbHdabXlWVmsxYUpZdGx0S21zZlFtTl9HS2R0ZXlwLTVlYUkzRHRsV3p4cVJLclFmdw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T07:49:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Aantal leegstaande huizen in Borsele neemt iets toe",
     "normalized": "aantal leegstaande huizen in borsele neemt iets toe",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHNhTTJGR2RxZGppcU81SmVMQ2lVTGtwYndPRDFJV291NTZ0Z05oMl9JUWJTLXZfeGZQREs5YUp2Zm04ODVlMVhYZkFWSGY3OFhfY3ZGeE9zd0pLeGlxSzdibkRyM1pkOGNVemR1YUdPeTVjX0NIdUhrWDZGUnZIQ0pGd3BUSzViZ01WVTRNZ2M?oc=5",
     "samenvatting": "",
     "datum": "2026-12-20T07:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Ongeval met letsel op Clara's pad in Heinkenszand",
-    "normalized": "ongeval met letsel op clara s pad in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMHBpd1g2UXN5UTY0Q2lJYlFTZlNzV0YxZHVvWnlNN21qSW9LSl9zaHJyOU5qNjBpZmlaQzFxei1OQWtHUi0yYldNdzhITDB2SnlpeGFVUWFtNHNpN3g5MWFGcjQxaWVVWVJzak5YZHJGN1VTNDhyUW1SZHZSempEbXhoOG5naXMxWHVoaVJSNzZBblN4NGI2c3pXYV8?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-19T10:48:40.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
