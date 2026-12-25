@@ -1,13 +1,31 @@
 {
- "gegenereerd": "2026-12-25T22:32:47.501Z",
+ "gegenereerd": "2026-12-25T22:58:14.981Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Gijzeling gaande in tbs-kliniek Nijmegen",
-    "normalized": "gijzeling gaande in tbs kliniek nijmegen",
+    "titel": "Gijzeling in Nijmeegse tbs-kliniek, speciale politie-eenheid ter plaatse",
+    "normalized": "gijzeling in nijmeegse tbs kliniek speciale politie eenheid ter plaatse",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5672598/gijzeling-tbs-kliniek-pompekliniek-nijmegen",
+    "samenvatting": "In de Pompekliniek in Nijmegen is vanavond een gijzeling gaande. Dat laat de politie weten aan RTL Nieuws. Het is nog onduidelijk hoeveel mensen worden vastgehouden.",
+    "datum": "2026-12-25T22:36:45.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/25/HEITINK_20261225_Gijzeling_tbs_kliniek_Nijmegen_4%20%281%29.jpg?itok=RsFuNbHe&amp;offsetX=0&amp;offsetY=123&amp;cropWidth=2000&amp;cropHeight=1125&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Grote politie-inzet wegens gijzelingssituatie in tbs-kliniek Nijmegen",
+    "normalized": "grote politie inzet wegens gijzelingssituatie in tbs kliniek nijmegen",
+    "link": "https://www.nu.nl/binnenland/6421013/grote-politie-inzet-wegens-gijzelingssituatie-in-tbs-kliniek-nijmegen.html",
+    "samenvatting": "De politie meldt dat er in een kliniek in Nijmegen een gijzelingssituatie aan de gang is. Het zou gaan om de tbs-kliniek aan de Weg door Jonkerbos. De politie is met meerdere eenheden aanwezig, maar kan op dit moment niet meer informatie delen.",
+    "datum": "2026-12-25T22:34:58.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/dalxg7la3iug_sqr256/609/6/5636/5636/grote-politie-inzet-wegens-gijzelingssituatie-in-tbs-kliniek-nijmegen.jpg"
+   },
+   {
+    "titel": "Gijzeling gaande in tbs-kliniek Nijmegen, politiediensten massaal aanwezig",
+    "normalized": "gijzeling gaande in tbs kliniek nijmegen politiediensten massaal aanwezig",
     "link": "https://nos.nl/l/2645364",
-    "samenvatting": "In de Nijmeegse tbs-instelling Pompekliniek is een gijzeling aan de gang, bevestigt de politie. Er zijn veel hulpdiensten ter plekke. Een NOS-medewerker zag eerder op de avond veel politieauto's richting Nijmegen rijden. De politie doet geen verdere mededelingen. Later meer",
+    "samenvatting": "In de Nijmeegse tbs-instelling Pompekliniek is een gijzeling aan de gang, bevestigt de politie. Er zijn veel hulpdiensten ter plekke. Een NOS-medewerker zag eerder op de avond veel politieauto's richting Nijmegen rijden. De politie doet geen verdere mededelingen. Het is niet duidelijk of er één of m",
     "datum": "2026-12-25T22:29:45.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/D/A/r/q/o/JYczs1smgTDgz5sr6AFBNvXXAtLDVpLS9qyWRh/8x260x2544x1431-1024x576.webp"
@@ -151,10 +169,10 @@
     "titel": "Netflix brengt vijfde seizoen van Bridgerton weer in één keer uit",
     "normalized": "netflix brengt vijfde seizoen van bridgerton weer in een keer uit",
     "link": "https://www.rtl.nl/boulevard/artikel/5672586/netflix-brengt-vijfde-seizoen-van-bridgerton-weer-een-keer-uit",
-    "samenvatting": "Het vijfde seizoen van de Netflix-serie Bridgerton verschijnt volgend jaar in één keer. De streamingdienst maakte bekend dat alle acht afleveringen van de nieuwe reeks op 13 mei 2027 online komen. Tegelijkertijd deelde Netflix ook de trailer voor de nieuwe reeks.",
+    "samenvatting": "Het vijfde seizoen van de Netflix-serie 'Bridgerton' verschijnt volgend jaar in één keer. De streamingdienst maakte bekend dat alle acht afleveringen van de nieuwe reeks op 13 mei 2027 online komen. Tegelijkertijd deelde Netflix ook de trailer voor de nieuwe reeks.",
     "datum": "2026-12-25T19:16:26.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP251226105-1.jpg?itok=X8TArTSg&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2024/04/17/Scherm%C2%ADafbeelding%202024-04-17%20om%2013.48.42.png?itok=CZS78wiL&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1781&amp;cropHeight=1001&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
     "titel": "Bericht over gratis zakken rijst leidt tot fatale verdrukking in Nigeria, 19 doden",
@@ -220,9 +238,9 @@
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=80827f58-e244-400c-9f89-a1282aa0af70"
    },
    {
-    "titel": "Samuel Welten sluit een ongekend succesvol jaar af: 'Ik vond het echt een geweldig jaar'",
-    "normalized": "samuel welten sluit een ongekend succesvol jaar af ik vond het echt een geweldig jaar",
-    "link": "https://www.rtl.nl/boulevard/video/video/c0f664d4-7136-4bb3-b8c9-a8b28f4334bb/samuel-welten-sluit-een-ongekend",
+    "titel": "Samuel Welten sluit een ongekend succesvol jaar af",
+    "normalized": "samuel welten sluit een ongekend succesvol jaar af",
+    "link": "https://www.rtl.nl/boulevard/video/c0f664d4-7136-4bb3-b8c9-a8b28f4334bb/samuel-welten-sluit-een-ongekend-succesvol",
     "samenvatting": "Voor Samuel Welten (20) is er deze feestdagen genoeg reden voor feest. Terwijl hij vorig jaar doorbrak en daarna dacht dat het niet gekker kon, deed de volkszanger daar in 2026 nog een een flinke schep bovenop.",
     "datum": "2026-12-25T18:50:28.000Z",
     "bron": "RTL Nieuws",
@@ -254,32 +272,23 @@
     "datum": "2026-12-25T18:22:09.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/qqfxlp3avmun_sqr256/0/492/3508/3508/zeer-zwaar-illegaal-vuurwerk-gevonden-in-utrecht-levensgevaarlijke-situatie.jpg"
-   },
-   {
-    "titel": "Extreem zeldzaam: vier kalfjes geboren bij melkveehouderij van Bartje",
-    "normalized": "extreem zeldzaam vier kalfjes geboren bij melkveehouderij van bartje",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5672569/vier-kalfjes-geboren-hank-zeldzaam",
-    "samenvatting": "Bij een melkveehouderij in het Brabantse Hank is vlak voor de kerstdagen iets bijzonders gebeurd: een koe beviel van maar liefst vier kalfjes. Volgens de eigenaar van de melkveehouderij Bartje de Gouw is het wel nog even spannend of de vierde het gaat redden. \"Die heeft een zware geboorte gehad.\"",
-    "datum": "2026-12-25T18:05:42.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/25/Scherm%C2%ADafbeelding%202026-12-25%20om%2018.14.38.png?itok=VOMI5nj9&amp;offsetX=0&amp;offsetY=412&amp;cropWidth=980&amp;cropHeight=551&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "De films van 2026: van een mythisch epos tot een overvloed aan vervolgen",
-    "normalized": "de films van 2026 van een mythisch epos tot een overvloed aan vervolgen",
-    "link": "https://www.nu.nl/film/6418507/de-films-van-2026-van-een-mythisch-epos-tot-een-overvloed-aan-vervolgen.html",
-    "samenvatting": "Van een mythisch epos tot opnieuw een overvloed aan vervolgen: 2026 was een goed gevuld filmjaar. Moeite met kiezen wat je nog moet kijken? NU.nl zet de leukste titels van dit jaar voor je op een rij.",
-    "datum": "2026-12-25T18:01:56.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/frtx9vlag3ni_sqr256/100/0/533/533/de-films-van-2026-van-een-mythisch-epos-tot-een-overvloed-aan-vervolgen.jpg"
    }
   ],
   "binnenland": [
    {
-    "titel": "Gijzeling gaande in tbs-kliniek Nijmegen",
-    "normalized": "gijzeling gaande in tbs kliniek nijmegen",
+    "titel": "Grote politie-inzet wegens gijzelingssituatie in tbs-kliniek Nijmegen",
+    "normalized": "grote politie inzet wegens gijzelingssituatie in tbs kliniek nijmegen",
+    "link": "https://www.nu.nl/binnenland/6421013/grote-politie-inzet-wegens-gijzelingssituatie-in-tbs-kliniek-nijmegen.html",
+    "samenvatting": "De politie meldt dat er in een kliniek in Nijmegen een gijzelingssituatie aan de gang is. Het zou gaan om de tbs-kliniek aan de Weg door Jonkerbos. De politie is met meerdere eenheden aanwezig, maar kan op dit moment niet meer informatie delen.",
+    "datum": "2026-12-25T22:34:58.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/dalxg7la3iug_sqr256/609/6/5636/5636/grote-politie-inzet-wegens-gijzelingssituatie-in-tbs-kliniek-nijmegen.jpg"
+   },
+   {
+    "titel": "Gijzeling gaande in tbs-kliniek Nijmegen, politiediensten massaal aanwezig",
+    "normalized": "gijzeling gaande in tbs kliniek nijmegen politiediensten massaal aanwezig",
     "link": "https://nos.nl/l/2645364",
-    "samenvatting": "In de Nijmeegse tbs-instelling Pompekliniek is een gijzeling aan de gang, bevestigt de politie. Er zijn veel hulpdiensten ter plekke. Een NOS-medewerker zag eerder op de avond veel politieauto's richting Nijmegen rijden. De politie doet geen verdere mededelingen. Later meer",
+    "samenvatting": "In de Nijmeegse tbs-instelling Pompekliniek is een gijzeling aan de gang, bevestigt de politie. Er zijn veel hulpdiensten ter plekke. Een NOS-medewerker zag eerder op de avond veel politieauto's richting Nijmegen rijden. De politie doet geen verdere mededelingen. Het is niet duidelijk of er één of m",
     "datum": "2026-12-25T22:29:45.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/D/A/r/q/o/JYczs1smgTDgz5sr6AFBNvXXAtLDVpLS9qyWRh/8x260x2544x1431-1024x576.webp"
@@ -345,7 +354,7 @@
     "samenvatting": "Verschillende verzekeraars zijn getroffen door een hack bij betalingsverwerker Serrala. Daardoor hebben onbevoegden betalingsgegevens kunnen inzien van zo'n 350.000 verzekerden. Met de buitgemaakte gegevens kunnen kwaadwillenden mails met facturen opstellen die verdacht veel lijken op mails van de m",
     "datum": "2026-12-25T14:47:40.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/x/U/A/c/y/p9bSAE18a9GyNnXLwpnJyUdRazsg3d9FTYYZEz/1052x592x2944x1656-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/4/E/9/j/c/a/jrJ227RiKc4yN9eiQNKxdozrH5KFbRkSnsqyzx8/0x67x4000x2250-1024x576.webp"
    },
    {
     "titel": "Treinverkeer rond Den Haag weer op gang, ook morgen nog geen intercity's",
@@ -535,15 +544,6 @@
     "datum": "2026-12-24T17:02:31.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/4/F/R/y/e/PtZHWeE5hr7a6Xw1PtPFfiMGvG2Rrh94v27W8MQ/0x0x1024x576-1024x576.jpg"
-   },
-   {
-    "titel": "Daklozen en eenzamen uitnodigen voor kerstdiner: 'Hij had drugs gebruikt'",
-    "normalized": "daklozen en eenzamen uitnodigen voor kerstdiner hij had drugs gebruikt",
-    "link": "https://www.nu.nl/nujij/6420932/daklozen-en-eenzamen-uitnodigen-voor-kerstdiner-hij-had-drugs-gebruikt.html",
-    "samenvatting": "Voor mensen die alleen of dakloos zijn, is het samenzijn met dierbaren in een warm huis niet vanzelfsprekend. NU.nl sprak lezers die weleens eenzamen of daklozen uitnodigden voor een kerstdiner. \"Dit bleek later zijn laatste Kerst.\"",
-    "datum": "2026-12-24T16:51:16.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/552x8l4aqxyf_sqr256/607/0/3234/3234/daklozen-en-eenzamen-uitnodigen-voor-kerstdiner-hij-had-drugs-gebruikt.jpg"
    }
   ],
   "buitenland": [
@@ -1011,13 +1011,13 @@
     "foto": "https://images.cdn.nos.nl/1/G/g/B/A/K/3MfET9dEoxxFDrRDzJt7LyTVydux5LQ9gyAaNQG/0x0x1920x1080-1024x576.webp"
    },
    {
-    "titel": "Ziekenhuis en verzekeraar worden het maar niet eens: moet je overstappen?",
-    "normalized": "ziekenhuis en verzekeraar worden het maar niet eens moet je overstappen",
-    "link": "https://www.nu.nl/nujij/6420630/ziekenhuis-en-verzekeraar-worden-het-maar-niet-eens-moet-je-overstappen.html",
-    "samenvatting": "Zorgverzekeraars en ziekenhuizen botsen momenteel over zorgcontracten voor 2027. Hoewel NUjij-lezers twijfelen of ze daardoor nog snel moeten overstappen, nemen experts die twijfel direct weg. \"Ze sluiten ieder jaar pas laat contracten af.\"",
+    "titel": "Onenigheid tussen ziekenhuizen en verzekeraars: wat zijn de gevolgen?",
+    "normalized": "onenigheid tussen ziekenhuizen en verzekeraars wat zijn de gevolgen",
+    "link": "https://www.nu.nl/nujij/6420630/onenigheid-tussen-ziekenhuizen-en-verzekeraars-wat-zijn-de-gevolgen.html",
+    "samenvatting": "Zorgverzekeraars en ziekenhuizen botsten over zorgcontracten voor 2027. Hoewel NUjij-lezers twijfelen of ze daardoor nog snel moeten overstappen, nemen experts die twijfel direct weg. \"Ze sluiten ieder jaar pas laat contracten af.\"",
     "datum": "2026-12-25T14:11:27.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/fdxxqoga1fnt_sqr256/370/0/4614/4614/ziekenhuis-en-verzekeraar-worden-het-maar-niet-eens-moet-je-overstappen.jpg"
+    "foto": "https://images.nu.nl/m/fdxxqoga1fnt_sqr256/370/0/4614/4614/onenigheid-tussen-ziekenhuizen-en-verzekeraars-wat-zijn-de-gevolgen.jpg"
    },
    {
     "titel": "Sligro roept op rundercarpaccio niet te eten vanwege ziekmakende poepbacterie",
@@ -1382,15 +1382,6 @@
     "foto": "https://images.cdn.nos.nl/5/7/k/f/q/Q/9RqMLFHChPruLpvtqzdwc9a3a1JE8W629okRNRJ/170x1x1600x900-1024x576.webp"
    },
    {
-    "titel": "Video | Doumbé slaat Jake Paul knock-out met snoeiharde linkerhoek",
-    "normalized": "video doumbe slaat jake paul knock out met snoeiharde linkerhoek",
-    "link": "https://www.nu.nl/333552/video/doumbe-slaat-jake-paul-knock-out-met-snoeiharde-linkerhoek.html",
-    "samenvatting": "",
-    "datum": "2026-12-24T23:08:03.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/091x7keak7ww_sqr256/324/0/1196/1196/doumbe-slaat-jake-paul-knock-out-met-snoeiharde-linkerhoek.jpg"
-   },
-   {
     "titel": "Jake Paul gaat knock-out tegen tweevoudig GLORY-wereldkampioen bij rentree",
     "normalized": "jake paul gaat knock out tegen tweevoudig glory wereldkampioen bij rentree",
     "link": "https://www.nu.nl/sport/6420947/jake-paul-gaat-knock-out-tegen-tweevoudig-glory-wereldkampioen-bij-rentree.html",
@@ -1542,6 +1533,15 @@
     "datum": "2026-12-23T20:01:22.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/D/B/t/3/Z/Vveb2wkK8SS4Q7HNXNdd2j1G8L1Zpy5gsNwb649/8x211x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Parijs-Roubaix op de tocht door verkiezingen, ruil met Amstel Gold Race kan niet",
+    "normalized": "parijs roubaix op de tocht door verkiezingen ruil met amstel gold race kan niet",
+    "link": "https://www.nu.nl/sport-overig/6420852/parijs-roubaix-op-de-tocht-door-verkiezingen-ruil-met-amstel-gold-race-kan-niet.html",
+    "samenvatting": "De komende editie van Parijs-Roubaix staat op de tocht door de Franse presidentsverkiezingen. De eerste stemronde van de verkiezingen is op zondag 11 april. Daardoor is het de vraag of de wielerklassieker op dezelfde dag kan doorgaan.",
+    "datum": "2026-12-23T19:58:48.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/yhrxu4hallos_sqr256/849/0/2717/2717/parijs-roubaix-op-de-tocht-door-verkiezingen-ruil-met-amstel-gold-race-kan-niet.jpg"
    }
   ],
   "cultuur": [
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Auto in sloot Krabbendijke, één gewonde naar ziekenhuis",
+    "normalized": "auto in sloot krabbendijke een gewonde naar ziekenhuis",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYXhxRGZwR20tM1pweFZVdHJiYnU0UDJodFVkZllxaEtZVV9oNDJ1SG93a2tOWVNiN3hmSC1WWExQdWVrRjRVLWJsN21sRGdkSFJ6T3c3M0NPQ2RHd2xwYks1MjN4Q2VCSmNrTm9zU1JTNnYtVFhNU0U5d3VuVV9xYmh5cm96V3R6Qnl5czRSU0R2RFpkcEJQNQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T21:58:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Trainer Jansen volgt Van Bronckhorst op bij Feyenoord",
     "normalized": "trainer jansen volgt van bronckhorst op bij feyenoord",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRDJkdXR2cmZzc09TNFFFcERsd2xTRFVhT0JUQmExeGRpbUZad1hyckhHdGJVcllSS3VkdW1NVmptdzlIdzZDc3RyNDlITS1tOHdlRDAxXzI4Y2N5cTZkalBrOFlwQURJdExDMmxmZ2tqVUNNYURJelB1Q3lkd2pGOThrWkc0Z0ZaUDQyaU1GSQ?oc=5",
@@ -2018,15 +2027,6 @@
     "foto": ""
    },
    {
-    "titel": "President Finland: neergehaald object waarschijnlijk een raket",
-    "normalized": "president finland neergehaald object waarschijnlijk een raket",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmJPOFMwYnVYQVVCbWVwemJtY0hlU3gycmYtRWtiUUR2V1gwbG1zMkpwWFBTR1Q3Nm1yYmM2blcyTVlHQVdDcjVGSnY0M0J3Ylg4SE84Mml6b25SejVqX1ZYQTJwS2FURmQ3SnZ4SXJ4cDkwaTdKRklMWnI2MGQzLS1fWWlPbFRvTk9MWVZxTDREZWs3R1c2MDB3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T16:12:20.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Treinverkeer rondom Den Haag hervat, naar stad zelf nog niet",
     "normalized": "treinverkeer rondom den haag hervat naar stad zelf nog niet",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYmZjY3VxRF9hc0RaQkMtSXFyZ2JsTEw4WWxqN2FpZVVqdUVSaUtGUmN5QVoyNDBnNU52eUhJTDVJMnAtUmJuQ3M5T3h0eWdOdWVtSS0zcjRlUUx6UUc3SkxxOEVadmR4ZGJJd3FEYThlam9YNFA3STdGMFBzbXJuM21qR3V0aUxVSUhvZEtoQWdkaGpqMnpj?oc=5",
@@ -2072,15 +2072,6 @@
     "foto": ""
    },
    {
-    "titel": "Canadese media: sommige banken door cash heen na grote vraag",
-    "normalized": "canadese media sommige banken door cash heen na grote vraag",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVTlONGJNTTc5UUpVSHhjNlVIQjY0WERRdGstSkdMaDJHcnZlNWNXZGNDY3lSckNOcDFwZU1aeF9wSno4ZHM4cTh5b2NOako4c1VJTllCeGQ3M0ZtVW91d09LaVVGWUdDV0hzaG5RRFpIQ1NDM2o5N3hWQmZsR1RZQ3NuNkdWbU9wUlVLRVY0TGhsaEdNTThZ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T12:06:02.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Van den Brink (CDA) dwingt Zeeland maar faalt, stuurt Kamer 252 asielplekken en Terneuzen 200",
     "normalized": "van den brink cda dwingt zeeland maar faalt stuurt kamer 252 asielplekken en terneuzen 200",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY1VnUGFINnhIWGFEbzFKUElUbzI5MEF4UVVwN0drU09ya1I0MXlDWnZET3VNZ1Q5UGlfd1dRSkloakc0YzU5NWZjSk1xbzF5N1daVzQxaUl5eHV6QzVLbGVIME5XZTVBVUdXMTF3NktGZmhJeWFtTnBGalIwTUd6ZXJFeFBoeVd6VGRoQnRNLUdnbHUycmdUNzNDdmhBSkNmU3F5SQ?oc=5",
@@ -2099,9 +2090,27 @@
     "foto": ""
    },
    {
+    "titel": "Drie filmmakers over hun Zeeuwse documentaires: dit kun je verwachten",
+    "normalized": "drie filmmakers over hun zeeuwse documentaires dit kun je verwachten",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNk9VNEhiWlpRbG1yZ29DYmVUeG5DNnh1d2FRTnB0d3p5LTdsdEZRZGRxZGVwR1A5R1pPbGxwelJOam5pZUZMb2p2MUN3QndIb3pLcGhGWGlEdTdPX0dLYTl2bEZtMHJoTkEtZXd6NVBxWGFoT0ZtVkJKVVlPU3JzVlFwTm51dUtRLXVhVWxFV3BubFNub3dxN2JUVXM4TkpHTENES0p1dmJnbUNSRFpaTlZUTQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T10:28:29.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Hey, die ken ik! Deze Middelburger zag je in 2026 op tv",
     "normalized": "hey die ken ik deze middelburger zag je in 2026 op tv",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZV9CcWVHMndwdU5EOW5yaTllQmdQZkJXc09RcWN4VWF3dHh0YlhpUEVUVEN5dGlWMVFQSXBWRWE1Y1pKUHNaeTNkYkpnWnp4NkN1NmZoZzE1Zk9IYWNxcHBrbzMzaDR0ME1fbkdWYzQxSTNSMTJZbE1CakcyTy1qbTJzNTN4Q0tx?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T09:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Geen GTA, maar Slabberjan: broers Bosselaar brengen vergeten spel terug naar het dorp",
+    "normalized": "geen gta maar slabberjan broers bosselaar brengen vergeten spel terug naar het dorp",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQkFTR25lNjhKWElGYlJDYml5aXh3TWR0cVpxWWdteS1GQzVvY0xHNldXVnFrLXpyc1p4XzdObkxaOGRZTEtHbFJNMWlfZE91M2QzTGstZEF2VW03a2dFbFJuOUxmbEtaV2dWcmxkQ25DaFdwV2hjM0QzeVdXTi1QUExHQkV4aXB1djZSLUk1RXc1Q0lNN0s1S3Zybi1Xa2dHT0tEb3hYUzVXdkNpY3Zna2VpMEZNYnhEaG16Yw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T09:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2122,24 +2131,6 @@
     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOVBKdjBzemNnSXpUeEVtTWpBVU5SZUhsUlNIZnNWbGJVbWxFNXhvZWgxejJuRXFuX2NBNHVKWnRvbzg1d2wzbDVpcWxCLXdLalRPWkVjYzNEZVBnYVNGbXpNUVJfVl9XUEVzc2N1SlZONzFRTHRyeF91TmJObGhWZ0FmU3VfbkJzc3RBME5kQ0VNOXRPVE80MWJqREZvcU1lb3VtdDhUQ0ZwZTNQcVhUZkNHMTZXZl9NbjkxUmo5VTNuWWxTMmFOcVMxRUNRc2dEUWRXMWNGRW00YlU5S2FVMlRhUVdwZW5hUHBIZ3lxZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T08:44:24.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Rusland meldt hervatting wegverkeer op Krimbrug na aanvallen",
-    "normalized": "rusland meldt hervatting wegverkeer op krimbrug na aanvallen",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRTNOZFVodG1qUHBMRDZwbmZwcXpnSGtIYWFyVlJVa1B1X2FsZk9URHhQdDEteVd2SUlxRkU1d0YwQXhBNnVYX09NRXB6ZG5KbjhvTHFhZ2RxZEpBWVlldng4WG1YR0UtZnpPNEJDWkNEZzhzQVduQ2JaWmpiYXNGcUdIc1piUndRNmwxMGdSVG15V0lTejducA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T08:23:39.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Influencer Paul knock-out in boksgevecht met Doumbé in Dubai",
-    "normalized": "influencer paul knock out in boksgevecht met doumbe in dubai",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZzhoNXEycEpvVmtUeDFpNHkxRS0zZTNFY2NsaG45Nk5HSW5YVUFPQktlME5Mc3lCQnBpRkRWeUdGS3J4eTBTYXpQMXhkM19oMFRZNDZCa08zbkszTU0zQzUwMnNNdnJVd1UtclNzMnNMU0ZBeXpOajZXRWZCa051WmxUcmNta2twVFFZUVZ5aWJIMFRlRnA0bQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T08:23:39.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYktOM1RmVElfb3ZSVkphWHJSSi1fc2xZMTRPTVNJZ0tTQXJacTJKZUxjc3hpZFJjN0E4Q0FqMGdkQjdJWlJVZlRDQW4wQU84QzhXcjFSZnJUZEwxV1VMNHdOZXNNYVFPOUNfcDUwbEQyQ0lBejNVNk8xeWtYc29WT3J4b2Zrc2hlNHlhNF8tcGpCTEhiTXJuWkxFYjA2YzltcVdLMURjZk9ldw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-24T21:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Twee gewonden bij ongeluk bij Sint-Philipsland",
+    "normalized": "twee gewonden bij ongeluk bij sint philipsland",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU2xOUVA2c0JLbG1Kb0FxT3dnT1MwV2J3VmpZMUtUYUNqQWZCTTBua1hrcEM4STRNM1ZSaVJOMGtGNjU5UmVfNEdWeGNmZ2hQWHZJTVNYLU5KMTBTaHlCTGNJTXdkbG1DbnRmYlYzSGpQLW9DUTJrV09aeXY4RUVYUi1SUGpGd1J6WmFpdkdCNVc1ZDgtckE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-24T19:48:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2598,6 +2598,15 @@
     "foto": ""
    },
    {
+    "titel": "Toegang en eten zijn gratis bij nieuwjaarsbal in Baarland, aanmelden is nodig",
+    "normalized": "toegang en eten zijn gratis bij nieuwjaarsbal in baarland aanmelden is nodig",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeFlzdWNtNGRpMHdXMnNxVFlpNWNLdXVZbXhrd2FBVFZodzUxUm5NNE5sZ2dfUTRMTU5pNDUwT004Y2ZZSDdPWnZDNzRvczMzR1FTQ2RoS1JXVkRBZEY3QVN0clJmbXZ3Y3dfcHBnck5ZT2NNb1pMWEwxWjUtRF9JS3RXeXphYVVERlZlRVQ1TkZ3SHhFVXdaTk95OVhZdnAyZi1CX3Npb2EzbFN0ZXllYlJvS01wSWFrdWt6UHNR?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T12:33:18.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Positief beeld voor Zeeuws hoogspanningsnet",
     "normalized": "positief beeld voor zeeuws hoogspanningsnet",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX2JSdWVOY1BwMWswUFJ3OWpmOWhNcmJmcmlOTnpvcVZTNkJZM0daajVIcnJtOUVteXIyYi1UVG83Z0JvbFdXYjZQVXQxM0o5WlVJaVdhZlhuSFFCRzlOZmN1c0U4T2hma1U4Vk5pLWs5aTNyZFJhVTZ2TlJMQXdKN09ucUpmWGVzd29uMWJDdENpTFVRYnZScE9n?oc=5",
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVpoT2ZEdVFNdGpxMVlMdTFlLTBZUklOeWNQRjgtVnpCTVBsdHM5UHRZeTJicmNPbzJBYng2aFdOS2JJOWJQdTVTdXFyNlk0VVVURU5GOU5BOHo0OWoyYm8yU0Q2UkFuMUlpRXBJVlM3c3dGcmJFXzlZQmUyVGtCZEVOeVRQdlVCdV9VZGF6ZTZxUkpTaXc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T18:51:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Tientallen overtredingen bij controles in havens, ook Borsele deed mee",
-    "normalized": "tientallen overtredingen bij controles in havens ook borsele deed mee",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX0FEYXlJc1dnWkJTT014T3hDLXVEZjQyNEY5anZsTG9TOG9zUjhEQzJrVXBUN2FPZ2NuTy1RMU85QkljeUFSanA4Ri02V01RZ2ZRMDdQMzljVUo2dlZSUGZpQXZ4V1pwS1YxMkptVGR3QlR6S2JSS0diX3AxTkVOdUYzUER3OUh6OWMxTUxDeGp6SzVZQXVwLTVVeEdZNXVta1FrZ2tfSERxT0ctc2pjMDRR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T12:24:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2964,7 +2964,7 @@
    {
     "titel": "Comedyshow Girls on Fire 3 in EKP-gebouw in Roosendaal",
     "normalized": "comedyshow girls on fire 3 in ekp gebouw in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdS02Z0FnV0JjOTFhNDQ1aGxYYnRWbjcwZlV2T0J5NHF6UUtQOEtMbmJXSm5QeDR1aEJGa1JXWC1CMWR4SXRMR05lU1BvSHhlVXlWdEpGQWtiQlVoODNaQWx6UWxIRHlIcHphNmR2Qk9zalF5MEp0TmtvOFQwcEU2b1pnOEh3UTMxZFEyZGZBUXNTQi1fZ18ydzFZRjc1SmJt?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTTBVRGxXUFpsaXYybmcyWEJLT1JNY2RFNVNTR0stSDYyNG5fcEc3aUxUQnp6SlY0VVJsMUltMUlNaW5KdW9RLVFsVEUxLVRDd25TNVVJbDkzYVVuRlBMZ1lHakZSZWo5YzJYUmpRdmhpQWpuY2xKdE40ZUtRakFnSVFXaklmeTM0bDJuTWhZLTBZMnZCQ3NyWQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T13:32:39.000Z",
     "bron": "Google Nieuws",
