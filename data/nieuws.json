@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-25T01:18:06.114Z",
+ "gegenereerd": "2026-12-25T01:43:29.551Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
@@ -279,7 +279,7 @@
     "titel": "Verhoogde kans op hooikoorts door recordaantal elzenpollen in week voor Kerst",
     "normalized": "verhoogde kans op hooikoorts door recordaantal elzenpollen in week voor kerst",
     "link": "https://www.nu.nl/binnenland/6420959/verhoogde-kans-op-hooikoorts-door-recordaantal-elzenpollen-in-week-voor-kerst.html",
-    "samenvatting": "Nooit eerder zijn in de week voor Kerst zoveel elzenpollen gemeten als dit jaar. Door de uitzonderlijk vroege bloei kunnen mensen met een pollenallergie nu al last krijgen van hooikoortsklachten.",
+    "samenvatting": "Nooit eerder zijn in de week voor Kerst in Nederland zoveel elzenpollen gemeten als dit jaar. Door de uitzonderlijk vroege bloei van elzen kunnen mensen met een pollenallergie nu al last krijgen van hooikoortsklachten.",
     "datum": "2026-12-24T23:50:39.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/mfgxqf5a5ua4_sqr256/1738/0/3734/3734/verhoogde-kans-op-hooikoorts-door-recordaantal-elzenpollen-in-week-voor-kerst.jpg"
@@ -1274,13 +1274,13 @@
   ],
   "sport": [
    {
-    "titel": "Jake Paul verliest bij rentree in boksring van tweevoudig GLORY-wereldkampioen",
-    "normalized": "jake paul verliest bij rentree in boksring van tweevoudig glory wereldkampioen",
-    "link": "https://www.nu.nl/sport/6420947/jake-paul-verliest-bij-rentree-in-boksring-van-tweevoudig-glory-wereldkampioen.html",
-    "samenvatting": "Jake Paul heeft donderdag bij zijn rentree in de boksring verloren van de Fransman Cédric Doumbé. In Dubai ging de influencer na zes ronden knock-out tegen de tweevoudig GLORY-wereldkampioen.",
+    "titel": "Jake Paul verliest van tweevoudig GLORY-wereldkampioen bij rentree in boksring",
+    "normalized": "jake paul verliest van tweevoudig glory wereldkampioen bij rentree in boksring",
+    "link": "https://www.nu.nl/sport/6420947/jake-paul-verliest-van-tweevoudig-glory-wereldkampioen-bij-rentree-in-boksring.html",
+    "samenvatting": "Jake Paul heeft donderdag bij zijn rentree in de boksring verloren van de Fransman Cédric Doumbé. De influencer ging in Dubai na zes ronden knock-out tegen de tweevoudig GLORY-wereldkampioen.",
     "datum": "2026-12-24T22:48:08.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/g58xfr6axsnc_sqr256/550/0/3116/3116/jake-paul-verliest-bij-rentree-in-boksring-van-tweevoudig-glory-wereldkampioen.jpg"
+    "foto": "https://images.nu.nl/m/g58xfr6axsnc_sqr256/550/0/3116/3116/jake-paul-verliest-van-tweevoudig-glory-wereldkampioen-bij-rentree-in-boksring.jpg"
    },
    {
     "titel": "Pieterse offert veldritwinter op in 'testjaar' voor Spelen: 'Cross puur voor de fun'",
@@ -1316,7 +1316,7 @@
     "samenvatting": "Welkom in dit liveblog. Hier houden we je op de hoogte van de boksavond in Dubai, waar Jake Paul zijn rentree in de ring maakt. Veel plezier!",
     "datum": "2026-12-24T19:13:54.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/m1rxhhcaq1xx_sqr256/375/0/2892/2892/boksen-jake-paul-gaat-onder-toeziend-oog-van-jutta-leerdam-knock-out.jpg"
+    "foto": "https://images.nu.nl/m/m1rxhhcaq1xx_sqr256/379/0/2895/2895/boksen-jake-paul-gaat-onder-toeziend-oog-van-jutta-leerdam-knock-out.jpg"
    },
    {
     "titel": "Sparta is na ruim kwart eeuw weer volledig eigenaar van Het Kasteel",
@@ -1910,9 +1910,27 @@
   ],
   "zeeland": [
    {
+    "titel": "Politie doet onderzoek na melding schietpartij in Vlissingen",
+    "normalized": "politie doet onderzoek na melding schietpartij in vlissingen",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT0Q0Z204LUZnODNRYVdMa0JxWlRwd0ZrNHpvTERvV1ZxeFBzQUk4WDAzWXJiRW5iVGRFbnZQdkRVazFpdGdHUHIybVY4X0ZxdWhNSF93aXNCSnBiaThob3lsd0lURW4zb0p5YnFJN2NzYVpGeDBkU1U4NElkb2c2VVpCeVJob3gxZW1nNlFLQ2dfZUlKOEdKMF9RWDJhNVJRX3FDSk1paEJoWUlzTU8waVlWdUdHUVpxcDE2SDdxNVlHS0x3Ym50N2xpeEJQbmVrUkN3cDMyOWtxWXNwNzhsMk1sX3ZnajM0eWlodXRn?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-24T22:29:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Gewonde bij schietincident in Vlissingen, politie zoekt nog naar verdachte",
+    "normalized": "gewonde bij schietincident in vlissingen politie zoekt nog naar verdachte",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTTZReVJ0ZjBGV1FNQ29zMWhsQzhmMUtONS1yN1F5VThic0hkeVZwenZ0RWRITndpSUNLQWRrNUNKN2poY094SkdrWUpJcDQ5N3d3dmlaUFJTS0x1M1lIN19TMTFvZC0tWk02SUlRdThpMWFGV1F0MngxRnBPWFpFek9ndTVESWhacmNzaHZJYXpmakg4MUFIWktoNWFJUHNoWjFKRExyTks2dHNnUFQzUjNfVQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-24T22:12:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Wat een opbrengst! Serious Request haalt recordbedrag op voor Brandwondenstichting",
     "normalized": "wat een opbrengst serious request haalt recordbedrag op voor brandwondenstichting",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMy14cVBwUUlsc0thR1NTTHhfVE8tWXNJWWpXWkhRQjhBUlhyX1MwR1FQbzZ4TnhKdWNydjF1XzQ2ajlObDk3c1ZZUk15VmtxRGV3eVhoSlhhamhOaTlxSmtSV24zeEVXTHBiZDlMbXFmaWhva1FVaTVDVXM2bXVHMDIzeWtOS19IN2QzREJ5Mi04VmRCbmJIVVpMNkJIRHBwM3otX2VjdEFULW9jTk1yMHpoU3VtWk1Mb0JqY2F3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLWhoX1M2LVB0Y0UyU3B4QktTZFBla0lpTEM5dGxaZEJpdzZ2ZExSNWd4WU0yX0JvZ3dtX2hFbExla1BKeVloLTljaWJLbmZWXy1HVVZxUk0zaWhmbXV5QkhRRGlwR2Q2Z3ZFTXRBdURZaTg3Rm82M0lxQ1g1eXA2REk5Y2U4ZzZhUUJFams2X3lEZGIxTTlNREVaa1lqUk5SbnpjdU43cUxOTElDLUxVcEhZY2NxNGhoeTlJMnRMM0hHblF5anpra0NEZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-24T18:31:00.000Z",
     "bron": "Google Nieuws",
@@ -2029,7 +2047,7 @@
    {
     "titel": "Zeeuwse Documentaireweek toont negen verhalen uit Zeeland",
     "normalized": "zeeuwse documentaireweek toont negen verhalen uit zeeland",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaTBscGtaMUpBOHoxbU1fN2syWllpeVd3SE13UDJiaDBWQ05YLWJvLVNuVm50SXc0Q1ZIQllTZzRlT2pOOGFZUWE4TTRjYXk0Q2wtRWprcTd4c1NWbFJXUFdhYllaZHR2UmdJamVtTTNZN2E0LTkyWjlLaXBXeGUycm4tTXJmWG1EU3BpMjZNMHdHaUJ6?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV0ZONmZLeHBuRXV3Y2FyMldodjFCdVdqRnJsZVZFNmtFRWkxMG9WYlZDYm16eWFLTmxlR2s0QUsyY3d6LUxGR2FNdzFsd25DbmZxUzFlSE5rMVFtWGM4dUdzQWx2dGVRSHRITkhFSEtFUW9kU1ItSFBaR3kxOFZaVHdqSmJybFhSSDZRSi0teWNHaWdfMGtkS3pReWpvM2pER3libzYxd3M?oc=5",
     "samenvatting": "",
     "datum": "2026-12-24T10:52:09.000Z",
     "bron": "Google Nieuws",
@@ -2099,15 +2117,6 @@
     "foto": ""
    },
    {
-    "titel": "Dit was de grootste supermaan in meer dan vijf jaar tijd",
-    "normalized": "dit was de grootste supermaan in meer dan vijf jaar tijd",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2lxdWNOTUcwcG1xRU9wampBbk0zR2JrX0ZzSEV2cjlwakZDMGU1YmNiNmNYTDE0TjFfN19mUHdwQW1RWnRiRFZXTFUzUjg0T2lCVlJMbUlrQnZiWlRNSHBqS0Z5Z1RLSUNtWVphaTQ5bnJfZzhMUGFSRHRsMF82QjBZR2d5bDg5NFdyM1hSbnhyZ3dhRlBBNkpXc3o?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T07:26:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "KNRM Breskens blij met nieuw station: ‘Stonden in de gang met vergaderingen’",
     "normalized": "knrm breskens blij met nieuw station stonden in de gang met vergaderingen",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDhadThsNEJ1cUtJV3NQZW5fWTBua0JncFJnYkEyaFpVeU53Tm5uaU8zbkFQOFEtX0cxUk04V3VpQzVESDRIU05FQzBJaHRnaUFsX0hnUFd3aHhkZ05RYXljeEhUSlpHb3Q3akI2anE2eXFIOVdDRXI4Slh3VlFmVkV3a0tKNndObDNsU1VjckhFUkZRNUdVbE1fUU5kS1JYX1pfTF9pOE9BejRsSHc?oc=5",
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcG9icUtJNmtNM3dXek1VYXFxOWV5SHoyNGpkSFJmNWc4d2hHYXR5SzFiR1hnbmNXay1aQVdGdTFOYm5kYUFxMFBqb0R1VExFSFlZa0x4YnB4RkEyQlFlUFVuSG9pbnJXaG5uTnZyQm5Nci1iYnI3bm1kRDRMM1VBVG15OElTNG1MMEowa3FvN2lkVUp3ekVnM0pYZ095WEtrUi1zRHk1RUFxZGxvQUpnSVB3cjZfYldYR3B0bHRpRlhhT25vakQ0elNzem02RUNaazNfRWJR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T20:09:43.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Melding woningbrand Veer bij Zaamslag",
-    "normalized": "melding woningbrand veer bij zaamslag",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZlB0OWtNYjNZRnp6SXUxT0J6dFFVbXlPSlMwdUZWM2oyNU95N0VPYU0tWjNMbXRIVUlUN2FaTGZydjlTdmN6dWRHSXE1R1l2THFpdzJ3TF94cjhJX2R3RXhfS1ExTllGV09RckZxdlpBUlRvVXlTdGZ0emlCdHY2U2RR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T19:26:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2408,15 +2408,6 @@
    }
   ],
   "borsele": [
-   {
-    "titel": "Reisinstructies voor rijden door Westerscheldetunnel",
-    "normalized": "reisinstructies voor rijden door westerscheldetunnel",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPREdrWGxBNjF2NG1oNjdWdGZDYUtnYXFNZG1FZEZqa0l5c2Z3T2VGNmpLNnNqUGtzQjhKeVg1MHBjZ3pianlqelI3U0d5VkpoZEFSdzBMckZ6eWozNk84UzZINnl6VlBzZF9fd0NLcDN3SURXanFubFlycmhzc0dtaTFDU1NfUjRtakpmM2k4LTNYMXowNTF4eFlsQ2toOUoxMWRaR09R?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T18:07:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
    {
     "titel": "Waterongeval Venkel in Heinkenszand",
     "normalized": "waterongeval venkel in heinkenszand",
@@ -2673,6 +2664,15 @@
     "titel": "Borsele schrapt adviesrecht over noodopvang Heinkenszand en maakt verlenging sneller mogelijk",
     "normalized": "borsele schrapt adviesrecht over noodopvang heinkenszand en maakt verlenging sneller mogelijk",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMkdodTZZemlTN1pMNC1TbkhIM0xCS3NUQUZoYjJEWlVGelZ5UkM4S1I3RVB1QWRGbzlLRG5uRE5WNW4xb29Cc2FJTHM3V3R6WWUtOUR1WkFIajNoTDZXbEpBWmVlQmNaVm1LM2JfdHlfUkdPOVJmcHZZMU9rN2NlUURYR1lTTmd1ZnVUZmx5ZE4wS3piZlVkb2otUnRCeGFVZTNaMWdnYVZOTVU3TlNmUTF5X21HMWx1QzhIYnQxWWhyT3MtbmFNQm9R?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Diamanten huwelijk in Borsele",
+    "normalized": "diamanten huwelijk in borsele",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk9uSFVnTVBPZ1NDTEJraDhsSXAwZ2sxZkN1NF9WMDl2S3VjOTNGR1M4elFSbDc3SjVJY0NXUmd1SXhzcmM3R3ZueU1xeUVyelF0YlpTLXVVYXJzRnh2Y2RKdVA2bDBhWVJNOTdlNGpCek5aTW1qa3pTbk0xWVJrTWZBWHJzbUk?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T08:00:00.000Z",
     "bron": "Google Nieuws",
