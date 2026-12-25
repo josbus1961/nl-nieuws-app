@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-24T23:36:13.964Z",
+ "gegenereerd": "2026-12-25T00:01:41.783Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Verhoogde kans op hooikoorts door recordaantal elzenpollen in week voor Kerst",
+    "normalized": "verhoogde kans op hooikoorts door recordaantal elzenpollen in week voor kerst",
+    "link": "https://www.nu.nl/binnenland/6420959/verhoogde-kans-op-hooikoorts-door-recordaantal-elzenpollen-in-week-voor-kerst.html",
+    "samenvatting": "Nooit eerder zijn in de week voor Kerst zoveel elzenpollen gemeten als dit jaar. Door de uitzonderlijk vroege bloei kunnen mensen met een pollenallergie nu al last krijgen van hooikoortsklachten.",
+    "datum": "2026-12-24T23:50:39.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/mfgxqf5a5ua4_sqr256/1738/0/3734/3734/verhoogde-kans-op-hooikoorts-door-recordaantal-elzenpollen-in-week-voor-kerst.jpg"
+   },
    {
     "titel": "Café in Brabantse Valkenswaard op Kerstavond ontruimd door explosie in keuken",
     "normalized": "cafe in brabantse valkenswaard op kerstavond ontruimd door explosie in keuken",
@@ -263,18 +272,18 @@
     "datum": "2026-12-24T19:25:55.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/7/A/3/e/o/z/bjL9um3xHAfKJ7f487CrT7YHneE8SaQQo8xVwAU/0x0x1920x1080-1024x576.webp"
-   },
-   {
-    "titel": "NASA doet mee aan kerstgedachte met foto van 'kerstboomsterrenstelsel'",
-    "normalized": "nasa doet mee aan kerstgedachte met foto van kerstboomsterrenstelsel",
-    "link": "https://www.nu.nl/wetenschap/6420946/nasa-doet-mee-aan-kerstgedachte-met-foto-van-kerstboomsterrenstelsel.html",
-    "samenvatting": "NASA heeft op Kerstavond een foto gedeeld van een cluster sterren die samen de vorm van een kerstboom aannemen. De sterren staan op zo'n 2.500 lichtjaar van de aarde.",
-    "datum": "2026-12-24T19:18:18.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/b5qx3dxalmfo_sqr256/0/25/862/862/nasa-doet-mee-aan-kerstgedachte-met-foto-van-kerstboomsterrenstelsel.jpg"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Verhoogde kans op hooikoorts door recordaantal elzenpollen in week voor Kerst",
+    "normalized": "verhoogde kans op hooikoorts door recordaantal elzenpollen in week voor kerst",
+    "link": "https://www.nu.nl/binnenland/6420959/verhoogde-kans-op-hooikoorts-door-recordaantal-elzenpollen-in-week-voor-kerst.html",
+    "samenvatting": "Nooit eerder zijn in de week voor Kerst zoveel elzenpollen gemeten als dit jaar. Door de uitzonderlijk vroege bloei kunnen mensen met een pollenallergie nu al last krijgen van hooikoortsklachten.",
+    "datum": "2026-12-24T23:50:39.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/mfgxqf5a5ua4_sqr256/1738/0/3734/3734/verhoogde-kans-op-hooikoorts-door-recordaantal-elzenpollen-in-week-voor-kerst.jpg"
+   },
    {
     "titel": "Café in Brabantse Valkenswaard op Kerstavond ontruimd door explosie in keuken",
     "normalized": "cafe in brabantse valkenswaard op kerstavond ontruimd door explosie in keuken",
@@ -535,15 +544,6 @@
     "datum": "2026-12-23T20:00:33.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/2/q/U/U/m/VBz1AEGfc6qmGUm3LwzTJmD1VpsXkzx5uhmTckF/8x374x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Veertien jaar cel en tbs voor man die ex doodde met keukenmessen in IJsselstein",
-    "normalized": "veertien jaar cel en tbs voor man die ex doodde met keukenmessen in ijsselstein",
-    "link": "https://www.nu.nl/misdaad/6420835/veertien-jaar-cel-en-tbs-voor-man-die-ex-doodde-met-keukenmessen-in-ijsselstein.html",
-    "samenvatting": "De rechtbank in Utrecht heeft de 32-jarige Issam A. uit Zeist woensdag veroordeeld tot veertien jaar cel en tbs met dwangverpleging voor het doden van zijn 25-jarige ex-partner. A. stak de vrouw in haar woning dood met twee keukenmessen.",
-    "datum": "2026-12-23T19:02:39.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/8nlxj7maid3b_sqr256/476/0/2353/2353/veertien-jaar-cel-en-tbs-voor-man-die-ex-doodde-met-keukenmessen-in-ijsselstein.jpg"
    }
   ],
   "buitenland": [
@@ -2499,6 +2499,15 @@
     "foto": ""
    },
    {
+    "titel": "Winterexpress rijdt tussen Goes en Hoedekenskerke",
+    "normalized": "winterexpress rijdt tussen goes en hoedekenskerke",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNEFiUmtoWHZuOUphQ2czZVNPT0NDaXFjdDNjc0JldmIzWk44Z2h1UHZmQnpKb1dPeGdOZTFwOC1RQmp6ZXgzeER0d0RmM01pVnpZM3E2Wm9vSktYMzJYZlhHbmVrVEpjNTNvTlVJRW9TcGtaTjZDdEVmbXI5TXpuTFVaUzFtbXpsMjFwZkFpNA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T13:00:34.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Rijk neemt meerderheid kerncentrale Borssele over",
     "normalized": "rijk neemt meerderheid kerncentrale borssele over",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGUzdTVpSlRIdDNMeUFpcEE0dnNrNW5aM2Zac04zYVpveU9kNnQtRDY4TWNKeEF3TURSeUFtYVpTMjFIcUxtV2RUZ21JemlxZXZ6R2VVcVZORGJjeWtWTUNoX3liU213Rm84TVZpRjU3aHdoYm5rSzE5eHk5MDd5TktkUm1JU3IzVVNNeEd3SFk3U0d2elZSZnN4MkZ5OW0zcHc?oc=5",
@@ -2517,11 +2526,11 @@
     "foto": ""
    },
    {
-    "titel": "Aantal leegstaande woningen in Borsele neemt iets toe",
-    "normalized": "aantal leegstaande woningen in borsele neemt iets toe",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUlR3X1BONGlrbERGekdvR29naFNielhydUZhSTF1WkVRREtRQlA4akJnSTdjMUVjRmRvYnlkRGdwNmRJX29DS1BRVE5OcGM3ZVVCUjgxME00OWI4SGFiUjVJemRhbGhDR2ppQkZjakJkMTl5ZnA0eEhzS05IZEZpeHpzeVQxQnROZHhWcC1FZEMyTFU?oc=5",
+    "titel": "Aantal leegstaande huizen in Borsele neemt iets toe",
+    "normalized": "aantal leegstaande huizen in borsele neemt iets toe",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHNhTTJGR2RxZGppcU81SmVMQ2lVTGtwYndPRDFJV291NTZ0Z05oMl9JUWJTLXZfeGZQREs5YUp2Zm04ODVlMVhYZkFWSGY3OFhfY3ZGeE9zd0pLeGlxSzdibkRyM1pkOGNVemR1YUdPeTVjX0NIdUhrWDZGUnZIQ0pGd3BUSzViZ01WVTRNZ2M?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-20T09:24:22.000Z",
+    "datum": "2026-12-20T07:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2664,15 +2673,6 @@
     "titel": "Diamanten huwelijk in Borsele",
     "normalized": "diamanten huwelijk in borsele",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk9uSFVnTVBPZ1NDTEJraDhsSXAwZ2sxZkN1NF9WMDl2S3VjOTNGR1M4elFSbDc3SjVJY0NXUmd1SXhzcmM3R3ZueU1xeUVyelF0YlpTLXVVYXJzRnh2Y2RKdVA2bDBhWVJNOTdlNGpCek5aTW1qa3pTbk0xWVJrTWZBWHJzbUk?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Terneuzen voorkeurslocatie voor nieuwe kerncentrales",
-    "normalized": "terneuzen voorkeurslocatie voor nieuwe kerncentrales",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ3lqczNsX0tyejBiNWNXZUJrX3J5VE1BaHd6M1Z1NmszMDVERndQRWZUZWJqckhYSGkwbWJJNEdSUlhDWHcxUmZRRVhIVnJybWFYb1VNa3prY2pRMnAwVEptaEZiOXJYQ3Zob041TUh4Z1l0dTdkay1WSFozWmVsVGYtU3EtV3dJTnZWNTl2bWpBbUtLaml4NVpOSjZSRlY0R2RpSkZB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T08:00:00.000Z",
     "bron": "Google Nieuws",
