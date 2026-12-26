@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-26T18:06:00.147Z",
+ "gegenereerd": "2026-12-26T18:31:25.508Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Oranje-international Quinten Timber verwacht net als broer Jurriën eerste kind",
+    "normalized": "oranje international quinten timber verwacht net als broer jurrien eerste kind",
+    "link": "https://www.nu.nl/algemeen/6421059/oranje-international-quinten-timber-verwacht-net-als-broer-jurrien-eerste-kind.html",
+    "samenvatting": "Oranje-international Quinten Timber en zijn partner Eva Strijers zijn in verwachting van hun eerste kind. Timbers tweelingbroer Jurriën maakte in oktober bekend ook voor het eerst vader te worden.",
+    "datum": "2026-12-26T18:18:06.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/bosxl38a36nd_sqr256/95/0/508/508/oranje-international-quinten-timber-verwacht-net-als-broer-jurrien-eerste-kind.jpg"
+   },
    {
     "titel": "Angel Daleman ging van underdog naar topfavoriet: 'Ben volwassener geworden'",
     "normalized": "angel daleman ging van underdog naar topfavoriet ben volwassener geworden",
@@ -13,13 +22,22 @@
     "foto": "https://images.nu.nl/m/d1oxgt6antqu_sqr256/940/3/2359/2359/angel-daleman-ging-van-underdog-naar-topfavoriet-ben-volwassener-geworden.jpg"
    },
    {
-    "titel": "Staatssecretaris roemt 'kortdate' politieoptreden bij tbs-kliniek Nijmegen",
-    "normalized": "staatssecretaris roemt kortdate politieoptreden bij tbs kliniek nijmegen",
-    "link": "https://www.nu.nl/binnenland/6421058/staatssecretaris-roemt-kortdate-politieoptreden-bij-tbs-kliniek-nijmegen.html",
+    "titel": "Annick viert eerste kerst zonder Roy uit Over Mijn Lijk na relatiebreuk",
+    "normalized": "annick viert eerste kerst zonder roy uit over mijn lijk na relatiebreuk",
+    "link": "https://www.rtl.nl/boulevard/artikel/5672668/annick-roy-over-mijn-lijk-eerste-kerst",
+    "samenvatting": "Annick is niet langer samen met Roy, die bekend werd door zijn deelname aan 'Over Mijn Lijk'. Daardoor vieren ze de kerstdagen dit jaar niet meer samen. Via Instagram laat de influencer weten hoe zij de feestdagen heeft doorgebracht.",
+    "datum": "2026-12-26T17:58:09.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2023/07/30/annickvelthuise.jpg?itok=xnUnxXbS&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Staatssecretaris roemt 'kordaat' politieoptreden bij tbs-kliniek Nijmegen",
+    "normalized": "staatssecretaris roemt kordaat politieoptreden bij tbs kliniek nijmegen",
+    "link": "https://www.nu.nl/binnenland/6421058/staatssecretaris-roemt-kordaat-politieoptreden-bij-tbs-kliniek-nijmegen.html",
     "samenvatting": "Staatssecretaris Claudia van Bruggen (Gevangeniswezen) is de politie \"erkentelijk voor het kordate optreden\" van de politie in de Pompekliniek in Nijmegen. In die tbs-kliniek vond vrijdagavond een gijzeling plaats.",
     "datum": "2026-12-26T17:43:17.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/y9hxlx4am7ex_sqr256/876/0/4335/4335/staatssecretaris-roemt-kortdate-politieoptreden-bij-tbs-kliniek-nijmegen.jpg"
+    "foto": "https://images.nu.nl/m/y9hxlx4am7ex_sqr256/876/0/4335/4335/staatssecretaris-roemt-kordaat-politieoptreden-bij-tbs-kliniek-nijmegen.jpg"
    },
    {
     "titel": "Amerikaanse invasie hangt als donkere wolk boven afgesloten en hongerig Cuba",
@@ -65,6 +83,15 @@
     "datum": "2026-12-26T17:06:00.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/09/16/ANP-565840240.jpg?itok=fhGFFYN0&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Video | Sneeuw zorgt voor bijzonder natuurfenomeen in Gobiwoestijn",
+    "normalized": "video sneeuw zorgt voor bijzonder natuurfenomeen in gobiwoestijn",
+    "link": "https://www.nu.nl/333583/video/sneeuw-zorgt-voor-bijzonder-natuurfenomeen-in-gobiwoestijn.html",
+    "samenvatting": "",
+    "datum": "2026-12-26T17:00:02.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/gvmx680a88h2_sqr256/483/0/1080/1080/sneeuw-zorgt-voor-bijzonder-natuurfenomeen-in-gobiwoestijn.jpg"
    },
    {
     "titel": "Twee verdachten van dodelijk geweld in Rotterdamse woning op vrije voeten",
@@ -245,44 +272,17 @@
     "datum": "2026-12-26T15:06:18.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP130625107-1.jpg?itok=XHciS4z_&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Kerstevenement Nigeria loopt uit de hand, zeker 20 mensen omgekomen",
-    "normalized": "kerstevenement nigeria loopt uit de hand zeker 20 mensen omgekomen",
-    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672643/tientallen-doden-bij-kerstacties-nigeria-onder-wie-twintig-bauchi",
-    "samenvatting": "Zeker twintig mensen, voornamelijk vrouwen, zijn in de Nigeriaanse stad Bauchi omgekomen nadat zij in de verdrukking waren geraakt bij een kerstevenement waarbij cadeaus werden uitgedeeld. Dat heeft de gouverneur van de staat Bauchi verklaard.",
-    "datum": "2026-12-26T15:01:19.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/26/ANP-579520445%20%281%29.jpg?itok=2MK-hgn1&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Noodpakket op orde? Dierentuinen zijn al voorbereid op rampscenario's",
-    "normalized": "noodpakket op orde dierentuinen zijn al voorbereid op rampscenario s",
-    "link": "https://www.rtl.nl/nieuws/video/video/32eab7e8-2435-4a91-b1a2-54e2f5677225/noodpakket-op-orde-dierentuinen-zijn-al",
-    "samenvatting": "Waar dit jaar veel mensen begonnen met nadenken over noodpakketten, voedselvoorraden en stroomuitval, is dat voor dierentuinen al veel langer onderwerp van gesprek. Artis laat zien hoe de Amsterdamse dierentuin voorbereid is op een noodsituatie.",
-    "datum": "2026-12-26T14:54:11.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=32eab7e8-2435-4a91-b1a2-54e2f5677225"
-   },
-   {
-    "titel": "Video | Verpleegkundigen in Emmen scoren miljoenen views met kerstvideo",
-    "normalized": "video verpleegkundigen in emmen scoren miljoenen views met kerstvideo",
-    "link": "https://www.nu.nl/333581/video/verpleegkundigen-in-emmen-scoren-miljoenen-views-met-kerstvideo.html",
-    "samenvatting": "",
-    "datum": "2026-12-26T14:50:15.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/fygxpdiaq9sl_sqr256/90/0/490/490/verpleegkundigen-in-emmen-scoren-miljoenen-views-met-kerstvideo.jpg"
    }
   ],
   "binnenland": [
    {
-    "titel": "Staatssecretaris roemt 'kortdate' politieoptreden bij tbs-kliniek Nijmegen",
-    "normalized": "staatssecretaris roemt kortdate politieoptreden bij tbs kliniek nijmegen",
-    "link": "https://www.nu.nl/binnenland/6421058/staatssecretaris-roemt-kortdate-politieoptreden-bij-tbs-kliniek-nijmegen.html",
+    "titel": "Staatssecretaris roemt 'kordaat' politieoptreden bij tbs-kliniek Nijmegen",
+    "normalized": "staatssecretaris roemt kordaat politieoptreden bij tbs kliniek nijmegen",
+    "link": "https://www.nu.nl/binnenland/6421058/staatssecretaris-roemt-kordaat-politieoptreden-bij-tbs-kliniek-nijmegen.html",
     "samenvatting": "Staatssecretaris Claudia van Bruggen (Gevangeniswezen) is de politie \"erkentelijk voor het kordate optreden\" van de politie in de Pompekliniek in Nijmegen. In die tbs-kliniek vond vrijdagavond een gijzeling plaats.",
     "datum": "2026-12-26T17:43:17.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/y9hxlx4am7ex_sqr256/876/0/4335/4335/staatssecretaris-roemt-kortdate-politieoptreden-bij-tbs-kliniek-nijmegen.jpg"
+    "foto": "https://images.nu.nl/m/y9hxlx4am7ex_sqr256/876/0/4335/4335/staatssecretaris-roemt-kordaat-politieoptreden-bij-tbs-kliniek-nijmegen.jpg"
    },
    {
     "titel": "Twee verdachten van dodelijk geweld in Rotterdamse woning op vrije voeten",
@@ -1910,11 +1910,29 @@
   ],
   "zeeland": [
    {
+    "titel": "Gijzelnemers kliniek waren tbs'ers van 52 en 38 jaar",
+    "normalized": "gijzelnemers kliniek waren tbs ers van 52 en 38 jaar",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa29xUzdEZmk2ak5LOE03TEl0T0VjR2xhWDJ0Uy1Ld19nZnJfd1ktRmlmNS1ybVZCaDg4WFVVQmtWTF9TaC1KYXlLS1Z1aXk2bGlvbV9oYVZPM2c4cWlNM25leXQwWG9vSVAzQmJzQllORlhoeTlLSjVNMkU5SWUzbkFiclhyamdXZ3dNZA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-26T18:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Kreeftenschaarste centraal in documentaire: 'Ik denk dat 99% van de kreeften verdwenen is'",
     "normalized": "kreeftenschaarste centraal in documentaire ik denk dat 99 van de kreeften verdwenen is",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQl9vdmNaajBRdEZpemdSN0xsLTUzRVo2YVlMWFNBNGlMLTVZRjNuOEh5ZnJ5TUluZG55bUlWV3I3MmRrVzJabzktOTE4aGRFcWs4YTRPMmxVbmVmYktLQVpqcXhYXzBjQ0RNOF9ZVjVhTEJ2aDBkckk2Sk5aNXFDNnlHNUg0UDUxMkRmNWFpZ0FNNERmSnVNSE1PWGV6SU16VGMxdzlpalFTRWhVMGtBSl9MWDhjMjRMUkd3UzFSRHpPNURfVjdyTnd0Yw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T17:51:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Agent met kerstmuts geeft Jolanda 200 euro boete voor verlichte Mercedes-sterretjes in de grille",
+    "normalized": "agent met kerstmuts geeft jolanda 200 euro boete voor verlichte mercedes sterretjes in de grille",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNHFOTkNzdGFQakRWWHgtdFYtUFZOUU9PdHFMLVhILU1IZHZhWFJVTWFkYUUwb01iZjdSRW9WNGhaRWtkM0ZJeWlMQ0g2RWZFNUJfZXdza3ZjU3lfbVhmN3VuamhHNk5iSzAyQWRTMWJDcTl1U21xREEtMFJjd0QzQ1JTSkNvMkEtekI0SG9VMVdLWE5keDJHY1dlUTJXdnpUaW0zTHlxZ1J1dW96VHZnaGNuV1pqX1dxdHlELTU2cGk1aW1YbzZrSHVJUQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-26T17:00:03.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1942,24 +1960,6 @@
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNmEyb0pqdXdmU2NFUmpxYmlLRWlWRVZuOTdRUGRYTWVhcEFBdV82ZWZ4Ulc1WFM5VTk2WkZKZEFkTXJYTTdmYlB0QXJiSnh0eHZ6eHVPYTFwY2x3cU53Y011d1Q1VE5kVzl5M0lBT3BMZzlGRW5Pb1JzWjUwMlhpTGF6QndnNWdCaTc3M3VUR1d0LTl4blhOb2VGMk1UTVRXRFZzV1hRWExUbVh0cTJkV2djS2p1Z1FISlQ3bDdTcFpQa0NiV1Q2cjdRblVNM09MZHJLeUp4TW1DWWluSGc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T14:45:34.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Bagdad dreigt met harde actie na oproep militie over ambassade VS",
-    "normalized": "bagdad dreigt met harde actie na oproep militie over ambassade vs",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQakFZcTR2MkVfalVXX0p1VUZmRHkwb1hIM0JsVGE5ZDVJOVplZEJTUXY3WDZRNmlabFQyWmtEMkFwR0NEbjJqT0VMdy1RbmVPdThGRW5oNktFeWtUbFFkSWlZV1VwWThyUENGRGd2R25DSGNQMXg4SWl3cW1WYXE1ZVppVmlmV0p3MGNjX1ZRRDFJaUNldmt6RFdaSHBGdHc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-26T14:23:27.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Actrice Hilary Swank (52) opnieuw moeder: ‘Beste kerstgeschenk ooit’",
-    "normalized": "actrice hilary swank 52 opnieuw moeder beste kerstgeschenk ooit",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGZrVDE0NFJGdWlEOHNZdFhrY2VnTHNTOERiZzZqR0FsMlFWTXQ4VzhYZFEzRXZ3TWdSQjV3cVVGVW91eVFHZm1KeG1oYi1qZmlRSThTbXFUaVFpV2VLdG5FUmVHSm1kX013Mm9ZMWdTNS1xXzJ2b283Vm1qN1RlNW9fdXNqdUpfRHBJcml0X1daZXVYY3l6YzdzUENaUQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-26T13:41:39.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2014,15 +2014,6 @@
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSENiWDBVLW1rNGROZlZmTmJyM1Q3NE5ISV82V0hUcTFCYzNMWEg1eFprTWpHVVpMTkMtN2JCRWg4U3NTeXNkN1VjZEtIRDQtX3ZuNXZOSHlsLTVTTzk1S3huWnh2RFlEb3lXZ3dZUmZVTGNJMklTN24tcm9rTkx0dlNuV0tSQjZtdmtkTHZ1eEJQaWRPdVpuZFdUelhuMmtJbU5CXzZ0a1Zqc1dGQzl4VzNLN2d0QjY4cHgw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T10:44:17.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Doden bij brand in verzorgingstehuis in Brazilië",
-    "normalized": "doden bij brand in verzorgingstehuis in brazilie",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1h0SnRRYXh4dlRFSG9FZ29DOWVmN3g1a1UtOGotamVXeEtQTVN2YTZBLThMbUlaQ0hEYWJFMkFHcnJTaGk1SzJ6RUs5VkZnZURQTjdqYzRMakRYUWdkdVNIR3NMWnJ4aXJQQlJpXy1ybjRxRlg4VGZHOXZYLWZhaWVZSjhWcEVF?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-26T10:03:17.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2086,6 +2077,15 @@
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmVXQ016b2xpN0Fjb19XeFAwUV9xNXducWNHS1h6ZWpEMGpOWWVQMU9UaDJKMDlJcGVaU0pKNnZyNHhWVGliN2s0dmdRRzcwaHNRa2RmU0Q4ellJWTl3T0loTURISHI5ZWxEQUxyODFndDlJS1Y5cmJHWkJWRURZaXllemtWX0VhNWRJaW5WSQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T00:58:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "44-jarige man uit Koudekerke rijdt onder invloed sloot in en verliest rijbewijs",
+    "normalized": "44 jarige man uit koudekerke rijdt onder invloed sloot in en verliest rijbewijs",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUFVNzFDa2VYel9iS0FHdm1tYnhhTDkzZ2dSQ0YwMzVaV2RCbHB5dHk4ZUU2YTVjVG40MGdTZDh6MG5kVVhKSDBHYXZBUkxnbkQwOGV2QTY5MXppSXhHa0dseFhrQ0dxMDVTanBfcEZpQm4zSEdhNksxZ0JSMWlNS0NFQ1NIWE5UeUxyRVItbFJxak5HWXBVSkl3Wkl4WHQtLW9fS2J6VlhRemJwUXo4bGF5VFhyZFhEQnl1Q25Xc0hyNW1MVUE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T23:19:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2181,6 +2181,24 @@
    }
   ],
   "brabant": [
+   {
+    "titel": "Ebusco stijgt na bustest en klooster trekt gasten: dit gebeurde vandaag",
+    "normalized": "ebusco stijgt na bustest en klooster trekt gasten dit gebeurde vandaag",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041003/ebusco-stijgt-na-bustest-en-klooster-trekt-gasten-dit-gebeurde-vandaag",
+    "samenvatting": "Een rijsimulator bij een rijschool in Oss, een jaaroverzicht met babyneushoorn Banji en Ebusco-aandelen na een succesvolle test in Los Angeles. Deze vijf verhalen moet je zaterdag gelezen hebben. &#xD;&#xA; Het aandeel van bussenbouwer Ebusco uit Deurne is in ruim een week bijna verdubbeld. Belegger",
+    "datum": "2026-12-26T18:15:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzQ3MDEtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1PTmtzRjYzdXFtamVZaTlERjdUOW1FcXI4UWdCZlphczRzdWZlJTJGbjdIeVklM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
+   {
+    "titel": "Bromfietser (39) opgepakt na rijden onder invloed van amfetamine en GHB",
+    "normalized": "bromfietser 39 opgepakt na rijden onder invloed van amfetamine en ghb",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041004/bromfietser-39-opgepakt-na-rijden-onder-invloed-van-amfetamine-en-ghb",
+    "samenvatting": "Een 39-jarige bromfietser is zaterdag op de Markendaalseweg in Breda aangehouden omdat hij onder invloed van drugs reed. De man uit Breda bleek amfetamine, GHB en medicijnen te hebben gebruikt. Ook had hij een flesje GHB in zijn jaszak. &#xD;&#xA; Agenten zagen de bromfietser rijden en merkten dat d",
+    "datum": "2026-12-26T18:08:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.70/cmV2aXNpb25zLzUwMzQ4ODItMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1HNjFrajlsWW9BVjdMaGVQUnJFd3hRcHNmMDhXTEI2SFlxOHFOUmVQZWF3JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
    {
     "titel": "Duizenden reacties na verkiezing Brabander van het Jaar: &#39;Zoveel liefde&#39;",
     "normalized": "duizenden reacties na verkiezing brabander van het jaar 39 zoveel liefde 39",
@@ -2387,24 +2405,6 @@
     "datum": "2026-12-26T05:30:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzEzNTgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1SeklQZXdRU3AxOGMyMXA2VENPcFRKSEVubFBRTjQ1MENVVnhVSmhsJTJCdjglM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
-   },
-   {
-    "titel": "Grillrestaurant kampt met flinke waterschade en sluit de deuren met kerst",
-    "normalized": "grillrestaurant kampt met flinke waterschade en sluit de deuren met kerst",
-    "link": "https://www.omroepbrabant.nl/nieuws/6040966/grillrestaurant-kampt-met-flinke-waterschade-en-sluit-de-deuren-met-kerst",
-    "samenvatting": "Grillrestaurant By Onsz &nbsp; in Helmond heeft vrijdag te kampen met forse waterschade. Daardoor sluit het grillhouse op tweede kerstdag noodgedwongen de deuren. Een forse tegenvaller voor de eigenaars, want het restaurant was voor die dag volledig volgeboekt.&nbsp; &#xD;&#xA; De brandweer kwam vri",
-    "datum": "2026-12-25T18:52:04.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.33/cmV2aXNpb25zLzUwMzQ2NTEtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0yRHZaOU5nRHVBNWFIVUVFb2cxY2ZJcEVVdkkxN0R2UUJhdHBUQ1V0dTBjJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Besmette carpaccio en dit is Brabander van het jaar: dit gebeurde vandaag",
-    "normalized": "besmette carpaccio en dit is brabander van het jaar dit gebeurde vandaag",
-    "link": "https://www.omroepbrabant.nl/nieuws/6040965/besmette-carpaccio-en-dit-is-brabander-van-het-jaar-dit-gebeurde-vandaag",
-    "samenvatting": "Een Bredase hovenier die gratis tuinen opknapt valt in de prijzen, rundercarpaccio met mogelijke E. colibacterie en een zorgco&ouml;peratie in Hoogeloon die Japanners trekt. Deze vijf verhalen moet je eerste kerstdag gelezen hebben. &#xD;&#xA; Sligro roept Kaldenberg rundercarpaccio terug vanwege ee",
-    "datum": "2026-12-25T18:15:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.37/cmV2aXNpb25zLzUwMzE2MDctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1za01sTUJ1UGdmWVptVldvejJ5WGxXQTZ0YmtRRTJneERjSGJ1QWlJdUFrJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    }
   ],
   "borsele": [
@@ -2634,6 +2634,15 @@
     "foto": ""
    },
    {
+    "titel": "Nieuwjaarsbal Baarland 2027",
+    "normalized": "nieuwjaarsbal baarland 2027",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVBEQUJwei16TmJLRTVRclJsTVNwQk0zWWowVXliLVFoOHYzb3d1TXNOUGQyc1I2V0FFcWJBVzJoQjRaQlMwaWc0WG1tQTFUUTBBc0JTZlM5Q2V2R3NZazZRY0haOUdyM2Q4OWlBQl9YMFZpaWJBLUdnZnV5RV9uQ2Y0ZTQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Fietsster gewond bij aanrijding in Ovezande",
     "normalized": "fietsster gewond bij aanrijding in ovezande",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmVOaVVmLWZ2OE12bDNRN0dRaHh6YndwY2EyTkZENUlZaTZTa0hiQ255bjJFUVEySS1wRmZjU0trQW5SUjdVdWpaaExQZzRSQkVnSHEzRU9BVGNSV0dReGpsbDBuX012WktIa3NESUhEU0JMWGtWMzNaZ2E4clpnckdfcHRJOVQycGhpdEdjT2pwZTlrYVRoeFd3?oc=5",
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVdhOC1CaUtPNWZJSUltZ1lzMFpuT2tPaVE4U0pzS1NHOGRnVUZoWVdqekJEWDhHdHl2aEVaQVdSVjJyQ3JqT2pkQWwxZmVEc2FsVnI0SzBJOEtITE9GcFdNVEJ5U2w3MmZUTUVQOGpyMU9TZVJkQjRuMzFSWDY1QkNEVDgxRDU3b0JPTlE4QjhWaUlXSnVVWXNHZHB0d0JU?oc=5",
     "samenvatting": "",
     "datum": "2026-12-15T07:07:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Nieuwdorp behoort tot koplopers met zonnepanelen",
-    "normalized": "nieuwdorp behoort tot koplopers met zonnepanelen",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3g3THN2ZTlXQ0pINDN6T2dVa0FrT1pTUG9Cck8zMDl1ZEp5eUExLThIUkNldHdDVzN1UFJUamVmM3JRdnJMSE40c0RaX2wzUkctVTdBWDVIenhaNm9lLS0yemZvdVkwX3VsN3NaTlhWU2pieDFmcUhQRWRzOWVLVXM0SnVxd2NFc0d0MkJidER0U2hwckhiX1dQYVYyLXls?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T09:44:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3009,7 +3009,7 @@
    {
     "titel": "Huis onbewoonbaar na brand: geen gewonden",
     "normalized": "huis onbewoonbaar na brand geen gewonden",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ3lFeHhGQUtYd09RT0c1OVZuMlU4enladkZYeGdEMW1WMlVvNVZnVEp3RnFjYTlrMzJ3U0cxdU50bWJpQjFXNEhNX1dZVXVLdnRZYWJDUnJyX09oMlNxOTBCQ1dzekU1dXBXcjdCSVJNbG1HRnlBTXA1cWV6T29lMTVJRUVUUQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMFB6Zll1MFgxajJwd3VNdmV5dk1DNmpIWElOdEE0NXZ1eko4MllzMV92ekxWMjBjU05BMzgwQmVkWXpIa1l6ejhVVEg2ZXF2eEhTOFRwWHJoeFp1OFZXSWhIb1ZwbDhXNWhrR1FYZ2FUb2hSOUt1ekdoTG9IMXRSQzVJMjlTcVhsLUpxbVdR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T05:16:26.000Z",
     "bron": "Google Nieuws",
