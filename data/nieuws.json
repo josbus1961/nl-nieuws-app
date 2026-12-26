@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-26T00:40:20.945Z",
+ "gegenereerd": "2026-12-26T01:05:48.179Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
@@ -34,10 +34,10 @@
     "titel": "Grote politie-inzet wegens gijzelingssituatie in tbs-kliniek Nijmegen",
     "normalized": "grote politie inzet wegens gijzelingssituatie in tbs kliniek nijmegen",
     "link": "https://www.nu.nl/binnenland/6421013/grote-politie-inzet-wegens-gijzelingssituatie-in-tbs-kliniek-nijmegen.html",
-    "samenvatting": "De politie meldt dat er in een kliniek in Nijmegen een gijzelingssituatie aan de gang is. Het zou gaan om de tbs-kliniek aan de Weg door Jonkerbos. De politie is met meerdere eenheden aanwezig.",
+    "samenvatting": "De politie meldt dat er in een kliniek in Nijmegen een gijzelingssituatie aan de gang is. Het zou gaan om de tbs-kliniek aan de Weg door Jonkerbos. De politie is met meerdere eenheden aanwezig, maar kan op dit moment niet meer informatie delen.",
     "datum": "2026-12-25T22:34:58.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/qxlxt0ga213a_sqr256/1150/550/4798/4798/grote-politie-inzet-wegens-gijzelingssituatie-in-tbs-kliniek-nijmegen.jpg"
+    "foto": "https://images.nu.nl/m/dalxg7la3iug_sqr256/609/6/5636/5636/grote-politie-inzet-wegens-gijzelingssituatie-in-tbs-kliniek-nijmegen.jpg"
    },
    {
     "titel": "Gijzeling tbs-kliniek Nijmegen voorbij, twee arrestaties",
@@ -1328,13 +1328,13 @@
     "foto": "https://images.cdn.nos.nl/4/3/t/z/r/v/EjJwsqvKQVbp1Fda6fbUmVfjxBZteryUxETMqHh/6x3x1984x1116-1024x576.webp"
    },
    {
-    "titel": "Pech imponerende Puck Pieterse bezorgt Aniek van Alphen zege in kerstcross",
-    "normalized": "pech imponerende puck pieterse bezorgt aniek van alphen zege in kerstcross",
-    "link": "https://www.nu.nl/sport-overig/6420997/pech-imponerende-puck-pieterse-bezorgt-aniek-van-alphen-zege-in-kerstcross.html",
+    "titel": "Lekke band Puck Pieterse bezorgt Aniek van Alphen zege in kerstcross",
+    "normalized": "lekke band puck pieterse bezorgt aniek van alphen zege in kerstcross",
+    "link": "https://www.nu.nl/sport-overig/6420997/lekke-band-puck-pieterse-bezorgt-aniek-van-alphen-zege-in-kerstcross.html",
     "samenvatting": "Puck Pieterse heeft vrijdag naast de zege gegrepen bij haar eerste veldrit van het seizoen. De Nederlandse maakte indruk in de kerstcross in Heusden-Zolder, maar kreeg pech. Haar landgenoot Aniek van Alphen ging met de winst aan de haal.",
     "datum": "2026-12-25T14:55:25.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/hm3xo5jauzke_sqr256/929/0/2310/2310/pech-imponerende-puck-pieterse-bezorgt-aniek-van-alphen-zege-in-kerstcross.jpg"
+    "foto": "https://images.nu.nl/m/hm3xo5jauzke_sqr256/929/0/2310/2310/lekke-band-puck-pieterse-bezorgt-aniek-van-alphen-zege-in-kerstcross.jpg"
    },
    {
     "titel": "Lekke band verpest rentree Pieterse, Van Alphen wint veldrit Heusden-Zolder",
@@ -1910,11 +1910,29 @@
   ],
   "zeeland": [
    {
+    "titel": "Gijzeling gaande in kliniek in Nijmegen",
+    "normalized": "gijzeling gaande in kliniek in nijmegen",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JdkowbjY5bHVlVmRGMW81U1F5dTJqb01OejlQc0hRZzRucTJRTmNSSVpKRmhub1l6Zm1rajd5d21yQ3g5NnNjU19UQmhqOExheTlWR3lHcmJEZGFxdmNMd09yUlIzMndiZXFVdlN6VkZadF9iSzFlSTQzdmI?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T22:45:37.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Auto in sloot Krabbendijke, één gewonde naar ziekenhuis",
     "normalized": "auto in sloot krabbendijke een gewonde naar ziekenhuis",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYXhxRGZwR20tM1pweFZVdHJiYnU0UDJodFVkZllxaEtZVV9oNDJ1SG93a2tOWVNiN3hmSC1WWExQdWVrRjRVLWJsN21sRGdkSFJ6T3c3M0NPQ2RHd2xwYks1MjN4Q2VCSmNrTm9zU1JTNnYtVFhNU0U5d3VuVV9xYmh5cm96V3R6Qnl5czRSU0R2RFpkcEJQNQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T21:58:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Brand in sauna bij woning Kamperland",
+    "normalized": "brand in sauna bij woning kamperland",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUFNMVVVxVXhjNGxyXzQ1aXRrZFhmcXJXdDF4RFpZSWIzRzcxc2haaEkzM0F2NEZ2cU5BU1o0Uk5YZG1tV2o2UVlwNFlLOW54LV9PeWp0SGdNNUQxbkFOUnRDem5ha0xIZDEtdS16UERJLUpxU3FMdnI2QkxSWENBYg?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T21:54:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2122,24 +2140,6 @@
     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOVBKdjBzemNnSXpUeEVtTWpBVU5SZUhsUlNIZnNWbGJVbWxFNXhvZWgxejJuRXFuX2NBNHVKWnRvbzg1d2wzbDVpcWxCLXdLalRPWkVjYzNEZVBnYVNGbXpNUVJfVl9XUEVzc2N1SlZONzFRTHRyeF91TmJObGhWZ0FmU3VfbkJzc3RBME5kQ0VNOXRPVE80MWJqREZvcU1lb3VtdDhUQ0ZwZTNQcVhUZkNHMTZXZl9NbjkxUmo5VTNuWWxTMmFOcVMxRUNRc2dEUWRXMWNGRW00YlU5S2FVMlRhUVdwZW5hUHBIZ3lxZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T08:44:24.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Rusland meldt hervatting wegverkeer op Krimbrug na aanvallen",
-    "normalized": "rusland meldt hervatting wegverkeer op krimbrug na aanvallen",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRTNOZFVodG1qUHBMRDZwbmZwcXpnSGtIYWFyVlJVa1B1X2FsZk9URHhQdDEteVd2SUlxRkU1d0YwQXhBNnVYX09NRXB6ZG5KbjhvTHFhZ2RxZEpBWVlldng4WG1YR0UtZnpPNEJDWkNEZzhzQVduQ2JaWmpiYXNGcUdIc1piUndRNmwxMGdSVG15V0lTejducA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T08:23:39.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Influencer Paul knock-out in boksgevecht met Doumbé in Dubai",
-    "normalized": "influencer paul knock out in boksgevecht met doumbe in dubai",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZzhoNXEycEpvVmtUeDFpNHkxRS0zZTNFY2NsaG45Nk5HSW5YVUFPQktlME5Mc3lCQnBpRkRWeUdGS3J4eTBTYXpQMXhkM19oMFRZNDZCa08zbkszTU0zQzUwMnNNdnJVd1UtclNzMnNMU0ZBeXpOajZXRWZCa051WmxUcmNta2twVFFZUVZ5aWJIMFRlRnA0bQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T08:23:39.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2571,15 +2571,6 @@
     "foto": ""
    },
    {
-    "titel": "Ongeval met letsel op Clara's pad in Heinkenszand",
-    "normalized": "ongeval met letsel op clara s pad in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMHBpd1g2UXN5UTY0Q2lJYlFTZlNzV0YxZHVvWnlNN21qSW9LSl9zaHJyOU5qNjBpZmlaQzFxei1OQWtHUi0yYldNdzhITDB2SnlpeGFVUWFtNHNpN3g5MWFGcjQxaWVVWVJzak5YZHJGN1VTNDhyUW1SZHZSempEbXhoOG5naXMxWHVoaVJSNzZBblN4NGI2c3pXYV8?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-19T10:48:40.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Stroomnet in Borsele is rond etenstijd 61 procent drukker dan gemiddeld: zo piekt het in jouw buurt",
     "normalized": "stroomnet in borsele is rond etenstijd 61 procent drukker dan gemiddeld zo piekt het in jouw buurt",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeFlyRzcxUHAxeW1iOFRwNVhqQnVWdXhOMVB3WGtVVzJIQk5Tc1dNNkJfNnM1QWtlVHRkSEh4cjhKVU9kZHJSWDRFbUNPbG1zWnBVYVB5SWZVMFlwQ2k4MFBkSjF1dUxzTHlBNW1Nd09wWExxaFdfM1N0NGU3THVBeXFva3c5UWk0XzJ5d1pFT3JjdzktVS1MWU05VVpvWTBSR09BNXVtdF9ja3NnNDBvek1tYXRxWmZXeEI4bVFGSGtjOUhQUC1YaHotZDd5RlM5?oc=5",
@@ -2675,6 +2666,15 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX0FEYXlJc1dnWkJTT014T3hDLXVEZjQyNEY5anZsTG9TOG9zUjhEQzJrVXBUN2FPZ2NuTy1RMU85QkljeUFSanA4Ri02V01RZ2ZRMDdQMzljVUo2dlZSUGZpQXZ4V1pwS1YxMkptVGR3QlR6S2JSS0diX3AxTkVOdUYzUER3OUh6OWMxTUxDeGp6SzVZQXVwLTVVeEdZNXVta1FrZ2tfSERxT0ctc2pjMDRR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T12:24:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Vijftien basisscholen in Borsele doen mee aan Trommel zonder rommel-dag",
+    "normalized": "vijftien basisscholen in borsele doen mee aan trommel zonder rommel dag",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYjFUay1XZWoycWg5T2ZnbVB2eGJPbjN1R01ndG11LU5YWlFZNkIxc1lrZXNPR0dQUi1zTmVXdFJaOGdTTV9OczJwRjBNRmx4VFNKYkpKY05IQ3k1cHdBZjZrVC04V2wwTE5xMWJUQmRpc3owQzd0bngwNkJ0SWpDdVRrTk93eHFkSFJtMTNrUm1idy1WY2lZR2RHNkU2Z18tZWY5YkVoOU5wMGhW?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T11:47:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2843,6 +2843,15 @@
     "foto": ""
    },
    {
+    "titel": "Middelbrand op Uithofstraat in Kwadendamme",
+    "normalized": "middelbrand op uithofstraat in kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEo4T2tzUzRKZEM0WG05dTBJcTRDQ2pWZWFmdTFuOEJzMzU1cWIxNnZnLUVwa2pBQ3hXUTBuOUx0NHh4aTNlOE9aZU1HUHZuSXp1ZTdnY1lQMW9peVZkdmszSEVuWWpZTjgzTGthR1pWREF6d2tVbmhmX1BrT3QyRU55OHJ3VG5IMmctYno4STBIU0ZHNUFzZGdVdE54ZkZsV0dzLU5DZ2F5QQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-08-18T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Badkamerbrand zorgt voor flinke rookontwikkeling in Kwadendamme",
     "normalized": "badkamerbrand zorgt voor flinke rookontwikkeling in kwadendamme",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2ZBTHNKVnB5UFVhWW5jZ09zX2lkWU5SaHF1NDhsSHJ6ZjY1QUVJMWpvSWd3aUZBcmVNcjlSZFpVelpLbFVvTnh1UXQtTFdJWWpwemtPdFNaMElDbVpzVTB6YmduSG55ZTNqeUVNMWh2QlNkUjVCUDFPa3Z5NXpxVjU1Z1Q3a0xxR1BNTTY2Z01VTG0xN2FWakFUbzgzSGlhbXMzZA?oc=5",
@@ -2936,15 +2945,6 @@
     "titel": "Trouwe bluesfan Joop (84) slaapt in tent van 60 jaar oud in Kwadendamme: 'Ik ga er altijd met open vizier in'",
     "normalized": "trouwe bluesfan joop 84 slaapt in tent van 60 jaar oud in kwadendamme ik ga er altijd met open vizier in",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2w1RWFEUE1LSzlkaUZuWnJUeTlZYTRDVlh6SlRmVkg0akdtNVFka2c0ZFYwTy1FbVk1N05DYmdlRFhCc3NZbE9tWE53RlpTN2x6aXZtaWpCaThVSF9CeVNlTWJaa1dWdFhCSEdmOEFJbmR5ZlRnc050MF9mRXNrNVBpNmdGa2Y1bXNXSVFSa2dKT0VNQlVzMDMtM0JjZUdlaFhIRmhYX0ZBWWFNd3p0VGI2UkQ4ZHVYWFNhajg1V0YyRVpQQjY3WEpIYWlBd01iZmtpVkZKSFM?oc=5",
-    "samenvatting": "",
-    "datum": "2026-05-10T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Al 32 jaar vaste prik: Jan ontwerpt affiches, tapt bier én geniet op het Bluesfestival Kwadendamme",
-    "normalized": "al 32 jaar vaste prik jan ontwerpt affiches tapt bier en geniet op het bluesfestival kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa0lVbzZlZktpN09vNEF5dk1YOU56WkJvZHNram41RDRvaGZEend1LUxPSklqeHEtRDltbnV1cU9nNk4yS25LaFBwTkJhaG1yWUkxWjQ1dDNmTHRWeTRsdGo4aDZBWTlFMm1hczJESWthaElEZFpCbGZpYlNLZFNxT1A1VnBaM2Y4QU5DMURUTjJEVU1OMG11QlF5NkI0bjFCNl9STTd3SWt0T28yVnZuV3p3UzJvZnloSGRiZFAxaHBIeGtXeU1TQ0hBSW9ZQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-05-10T07:00:00.000Z",
     "bron": "Google Nieuws",
