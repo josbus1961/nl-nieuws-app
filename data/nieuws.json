@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-26T15:33:36.568Z",
+ "gegenereerd": "2026-12-26T15:58:58.748Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Ruim 20 doden door verdrukking bij uitdelen van kerstcadeaus in Nigeria",
+    "normalized": "ruim 20 doden door verdrukking bij uitdelen van kerstcadeaus in nigeria",
+    "link": "https://www.nu.nl/buitenland/6421048/ruim-20-doden-door-verdrukking-bij-uitdelen-van-kerstcadeaus-in-nigeria.html",
+    "samenvatting": "Bij het uitdelen van kerstcadeaus in de Nigeriaanse stad Bauchi zijn zaterdag zeker twintig mensen omgekomen nadat ze in verdrukking waren geraakt. Onder de slachtoffers zijn voornamelijk vrouwen. Het is het tweede dodelijke incident bij een kerstactie in het land.",
+    "datum": "2026-12-26T15:43:17.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/dd9xwvaak28p_sqr256/551/94/823/823/ruim-20-doden-door-verdrukking-bij-uitdelen-van-kerstcadeaus-in-nigeria.jpg"
+   },
+   {
+    "titel": "Twee verdachten vrijgelaten na dood Rotterdams stel",
+    "normalized": "twee verdachten vrijgelaten na dood rotterdams stel",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5672654/verdachten-dodelijke-schietpartij-rotterdam",
+    "samenvatting": "De politie heeft twee mannen vrijgelaten die eerder waren aangehouden na een dodelijke schietpartij in een woning in Rotterdam. Het gaat om twee Rotterdammers van 26 en 31 jaar. Ze blijven wel verdachten in de zaak.",
+    "datum": "2026-12-26T15:33:34.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/26/ANP-579368041.jpg?itok=tQ_Y6idr&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Van der Poel wint ondanks val in Gavere derde veldrit op rij",
     "normalized": "van der poel wint ondanks val in gavere derde veldrit op rij",
@@ -254,24 +272,6 @@
     "datum": "2026-12-26T12:11:53.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/xqnxch9aa9fz_sqr256/882/0/5504/5504/man-ernstig-gewond-bij-steekpartij-op-straat-in-den-haag-vrouw-opgepakt.jpg"
-   },
-   {
-    "titel": "Twee gijzelnemers (38 en 52) gewond geraakt bij gijzeling in Pompekliniek",
-    "normalized": "twee gijzelnemers 38 en 52 gewond geraakt bij gijzeling in pompekliniek",
-    "link": "https://www.nu.nl/binnenland/6421037/twee-gijzelnemers-38-en-52-gewond-geraakt-bij-gijzeling-in-pompekliniek.html",
-    "samenvatting": "De twee gijzelnemers in de Nijmeegse Pompekliniek stonden onder behandeling in de tbs-instelling, bevestigt de politie. Beiden raakten gewond tijdens de gijzeling. De vier gegijzelden werden nagekeken door ambulancepersoneel, maar waren niet gewond geraakt.",
-    "datum": "2026-12-26T12:10:47.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/42zxdmwaczeu_sqr256/530/0/2827/2827/twee-gijzelnemers-38-en-52-gewond-geraakt-bij-gijzeling-in-pompekliniek.jpg"
-   },
-   {
-    "titel": "Claude staat voor onmogelijke keuze na 'beste battle ooit' in The Voice Kids",
-    "normalized": "claude staat voor onmogelijke keuze na beste battle ooit in the voice kids",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672261/beste-battle-ooit-voice-kids",
-    "samenvatting": "Claude (23) legt de lat hoog bij zijn laatste battle in 'The Voice Kids'. Queen-Zhanel (13), Adil (15) en Kate (13) maken zoveel indruk dat coach Flemming (30) zich hardop afvraagt of hij naar de beste battle ooit heeft gekeken. Voor Claude blijft daarna maar één vraag over: wie mag door?&#13;",
-    "datum": "2026-12-26T11:58:10.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/23/Scherm%C2%ADafbeelding%202026-12-23%20om%2016.20.39.png?itok=T-ypobRL&amp;offsetX=3&amp;offsetY=92&amp;cropWidth=1567&amp;cropHeight=881&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Ruim 20 doden door verdrukking bij uitdelen van kerstcadeaus in Nigeria",
+    "normalized": "ruim 20 doden door verdrukking bij uitdelen van kerstcadeaus in nigeria",
+    "link": "https://www.nu.nl/buitenland/6421048/ruim-20-doden-door-verdrukking-bij-uitdelen-van-kerstcadeaus-in-nigeria.html",
+    "samenvatting": "Bij het uitdelen van kerstcadeaus in de Nigeriaanse stad Bauchi zijn zaterdag zeker twintig mensen omgekomen nadat ze in verdrukking waren geraakt. Onder de slachtoffers zijn voornamelijk vrouwen. Het is het tweede dodelijke incident bij een kerstactie in het land.",
+    "datum": "2026-12-26T15:43:17.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/dd9xwvaak28p_sqr256/551/94/823/823/ruim-20-doden-door-verdrukking-bij-uitdelen-van-kerstcadeaus-in-nigeria.jpg"
+   },
+   {
     "titel": "Advocaat: moeder en dochter door Duitsland teruggestuurd naar Syrië",
     "normalized": "advocaat moeder en dochter door duitsland teruggestuurd naar syrie",
     "link": "https://nos.nl/l/2645416",
@@ -807,15 +816,6 @@
     "datum": "2026-12-25T12:35:14.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/stzx3daajs6g_sqr256/909/0/3592/3592/paus-roept-tijdens-kerstzegening-op-tot-ontwaken-met-oog-op-ai-en-oorlogen.jpg"
-   },
-   {
-    "titel": "Neergehaald object boven Finland was waarschijnlijk Russische kruisraket",
-    "normalized": "neergehaald object boven finland was waarschijnlijk russische kruisraket",
-    "link": "https://www.nu.nl/spanningen-oekraine/6420983/neergehaald-object-boven-finland-was-waarschijnlijk-russische-kruisraket.html",
-    "samenvatting": "Een onbemand object dat woensdag boven Finland werd neergehaald, was vermoedelijk een Russische kruisraket. Volgens de Finse president Alexander Stubb is er geen reden om aan te nemen dat er opzet in het spel was.",
-    "datum": "2026-12-25T11:33:20.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3jvxz4laghsf_sqr256/397/1/1734/1734/neergehaald-object-boven-finland-was-waarschijnlijk-russische-kruisraket.jpg"
    }
   ],
   "politiek": [
@@ -1274,6 +1274,15 @@
   ],
   "sport": [
    {
+    "titel": "Kjeld Nuis en Antoinette Rijpma-de Jong slaan NK sprint over vanwege blessures",
+    "normalized": "kjeld nuis en antoinette rijpma de jong slaan nk sprint over vanwege blessures",
+    "link": "https://www.nu.nl/schaatsen/6421053/kjeld-nuis-en-antoinette-rijpma-de-jong-slaan-nk-sprint-over-vanwege-blessures.html",
+    "samenvatting": "Kjeld Nuis en Antoinette Rijpma-de Jong hebben zich afgemeld voor het NK sprint, dat zondag begint. Beide schaatsers hebben te veel last van een blessure.",
+    "datum": "2026-12-26T15:55:44.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/vimx6dian1kw_sqr256/183/2/1198/1198/kjeld-nuis-en-antoinette-rijpma-de-jong-slaan-nk-sprint-over-vanwege-blessures.jpg"
+   },
+   {
     "titel": "Lekke band, val en mindere vorm; tóch is Van der Poel de beste in spektakelstuk",
     "normalized": "lekke band val en mindere vorm toch is van der poel de beste in spektakelstuk",
     "link": "https://nos.nl/l/2645415",
@@ -1281,15 +1290,6 @@
     "datum": "2026-12-26T15:21:04.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/E/n/G/o/9/7nvBVD4CjHSMPAbWFZyCgBrTUrRvJnaJVJRv2uw/243x180x2752x1548-1024x576.webp"
-   },
-   {
-    "titel": "Nuis en Rijpma-de Jong slaan NK sprint over vanwege blessures",
-    "normalized": "nuis en rijpma de jong slaan nk sprint over vanwege blessures",
-    "link": "https://nos.nl/l/2645411",
-    "samenvatting": "Kjeld Nuis slaat de NK sprint in Heerenveen over, vanwege aanhoudende klachten aan zijn been. Dat meldt de 37-jarige Nuis op Instagram. De OK Nederlandse kampioenschappen allround en sprint worden op zondag en maandag verreden. Ook Antoinette Rijpma-de Jong, die voor het eerst in vijftien jaar mee z",
-    "datum": "2026-12-26T14:38:56.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/G/p/F/y/w/evvLqyEWM6m8kVuxZfks6TugEnbm3KP29q681w3/0x0x1920x1080-1024x576.webp"
    },
    {
     "titel": "Casasola domineert wereldbekerveldrit in Gavere van start tot finish",
@@ -1301,13 +1301,13 @@
     "foto": "https://images.cdn.nos.nl/2/A/G/1/f/f/kgoFgrAxYch83ANzLSGMu46YoDT9PrBPYxDMYbD/345x302x2656x1494-1024x576.webp"
    },
    {
-    "titel": "Brand komt bij cross in Gavere niet in de buurt van oppermachtige Casasola",
-    "normalized": "brand komt bij cross in gavere niet in de buurt van oppermachtige casasola",
-    "link": "https://www.nu.nl/sport-overig/6421044/brand-komt-bij-cross-in-gavere-niet-in-de-buurt-van-oppermachtige-casasola.html",
-    "samenvatting": "Lucinda Brand is zaterdag als derde geëindigd in de wereldbekercross in Gavere. De 37-jarige Nederlandse had geen antwoord op de oppermachtige Sara Casasola.",
+    "titel": "Van der Poel wint ondanks val cross in Gavere en houdt imposante reeks in stand",
+    "normalized": "van der poel wint ondanks val cross in gavere en houdt imposante reeks in stand",
+    "link": "https://www.nu.nl/sport-overig/6421044/van-der-poel-wint-ondanks-val-cross-in-gavere-en-houdt-imposante-reeks-in-stand.html",
+    "samenvatting": "Mathieu van der Poel heeft zaterdag met moeite de cross van Gavere gewonnen. De achtvoudig wereldkampioen hield ondanks een val zijn indrukwekkende zegereeks in stand. Lucinda Brand eindigde bij de vrouwen als derde.",
     "datum": "2026-12-26T13:39:33.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/lfgxdpra5eou_sqr256/707/0/3045/3045/brand-komt-bij-cross-in-gavere-niet-in-de-buurt-van-oppermachtige-casasola.jpg"
+    "foto": "https://images.nu.nl/m/ho0x8pra3uz2_sqr256/380/0/2468/2468/van-der-poel-wint-ondanks-val-cross-in-gavere-en-houdt-imposante-reeks-in-stand.jpg"
    },
    {
     "titel": "WK darts ligt na twee rondes helemaal open, maar: 'We zijn pas net begonnen'",
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Dierenambulance Zeeland neemt nieuw onderkomen in Goes in gebruik na feestelijke opening",
+    "normalized": "dierenambulance zeeland neemt nieuw onderkomen in goes in gebruik na feestelijke opening",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaEE5MkVuOEotUGQ4eGZmcFVacjVOdFZfYklwMUZackdLOXdxZHBiQnREaV9ycHNhakJPQXRnYkxtRGE1eEpsY2dCLU1ub3VUZ1VERHNnb09lNnBoZk5hS0RQMG9TcXd5c09KSUp0Q2ZocGJFQk81M0Nlc3JrR0VkcHU2dmdiUnZLbmVhd1lkcEtyOGdDOElFak9wcU5GczA0a3BBczNhbXJvVV84T0k1ZGVJbFF6QzhZLTVubTl3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-26T15:33:14.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Kreeftenschaarste centraal in documentaire: 'Ik denk dat 99% van de kreeften verdwenen is'",
     "normalized": "kreeftenschaarste centraal in documentaire ik denk dat 99 van de kreeften verdwenen is",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQl9vdmNaajBRdEZpemdSN0xsLTUzRVo2YVlMWFNBNGlMLTVZRjNuOEh5ZnJ5TUluZG55bUlWV3I3MmRrVzJabzktOTE4aGRFcWs4YTRPMmxVbmVmYktLQVpqcXhYXzBjQ0RNOF9ZVjVhTEJ2aDBkckk2Sk5aNXFDNnlHNUg0UDUxMkRmNWFpZ0FNNERmSnVNSE1PWGV6SU16VGMxdzlpalFTRWhVMGtBSl9MWDhjMjRMUkd3UzFSRHpPNURfVjdyTnd0Yw?oc=5",
@@ -1924,6 +1933,15 @@
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNT1lNY0huUGJTMnNrVmR5aEtzREcxSDJGeXdlVjFvZGxaeDhKZmE5bVpKeUltMmVVOVFzT2pvNUVfUWsyOUE2WVgyTy1kVWs0dUdZZURBaUh6MXFjV2RKQkg4UjFIbmNFUzB0WWFGZ09OZ1NuaFVIVy1YTWI4RUlyR3NiaTF2aFpnUExDaVZGN01BYU9RZ280U1FLV19WcmZIMkQyUlM0QU5DU2loSFVXa1BMSFVHY1ZIbERNWkRZZ1RtWEYzc09vVE1PdUdkVGxDS2xCazEtT2ozVmZ5elFzYVlnQ0F6QzZISF9LVFFDeWROczRPbXc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T13:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Ex-premier Netanyahu roept opnieuw op tot protest tegen regering",
+    "normalized": "ex premier netanyahu roept opnieuw op tot protest tegen regering",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTHZwWHdCOXBqT0Ywcy1YWndCM0NyM2t0TnNGNmlRUjYtYVNmZEl5VkZVUzlDdXhkc2x6bTN0cmkxanAxN3phZ2lHckNGTVFtLWhReVI4MTlBZ2l3U0htcEpEMzdmWlJ5VDZjR09Ca3FlUzh2em5yWE9WNXRPQkRpTHkwNHlHX1pMRDhrZ1U4YTgyRkF2VTROTUNrcDhpUQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-26T12:22:09.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2036,6 +2054,15 @@
     "foto": ""
    },
    {
+    "titel": "Tussen de kleine Franse boerderijen staat plots megagroot bedrijf: ‘Verschrikkelijk, ze doen alsof ze boer zijn’",
+    "normalized": "tussen de kleine franse boerderijen staat plots megagroot bedrijf verschrikkelijk ze doen alsof ze boer zijn",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaVIzWmtfZDAwU3pXblpWV2pIYXJyZmExSDloNjk5X2VRVWhORm9Obk0zS2xELWp1TDM2SklWUXhFV2M5Vld1RkhXOWZzZFVpTmlkLWJFTzdKRDY0VjFVaDdKb0FlU25rUVlheWhpT0QwWXFFWkRKbTlHNUxDb1RHWXRlRzhXMEVabjlXTXFUMVA1R2w2ZURFc2tZYXRwbEZvYXdWaXd1NVZLLTZqZ3BCTVhPeTU4cWI5VHVPYTlueXJoT0VCU2o3U0RoOUs4RTBkNTBfd0M5VkxWd3o5c0RRc2FR?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-26T05:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Schade door raketaanval op Kyiv na aflopen kerstbestand",
     "normalized": "schade door raketaanval op kyiv na aflopen kerstbestand",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObThvb05ONkF1bUFraFdENG91UHRDQ09PU3E1QWFzWlhFdkVidzByXzVYVmdER0xfUDIwamxJUTFNejlRdGg0OXJ6RUNnR2Zab3lmTWszUWM4cFVfeUc1T2F6UWgyUUpFWTFKbG5JUjg1WnpMR2JyR3dqcFBQbXBna1Qxdy1HVjVWNWhDLXR5US1yZw?oc=5",
@@ -2059,15 +2086,6 @@
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmVXQ016b2xpN0Fjb19XeFAwUV9xNXducWNHS1h6ZWpEMGpOWWVQMU9UaDJKMDlJcGVaU0pKNnZyNHhWVGliN2s0dmdRRzcwaHNRa2RmU0Q4ellJWTl3T0loTURISHI5ZWxEQUxyODFndDlJS1Y5cmJHWkJWRURZaXllemtWX0VhNWRJaW5WSQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T00:58:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Gijzeling gaande in kliniek in Nijmegen",
-    "normalized": "gijzeling gaande in kliniek in nijmegen",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JdkowbjY5bHVlVmRGMW81U1F5dTJqb01OejlQc0hRZzRucTJRTmNSSVpKRmhub1l6Zm1rajd5d21yQ3g5NnNjU19UQmhqOExheTlWR3lHcmJEZGFxdmNMd09yUlIzMndiZXFVdlN6VkZadF9iSzFlSTQzdmI?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T22:45:37.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2153,15 +2171,6 @@
     "foto": ""
    },
    {
-    "titel": "Openluchtmuseum annuleert bijeenkomst Forum voor Democratie",
-    "normalized": "openluchtmuseum annuleert bijeenkomst forum voor democratie",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMDgyb010WlN2LUxLcXpOVkZzcUxEc25qNVpyT2RkSjhLZVpWUUZ4RWV4WGpFYzIzQzhUM2JCTVZvOFRxSGp5cUdXV3oxZ3lYUDBHSHdLN3U1RTBpeDVYNUJlOGc4dDlaQmFkLVVPc2xIby15dk41bldZNXlRZFdELUhjYVlLMzdYZ1lISC1MTTFYYS1RRGhZ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T16:58:22.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Man (59) vermist omgeving Goes, Burgernet ingezet",
     "normalized": "man 59 vermist omgeving goes burgernet ingezet",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbl95R1VSS3ZobDVEczlDb1REX0ZRX0k2RUNKQnpiX1lmOFY5OHNjT2hwUXI1MXVEa0hWMXpiMUNDNXAzNjkwQkNoMnpCeW1zMDU2dm1kX3RYRVVwazE0SURVLW05UmFSbVhXV2lXZ09xUkhzc19hdlNheDhSMzZhb2lWaHFNeDJ6LUtJNndn?oc=5",
@@ -2169,18 +2178,18 @@
     "datum": "2026-12-25T16:28:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Zeeland krijgt overdagkoor in Nieuw- en Sint Joosland",
-    "normalized": "zeeland krijgt overdagkoor in nieuw en sint joosland",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQazFVTDZ2R0xnVFhScThhdlBpaHZtNGZHU1lpQmpsUzVoRExzNTIxSlZpSmpjbUhJRGtZemdoLXdhUjc4ZE9uMlNkcnZSeHo3U0RvY0pqYTR0eTNPQ29lQXQwT3dkcmVqWjZvai0zOWVwTmFyY3Y2WTUtTlRvNjlsRTF3QTBJYkxhUXhCRW9jX282UTVzUUlz?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T13:48:33.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Neplogo Natuurmonumenten op wolvenposters in Loonse en Drunense Duinen",
+    "normalized": "neplogo natuurmonumenten op wolvenposters in loonse en drunense duinen",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041000/neplogo-natuurmonumenten-op-wolvenposters-in-loonse-en-drunense-duinen",
+    "samenvatting": "Wie tijdens de kerstdagen door de Loonse en Drunense Duinen wandelt, ziet misschien een waarschuwing voor een actieve wolf aan een boom hangen. Die lijkt van het nationaal park en Natuurmonumenten te komen, maar zij hebben de posters niet opgehangen. De logo&rsquo;s zijn nagemaakt. &ldquo;Onze boa h",
+    "datum": "2026-12-26T15:37:08.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzQ4MzUtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1FVyUyQjFVOEdxTEJwc1BWVUI2dXQ5c2dqa0VuSXJONnZVUDIzVWtzeFRhVVUlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
    {
     "titel": "Mathieu van der Poel gaat over de kop, maar wint zijn 27ste veldrit op rij",
     "normalized": "mathieu van der poel gaat over de kop maar wint zijn 27ste veldrit op rij",
@@ -2344,24 +2353,6 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzEzNTgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1SeklQZXdRU3AxOGMyMXA2VENPcFRKSEVubFBRTjQ1MENVVnhVSmhsJTJCdjglM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
-    "titel": "Leren autorijden zonder auto: bij deze rijschool in Oss kan het",
-    "normalized": "leren autorijden zonder auto bij deze rijschool in oss kan het",
-    "link": "https://www.omroepbrabant.nl/nieuws/6038836/leren-autorijden-zonder-auto-bij-deze-rijschool-in-oss-kan-het",
-    "samenvatting": "Je eerste rijlessen volgen zonder echt de weg op te gaan: dat kan sinds een paar weken bij rijschool Van Zuylen in Oss. Leerlingen kunnen daar hun eerste vijf lesuren in een rijsimulator volgen. Die lessen zijn goedkoper en volgens de rijschool ook effici&euml;nter. Maar hoe groot is de stap van een",
-    "datum": "2026-12-26T05:15:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.39/cmV2aXNpb25zLzUwMjgxMTgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1YT1o2bU11dWpyZlVNdTAlMkJlblFpYTNBckE4dkRKNkppWTBPQjNVdFRmOFklM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
-   },
-   {
-    "titel": "Logeren bij de zusters is populair: &#39;We zijn geen bed and breakfast&#39;",
-    "normalized": "logeren bij de zusters is populair 39 we zijn geen bed and breakfast 39",
-    "link": "https://www.omroepbrabant.nl/nieuws/6039408/logeren-bij-de-zusters-is-populair-we-zijn-geen-bed-and-breakfast",
-    "samenvatting": "Steeds vaker gaan mannen en vrouwen een paar dagen het klooster in om tot rust te komen. Weg van de drukte van alledag, de dwingende mobiele telefoon en de zorg voor mensen om je heen. Het Clarissenklooster Sint-Josephsberg in Megen ontvangt sinds kort weer gasten, na anderhalf jaar dicht te zijn ge",
-    "datum": "2026-12-26T05:00:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjk3MzMtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1VelA1Q1dWR01YajF4UjVVMERyUEIlMkZFVXpod01HSWhQOHlNelNseFJSWFUlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
-   },
-   {
     "titel": "Grillrestaurant kampt met flinke waterschade en sluit de deuren met kerst",
     "normalized": "grillrestaurant kampt met flinke waterschade en sluit de deuren met kerst",
     "link": "https://www.omroepbrabant.nl/nieuws/6040966/grillrestaurant-kampt-met-flinke-waterschade-en-sluit-de-deuren-met-kerst",
@@ -2405,6 +2396,15 @@
     "datum": "2026-12-25T16:30:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzQ0OTctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1MQlQ2Z2klMkJqYTFnMlpFYThRQ1dFNzlWJTJCTUtLZURMJTJGcnhMcUxOc0lnWVhFJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
+   {
+    "titel": "In deze levende kerststal ligt een echte baby in de kribbe",
+    "normalized": "in deze levende kerststal ligt een echte baby in de kribbe",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040960/in-deze-levende-kerststal-ligt-een-echte-baby-in-de-kribbe",
+    "samenvatting": "Een levende kerststal met schapen en een ezel is een bekend fenomeen. Maar in Zeelst krijgt het kerstverhaal een bijzondere invulling. Daar spelen een echte Jozef en Maria de hoofdrol, met een pasgeboren baby als kindje Jezus. En die rol is niet voor &eacute;&eacute;n kindje weggelegd: ieder uur wor",
+    "datum": "2026-12-25T15:28:32.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzQ2MTUtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1xR0JoZGYxUjdGQlpvdXcxMzdta0hSN3JFcGZmNE9jU1FKV0t2ekZKNGd3JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    }
   ],
   "borsele": [
@@ -2843,6 +2843,15 @@
     "foto": ""
    },
    {
+    "titel": "Middelbrand op Uithofstraat in Kwadendamme",
+    "normalized": "middelbrand op uithofstraat in kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEo4T2tzUzRKZEM0WG05dTBJcTRDQ2pWZWFmdTFuOEJzMzU1cWIxNnZnLUVwa2pBQ3hXUTBuOUx0NHh4aTNlOE9aZU1HUHZuSXp1ZTdnY1lQMW9peVZkdmszSEVuWWpZTjgzTGthR1pWREF6d2tVbmhmX1BrT3QyRU55OHJ3VG5IMmctYno4STBIU0ZHNUFzZGdVdE54ZkZsV0dzLU5DZ2F5QQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-08-18T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Badkamerbrand zorgt voor flinke rookontwikkeling in Kwadendamme",
     "normalized": "badkamerbrand zorgt voor flinke rookontwikkeling in kwadendamme",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2ZBTHNKVnB5UFVhWW5jZ09zX2lkWU5SaHF1NDhsSHJ6ZjY1QUVJMWpvSWd3aUZBcmVNcjlSZFpVelpLbFVvTnh1UXQtTFdJWWpwemtPdFNaMElDbVpzVTB6YmduSG55ZTNqeUVNMWh2QlNkUjVCUDFPa3Z5NXpxVjU1Z1Q3a0xxR1BNTTY2Z01VTG0xN2FWakFUbzgzSGlhbXMzZA?oc=5",
@@ -2936,15 +2945,6 @@
     "titel": "Trouwe bluesfan Joop (84) slaapt in tent van 60 jaar oud in Kwadendamme: 'Ik ga er altijd met open vizier in'",
     "normalized": "trouwe bluesfan joop 84 slaapt in tent van 60 jaar oud in kwadendamme ik ga er altijd met open vizier in",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2w1RWFEUE1LSzlkaUZuWnJUeTlZYTRDVlh6SlRmVkg0akdtNVFka2c0ZFYwTy1FbVk1N05DYmdlRFhCc3NZbE9tWE53RlpTN2x6aXZtaWpCaThVSF9CeVNlTWJaa1dWdFhCSEdmOEFJbmR5ZlRnc050MF9mRXNrNVBpNmdGa2Y1bXNXSVFSa2dKT0VNQlVzMDMtM0JjZUdlaFhIRmhYX0ZBWWFNd3p0VGI2UkQ4ZHVYWFNhajg1V0YyRVpQQjY3WEpIYWlBd01iZmtpVkZKSFM?oc=5",
-    "samenvatting": "",
-    "datum": "2026-05-10T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Al 32 jaar vaste prik: Jan ontwerpt affiches, tapt bier én geniet op het Bluesfestival Kwadendamme",
-    "normalized": "al 32 jaar vaste prik jan ontwerpt affiches tapt bier en geniet op het bluesfestival kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa0lVbzZlZktpN09vNEF5dk1YOU56WkJvZHNram41RDRvaGZEend1LUxPSklqeHEtRDltbnV1cU9nNk4yS25LaFBwTkJhaG1yWUkxWjQ1dDNmTHRWeTRsdGo4aDZBWTlFMm1hczJESWthaElEZFpCbGZpYlNLZFNxT1A1VnBaM2Y4QU5DMURUTjJEVU1OMG11QlF5NkI0bjFCNl9STTd3SWt0T28yVnZuV3p3UzJvZnloSGRiZFAxaHBIeGtXeU1TQ0hBSW9ZQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-05-10T07:00:00.000Z",
     "bron": "Google Nieuws",
