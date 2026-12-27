@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-27T03:04:09.656Z",
+ "gegenereerd": "2026-12-27T03:29:35.606Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Malediven noemt aankondiging kerstverbod een foutje",
+    "normalized": "malediven noemt aankondiging kerstverbod een foutje",
+    "link": "https://nos.nl/l/2645450",
+    "samenvatting": "Een verbod op uitingen van Kerstmis dat Malediven had afgekondigd was per abuis uitgevaardigd, laat de toeristische eilandnatie weten. Op eerste kerstdag meldde het ministerie van Islamitische Zaken dat er wordt gekeken was er is misgegaan. In aanloop naar kerst had het ministerie nog benadrukt dat ",
+    "datum": "2026-12-27T03:06:53.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/H/H/A/X/r/TPhLDRrHWktxbVbbQUPHYoF7DJf2yCvJLoCnsWX/8x420x3984x2241-1024x576.webp"
+   },
    {
     "titel": "VS verplaatst militaire tankvliegtuigen naar Florida, dichter bij Cuba",
     "normalized": "vs verplaatst militaire tankvliegtuigen naar florida dichter bij cuba",
@@ -263,15 +272,6 @@
     "datum": "2026-12-26T17:58:09.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2023/07/30/annickvelthuise.jpg?itok=xnUnxXbS&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Staatssecretaris roemt 'kordaat' politieoptreden bij tbs-kliniek Nijmegen",
-    "normalized": "staatssecretaris roemt kordaat politieoptreden bij tbs kliniek nijmegen",
-    "link": "https://www.nu.nl/binnenland/6421058/staatssecretaris-roemt-kordaat-politieoptreden-bij-tbs-kliniek-nijmegen.html",
-    "samenvatting": "Staatssecretaris Claudia van Bruggen (Gevangeniswezen) is de politie \"erkentelijk voor het kordate optreden\" van de politie in de Pompekliniek in Nijmegen. In die tbs-kliniek vond vrijdagavond een gijzeling plaats.",
-    "datum": "2026-12-26T17:43:17.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/y9hxlx4am7ex_sqr256/876/0/4335/4335/staatssecretaris-roemt-kordaat-politieoptreden-bij-tbs-kliniek-nijmegen.jpg"
    }
   ],
   "binnenland": [
@@ -285,13 +285,13 @@
     "foto": "https://images.cdn.nos.nl/6/2/R/D/G/v/rtE6G1yfSLjs1oAFGugjw4iAv21nJAGxQe6tFSm/8x235x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Alleen in 2015 was het kouder tijdens Kerst dan dit jaar",
-    "normalized": "alleen in 2015 was het kouder tijdens kerst dan dit jaar",
-    "link": "https://www.nu.nl/binnenland/6421065/alleen-in-2015-was-het-kouder-tijdens-kerst-dan-dit-jaar.html",
+    "titel": "Alleen in 2015 was het warmer tijdens Kerst dan dit jaar",
+    "normalized": "alleen in 2015 was het warmer tijdens kerst dan dit jaar",
+    "link": "https://www.nu.nl/binnenland/6421065/alleen-in-2015-was-het-warmer-tijdens-kerst-dan-dit-jaar.html",
     "samenvatting": "De Kerst van 2026 gaat de boeken in als de op een na warmste Kerst ooit gemeten. Alleen in 2015 was het tijdens de kerstdagen warmer dan dit jaar.",
     "datum": "2026-12-26T21:31:21.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/4r3xvqxa66bc_sqr256/0/0/4617/4617/alleen-in-2015-was-het-kouder-tijdens-kerst-dan-dit-jaar.jpg"
+    "foto": "https://images.nu.nl/m/4r3xvqxa66bc_sqr256/0/0/4617/4617/alleen-in-2015-was-het-warmer-tijdens-kerst-dan-dit-jaar.jpg"
    },
    {
     "titel": "Bijzonder jaar voor Groninger Kerken na overname zes monumenten",
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Malediven noemt aankondiging kerstverbod een foutje",
+    "normalized": "malediven noemt aankondiging kerstverbod een foutje",
+    "link": "https://nos.nl/l/2645450",
+    "samenvatting": "Een verbod op uitingen van Kerstmis dat Malediven had afgekondigd was per abuis uitgevaardigd, laat de toeristische eilandnatie weten. Op eerste kerstdag meldde het ministerie van Islamitische Zaken dat er wordt gekeken was er is misgegaan. In aanloop naar kerst had het ministerie nog benadrukt dat ",
+    "datum": "2026-12-27T03:06:53.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/2/H/H/A/X/r/TPhLDRrHWktxbVbbQUPHYoF7DJf2yCvJLoCnsWX/8x420x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "VS verplaatst militaire tankvliegtuigen naar Florida, dichter bij Cuba",
     "normalized": "vs verplaatst militaire tankvliegtuigen naar florida dichter bij cuba",
     "link": "https://nos.nl/l/2645449",
@@ -575,13 +584,13 @@
     "foto": "https://images.cdn.nos.nl/2/G/k/9/F/k/vbRXHgcZDgmy4zZL2ewK4tGC5k3LPboYFCMwLMW/159x372x2448x1377-1024x576.webp"
    },
    {
-    "titel": "Servië naar de stembus, maar lijkt te blijven balanceren tussen EU en Rusland",
-    "normalized": "servie naar de stembus maar lijkt te blijven balanceren tussen eu en rusland",
-    "link": "https://www.nu.nl/buitenland/6420242/servie-naar-de-stembus-maar-lijkt-te-blijven-balanceren-tussen-eu-en-rusland.html",
+    "titel": "Servië balanceert tussen Moskou en Brussel: 'EU staat 1-0 achter'",
+    "normalized": "servie balanceert tussen moskou en brussel eu staat 1 0 achter",
+    "link": "https://www.nu.nl/buitenland/6420242/servie-balanceert-tussen-moskou-en-brussel-eu-staat-1-0-achter.html",
     "samenvatting": "Servië gaat zondag opnieuw naar de stembus. Na de monsterzege van de studentenbeweging kiezen de Serviërs nu een nieuwe president. Jarenlang hield het land zowel Moskou als Brussel te vriend. Ook de nieuwe regering lijkt die koers te willen aanhouden.",
     "datum": "2026-12-26T20:47:50.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/frdxfblaswno_sqr256/329/493/3329/3329/servie-naar-de-stembus-maar-lijkt-te-blijven-balanceren-tussen-eu-en-rusland.jpg"
+    "foto": "https://images.nu.nl/m/frdxfblaswno_sqr256/329/493/3329/3329/servie-balanceert-tussen-moskou-en-brussel-eu-staat-1-0-achter.jpg"
    },
    {
     "titel": "Israël bombardeert Gaza en Libanon, meldt aanval op Hezbollah-kopstuk",
@@ -807,15 +816,6 @@
     "datum": "2026-12-26T05:03:54.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/xq0xyysat2l5_sqr256/0/133/1066/1066/opvarenden-cruiseschip-volendam-zien-amerikaans-marineschip-voor-kust-cuba.jpg"
-   },
-   {
-    "titel": "Passagiers Nederlands cruiseschip spotten Amerikaans oorlogsschip voor kust Cuba",
-    "normalized": "passagiers nederlands cruiseschip spotten amerikaans oorlogsschip voor kust cuba",
-    "link": "https://nos.nl/l/2645368",
-    "samenvatting": "Opvarenden van het Nederlandse cruiseschip De Volendam hebben een Amerikaans marineschip gezien voor de kust van Cuba. Op beelden die door persbureau Reuters zijn geverifieerd, is te zien dat het oorlogsschip op de dag voor kerst zo'n twaalf kilometer voor de kust van Playa Covarrubias, in het ooste",
-    "datum": "2026-12-26T04:14:51.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/2/p/f/a/Z/xbTZX3aKqMnpWpF3Dmkqf8z1ZS79PPRA3oU1UGG/0x0x1376x774-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1283,13 +1283,13 @@
     "foto": "https://images.cdn.nos.nl/2/G/k/9/F/k/vbRXHgcZDgmy4zZL2ewK4tGC5k3LPboYFCMwLMW/159x372x2448x1377-1024x576.webp"
    },
    {
-    "titel": "Liverpool lijdt zonder Gakpo en Van Dijk duur puntenverlies bij Hull City",
-    "normalized": "liverpool lijdt zonder gakpo en van dijk duur puntenverlies bij hull city",
-    "link": "https://www.nu.nl/voetbal/6421062/liverpool-lijdt-zonder-gakpo-en-van-dijk-duur-puntenverlies-bij-hull-city.html",
-    "samenvatting": "Liverpool heeft zich zaterdag stukgebeten op Hull City. Zonder Oranje-internationals Cody Gakpo, Virgil van Dijk en Ryan Gravenberch speelde de nummer vier van de Premier League met 1-1 gelijk.",
+    "titel": "Liverpool lijdt duur puntenverlies bij Hull City, Donnarumma blundert weer bij City",
+    "normalized": "liverpool lijdt duur puntenverlies bij hull city donnarumma blundert weer bij city",
+    "link": "https://www.nu.nl/voetbal/6421062/liverpool-lijdt-duur-puntenverlies-bij-hull-city-donnarumma-blundert-weer-bij-city.html",
+    "samenvatting": "Liverpool heeft zich zaterdag stukgebeten op Hull City. Zonder Oranje-internationals Cody Gakpo, Virgil van Dijk en Ryan Gravenberch speelde de nummer vier van de Premier League met 1-1 gelijk. Gianluigi Donnarumma blunderde opnieuw bij Manchester City, dat desondanks won van Newcastle United.",
     "datum": "2026-12-26T19:36:09.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/sspxetbaee1q_sqr256/550/0/2905/2905/liverpool-lijdt-zonder-gakpo-en-van-dijk-duur-puntenverlies-bij-hull-city.jpg"
+    "foto": "https://images.nu.nl/m/i3hxggvaywhx_sqr256/177/0/1200/1200/liverpool-lijdt-duur-puntenverlies-bij-hull-city-donnarumma-blundert-weer-bij-city.jpg"
    },
    {
     "titel": "Ongeslagen reeks Van der Poel had in Gavere kunnen eindigen: 'Vond dat Nys de beste was'",
@@ -1955,15 +1955,6 @@
     "foto": ""
    },
    {
-    "titel": "Saskia Noort: ‘Ik verkoop spullen op Vinted waarvan ik vroeger dacht: dat moet naar het grofvuil’",
-    "normalized": "saskia noort ik verkoop spullen op vinted waarvan ik vroeger dacht dat moet naar het grofvuil",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR3BLV1ZQNHBSVnR2bm9iRmsyVG1wSU9YOHYxZ3RUVmVXbTNYN3ZNNEJ0cVBES0lDSjA3R0k2QmVvMGYyeGZ6VGUxU2tTSVg4ZWJjM0RPdXdmaldWWnBBQWRmczBJR092RUNNUml2UVJ1QUZvZUcyT25PakdWZjNUcFN2Um9rMHdZYTk1ejJVZU1OQldEa0QxZ09BVHNNcHFjblhfSXphUWJvOVhVM0dYU1U1R1dfdktDWFZ6dlRqdEMweF9fNUtNS19lak9Odw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-26T19:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Kustwacht takelt Belgisch koppel uit Verdronken Land van Saeftinghe",
     "normalized": "kustwacht takelt belgisch koppel uit verdronken land van saeftinghe",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZU5Hd0RLTjhLRFE3NkRYNzVYS3ptTjZ6WkNIT054R3dnUFlieGN1ZEFvSXRnczFZMTE0bl90Y3pRZ1M4LW5RWm5wWGwzSnhDdFZxZlVWal9HREt1NmhiSDEyMjNtQzFnRzNpbE41UXNFOGx3TGNFTFNWUEVwLVk0dWhFZ3E3aUs1X3ZEYThhSmQwVlJYcTRkYUhnYVNBN1VSLUs0VQ?oc=5",
@@ -2059,6 +2050,15 @@
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNmEyb0pqdXdmU2NFUmpxYmlLRWlWRVZuOTdRUGRYTWVhcEFBdV82ZWZ4Ulc1WFM5VTk2WkZKZEFkTXJYTTdmYlB0QXJiSnh0eHZ6eHVPYTFwY2x3cU53Y011d1Q1VE5kVzl5M0lBT3BMZzlGRW5Pb1JzWjUwMlhpTGF6QndnNWdCaTc3M3VUR1d0LTl4blhOb2VGMk1UTVRXRFZzV1hRWExUbVh0cTJkV2djS2p1Z1FISlQ3bDdTcFpQa0NiV1Q2cjdRblVNM09MZHJLeUp4TW1DWWluSGc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T14:45:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Bagdad dreigt met harde actie na oproep militie over ambassade VS",
+    "normalized": "bagdad dreigt met harde actie na oproep militie over ambassade vs",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQakFZcTR2MkVfalVXX0p1VUZmRHkwb1hIM0JsVGE5ZDVJOVplZEJTUXY3WDZRNmlabFQyWmtEMkFwR0NEbjJqT0VMdy1RbmVPdThGRW5oNktFeWtUbFFkSWlZV1VwWThyUENGRGd2R25DSGNQMXg4SWl3cW1WYXE1ZVppVmlmV0p3MGNjX1ZRRDFJaUNldmt6RFdaSHBGdHc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-26T14:23:27.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2719,7 +2719,7 @@
    {
     "titel": "Oppas (38) uit Kwadendamme die jongen misbruikte hoeft niet terug de cel in: wel taakstraf en strenge voorwaarden",
     "normalized": "oppas 38 uit kwadendamme die jongen misbruikte hoeft niet terug de cel in wel taakstraf en strenge voorwaarden",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWTNpSERTUVNiRl9Rc0RaLXFDU3RGcnNaMlRHd3EzNG5mRjZxTjBfdi1VX20zVjNpd0kzZXZrSVhyMkJ5WGRxYVlhQzZVWmI2NHBFZFRodmtLcHNCcEtNcS1wVmxLbGpvdlk3T0RJM19KWkRmQnVSMkx2UkZ4aDZtdnh4ZjRERk9mZ3FGZHJJTXQ1LXFuOGYzS01mR3Jmb2d4ZnlZZlVsQkUtZ0h0ZE1zZDdNZnFCRHNYdi1jMGpBanhXWnVSWmVsOGJvRWxobktGZ19qUjJYRVlRdmV4VVlVaA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbDZJbXgwcUl4SnFaQmpMN1BoWnROaDR4SU0tLWpyQWhTWXg2Y2NvSjlGcFBzb1B6RGhraVVFek5jUGFTNHM2ZUFmV1oydUkxSmRiTU45Q3ozTDZJM1hqV2tQcUhhSDkwazNkMXNBSkFnR2kwTkVxX0NXTmc3RjIybFpuZnF4LXcyUHEybGhEUE1TRzhqeHVaQ3c1bUxLeV92UzZfeFR3eUhFWm9UZVNkSFNOUVZzbGFqYVJiWHBwb1dzam1kOTlPWS1VVlQ0Wi1lWklNN3VZd0Z1dThzMzU1NVF2TzRIU1E?oc=5",
     "samenvatting": "",
     "datum": "2026-12-02T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -3196,15 +3196,6 @@
     "foto": ""
    },
    {
-    "titel": "Sint-Jansstraat in Essen bijna drie maanden afgesloten voor nutswerken: dit verandert er voor het verkeer",
-    "normalized": "sint jansstraat in essen bijna drie maanden afgesloten voor nutswerken dit verandert er voor het verkeer",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQUx6U0JPWkU1OGUwVG5qMVlZRFJVNkVXNnM3X0lhTFVmQzlkcmNyMTVhb2tTOFlNX1Q3TFhuQUduYXlxMThWX3FhMkZySVF5blNNeERvcXpnMF9LOVJMQzNCbXBqVDZ1R2tCckNxTGFQXzVzeTk1MHdTT0FwalJzeXc3dUh6OUwwbWQ4VDh6a184Tzl0OUhmNmZPSGNEX0RacGJLVDhBcHpfUE03T1BpSkFKNF9xcG5zZXAwUmtTdTBLeVhHeFBBa1RmUjN5N19WNUhDNHVJM2xmU2lMVmZOckVtaw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T16:56:19.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Roosendaal gaat zaterdagmarkt op de Nieuwe Markt een jaar lang op twee proefplekken uitproberen",
     "normalized": "roosendaal gaat zaterdagmarkt op de nieuwe markt een jaar lang op twee proefplekken uitproberen",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZFlKQmRTa2c4Vk9FQTBISDk2c0tFdWZWaTF1aFhiN2NtQ0xJeHZWUGoxai1NVlJXZi1WZ1dYXzA0My1SS1FTMW01aFJabVFlemhXc01sRWsxbHFBdHBmZTh1RXJWbEVaOEZ3ODNyZTJicUluelRQaWFUbFdBbjNRWWFxOEx3NEdvNmJ3VnlQRmQ4ZFN4VHVIVXZLRHYyaGF4ckhDMWNzNzJjRDNtTWY3M0MzS0ZzbHpZV0JOdFFza3ZsQ1A4WTFnY3hkb3JuZTM5UmwzSXNLQQ?oc=5",
@@ -3219,6 +3210,15 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHhfZ000Ui1RN3h3X3Y5eGMxYjI0bFpGbzNfT09KNjZGMWNOUk5teUY4UmtwT0V3dlNwYmJlZXFPejU2NU1kNDRZY0Z6UHFzdzlHLWNHVU4xelhlZHVzd2FiRTB4bkNpemJaN0pPYzl3TGhEVGFBVmdTSHdzSldBcVJzX1NkaE5ILXVnVF9iM2VoNmp4ck5fdjVpUDVrc0FOS1h6R184VQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T16:34:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Vier gemeenten openen meldpunt voor vuurwerkoverlast",
+    "normalized": "vier gemeenten openen meldpunt voor vuurwerkoverlast",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0l5N0U5VkYtMHNCcHdoaXJTbE1sWjFVNTA5ZGowWURVRDB5QnB1N0xJaUhzWmYxclJyaFAyYnF0OVlmSy1sUWItNlJfYmZNSkpua1JiUTdJN2xwWHIyd1lHWDUzMWx6SllSMWNiem5Fd0ZwTnd3bTR4QzU5S3ZmejUyMHJScFZfOW00NEEtaGRVSEVlMlJBd1F3RVE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T13:11:08.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
