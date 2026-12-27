@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-27T19:38:07.228Z",
+ "gegenereerd": "2026-12-27T20:03:31.916Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Ferri Somogyi doet boekje open over huwelijk met Noëlle sinds komst kinderen",
+    "normalized": "ferri somogyi doet boekje open over huwelijk met noelle sinds komst kinderen",
+    "link": "https://www.rtl.nl/boulevard/artikel/5672776/ferri-somogyi-doet-boekje-open-over-huwelijk-met-noelle-sinds-komst",
+    "samenvatting": "Met dochter Véda en tweelingzoons Lux en Imre hebben Ferri Somogyi (53) en zijn vrouw Noëlle hun handen meer dan vol. Dat het opvoeden van drie kinderen ook zijn weerslag heeft op hun relatie, steekt de acteur in gesprek met De Telegraaf niet onder stoelen of banken.",
+    "datum": "2026-12-27T19:38:05.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2021/03/15/ANP-84356164.jpg?itok=VXMquSWG&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1024&amp;cropHeight=576&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
    {
     "titel": "Vijf nieuwkomers in het nieuws van 2026: wie leerden we dit jaar (beter) kennen?",
     "normalized": "vijf nieuwkomers in het nieuws van 2026 wie leerden we dit jaar beter kennen",
@@ -263,15 +272,6 @@
     "datum": "2026-12-27T16:58:02.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/F/7/L/E/L/bYFGMD9ntMBKAfyjch4ptiphuQLELEQovgdLFYm/4x11x2992x1683-1024x576.webp"
-   },
-   {
-    "titel": "Man opgepakt na achtervolging en crash in Limburg, politie vindt wapen in auto",
-    "normalized": "man opgepakt na achtervolging en crash in limburg politie vindt wapen in auto",
-    "link": "https://www.nu.nl/binnenland/6421112/man-opgepakt-na-achtervolging-en-crash-in-limburg-politie-vindt-wapen-in-auto.html",
-    "samenvatting": "De politie heeft zondagmiddag een 44-jarige man uit Roermond aangehouden . De man crashte met zijn auto na een korte achtervolging, die volgde op een melding van een diefstal met geweld.",
-    "datum": "2026-12-27T16:55:01.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/e9oxb4sacip8_sqr256/123/1/449/449/man-opgepakt-na-achtervolging-en-crash-in-limburg-politie-vindt-wapen-in-auto.jpg"
    }
   ],
   "binnenland": [
@@ -1274,6 +1274,15 @@
   ],
   "sport": [
    {
+    "titel": "Chris Huizinga staat verrassend tweede op NK na fietsongeluk: 'Schaats met pijn'",
+    "normalized": "chris huizinga staat verrassend tweede op nk na fietsongeluk schaats met pijn",
+    "link": "https://www.nu.nl/schaatsen/6421104/chris-huizinga-staat-verrassend-tweede-op-nk-na-fietsongeluk-schaats-met-pijn.html",
+    "samenvatting": "Chris Huizinga rijdt met meerdere kneuzingen in zijn rug het NK allround. De Groninger schaatst met pijn nadat hij vorige week hard ten val was gekomen bij een fietsongeluk. Toch won hij zondag de 5.000 meter en staat hij tweede in het klassement.",
+    "datum": "2026-12-27T20:01:28.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/xa3xwjsadf6m_sqr256/833/6/3995/3995/chris-huizinga-staat-verrassend-tweede-op-nk-na-fietsongeluk-schaats-met-pijn.jpg"
+   },
+   {
     "titel": "Manchester United gelooft in wederopstanding na thuiszege op Nottingham Forest",
     "normalized": "manchester united gelooft in wederopstanding na thuiszege op nottingham forest",
     "link": "https://nos.nl/l/2645549",
@@ -1292,13 +1301,13 @@
     "foto": "https://images.nu.nl/m/nmhxdfhaqx87_sqr256/560/5/2855/2855/manchester-united-verlaat-laatste-plaats-na-derde-competitiezege-van-seizoen.jpg"
    },
    {
-    "titel": "WK-sensatie Cor Dekker mist Nederland niet: 'Vorig jaar werd ik nog uitgefloten'",
-    "normalized": "wk sensatie cor dekker mist nederland niet vorig jaar werd ik nog uitgefloten",
-    "link": "https://www.nu.nl/darts/6421114/wk-sensatie-cor-dekker-mist-nederland-niet-vorig-jaar-werd-ik-nog-uitgefloten.html",
-    "samenvatting": "Cor Dekker zorgde zondag opnieuw voor een sensatie op het WK darts door Kevin Doets te verslaan. Dat deed Dekker als Noor, ondanks dat hij in Nederland is geboren. \"Wat ik mis van Nederland? Alleen het AVG'tje.\"",
+    "titel": "Noorse dartssensatie Cor Dekker mist Nederland niet: 'Alleen het avg'tje'",
+    "normalized": "noorse dartssensatie cor dekker mist nederland niet alleen het avg tje",
+    "link": "https://www.nu.nl/darts/6421114/noorse-dartssensatie-cor-dekker-mist-nederland-niet-alleen-het-avgtje.html",
+    "samenvatting": "Cor Dekker zorgde zondag opnieuw voor een sensatie op het WK darts door Kevin Doets te verslaan. Dat deed Dekker als Noor, ook al is hij in Nederland geboren. \"Wat ik mis van Nederland? Alleen het avg'tje.\"",
     "datum": "2026-12-27T18:08:27.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/lkqx31tasdag_sqr256/427/0/3196/3196/wk-sensatie-cor-dekker-mist-nederland-niet-vorig-jaar-werd-ik-nog-uitgefloten.jpg"
+    "foto": "https://images.nu.nl/m/lkqx31tasdag_sqr256/427/0/3196/3196/noorse-dartssensatie-cor-dekker-mist-nederland-niet-alleen-het-avgtje.jpg"
    },
    {
     "titel": "Femke Kok boos op zichzelf na 'stomme' fout: 'Had dit gezeik liever niet gehad'",
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-26T19:36:09.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/i3hxggvaywhx_sqr256/177/0/1200/1200/liverpool-lijdt-duur-puntenverlies-bij-hull-city-donnarumma-blundert-weer-bij-city.jpg"
-   },
-   {
-    "titel": "Ongeslagen reeks Van der Poel had in Gavere kunnen eindigen: 'Vond dat Nys de beste was'",
-    "normalized": "ongeslagen reeks van der poel had in gavere kunnen eindigen vond dat nys de beste was",
-    "link": "https://nos.nl/l/2645441",
-    "samenvatting": "Is Mathieu van der Poel dan tóch te kloppen in het veld? Wie hem in Gavere op Tweede Kerstdag tot de laatste ronde zag knokken met Thibau Nys, zal denken van wel. Bijna vier jaar geleden werd de achtvoudig wereldkampioen voor het laatst op waarde verslagen door Wout van Aert. Daarna stond hij maar é",
-    "datum": "2026-12-26T19:35:24.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/C/a/R/3/y/uRThPyq4hWXQUtiuy4EN4xrUeXWPi1PtFksw9iq/395x197x3904x2196-1024x576.webp"
    }
   ],
   "cultuur": [
@@ -1910,6 +1910,24 @@
   ],
   "zeeland": [
    {
+    "titel": "Femke Kok vol ongeloof na diskwalificatie: ‘Echt stom van mezelf, ik was heel chagrijnig’",
+    "normalized": "femke kok vol ongeloof na diskwalificatie echt stom van mezelf ik was heel chagrijnig",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX2JUbkw0Z0JvQllScEFMTDB6M093N0dUaWZreHZ1czd5WUhRME1NQV9mSGVBOVE5TjdLSzAwVGxIcDMxbHZ6akt5NEt3Ym1HSTI3Zmg4SWtPcXJuaVl5RmZRUWVnTWpnTDZGLTRiY1pMb2NPQWV2Y3lkN2dPcVdENk9Vc1hzVGVIYzVoSENjcUJnQlE2UW16Q3ZYeFg5YXRBUE40YzI5dG9fQnR3ZElnR25leHBEZ0xOZXJuNm01TVA1UQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-27T17:25:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Benzineprijs in Nederland stijgt dit jaar met bijna 11 procent",
+    "normalized": "benzineprijs in nederland stijgt dit jaar met bijna 11 procent",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2VCOWRhemVwVTg3WHltRGVIeV83ZzVFY3ZtN1ZhbDM4SWVIUEhiYXRyMjdFdjlfN0ZyNnJsRzhCVVJrZHo2SWNSMDZMTE02cEVmdFdDN01WNlJmWVZLTkhEUmxCX19HVVQ1MTJYbXFCMjJkSFN2Y2Z3aENfOVZmbWItXzJGRW82X3U3TUNEbTFjeVB0NXFoSEZEUQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-27T15:42:22.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Noor Dekker wint wederom de Kerstloop in Dishoek, Danny Huibregtse blijft Peter Biewenga net voor",
     "normalized": "noor dekker wint wederom de kerstloop in dishoek danny huibregtse blijft peter biewenga net voor",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTzBUZU1YWlZaUnZRSWFsVzRFN3E4YkYwS0QtUTRjTHJUWFN2cTFiU0NDRktNLTlaMEpQUVh5U2pabzYwSGpkWllZQ1p0YnlER3lyV0QycU5zSXJ5eGkwcG1UeEJyYTU1eVVnVzJjb050UTBKYmJkWVpXeGQyS0lNM0NreUktZTRtTVRkUldwbVFtbDhabnIwc25FcVZWb1EtQVhKOGJNVTJkUFlYOUdRWENnNzFyb3kzZVB3MlZFYkpZUFUzU0lwcHBiMUQ3OTN5bjJPcG83eEV6dw?oc=5",
@@ -1942,15 +1960,6 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdXpSYnNGUDhzQUhpZm13X1M5b0RZQlE5cl9MNi1JOHRfYm5LeUVyLW1UNWFYZjcwUkx6TVdlUlllUmFmSzFoQUVvT1A1VWYxZXlJQTNNdTBGRDkxeWVDS1hnNTRaS0VQYnZJUWNteTdCTkZOeVZkYWxGdk1ITjdXUzhLTl9YWWNTcHBEWXZOU0wwd0F4ektv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-27T12:53:09.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Zeelicht slaat de vleugels uit en strijkt neer in Vlissingen",
-    "normalized": "zeelicht slaat de vleugels uit en strijkt neer in vlissingen",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmQtTjBpaVYtcVFmaDdMQzg0S0ZuN0NRamFTdHpOZGt1d2xfeFU4T1o5OEdzc2E4RHJmVkg3dkRmdl9Kb2w2VzctWkZ1NW5FMzdnMWJIVy1mOWtJd0ota1JuWWMyVHhiRGJGVk1FYzFuQ0ZuSHlEaV9JbjRQQmQtUjVObjNDMHhuQ2YtaGY4ZnViakZ4QVBOOTNzV0ZQSGs4cnNKTUl5LTRUZm8?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-27T12:26:59.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObWJIcy1KeWNGdm1LZEcyZHlxRlJVd2RXMC1OUzlPRm5HN1lkd0RKa0NxcEV3V1JpeGo2MUM3SklZcXIxZ212dTc3LUFMcUFkSnhnYkZhZlRteUF0RENuYUJYZWFqdWt6YUx4R2VEYU1Ca3NhS29zUnNJOXcwNkRlZnhuTUFJdndJdkRjLXBSalF2QWFsc2U4RHBIUWtVQkNydzM0cExyQzc1cDlmdllN?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T14:44:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Eenzijdig ongeval op A58 leidt tot korte file, kapot bord en gewonde; hond ongedeerd uit auto",
-    "normalized": "eenzijdig ongeval op a58 leidt tot korte file kapot bord en gewonde hond ongedeerd uit auto",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb1VpRmlnYW9CNlRLeUdXMU5Xa2IyUXRLaEFRNHVpeFVaMmNETkN2MGdnVUkyWXVOdGpNWkdTYkg5aDFaOWplZVZjaVNBOWNQOGczOGp2VlJIZ0JXRlBuV21WRnMzZEZYUFlXU0ZfRW0yZ2JoMHozN1NGOFN1SW93NE5UVmZfVHV4bEF1cmpTX3RybzdZc2w3eWlyeTlkQ1JIOHF5Y0lFQ2dOcUtFS2hLRGZ4TGc5TS15Q01GT2RhV3ZJN3o3QXk0M0JZNTNhSVVHR0E?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-26T14:33:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3214,11 +3214,11 @@
     "foto": ""
    },
    {
-    "titel": "Roosendaal gaat zaterdagmarkt op de Nieuwe Markt een jaar lang op twee proefplekken uitproberen",
-    "normalized": "roosendaal gaat zaterdagmarkt op de nieuwe markt een jaar lang op twee proefplekken uitproberen",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWjRMMUdRVjJxcndJeFFUelcwUEw1SEZpVzUzVkJTcW5vOEI3a2ZDYnJQUjhMT3lpVVVRanZWenVJQjlBTzFYeko1Tkc2LUFmNlpER3M0aDZZYUdUY1h2cFAxOGF3a3pURE9XZ29zbzVWNVNsaVM5R0VQUV9oaDBVSVdNTWtqNnNtY3d6MU5jOGlnQmZTV3NUcnJDR0JhU3ZWVmNMTC0tUmV5SVFzUkFOSGRHR3FDOC1ZSkpXd2s2bmRJbGNVMUNUUjRJUDFoemFKUlpOdnV5TGo?oc=5",
+    "titel": "Jeugdraad Essen organiseert spelletjesnamiddag in Spiegeltent ten voordele van De Warmste Week",
+    "normalized": "jeugdraad essen organiseert spelletjesnamiddag in spiegeltent ten voordele van de warmste week",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUEN1dGlXdjJsS19GVkEtQjk4VGNreVNfc3BFcHA4bWoybGNNQUcyTENKTkxrWU43c3ZkUDlCTFJHckZ1NE4tbUVJVWsydklWZ0NUQWN5clhaUG9UbTlHZTdJcFJpM2JoTzZycU5lTEhWZmxFak84Ynk1YzRXQmZjclVsVW90a1dhMHMybHpZTElBdWpabEk3Y2M1ZjhFTW1QRXRvOXVOOWxvQldUVHZ6Y2phdks2LVlhR1g2ME1OUkVYMTBHZGdQT2tkVTQwUQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-23T16:54:00.000Z",
+    "datum": "2026-12-23T20:00:03.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
