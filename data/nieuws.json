@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-27T16:14:13.149Z",
+ "gegenereerd": "2026-12-27T16:39:45.111Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Vrouw (20) aangehouden na inrijden op voetgangers in Eindhoven, twee gewonden",
+    "normalized": "vrouw 20 aangehouden na inrijden op voetgangers in eindhoven twee gewonden",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5672751/vrouw-eindhoven-inrijden-stadhuisplein",
+    "samenvatting": "Twee mensen zijn in de nacht van zaterdag op zondag gewond geraakt nadat een 20-jarige vrouw met haar auto op voetgangers in het centrum van Eindhoven. Een derde persoon kon nog net op tijd wegspringen, zegt een politiewoordvoerder.",
+    "datum": "2026-12-27T16:36:43.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/27/ANP-480856974.jpg?itok=3R_Pq0_h&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Kustwacht redt twee kerstdagen op rij Belgen uit Zeeuws natuurgebied",
+    "normalized": "kustwacht redt twee kerstdagen op rij belgen uit zeeuws natuurgebied",
+    "link": "https://www.nu.nl/binnenland/6421111/kustwacht-redt-twee-kerstdagen-op-rij-belgen-uit-zeeuws-natuurgebied.html",
+    "samenvatting": "De Nederlandse kustwacht heeft op Eerste en Tweede Kerstdag wandelaars gered uit het Zeeuwse natuurgebied Verdronken Land van Saeftinghe. Door de invloed van het getij werden de wandelaars ingesloten door het water.",
+    "datum": "2026-12-27T16:18:10.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/i8jxoo0avl4s_sqr256/448/2/705/705/kustwacht-redt-twee-kerstdagen-op-rij-belgen-uit-zeeuws-natuurgebied.jpg"
+   },
    {
     "titel": "Meer dan twintig doden in Bolivia door overstromingen en extreme hitte",
     "normalized": "meer dan twintig doden in bolivia door overstromingen en extreme hitte",
@@ -29,15 +47,6 @@
     "datum": "2026-12-27T15:43:31.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=28034e7b-5eb5-4261-82d7-a9a5d3bce344"
-   },
-   {
-    "titel": "'Veel verantwoordelijkheid' voor Debicki bij klap in gezicht Pitt",
-    "normalized": "veel verantwoordelijkheid voor debicki bij klap in gezicht pitt",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672748/veel-verantwoordelijkheid-voor-debicki-bij-klap-gezicht-pitt",
-    "samenvatting": "Elizabeth Debicki voelde \"veel verantwoordelijkheid\" toen zij Brad Pitt in het gezicht moest slaan voor de nieuwe film The Further Mis-Adventures of Cliff Booth. Dat vertelt de actrice, die in de film de rol van Karen speelt, tegen Variety.",
-    "datum": "2026-12-27T15:37:54.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP271226091-1.jpg?itok=H2ob63Xa&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Emotioneel nieuwsbericht 538 over overlijden Jade Kops is radiomoment 2026",
@@ -103,10 +112,10 @@
     "foto": "https://images.cdn.nos.nl/7/S/w/T/Q/2/yepyjsuXCAL63kgAAWd2WNLuzgzARm6qZ6dK1R/0x330x1200x675-1024x576.webp"
    },
    {
-    "titel": "Geëmotioneerde Henk Blok is Radiomoment van het Jaar",
-    "normalized": "geemotioneerde henk blok is radiomoment van het jaar",
+    "titel": "Geëmotioneerde Henk Blok wint Radiomoment van het Jaar",
+    "normalized": "geemotioneerde henk blok wint radiomoment van het jaar",
     "link": "https://www.rtl.nl/boulevard/artikel/5672743/geemotioneerde-henk-blok-radiomoment-van-het-jaar",
-    "samenvatting": "Het bulletin waarin Radio 538-nieuwslezer Henk Blok het overlijden van socialmediapersoonlijkheid Jade Kops aankondigt, is verkozen tot het Radiomoment van het Jaar 2026. Dat werd zondag bekendgemaakt in het Omroep MAX-programma De Perstribune op NPO Radio 1.",
+    "samenvatting": "Het bulletin waarin Radio 538-nieuwslezer Henk Blok (59) het overlijden van socialmediapersoonlijkheid Jade Kops aankondigt, is verkozen tot het Radiomoment van het Jaar 2026. Dat werd zondag bekendgemaakt in het Omroep MAX-programma 'De Perstribune' op NPO Radio 1.",
     "datum": "2026-12-27T15:00:00.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP271226067-1.jpg?itok=8cS6LwEW&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
@@ -119,6 +128,15 @@
     "datum": "2026-12-27T14:57:14.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/27/ANP-578582390.jpg?itok=9KbVVZcF&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Femke Kok neemt revanche na diskwalificatie op NK sprint, Daleman leidt",
+    "normalized": "femke kok neemt revanche na diskwalificatie op nk sprint daleman leidt",
+    "link": "https://www.nu.nl/schaatsen/6421101/femke-kok-neemt-revanche-na-diskwalificatie-op-nk-sprint-daleman-leidt.html",
+    "samenvatting": "Femke Kok is zondag bij het NK sprint in Thialf gediskwalificeerd op de eerste 500 meter. De olympisch kampioene maakte bij de openingsafstand een tweede valse start en is meteen kansloos voor de titel. Kok won wel de 1.000 meter.",
+    "datum": "2026-12-27T14:49:17.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/lrtxl2maievw_sqr256/1009/239/3139/3139/femke-kok-neemt-revanche-na-diskwalificatie-op-nk-sprint-daleman-leidt.jpg"
    },
    {
     "titel": "Gert Verhulst kreeg bijna twee vuurpijlen in zijn oog door zoon Viktor",
@@ -142,7 +160,7 @@
     "titel": "Door de dikke rook op Borneo zingen de gibbons minder",
     "normalized": "door de dikke rook op borneo zingen de gibbons minder",
     "link": "https://nos.nl/l/2645506",
-    "samenvatting": "Het Indonesische deel van Borneo was een groot deel van dit jaar bedekt met een dikke laag rook. Door weerfenomeen El Niño werd de provincie Kalimantan getroffen door extreme droogte, die vanaf juli leidde tot uitzonderlijk veel grote bosbranden. Vanwege de giftige rook moesten op Borneo en in Malei",
+    "samenvatting": "Het Indonesische deel van Borneo was een groot deel van dit jaar bedekt met een dikke laag rook. Door weerfenomeen El Niño werd Kalimantan getroffen door extreme droogte, die vanaf juli leidde tot uitzonderlijk veel grote bosbranden. Vanwege de giftige rook moesten op Borneo en in Maleisië scholen e",
     "datum": "2026-12-27T14:36:31.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/3/3/K/g/m/B/Z1qWr1WZFU5nTB6vt8AY3P9BreSwwfaqnajhUhZ/8x206x3984x2241-1024x576.webp"
@@ -254,27 +272,18 @@
     "datum": "2026-12-27T13:21:55.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP271226077-1.jpg?itok=BfM979E3&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Doden bij Russische luchtaanvallen, ook drones in buurlanden Oekraïne",
-    "normalized": "doden bij russische luchtaanvallen ook drones in buurlanden oekraine",
-    "link": "https://nos.nl/l/2645497",
-    "samenvatting": "Bij Russische luchtaanvallen zijn in Oekraïne zeker tien mensen gedood, zeggen de autoriteiten. In de regio Donetsk, die dicht bij de frontlinie in het zuidoosten ligt, kwamen vier mensen om door inslagen in twee appartementencomplexen. Nog eens vier mensen stierven bij Russische aanvallen in Charki",
-    "datum": "2026-12-27T13:19:58.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/N/X/d/t/g/Jy3F7BkEazXJhAqAaqrye5nthyJB4GobEgwst5/200x216x1792x1008-1024x576.webp"
-   },
-   {
-    "titel": "Minstens 21 doden na verdrukking bij concert van rapper Tiakola in Kameroen",
-    "normalized": "minstens 21 doden na verdrukking bij concert van rapper tiakola in kameroen",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672730/dodental-loopt-op-na-verdrukking-bij-concert-kameroen",
-    "samenvatting": "Het dodental na verdrukking bij een concert in Kameroen is opgelopen naar zeker 21. De Frans-Congolese rapper Tiakola (27) gaf in de hoofdstad Yaoundé een optreden, waarbij meer mensen zouden zijn komen opdagen dan dat er plek voor was.",
-    "datum": "2026-12-27T13:14:24.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/27/ANP-561628780.jpg?itok=5MUn-6gQ&amp;offsetX=0&amp;offsetY=4&amp;cropWidth=1998&amp;cropHeight=1124&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Kustwacht redt twee kerstdagen op rij Belgen uit Zeeuws natuurgebied",
+    "normalized": "kustwacht redt twee kerstdagen op rij belgen uit zeeuws natuurgebied",
+    "link": "https://www.nu.nl/binnenland/6421111/kustwacht-redt-twee-kerstdagen-op-rij-belgen-uit-zeeuws-natuurgebied.html",
+    "samenvatting": "De Nederlandse kustwacht heeft op Eerste en Tweede Kerstdag wandelaars gered uit het Zeeuwse natuurgebied Verdronken Land van Saeftinghe. Door de invloed van het getij werden de wandelaars ingesloten door het water.",
+    "datum": "2026-12-27T16:18:10.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/i8jxoo0avl4s_sqr256/448/2/705/705/kustwacht-redt-twee-kerstdagen-op-rij-belgen-uit-zeeuws-natuurgebied.jpg"
+   },
    {
     "titel": "Vrouw vast na inrijden op mensen in centrum van Eindhoven",
     "normalized": "vrouw vast na inrijden op mensen in centrum van eindhoven",
@@ -535,15 +544,6 @@
     "datum": "2026-12-26T07:40:45.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/xqnxch9aa9fz_sqr256/882/0/5504/5504/vier-gewonden-bij-steekpartij-in-woning-in-den-haag-verdachte-aangehouden.jpg"
-   },
-   {
-    "titel": "Wekdienst 26/12: Protesten in Israël • Tweede kerstdag",
-    "normalized": "wekdienst 26 12 protesten in israel tweede kerstdag",
-    "link": "https://nos.nl/l/2645373",
-    "samenvatting": "Goedemorgen op deze tweede kerstdag! In Israël worden opnieuw protesten verwacht en Rijkswaterstaat waarschuwt voor drukte richting meubelboulevards, tuincentra en fashion outlets. Eerst het weer: Vandaag is het overwegend bewolkt en valt er soms motregen. Het wordt maximaal 12 graden bij een matige",
-    "datum": "2026-12-26T06:35:34.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/B/W/s/v/6/oEbifqUgiuJ23RpKRRFnUaBWxv6unBHMKTxFL7C/0x0x1920x1080-1024x576.webp"
    }
   ],
   "buitenland": [
@@ -578,7 +578,7 @@
     "titel": "Door de dikke rook op Borneo zingen de gibbons minder",
     "normalized": "door de dikke rook op borneo zingen de gibbons minder",
     "link": "https://nos.nl/l/2645506",
-    "samenvatting": "Het Indonesische deel van Borneo was een groot deel van dit jaar bedekt met een dikke laag rook. Door weerfenomeen El Niño werd de provincie Kalimantan getroffen door extreme droogte, die vanaf juli leidde tot uitzonderlijk veel grote bosbranden. Vanwege de giftige rook moesten op Borneo en in Malei",
+    "samenvatting": "Het Indonesische deel van Borneo was een groot deel van dit jaar bedekt met een dikke laag rook. Door weerfenomeen El Niño werd Kalimantan getroffen door extreme droogte, die vanaf juli leidde tot uitzonderlijk veel grote bosbranden. Vanwege de giftige rook moesten op Borneo en in Maleisië scholen e",
     "datum": "2026-12-27T14:36:31.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/3/3/K/g/m/B/Z1qWr1WZFU5nTB6vt8AY3P9BreSwwfaqnajhUhZ/8x206x3984x2241-1024x576.webp"
@@ -1274,6 +1274,15 @@
   ],
   "sport": [
    {
+    "titel": "Liveblog | Premier League | United speelt belangrijk duel in strijd tegen degradatie",
+    "normalized": "liveblog premier league united speelt belangrijk duel in strijd tegen degradatie",
+    "link": "https://www.nu.nl/voetbal/6421110/premier-league-united-speelt-belangrijk-duel-in-strijd-tegen-degradatie.html",
+    "samenvatting": "Manchester United staat sinds de vorige speelronde laatste in de Premier League. De ploeg van coach Mauricio Pochettino hoopt tegen Nottingham Forest uit de degradatiezone te klimmen. Bekijk hier de tussenstand.",
+    "datum": "2026-12-27T16:23:45.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/dzzx3fqa7nty_sqr256/1142/0/3959/3959/premier-league-united-speelt-belangrijk-duel-in-strijd-tegen-degradatie.jpg"
+   },
+   {
     "titel": "Ondanks schoenprobleem is Van Aert na twee jaar weer klasse apart in Namen",
     "normalized": "ondanks schoenprobleem is van aert na twee jaar weer klasse apart in namen",
     "link": "https://nos.nl/l/2645520",
@@ -1319,19 +1328,19 @@
     "foto": "https://images.nu.nl/m/bzwxgx6aj4a3_sqr256/560/0/3780/3780/van-aert-boekt-fraaie-eerste-zege-van-veldritseizoen-ondanks-val-en-schoenwissel.jpg"
    },
    {
-    "titel": "Femke Kok gediskwalificeerd bij NK sprint na tweede valse start",
-    "normalized": "femke kok gediskwalificeerd bij nk sprint na tweede valse start",
-    "link": "https://www.nu.nl/schaatsen/6421101/femke-kok-gediskwalificeerd-bij-nk-sprint-na-tweede-valse-start.html",
-    "samenvatting": "Femke Kok is zondag bij het NK sprint in Thialf gediskwalificeerd op de eerste 500 meter. De olympisch kampioene maakte bij de openingsafstand een tweede valse start en is meteen kansloos voor de nationale sprinttitel.",
+    "titel": "Femke Kok neemt revanche na diskwalificatie op NK sprint, Daleman leidt",
+    "normalized": "femke kok neemt revanche na diskwalificatie op nk sprint daleman leidt",
+    "link": "https://www.nu.nl/schaatsen/6421101/femke-kok-neemt-revanche-na-diskwalificatie-op-nk-sprint-daleman-leidt.html",
+    "samenvatting": "Femke Kok is zondag bij het NK sprint in Thialf gediskwalificeerd op de eerste 500 meter. De olympisch kampioene maakte bij de openingsafstand een tweede valse start en is meteen kansloos voor de titel. Kok won wel de 1.000 meter.",
     "datum": "2026-12-27T14:49:17.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/lrtxl2maievw_sqr256/1009/239/3139/3139/femke-kok-gediskwalificeerd-bij-nk-sprint-na-tweede-valse-start.jpg"
+    "foto": "https://images.nu.nl/m/lrtxl2maievw_sqr256/1009/239/3139/3139/femke-kok-neemt-revanche-na-diskwalificatie-op-nk-sprint-daleman-leidt.jpg"
    },
    {
-    "titel": "Kok gediskwalificeerd op NK sprint na valse starts, weer geen Nederlandse titel",
-    "normalized": "kok gediskwalificeerd op nk sprint na valse starts weer geen nederlandse titel",
+    "titel": "Kok gediskwalificeerd op NK sprint na valse starts, Daleman hard op weg naar titel",
+    "normalized": "kok gediskwalificeerd op nk sprint na valse starts daleman hard op weg naar titel",
     "link": "https://nos.nl/l/2645508",
-    "samenvatting": "Femke Kok is gediskwalificeerd tijdens de OK Nederlandse kampioenschappen sprint. De olympisch kampioen op de 500 meter startte op die afstand twee keer vals. De eerste 500 meter werd gewonnen door Angel Daleman in een persoonlijk record (37,12). De 19-jarige schaatsster is het hele seizoen al in go",
+    "samenvatting": "Femke Kok is gediskwalificeerd tijdens de OK Nederlandse kampioenschappen sprint. De olympisch kampioen op de 500 meter startte op die afstand twee keer vals. Na twee afstanden lijkt Angel Daleman nu op weg naar de Nederlandse sprinttitel. Zij heeft met haar winst op de 500 meter en een tweede plek ",
     "datum": "2026-12-27T14:48:34.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/C/L/J/9/V/CeEuiLeNWYFBJM5hSfvWyXaxAVRpgdgnZ54WHtF/682x231x3264x1836-1024x576.webp"
@@ -1340,7 +1349,7 @@
     "titel": "Doets verrassend onderuit op WK darts, Wattimena voor het eerst naar achtste finales",
     "normalized": "doets verrassend onderuit op wk darts wattimena voor het eerst naar achtste finales",
     "link": "https://nos.nl/l/2645504",
-    "samenvatting": "Kevin Doets is verrassend uitgeschakeld op het WK darts. Hij verloor in de derde ronde met 4-1 van de in Nederland geboren Noor Cor Dekker. Doets was als zeventiende geplaatst voor het toernooi en haalde de laatste twee jaren de achtste finales. Bovendien haalde hij de laatste twee majors voor het W",
+    "samenvatting": "Kevin Doets is verrassend uitgeschakeld bij het WK darts in Londen. Hij verloor in de derde ronde met 4-1 van de in Nederland geboren Noor Cor Dekker. Doets was als zeventiende geplaatst en haalde de laatste twee jaar de achtste finales. Bovendien haalde hij de laatste twee majors voor het WK respec",
     "datum": "2026-12-27T14:07:50.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/9/H/m/S/A/1z8cHDbAfxrSk8yKHrR8PQkH9h3iTcT2XXBckdi/1131x72x1136x639-1024x576.webp"
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-26T15:21:04.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/A/Q/u/v/6/C5ov4y6UeSJJEf5VRg8LQnT3iQypQTTMVfRvhdu/8x261x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Casasola domineert wereldbekerveldrit in Gavere van start tot finish",
-    "normalized": "casasola domineert wereldbekerveldrit in gavere van start tot finish",
-    "link": "https://nos.nl/l/2645407",
-    "samenvatting": "Sara Casasola heeft met groot machtsvertoon de wereldbekerveldrit in Gavere op haar naam geschreven. De Italiaanse reed vrijwel van start tot finish alleen en duldde geen enkele concurrent in haar spoor. Zoe Bäckstedt werd op anderhalve minuut (!) tweede. Zij verwees Lucinda Brand, de winnares van v",
-    "datum": "2026-12-26T13:41:07.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/5/s/o/k/a/2rpumcYp5vqXAmbrTZcNaTNAjeBqVVJGoLx5RZj/985x9x2816x1584-1024x576.webp"
    }
   ],
   "cultuur": [
@@ -1919,15 +1919,6 @@
     "foto": ""
    },
    {
-    "titel": "Bram uit Koewacht heeft een heel bijzondere auto, waarmee hij zelfs op de website van Suzuki staat",
-    "normalized": "bram uit koewacht heeft een heel bijzondere auto waarmee hij zelfs op de website van suzuki staat",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR1ctc3B0MGtzMUVxTTFSMXI5M05ER09mQm4wa0o0dWh1M2NlX3NUeGdpanJpZHZ3RVBRc2tGdUxVVnVtYXdhQTZEdnlFbkF6X0N4YXBCWE5FczRzdzNBNVhwZklLWkp6N0Qtb0JzM3Bkd2VzWFg4dFVJMm5aUWpmeVRrTEIyTzVsMGZUenZ1eWQ2RGJna1FacW5JUXhUaFZlM2FibVUyeGpmU3BjVHZRQkRFUEM2TnpRRFZvWFotZTdHRDBOVEJpVUFRbG9jeS1peHc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-27T14:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "‘Je hept mn moeders fietstas gestolen’: hoe Eline als een detective met briefjes van haar dochtertje (7) een ‘rovershol’ opspoort",
     "normalized": "je hept mn moeders fietstas gestolen hoe eline als een detective met briefjes van haar dochtertje 7 een rovershol opspoort",
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQkJmU29DMW96cmhsdDFjS2IxZHpGVGpiY0xfZW1SUkhwNzZSLV9Yby0ySmszUkstdGJfb3ZMOUlKUFN0UlhwNUVaUjcxYkdvbkJqNnlkVFc0eHkyZ3dRWFBYQlVKblpOeWEtR3JDUUg2bUVIWHo2cUJ4RUFCVGdBRmNCUTlHQlBQNU1RWEc5VkdKRm0yQjZEdVN6ZlpyblJYT3pXZTIwUkZaUWYtdW9jZV9CaUFyM0tSRnk0NldOTXdlRXN1ZFFGeDF0cjJSWmdWQnl3eER2M2RPZEhHNUtPeHd4TTdBOFZyRVZuZWtBUUNNVzRiT3c?oc=5",
@@ -1951,6 +1942,15 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdXpSYnNGUDhzQUhpZm13X1M5b0RZQlE5cl9MNi1JOHRfYm5LeUVyLW1UNWFYZjcwUkx6TVdlUlllUmFmSzFoQUVvT1A1VWYxZXlJQTNNdTBGRDkxeWVDS1hnNTRaS0VQYnZJUWNteTdCTkZOeVZkYWxGdk1ITjdXUzhLTl9YWWNTcHBEWXZOU0wwd0F4ektv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-27T12:53:09.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Els uit B&amp;B vol liefde emigreert en opent eigen bed and breakfast: ‘Dromen hebben geen leeftijd’",
+    "normalized": "els uit b amp b vol liefde emigreert en opent eigen bed and breakfast dromen hebben geen leeftijd",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY051MEFrZU5GY0ZHZUNDSXJZVUNkX3RQbXBBTU1tZGNoeFlwZUIyMFREcUZ3Qk1zUFN4NmYxcm5qVWVDMERRMFYzYnYzTllxdmMzLUl5em9pMW51UkpaMUotU2FPMExQSk1PYjRyMl83RTBOTWdjX010ZU1Sa1g2X2gxYkhPeHRkVWpZRURtUXFhMU9HckFaUlNqUGxkRW5XLUl0M3l3VUZpT1cxNmF3bUJRNXNiUmJ3cWJOMFVQY2dVU1lQYl9ndA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-27T12:23:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2036,15 +2036,6 @@
     "foto": ""
    },
    {
-    "titel": "Inbeller Top 2000 laat hakenkruis zien, NPO licht politie in",
-    "normalized": "inbeller top 2000 laat hakenkruis zien npo licht politie in",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1pQYktmNFBGQ0hlUGc0TE11NjhjaXRUTldqUUJOQ0ZtODlncnJycmpVOTcySS1PU0hlZ0o2ZGV1TDhjb01vcnl5cm1ObFQwTGV2NHN6NXc1TVd0NnhKNGdVQjBibjVmLW5KZkNVb0p4WlBEWjVldHdBdTdRcTJYajVBSWtvc2hlbHllb0E2MGh6QlpMeG5Z?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-26T22:00:44.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Zeeuwse divisionisten treffen de talenten van NAC, Sparta en Willem II op de Borsele Sloepoort Cup",
     "normalized": "zeeuwse divisionisten treffen de talenten van nac sparta en willem ii op de borsele sloepoort cup",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQkI3WHVYaWc5ell1WUlqeW5nOFJvdFctU3ZjaGF2ZzFBajVyWk12bTJmVFhSRXJURDdrVXpTNS0ydUtzaFEtYk11U1FrbEFSUHV1SlExeFNmNVZRTzNGWWJiY3pKSE5fRzhydTAtRDZRb2VuckpQeThHblVQU2dUNTBTT0VGbE9VUlVzWXJPaE1xVkx5TXhlZXZLMWRWWTY1LVQyMkJLSDJaVGJDRG52QUk3X241WTVwOVhXVllfZUYwbEVjSXhNT25MZ2NidFNpcHM1TmVmT3o?oc=5",
@@ -2086,6 +2077,15 @@
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeENTaUhaTWdHRG1CWHhBemVoVlhTTGc2aWU4R2JMWUJtSUgtQlRMRXdLNTNta3B2MTZWeTU4eHdsbFVNU2c2Znl5S0JSZTJFTE0tWGNQTWFaWjBOYllCbWVrcjU0T1JjelRTVzFRSEV2clVWMmlDTnVTa0dkNzB5X2Y2Q1N6VDRybFhZaVVB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T20:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Ziekenhuizen zetten patiënten in als drukmiddel: kan het jaarlijkse zorggevecht anders?",
+    "normalized": "ziekenhuizen zetten patienten in als drukmiddel kan het jaarlijkse zorggevecht anders",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOTNOeDFQYkRMS0x1c3FlalVVWl9aOW1GbVNtVFlGSVhyRDNsRDR5cEhHT0p6d1BkLUlEWDNPdTBtVzcxd2pqMHZzTTBjTHVVSERtcWNxSDNwRUIxWlU3bE4tUy12T0RNRVJnc1g4amhQbkh5czFrM2Y4djBUZnVYbUY4VVZQUlZuaTNJNkpOSWxfTjZBbm5oY3ZOeGpRTEJMdnpiMG42QkFaYWtoRjZCaEIyVmNyMnROV2dKalJmbktQQnM?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-26T19:04:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2155,7 +2155,7 @@
    {
     "titel": "Dierenambulance Zeeland neemt nieuw onderkomen in Goes in gebruik na feestelijke opening",
     "normalized": "dierenambulance zeeland neemt nieuw onderkomen in goes in gebruik na feestelijke opening",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSklqTV9fNmN0QUhQVzRjZ0hLV204ZlJrdWU0VVhiaXZqajhoTmoxNDZtVHNHU0RRNHFudTMtLVpPWXRQbUxuUjlPd1BuV1VZRHdvSFNmTGhhMm03bHRFbTIzUmhRVTNmOWc1NmNLaU15YW1yLUtzdlUxUlFWZFo0dERHWkwwYzU2RTAtdFpoNnAzOTZHTmpLM3Axc3E1RjFfMGVrOUhnUUU2ZHlIamtmamp2TVVfSUJNTENRV0hJOHJQUFpnTnJJaU5n?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1NrVWlELWdIU3AwQVJNZmZ6LWxRdWd1aVE2aXFDMUFyeDRTN3pCSHc5XzFLbmdZaG5qYWxlY1NONGkzaUxGRTJRV0UwUy00WUFITG9PODJCMGF4R3RSVkNRUldrb0NkOGpEMXJhR0JRVW50V0ZtUC1oRGFReXRpdC02UGROejZIV0IwellCT1pScmNJZm9odld5LTZ2MTlRS0VrUHp2aWVscFU1TUphdjdoWFVfQzl5d0dpNWtCTQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T15:33:14.000Z",
     "bron": "Google Nieuws",
@@ -2182,9 +2182,18 @@
   ],
   "brabant": [
    {
-    "titel": "Wisselvallige laatste week van het jaar en de temperatuur gaat omlaag",
-    "normalized": "wisselvallige laatste week van het jaar en de temperatuur gaat omlaag",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041045/wisselvallige-laatste-week-van-het-jaar-en-de-temperatuur-gaat-omlaag",
+    "titel": "Japanse fantasiewereld landt in Helmond: ‘Dit is een escape from reality’",
+    "normalized": "japanse fantasiewereld landt in helmond dit is een escape from reality",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041043/japanse-fantasiewereld-landt-in-helmond-dit-is-een-escape-from-reality",
+    "samenvatting": "Alsof je midden in Tokio staat: mangakunstwerken in duizend kleuren, hyperactieve deuntjes en Japans eten. De Cacaofabriek in Helmond was zondag the place to be voor liefhebbers van Japanse popcultuur tijdens Otakat. &ldquo;We injecteren een beetje plezier in deze grijze en grauwe wereld, dat is ech",
+    "datum": "2026-12-27T16:30:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzUwODgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0wOXNKNnpGWEhPdDRKa0V6a3g3TWxSV1FZcWlsa0tPSkFKaW9GUkszJTJGVVElM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
+   {
+    "titel": "Van zacht weer naar winterse buien: zo wordt de laatste week van het jaar",
+    "normalized": "van zacht weer naar winterse buien zo wordt de laatste week van het jaar",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041045/van-zacht-weer-naar-winterse-buien-zo-wordt-de-laatste-week-van-het-jaar",
     "samenvatting": "Het wordt een wisselvallige laatste week van het jaar. &#34;De week begint zacht, maar woensdag slaat het om en wordt het nat&#34;, vertelt weerman Johnny Willemsen van Weerplaza.&nbsp; &#xD;&#xA; De eerste dagen van de week blijft het nog aangenaam buiten. &#34;Het wordt de komende dagen rond de 10",
     "datum": "2026-12-27T15:41:00.000Z",
     "bron": "Omroep Brabant",
@@ -2396,15 +2405,6 @@
     "datum": "2026-12-26T15:37:08.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzQ4MzUtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1FVyUyQjFVOEdxTEJwc1BWVUI2dXQ5c2dqa0VuSXJONnZVUDIzVWtzeFRhVVUlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
-   },
-   {
-    "titel": "Mathieu van der Poel gaat over de kop, maar wint zijn 27ste veldrit op rij",
-    "normalized": "mathieu van der poel gaat over de kop maar wint zijn 27ste veldrit op rij",
-    "link": "https://www.omroepbrabant.nl/nieuws/6040999/mathieu-van-der-poel-gaat-over-de-kop-maar-wint-zijn-27ste-veldrit-op-rij",
-    "samenvatting": "Mathieu&nbsp;van der Poel heeft ook zijn derde veldrit van het seizoen gewonnen. De 31-jarige achtvoudig wereldkampioen was ondanks een val de snelste in de wereldbekerwedstrijd in het Belgische Gavere. De Belgische Europees kampioen Thibau Nys werd op elf seconden tweede, voor de Nederlander Tibor ",
-    "datum": "2026-12-26T15:14:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.34/cmV2aXNpb25zLzUwMzQ4NDAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1EYmJLJTJGendBMHolMkJnQmpQV3RBWlM5U3hjd2xpY2VadFdxVVZvZDZlRGZpUSUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
    }
   ],
   "borsele": [
@@ -2447,7 +2447,7 @@
    {
     "titel": "Zeeuwse divisionisten treffen de talenten van NAC, Sparta en Willem II op de Borsele Sloepoort Cup",
     "normalized": "zeeuwse divisionisten treffen de talenten van nac sparta en willem ii op de borsele sloepoort cup",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQkI3WHVYaWc5ell1WUlqeW5nOFJvdFctU3ZjaGF2ZzFBajVyWk12bTJmVFhSRXJURDdrVXpTNS0ydUtzaFEtYk11U1FrbEFSUHV1SlExeFNmNVZRTzNGWWJiY3pKSE5fRzhydTAtRDZRb2VuckpQeThHblVQU2dUNTBTT0VGbE9VUlVzWXJPaE1xVkx5TXhlZXZLMWRWWTY1LVQyMkJLSDJaVGJDRG52QUk3X241WTVwOVhXVllfZUYwbEVjSXhNT25MZ2NidFNpcHM1TmVmT3o?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS2ctbjBOcXJYYnByOW1NSFdSYWw2UDQyYVlYUUQzR1Uzd1FMcklFbXUxaldWS2FIR3Q4bDFmR0xCNWR2dE1SOXNCbURmaHZaaHFqUzd5NXUxSF96MmZ2QkdzblBXbkZFUTVOMTBLNFN0Rkhjd3ZQaXpJcmVzV1hDOU0tcE1IT1dkNTQ1cV9XTDFNRExFN2tYaFlSSVJPRURMMzdkbWp3UWUwaEVmZnRYcVhtSUY1T2xIbDI1eElaR2h0TmYzdFdyVTUyeHZidw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T21:49:20.000Z",
     "bron": "Google Nieuws",
@@ -2546,7 +2546,7 @@
    {
     "titel": "Openbare vuilnisbakken in Borsele gaan tijdelijk dicht rond jaarwisseling",
     "normalized": "openbare vuilnisbakken in borsele gaan tijdelijk dicht rond jaarwisseling",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0JnejNjVjYxQVVRczZzVU5qTEZqVkM2T01DZlJldVpYUXUwUi1YN2l3TDB6ZWEzNTlqY0JydTAwUVNDb3B6eTh6NTVoQkVqY1FaRDl6SmVqZ3hsMXJfc1VSZVdNa2lNSC1KZ19YendGREs0Tnh5OEVFbG14dDI4bmpyMmYyX0RwekNjMFVZMzBTVjVUQ0hHMTlVSnVWS1pSa2ZrNHhpZUVCQ1RERjl3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXVuQ2xuU3RicU5kU2thZ1NyS0FWcjBxbHo5NGV4bkpTUWJvOE9BQ2xrdVlnVGpOYzVINGdwWUxqMDVDQ3l1bC1SdUxYNVBucE9GR3RCUjJtdTZ6RHlkNVYwUUY2T2lyUkZqUXgwNTE4b0M4OTRIMnQxUzljNzRIRVVWZjQtTV9ObF9aVzN3REd5QXMtUXdVNEZ6QXR2ZlZTOG5PTk5KMlVEenRRb2c?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T13:35:24.000Z",
     "bron": "Google Nieuws",
@@ -2964,7 +2964,7 @@
    {
     "titel": "Mieke Stroop en haar vrijwilligers bezorgen Roosendaal een warme kerst met Een Andere Kerst",
     "normalized": "mieke stroop en haar vrijwilligers bezorgen roosendaal een warme kerst met een andere kerst",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFhydGk5UFhpUEdHVnN1U1pyVWI0dHdrclpLN2szN1F1bmszdEZ5eDNKc3BQbjJRQmhlRlRKTEtSeTR4RHBleUd4ZkZqWVBScl9velk0Y2lTS3JrcktFOXktamkwVkIzb04wRmhYMlJqRGpSV1JLSlFvMjV4enhHd1BhU0diRURfYjUyVzJHTVN0aFMwMWlRNEFyaTN5WUo4SndVU2luYXdsaS10dEF6a2JTT3hBaS1oZXBOZUU4MzVzOGhBUnVGMnZR?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQWhmaXU4V1JFZjR6ay1fX005NURuaEVLbjVaQmRNa2laQWZCcHBOUkNOMnFjRVFnbU9sV01LR045VVFDUHpxZkJDQVltd1VzOEUwYi1COGc5cnNJQlo5RkJSUzVObllKaXR0bEdDOVJwRlI3UFpiLTJSODg4RVFVU1dTay1fbVhKLWprS3lPb0w5VFJlUVB1clF0SmlyWXB6alpIUEtwbTlPV2ZKR0VJek96WkR2QnRkSEhmQUpxRlFqblBpeWMyODl2ZXI3NzRDblc4?oc=5",
     "samenvatting": "",
     "datum": "2026-12-27T14:48:59.000Z",
     "bron": "Google Nieuws",
@@ -2982,7 +2982,7 @@
    {
     "titel": "Heb jij Bello of Hureyra gezien? Deze twee huisdieren worden in Roosendaal vermist",
     "normalized": "heb jij bello of hureyra gezien deze twee huisdieren worden in roosendaal vermist",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZFNNSElBZzc5ckd6ZzdlR1VLeDc4SHJzdFhEeU5nOEpjRVp1RERBakZMMFZKNzAxaFZNb0N2VWVRV1RvVGZ3Wl9mYWg2WExNQ09XcVZaTmkxUWo0LWJLc25PUlVoeHNYUWd5QTdrZUJxRWd2QjRldGpoTzBCdnJkV2tLZm5VZjdobzV3X0x4TkFJWGpBRHBjTWpCbk5FM2J6ZmtVWjhlXzRIQVFrNnFvT09HRV8zNHhVZ29nQkx2ZnBvS3cz?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0x3S2h2T2V2Rk5ZVGVTN3U5RjJ2cm1vM0h0Ql9weGJDeTh1dk5yXy11VkROUzc5Z2xxXzNUYVRnV3ZvTjJqOC1xWURFeWdWejF5dDVsSHo1bWs1TFRHQjM4cFBRU2ZfcnpTaEpQRU5zeW9ZT2U3VlFyTHp5TlBqTVp2Zi1CY3ZGYmpzam0wbE1tUEljbWlqTUQyTE9WZjlZNmZ0SkRUc2VPS2ZlTG04TXZTbkU1RVJsNnhDUw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-27T10:10:48.000Z",
     "bron": "Google Nieuws",
