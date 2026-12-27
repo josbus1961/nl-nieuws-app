@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-27T07:19:00.413Z",
+ "gegenereerd": "2026-12-27T07:44:39.436Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Zeldzame uitgave The Hobbit levert ruim 6000 euro op",
+    "normalized": "zeldzame uitgave the hobbit levert ruim 6000 euro op",
+    "link": "https://www.rtl.nl/boulevard/artikel/5672700/zeldzame-uitgave-hobbit-levert-ruim-6000-euro-op",
+    "samenvatting": "Een zeldzaam exemplaar van The Hobbit van J.R.R. Tolkien is voor ruim 6000 euro onder de hamer gegaan bij een veiling. Het boek was eerder opgedoken tussen donaties aan een Oxfam-winkel in Londen.",
+    "datum": "2026-12-27T07:42:46.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP271226039-1.jpg?itok=ilv041ko&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Negen doden door verdrukking bij concert Franse rapper in Kameroen",
+    "normalized": "negen doden door verdrukking bij concert franse rapper in kameroen",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672698/franse-rapper-doden-verdrukking-concert",
+    "samenvatting": "Bij een concert van de Franse rapper Tiakola in de Kameroense hoofdstad Yaoundé zijn gisteravond zeker negen mensen om het leven gekomen door verdrukking. Dat meldt de staatsradio. Volgens een lijkschouwer van een ziekenhuis in de hoofdstad gaat het om negen jonge meisjes.",
+    "datum": "2026-12-27T07:30:32.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/27/ANP-579595429.jpg?itok=vywAyCNr&amp;offsetX=0&amp;offsetY=95&amp;cropWidth=1277&amp;cropHeight=718&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
    {
     "titel": "Baby June steelt de show in Gooische Vrouwen: 'Iedereen was verliefd'",
     "normalized": "baby june steelt de show in gooische vrouwen iedereen was verliefd",
@@ -13,8 +31,17 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/24/naast_1798118220.jpg?itok=3JqgPt64&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Studenten op zoek naar kamer twee keer zo vaak opgelicht",
-    "normalized": "studenten op zoek naar kamer twee keer zo vaak opgelicht",
+    "titel": "De Breij gaat meteen na oudejaarsconference op vakantie om reacties te ontlopen",
+    "normalized": "de breij gaat meteen na oudejaarsconference op vakantie om reacties te ontlopen",
+    "link": "https://www.nu.nl/entertainment/6421071/de-breij-gaat-meteen-na-oudejaarsconference-op-vakantie-om-reacties-te-ontlopen.html",
+    "samenvatting": "Claudia de Breij gaat meteen na de oudejaarsconference op vakantie. Zo wil ze onder meer de mogelijke reactiestorm van miljoenen kijkers ontvluchten. Verder vertelt ze in een interview met ANP waarom ze heeft gekozen de conference in Heerlen te doen.",
+    "datum": "2026-12-27T07:12:58.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/wqqxe74a8mt4_sqr256/1970/16/3763/3763/de-breij-gaat-meteen-na-oudejaarsconference-op-vakantie-om-reacties-te-ontlopen.jpg"
+   },
+   {
+    "titel": "Aantal slachtoffers fraude op huurmarkt verdubbeld door woningnood en AI-trucs",
+    "normalized": "aantal slachtoffers fraude op huurmarkt verdubbeld door woningnood en ai trucs",
     "link": "https://www.rtl.nl/nieuws/economie/artikel/5672386/kamerverhuurfraude-twee-jaar-tijd-verdubbeld",
     "samenvatting": "Het aantal meldingen van woning- en kamerverhuurfraude is in twee jaar tijd meer dan verdubbeld. Het gaat vooral om buitenlandse studenten en jongeren. Zij zijn een gewillige prooi en makkelijk te misleiden met behulp van AI.",
     "datum": "2026-12-27T07:10:11.000Z",
@@ -105,7 +132,7 @@
    {
     "titel": "Vince opgelicht bij zoektocht naar woning: verhuurfraude neemt toe",
     "normalized": "vince opgelicht bij zoektocht naar woning verhuurfraude neemt toe",
-    "link": "https://www.rtl.nl/nieuws/video/video/5679d0fc-a9ea-4fc0-be96-ab87c7292354/vince-opgelicht-bij-zoektocht-naar-woning",
+    "link": "https://www.rtl.nl/nieuws/binnenland/video/5679d0fc-a9ea-4fc0-be96-ab87c7292354/vince-opgelicht-bij-zoektocht-naar",
     "samenvatting": "Vince dacht een kamer te hebben gevonden, maar werd slachtoffer van verhuurfraude. Het aantal meldingen van woning- en kamerverhuurfraude is in twee jaar tijd meer dan verdubbeld: van 244 in 2024 naar 627 in 2026. Door de woningnood en AI wordt het voor oplichters steeds makkelijker om woningzoekers",
     "datum": "2026-12-27T05:22:01.000Z",
     "bron": "RTL Nieuws",
@@ -232,7 +259,7 @@
     "titel": "Israël bombardeert Gaza en Libanon, Hezbollah-kopstuk gedood",
     "normalized": "israel bombardeert gaza en libanon hezbollah kopstuk gedood",
     "link": "https://nos.nl/l/2645444",
-    "samenvatting": "Het Israëlische leger heeft vandaag zowel aanvallen op de Gazastrook uitgevoerd als iets ten zuiden van de Libanese hoofdstad Beiroet. In Gaza werden tien doden gemeld en in Libanon zou een kopstuk van de militaire tak van Hezbollah zijn geraakt. Er is echter nog veel onduidelijk over het bombardeme",
+    "samenvatting": "Het Israëlische leger heeft zowel aanvallen op de Gazastrook uitgevoerd als iets ten zuiden van de Libanese hoofdstad Beiroet. In Gaza werden tien doden gemeld en in Libanon zou een kopstuk van de militaire tak van Hezbollah zijn geraakt. Er is nog veel onduidelijk over het bombardement in Libanon e",
     "datum": "2026-12-26T20:43:12.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/7/5/C/k/8/m/Kw9uWTaxGGBXnMSrm6KaKtFEqLn8tCvJjr6RNd2/6x214x3232x1818-1024x576.webp"
@@ -245,33 +272,6 @@
     "datum": "2026-12-26T20:34:00.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP261226112-1.jpg?itok=yMgR-MDU&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Chevy Chase van Saturday Night Live herstelt van hartproblemen met medicinale wiet",
-    "normalized": "chevy chase van saturday night live herstelt van hartproblemen met medicinale wiet",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672680/chevy-chase-herstelt-weer-na-problemen-met-zijn-hart",
-    "samenvatting": "Acteur Chevy Chase (83) is herstellende van recente hartproblemen. Dat meldt zijn vrouw Jayni op Instagram. De komiek, bekend van 'Saturday Night Live' en 'National Lampoon', gebruikt op dit moment medicinale wiet, onder meer om zijn eetlust op te wekken. Het gebrek aan eetlust is volgens zijn vrouw",
-    "datum": "2026-12-26T20:02:23.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP261226110-1.jpg?itok=PIbJTfaR&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1024&amp;cropHeight=576&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Skiërs bedolven onder lawine in Zwitserse Alpen, man (33) overleeft het niet",
-    "normalized": "skiers bedolven onder lawine in zwitserse alpen man 33 overleeft het niet",
-    "link": "https://www.nu.nl/buitenland/6421063/skiers-bedolven-onder-lawine-in-zwitserse-alpen-man-33-overleeft-het-niet.html",
-    "samenvatting": "In de Zwitserse gemeente Evionnaz is vrijdag een 33-jarige man omgekomen bij een lawine. Een achttienjarige skiër raakte gewond, maar wist zichzelf uit de sneeuw te bevrijden. Hij is niet in levensgevaar, meldt de politie in het kanton Wallis.",
-    "datum": "2026-12-26T19:46:25.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/mfmxbvxaxr9n_sqr256/0/148/3869/3869/skiers-bedolven-onder-lawine-in-zwitserse-alpen-man-33-overleeft-het-niet.jpg"
-   },
-   {
-    "titel": "Een jaar van goud en verdriet voor de schaatszusjes Xandra en Michelle Velzeboer",
-    "normalized": "een jaar van goud en verdriet voor de schaatszusjes xandra en michelle velzeboer",
-    "link": "https://www.rtl.nl/boulevard/video/f28a425e-2de9-455b-8b40-99a686c311f0/een-jaar-van-goud-en-verdriet-voor-de-zusjes",
-    "samenvatting": "2026 was een bewogen sportjaar voor shorttrackzusjes Xandra (25) en Michelle (23) Velzeboer. Terwijl Xandra op de Olympische Winterspelen twee keer naar goud schaatste, viel de olympische droom van Michelle letterlijk en figuurlijk in duigen. Fatima Moreira de Melo (48) blikt terug op hun schaatssei",
-    "datum": "2026-12-26T19:10:31.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=f28a425e-2de9-455b-8b40-99a686c311f0"
    }
   ],
   "binnenland": [
@@ -294,13 +294,13 @@
     "foto": "https://images.cdn.nos.nl/7/2/1/5/Z/b/p2yVGo7NSVJwCV4HktA2cWuDLFYUfcERHqLumCG/0x0x1920x1080-1024x576.webp"
    },
    {
-    "titel": "Verdwijnt met vuurwerkverbod ook al het vuurwerk? 'Moeten niet naïef zijn'",
-    "normalized": "verdwijnt met vuurwerkverbod ook al het vuurwerk moeten niet naief zijn",
-    "link": "https://www.nu.nl/jaarwisseling/6419835/verdwijnt-met-vuurwerkverbod-ook-al-het-vuurwerk-moeten-niet-naief-zijn.html",
+    "titel": "Lokale vuurwerkshows en vuurkorven: gemeenten zoeken nieuwe nieuwjaarstradities",
+    "normalized": "lokale vuurwerkshows en vuurkorven gemeenten zoeken nieuwe nieuwjaarstradities",
+    "link": "https://www.nu.nl/jaarwisseling/6419835/lokale-vuurwerkshows-en-vuurkorven-gemeenten-zoeken-nieuwe-nieuwjaarstradities.html",
     "samenvatting": "Deze jaarwisseling is de eerste met een landelijk vuurwerkverbod. De hulpdiensten hopen dat het voor een rustigere Nieuwjaarsnacht zorgt. Gemeenten zoeken naar nieuwe tradities, zoals centrale vuurwerkshows of buurtfeesten.",
     "datum": "2026-12-27T05:00:46.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/il5xd0eaqemh_sqr256/503/0/4000/4000/verdwijnt-met-vuurwerkverbod-ook-al-het-vuurwerk-moeten-niet-naief-zijn.jpg"
+    "foto": "https://images.nu.nl/m/il5xd0eaqemh_sqr256/503/0/4000/4000/lokale-vuurwerkshows-en-vuurkorven-gemeenten-zoeken-nieuwe-nieuwjaarstradities.jpg"
    },
    {
     "titel": "Grote brand in botenloods van Fries jachtbedrijf",
@@ -623,7 +623,7 @@
     "titel": "Israël bombardeert Gaza en Libanon, Hezbollah-kopstuk gedood",
     "normalized": "israel bombardeert gaza en libanon hezbollah kopstuk gedood",
     "link": "https://nos.nl/l/2645444",
-    "samenvatting": "Het Israëlische leger heeft vandaag zowel aanvallen op de Gazastrook uitgevoerd als iets ten zuiden van de Libanese hoofdstad Beiroet. In Gaza werden tien doden gemeld en in Libanon zou een kopstuk van de militaire tak van Hezbollah zijn geraakt. Er is echter nog veel onduidelijk over het bombardeme",
+    "samenvatting": "Het Israëlische leger heeft zowel aanvallen op de Gazastrook uitgevoerd als iets ten zuiden van de Libanese hoofdstad Beiroet. In Gaza werden tien doden gemeld en in Libanon zou een kopstuk van de militaire tak van Hezbollah zijn geraakt. Er is nog veel onduidelijk over het bombardement in Libanon e",
     "datum": "2026-12-26T20:43:12.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/7/5/C/k/8/m/Kw9uWTaxGGBXnMSrm6KaKtFEqLn8tCvJjr6RNd2/6x214x3232x1818-1024x576.webp"
@@ -1011,13 +1011,13 @@
     "foto": "https://images.cdn.nos.nl/7/2/1/5/Z/b/p2yVGo7NSVJwCV4HktA2cWuDLFYUfcERHqLumCG/0x0x1920x1080-1024x576.webp"
    },
    {
-    "titel": "Veel kritiek op Malediven na verbod op niet-islamitische religieuze symbolen",
-    "normalized": "veel kritiek op malediven na verbod op niet islamitische religieuze symbolen",
-    "link": "https://www.nu.nl/economie/6421047/veel-kritiek-op-malediven-na-verbod-op-niet-islamitische-religieuze-symbolen.html",
-    "samenvatting": "De Malediven hebben zaterdag bekendgemaakt dat kerst- en nieuwjaarsvieringen in toeristische resorts doorgaan zoals gepland. Dat deed de regering na veel kritiek op een verbod op niet-islamitische religieuze symbolen en vieringen, waaronder kerstbomen, kerstmanpakken en bepaalde bijeenkomsten.",
+    "titel": "Malediven stelt toeristen gerust over kerstviering na verbod op kerstbomen",
+    "normalized": "malediven stelt toeristen gerust over kerstviering na verbod op kerstbomen",
+    "link": "https://www.nu.nl/economie/6421047/malediven-stelt-toeristen-gerust-over-kerstviering-na-verbod-op-kerstbomen.html",
+    "samenvatting": "De Malediven hebben zaterdag bekendgemaakt dat kerst- en nieuwjaarsvieringen doorgaan zoals gepland. Dat deed de regering na veel kritiek op een verbod op niet-islamitische religieuze symbolen en vieringen, waaronder kerstbomen, kerstmanpakken en bepaalde bijeenkomsten.",
     "datum": "2026-12-26T14:23:15.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ehixi6marf26_sqr256/866/0/3625/3625/veel-kritiek-op-malediven-na-verbod-op-niet-islamitische-religieuze-symbolen.jpg"
+    "foto": "https://images.nu.nl/m/ehixi6marf26_sqr256/866/0/3625/3625/malediven-stelt-toeristen-gerust-over-kerstviering-na-verbod-op-kerstbomen.jpg"
    },
    {
     "titel": "Overstappen naar een goedkopere zorgverzekering is niet altijd slim",
@@ -1274,13 +1274,13 @@
   ],
   "sport": [
    {
-    "titel": "De dartsavonturen van Arjan van der Giessen: 'Stond met Van Gerwen te janken'",
-    "normalized": "de dartsavonturen van arjan van der giessen stond met van gerwen te janken",
-    "link": "https://www.nu.nl/darts/6420648/de-dartsavonturen-van-arjan-van-der-giessen-stond-met-van-gerwen-te-janken.html",
+    "titel": "De dartsavonturen van Arjan van der Giessen: 'Ben er door beveiligers uitgegooid'",
+    "normalized": "de dartsavonturen van arjan van der giessen ben er door beveiligers uitgegooid",
+    "link": "https://www.nu.nl/darts/6420648/de-dartsavonturen-van-arjan-van-der-giessen-ben-er-door-beveiligers-uitgegooid.html",
     "samenvatting": "Van huilen met Michael van Gerwen tot herkend worden door Alex Ferguson: Arjan van der Giessen maakte als dartsverslaggever de gekste dingen mee. Tijdens zijn 30e WK op locatie neemt hij de tijd om erover te vertellen. \"Sir Alex Ferguson wist wie ik was.\"",
     "datum": "2026-12-27T06:00:30.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/30axyefauz7y_sqr256/39/0/1199/1199/de-dartsavonturen-van-arjan-van-der-giessen-stond-met-van-gerwen-te-janken.jpg"
+    "foto": "https://images.nu.nl/m/30axyefauz7y_sqr256/39/0/1199/1199/de-dartsavonturen-van-arjan-van-der-giessen-ben-er-door-beveiligers-uitgegooid.jpg"
    },
    {
     "titel": "Franse judobroers verrichten heldendaad door skiër uit lawine te redden",
@@ -2182,6 +2182,15 @@
   ],
   "brabant": [
    {
+    "titel": "René ziet een feloranje boomstam in het bos, Frans weet hoe dat komt",
+    "normalized": "rene ziet een feloranje boomstam in het bos frans weet hoe dat komt",
+    "link": "https://www.omroepbrabant.nl/nieuws/6040957/rene-ziet-een-feloranje-boomstam-in-het-bos-frans-weet-hoe-dat-komt",
+    "samenvatting": "Boswachter Frans Kapteijns deelt wekelijks zijn kennis van de natuur. Iedereen kan vragen insturen via stuifmail@omroepbrabant.nl . Dit keer besteedt Frans onder meer aandacht aan een slak met een vreemd slakkenhuisje, een paddenstoel die opkwam naast een plant in een bloempot in huis, een liggende ",
+    "datum": "2026-12-27T07:30:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.55/cmV2aXNpb25zLzUwMzQ1NzktMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1SODRTUG0lMkJIQmwlMkZmVVZtaUZmTWRaYnd0aE00ME5TdWtOdXBvUUxwOXVCQSUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
+   },
+   {
     "titel": "Woede over toeschouwers bij reanimatie: &#39;We zijn bezig een leven te redden&#39;",
     "normalized": "woede over toeschouwers bij reanimatie 39 we zijn bezig een leven te redden 39",
     "link": "https://www.omroepbrabant.nl/nieuws/6041012/woede-over-toeschouwers-bij-reanimatie-we-zijn-bezig-een-leven-te-redden",
@@ -2396,15 +2405,6 @@
     "datum": "2026-12-26T09:00:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.54/0.32/cmV2aXNpb25zLzUwMzIzNjMtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1MWUIlMkJCSWhQTDNnU1F4TEhwUUFucEE4R2k5RE9wRzVGZEtkbUYzUDBEJTJCTSUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
-   },
-   {
-    "titel": "Supportersvereniging PSV droomt van een rode &#39;Gelbe Wand&#39; in nieuw stadion",
-    "normalized": "supportersvereniging psv droomt van een rode 39 gelbe wand 39 in nieuw stadion",
-    "link": "https://www.omroepbrabant.nl/nieuws/6040976/supportersvereniging-psv-droomt-van-een-rode-gelbe-wand-in-nieuw-stadion",
-    "samenvatting": "Een rode muur van fanatieke supporters, zoals de beroemde Gelbe Wand (gele muur) van Borussia Dortmund. Daar droomt voorzitter Eric van den Bogaert van de supportersvereniging van PSV van, nu het Philips Stadion groter mag worden. Hij vindt de uitbreiding hard nodig, maar het commerciële belang mag ",
-    "datum": "2026-12-26T08:40:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjc3MDgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz11N1hOak02ZVJPQlI0SWM0OGRMWWZhTXpXeE9QVFJIUGlTUGZDdXUwTzAwJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    }
   ],
   "borsele": [
@@ -2652,6 +2652,15 @@
     "foto": ""
    },
    {
+    "titel": "Fietsster gewond bij aanrijding in Ovezande",
+    "normalized": "fietsster gewond bij aanrijding in ovezande",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmVOaVVmLWZ2OE12bDNRN0dRaHh6YndwY2EyTkZENUlZaTZTa0hiQ255bjJFUVEySS1wRmZjU0trQW5SUjdVdWpaaExQZzRSQkVnSHEzRU9BVGNSV0dReGpsbDBuX012WktIa3NESUhEU0JMWGtWMzNaZ2E4clpnckdfcHRJOVQycGhpdEdjT2pwZTlrYVRoeFd3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T07:58:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Groen licht voor vernieuwing Deltaweg",
     "normalized": "groen licht voor vernieuwing deltaweg",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQelhmY1N1bHVVSnFQQVd1T1ZxclpyVkJjbkVSVEVXRjMtRkplYWgzUjBqNVRMeW1ERWozYkhfMlJiVk4xS045OUlRanhFaXJFOWpHaXBDTW9WZ0g0OWdVTl92Vy1uNU5KeU01eTBsM1NjR0R4bWlSUEViYlBkNTk5VFBSS0NTemNxY3ZzcU5JemVmZw?oc=5",
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2hDeWtvQmxlMnZ2QUptQVlTV1RzMlg2VlpBenU5aVJVSXQ1QjJrTU80N2l4RDJTZjhPMS1VTloxRjZ1azBNWGN5ejU4a2NOOXdiSjlOcGtZdmNsLWZ6em5Sd1Atb01IMFJ6TkFkcEFLblBadXBHY0hmTnhwSFhrX2owOGNfS2VZSmZ6SS1DQi1jdk5zUE90OG9jMEN0QWd2Rm50VC1NQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-15T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Botsing tussen twee personenauto’s op de Havenweg",
-    "normalized": "botsing tussen twee personenauto s op de havenweg",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVdhOC1CaUtPNWZJSUltZ1lzMFpuT2tPaVE4U0pzS1NHOGRnVUZoWVdqekJEWDhHdHl2aEVaQVdSVjJyQ3JqT2pkQWwxZmVEc2FsVnI0SzBJOEtITE9GcFdNVEJ5U2w3MmZUTUVQOGpyMU9TZVJkQjRuMzFSWDY1QkNEVDgxRDU3b0JPTlE4QjhWaUlXSnVVWXNHZHB0d0JU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-15T07:07:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3034,15 +3034,6 @@
     "foto": ""
    },
    {
-    "titel": "Politie naar Burgerhoutsestraat in Roosendaal voor een melding",
-    "normalized": "politie naar burgerhoutsestraat in roosendaal voor een melding",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNkNSaGFIdlRzZnZ4bEtwYzVPOTM4b0pRZnU4Mm91MkY5YkxERHI2dHRtMkpjZXhVb2c0NElrcXNFak5mclFvdmptOUZWSS15MDdFWFR1MkRBclE5SnU3cnIzM3VwUmRUaUVyclIxRDlLOXlDVHZsSUdqN2FMa0JZbHdoaG9UcjI4cVRwQWJhMWt5M3BhMU1aZkMzakdyX2JjSHF4V3RSYw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-26T06:02:50.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Huis onbewoonbaar na brand: geen gewonden",
     "normalized": "huis onbewoonbaar na brand geen gewonden",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMFB6Zll1MFgxajJwd3VNdmV5dk1DNmpIWElOdEE0NXZ1eko4MllzMV92ekxWMjBjU05BMzgwQmVkWXpIa1l6ejhVVEg2ZXF2eEhTOFRwWHJoeFp1OFZXSWhIb1ZwbDhXNWhrR1FYZ2FUb2hSOUt1ekdoTG9IMXRSQzVJMjlTcVhsLUpxbVdR?oc=5",
@@ -3219,6 +3210,15 @@
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWjRMMUdRVjJxcndJeFFUelcwUEw1SEZpVzUzVkJTcW5vOEI3a2ZDYnJQUjhMT3lpVVVRanZWenVJQjlBTzFYeko1Tkc2LUFmNlpER3M0aDZZYUdUY1h2cFAxOGF3a3pURE9XZ29zbzVWNVNsaVM5R0VQUV9oaDBVSVdNTWtqNnNtY3d6MU5jOGlnQmZTV3NUcnJDR0JhU3ZWVmNMTC0tUmV5SVFzUkFOSGRHR3FDOC1ZSkpXd2s2bmRJbGNVMUNUUjRJUDFoemFKUlpOdnV5TGo?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T16:54:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "92 verlichte tractoren trekken door Essen tijdens kerstlichtstoet: Amelie Tilburghs wint publieksprijs",
+    "normalized": "92 verlichte tractoren trekken door essen tijdens kerstlichtstoet amelie tilburghs wint publieksprijs",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUFplSk1EM3JrSDUyT3lJd1JITG9aZENHdVhyeGV6cGNYOW5MR1lkLTBudWVaZ0Nod3U5blFlUWRkWkN0eDdybWFkVTlvRzBBaDBKclR6UnZjcXdla1cwak5wYWNUWXM3YTNwLXJrNXNMbzhGYkVDTHlxYU1HMlh1dXI5SVdmUGxUemNFTXBJeU94MDNUYldOZnBXQ1RLbDFjc09lUTNLa1Nhb3AzY1V6RmRTTDhXTHBUX0FUc1BGYUJKRnhDckVNNm84YUZtUDhxaEw2ZVhjaWxuSW5pZEVn?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T16:42:32.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
