@@ -1,8 +1,35 @@
 {
- "gegenereerd": "2026-12-27T19:12:41.724Z",
+ "gegenereerd": "2026-12-27T19:38:07.228Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Vijf nieuwkomers in het nieuws van 2026: wie leerden we dit jaar (beter) kennen?",
+    "normalized": "vijf nieuwkomers in het nieuws van 2026 wie leerden we dit jaar beter kennen",
+    "link": "https://nos.nl/l/2645551",
+    "samenvatting": "Van de nieuwe leider van Israël tot een terdoodveroordeelde en van de vriend van de premier tot een succesvol schrijfster en een olympisch kampioen. Vijf mensen die vorig jaar nog niet (zo) bekend waren en dit jaar prominent in het nieuws kwamen. Het is wel even wennen als je vriend premier wordt, v",
+    "datum": "2026-12-27T19:25:12.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/D/L/K/8/y/Bc3WVksFMHjR5poDxqfZ55qCtueHusy5wKzKbFc/43x33x1856x1044-1024x576.webp"
+   },
+   {
+    "titel": "Dochtertje van Karen Gillan leerde kruipen op filmset Jumanji",
+    "normalized": "dochtertje van karen gillan leerde kruipen op filmset jumanji",
+    "link": "https://www.rtl.nl/boulevard/artikel/5672775/dochtertje-van-karen-gillan-leerde-kruipen-op-filmset-jumanji",
+    "samenvatting": "Karen Gillan hoefde niet veel van haar dochtertje te missen terwijl ze aan het werk was voor de film Jumanji: Open World. De actrice vertelt tegen het Amerikaanse tijdschrift People dat de 2-jarige Clementine op de filmset in haar trailer heeft leren kruipen.",
+    "datum": "2026-12-27T19:25:11.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP271226106-1.jpg?itok=iTXyXg-r&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Gestrande bruinvis op Ameland overleden ondanks hulp dierenambulance",
+    "normalized": "gestrande bruinvis op ameland overleden ondanks hulp dierenambulance",
+    "link": "https://www.nu.nl/dieren/6421120/gestrande-bruinvis-op-ameland-overleden-ondanks-hulp-dierenambulance.html",
+    "samenvatting": "Op Ameland is zaterdag een bruinvis op het strand gevonden. Ondanks hulp van de dierenambulance heeft de bruinvis het niet overleefd.",
+    "datum": "2026-12-27T19:11:03.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/gezxol3afydx_sqr256/0/629/1320/1320/gestrande-bruinvis-op-ameland-overleden-ondanks-hulp-dierenambulance.jpg"
+   },
    {
     "titel": "Manchester United is na winst op Forest geen hekkensluiter meer",
     "normalized": "manchester united is na winst op forest geen hekkensluiter meer",
@@ -94,13 +121,13 @@
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=1ea87489-2220-441d-85cb-ad976e182222"
    },
    {
-    "titel": "WK-sensatie Cor Dekker mist Nederland niet: 'Vorig jaar werd ik nog uitgefloten'",
-    "normalized": "wk sensatie cor dekker mist nederland niet vorig jaar werd ik nog uitgefloten",
-    "link": "https://www.nu.nl/darts/6421114/wk-sensatie-cor-dekker-mist-nederland-niet-vorig-jaar-werd-ik-nog-uitgefloten.html",
-    "samenvatting": "Cor Dekker zorgde zondag opnieuw voor een sensatie op het WK darts door Kevin Doets te verslaan. Dat deed Dekker als Noor, ondanks dat hij in Nederland is geboren. \"Wat ik mis van Nederland? Alleen het AVG'tje.\"",
+    "titel": "Noorse dartssensatie Cor Dekker mist Nederland niet: 'Alleen het avg'tje'",
+    "normalized": "noorse dartssensatie cor dekker mist nederland niet alleen het avg tje",
+    "link": "https://www.nu.nl/darts/6421114/noorse-dartssensatie-cor-dekker-mist-nederland-niet-alleen-het-avgtje.html",
+    "samenvatting": "Cor Dekker (39) zorgde zondag opnieuw voor een sensatie op het WK darts door Kevin Doets te verslaan. Dat deed Dekker als Noor, ondanks dat hij in Nederland is geboren. \"Wat ik mis van Nederland? Alleen het AVG'tje.\"",
     "datum": "2026-12-27T18:08:27.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/lkqx31tasdag_sqr256/427/0/3196/3196/wk-sensatie-cor-dekker-mist-nederland-niet-vorig-jaar-werd-ik-nog-uitgefloten.jpg"
+    "foto": "https://images.nu.nl/m/lkqx31tasdag_sqr256/427/0/3196/3196/noorse-dartssensatie-cor-dekker-mist-nederland-niet-alleen-het-avgtje.jpg"
    },
    {
     "titel": "BMW Nino van der Meijde schoof bij het remmen door op gladde weg",
@@ -130,8 +157,8 @@
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=57e789b5-b25c-4b93-91b1-aa1ecbdd1237"
    },
    {
-    "titel": "Manchester United dreigt te degraderen: fans weten wel waar dat aan ligt",
-    "normalized": "manchester united dreigt te degraderen fans weten wel waar dat aan ligt",
+    "titel": "Manchester United na winst geen hekkensluiter meer, maar fans zijn niet gerust",
+    "normalized": "manchester united na winst geen hekkensluiter meer maar fans zijn niet gerust",
     "link": "https://www.rtl.nl/nieuws/buitenland/video/7797d522-9713-4ff1-b8b7-627c9894a04a/manchester-united-dreigt-te-degraderen",
     "samenvatting": "De fans van Manchester United zijn gewend aan succes, maar sinds vorige week staat de Engelse topclub helemaal onderaan in de Premier League. En daar zijn de fans niet blij mee.",
     "datum": "2026-12-27T17:46:27.000Z",
@@ -245,36 +272,18 @@
     "datum": "2026-12-27T16:55:01.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/e9oxb4sacip8_sqr256/123/1/449/449/man-opgepakt-na-achtervolging-en-crash-in-limburg-politie-vindt-wapen-in-auto.jpg"
-   },
-   {
-    "titel": "Gegevens 7 op de 10 Nederlanders dit jaar gelekt: 'Wake-upcall'",
-    "normalized": "gegevens 7 op de 10 nederlanders dit jaar gelekt wake upcall",
-    "link": "https://www.rtl.nl/nieuws/tech/artikel/5672207/datalekken-mails-gegevens-niet-veilig-nieuwspanel",
-    "samenvatting": "2026 was het jaar van het datalek: Odido, Rituals, ING, Basic-Fit, HEMA, Booking, Ajax, AllUnited, Ryanair, De Bijenkorf en ga zo nog maar even door. Vooral de afgelopen tijd lijkt er dagelijks wel weer een nieuw datalek naar buiten te komen. En daar komt voorlopig geen einde aan.",
-    "datum": "2026-12-27T16:51:59.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/23/WOCinTech.png?itok=dVpq2WK-&amp;offsetX=0&amp;offsetY=122&amp;cropWidth=1597&amp;cropHeight=898&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Kustwacht redt op beide kerstdagen Belgen uit Zeeuws natuurgebied",
-    "normalized": "kustwacht redt op beide kerstdagen belgen uit zeeuws natuurgebied",
-    "link": "https://www.nu.nl/binnenland/6421111/kustwacht-redt-op-beide-kerstdagen-belgen-uit-zeeuws-natuurgebied.html",
-    "samenvatting": "De Nederlandse kustwacht heeft op Eerste en Tweede Kerstdag wandelaars gered uit het Zeeuwse natuurgebied Verdronken Land van Saeftinghe. Door de invloed van het getij werden de wandelaars ingesloten door het water.",
-    "datum": "2026-12-27T16:18:10.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/i8jxoo0avl4s_sqr256/448/2/705/705/kustwacht-redt-op-beide-kerstdagen-belgen-uit-zeeuws-natuurgebied.jpg"
-   },
-   {
-    "titel": "Meer dan twintig doden in Bolivia door overstromingen en extreme hitte",
-    "normalized": "meer dan twintig doden in bolivia door overstromingen en extreme hitte",
-    "link": "https://nos.nl/l/2645523",
-    "samenvatting": "In het zuiden en westen van Bolivia zijn deze week zeker 22 mensen om het leven gekomen. Het westen van het land wordt geteisterd door hevige regenval en overstromingen, het zuiden kampt met een hittegolf. Beide verschijnselen worden gelinkt aan klimaatverschijnsel El Niño. In de westelijke regio La",
-    "datum": "2026-12-27T15:54:00.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/H/B/8/s/T/qUTFHEujV1awvgbtuXz8T67bV22K89XFSq4kdo2/4x1387x1872x1053-1024x576.webp"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Vijf nieuwkomers in het nieuws van 2026: wie leerden we dit jaar (beter) kennen?",
+    "normalized": "vijf nieuwkomers in het nieuws van 2026 wie leerden we dit jaar beter kennen",
+    "link": "https://nos.nl/l/2645551",
+    "samenvatting": "Van de nieuwe leider van Israël tot een terdoodveroordeelde en van de vriend van de premier tot een succesvol schrijfster en een olympisch kampioen. Vijf mensen die vorig jaar nog niet (zo) bekend waren en dit jaar prominent in het nieuws kwamen. Het is wel even wennen als je vriend premier wordt, v",
+    "datum": "2026-12-27T19:25:12.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/D/L/K/8/y/Bc3WVksFMHjR5poDxqfZ55qCtueHusy5wKzKbFc/43x33x1856x1044-1024x576.webp"
+   },
    {
     "titel": "Gestrand bruinvis op Ameland verleden ondanks hulp dierenambulance",
     "normalized": "gestrand bruinvis op ameland verleden ondanks hulp dierenambulance",
@@ -535,18 +544,18 @@
     "datum": "2026-12-26T12:10:47.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/42zxdmwaczeu_sqr256/530/0/2827/2827/twee-gijzelnemers-38-en-52-gewond-geraakt-bij-gijzeling-in-pompekliniek.jpg"
-   },
-   {
-    "titel": "Kerstgroet verpleegkundigen uit Emmen is met miljoenen views hit op social media",
-    "normalized": "kerstgroet verpleegkundigen uit emmen is met miljoenen views hit op social media",
-    "link": "https://nos.nl/l/2645395",
-    "samenvatting": "Een kerstboodschap van verpleegkundigen van zorginstelling Treant in Emmen is een grote hit op sociale media. Een filmpje waarin vijf medewerkers van de afdeling Eerste Harthulp en Hartbewaking te zien zijn, is in een paar dagen al 6,1 miljoen keer bekeken op Instagram . Op TikTok staat de teller op",
-    "datum": "2026-12-26T10:49:19.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/A/b/t/M/E/nkGMRoSsQUkP4mc2gdqkj3b8VUQE3mogyoyUpjv/670x200x560x315-560x315.webp"
    }
   ],
   "buitenland": [
+   {
+    "titel": "Vijf nieuwkomers in het nieuws van 2026: wie leerden we dit jaar (beter) kennen?",
+    "normalized": "vijf nieuwkomers in het nieuws van 2026 wie leerden we dit jaar beter kennen",
+    "link": "https://nos.nl/l/2645551",
+    "samenvatting": "Van de nieuwe leider van Israël tot een terdoodveroordeelde en van de vriend van de premier tot een succesvol schrijfster en een olympisch kampioen. Vijf mensen die vorig jaar nog niet (zo) bekend waren en dit jaar prominent in het nieuws kwamen. Het is wel even wennen als je vriend premier wordt, v",
+    "datum": "2026-12-27T19:25:12.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/D/L/K/8/y/Bc3WVksFMHjR5poDxqfZ55qCtueHusy5wKzKbFc/43x33x1856x1044-1024x576.webp"
+   },
    {
     "titel": "Charlie Gladstone was trots op familiegeschiedenis, tot hij donkere kant ontdekte",
     "normalized": "charlie gladstone was trots op familiegeschiedenis tot hij donkere kant ontdekte",
@@ -807,15 +816,6 @@
     "datum": "2026-12-26T17:22:10.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/qryxsjka1o65_sqr256/507/0/5368/5368/moeder-en-dochter-4-die-weken-vastzaten-op-vliegveld-munchen-terug-in-syrie.jpg"
-   },
-   {
-    "titel": "Pakistan sluit kantoor Al Jazeera om berichtgeving over aanval op goudmijn",
-    "normalized": "pakistan sluit kantoor al jazeera om berichtgeving over aanval op goudmijn",
-    "link": "https://nos.nl/l/2645432",
-    "samenvatting": "Pakistan heeft het kantoor van nieuwszender Al Jazeera in de hoofdstad Islamabad gesloten. Volgens het land heeft de Qatarese zender zich bij de berichtgeving over een aanval op een goudmijn niet aan de wettelijke voorschriften gehouden. Al Jazeera had de daders terroristen moeten noemen, stelt de P",
-    "datum": "2026-12-26T16:57:48.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/r/L/U/V/s/G8Sz59AYFhcyjSZ1xpJrmopKTDBA2May61BhXr/677x142x2848x1602-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1546,6 +1546,15 @@
   ],
   "cultuur": [
    {
+    "titel": "Vijf nieuwkomers in het nieuws van 2026: wie leerden we dit jaar (beter) kennen?",
+    "normalized": "vijf nieuwkomers in het nieuws van 2026 wie leerden we dit jaar beter kennen",
+    "link": "https://nos.nl/l/2645551",
+    "samenvatting": "Van de nieuwe leider van Israël tot een terdoodveroordeelde en van de vriend van de premier tot een succesvol schrijfster en een olympisch kampioen. Vijf mensen die vorig jaar nog niet (zo) bekend waren en dit jaar prominent in het nieuws kwamen. Het is wel even wennen als je vriend premier wordt, v",
+    "datum": "2026-12-27T19:25:12.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/D/L/K/8/y/Bc3WVksFMHjR5poDxqfZ55qCtueHusy5wKzKbFc/43x33x1856x1044-1024x576.webp"
+   },
+   {
     "titel": "Emotionele nieuwslezer na overlijden Jade Kops is radiomoment van het jaar",
     "normalized": "emotionele nieuwslezer na overlijden jade kops is radiomoment van het jaar",
     "link": "https://nos.nl/l/2645512",
@@ -1715,15 +1724,6 @@
     "datum": "2026-12-18T13:01:23.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/E/Z/j/p/S/Qk2Gz7fWnvvE2q4xcaPgzhj1T58iQ3XK856umb4/8x14x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Rob Trip na 17 jaar NOS Journaal van 20 uur: 'Heerlijk om te stoppen'",
-    "normalized": "rob trip na 17 jaar nos journaal van 20 uur heerlijk om te stoppen",
-    "link": "https://nos.nl/l/2644494",
-    "samenvatting": "Vanavond loopt Rob Trip voor het laatst de trap op, naar de studio van het NOS Journaal van 20 uur . Tijd om na te denken over de uitzending heeft hij al die ontelbare keren klimmen op de treden niet: \"Ik ga met tempo naar boven. Er is geen tijd om na te denken over zenuwen. Hup, tempo, door.\" Met d",
-    "datum": "2026-12-18T11:37:24.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/E/n/3/1/a/js2hwTxZd786pksUxCYBKCLiqiXPUWNHh3SkKPB/280x382x3312x1863-1024x576.webp"
    }
   ],
   "tech": [
@@ -1942,6 +1942,15 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdXpSYnNGUDhzQUhpZm13X1M5b0RZQlE5cl9MNi1JOHRfYm5LeUVyLW1UNWFYZjcwUkx6TVdlUlllUmFmSzFoQUVvT1A1VWYxZXlJQTNNdTBGRDkxeWVDS1hnNTRaS0VQYnZJUWNteTdCTkZOeVZkYWxGdk1ITjdXUzhLTl9YWWNTcHBEWXZOU0wwd0F4ektv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-27T12:53:09.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Zeelicht slaat de vleugels uit en strijkt neer in Vlissingen",
+    "normalized": "zeelicht slaat de vleugels uit en strijkt neer in vlissingen",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmQtTjBpaVYtcVFmaDdMQzg0S0ZuN0NRamFTdHpOZGt1d2xfeFU4T1o5OEdzc2E4RHJmVkg3dkRmdl9Kb2w2VzctWkZ1NW5FMzdnMWJIVy1mOWtJd0ota1JuWWMyVHhiRGJGVk1FYzFuQ0ZuSHlEaV9JbjRQQmQtUjVObjNDMHhuQ2YtaGY4ZnViakZ4QVBOOTNzV0ZQSGs4cnNKTUl5LTRUZm8?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-27T12:26:59.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb1VpRmlnYW9CNlRLeUdXMU5Xa2IyUXRLaEFRNHVpeFVaMmNETkN2MGdnVUkyWXVOdGpNWkdTYkg5aDFaOWplZVZjaVNBOWNQOGczOGp2VlJIZ0JXRlBuV21WRnMzZEZYUFlXU0ZfRW0yZ2JoMHozN1NGOFN1SW93NE5UVmZfVHV4bEF1cmpTX3RybzdZc2w3eWlyeTlkQ1JIOHF5Y0lFQ2dOcUtFS2hLRGZ4TGc5TS15Q01GT2RhV3ZJN3o3QXk0M0JZNTNhSVVHR0E?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T14:33:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Man betrapt inbreker in eigen huis",
-    "normalized": "man betrapt inbreker in eigen huis",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZGM4TGw5OWVHamhFaGg1NVlOWGZUNUVxc24tdEotamFTYVdVZ3VlT1VLNjVkd0d2NGxlMkQ5dWVzZWxEazVwaThLYjMyNXFReE51dEd0Tm52aUV3SXZvY3ZMdTk1OGhCTFpheGE5VWlVY0ZOVWY2MkNQVmJBeExVWkVCc0liQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-26T12:44:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2973,7 +2973,7 @@
    {
     "titel": "Mieke Stroop en haar vrijwilligers bezorgen Roosendaal een warme kerst met Een Andere Kerst",
     "normalized": "mieke stroop en haar vrijwilligers bezorgen roosendaal een warme kerst met een andere kerst",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV0E2RFZxU1IxSGVvOEU2ZjJNN3c3WVNOVkEwX3NNTmhxZVhWcmJrV3NxNDNBNlNGZ1hrSEVKbmJZUTczYUVuR0xSRU5jWEtVU0I3TTZyQ2N3cFdNOWF4ZTIyNDFYWEhiYzlxZlRnaXVWcmlsVjhPbk9zRkR5eFItYXMwcUkyTnRUQld3cFZyMDRWU0d6bTlyaUlsdVhzVG4wUHZRejlRWThlVy1ZcUd3RHNOXzFKTGxISnhlMHhuclNMZm50bGc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFhydGk5UFhpUEdHVnN1U1pyVWI0dHdrclpLN2szN1F1bmszdEZ5eDNKc3BQbjJRQmhlRlRKTEtSeTR4RHBleUd4ZkZqWVBScl9velk0Y2lTS3JrcktFOXktamkwVkIzb04wRmhYMlJqRGpSV1JLSlFvMjV4enhHd1BhU0diRURfYjUyVzJHTVN0aFMwMWlRNEFyaTN5WUo4SndVU2luYXdsaS10dEF6a2JTT3hBaS1oZXBOZUU4MzVzOGhBUnVGMnZR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-27T14:48:59.000Z",
     "bron": "Google Nieuws",
@@ -2991,7 +2991,7 @@
    {
     "titel": "Heb jij Bello of Hureyra gezien? Deze twee huisdieren worden in Roosendaal vermist",
     "normalized": "heb jij bello of hureyra gezien deze twee huisdieren worden in roosendaal vermist",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSTNNdjBkYUVlT2thMm9EZEdFZXg3b0dRaDJ5b2RjRktBTF9GUEtHYjBjd1Q4bWNkeWxlWEs3aGZzSXRpOGpoaUoyaGxxd1BTYlJZV19QZmx4SE1wNXp1Qmh4QnZ3QUYta2p0SGhpdkxUVU5NQlQ5NWVGbTJCd0FUejk1N1hWQ19OTnJmYVNqNG8tV1g2UmNGZ2JzdEVDV09XS01TdkloLU5abzJ2aUpoWnZINU9aV2lpV01LYlh3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0x3S2h2T2V2Rk5ZVGVTN3U5RjJ2cm1vM0h0Ql9weGJDeTh1dk5yXy11VkROUzc5Z2xxXzNUYVRnV3ZvTjJqOC1xWURFeWdWejF5dDVsSHo1bWs1TFRHQjM4cFBRU2ZfcnpTaEpQRU5zeW9ZT2U3VlFyTHp5TlBqTVp2Zi1CY3ZGYmpzam0wbE1tUEljbWlqTUQyTE9WZjlZNmZ0SkRUc2VPS2ZlTG04TXZTbkU1RVJsNnhDUw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-27T10:10:48.000Z",
     "bron": "Google Nieuws",
@@ -3081,7 +3081,7 @@
    {
     "titel": "Huis onbewoonbaar na brand: geen gewonden",
     "normalized": "huis onbewoonbaar na brand geen gewonden",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ3lFeHhGQUtYd09RT0c1OVZuMlU4enladkZYeGdEMW1WMlVvNVZnVEp3RnFjYTlrMzJ3U0cxdU50bWJpQjFXNEhNX1dZVXVLdnRZYWJDUnJyX09oMlNxOTBCQ1dzekU1dXBXcjdCSVJNbG1HRnlBTXA1cWV6T29lMTVJRUVUUQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMFB6Zll1MFgxajJwd3VNdmV5dk1DNmpIWElOdEE0NXZ1eko4MllzMV92ekxWMjBjU05BMzgwQmVkWXpIa1l6ejhVVEg2ZXF2eEhTOFRwWHJoeFp1OFZXSWhIb1ZwbDhXNWhrR1FYZ2FUb2hSOUt1ekdoTG9IMXRSQzVJMjlTcVhsLUpxbVdR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T05:16:26.000Z",
     "bron": "Google Nieuws",
@@ -3117,7 +3117,7 @@
    {
     "titel": "Reanimatie op Gerard Doustraat in Roosendaal, traumahelikopter gealarmeerd",
     "normalized": "reanimatie op gerard doustraat in roosendaal traumahelikopter gealarmeerd",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdEFrVlc2OFBtNlFLV1k0VXlmWXNKTXV6NjFad1pHY1FzLUtqNVVvRy1ja0RHOGd6cDRlMXJsc25FZ1ctM041OGx5YjNMNExPLXZMMWhzQTdUQzZRNW1YUUNBamN0Y2RsMW5mLU5tRHZVMXhwWjdvMVQxanZVYkJlelQ0T29pZWRHVnJaRHRoZnFhczliblR5T2pscElYZm5fb1dYQmdqMmhBQXVneVZaMGdiaDdaakFCRnR4TGZmeUo?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLXQ3X0pNWVRGRllBREJqZ1NqVV9TMHg1YzlQcERHMlJxTTVhUXJPZVFwMTJCX2ZKLTlfYkIyV0Qycl94eW9TaDNySjFqQm9PMG1RYjZhWHp2dldadUN4QU5zN2o0ek8zbnVnWXcwN2tsa3ZSNl9xdHhsYmxsbnVYNmdPRmlPVGxyZlh3UURpWldJcG8yZE5fVDJna1ZGNTFqeFR2Rkg2emd4cFhfSnE0TEt5aUt2U185Ullqa0hHYzJsMDdETWtlcA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T11:28:48.000Z",
     "bron": "Google Nieuws",
