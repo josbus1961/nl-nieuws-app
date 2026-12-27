@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-27T03:55:01.872Z",
+ "gegenereerd": "2026-12-27T04:20:40.227Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
@@ -7,7 +7,7 @@
     "titel": "Grote brand in botenloods Fries jachtbedrijf",
     "normalized": "grote brand in botenloods fries jachtbedrijf",
     "link": "https://nos.nl/l/2645451",
-    "samenvatting": "In de Friese plaats Irnsum woedt een grote brand bij een jachtbedrijf. Metershoge vlammen slaan uit een loods bij de jachthaven waar boten zijn gestald. De eerste melding van de brand aan de Industrieweg kwam rond 03.30 uur binnen. Omdat het om een zeer grote brand gaat, zijn de brandweerploegen uit",
+    "samenvatting": "In de Friese plaats Irnsum woedt een grote brand bij een jachtbedrijf. Metershoge vlammen slaan uit een werkloods bij de jachthaven waar een stuk of zeven boten waren gestald. Dat gebouw en de vaartuigen worden als verloren beschouwd. De brandweer zet volgens een woordvoerder vooral in op het voorko",
     "datum": "2026-12-27T03:32:53.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/7/7/N/o/2/y/qw8JnPcK8om1zpXpWkoZCMyT3sZUjVirLLUYsTA/0x208x4000x2250-1024x576.webp"
@@ -76,13 +76,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/26/ANP-579584068.jpg?itok=2byTIzqA&amp;offsetX=0&amp;offsetY=178&amp;cropWidth=1600&amp;cropHeight=900&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Alleen in 2015 was het kouder tijdens Kerst dan dit jaar",
-    "normalized": "alleen in 2015 was het kouder tijdens kerst dan dit jaar",
-    "link": "https://www.nu.nl/binnenland/6421065/alleen-in-2015-was-het-kouder-tijdens-kerst-dan-dit-jaar.html",
+    "titel": "Alleen in 2015 was het warmer tijdens Kerst dan dit jaar",
+    "normalized": "alleen in 2015 was het warmer tijdens kerst dan dit jaar",
+    "link": "https://www.nu.nl/binnenland/6421065/alleen-in-2015-was-het-warmer-tijdens-kerst-dan-dit-jaar.html",
     "samenvatting": "De Kerst van 2026 gaat de boeken in als de op een na warmste Kerst ooit gemeten. Alleen in 2015 was het tijdens de kerstdagen warmer dan dit jaar.",
     "datum": "2026-12-26T21:31:21.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/4r3xvqxa66bc_sqr256/0/0/4617/4617/alleen-in-2015-was-het-kouder-tijdens-kerst-dan-dit-jaar.jpg"
+    "foto": "https://images.nu.nl/m/4r3xvqxa66bc_sqr256/0/0/4617/4617/alleen-in-2015-was-het-warmer-tijdens-kerst-dan-dit-jaar.jpg"
    },
    {
     "titel": "Servië naar de stembus, maar lijkt te blijven balanceren tussen EU en Rusland",
@@ -279,7 +279,7 @@
     "titel": "Grote brand in botenloods Fries jachtbedrijf",
     "normalized": "grote brand in botenloods fries jachtbedrijf",
     "link": "https://nos.nl/l/2645451",
-    "samenvatting": "In de Friese plaats Irnsum woedt een grote brand bij een jachtbedrijf. Metershoge vlammen slaan uit een loods bij de jachthaven waar boten zijn gestald. De eerste melding van de brand aan de Industrieweg kwam rond 03.30 uur binnen. Omdat het om een zeer grote brand gaat, zijn de brandweerploegen uit",
+    "samenvatting": "In de Friese plaats Irnsum woedt een grote brand bij een jachtbedrijf. Metershoge vlammen slaan uit een werkloods bij de jachthaven waar een stuk of zeven boten waren gestald. Dat gebouw en de vaartuigen worden als verloren beschouwd. De brandweer zet volgens een woordvoerder vooral in op het voorko",
     "datum": "2026-12-27T03:32:53.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/7/7/N/o/2/y/qw8JnPcK8om1zpXpWkoZCMyT3sZUjVirLLUYsTA/0x208x4000x2250-1024x576.webp"
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Inbeller Top 2000 laat hakenkruis zien, NPO licht politie in",
+    "normalized": "inbeller top 2000 laat hakenkruis zien npo licht politie in",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1pQYktmNFBGQ0hlUGc0TE11NjhjaXRUTldqUUJOQ0ZtODlncnJycmpVOTcySS1PU0hlZ0o2ZGV1TDhjb01vcnl5cm1ObFQwTGV2NHN6NXc1TVd0NnhKNGdVQjBibjVmLW5KZkNVb0p4WlBEWjVldHdBdTdRcTJYajVBSWtvc2hlbHllb0E2MGh6QlpMeG5Z?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-26T22:00:44.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "‘Dit is toch indrukwekkend?’: Lichtkunstfestival Zeelicht maakt indruk op bezoekers in Vlissingen",
     "normalized": "dit is toch indrukwekkend lichtkunstfestival zeelicht maakt indruk op bezoekers in vlissingen",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNGtielRuWHNDbzlBZTd4eFI4X3RBSF9lYWdkZzNUd3djUWtmY2ZaZmtkbEZoR095bnJBMnktem13VEdfZC1NZmVlWWR4ZDNJbnk2U3FHU3BxU2NMNVpQREFkanZ3dWZ5NzBVSl9SRXA5aVAyeXR1alpXQklBb194RHNPZzBFTVhSSjlVLVp5UDB0bl9WVGlPQ3QzOU9ydGdLdmRLR0FsUHVsNzRtNDlFdWdCWlRJRlZLSW9jSFdRMTJ0ZFdnMDZiWEVjV2p2dw?oc=5",
@@ -2041,15 +2050,6 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOXy1pbFVheXpMVGlYbmNPMzBNOXFoMElmazlFMEhhd1p1ZkpFbzZzZWlNVk05SENFV2dGWWZydzctMHl0cGtOYjd5blljdWF6UVpJbDlTclFpa0ZPanEweWZWY3hKeWRYWW5WQTZRdkI4V3FWMVpnM1lvWVlFRFJIZURDOGhTX25tS013RnQ0b3VOTVZXOFhUXzhTakliMGM?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T15:32:09.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Boskalis vertrekt uit Nederland, maar Milieudefensie laat de baggergigant niet los: mogelijk volgt de rechter",
-    "normalized": "boskalis vertrekt uit nederland maar milieudefensie laat de baggergigant niet los mogelijk volgt de rechter",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNmEyb0pqdXdmU2NFUmpxYmlLRWlWRVZuOTdRUGRYTWVhcEFBdV82ZWZ4Ulc1WFM5VTk2WkZKZEFkTXJYTTdmYlB0QXJiSnh0eHZ6eHVPYTFwY2x3cU53Y011d1Q1VE5kVzl5M0lBT3BMZzlGRW5Pb1JzWjUwMlhpTGF6QndnNWdCaTc3M3VUR1d0LTl4blhOb2VGMk1UTVRXRFZzV1hRWExUbVh0cTJkV2djS2p1Z1FISlQ3bDdTcFpQa0NiV1Q2cjdRblVNM09MZHJLeUp4TW1DWWluSGc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-26T14:45:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3196,15 +3196,6 @@
     "foto": ""
    },
    {
-    "titel": "Sint-Jansstraat in Essen bijna drie maanden afgesloten voor nutswerken: dit verandert er voor het verkeer",
-    "normalized": "sint jansstraat in essen bijna drie maanden afgesloten voor nutswerken dit verandert er voor het verkeer",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQUx6U0JPWkU1OGUwVG5qMVlZRFJVNkVXNnM3X0lhTFVmQzlkcmNyMTVhb2tTOFlNX1Q3TFhuQUduYXlxMThWX3FhMkZySVF5blNNeERvcXpnMF9LOVJMQzNCbXBqVDZ1R2tCckNxTGFQXzVzeTk1MHdTT0FwalJzeXc3dUh6OUwwbWQ4VDh6a184Tzl0OUhmNmZPSGNEX0RacGJLVDhBcHpfUE03T1BpSkFKNF9xcG5zZXAwUmtTdTBLeVhHeFBBa1RmUjN5N19WNUhDNHVJM2xmU2lMVmZOckVtaw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T16:56:19.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Roosendaal gaat zaterdagmarkt op de Nieuwe Markt een jaar lang op twee proefplekken uitproberen",
     "normalized": "roosendaal gaat zaterdagmarkt op de nieuwe markt een jaar lang op twee proefplekken uitproberen",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZFlKQmRTa2c4Vk9FQTBISDk2c0tFdWZWaTF1aFhiN2NtQ0xJeHZWUGoxai1NVlJXZi1WZ1dYXzA0My1SS1FTMW01aFJabVFlemhXc01sRWsxbHFBdHBmZTh1RXJWbEVaOEZ3ODNyZTJicUluelRQaWFUbFdBbjNRWWFxOEx3NEdvNmJ3VnlQRmQ4ZFN4VHVIVXZLRHYyaGF4ckhDMWNzNzJjRDNtTWY3M0MzS0ZzbHpZV0JOdFFza3ZsQ1A4WTFnY3hkb3JuZTM5UmwzSXNLQQ?oc=5",
@@ -3219,6 +3210,15 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHhfZ000Ui1RN3h3X3Y5eGMxYjI0bFpGbzNfT09KNjZGMWNOUk5teUY4UmtwT0V3dlNwYmJlZXFPejU2NU1kNDRZY0Z6UHFzdzlHLWNHVU4xelhlZHVzd2FiRTB4bkNpemJaN0pPYzl3TGhEVGFBVmdTSHdzSldBcVJzX1NkaE5ILXVnVF9iM2VoNmp4ck5fdjVpUDVrc0FOS1h6R184VQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T16:34:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Vier gemeenten openen meldpunt voor vuurwerkoverlast",
+    "normalized": "vier gemeenten openen meldpunt voor vuurwerkoverlast",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0l5N0U5VkYtMHNCcHdoaXJTbE1sWjFVNTA5ZGowWURVRDB5QnB1N0xJaUhzWmYxclJyaFAyYnF0OVlmSy1sUWItNlJfYmZNSkpua1JiUTdJN2xwWHIyd1lHWDUzMWx6SllSMWNiem5Fd0ZwTnd3bTR4QzU5S3ZmejUyMHJScFZfOW00NEEtaGRVSEVlMlJBd1F3RVE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T13:11:08.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
