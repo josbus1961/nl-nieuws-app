@@ -1,13 +1,22 @@
 {
- "gegenereerd": "2026-12-27T03:29:35.606Z",
+ "gegenereerd": "2026-12-27T03:55:01.872Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
+    "titel": "Grote brand in botenloods Fries jachtbedrijf",
+    "normalized": "grote brand in botenloods fries jachtbedrijf",
+    "link": "https://nos.nl/l/2645451",
+    "samenvatting": "In de Friese plaats Irnsum woedt een grote brand bij een jachtbedrijf. Metershoge vlammen slaan uit een loods bij de jachthaven waar boten zijn gestald. De eerste melding van de brand aan de Industrieweg kwam rond 03.30 uur binnen. Omdat het om een zeer grote brand gaat, zijn de brandweerploegen uit",
+    "datum": "2026-12-27T03:32:53.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/7/N/o/2/y/qw8JnPcK8om1zpXpWkoZCMyT3sZUjVirLLUYsTA/0x208x4000x2250-1024x576.webp"
+   },
+   {
     "titel": "Malediven noemt aankondiging kerstverbod een foutje",
     "normalized": "malediven noemt aankondiging kerstverbod een foutje",
     "link": "https://nos.nl/l/2645450",
-    "samenvatting": "Een verbod op uitingen van Kerstmis dat Malediven had afgekondigd was per abuis uitgevaardigd, laat de toeristische eilandnatie weten. Op eerste kerstdag meldde het ministerie van Islamitische Zaken dat er wordt gekeken was er is misgegaan. In aanloop naar kerst had het ministerie nog benadrukt dat ",
+    "samenvatting": "Een verbod op uitingen van Kerstmis dat Malediven had afgekondigd was per abuis uitgevaardigd, laat de toeristische eilandnatie weten. Op eerste kerstdag meldde het ministerie van Islamitische Zaken dat er wordt gekeken wat er is misgegaan. In aanloop naar kerst had het ministerie nog benadrukt dat ",
     "datum": "2026-12-27T03:06:53.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/H/H/A/X/r/TPhLDRrHWktxbVbbQUPHYoF7DJf2yCvJLoCnsWX/8x420x3984x2241-1024x576.webp"
@@ -67,13 +76,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/26/ANP-579584068.jpg?itok=2byTIzqA&amp;offsetX=0&amp;offsetY=178&amp;cropWidth=1600&amp;cropHeight=900&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Alleen in 2015 was het warmer tijdens Kerst dan dit jaar",
-    "normalized": "alleen in 2015 was het warmer tijdens kerst dan dit jaar",
-    "link": "https://www.nu.nl/binnenland/6421065/alleen-in-2015-was-het-warmer-tijdens-kerst-dan-dit-jaar.html",
+    "titel": "Alleen in 2015 was het kouder tijdens Kerst dan dit jaar",
+    "normalized": "alleen in 2015 was het kouder tijdens kerst dan dit jaar",
+    "link": "https://www.nu.nl/binnenland/6421065/alleen-in-2015-was-het-kouder-tijdens-kerst-dan-dit-jaar.html",
     "samenvatting": "De Kerst van 2026 gaat de boeken in als de op een na warmste Kerst ooit gemeten. Alleen in 2015 was het tijdens de kerstdagen warmer dan dit jaar.",
     "datum": "2026-12-26T21:31:21.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/4r3xvqxa66bc_sqr256/0/0/4617/4617/alleen-in-2015-was-het-warmer-tijdens-kerst-dan-dit-jaar.jpg"
+    "foto": "https://images.nu.nl/m/4r3xvqxa66bc_sqr256/0/0/4617/4617/alleen-in-2015-was-het-kouder-tijdens-kerst-dan-dit-jaar.jpg"
    },
    {
     "titel": "Servië naar de stembus, maar lijkt te blijven balanceren tussen EU en Rusland",
@@ -263,18 +272,18 @@
     "datum": "2026-12-26T18:01:00.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/d1oxgt6antqu_sqr256/940/3/2359/2359/angel-daleman-moet-minder-en-dat-werkt-hoor-veel-dat-ik-nu-volwassener-ben.jpg"
-   },
-   {
-    "titel": "Annick viert eerste kerst zonder Roy uit Over Mijn Lijk na relatiebreuk",
-    "normalized": "annick viert eerste kerst zonder roy uit over mijn lijk na relatiebreuk",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672668/annick-roy-over-mijn-lijk-eerste-kerst",
-    "samenvatting": "Annick is niet langer samen met Roy, die bekend werd door zijn deelname aan 'Over Mijn Lijk'. Daardoor vieren ze de kerstdagen dit jaar niet meer samen. Via Instagram laat de influencer weten hoe zij de feestdagen heeft doorgebracht.",
-    "datum": "2026-12-26T17:58:09.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2023/07/30/annickvelthuise.jpg?itok=xnUnxXbS&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Grote brand in botenloods Fries jachtbedrijf",
+    "normalized": "grote brand in botenloods fries jachtbedrijf",
+    "link": "https://nos.nl/l/2645451",
+    "samenvatting": "In de Friese plaats Irnsum woedt een grote brand bij een jachtbedrijf. Metershoge vlammen slaan uit een loods bij de jachthaven waar boten zijn gestald. De eerste melding van de brand aan de Industrieweg kwam rond 03.30 uur binnen. Omdat het om een zeer grote brand gaat, zijn de brandweerploegen uit",
+    "datum": "2026-12-27T03:32:53.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/7/N/o/2/y/qw8JnPcK8om1zpXpWkoZCMyT3sZUjVirLLUYsTA/0x208x4000x2250-1024x576.webp"
+   },
    {
     "titel": "Uitzonderlijk warme kerst, alleen 2015 was nog zachter",
     "normalized": "uitzonderlijk warme kerst alleen 2015 was nog zachter",
@@ -535,15 +544,6 @@
     "datum": "2026-12-25T16:14:24.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/3/m/U/T/r/cEgW5JwoD8Bv3Y5rTyyj49PizPD97S2HUtK4Lk6/4x370x2992x1683-1024x576.webp"
-   },
-   {
-    "titel": "Opnieuw gegevens buitgemaakt, nu bij verzekeraars als Achmea en Menzis",
-    "normalized": "opnieuw gegevens buitgemaakt nu bij verzekeraars als achmea en menzis",
-    "link": "https://nos.nl/l/2645329",
-    "samenvatting": "Verschillende verzekeraars zijn getroffen door een hack bij betalingsverwerker Serrala. Daardoor hebben onbevoegden betalingsgegevens kunnen inzien van zo'n 350.000 verzekerden. Met de buitgemaakte gegevens kunnen kwaadwillenden mails met facturen opstellen die verdacht veel lijken op mails van de m",
-    "datum": "2026-12-25T14:47:40.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/E/9/j/c/a/jrJ227RiKc4yN9eiQNKxdozrH5KFbRkSnsqyzx8/0x67x4000x2250-1024x576.webp"
    }
   ],
   "buitenland": [
@@ -551,7 +551,7 @@
     "titel": "Malediven noemt aankondiging kerstverbod een foutje",
     "normalized": "malediven noemt aankondiging kerstverbod een foutje",
     "link": "https://nos.nl/l/2645450",
-    "samenvatting": "Een verbod op uitingen van Kerstmis dat Malediven had afgekondigd was per abuis uitgevaardigd, laat de toeristische eilandnatie weten. Op eerste kerstdag meldde het ministerie van Islamitische Zaken dat er wordt gekeken was er is misgegaan. In aanloop naar kerst had het ministerie nog benadrukt dat ",
+    "samenvatting": "Een verbod op uitingen van Kerstmis dat Malediven had afgekondigd was per abuis uitgevaardigd, laat de toeristische eilandnatie weten. Op eerste kerstdag meldde het ministerie van Islamitische Zaken dat er wordt gekeken wat er is misgegaan. In aanloop naar kerst had het ministerie nog benadrukt dat ",
     "datum": "2026-12-27T03:06:53.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/H/H/A/X/r/TPhLDRrHWktxbVbbQUPHYoF7DJf2yCvJLoCnsWX/8x420x3984x2241-1024x576.webp"
@@ -584,13 +584,13 @@
     "foto": "https://images.cdn.nos.nl/2/G/k/9/F/k/vbRXHgcZDgmy4zZL2ewK4tGC5k3LPboYFCMwLMW/159x372x2448x1377-1024x576.webp"
    },
    {
-    "titel": "Servië balanceert tussen Moskou en Brussel: 'EU staat 1-0 achter'",
-    "normalized": "servie balanceert tussen moskou en brussel eu staat 1 0 achter",
-    "link": "https://www.nu.nl/buitenland/6420242/servie-balanceert-tussen-moskou-en-brussel-eu-staat-1-0-achter.html",
+    "titel": "Servië naar de stembus, maar lijkt te blijven balanceren tussen EU en Rusland",
+    "normalized": "servie naar de stembus maar lijkt te blijven balanceren tussen eu en rusland",
+    "link": "https://www.nu.nl/buitenland/6420242/servie-naar-de-stembus-maar-lijkt-te-blijven-balanceren-tussen-eu-en-rusland.html",
     "samenvatting": "Servië gaat zondag opnieuw naar de stembus. Na de monsterzege van de studentenbeweging kiezen de Serviërs nu een nieuwe president. Jarenlang hield het land zowel Moskou als Brussel te vriend. Ook de nieuwe regering lijkt die koers te willen aanhouden.",
     "datum": "2026-12-26T20:47:50.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/frdxfblaswno_sqr256/329/493/3329/3329/servie-balanceert-tussen-moskou-en-brussel-eu-staat-1-0-achter.jpg"
+    "foto": "https://images.nu.nl/m/frdxfblaswno_sqr256/329/493/3329/3329/servie-naar-de-stembus-maar-lijkt-te-blijven-balanceren-tussen-eu-en-rusland.jpg"
    },
    {
     "titel": "Israël bombardeert Gaza en Libanon, meldt aanval op Hezbollah-kopstuk",
@@ -1283,13 +1283,13 @@
     "foto": "https://images.cdn.nos.nl/2/G/k/9/F/k/vbRXHgcZDgmy4zZL2ewK4tGC5k3LPboYFCMwLMW/159x372x2448x1377-1024x576.webp"
    },
    {
-    "titel": "Liverpool lijdt duur puntenverlies bij Hull City, Donnarumma blundert weer bij City",
-    "normalized": "liverpool lijdt duur puntenverlies bij hull city donnarumma blundert weer bij city",
-    "link": "https://www.nu.nl/voetbal/6421062/liverpool-lijdt-duur-puntenverlies-bij-hull-city-donnarumma-blundert-weer-bij-city.html",
-    "samenvatting": "Liverpool heeft zich zaterdag stukgebeten op Hull City. Zonder Oranje-internationals Cody Gakpo, Virgil van Dijk en Ryan Gravenberch speelde de nummer vier van de Premier League met 1-1 gelijk. Gianluigi Donnarumma blunderde opnieuw bij Manchester City, dat desondanks won van Newcastle United.",
+    "titel": "Liverpool lijdt zonder Gakpo en Van Dijk duur puntenverlies bij Hull City",
+    "normalized": "liverpool lijdt zonder gakpo en van dijk duur puntenverlies bij hull city",
+    "link": "https://www.nu.nl/voetbal/6421062/liverpool-lijdt-zonder-gakpo-en-van-dijk-duur-puntenverlies-bij-hull-city.html",
+    "samenvatting": "Liverpool heeft zich zaterdag stukgebeten op Hull City. Zonder Oranje-internationals Cody Gakpo, Virgil van Dijk en Ryan Gravenberch speelde de nummer vier van de Premier League met 1-1 gelijk.",
     "datum": "2026-12-26T19:36:09.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/i3hxggvaywhx_sqr256/177/0/1200/1200/liverpool-lijdt-duur-puntenverlies-bij-hull-city-donnarumma-blundert-weer-bij-city.jpg"
+    "foto": "https://images.nu.nl/m/sspxetbaee1q_sqr256/550/0/2905/2905/liverpool-lijdt-zonder-gakpo-en-van-dijk-duur-puntenverlies-bij-hull-city.jpg"
    },
    {
     "titel": "Ongeslagen reeks Van der Poel had in Gavere kunnen eindigen: 'Vond dat Nys de beste was'",
@@ -2144,15 +2144,6 @@
     "foto": ""
    },
    {
-    "titel": "Zonder ontheffing door de Westerscheldetunnel? Boete van minimaal 130 euro én onverbiddelijk terug",
-    "normalized": "zonder ontheffing door de westerscheldetunnel boete van minimaal 130 euro en onverbiddelijk terug",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYWlXSzJtc1VVZVFDNkV6XzhmeGd6RHdtZ0ZsWkNhZnR6a2RqRjNTSEJ3eGhHZ0JBUXBKX1hMZEk0YjFlTktQSkhFZHFCRGRTb1FzSU9COWNXMVZFemM4UC14TmJadk5tMk5UUUd0cGdXbmVRSWhaY3lERFVJY0xzQXZvNEh6bWxvTWZ5dGJiejFrXzk2cDA0ZTM2cHE5Y2pzZUd4NGhMRC1peVBXMTNEYkx6RmZiNzgzbVdySUtfdFI2OWtzR0FpZ2U4TEZJTTM0RkE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-26T05:15:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Schade door raketaanval op Kyiv na aflopen kerstbestand",
     "normalized": "schade door raketaanval op kyiv na aflopen kerstbestand",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObThvb05ONkF1bUFraFdENG91UHRDQ09PU3E1QWFzWlhFdkVidzByXzVYVmdER0xfUDIwamxJUTFNejlRdGg0OXJ6RUNnR2Zab3lmTWszUWM4cFVfeUc1T2F6UWgyUUpFWTFKbG5JUjg1WnpMR2JyR3dqcFBQbXBna1Qxdy1HVjVWNWhDLXR5US1yZw?oc=5",
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUFVNzFDa2VYel9iS0FHdm1tYnhhTDkzZ2dSQ0YwMzVaV2RCbHB5dHk4ZUU2YTVjVG40MGdTZDh6MG5kVVhKSDBHYXZBUkxnbkQwOGV2QTY5MXppSXhHa0dseFhrQ0dxMDVTanBfcEZpQm4zSEdhNksxZ0JSMWlNS0NFQ1NIWE5UeUxyRVItbFJxak5HWXBVSkl3Wkl4WHQtLW9fS2J6VlhRemJwUXo4bGF5VFhyZFhEQnl1Q25Xc0hyNW1MVUE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T23:19:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Russisch militair vliegtuig verdacht van schending Fins luchtruim",
+    "normalized": "russisch militair vliegtuig verdacht van schending fins luchtruim",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdV9mZ1ExV0JHdnhnX2ZTSzhjWDFheDFyZXpRdmtCU2VYa3pPdEhIcEYtUVhxay1Vem9SRHA4MWNSdmFudUdvalJwRFNtelVVM1VuMVh5T2xWUU1Sdi15OW5HQkY3ZG1UcnlhT09QTGtrQjk4dVBjMDZzbTFHOWJ6cjhRaGh3OEY1bmV2Mm5JbTkwanMweTJIYnFKNE9nRTB5WG9YZ3JrM1k?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T20:51:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2517,15 +2517,6 @@
     "foto": ""
    },
    {
-    "titel": "Verbreding laatste stukje eenbaansweg tussen Walcheren en Westerscheldetunnel kost bijna 22 miljoen",
-    "normalized": "verbreding laatste stukje eenbaansweg tussen walcheren en westerscheldetunnel kost bijna 22 miljoen",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVEk5WU5yaDZkYy1vVkYwVWdxWWplSnVObW5JM2M5dldDLTR1c2ZRT1oyYzdENzNiclpRMlhqVFZPR2xha3doLWlWaHVPXzNZWUFGZEgzcjFla2lzMjlEdEJXSzQ5a2F6ZHVMLUczeHlJVzVTUzFtNk85Y19zTkJ1WE5nWmRHWTI3LXI2MXJobDNseG9LT0VJSWFvMzdBcmFyOEh0QTRfYWhNVmY4OFFRN01rZVRqS0IxWVpCMHlVa0VQUmpMT2xWSjFrSWRoanlWeEE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T05:15:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Openbare vuilnisbakken in Borsele gaan tijdelijk dicht rond jaarwisseling",
     "normalized": "openbare vuilnisbakken in borsele gaan tijdelijk dicht rond jaarwisseling",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXVuQ2xuU3RicU5kU2thZ1NyS0FWcjBxbHo5NGV4bkpTUWJvOE9BQ2xrdVlnVGpOYzVINGdwWUxqMDVDQ3l1bC1SdUxYNVBucE9GR3RCUjJtdTZ6RHlkNVYwUUY2T2lyUkZqUXgwNTE4b0M4OTRIMnQxUzljNzRIRVVWZjQtTV9ObF9aVzN3REd5QXMtUXdVNEZ6QXR2ZlZTOG5PTk5KMlVEenRRb2c?oc=5",
@@ -2675,6 +2666,15 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYjFUay1XZWoycWg5T2ZnbVB2eGJPbjN1R01ndG11LU5YWlFZNkIxc1lrZXNPR0dQUi1zTmVXdFJaOGdTTV9OczJwRjBNRmx4VFNKYkpKY05IQ3k1cHdBZjZrVC04V2wwTE5xMWJUQmRpc3owQzd0bngwNkJ0SWpDdVRrTk93eHFkSFJtMTNrUm1idy1WY2lZR2RHNkU2Z18tZWY5YkVoOU5wMGhW?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T11:47:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Diamanten huwelijk in Borsele",
+    "normalized": "diamanten huwelijk in borsele",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk9uSFVnTVBPZ1NDTEJraDhsSXAwZ2sxZkN1NF9WMDl2S3VjOTNGR1M4elFSbDc3SjVJY0NXUmd1SXhzcmM3R3ZueU1xeUVyelF0YlpTLXVVYXJzRnh2Y2RKdVA2bDBhWVJNOTdlNGpCek5aTW1qa3pTbk0xWVJrTWZBWHJzbUk?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3196,6 +3196,15 @@
     "foto": ""
    },
    {
+    "titel": "Sint-Jansstraat in Essen bijna drie maanden afgesloten voor nutswerken: dit verandert er voor het verkeer",
+    "normalized": "sint jansstraat in essen bijna drie maanden afgesloten voor nutswerken dit verandert er voor het verkeer",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQUx6U0JPWkU1OGUwVG5qMVlZRFJVNkVXNnM3X0lhTFVmQzlkcmNyMTVhb2tTOFlNX1Q3TFhuQUduYXlxMThWX3FhMkZySVF5blNNeERvcXpnMF9LOVJMQzNCbXBqVDZ1R2tCckNxTGFQXzVzeTk1MHdTT0FwalJzeXc3dUh6OUwwbWQ4VDh6a184Tzl0OUhmNmZPSGNEX0RacGJLVDhBcHpfUE03T1BpSkFKNF9xcG5zZXAwUmtTdTBLeVhHeFBBa1RmUjN5N19WNUhDNHVJM2xmU2lMVmZOckVtaw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T16:56:19.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Roosendaal gaat zaterdagmarkt op de Nieuwe Markt een jaar lang op twee proefplekken uitproberen",
     "normalized": "roosendaal gaat zaterdagmarkt op de nieuwe markt een jaar lang op twee proefplekken uitproberen",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZFlKQmRTa2c4Vk9FQTBISDk2c0tFdWZWaTF1aFhiN2NtQ0xJeHZWUGoxai1NVlJXZi1WZ1dYXzA0My1SS1FTMW01aFJabVFlemhXc01sRWsxbHFBdHBmZTh1RXJWbEVaOEZ3ODNyZTJicUluelRQaWFUbFdBbjNRWWFxOEx3NEdvNmJ3VnlQRmQ4ZFN4VHVIVXZLRHYyaGF4ckhDMWNzNzJjRDNtTWY3M0MzS0ZzbHpZV0JOdFFza3ZsQ1A4WTFnY3hkb3JuZTM5UmwzSXNLQQ?oc=5",
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHhfZ000Ui1RN3h3X3Y5eGMxYjI0bFpGbzNfT09KNjZGMWNOUk5teUY4UmtwT0V3dlNwYmJlZXFPejU2NU1kNDRZY0Z6UHFzdzlHLWNHVU4xelhlZHVzd2FiRTB4bkNpemJaN0pPYzl3TGhEVGFBVmdTSHdzSldBcVJzX1NkaE5ILXVnVF9iM2VoNmp4ck5fdjVpUDVrc0FOS1h6R184VQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-23T16:34:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Vier gemeenten openen meldpunt voor vuurwerkoverlast",
-    "normalized": "vier gemeenten openen meldpunt voor vuurwerkoverlast",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0l5N0U5VkYtMHNCcHdoaXJTbE1sWjFVNTA5ZGowWURVRDB5QnB1N0xJaUhzWmYxclJyaFAyYnF0OVlmSy1sUWItNlJfYmZNSkpua1JiUTdJN2xwWHIyd1lHWDUzMWx6SllSMWNiem5Fd0ZwTnd3bTR4QzU5S3ZmejUyMHJScFZfOW00NEEtaGRVSEVlMlJBd1F3RVE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T13:11:08.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
