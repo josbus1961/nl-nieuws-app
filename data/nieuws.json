@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-27T22:36:12.688Z",
+ "gegenereerd": "2026-12-27T23:01:38.774Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Frank Ocean deelt na zes jaar weer nieuwe muziek",
+    "normalized": "frank ocean deelt na zes jaar weer nieuwe muziek",
+    "link": "https://www.rtl.nl/boulevard/artikel/5672786/frank-ocean-deelt-na-zes-jaar-weer-nieuwe-muziek",
+    "samenvatting": "Frank Ocean heeft voor het eerst in zes jaar tijd nieuwe muziek gedeeld. Zondag liet de Amerikaanse artiest een nieuw nummer horen via Instagram. Eerder deze maand ging het gerucht dat Ocean met kerst een nieuwe plaat zou uitbrengen, zijn eerste sinds het album Blond uit 2016.",
+    "datum": "2026-12-27T22:57:49.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP271226111-1.jpg?itok=jmzertf9&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Dode nadat auto woning in Poortugaal binnenrijdt, slachtoffer had steekwonden",
     "normalized": "dode nadat auto woning in poortugaal binnenrijdt slachtoffer had steekwonden",
@@ -10,7 +19,7 @@
     "samenvatting": "Een persoon is vanavond overleden nadat een auto een woning aan de Kruisdijk in Poortugaal is binnengereden. Dat bevestigt de politie. Het slachtoffer had steekwonden, die vermoedelijk eerder op de avond zijn opgelopen.",
     "datum": "2026-12-27T22:33:34.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/27/_MK_9544%20%281%29_1.jpg?itok=ZVRUE4pP&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/27/_MK_9544%20%281%29_1.jpg?itok=ZVRUE4pP&amp;offsetX=126&amp;offsetY=83&amp;cropWidth=1771&amp;cropHeight=996&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
     "titel": "Rechtbank schort besluit om licentie van ON! in te trekken tijdelijk op",
@@ -31,10 +40,10 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP271226109-1.jpg?itok=C4DdoW14&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Trump weigert 'anti-ASML-wet' te ondertekenen, maar blokkeert exportwetten niet",
-    "normalized": "trump weigert anti asml wet te ondertekenen maar blokkeert exportwetten niet",
+    "titel": "Trump weigert plots 'anti-ASML-wet' te ondertekenen, maar blokkeert die ook niet",
+    "normalized": "trump weigert plots anti asml wet te ondertekenen maar blokkeert die ook niet",
     "link": "https://nos.nl/l/2645564",
-    "samenvatting": "De Amerikaanse president Trump zegt opeens dat hij niet zijn handtekening gaat zetten onder een reeks wetten, die grote gevolgen hebben voor het Nederlandse ASML. Tegelijkertijd zegt hij op sociale media ook dat hij de Export Controls Modernization Act niet tegen zal houden. Daarmee lijkt het erop d",
+    "samenvatting": "De Amerikaanse president Trump zegt opeens dat hij niet zijn handtekening gaat zetten onder een reeks wetten, die grote gevolgen hebben voor het Nederlandse ASML. Hij noemt de wetten onnodig en schadelijk voor de relatie tussen de VS en China. Trump is al tijden kritisch op de Export Controls Modern",
     "datum": "2026-12-27T22:17:26.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/G/P/1/N/5/4xDVC659dMkxZMVQxiy8MYN4xcS7V3KgTWNAxD/104x182x3808x2142-1024x576.webp"
@@ -263,15 +272,6 @@
     "datum": "2026-12-27T18:09:35.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=1ea87489-2220-441d-85cb-ad976e182222"
-   },
-   {
-    "titel": "Noorse dartssensatie Cor Dekker mist Nederland niet: 'Alleen het avg'tje'",
-    "normalized": "noorse dartssensatie cor dekker mist nederland niet alleen het avg tje",
-    "link": "https://www.nu.nl/darts/6421114/noorse-dartssensatie-cor-dekker-mist-nederland-niet-alleen-het-avgtje.html",
-    "samenvatting": "Cor Dekker zorgde zondag opnieuw voor een sensatie op het WK darts door Kevin Doets te verslaan. Dat deed Dekker als Noor, ook al is hij in Nederland geboren. \"Wat ik mis van Nederland? Alleen het avg'tje.\"",
-    "datum": "2026-12-27T18:08:27.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/lkqx31tasdag_sqr256/427/0/3196/3196/noorse-dartssensatie-cor-dekker-mist-nederland-niet-alleen-het-avgtje.jpg"
    }
   ],
   "binnenland": [
@@ -548,10 +548,10 @@
   ],
   "buitenland": [
    {
-    "titel": "Trump weigert 'anti-ASML-wet' te ondertekenen, maar blokkeert exportwetten niet",
-    "normalized": "trump weigert anti asml wet te ondertekenen maar blokkeert exportwetten niet",
+    "titel": "Trump weigert plots 'anti-ASML-wet' te ondertekenen, maar blokkeert die ook niet",
+    "normalized": "trump weigert plots anti asml wet te ondertekenen maar blokkeert die ook niet",
     "link": "https://nos.nl/l/2645564",
-    "samenvatting": "De Amerikaanse president Trump zegt opeens dat hij niet zijn handtekening gaat zetten onder een reeks wetten, die grote gevolgen hebben voor het Nederlandse ASML. Tegelijkertijd zegt hij op sociale media ook dat hij de Export Controls Modernization Act niet tegen zal houden. Daarmee lijkt het erop d",
+    "samenvatting": "De Amerikaanse president Trump zegt opeens dat hij niet zijn handtekening gaat zetten onder een reeks wetten, die grote gevolgen hebben voor het Nederlandse ASML. Hij noemt de wetten onnodig en schadelijk voor de relatie tussen de VS en China. Trump is al tijden kritisch op de Export Controls Modern",
     "datum": "2026-12-27T22:17:26.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/G/P/1/N/5/4xDVC659dMkxZMVQxiy8MYN4xcS7V3KgTWNAxD/104x182x3808x2142-1024x576.webp"
@@ -569,7 +569,7 @@
     "titel": "Jongen (14) uit Nederland opgepakt na aanslag op verkeerd adres in Antwerpen",
     "normalized": "jongen 14 uit nederland opgepakt na aanslag op verkeerd adres in antwerpen",
     "link": "https://www.nu.nl/buitenland/6421126/jongen-14-uit-nederland-opgepakt-na-aanslag-op-verkeerd-adres-in-antwerpen.html",
-    "samenvatting": "Een veertienjarige jongen uit Nederland is opgepakt na een vermoedelijke aanslag op een verkeerd adres in Antwerpen. De tiener stak in de nacht van vrijdag op zaterdag zwaar vuurwerk af bij een woning, maar moest waarschijnlijk in de straat ernaast zijn.",
+    "samenvatting": "Een veertienjarige jongen uit Nederland is opgepakt na een vermoedelijke aanslag op verkeerd adres in Antwerpen. De tiener stak in de nacht van vrijdag op zaterdag zwaar vuurwerk af bij een woning, maar moest waarschijnlijk in de straat ernaast zijn.",
     "datum": "2026-12-27T21:13:00.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/epsxh4ca3v11_sqr256/1871/0/3744/3744/jongen-14-uit-nederland-opgepakt-na-aanslag-op-verkeerd-adres-in-antwerpen.jpg"
@@ -1286,7 +1286,7 @@
     "titel": "Beau Greaves eerste vrouw ooit bij laatste zestien WK darts na zege op Drayton",
     "normalized": "beau greaves eerste vrouw ooit bij laatste zestien wk darts na zege op drayton",
     "link": "https://www.nu.nl/darts/6421125/beau-greaves-eerste-vrouw-ooit-bij-laatste-zestien-wk-darts-na-zege-op-drayton.html",
-    "samenvatting": "Beau Greaves heeft zondag als eerste vrouw ooit de laatste zestien van het WK darts bereikt. 'Beau 'n' Arrow' versloeg Jack Drayton met 4-2 en is Fallon Sherrock nu voorbij als beste vrouw ooit in Ally Pally.",
+    "samenvatting": "Beau Greaves heeft zondag als eerste vrouw ooit de laatste zestien van het WK darts bereikt. 'Beau 'n' Arrow' versloeg Jack Drayton en is Fallon Sherrock nu voorbij als beste vrouw ooit in Ally Pally.",
     "datum": "2026-12-27T21:58:04.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/5i1xyqrahshg_sqr256/349/0/1598/1598/beau-greaves-eerste-vrouw-ooit-bij-laatste-zestien-wk-darts-na-zege-op-drayton.jpg"
@@ -1310,13 +1310,13 @@
     "foto": "https://images.nu.nl/m/orexxyuaqdi6_sqr256/906/0/3196/3196/duitser-schindler-gooit-eerste-negendarter-op-wk-darts-in-exact-twee-jaar.jpg"
    },
    {
-    "titel": "Live | WK darts | Luke Littler op achterstand tegen Scott Williams",
-    "normalized": "live wk darts luke littler op achterstand tegen scott williams",
-    "link": "https://www.nu.nl/sport-overig/6421122/wk-darts-luke-littler-op-achterstand-tegen-scott-williams.html",
+    "titel": "Live | WK darts | Beau Greaves boekt historische zege, later Littler in actie",
+    "normalized": "live wk darts beau greaves boekt historische zege later littler in actie",
+    "link": "https://www.nu.nl/sport-overig/6421122/wk-darts-beau-greaves-boekt-historische-zege-later-littler-in-actie.html",
     "samenvatting": "Goedenavond en welkom in dit liveblog. Hier houden we je op de hoogte van het WK darts. Veel plezier!",
     "datum": "2026-12-27T20:29:33.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/uvlxjweasebv_sqr256/1023/0/3856/3856/wk-darts-luke-littler-op-achterstand-tegen-scott-williams.jpg"
+    "foto": "https://images.nu.nl/m/uafx2deawqao_sqr256/698/0/2779/2779/wk-darts-beau-greaves-boekt-historische-zege-later-littler-in-actie.jpg"
    },
    {
     "titel": "Gehavende Chris Huizinga verrast op NK na fietsongeval: 'Knap wat hij doet'",
@@ -2182,9 +2182,9 @@
   ],
   "brabant": [
    {
-    "titel": "Trump zegt chipwetten die ASML kunnen raken toch niet te gaan ondertekenen",
-    "normalized": "trump zegt chipwetten die asml kunnen raken toch niet te gaan ondertekenen",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041058/trump-zegt-chipwetten-die-asml-kunnen-raken-toch-niet-te-gaan-ondertekenen",
+    "titel": "Trump gaat chipwetten die ASML kunnen raken toch niet ondertekenen",
+    "normalized": "trump gaat chipwetten die asml kunnen raken toch niet ondertekenen",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041058/trump-gaat-chipwetten-die-asml-kunnen-raken-toch-niet-ondertekenen",
     "samenvatting": "President Donald Trump heeft zondag gezegd dat hij een door het Congres al aangenomen wet die de export op Amerikaanse chips beperkt, waaronder de zogenoemde Match Act, niet zal ondertekenen. Hij voegde eraan toe dat hij toestaat ​​dat de wet ook zonder zijn handtekening in werking treedt. &#xD;&#xA",
     "datum": "2026-12-27T22:12:00.000Z",
     "bron": "Omroep Brabant",
@@ -2405,278 +2405,6 @@
     "datum": "2026-12-27T09:00:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzQ4OTQyODktMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1OSGZ4bXE3N3ZhdzM1MXdCbE9HdHR2Z0dkbnJRN0gxMk51OFdUdHZqeTE4JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   }
-  ],
-  "borsele": [
-   {
-    "titel": "Ongeval met letsel op N254 in Nieuwdorp",
-    "normalized": "ongeval met letsel op n254 in nieuwdorp",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR2syUzRHbFRaRzFjZk9nS1BxM1ozeS1JYjlhTkx5Z0tDbVUwN2F5cXp3THpwdVJBQ0tWdlVud3A3Y3hvVUdYc0V4T3RrYjJ0MHZGb2MzTzBBVndvQVJ1Skc3Nko0Mm81ZW04bUNoLUtDNGtTOFNsa3huM2p5ZnZnWGdvVjg3REoxVmIzUll0SQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-27T11:01:42.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Vrouw gewond bij eenzijdig ongeval op N254 bij Nieuwdorp",
-    "normalized": "vrouw gewond bij eenzijdig ongeval op n254 bij nieuwdorp",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRU15OXlFNzNGVVF0cjhVbUZhTVZEcDE2Nlo5bmZzQzlRd2s0WFlKZG5uLWg2UGZ4WGdWdlRNclBBbTd1SXQ5NDRvRGRRN2E2Um05aUItclhpWFVjSmEwLU9ETTgzaHNBLXpnSThtUTVJSlYwTGx1a1l0eE5vbEVpUkMyaEJfb1pfN2hIdWdrUDAzeWtsd1Jn?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-27T11:01:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Rubriek Uit de Oude Krantenbak: Het Kruissetunneltje",
-    "normalized": "rubriek uit de oude krantenbak het kruissetunneltje",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVGxNM2FPQkkyaXpLZzZJQ2hmU3NuUTFGdUxoRFRtLUVtTXlPaXl5cERpZWk0UE5IZWFfdEhnRFdvNkVERVc1SFdUQ0xfTG8yUC04TTFGSTRCaG9kYl9fSmtZTjc4OXVqY1ZMQmFFVlFINS1NOW9vbmZmVnF0UC1hWEF5U2NuQ2NGU2dzZldETl90Uk9Pc1c5TVp4T3JqLVNzYjh3bA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-27T11:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Divisieploegen weer in actie tijdens Borsele Sloepoort Cup, ook veel animo voor toernooi met lager spelende clubs",
-    "normalized": "divisieploegen weer in actie tijdens borsele sloepoort cup ook veel animo voor toernooi met lager spelende clubs",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbU16U0sxc3J2cXhXaDd5YkRCUVc1amdoNThvS2E1VkUyejlHS2VKeUZKSVE2cEozZXVMRG56UWFCR2tIb3RBOU5LaVhlYXl2bTlWMzFUbXdab0FzMjk4WWZRbGp0NzJyeE1pVktKR192ZGUtZmttcmZQZzJDTXFHN2ZYT2FkWTF0eHQ5MC1xeXY0dHpPRllaZVpRQ0hnRE5rU0lpckVYRkFMWkxyemkzc3l1c1Iza3RTQmV0NmVmUkdtRHZQU0xhN2VqcHVHSDNjcWt0ZnZoc0JzamhnSXhadDJGUmZKVGpJWTh1b0N3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-27T10:47:21.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Wat weet jij over het afgelopen jaar in Borsele? Test je kennis met deze eindejaarsquiz",
-    "normalized": "wat weet jij over het afgelopen jaar in borsele test je kennis met deze eindejaarsquiz",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYzhUQjFsZ0lXQjR2ajZxZHhKSU9xRFlQNVFES2ZSWFlkS0s1MnFWdm1oTVVjZFBhTGF2RFJfNzA4LVJ6azlqWDEzUlJKS2VTeGtqelNTVTVnSjJwaXc2M0RESDNpZTU1M3U0UUN0bGxlU01TRkZIYXlPczlqckdfX3ZKek1zWksyNF9nODRRZGxkSVhhc1EtSkx6VnlEWVY0QmNUSHU5TmFVRDhmdVB5ZHNXTm9PTlNHV053S18waTU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-27T08:01:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Zeeuwse divisionisten treffen de talenten van NAC, Sparta en Willem II op de Borsele Sloepoort Cup",
-    "normalized": "zeeuwse divisionisten treffen de talenten van nac sparta en willem ii op de borsele sloepoort cup",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS2ctbjBOcXJYYnByOW1NSFdSYWw2UDQyYVlYUUQzR1Uzd1FMcklFbXUxaldWS2FIR3Q4bDFmR0xCNWR2dE1SOXNCbURmaHZaaHFqUzd5NXUxSF96MmZ2QkdzblBXbkZFUTVOMTBLNFN0Rkhjd3ZQaXpJcmVzV1hDOU0tcE1IT1dkNTQ1cV9XTDFNRExFN2tYaFlSSVJPRURMMzdkbWp3UWUwaEVmZnRYcVhtSUY1T2xIbDI1eElaR2h0TmYzdFdyVTUyeHZidw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-26T21:49:20.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Consumentenbond waarschuwt voor nieuw AI-poppetje",
-    "normalized": "consumentenbond waarschuwt voor nieuw ai poppetje",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRHFheWMxdm8zTTRXU29ob21hN0otcVU5aWVqamNkNFlXWnFBUlY2SllrU2lHUk54WU5zdzJ0LWIwQnBjb0tiY0FKdjF4WEhfM0lBQ0JLSzBhY0g3a0pLS3lkMkJzM0tYRlpiVVctV0o5RWoyRWd3VzFQRVNBSE02dWhjWVdXSmZmX2NKRzZKYmJBVjZieUVYVGVQN0lQUTdHNlE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T17:04:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Vuilnisbakken tijdelijk afgesloten rond jaarwisseling",
-    "normalized": "vuilnisbakken tijdelijk afgesloten rond jaarwisseling",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFdLdy1EdXQyZl9lbXBBcVdjRVJDMVZLSWVGYWREX1lfVW1JREJ2Z0syTXd5Mk0tWTUwMGM5U0hwWXRCcGxkN3A4Rnh6TVpEYVZaWEl6NXNBZkV1RVpJNFJYN0JvT0k5UFVrUFR0djNlNmxraFJuZlBOdGw1a094S0hScC1Eai1mb1BKNGhZUWFYeER4blA2VnFsQi1Uck45OUV6T0xNMA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T13:33:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Geen GTA, maar Slabberjan: broers Bosselaar brengen vergeten spel terug naar het dorp",
-    "normalized": "geen gta maar slabberjan broers bosselaar brengen vergeten spel terug naar het dorp",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQkFTR25lNjhKWElGYlJDYml5aXh3TWR0cVpxWWdteS1GQzVvY0xHNldXVnFrLXpyc1p4XzdObkxaOGRZTEtHbFJNMWlfZE91M2QzTGstZEF2VW03a2dFbFJuOUxmbEtaV2dWcmxkQ25DaFdwV2hjM0QzeVdXTi1QUExHQkV4aXB1djZSLUk1RXc1Q0lNN0s1S3Zybi1Xa2dHT0tEb3hYUzVXdkNpY3Zna2VpMEZNYnhEaG16Yw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T09:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Verschuiving bij Top 2000-favorieten in Borsele: Queen zakt twee plekken",
-    "normalized": "verschuiving bij top 2000 favorieten in borsele queen zakt twee plekken",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOUVhVjNDR2NBVW1lVEpMS2tYQ2RCLXppaHMwblYtcndSNEE3dE9GUTV0bmJEU2dKQW5iTkFIUUhXNUc3THBRVjF5UUJVWkxJZUpqQVVod3dwSHhaSjg5UVlyS3BHQ3NlT2dRU3VLOW9JUzFhVnNSc1lFeDNsa0pRNjhjZHhpM0VvSU1WQlJ0MmFhblQxb1RVdlZYenktOUpvSm5CV3ZxOWxKdG1z?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-25T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Reisinstructies voor rijden door Westerscheldetunnel",
-    "normalized": "reisinstructies voor rijden door westerscheldetunnel",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPREdrWGxBNjF2NG1oNjdWdGZDYUtnYXFNZG1FZEZqa0l5c2Z3T2VGNmpLNnNqUGtzQjhKeVg1MHBjZ3pianlqelI3U0d5VkpoZEFSdzBMckZ6eWozNk84UzZINnl6VlBzZF9fd0NLcDN3SURXanFubFlycmhzc0dtaTFDU1NfUjRtakpmM2k4LTNYMXowNTF4eFlsQ2toOUoxMWRaR09R?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T18:07:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Waterongeval Venkel in Heinkenszand",
-    "normalized": "waterongeval venkel in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOTZZalk5dHB4dzRGMy1CRy1VTjg5SF9NaGdGVTBGX1JYS3ZuMVZyMzdqSHpjZTNSdjZFVVVFekdxaF9kbEZqcE5hM1A5T2JodFloLUxfMG56bnVDcjJTR0oxUFNWQ052UV8wdUxMa3JIVlJIdWFTTnlENnExZ3kzRmJPSVI2bjNFanc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T15:42:44.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Inbrekers lieten Borselse bedrijven in 2026 met rust",
-    "normalized": "inbrekers lieten borselse bedrijven in 2026 met rust",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR3QwR3A2am9MYXhFOVBXYm9QMHlrOGZIQWtoeGFpZUhQdmFBdmpGYjIzSHhhbWdVUV9aVmVZR2NrRF93NFplY1hPbWc1b2pLN3U1SG5SOW41NjYybzdEcU1yNk1YSzRDVUpPb1VGRldiM1pzMk9wR3F5MS1HZFBwMkNvLUcwV0tWYzltUWt5UHNlR2VocnYyejV1a1l0VEJGM0pkVjJ3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T13:57:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Gemiddeld 172.000 euro overwaarde op een huis in Borsele",
-    "normalized": "gemiddeld 172 000 euro overwaarde op een huis in borsele",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVHIzcDVpZWhTRGpXQ1hGY3JOR1lmSUw1V3FvWWFnbVZSY2JlYTl1SG9ua2k3Zjc3aFZfYlVBT3lXOVFwU2Z2YmkxcnFpUGRVUWNmdlB6RGZLWWdmaEhfQ3Uzc0oyS3FfVGdWcGVBb2VWbFgxLW02WkdMZlpLbWkzb2gxOWR0djh3M0pyaUx6d1p1QWhyOV9obA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T16:34:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Afgelopen week 17 meldingen van de gemeente over onder meer bouw in Borsele",
-    "normalized": "afgelopen week 17 meldingen van de gemeente over onder meer bouw in borsele",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTXJBTlJuRGdEeHlVQkpuSThsaEpqdlBPdjZKcDFjNWEyOG9qUHR5S1dhWllkcERvaDR5NU9vRXBNVmJfQmZtMlZpOENpYl94NVl2YlhQVVFPNE9TM3NReFdybmFyakVocG1OQzEzaXZueFF0aHBBYVdndlUycmFGOXhsWjAyS0tRdGdlRzRveXlVXzBwY1VBT1gyLTBxUUN4a0s5WWJGcXNIRlR5SkJpTQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T10:02:52.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Platina echtpaar: hij ligt op zijn 91e nog onder een oldtimer, zij schenkt perenlikeur van 41 procent",
-    "normalized": "platina echtpaar hij ligt op zijn 91e nog onder een oldtimer zij schenkt perenlikeur van 41 procent",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbm9XY2lwM2VZU19rQTNRUmp4RUhoWDV2RUU2VWJ1cGs4aGhMY3hOMEZhbUJvcTlENHpXMzJzVy1KakVxR1h5ZVBsRnQ0QlRUeDItT2FnMElVRldzV1VPUmlUcE45bnhVX2o0T2tjNjNBZjJGcE5kTlN3WTR1anlvOGFTV2NlR0hLcXVadi0wWl9Hc2ZwWUxUdHNqa1QxNF94Q0NjaVhGN3pma1dWVFJXMjhWcW8yNkZFbktDWThINXIzZWd5dHdCdmZwUGFCOHpk?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T09:00:08.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Verbreding laatste stukje eenbaansweg tussen Walcheren en Westerscheldetunnel kost bijna 22 miljoen",
-    "normalized": "verbreding laatste stukje eenbaansweg tussen walcheren en westerscheldetunnel kost bijna 22 miljoen",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVEk5WU5yaDZkYy1vVkYwVWdxWWplSnVObW5JM2M5dldDLTR1c2ZRT1oyYzdENzNiclpRMlhqVFZPR2xha3doLWlWaHVPXzNZWUFGZEgzcjFla2lzMjlEdEJXSzQ5a2F6ZHVMLUczeHlJVzVTUzFtNk85Y19zTkJ1WE5nWmRHWTI3LXI2MXJobDNseG9LT0VJSWFvMzdBcmFyOEh0QTRfYWhNVmY4OFFRN01rZVRqS0IxWVpCMHlVa0VQUmpMT2xWSjFrSWRoanlWeEE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T05:15:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Openbare vuilnisbakken in Borsele gaan tijdelijk dicht rond jaarwisseling",
-    "normalized": "openbare vuilnisbakken in borsele gaan tijdelijk dicht rond jaarwisseling",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXVuQ2xuU3RicU5kU2thZ1NyS0FWcjBxbHo5NGV4bkpTUWJvOE9BQ2xrdVlnVGpOYzVINGdwWUxqMDVDQ3l1bC1SdUxYNVBucE9GR3RCUjJtdTZ6RHlkNVYwUUY2T2lyUkZqUXgwNTE4b0M4OTRIMnQxUzljNzRIRVVWZjQtTV9ObF9aVzN3REd5QXMtUXdVNEZ6QXR2ZlZTOG5PTk5KMlVEenRRb2c?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T13:35:24.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Workshops in Zeeuwse dorpen over digitaal meedoen",
-    "normalized": "workshops in zeeuwse dorpen over digitaal meedoen",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSHBPeGVSdWM3V0tzcWJma2h6UklBTFRjTWljTlNiNGpKMGRUZFlUUC1VNW1UcjcxXzFoaDBzc3BlRTczTy1IdTBxekJybHhYcEIxR3BaSlN3SkZmUGVBc3lGVi1lQnJsbGV6b2pab3ZrOHZIM1VTV21veUhBVnVmclB3NWk4SHRMQnpHUm9GN1phdVN5VWNxNDRYeWwwTzBrd1E?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T10:10:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Borsele vruchtbaarste gemeente van Zuid-Beveland",
-    "normalized": "borsele vruchtbaarste gemeente van zuid beveland",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV045cXFLMGFqdzdlZWZGQ19sZnc2blo3M1NxcEh0dy1oZHo3X3hHczdSNU1IU3pkT2E3Y09EQms1MnBnRXd3VDNfMHdYNkF1bXRJeXExLWJXeHFNNGN4Z2xwQzNFN2ZKck5zTFFLSk9JNDlWWkZVajJVa1JqOEVRaGRQdVBZOFE4R0x0N3VJQnFWMWV2N2xxaFJSWE43eVVv?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T07:54:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Minder armoede, vaker een (bij)baan: zo gaat het met de kinderen in Borsele",
-    "normalized": "minder armoede vaker een bij baan zo gaat het met de kinderen in borsele",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRENPTGpqS2VJeEM2V09hUFVJLVA5NmFrSk1UNVpEaVRMQ3BqOFliNUdCOHcwYURBNkN6bE0xMGl2OVh5QWNvVGNVbVJwaWJmRUlkT21oVkp0cFdqeVNPejZOalZGLWxpdVdZNFdHdXNUaEJzOUQyZ3pUbWZUS256c2pIZXNVNXFQRkpuckhwQjh3Mk90R2c4NldocC00cmhkb25LTXdZVUhyaHJCNHc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-21T13:59:48.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Rijk neemt meerderheid kerncentrale Borssele over",
-    "normalized": "rijk neemt meerderheid kerncentrale borssele over",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGUzdTVpSlRIdDNMeUFpcEE0dnNrNW5aM2Zac04zYVpveU9kNnQtRDY4TWNKeEF3TURSeUFtYVpTMjFIcUxtV2RUZ21JemlxZXZ6R2VVcVZORGJjeWtWTUNoX3liU213Rm84TVZpRjU3aHdoYm5rSzE5eHk5MDd5TktkUm1JU3IzVVNNeEd3SFk3U0d2elZSZnN4MkZ5OW0zcHc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-21T12:10:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Spreekuren wijkagent Borsele in januari en februari",
-    "normalized": "spreekuren wijkagent borsele in januari en februari",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXJNTlFVRkhyZGF0aHhCRnZfai0yb2FRUWlVb1RCVlY5N2o2b0FpYW9sc2FfckVmZVZhNkF3RGc5WnZuM1VTYzV0N2pxRDluVWVFTVJIazVteWtXT1dIeTE4VlVrTzdUVkU5RUpzenhGb0RzV0QtbmZzcFhodVl3bUhMeWZQU3AyZnMyQVBDNFgzVnVKXzQ4b3dsbl9HTmpLc2pEaA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-21T09:35:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Aantal leegstaande huizen in Borsele neemt iets toe",
-    "normalized": "aantal leegstaande huizen in borsele neemt iets toe",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdjlkNko5aWdYNGxKY3BSSVFIdm9YWFN2NmpoVHgxOTN4NjlBYzZfYUk1V2R5aDNFcjRubjN4SVF6OVNXMEpXeGhxN3FxUTlMLTBtUnRXZXZIaHR3N2hNTUdRanNpQklzdWpCajljZ2pIbS1lVnk1YzhWa3hpSFhkQWtCQ1MzaXU4WGRJYUp1TzlZUQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-20T07:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Stroomnet in Borsele is rond etenstijd 61 procent drukker dan gemiddeld: zo piekt het in jouw buurt",
-    "normalized": "stroomnet in borsele is rond etenstijd 61 procent drukker dan gemiddeld zo piekt het in jouw buurt",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeFlyRzcxUHAxeW1iOFRwNVhqQnVWdXhOMVB3WGtVVzJIQk5Tc1dNNkJfNnM1QWtlVHRkSEh4cjhKVU9kZHJSWDRFbUNPbG1zWnBVYVB5SWZVMFlwQ2k4MFBkSjF1dUxzTHlBNW1Nd09wWExxaFdfM1N0NGU3THVBeXFva3c5UWk0XzJ5d1pFT3JjdzktVS1MWU05VVpvWTBSR09BNXVtdF9ja3NnNDBvek1tYXRxWmZXeEI4bVFGSGtjOUhQUC1YaHotZDd5RlM5?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T16:34:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Gemeente Borsele waarschuwt voor misleidende berichten over gratis thuisbatterijen",
-    "normalized": "gemeente borsele waarschuwt voor misleidende berichten over gratis thuisbatterijen",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeW5jQ2lfYTJYRUViOE43RWZ5Mk1sVmhKakNuX0FjbjRQTElvUjRmUFhOVzB3dE1Bc292cVpwTng4Y001M21jTWZvSzB4VnQ2cU5kdFhHMFFKVERjUmtnNExvOXdoYmhLUjRoNThfLWNtZ1NFNWlzLWdRdnlLZmxaNnk3czFnZFFUQlMwOU16akpPWTF4UXhLX3YweGk5LXZRRldZQ0dxZ19ES1FHb01raWV3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T14:55:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Feestelijk moment voor nieuwe Nederlanders in Borsele",
-    "normalized": "feestelijk moment voor nieuwe nederlanders in borsele",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWk1Jck4zQzFOYXBNSjd3eTVrUEZtZ0ZiUTZ3NW13WjdFUXhyU2RJeGR2QXFVenBCeXJNWFdQSy15S29aQnhyMVE1SXdZVGNxWm95QTRxQjR2azFlVzh0YmUwQ0Y3bElZOHR3amdLV3g1MnFrY1lNOF9NUi10Z2JwN0JtX1drV0tNR3JpSnJqTzM4dkhtZTVYT1RNX2hDV1dHLTJiT1pIOA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-16T09:24:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Gemeentehuis Borsele heeft aangepaste openingstijden rond feestdagen",
-    "normalized": "gemeentehuis borsele heeft aangepaste openingstijden rond feestdagen",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2hDeWtvQmxlMnZ2QUptQVlTV1RzMlg2VlpBenU5aVJVSXQ1QjJrTU80N2l4RDJTZjhPMS1VTloxRjZ1azBNWGN5ejU4a2NOOXdiSjlOcGtZdmNsLWZ6em5Sd1Atb01IMFJ6TkFkcEFLblBadXBHY0hmTnhwSFhrX2owOGNfS2VZSmZ6SS1DQi1jdk5zUE90OG9jMEN0QWd2Rm50VC1NQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-15T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Borsele verlengt opvang Oekraïners op vakantiepark Hof van Zeeland",
-    "normalized": "borsele verlengt opvang oekrainers op vakantiepark hof van zeeland",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDI5aFg1WXpXaURKRVZQUXZxUFVJVkRPRTNIZ0lEMi0xZ0QwMDBnMURvTFdBVFVfYW5TR3lDaU13Wm1FaFQxbVk2SVR1RVVIQWdEcm5IU2c2Uk5uUTl0aE9jM18zQ2VxTjJHYzRPNWYwbGp5SWZmdldvUzhHbkgzTXc5bGtabkZrRHVGOFFrYWZGR3cwWGJNZy1OTGw5aVNreE9iUA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Vijftien basisscholen in Borsele doen mee aan Trommel zonder rommel-dag",
-    "normalized": "vijftien basisscholen in borsele doen mee aan trommel zonder rommel dag",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYjFUay1XZWoycWg5T2ZnbVB2eGJPbjN1R01ndG11LU5YWlFZNkIxc1lrZXNPR0dQUi1zTmVXdFJaOGdTTV9OczJwRjBNRmx4VFNKYkpKY05IQ3k1cHdBZjZrVC04V2wwTE5xMWJUQmRpc3owQzd0bngwNkJ0SWpDdVRrTk93eHFkSFJtMTNrUm1idy1WY2lZR2RHNkU2Z18tZWY5YkVoOU5wMGhW?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T11:47:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "kwadendamme": [
