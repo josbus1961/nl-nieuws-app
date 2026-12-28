@@ -1,16 +1,70 @@
 {
- "gegenereerd": "2026-12-28T07:06:55.193Z",
+ "gegenereerd": "2026-12-28T07:32:23.841Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "Elf mensen vermist na instorting flatgebouw in Duitsland",
-    "normalized": "elf mensen vermist na instorting flatgebouw in duitsland",
-    "link": "https://www.nu.nl/buitenland/6421137/elf-mensen-vermist-na-instorting-flatgebouw-in-duitsland.html",
+    "titel": "Live | Cuba | VS voert aanval uit op militaire faciliteit in haven van Havana",
+    "normalized": "live cuba vs voert aanval uit op militaire faciliteit in haven van havana",
+    "link": "https://www.nu.nl/live/6421086/cuba-vs-voert-aanval-uit-op-militaire-faciliteit-in-haven-van-havana.html",
+    "samenvatting": "Hallo en welkom in dit liveblog. Hier houden we je op de hoogte van de Amerikaanse invasie in Cuba.",
+    "datum": "2026-12-28T07:28:58.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/naqxjeba19l3_sqr256/1265/6/2512/2512/cuba-vs-voert-aanval-uit-op-militaire-faciliteit-in-haven-van-havana.jpg"
+   },
+   {
+    "titel": "Trump meldt 'precisieaanval' VS op Cuba",
+    "normalized": "trump meldt precisieaanval vs op cuba",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672809/cuba-aanval-vs",
+    "samenvatting": "De Amerikaanse president Donald Trump meldt dat de VS een 'precisieaanval' heeft uitgevoerd op Cuba. Hij stelt dat de aanval op de militaire basis in Havana gericht zou zijn op het Cubaanse drone- en raketprogramma.",
+    "datum": "2026-12-28T07:24:41.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/28/ANP-579525139.jpg?itok=FlDXkBfZ&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Flatgebouw in Leverkusen ingestort, elf mensen vermist",
+    "normalized": "flatgebouw in leverkusen ingestort elf mensen vermist",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672807/leverkusen-duitsland-flat-ingestort",
+    "samenvatting": "In het Duitse Leverkusen is een appartementencomplex ingestort. Dat meldt de plaatselijke brandweer. Elf mensen worden nog vermist. Er wordt in het puin gezocht naar mensen die bedolven zijn geraakt.",
+    "datum": "2026-12-28T07:21:25.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/28/ANP-579649212.jpg?itok=yyT1p6wZ&amp;offsetX=0&amp;offsetY=134&amp;cropWidth=1277&amp;cropHeight=718&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Trump: VS valt Cuba aan, militaire doelen in haven van Havana geraakt",
+    "normalized": "trump vs valt cuba aan militaire doelen in haven van havana geraakt",
+    "link": "https://nos.nl/l/2645580",
+    "samenvatting": "President Trump zegt op zijn eigen Truth Social-kanaal dat de VS Cuba heeft aangevallen. Het zou gaan om een \"precisieaanval\", bedoeld om het \"offensieve drone- en raketprogramma\" van Cuba uit te schakelen. Hij schrijft ook over de vernietiging van een militair complex en een marinewerf in Havana. D",
+    "datum": "2026-12-28T07:19:12.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/G/6/g/Q/q/NnjZmKt8xjVPBSt7HEDeF6T39NBNA28zuY42qd3/4x2x1056x594-1024x576.webp"
+   },
+   {
+    "titel": "VS valt Cuba aan, Trump spreekt van 'succesvolle precisieaanval'",
+    "normalized": "vs valt cuba aan trump spreekt van succesvolle precisieaanval",
+    "link": "https://www.nu.nl/buitenland/6421140/vs-valt-cuba-aan-trump-spreekt-van-succesvolle-precisieaanval.html",
+    "samenvatting": "Het Amerikaanse leger heeft een aanval uitgevoerd op Cuba, schrijft president Donald Trump in een bericht op Truth Social . Volgens Trump is een militaire faciliteit en een scheepswerf in de hoofdstad Havana verwoest. De \"precisieaanval\" was \"volledig succesvol\", schrijft hij.",
+    "datum": "2026-12-28T07:14:55.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/fxsx75kap0fw_sqr256/713/6/2394/2394/vs-valt-cuba-aan-trump-spreekt-van-succesvolle-precisieaanval.jpg"
+   },
+   {
+    "titel": "Singapore klaagt 5 mensen en 7 bedrijven, zoals Megaspeed, aan om chipsmokkel",
+    "normalized": "singapore klaagt 5 mensen en 7 bedrijven zoals megaspeed aan om chipsmokkel",
+    "link": "https://nos.nl/l/2645579",
+    "samenvatting": "In Singapore zijn vijf mensen en zeven bedrijven aangeklaagd op verdenking van het smokkelen van Nvidia-chips naar China. Een van die bedrijven is Megaspeed, de Singaporese cloud-aanbieder die in opspraak raakte door de affaire tussen Nvidia-directeur Jensen Huang en een topvrouw van Megaspeed. De z",
+    "datum": "2026-12-28T07:12:40.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/A/f/C/i/8/imSitgsuf9MeRpHeivnX2SNwRYY39K7vPbLyzyz/8x284x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Flatgebouw in Duitsland stort in na mogelijke explosie: elf mensen vermist",
+    "normalized": "flatgebouw in duitsland stort in na mogelijke explosie elf mensen vermist",
+    "link": "https://www.nu.nl/buitenland/6421137/flatgebouw-in-duitsland-stort-in-na-mogelijke-explosie-elf-mensen-vermist.html",
     "samenvatting": "Elf mensen worden vermist nadat maandag een appartementencomplex is ingestort in Leverkusen. De brandweer zoekt naar mensen onder het puin in de Duitse stad. Eén persoon is gered.",
     "datum": "2026-12-28T06:58:38.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/l3sxgm3aaste_sqr256/675/0/3668/3668/elf-mensen-vermist-na-instorting-flatgebouw-in-duitsland.jpg"
+    "foto": "https://images.nu.nl/m/nokx590ad30f_sqr256/564/0/3667/3667/flatgebouw-in-duitsland-stort-in-na-mogelijke-explosie-elf-mensen-vermist.jpg"
    },
    {
     "titel": "Japan executeert man die negentien mensen met een beperking in hun slaap vermoordde",
@@ -20,15 +74,6 @@
     "datum": "2026-12-28T06:54:40.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/28/ANP-404239815.jpg?itok=sBeJPOeG&amp;offsetX=0&amp;offsetY=45&amp;cropWidth=2000&amp;cropHeight=1125&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Appartementencomplex in Leverkusen stort in, elf mensen vermist",
-    "normalized": "appartementencomplex in leverkusen stort in elf mensen vermist",
-    "link": "https://nos.nl/l/2645577",
-    "samenvatting": "In de Duitse stad Leverkusen is vanochtend vroeg een appartementencomplex ingestort. De brandweer is massaal ter plaatse, elf mensen worden vermist onder het puin. Eén persoon is al gered, schrijft de Duitse omroep WDR . Hoe het gebouw kon instorten, is niet bekend. Rond 03.30 uur vanochtend kreeg d",
-    "datum": "2026-12-28T06:44:48.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/H/S/Q/4/E/CUh2A6kghX5cWaDqLacTJin6GHzv3vwSJ4dzxFv/8x420x3984x2241-1024x576.webp"
    },
    {
     "titel": "Trump beweert dat Cuba 'overal' wapens heeft en voedt geruchten over invasie",
@@ -227,51 +272,6 @@
     "datum": "2026-12-28T01:08:42.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP281226003-1.jpg?itok=e0437Elb&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "14-jarige pleegt aanslag in Antwerpen, maar vermoedelijk op het verkeerde adres",
-    "normalized": "14 jarige pleegt aanslag in antwerpen maar vermoedelijk op het verkeerde adres",
-    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672789/14-jarige-aanslagpleger-antwerpen-vergist-zich-adres",
-    "samenvatting": "Een 14-jarige Nederlandse jongen is in de nacht van vrijdag op zaterdag gearresteerd in Antwerpen omdat hij ervan verdacht wordt een aanslag te hebben gepleegd op een woning. Waarschijnlijk vergiste de jongen zich in het adres, schrijven Belgische media.",
-    "datum": "2026-12-28T00:10:38.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/28/ANP-519169059.jpg?itok=4OmCAbVN&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Ongehoord Nederland behoudt voorlopig toch uitzendlicentie, oordeelt rechter",
-    "normalized": "ongehoord nederland behoudt voorlopig toch uitzendlicentie oordeelt rechter",
-    "link": "https://nos.nl/l/2645567",
-    "samenvatting": "Omroep Ongehoord Nederland behoudt voorlopig toch zijn uitzendlicentie. Minister Letschert (Onderwijs, Cultuur en Wetenschap) heeft ON! per 1 januari uit het publieke omroepbestel gezet, maar de voorzieningenrechter heeft dit besluit opgeschort. Dat heeft ON! gisteravond bekendgemaakt in een video o",
-    "datum": "2026-12-27T23:58:24.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/5/K/v/d/9/wkZvcYQ1knPkjuEo4fWAzfQorz9XYjHfKxHg1Kb/8x145x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Hoogleraar wint Servische presidentsverkiezingen met grote overmacht",
-    "normalized": "hoogleraar wint servische presidentsverkiezingen met grote overmacht",
-    "link": "https://www.nu.nl/buitenland/6421132/hoogleraar-wint-servische-presidentsverkiezingen-met-grote-overmacht.html",
-    "samenvatting": "Radomir Saičic, die wordt gesteund door de studentenbeweging Studentenlijst, heeft de Servische presidentsverkiezingen met grote overmacht gewonnen. Dat bleek maandagochtend nadat de uitslagen van bijna 98 procent van de stemlokalen waren verwerkt. De 65-jarige hoogleraar scheikunde was vooraf al fa",
-    "datum": "2026-12-27T23:42:56.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/xgcx2jvatwe4_sqr256/699/0/3992/3992/hoogleraar-wint-servische-presidentsverkiezingen-met-grote-overmacht.jpg"
-   },
-   {
-    "titel": "Trump tekent chipexportwet niet, maar houdt die ook niet tegen",
-    "normalized": "trump tekent chipexportwet niet maar houdt die ook niet tegen",
-    "link": "https://www.nu.nl/economie/6421131/trump-tekent-chipexportwet-niet-maar-houdt-die-ook-niet-tegen.html",
-    "samenvatting": "De Amerikaanse president Donald Trump heeft zondag gezegd dat hij de door het Congres aangenomen wet die de export van Amerikaanse chiptechnologie beperkt, niet zal ondertekenen. Wel laat hij de wet zonder zijn handtekening in werking treden.",
-    "datum": "2026-12-27T23:05:59.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/lhtxkaza6u4p_sqr256/1440/0/5494/5494/trump-tekent-chipexportwet-niet-maar-houdt-die-ook-niet-tegen.jpg"
-   },
-   {
-    "titel": "Frank Ocean doorbreekt muzikale stilte na zes jaar met nieuw nummer",
-    "normalized": "frank ocean doorbreekt muzikale stilte na zes jaar met nieuw nummer",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672786/frank-ocean-deelt-na-zes-jaar-weer-nieuwe-muziek",
-    "samenvatting": "Frank Ocean (39) heeft voor het eerst in zes jaar tijd nieuwe muziek gedeeld. Zondag liet de Amerikaanse artiest een nieuw nummer horen via Instagram. Eerder deze maand ging het gerucht dat Frank met kerst een nieuwe plaat zou uitbrengen, zijn eerste sinds het album 'Blond' uit 2016.",
-    "datum": "2026-12-27T22:57:49.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP271226111-1.jpg?itok=jmzertf9&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -548,7 +548,43 @@
   ],
   "buitenland": [
    {
-    "titel": "Flatgebouw in Duitsland stort in na mogelijke explosie, elf mensen vermist",
+    "titel": "Live | Cuba | VS beschiet doelen in haven Havana, waaronder scheepswerf marine",
+    "normalized": "live cuba vs beschiet doelen in haven havana waaronder scheepswerf marine",
+    "link": "https://www.nu.nl/live/6421086/cuba-vs-beschiet-doelen-in-haven-havana-waaronder-scheepswerf-marine.html",
+    "samenvatting": "Hallo en welkom in dit liveblog. Hier houden we je op de hoogte van de Amerikaanse invasie in Cuba.",
+    "datum": "2026-12-28T07:28:58.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/naqxjeba19l3_sqr256/1265/6/2512/2512/cuba-vs-beschiet-doelen-in-haven-havana-waaronder-scheepswerf-marine.jpg"
+   },
+   {
+    "titel": "Trump: VS valt Cuba aan, militaire doelen in haven van Havana geraakt",
+    "normalized": "trump vs valt cuba aan militaire doelen in haven van havana geraakt",
+    "link": "https://nos.nl/l/2645580",
+    "samenvatting": "President Trump zegt op zijn eigen Truth Social-kanaal dat de VS Cuba heeft aangevallen. Het zou gaan om een \"precisieaanval\", bedoeld om het \"offensieve drone- en raketprogramma\" van Cuba uit te schakelen. Hij schrijft ook over de vernietiging van een militair complex en een marinewerf in Havana. D",
+    "datum": "2026-12-28T07:19:12.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/G/6/g/Q/q/NnjZmKt8xjVPBSt7HEDeF6T39NBNA28zuY42qd3/4x2x1056x594-1024x576.webp"
+   },
+   {
+    "titel": "VS valt Cuba aan, Trump spreekt van 'succesvolle precisieaanval'",
+    "normalized": "vs valt cuba aan trump spreekt van succesvolle precisieaanval",
+    "link": "https://www.nu.nl/buitenland/6421140/vs-valt-cuba-aan-trump-spreekt-van-succesvolle-precisieaanval.html",
+    "samenvatting": "Het Amerikaanse leger heeft een aanval uitgevoerd op Cuba, schrijft president Donald Trump in een bericht op Truth Social . Volgens Trump is een militaire faciliteit en een scheepswerf in de hoofdstad Havana verwoest. De \"precisieaanval\" was \"volledig succesvol\", schrijft hij.",
+    "datum": "2026-12-28T07:14:55.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/fxsx75kap0fw_sqr256/713/6/2394/2394/vs-valt-cuba-aan-trump-spreekt-van-succesvolle-precisieaanval.jpg"
+   },
+   {
+    "titel": "Singapore klaagt 5 mensen en 7 bedrijven, zoals Megaspeed, aan om chipsmokkel",
+    "normalized": "singapore klaagt 5 mensen en 7 bedrijven zoals megaspeed aan om chipsmokkel",
+    "link": "https://nos.nl/l/2645579",
+    "samenvatting": "In Singapore zijn vijf mensen en zeven bedrijven aangeklaagd op verdenking van het smokkelen van Nvidia-chips naar China. Een van die bedrijven is Megaspeed, de Singaporese cloud-aanbieder die in opspraak raakte door de affaire tussen Nvidia-directeur Jensen Huang en een topvrouw van Megaspeed. De z",
+    "datum": "2026-12-28T07:12:40.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/A/f/C/i/8/imSitgsuf9MeRpHeivnX2SNwRYY39K7vPbLyzyz/8x284x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Flatgebouw in Duitsland stort in na mogelijke explosie: elf mensen vermist",
     "normalized": "flatgebouw in duitsland stort in na mogelijke explosie elf mensen vermist",
     "link": "https://www.nu.nl/buitenland/6421137/flatgebouw-in-duitsland-stort-in-na-mogelijke-explosie-elf-mensen-vermist.html",
     "samenvatting": "Elf mensen worden vermist nadat maandag een appartementencomplex is ingestort in Leverkusen. De brandweer zoekt naar mensen onder het puin in de Duitse stad. Eén persoon is gered.",
@@ -611,13 +647,13 @@
     "foto": "https://images.cdn.nos.nl/3/2/F/8/C/M/fwJfQdLdUGnT6jAyeCKb1bjjujCHnTQLfSyRZ2G/107x245x2640x1485-1024x576.webp"
    },
    {
-    "titel": "Hoogleraar wint Servische presidentsverkiezingen met grote overmacht",
-    "normalized": "hoogleraar wint servische presidentsverkiezingen met grote overmacht",
-    "link": "https://www.nu.nl/buitenland/6421132/hoogleraar-wint-servische-presidentsverkiezingen-met-grote-overmacht.html",
-    "samenvatting": "Radomir Saičic, die wordt gesteund door de studentenbeweging Studentenlijst, heeft de Servische presidentsverkiezingen met grote overmacht gewonnen. Dat bleek maandagochtend nadat de uitslagen van bijna 98 procent van de stemlokalen waren verwerkt. De 65-jarige hoogleraar scheikunde was vooraf al fa",
+    "titel": "Hoogleraar wint Servische presidentsverkiezingen met grote meerderheid",
+    "normalized": "hoogleraar wint servische presidentsverkiezingen met grote meerderheid",
+    "link": "https://www.nu.nl/buitenland/6421132/hoogleraar-wint-servische-presidentsverkiezingen-met-grote-meerderheid.html",
+    "samenvatting": "Radomir Saičic, die wordt gesteund door de studentenbeweging Studentenlijst, heeft de Servische presidentsverkiezingen ruim gewonnen. Dat bleek maandagochtend nadat de uitslagen van bijna 98 procent van de stemlokalen waren verwerkt. De 65-jarige hoogleraar scheikunde was vooraf al favoriet.",
     "datum": "2026-12-27T23:42:56.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/xgcx2jvatwe4_sqr256/699/0/3992/3992/hoogleraar-wint-servische-presidentsverkiezingen-met-grote-overmacht.jpg"
+    "foto": "https://images.nu.nl/m/xgcx2jvatwe4_sqr256/699/0/3992/3992/hoogleraar-wint-servische-presidentsverkiezingen-met-grote-meerderheid.jpg"
    },
    {
     "titel": "Trump tekent chipexportwet niet, maar houdt die ook niet tegen",
@@ -780,42 +816,6 @@
     "datum": "2026-12-27T10:53:12.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/wgkxcioas6mb_sqr256/401/0/1063/1063/mexicaanse-tandarts-accepteert-pokemon-kaarten-als-betaling.jpg"
-   },
-   {
-    "titel": "Met inboedel en al vluchten inwoners van Paraguayaans rivierdorp voor hoogwater",
-    "normalized": "met inboedel en al vluchten inwoners van paraguayaans rivierdorp voor hoogwater",
-    "link": "https://nos.nl/l/2645473",
-    "samenvatting": "Een paar dagen na het uitroepen van de klimaatnoodtoestand gaat Paraguay over tot nieuwe grootschalige evacuaties. Door sterk stijgende waterstanden dreigen plaatsen langs rivieren te overstromen. De regering roept nu de inwoners van Alberdi, dat aan drie kanten grenst aan de Paraguay-rivier, op te ",
-    "datum": "2026-12-27T10:15:10.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/D/P/B/d/p/FQTzcHKeDxqb1Z7GJ2S4ZY1zQjKPWB9h29PiTBE/8x274x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Israël doodt leiders Hamas en Hezbollah bij grootste aanvallen onder Eisenkot",
-    "normalized": "israel doodt leiders hamas en hezbollah bij grootste aanvallen onder eisenkot",
-    "link": "https://www.nu.nl/midden-oostenconflict/6421076/israel-doodt-leiders-hamas-en-hezbollah-bij-grootste-aanvallen-onder-eisenkot.html",
-    "samenvatting": "Het Israëlische leger (IDF) heeft zaterdag twee kopstukken van Hamas en Hezbollah gedood bij de grootste aanvallen sinds het aantreden van premier Gadi Eisenkot. Het gaat om de stafchef van Hezbollah en een commandant van een zogeheten hoofdkwartier van Hamas.",
-    "datum": "2026-12-27T09:23:51.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/40ax19oaj0gg_sqr256/1021/10/3990/3990/israel-doodt-leiders-hamas-en-hezbollah-bij-grootste-aanvallen-onder-eisenkot.jpg"
-   },
-   {
-    "titel": "Aantal doden bij concert in stadion in Kameroen opgelopen naar 21",
-    "normalized": "aantal doden bij concert in stadion in kameroen opgelopen naar 21",
-    "link": "https://nos.nl/l/2645471",
-    "samenvatting": "Het aantal mensen dat door verdrukking om het leven is gekomen in een stadion in de Kameroense hoofdstad Yaoundé is opgelopen naar 21. Ook raakten 31 mensen gewond, meldt de overheid. Volgens de regering gaat het om een voorlopige dodental en worden later meer details bekendgemaakt. Eerder werd geme",
-    "datum": "2026-12-27T08:40:35.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/D/j/y/s/Q/ufaEhgud8Sfqb5womWre7S82E8WoZCMFoa3fdJK/0x541x2592x1458-1024x576.webp"
-   },
-   {
-    "titel": "Israël doodt Hezbollah-kopstuk, eerste aanval bij Beiroet sinds staakt-het-vuren",
-    "normalized": "israel doodt hezbollah kopstuk eerste aanval bij beiroet sinds staakt het vuren",
-    "link": "https://nos.nl/l/2645469",
-    "samenvatting": "Het Israëlische leger heeft gisteravond in de buurt van de Libanese hoofdstad Beiroet een luchtaanval uitgevoerd. Daarbij is een militair commandant van Hezbollah gedood. Het is de eerste aanval op een Hezbollah-kopstuk sinds het aantreden van de Israëlische premier Eisenkot op 10 december. Ook is h",
-    "datum": "2026-12-27T08:32:22.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/C/S/W/e/x/5bpJs2tR4WYbuebfuvYs7ygG5EMf1o1Ya9775v3/8x78x3984x2241-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1001,6 +1001,15 @@
    }
   ],
   "economie": [
+   {
+    "titel": "Singapore klaagt 5 mensen en 7 bedrijven, zoals Megaspeed, aan om chipsmokkel",
+    "normalized": "singapore klaagt 5 mensen en 7 bedrijven zoals megaspeed aan om chipsmokkel",
+    "link": "https://nos.nl/l/2645579",
+    "samenvatting": "In Singapore zijn vijf mensen en zeven bedrijven aangeklaagd op verdenking van het smokkelen van Nvidia-chips naar China. Een van die bedrijven is Megaspeed, de Singaporese cloud-aanbieder die in opspraak raakte door de affaire tussen Nvidia-directeur Jensen Huang en een topvrouw van Megaspeed. De z",
+    "datum": "2026-12-28T07:12:40.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/A/f/C/i/8/imSitgsuf9MeRpHeivnX2SNwRYY39K7vPbLyzyz/8x284x3984x2241-1024x576.webp"
+   },
    {
     "titel": "Van bonen tot vruchtensap: boodschappen mogelijk duurder door waterbelasting",
     "normalized": "van bonen tot vruchtensap boodschappen mogelijk duurder door waterbelasting",
@@ -1261,26 +1270,17 @@
     "datum": "2026-12-24T07:17:36.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/za8xa4mab5kq_sqr256/1891/0/4110/4110/economische-groei-valt-iets-hoger-uit-dan-verwacht-in-derde-kwartaal.jpg"
-   },
-   {
-    "titel": "Dit zijn de belangrijkste veranderingen voor je portemonnee in 2027",
-    "normalized": "dit zijn de belangrijkste veranderingen voor je portemonnee in 2027",
-    "link": "https://www.nu.nl/economie/6420070/dit-zijn-de-belangrijkste-veranderingen-voor-je-portemonnee-in-2027.html",
-    "samenvatting": "Goed en slecht nieuws voor je bankrekening in het nieuwe jaar. Vaste lasten zoals het eigen risico en stadsverwarming gaan flink omhoog en zonnepanelen leveren een stuk minder op. Maar er zijn ook meevallers, vooral voor werkende ouders en automobilisten.",
-    "datum": "2026-12-24T05:03:04.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/kwtx2raadf28_sqr256/1568/0/5504/5504/dit-zijn-de-belangrijkste-veranderingen-voor-je-portemonnee-in-2027.jpg"
    }
   ],
   "sport": [
    {
-    "titel": "Greaves beste vrouw ooit op WK darts: 'Maar Sherrock blijft altijd de queen'",
-    "normalized": "greaves beste vrouw ooit op wk darts maar sherrock blijft altijd de queen",
-    "link": "https://www.nu.nl/darts/6421130/greaves-beste-vrouw-ooit-op-wk-darts-maar-sherrock-blijft-altijd-de-queen.html",
-    "samenvatting": "Beau Greaves is dolgelukkig dat ze als eerste vrouw ooit de vierde ronde van het WK darts heeft bereikt. De 22-jarige Engelse is een ronde verder gekomen dan Fallon Sherrock zes jaar geleden. \"Het is fantastisch om een inspiratiebron te zijn.\"",
+    "titel": "Greaves beste vrouw ooit in Ally Pally: 'Maar Sherrock blijft altijd de queen'",
+    "normalized": "greaves beste vrouw ooit in ally pally maar sherrock blijft altijd de queen",
+    "link": "https://www.nu.nl/darts/6421130/greaves-beste-vrouw-ooit-in-ally-pally-maar-sherrock-blijft-altijd-de-queen.html",
+    "samenvatting": "Beau Greaves is dolgelukkig dat ze als eerste vrouw ooit de vierde ronde van het WK darts heeft bereikt. De 22-jarige Engelse is nu een ronde verder gekomen dan Fallon Sherrock zes jaar geleden. \"Het is fantastisch om een inspiratiebron te zijn.\"",
     "datum": "2026-12-28T05:35:19.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/7ooxjw8afro2_sqr256/1504/0/3208/3208/greaves-beste-vrouw-ooit-op-wk-darts-maar-sherrock-blijft-altijd-de-queen.jpg"
+    "foto": "https://images.nu.nl/m/7ooxjw8afro2_sqr256/1504/0/3208/3208/greaves-beste-vrouw-ooit-in-ally-pally-maar-sherrock-blijft-altijd-de-queen.jpg"
    },
    {
     "titel": "Geen verse smaakmakers; kleurloze Formule 1-veldvullers van 2026 gaan jaar door",
@@ -1389,15 +1389,6 @@
     "datum": "2026-12-27T17:24:23.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/l9mxam4alvdh_sqr256/864/4/3539/3539/femke-kok-boos-op-zichzelf-na-stomme-fout-had-dit-gezeik-liever-niet-gehad.jpg"
-   },
-   {
-    "titel": "Video | Kok over diskwalificatie: 'Leerde agressieve kant van mezelf kennen'",
-    "normalized": "video kok over diskwalificatie leerde agressieve kant van mezelf kennen",
-    "link": "https://www.nu.nl/333599/video/kok-over-diskwalificatie-leerde-agressieve-kant-van-mezelf-kennen.html",
-    "samenvatting": "",
-    "datum": "2026-12-27T17:03:41.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/yf7xpd9aquvy_sqr256/370/0/1080/1080/kok-over-diskwalificatie-leerde-agressieve-kant-van-mezelf-kennen.jpg"
    },
    {
     "titel": "Voetbal | Manchester United wint duel met Nottingham Forest",
@@ -1542,6 +1533,15 @@
     "datum": "2026-12-27T10:37:07.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/3t8x14yaa024_sqr256/955/6/4718/4718/lancee-en-bosker-leiden-bij-nk-allround-goede-dag-voor-gehavende-huizinga.jpg"
+   },
+   {
+    "titel": "Innovatieve fietsenmaker Ernesto Colnago (94) overleden: 'Een ware legende'",
+    "normalized": "innovatieve fietsenmaker ernesto colnago 94 overleden een ware legende",
+    "link": "https://www.nu.nl/sport-overig/6421082/innovatieve-fietsenmaker-ernesto-colnago-94-overleden-een-ware-legende.html",
+    "samenvatting": "Fietspionier Ernesto Colnago is op 94-jarige leeftijd overleden. De Italiaan stond aan de basis van de grootste innovaties in de wielersport, waar wereldtoppers als Eddy Merckx, Tadej Pogacar en Wout van Aert dankbaar gebruik van maakten.",
+    "datum": "2026-12-27T10:19:46.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/0akx8h5a3i5i_sqr256/735/0/2100/2100/innovatieve-fietsenmaker-ernesto-colnago-94-overleden-een-ware-legende.jpg"
    }
   ],
   "cultuur": [
@@ -1937,6 +1937,15 @@
     "foto": ""
    },
    {
+    "titel": "Zeeuwse Heather maakt indruk in halve finale Heel Holland Bakt: ‘Alle smaken zijn heel verfijnd’",
+    "normalized": "zeeuwse heather maakt indruk in halve finale heel holland bakt alle smaken zijn heel verfijnd",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX1FuaW01aHBEMXo1VXNZNnhrd0hwVGk0d0ZsTC1XVVlUaExCaGU0c1JzU0VpZmRQVkstckdyWWM1M3dqMEN5R2lyS0JMM3lUcG81VzBDV2VERVJkRk5LZHhlRmhEeUl5bFktbkFLMER5RzNUZjFocnpOOFZaWEFyWVM4cDVxODJMT3k5V1VsUlV5OXVDZVZUMEw2WVdOdmVIV3o4UlFWR1JTbTdFNFBxeFFrNW9CeWkxLWN4VHd1c015TzBlVk1NY0lpNmI?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-27T20:37:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Dodental door vermeende Saudische aanval op markt Jemen loopt op",
     "normalized": "dodental door vermeende saudische aanval op markt jemen loopt op",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSml1dEFJYkxHbmR5aFdMMm9Yam5aQ1UzbFdtTU9BcldaczJxd0xvTndFSDFORXI3a29JTE1JZlNwMl9SVy1CUXU1RElTaHJ0VE1VdXgxZUZnNm5zdllIVXBJMUJmdW1iclpRaTJMOUcwZFBZZWs3ODFLYzFLSjdtWi1IM0o3U2ptdHBraS1Rck5tbC15cnRVVXNyc0pEZw?oc=5",
@@ -2023,6 +2032,15 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdXpSYnNGUDhzQUhpZm13X1M5b0RZQlE5cl9MNi1JOHRfYm5LeUVyLW1UNWFYZjcwUkx6TVdlUlllUmFmSzFoQUVvT1A1VWYxZXlJQTNNdTBGRDkxeWVDS1hnNTRaS0VQYnZJUWNteTdCTkZOeVZkYWxGdk1ITjdXUzhLTl9YWWNTcHBEWXZOU0wwd0F4ektv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-27T12:53:09.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Zeelicht slaat de vleugels uit en strijkt neer in Vlissingen",
+    "normalized": "zeelicht slaat de vleugels uit en strijkt neer in vlissingen",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmQtTjBpaVYtcVFmaDdMQzg0S0ZuN0NRamFTdHpOZGt1d2xfeFU4T1o5OEdzc2E4RHJmVkg3dkRmdl9Kb2w2VzctWkZ1NW5FMzdnMWJIVy1mOWtJd0ota1JuWWMyVHhiRGJGVk1FYzFuQ0ZuSHlEaV9JbjRQQmQtUjVObjNDMHhuQ2YtaGY4ZnViakZ4QVBOOTNzV0ZQSGs4cnNKTUl5LTRUZm8?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-27T12:26:59.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2158,24 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGoxNDEzcW5MSy0tNGZqZ2N4SUs1QmZ3M1NZRG5XR3VMS0Vod3g1Z0txT01mZ2lRNlZqSWtycVpkd2U1X19seEthdWtnS2ZFRU1fMklGWTU5M2RxbEM0dlEtcTlkMWRHc3R3NEx5Z3hYUkJzMW5TVFdBQ0lZRWl5bm9YOFY3aWszS3h3VUlzVlROQnZac0FMWW4wenU0YmNaSHN6d20wQjQ4UHdUdWV6eFBpLWZRYnFseXc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T18:42:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "‘Dat ruimt zo lekker op in je hoofd’: massaal uitwaaien op het strand van Westenschouwen",
-    "normalized": "dat ruimt zo lekker op in je hoofd massaal uitwaaien op het strand van westenschouwen",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNamQ2WDhmZUVhbzlfbmdDYmFHV3JJVnIwdXhBUXFyU0NwMzg4RXhCYXhOeE5rdTVhZXNxcEhKWmFqQXI3RW81aWJyU1p6YkloaGtjT2NNeTU5bkVwTVo3ekNiWEx2eHRfUFZYa25JMWNnNkRJNldKU2w2R3JweGxDZWJfT0RxUkdiWi1RTXRRUTFuUXdhZy1lNlpHTjhXcWV1M0NEd1NuY21LQ0toSUVxbE1sV3RxVUNQcVMwUnBRSVdJbzRFbEt2ZklWOTVXdw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-26T18:33:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Opnieuw persoon in problemen in Land van Saeftinghe",
-    "normalized": "opnieuw persoon in problemen in land van saeftinghe",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQWlQMWFnbW5ZbW5PVDM4VkNBMEpsX2xfZlBLakxtQUVJel9oRTRqWGFQYWVsdlJxMFU5cV9XazYyVzZLWnJKVmNlMzhNcFJPOUQtRWUxVWpUUEFsSGh3Z3JURFJTUTdmRXVKSGE1LTB1c1BzZnBGLU1CMEE4aDlkRGJQVHZuOXRMUXJvTHNqZXUtM1hi?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-26T17:27:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
