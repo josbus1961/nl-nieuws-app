@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-28T22:51:36.088Z",
+ "gegenereerd": "2026-12-28T23:17:06.174Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Darter Van Veen op WK in Londen al in derde ronde uitgeschakeld",
+    "normalized": "darter van veen op wk in londen al in derde ronde uitgeschakeld",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5672971/darter-van-veen-op-wk-londen-al-derde-ronde-uitgeschakeld",
+    "samenvatting": "Darter Gian van Veen is bij het wereldkampioenschap in Londen al in de derde ronde uitgeschakeld. De verliezend finalist van vorig jaar ging verrassend onderuit tegen de Noord-Ier Daryl Gurney: 4-3.",
+    "datum": "2026-12-28T22:50:41.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP281226150-1.jpg?itok=KBtCIgv7&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Gian van Veen al vroeg klaar op WK darts door pijnlijke nederlaag tegen Gurney",
     "normalized": "gian van veen al vroeg klaar op wk darts door pijnlijke nederlaag tegen gurney",
@@ -79,7 +88,7 @@
     "titel": "Uitbetalen uitkeringen niet mogelijk door beveiligingsincident bij BNG Bank",
     "normalized": "uitbetalen uitkeringen niet mogelijk door beveiligingsincident bij bng bank",
     "link": "https://nos.nl/l/2645685",
-    "samenvatting": "Door een beveiligingsincident bij BNG Bank kunnen gemeenten die klant zijn geen uitkeringen of leefgeld uitbetalen. Volgens de Vereniging van Nederlandse Gemeenten (VNG) bankieren \"veel gemeenten\" bij de bank, ook de VNG zelf is klant. Hoeveel gemeenten precies zijn getroffen, is niet duidelijk. BNG",
+    "samenvatting": "Door een beveiligingsincident bij BNG Bank kunnen gemeenten die klant zijn geen uitkeringen of leefgeld uitbetalen. Volgens de Vereniging van Nederlandse Gemeenten (VNG) bankieren \"veel gemeenten\" bij de bank, ook de VNG zelf is klant. Hoeveel gemeenten precies zijn getroffen, is niet duidelijk. De ",
     "datum": "2026-12-28T21:14:26.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/8/2/b/T/L/B/7ikgVNU88uc33mRwYfzkUmteDQHuHQzpQUi1S8a/8x335x3984x2241-1024x576.webp"
@@ -263,15 +272,6 @@
     "datum": "2026-12-28T19:48:18.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/28/ANP-565699293.jpg?itok=onYjwSBI&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Politie treft 400 kilo vuurwerk aan na achtervolging in Brabant, man aangehouden",
-    "normalized": "politie treft 400 kilo vuurwerk aan na achtervolging in brabant man aangehouden",
-    "link": "https://www.nu.nl/binnenland/6421195/politie-treft-400-kilo-vuurwerk-aan-na-achtervolging-in-brabant-man-aangehouden.html",
-    "samenvatting": "De politie heeft zondag in een loods in het Brabantse Nuenen een grote hoeveelheid illegaal vuurwerk aangetroffen. Eerder hadden agenten twee verdachte auto's gespot, waarvan ze er een achtervolgden. Eén man is aangehouden.",
-    "datum": "2026-12-28T19:40:12.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/75axcmfaoe8l_sqr256/298/0/532/532/politie-treft-400-kilo-vuurwerk-aan-na-achtervolging-in-brabant-man-aangehouden.jpg"
    }
   ],
   "binnenland": [
@@ -297,7 +297,7 @@
     "titel": "Uitbetalen uitkeringen niet mogelijk door beveiligingsincident bij BNG Bank",
     "normalized": "uitbetalen uitkeringen niet mogelijk door beveiligingsincident bij bng bank",
     "link": "https://nos.nl/l/2645685",
-    "samenvatting": "Door een beveiligingsincident bij BNG Bank kunnen gemeenten die klant zijn geen uitkeringen of leefgeld uitbetalen. Volgens de Vereniging van Nederlandse Gemeenten (VNG) bankieren \"veel gemeenten\" bij de bank, ook de VNG zelf is klant. Hoeveel gemeenten precies zijn getroffen, is niet duidelijk. BNG",
+    "samenvatting": "Door een beveiligingsincident bij BNG Bank kunnen gemeenten die klant zijn geen uitkeringen of leefgeld uitbetalen. Volgens de Vereniging van Nederlandse Gemeenten (VNG) bankieren \"veel gemeenten\" bij de bank, ook de VNG zelf is klant. Hoeveel gemeenten precies zijn getroffen, is niet duidelijk. De ",
     "datum": "2026-12-28T21:14:26.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/8/2/b/T/L/B/7ikgVNU88uc33mRwYfzkUmteDQHuHQzpQUi1S8a/8x335x3984x2241-1024x576.webp"
@@ -551,10 +551,10 @@
     "titel": "Cuba ontkent contact te hebben gezocht met VS: 'Geen dialoog onder dwang'",
     "normalized": "cuba ontkent contact te hebben gezocht met vs geen dialoog onder dwang",
     "link": "https://www.nu.nl/buitenland/6421198/cuba-ontkent-contact-te-hebben-gezocht-met-vs-geen-dialoog-onder-dwang.html",
-    "samenvatting": "De Cubaanse president Miguel Díaz-Canel ontkent maandag dat zijn land contact heeft gezocht met de Verenigde Staten na de aanval op het eiland. Ook de Cubaanse ambassadeur bij de VN spreekt de beweringen van de Amerikaanse president Donald Trump daarover tegen.",
+    "samenvatting": "De Cubaanse president Miguel Díaz-Canel heeft maandag ontkend dat zijn land contact heeft gezocht met de Verenigde Staten na de aanval op het eiland. Ook de Cubaanse ambassadeur bij de VN spreekt de eerdere beweringen van de Amerikaanse president Donald Trump over vermeende gesprekken tegen.",
     "datum": "2026-12-28T20:34:21.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/chmxd1baqh9k_sqr256/962/659/2674/2674/cuba-ontkent-contact-te-hebben-gezocht-met-vs-geen-dialoog-onder-dwang.jpg"
+    "foto": "https://images.nu.nl/m/n54xaz2ampi6_sqr256/405/0/1620/1620/cuba-ontkent-contact-te-hebben-gezocht-met-vs-geen-dialoog-onder-dwang.jpg"
    },
    {
     "titel": "Zes Nederlanders opgepakt voor reeks aanslagen in Antwerpen, onder wie 14-jarige jongens",
@@ -1280,13 +1280,13 @@
     "samenvatting": "Gian van Veen is er niet in geslaagd de achtste finales van het WK darts te bereiken. In een slordige wedstrijd, waarin de nummer twee van de wereldranglijst moeite had met het uitgooien van de leg, moest hij zijn meerdere erkennen in de Noord-Ier Daryl Gurney: 3-4. Van Veen verspeelde een 3-1 voors",
     "datum": "2026-12-28T22:47:35.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/v/B/v/e/G/ATwKUyrv44wYN7Nyq1Cqt3LiY8SvabRVL8Uvir/274x145x2896x1629-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/6/F/N/m/Q/Y/F34CmtKfPLVvWzJbFfA5iEAhgKz9Qgo32ec3UVo/145x36x2992x1683-1024x576.webp"
    },
    {
     "titel": "Gian van Veen al vroeg klaar op WK darts door pijnlijke nederlaag tegen Gurney",
     "normalized": "gian van veen al vroeg klaar op wk darts door pijnlijke nederlaag tegen gurney",
     "link": "https://www.nu.nl/darts/6421205/gian-van-veen-al-vroeg-klaar-op-wk-darts-door-pijnlijke-nederlaag-tegen-gurney.html",
-    "samenvatting": "Gian van Veen is maandagavond zeer verrassend uitgeschakeld in de derde ronde van het WK darts in Londen. De verliezend finalist van vorig jaar gaf tegen Daryl Gurney een 3-1-voorsprong weg en leed een pijnlijke nederlaag: 4-3.",
+    "samenvatting": "Gian van Veen is maandagavond zeer verrassend uitgeschakeld in de derde ronde van het WK darts in Londen. De verliezend finalist van vorig jaar gaf tegen Daryl Gurney een 3-1-voorsprong weg en leed een pijnlijke nederlaag.",
     "datum": "2026-12-28T22:42:28.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/03pxq9mawd70_sqr256/829/0/3332/3332/gian-van-veen-al-vroeg-klaar-op-wk-darts-door-pijnlijke-nederlaag-tegen-gurney.jpg"
@@ -1352,7 +1352,7 @@
     "samenvatting": "Welkom in dit liveblog. Hier houden we je op de hoogte van het WK darts, waar vanavond twee Nederlanders in actie komen. Veel plezier!",
     "datum": "2026-12-28T18:49:00.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/nwkxmeqa4ry5_sqr256/633/0/3386/3386/wk-darts-van-veen-ontgoocheld-na-verrassende-exit-in-derde-ronde.jpg"
+    "foto": "https://images.nu.nl/m/xo4xs3aapkvz_sqr256/1119/0/3676/3676/wk-darts-van-veen-ontgoocheld-na-verrassende-exit-in-derde-ronde.jpg"
    },
    {
     "titel": "Ronaldo nadert mijlpaal van duizend goals: 'Mooier dan Champions League-winst'",
@@ -1928,6 +1928,24 @@
     "foto": ""
    },
    {
+    "titel": "Veiligheidsregio Zeeland wil geld van Rijk voor veiligheid op Westerschelde",
+    "normalized": "veiligheidsregio zeeland wil geld van rijk voor veiligheid op westerschelde",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZW5SOFNIaWRPblU1QlJkNjlwandreFVOWDRUbnVNc21nVnhfbnh0LTN0aDlDWXIxV1RZaVRCNmszRjVEYjJZLWpqQUFnRkx6LTNiYnQ2QnFYMGZqemVGbHpQM2FwRVNhazNCNjhvcS1Ic3l6YUUybkdTRktRT2ZoaFhUelkzbnpneUM0dW1IUmZXMmRlTFN2Ykt2QXV5dWlIZkdTdzBnLTliY2ZJZUM3dlV3NHBnVjJjc2ZMRUUtbmNVVVFZMGdJNFdn?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-28T19:42:55.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Westenschouwse strandtekening is oproep tot actie: ‘Er is nog steeds hoop’",
+    "normalized": "westenschouwse strandtekening is oproep tot actie er is nog steeds hoop",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVC1TRjIwQmU2eGJsWmcyUlNvV3hWVXZWbFlLZUVoZ0pqeEZsMHh0Vk9IdnJPS3JwenAtRXcxMTNtQ1haT1hkUXFLYUl5QnZ0TmNDRmZQTHhjdHlIMlNPVHRFV2JXWmdOTVp0d1hsMHNRVDF4NzVBZ3JtNGJtMV9pQ01reFI4SlhFUzgtVnBHalo1MEozSnBYMXI5ZG82UGVGNmhsSzZyRFVNdEhFc0JqeHl4X1JBOV9rdFl3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-28T19:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Oorlog van Trump is bedoeld als bliksemafleider",
     "normalized": "oorlog van trump is bedoeld als bliksemafleider",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1RrNFNhM0toZGc1OUhicWw3dXhBeDRwTzUydV95QkZ6d3lHd2VLU2dOeHZfV1VQakJEc0tLSDlWZUFMdWVVd3dPT3MzU19yRnY3WmxzeEptQktJcExqVWFldm1TNkxIY05NMmhNZmJYSnNIVkY2eS1DUmJkZThWckQ2NnN6YXVTc1Jpc1A4S0w?oc=5",
@@ -1957,7 +1975,7 @@
    {
     "titel": "Jaarwisseling is onvoorspelbaarder dan ooit: ‘We moeten snel schakelen’, zegt politiechef West-Brabant en Zeeland",
     "normalized": "jaarwisseling is onvoorspelbaarder dan ooit we moeten snel schakelen zegt politiechef west brabant en zeeland",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUlhoVU9NaGFWMGlwNUdPS204akF1REhGa0NMOXdkNXJoSk5pY01XcDRWWEc5SEtKeTFxM2lSOWYyTGpCT08yOHdUdkNQbzdwcVJjdUVQM2JGbmpDb0ZuNGdVcl8zbDMtbkpoMWJnbVk1ZWVTMnNrQmpSWC1zNlZOMWwzdWhmS0pSNE1fN1poTXREclJJMnppZnU1S0piUFdjdHlaRnJxZGlXX3BST201d1A3OVNZYzNrMERoTnZtZzltSzZKVlpRaVl1Z2hTQnhlaF9MMkY0WUoyWWNqbUF4MVlJR3pFbGR0WGpv?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaHRHd01ydzJzaG1ubTUyaG5tVGl4TUI4RDZScDA1UEV2Y2czZG5ZY2stdm1BVGxLcDUyT2VfZzRGZ2tSY2dKY1JlcktnUTNtN05fSE9zcjJjUTZVdExQZnhzQy1NM3J1YTd2NW5rYWQySmMxZ09ESE1lbXJFTjVMdk9ZOWg5N3ZJeWYwckZkc1cwbUhIenR1RXUwQjN5Z1kwcnNiZFJTWnJTeDR0aXVlWWs3Vl96SkMwZS11dllWN3R3WEJPWFBzZnFlUE5YU3FXVHNqUmJSS0FEUjdOZ1E?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T17:54:17.000Z",
     "bron": "Google Nieuws",
@@ -2135,29 +2153,11 @@
     "foto": ""
    },
    {
-    "titel": "Trump: Cuba 'klaar om te praten' na aanval op Havana",
-    "normalized": "trump cuba klaar om te praten na aanval op havana",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQmNiZ1FDdUtDRGUya2x2ZXE3V0I4cGJaal9NLVVkMDdBX1RoVnlnMWpjUG1IMnhFVnlwcm9HdEotSTFFb04tc3JiQmlveTVQSVgxenNPQzNYNnNJTXZ6eHlyaXgtUmJBSk1TMFZXTF95R2p6Z2NxUERhR2V0WEtMWU1PR1RhanFmdWc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-28T09:29:09.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Na Amsterdam vinden Liv-Maritt en Jeen onverwacht geluk in Zeeland: ‘We hebben elkaar vaak geknepen, is dit echt van ons?’",
     "normalized": "na amsterdam vinden liv maritt en jeen onverwacht geluk in zeeland we hebben elkaar vaak geknepen is dit echt van ons",
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNTdMdWdJOGlSTHh3bi1MODRCUkNXR25CY0pYVlBYR3VhemJGTDFuTDZCalBaYmVLdVJfaV9WSFhQdzFub2w5bC1Hck54T3RXa0J6Y0NyZ185TzlBTWljQ21JQ2VqWjZKS29JeFFYUDFMVlpreUFHekdPNFZ4aVNJblpSb2dHaFA3d1NmNWttUVdHRVZWRmZkZTFteEZPYkV2VUNfeDNKaXdDNmZKRVZWaXQyUnVjaU84X2pIUmQ0andnWGE0cFhEbzY0blZpTmxfYkdXQXpsOXpHNm1OeGZlTjk2OXFWX0xlR2ROMk9RTkNTV01jRUxj?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T09:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Hegseth deelt foto's van drones na aanval op Cuba",
-    "normalized": "hegseth deelt foto s van drones na aanval op cuba",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRFphN1BQckI0enFNd0ZEWjZ1OHVfcU1rRGR3U1BPZUFJekZtOE5abHJiZDNJMGdIY19yUndZWTJ1ZTh0TjVPLS0tSnVlTk5FNE1wdmR0TUFkblVSTHRIU1lFNEpGem94TXlsZkp0dHhLRkVYN1pRUjFIbnA4Z196LW9fdHZqUU9f?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-28T08:11:17.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2181,6 +2181,15 @@
    }
   ],
   "brabant": [
+   {
+    "titel": "Gian van Veen geeft het compleet weg en is uitgeschakeld op WK Darts",
+    "normalized": "gian van veen geeft het compleet weg en is uitgeschakeld op wk darts",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041224/gian-van-veen-geeft-het-compleet-weg-en-is-uitgeschakeld-op-wk-darts",
+    "samenvatting": "Gian van Veen heeft vroeg afscheid moeten nemen van het WK Darts. Maandagavond gaf de 24-jarige darter uit Andel een 3-1 voorsprong compleet &nbsp;uit handen en verloor hij met 3-4 van Daryl Gurney. Hierdoor heeft de nummer 2 van de wereld en finalist van vorig jaar zijn verwachtingen niet waar kunn",
+    "datum": "2026-12-28T22:50:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzQ5OTY2MjctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1JbGhvOUF4NFBrVWdiMU5BdUJOZSUyRkpuSzZ6eHFWJTJCZUNlOERRbzRFaFglMkZrJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
    {
     "titel": "35 verlichte tractoren trekken door Deurne en stelen de show",
     "normalized": "35 verlichte tractoren trekken door deurne en stelen de show",
@@ -2396,15 +2405,6 @@
     "datum": "2026-12-28T11:05:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzU0NTAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1qZ3MlMkZzdTMyRHhkTktOOWJmd1YlMkJ0eDhiYVFiSm51NDc5WEtvWFAxa0UlMkZrJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Buurt dacht aan vuurwerk, maar man blijkt te zijn neergeschoten",
-    "normalized": "buurt dacht aan vuurwerk maar man blijkt te zijn neergeschoten",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041150/buurt-dacht-aan-vuurwerk-maar-man-blijkt-te-zijn-neergeschoten",
-    "samenvatting": "De schietpartij van zondagnacht is het gesprek van de dag in de Eindhovense Hoogstraat. Buurtbewoners hoorden drie schoten en dachten in eerste instantie aan vuurwerk, totdat de hele straat opeens vol politie stond. &#xD;&#xA; Een man is zondagnacht rond half twee neergeschoten in de Hoogstraat in E",
-    "datum": "2026-12-28T10:56:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzUzMjItMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1PRzgxNnJDOHd1RXNydGMlMkJWQ2lUb1k2QU0zaXIwOGRFc3dIaExFTXNjbVklM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    }
   ],
   "borsele": [
@@ -2982,7 +2982,7 @@
    {
     "titel": "Roosendaal houdt kerstbomeninzameling op 9 januari",
     "normalized": "roosendaal houdt kerstbomeninzameling op 9 januari",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMWk5TVQ3bFBfYWpyeGM2ODNYMHlROVdkaUF0UnIwN1EwSXFXbng5V3pzZGFXY0ZnUXBlRU5BdnBja1hZS3J1YW5NTkNINTBRZFo3MWgtcnZaRHV3N2RMOHpiYmhrNGxXMkF5N0E1SjlyWDlWVzJwWEZEYldUaVZhaWZ1ZHlCYjRtaG50ejR4TURGQjJ0?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa2gyQkNVSTdLWDBsQk9nMTF1U0hIdERiamJaUHBGS3NfbVRWU1BTNVVnWlg4Tko3ajVBZlNkLWJQMmZrMkNSRGlYbXlKUTltVmQ2NGlDTGNxRVdMNEFlRFBrak9QaU1SUUcwb2lhSEY4QXRoaF9vQ1dKNldIaXpIM2JieUhlTnZza2g1UzFCMlpKMTA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T13:56:00.000Z",
     "bron": "Google Nieuws",
@@ -3018,7 +3018,7 @@
    {
     "titel": "Bijna zes op de tien vrouwen in Roosendaal verdienen genoeg om van hun eigen inkomen te leven",
     "normalized": "bijna zes op de tien vrouwen in roosendaal verdienen genoeg om van hun eigen inkomen te leven",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcHNmVUNtT1M0SGpEMUFuanNSTzlWNzh5eDI1U3VGZDd4QlNZX1Q2UFdYR0N0UklZeW9JeVRWMlllTVQxSXpEYlROT05xQWtrMVcyOUMzMkFuTVRVbmZvaXV3dFpDamUtX1NDY2dHNjdZR1d5ZzR5QlJPNGlSN2M1OElaSnVXb3RvdG15NjRCb19JcTJNdDZmVTNjVWdLWHdxLTFKaTk4LXVweUZvTXdwb0VKd0RKTVFTQjV6X0RRWlI5MGJzeWNPUnpJV01fMjNZNDliag?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTC03cWt0NFRZTmpQZVdKZGdtLTJRTGozNEZmd3pXSklwQ0N0Ni02dFlRcDVGWVlMUTM0M1gyU1J4a3RNUGU2YS00Q3NiZEtkMnVtUEdTY0dmUnEyMFJIT3JqT2lLRVFkV0dkWldQeW5VQlFOYTduZVkzOFgzdHZpS0YtQ0xycWw4VXE4aHFnVFVoTWRTWWp2UnJOVjcyMkZvelhwOXd2OFVodHBTYk5nOUNTb3FESUFlR09RNU9VN0ZyRm5aOTA4S3dRSURXZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T10:00:00.000Z",
     "bron": "Google Nieuws",
