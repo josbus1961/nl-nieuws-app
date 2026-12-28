@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-28T22:00:27.695Z",
+ "gegenereerd": "2026-12-28T22:25:54.641Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Rotterdamse gevangenis De Schie kampt met lekkage en stroomuitval",
+    "normalized": "rotterdamse gevangenis de schie kampt met lekkage en stroomuitval",
+    "link": "https://www.nu.nl/binnenland/6421204/rotterdamse-gevangenis-de-schie-kampt-met-lekkage-en-stroomuitval.html",
+    "samenvatting": "Gevangenis De Schie in Rotterdam kampt met een waterlekkage en uit voorzorg is ook een deel van de stroomvoorziening uitgeschakeld. De cellen zijn droog. De precieze gevolgen voor gedetineerden zijn nog onduidelijk.",
+    "datum": "2026-12-28T22:04:25.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/9ogxkgyaxjff_sqr256/524/0/3830/3830/rotterdamse-gevangenis-de-schie-kampt-met-lekkage-en-stroomuitval.jpg"
+   },
    {
     "titel": "Schaatsen in Friesland op de Winterspelen? Thialf bereidt zich voor",
     "normalized": "schaatsen in friesland op de winterspelen thialf bereidt zich voor",
@@ -29,15 +38,6 @@
     "datum": "2026-12-28T21:22:37.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/28/Scherm%C2%ADafbeelding%202026-12-28%20om%2022.47.54.png?itok=q8k_Leza&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1307&amp;cropHeight=735&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Waterlekkage en stroomuitval in Rotterdamse gevangenis De Schie",
-    "normalized": "waterlekkage en stroomuitval in rotterdamse gevangenis de schie",
-    "link": "https://nos.nl/l/2645686",
-    "samenvatting": "Gevangenis De Schie in Rotterdam kampt met een waterlekkage en stroomuitval. Hulpdiensten zijn opgeroepen en gaan samen bekijken welke maatregelen nodig zijn, laat de veiligheidsregio weten. Volgens een woordvoerder is de stroom in de gevangenis gedeeltelijk uitgevallen. De Schie is gevestigd aan de",
-    "datum": "2026-12-28T21:19:07.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/F/u/6/6/z/XPy1Yokibhsn1ZBMNamEG1heJu3ftk65ay3qnLM/0x103x1104x621-1024x576.webp"
    },
    {
     "titel": "Harry Potter-serie breekt wereldwijd kijkcijferrecord op HBO Max",
@@ -229,8 +229,8 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2024/06/27/ANP-500858194.jpg?itok=ELNnl7fn&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Drie 14-jarige Nederlanders vast in België na aanslagen met explosieven",
-    "normalized": "drie 14 jarige nederlanders vast in belgie na aanslagen met explosieven",
+    "titel": "Drie Nederlanders van 14 vast in België na aanslagen met explosieven",
+    "normalized": "drie nederlanders van 14 vast in belgie na aanslagen met explosieven",
     "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672949/explosie-antwerpen-nederlanders-opgepakt",
     "samenvatting": "De politie heeft zes Nederlanders aangehouden voor betrokkenheid bij het plaatsen van explosieven en pogingen tot aanslagen op meerdere panden in Antwerpen. Dat meldt het Belgische Openbaar Ministerie (OM). Drie verdachten zijn 14 jaar oud. De anderen zijn 28 jaar.",
     "datum": "2026-12-28T19:48:18.000Z",
@@ -276,13 +276,13 @@
   ],
   "binnenland": [
    {
-    "titel": "Waterlekkage en stroomuitval in Rotterdamse gevangenis De Schie",
-    "normalized": "waterlekkage en stroomuitval in rotterdamse gevangenis de schie",
-    "link": "https://nos.nl/l/2645686",
-    "samenvatting": "Gevangenis De Schie in Rotterdam kampt met een waterlekkage en stroomuitval. Hulpdiensten zijn opgeroepen en gaan samen bekijken welke maatregelen nodig zijn, laat de veiligheidsregio weten. Volgens een woordvoerder is de stroom in de gevangenis gedeeltelijk uitgevallen. De Schie is gevestigd aan de",
-    "datum": "2026-12-28T21:19:07.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/F/u/6/6/z/XPy1Yokibhsn1ZBMNamEG1heJu3ftk65ay3qnLM/0x103x1104x621-1024x576.webp"
+    "titel": "Rotterdamse gevangenis De Schie kampt met lekkage en stroomuitval",
+    "normalized": "rotterdamse gevangenis de schie kampt met lekkage en stroomuitval",
+    "link": "https://www.nu.nl/binnenland/6421204/rotterdamse-gevangenis-de-schie-kampt-met-lekkage-en-stroomuitval.html",
+    "samenvatting": "Gevangenis De Schie in Rotterdam kampt met een waterlekkage en uit voorzorg is ook een deel van de stroomvoorziening uitgeschakeld. De cellen zijn droog. De precieze gevolgen voor gedetineerden zijn nog onduidelijk.",
+    "datum": "2026-12-28T22:04:25.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/9ogxkgyaxjff_sqr256/524/0/3830/3830/rotterdamse-gevangenis-de-schie-kampt-met-lekkage-en-stroomuitval.jpg"
    },
    {
     "titel": "Uitbetalen uitkeringen niet mogelijk door beveiligingsincident bij BNG Bank",
@@ -1328,13 +1328,13 @@
     "foto": "https://images.nu.nl/m/v7sxnppaaow1_sqr256/748/4/3539/3539/isabel-grevelt-legt-zich-neer-bij-aanwijsplek-voor-femke-kok-zou-het-begrijpen.jpg"
    },
    {
-    "titel": "WK darts | Van Veen verrassend op achterstand na moeizame start",
-    "normalized": "wk darts van veen verrassend op achterstand na moeizame start",
-    "link": "https://www.nu.nl/darts/6421192/wk-darts-van-veen-verrassend-op-achterstand-na-moeizame-start.html",
+    "titel": "WK darts | Van Veen begonnen aan derderondepartij tegen Gurney",
+    "normalized": "wk darts van veen begonnen aan derderondepartij tegen gurney",
+    "link": "https://www.nu.nl/darts/6421192/wk-darts-van-veen-begonnen-aan-derderondepartij-tegen-gurney.html",
     "samenvatting": "Welkom in dit liveblog. Hier houden we je op de hoogte van het WK darts, waar vanavond twee Nederlanders in actie komen. Veel plezier!",
     "datum": "2026-12-28T18:49:00.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/1yexg5sa9wmp_sqr256/1478/0/3472/3472/wk-darts-van-veen-verrassend-op-achterstand-na-moeizame-start.jpg"
+    "foto": "https://images.nu.nl/m/pjcxyk3a9ucv_sqr256/821/0/3298/3298/wk-darts-van-veen-begonnen-aan-derderondepartij-tegen-gurney.jpg"
    },
    {
     "titel": "Ronaldo nadert mijlpaal van duizend goals: 'Mooier dan Champions League-winst'",
@@ -1937,6 +1937,15 @@
     "foto": ""
    },
    {
+    "titel": "Oorlog van Trump is bedoeld als bliksemafleider",
+    "normalized": "oorlog van trump is bedoeld als bliksemafleider",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1RrNFNhM0toZGc1OUhicWw3dXhBeDRwTzUydV95QkZ6d3lHd2VLU2dOeHZfV1VQakJEc0tLSDlWZUFMdWVVd3dPT3MzU19yRnY3WmxzeEptQktJcExqVWFldm1TNkxIY05NMmhNZmJYSnNIVkY2eS1DUmJkZThWckQ2NnN6YXVTc1Jpc1A4S0w?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-28T18:45:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Oostkapelse geschiedenis op wielen: Joyce verkoopt de verenwagen van haar vader",
     "normalized": "oostkapelse geschiedenis op wielen joyce verkoopt de verenwagen van haar vader",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRlV4Y0pIay02a1B1eFN5alRSU1NxX1lja2NNa0JIU1VtcWpDcExHcFA0Q195R0FkOTBrNnIxWnY2UDVfN3QzYTBQN2RodENveG9DSGVEUy1jQnBsNnEyeWI5YXNSRDJMZm9pdW9VQnNxSW5Kbll3dUowMzNhTVg3NjBnYUlUV1lsMC1zU05JSWM5elM2Slp1eHhWSUF0cEhTX1UybU96UWJtXy1MZDMwUjBYSQ?oc=5",
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRFphN1BQckI0enFNd0ZEWjZ1OHVfcU1rRGR3U1BPZUFJekZtOE5abHJiZDNJMGdIY19yUndZWTJ1ZTh0TjVPLS0tSnVlTk5FNE1wdmR0TUFkblVSTHRIU1lFNEpGem94TXlsZkp0dHhLRkVYN1pRUjFIbnA4Z196LW9fdHZqUU9f?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T08:11:17.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Ard-Jan uit Goes gooide in 2026 de beuk(er) erin: ‘Ik heb mijn roeping gevonden’",
-    "normalized": "ard jan uit goes gooide in 2026 de beuk er erin ik heb mijn roeping gevonden",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObVBTLUVnZHRBVGFFLTBYV0k2dXRhaUNZTFRtbExpTjhqeWVERHpVU1U3TFBWMHNET2RFN2t2dXBoOEx0SGpGNmhHUUdZdUlEaUFXZVlpLXZpNDZwNXEzR2tHOVdQQmlGT3hTMzN0cUN5V1VKb2RvS3FGaVlVMTZVVmZkeV9laHM2WXNTR2g3Tm1KcV9PY1dtSm5hTFhJZXZ1dXJPSEtfUk00c1FfN2tB?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-28T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2589,15 +2589,6 @@
     "foto": ""
    },
    {
-    "titel": "Platina echtpaar: hij ligt op zijn 91e nog onder een oldtimer, zij schenkt perenlikeur van 41 procent",
-    "normalized": "platina echtpaar hij ligt op zijn 91e nog onder een oldtimer zij schenkt perenlikeur van 41 procent",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbm9XY2lwM2VZU19rQTNRUmp4RUhoWDV2RUU2VWJ1cGs4aGhMY3hOMEZhbUJvcTlENHpXMzJzVy1KakVxR1h5ZVBsRnQ0QlRUeDItT2FnMElVRldzV1VPUmlUcE45bnhVX2o0T2tjNjNBZjJGcE5kTlN3WTR1anlvOGFTV2NlR0hLcXVadi0wWl9Hc2ZwWUxUdHNqa1QxNF94Q0NjaVhGN3pma1dWVFJXMjhWcW8yNkZFbktDWThINXIzZWd5dHdCdmZwUGFCOHpk?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T09:00:08.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Verbreding laatste stukje eenbaansweg tussen Walcheren en Westerscheldetunnel kost bijna 22 miljoen",
     "normalized": "verbreding laatste stukje eenbaansweg tussen walcheren en westerscheldetunnel kost bijna 22 miljoen",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVEk5WU5yaDZkYy1vVkYwVWdxWWplSnVObW5JM2M5dldDLTR1c2ZRT1oyYzdENzNiclpRMlhqVFZPR2xha3doLWlWaHVPXzNZWUFGZEgzcjFla2lzMjlEdEJXSzQ5a2F6ZHVMLUczeHlJVzVTUzFtNk85Y19zTkJ1WE5nWmRHWTI3LXI2MXJobDNseG9LT0VJSWFvMzdBcmFyOEh0QTRfYWhNVmY4OFFRN01rZVRqS0IxWVpCMHlVa0VQUmpMT2xWSjFrSWRoanlWeEE?oc=5",
@@ -2661,20 +2652,29 @@
     "foto": ""
    },
    {
-    "titel": "Auto botst tegen boom in Heinkenszand",
-    "normalized": "auto botst tegen boom in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0dTNmJoR0xkbDZLQjVlOWdMNE1XeE52dkx5WmtPMUs5a2dBeExDLW4tYTZHNjJfNG9qRlpXUUhuLXA0ajFWbkU2Rms5ZTVEQXFCU2ZFNWE4YWV6bVVEWXVkbHdabXlWVmsxYUpZdGx0S21zZlFtTl9HS2R0ZXlwLTVlYUkzRHRsV3p4cVJLclFmdw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-21T07:49:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Aantal leegstaande huizen in Borsele neemt iets toe",
     "normalized": "aantal leegstaande huizen in borsele neemt iets toe",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdjlkNko5aWdYNGxKY3BSSVFIdm9YWFN2NmpoVHgxOTN4NjlBYzZfYUk1V2R5aDNFcjRubjN4SVF6OVNXMEpXeGhxN3FxUTlMLTBtUnRXZXZIaHR3N2hNTUdRanNpQklzdWpCajljZ2pIbS1lVnk1YzhWa3hpSFhkQWtCQ1MzaXU4WGRJYUp1TzlZUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-20T07:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Gemeente Borsele waarschuwt voor misleidende berichten over gratis thuisbatterijen",
+    "normalized": "gemeente borsele waarschuwt voor misleidende berichten over gratis thuisbatterijen",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeW5jQ2lfYTJYRUViOE43RWZ5Mk1sVmhKakNuX0FjbjRQTElvUjRmUFhOVzB3dE1Bc292cVpwTng4Y001M21jTWZvSzB4VnQ2cU5kdFhHMFFKVERjUmtnNExvOXdoYmhLUjRoNThfLWNtZ1NFNWlzLWdRdnlLZmxaNnk3czFnZFFUQlMwOU16akpPWTF4UXhLX3YweGk5LXZRRldZQ0dxZ19ES1FHb01raWV3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T14:55:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Feestelijk moment voor nieuwe Nederlanders in Borsele",
+    "normalized": "feestelijk moment voor nieuwe nederlanders in borsele",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWk1Jck4zQzFOYXBNSjd3eTVrUEZtZ0ZiUTZ3NW13WjdFUXhyU2RJeGR2QXFVenBCeXJNWFdQSy15S29aQnhyMVE1SXdZVGNxWm95QTRxQjR2azFlVzh0YmUwQ0Y3bElZOHR3amdLV3g1MnFrY1lNOF9NUi10Z2JwN0JtX1drV0tNR3JpSnJqTzM4dkhtZTVYT1RNX2hDV1dHLTJiT1pIOA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T09:24:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3072,7 +3072,7 @@
    {
     "titel": "Mieke Stroop en haar vrijwilligers bezorgen Roosendaal een warme kerst met Een Andere Kerst",
     "normalized": "mieke stroop en haar vrijwilligers bezorgen roosendaal een warme kerst met een andere kerst",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV0E2RFZxU1IxSGVvOEU2ZjJNN3c3WVNOVkEwX3NNTmhxZVhWcmJrV3NxNDNBNlNGZ1hrSEVKbmJZUTczYUVuR0xSRU5jWEtVU0I3TTZyQ2N3cFdNOWF4ZTIyNDFYWEhiYzlxZlRnaXVWcmlsVjhPbk9zRkR5eFItYXMwcUkyTnRUQld3cFZyMDRWU0d6bTlyaUlsdVhzVG4wUHZRejlRWThlVy1ZcUd3RHNOXzFKTGxISnhlMHhuclNMZm50bGc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQWhmaXU4V1JFZjR6ay1fX005NURuaEVLbjVaQmRNa2laQWZCcHBOUkNOMnFjRVFnbU9sV01LR045VVFDUHpxZkJDQVltd1VzOEUwYi1COGc5cnNJQlo5RkJSUzVObllKaXR0bEdDOVJwRlI3UFpiLTJSODg4RVFVU1dTay1fbVhKLWprS3lPb0w5VFJlUVB1clF0SmlyWXB6alpIUEtwbTlPV2ZKR0VJek96WkR2QnRkSEhmQUpxRlFqblBpeWMyODl2ZXI3NzRDblc4?oc=5",
     "samenvatting": "",
     "datum": "2026-12-27T14:48:59.000Z",
     "bron": "Google Nieuws",
