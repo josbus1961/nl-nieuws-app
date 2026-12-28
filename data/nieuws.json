@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-28T23:17:06.174Z",
+ "gegenereerd": "2026-12-28T23:42:40.968Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Klanten kunnen niet bij spaarrekening Ayvens Bank vanwege 'verhoogde cyberactiviteit'",
+    "normalized": "klanten kunnen niet bij spaarrekening ayvens bank vanwege verhoogde cyberactiviteit",
+    "link": "https://nos.nl/l/2645693",
+    "samenvatting": "Klanten van Ayvens Bank kunnen op dit moment niet inloggen. Volgens het bedrijf is er \"verhoogde cyberactiviteit vastgesteld\" en is uit voorzorg besloten om \"de inlogmogelijkheid voor klanten tijdelijk uit te schakelen en het openen van nieuwe spaarrekeningen tijdelijk onmogelijk te maken\". Ayvens B",
+    "datum": "2026-12-28T23:37:16.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/B/a/T/z/B/wetS7ig183g5EjaWbxFU6BeJjYQc9P1G3hXRc6Q/8x15x3840x2160-1024x576.webp"
+   },
    {
     "titel": "Darter Van Veen op WK in Londen al in derde ronde uitgeschakeld",
     "normalized": "darter van veen op wk in londen al in derde ronde uitgeschakeld",
@@ -16,7 +25,7 @@
     "titel": "Gian van Veen al vroeg klaar op WK darts door pijnlijke nederlaag tegen Gurney",
     "normalized": "gian van veen al vroeg klaar op wk darts door pijnlijke nederlaag tegen gurney",
     "link": "https://www.nu.nl/darts/6421205/gian-van-veen-al-vroeg-klaar-op-wk-darts-door-pijnlijke-nederlaag-tegen-gurney.html",
-    "samenvatting": "Gian van Veen is maandagavond zeer verrassend uitgeschakeld in de derde ronde van het WK darts in Londen. De verliezend finalist van vorig jaar gaf tegen Daryl Gurney een 3-1-voorsprong weg en leed een pijnlijke nederlaag.",
+    "samenvatting": "Gian van Veen is maandagavond zeer verrassend uitgeschakeld in de derde ronde van het WK darts in Londen. De verliezend finalist van vorig jaar gaf tegen Daryl Gurney een 3-1-voorsprong weg en leed een pijnlijke nederlaag: 4-3.",
     "datum": "2026-12-28T22:42:28.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/03pxq9mawd70_sqr256/829/0/3332/3332/gian-van-veen-al-vroeg-klaar-op-wk-darts-door-pijnlijke-nederlaag-tegen-gurney.jpg"
@@ -263,15 +272,6 @@
     "datum": "2026-12-28T19:48:49.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2024/06/27/ANP-500858194.jpg?itok=ELNnl7fn&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Drie Nederlanders van 14 vast in België na aanslagen met explosieven",
-    "normalized": "drie nederlanders van 14 vast in belgie na aanslagen met explosieven",
-    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672949/explosie-antwerpen-nederlanders-opgepakt",
-    "samenvatting": "De politie heeft zes Nederlanders aangehouden voor betrokkenheid bij het plaatsen van explosieven en pogingen tot aanslagen op meerdere panden in Antwerpen. Dat meldt het Belgische Openbaar Ministerie (OM). Drie verdachten zijn 14 jaar oud. De anderen zijn 28 jaar.",
-    "datum": "2026-12-28T19:48:18.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/28/ANP-565699293.jpg?itok=onYjwSBI&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
@@ -551,10 +551,10 @@
     "titel": "Cuba ontkent contact te hebben gezocht met VS: 'Geen dialoog onder dwang'",
     "normalized": "cuba ontkent contact te hebben gezocht met vs geen dialoog onder dwang",
     "link": "https://www.nu.nl/buitenland/6421198/cuba-ontkent-contact-te-hebben-gezocht-met-vs-geen-dialoog-onder-dwang.html",
-    "samenvatting": "De Cubaanse president Miguel Díaz-Canel heeft maandag ontkend dat zijn land contact heeft gezocht met de Verenigde Staten na de aanval op het eiland. Ook de Cubaanse ambassadeur bij de VN spreekt de eerdere beweringen van de Amerikaanse president Donald Trump over vermeende gesprekken tegen.",
+    "samenvatting": "De Cubaanse president Miguel Díaz-Canel ontkent maandag dat zijn land contact heeft gezocht met de Verenigde Staten na de aanval op het eiland. Ook de Cubaanse ambassadeur bij de VN spreekt de beweringen van de Amerikaanse president Donald Trump daarover tegen.",
     "datum": "2026-12-28T20:34:21.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/n54xaz2ampi6_sqr256/405/0/1620/1620/cuba-ontkent-contact-te-hebben-gezocht-met-vs-geen-dialoog-onder-dwang.jpg"
+    "foto": "https://images.nu.nl/m/chmxd1baqh9k_sqr256/962/659/2674/2674/cuba-ontkent-contact-te-hebben-gezocht-met-vs-geen-dialoog-onder-dwang.jpg"
    },
    {
     "titel": "Zes Nederlanders opgepakt voor reeks aanslagen in Antwerpen, onder wie 14-jarige jongens",
@@ -746,13 +746,13 @@
     "foto": "https://images.cdn.nos.nl/6/C/7/k/y/8/en793i3VyMiihf3ShiNLEFtnNSA9kZUr2eGr4pk/8x211x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Live | Aanval Cuba | Rusland en China willen spoedoverleg VN-Veiligheidsraad",
-    "normalized": "live aanval cuba rusland en china willen spoedoverleg vn veiligheidsraad",
-    "link": "https://www.nu.nl/live/6421086/aanval-cuba-rusland-en-china-willen-spoedoverleg-vn-veiligheidsraad.html",
+    "titel": "Teruglezen | Teruglezen aanval Cuba | Rusland kondigt spoedzitting Veiligheidsraad aan",
+    "normalized": "teruglezen teruglezen aanval cuba rusland kondigt spoedzitting veiligheidsraad aan",
+    "link": "https://www.nu.nl/live/6421086/teruglezen-aanval-cuba-rusland-kondigt-spoedzitting-veiligheidsraad-aan.html",
     "samenvatting": "Hallo en welkom in dit liveblog. Hier houden we je op de hoogte van de Amerikaanse aanvallen in Cuba.",
     "datum": "2026-12-28T07:28:58.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/0rexyxja9kil_sqr256/1275/0/3217/3217/aanval-cuba-rusland-en-china-willen-spoedoverleg-vn-veiligheidsraad.jpg"
+    "foto": "https://images.nu.nl/m/ilbx7oma8zg2_sqr256/1079/0/3817/3817/teruglezen-aanval-cuba-rusland-kondigt-spoedzitting-veiligheidsraad-aan.jpg"
    },
    {
     "titel": "Trump: VS valt Cuba aan, militaire doelen in haven van Havana geraakt",
@@ -1001,6 +1001,15 @@
    }
   ],
   "economie": [
+   {
+    "titel": "Klanten kunnen niet bij spaarrekening Ayvens Bank vanwege 'verhoogde cyberactiviteit'",
+    "normalized": "klanten kunnen niet bij spaarrekening ayvens bank vanwege verhoogde cyberactiviteit",
+    "link": "https://nos.nl/l/2645693",
+    "samenvatting": "Klanten van Ayvens Bank kunnen op dit moment niet inloggen. Volgens het bedrijf is er \"verhoogde cyberactiviteit vastgesteld\" en is uit voorzorg besloten om \"de inlogmogelijkheid voor klanten tijdelijk uit te schakelen en het openen van nieuwe spaarrekeningen tijdelijk onmogelijk te maken\". Ayvens B",
+    "datum": "2026-12-28T23:37:16.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/B/a/T/z/B/wetS7ig183g5EjaWbxFU6BeJjYQc9P1G3hXRc6Q/8x15x3840x2160-1024x576.webp"
+   },
    {
     "titel": "Sommige gemeenten kunnen geen uitkeringen uitbetalen door incident bij bank",
     "normalized": "sommige gemeenten kunnen geen uitkeringen uitbetalen door incident bij bank",
@@ -1261,15 +1270,6 @@
     "datum": "2026-12-24T20:21:50.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/8/2/a/g/t/a/pCDhbagREzsCHy2xKNDTWSfmgMgdG9CRyRNpGqf/0x337x4000x2250-1024x576.webp"
-   },
-   {
-    "titel": "Mag je nog op straat filmen met een Meta-bril? Zes vragen over het verbod",
-    "normalized": "mag je nog op straat filmen met een meta bril zes vragen over het verbod",
-    "link": "https://nos.nl/l/2645268",
-    "samenvatting": "De rechter heeft de verkoop van Meta-camerabrillen in Nederland per direct verboden. Ze zouden het mensen te makkelijk maken om anderen stiekem te filmen of te fotograferen. Zes vragen over het verbod en de gevolgen ervan. 1. Kan ik nu nog een Meta-bril kopen? Ja. De rechter heeft beslist dat Meta d",
-    "datum": "2026-12-24T17:51:06.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/C/d/e/d/B/hrrSpv1aDJGWEMQpfnYaCfnxCiEXj1zeyzZyZuo/8x316x3616x2034-1024x576.webp"
    }
   ],
   "sport": [
@@ -1346,13 +1346,13 @@
     "foto": "https://images.nu.nl/m/v7sxnppaaow1_sqr256/748/4/3539/3539/isabel-grevelt-legt-zich-neer-bij-aanwijsplek-voor-femke-kok-zou-het-begrijpen.jpg"
    },
    {
-    "titel": "WK darts | Van Veen ontgoocheld na verrassende exit in derde ronde",
-    "normalized": "wk darts van veen ontgoocheld na verrassende exit in derde ronde",
-    "link": "https://www.nu.nl/darts/6421192/wk-darts-van-veen-ontgoocheld-na-verrassende-exit-in-derde-ronde.html",
+    "titel": "WK darts | Teleurstelling bij Gian van Veen na vroegtijdige uitschakeling",
+    "normalized": "wk darts teleurstelling bij gian van veen na vroegtijdige uitschakeling",
+    "link": "https://www.nu.nl/darts/6421192/wk-darts-teleurstelling-bij-gian-van-veen-na-vroegtijdige-uitschakeling.html",
     "samenvatting": "Welkom in dit liveblog. Hier houden we je op de hoogte van het WK darts, waar vanavond twee Nederlanders in actie komen. Veel plezier!",
     "datum": "2026-12-28T18:49:00.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/xo4xs3aapkvz_sqr256/1119/0/3676/3676/wk-darts-van-veen-ontgoocheld-na-verrassende-exit-in-derde-ronde.jpg"
+    "foto": "https://images.nu.nl/m/xo4xs3aapkvz_sqr256/1119/0/3676/3676/wk-darts-teleurstelling-bij-gian-van-veen-na-vroegtijdige-uitschakeling.jpg"
    },
    {
     "titel": "Ronaldo nadert mijlpaal van duizend goals: 'Mooier dan Champions League-winst'",
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Oplichter in politiekleding gezocht in Grijpskerke",
+    "normalized": "oplichter in politiekleding gezocht in grijpskerke",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmNjaTFka1l2ZnpSaUtCNDNBZzVJZXNZbXA1Y094UF85ZGVoc090T21nNjVCMk00c1BIWU0wZXY3STcySHVzNnl4NGJuZTZzNTBpWnRPRktjQnhpZEtIUWt6dlVkenVIc016cHBVNzczdm1mRjVvTmtZWjdqMDRyNTRMRWNKVEF6bHFBTlRmZ05SVVE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-28T21:51:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Van den Brink (CDA) kijkt weg nu Zeeland €142 miljoen Oekraïnegeld houdt, €3 miljoen voor garage",
     "normalized": "van den brink cda kijkt weg nu zeeland 142 miljoen oekrainegeld houdt 3 miljoen voor garage",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRDh5T1hNR3cyakc5elZNS0hOR283cDZxellzTkpKZWJQLUsyMVpiTzh3MXd2YW5HV2ZDMGhQTEhUdjV6cUJTRGN0NHJTRmpxQ0c1ZmxwZEEzQ2h0U3NRUzVhWUpsLVZycGtLMkVtUGhCSEMzQndEUzlLQnZ6dkNSaC12YWROTVdIMUlTRmlsaFh3WkxUNFJ6cTU3dWlDNm5aanV2ankzcXlHWEE4VEhOWFoxRHJqRG85alVnQW9nMm8yVmJKMTNEVVRLTm9nYTc1QjRKdXRxel9iU3o1SWxwUg?oc=5",
@@ -2077,15 +2086,6 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS1Y1MXJuSGUwMFh3d2lvSmdZckZUS3hXcUdwTU9lRTR2V05GTGl5T0Y2aUVHZ0NOV01MVUhrbmhFbU1ucE9mWTFVRmdQQ0YwU1ZZRXhvLVZmUmY2REd3NGJ1cDhPWE9pUVp3MGVaWldta2JzZFJoc1ZWUlg0RXJRZmVDWVQ5LXJ0YkhjTGVzb0taZVR0TzN2RmpZUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T11:12:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Langdurige afsluiting van Vlaketunnel in 2029 gaat niet door: renovatie voorlopig geschrapt",
-    "normalized": "langdurige afsluiting van vlaketunnel in 2029 gaat niet door renovatie voorlopig geschrapt",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMU5TZS1obE9iLXIxR3VrU2trNkdqbnJUTUNmcFJUQVV5ZU5iSHZpeF9RMllfamJHQkFmeGNKbWdKdkZxRjFWTmEtdjlpMVliWHFKbW4yYk5ReUREZHB1Y21kejRVUGlJMGxxc3hTY3FxRzRQOWpkaXFjVFZ2SGF4cHJDcklIaV9nNEp0X2IwR0hRaTdWeVpOTk1QX0xSS3U0emZRMjMzdUczc3A4Q3IxaFYtdW9rLXlNS0puYlpjSXo2NGp1b2c?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-28T11:11:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2589,6 +2589,15 @@
     "foto": ""
    },
    {
+    "titel": "Platina echtpaar: hij ligt op zijn 91e nog onder een oldtimer, zij schenkt perenlikeur van 41 procent",
+    "normalized": "platina echtpaar hij ligt op zijn 91e nog onder een oldtimer zij schenkt perenlikeur van 41 procent",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbm9XY2lwM2VZU19rQTNRUmp4RUhoWDV2RUU2VWJ1cGs4aGhMY3hOMEZhbUJvcTlENHpXMzJzVy1KakVxR1h5ZVBsRnQ0QlRUeDItT2FnMElVRldzV1VPUmlUcE45bnhVX2o0T2tjNjNBZjJGcE5kTlN3WTR1anlvOGFTV2NlR0hLcXVadi0wWl9Hc2ZwWUxUdHNqa1QxNF94Q0NjaVhGN3pma1dWVFJXMjhWcW8yNkZFbktDWThINXIzZWd5dHdCdmZwUGFCOHpk?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T09:00:08.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Verbreding laatste stukje eenbaansweg tussen Walcheren en Westerscheldetunnel kost bijna 22 miljoen",
     "normalized": "verbreding laatste stukje eenbaansweg tussen walcheren en westerscheldetunnel kost bijna 22 miljoen",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVEk5WU5yaDZkYy1vVkYwVWdxWWplSnVObW5JM2M5dldDLTR1c2ZRT1oyYzdENzNiclpRMlhqVFZPR2xha3doLWlWaHVPXzNZWUFGZEgzcjFla2lzMjlEdEJXSzQ5a2F6ZHVMLUczeHlJVzVTUzFtNk85Y19zTkJ1WE5nWmRHWTI3LXI2MXJobDNseG9LT0VJSWFvMzdBcmFyOEh0QTRfYWhNVmY4OFFRN01rZVRqS0IxWVpCMHlVa0VQUmpMT2xWSjFrSWRoanlWeEE?oc=5",
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeW5jQ2lfYTJYRUViOE43RWZ5Mk1sVmhKakNuX0FjbjRQTElvUjRmUFhOVzB3dE1Bc292cVpwTng4Y001M21jTWZvSzB4VnQ2cU5kdFhHMFFKVERjUmtnNExvOXdoYmhLUjRoNThfLWNtZ1NFNWlzLWdRdnlLZmxaNnk3czFnZFFUQlMwOU16akpPWTF4UXhLX3YweGk5LXZRRldZQ0dxZ19ES1FHb01raWV3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T14:55:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Feestelijk moment voor nieuwe Nederlanders in Borsele",
-    "normalized": "feestelijk moment voor nieuwe nederlanders in borsele",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWk1Jck4zQzFOYXBNSjd3eTVrUEZtZ0ZiUTZ3NW13WjdFUXhyU2RJeGR2QXFVenBCeXJNWFdQSy15S29aQnhyMVE1SXdZVGNxWm95QTRxQjR2azFlVzh0YmUwQ0Y3bElZOHR3amdLV3g1MnFrY1lNOF9NUi10Z2JwN0JtX1drV0tNR3JpSnJqTzM4dkhtZTVYT1RNX2hDV1dHLTJiT1pIOA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-16T09:24:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
