@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-28T01:34:01.326Z",
+ "gegenereerd": "2026-12-28T01:59:26.801Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Neergestoken man rijdt met auto huis binnen in Poortugaal en overlijdt",
+    "normalized": "neergestoken man rijdt met auto huis binnen in poortugaal en overlijdt",
+    "link": "https://nos.nl/l/2645568",
+    "samenvatting": "In Poortugaal, ten zuiden van Rotterdam, is een automobilist een woning ingereden. De bestuurder is overleden. De 39-jarige man was bij een eerder incident gewond geraakt. Hij zat met steekwonden achter het stuur, schrijft regionale omroep Rijnmond op basis van de politie. De automobilist zou zijn n",
+    "datum": "2026-12-28T01:41:32.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/C/D/F/3/C/yX3eKyNuXN2ZtvgtR41qvoPSv3U75yU47ne8ktQ/108x95x960x540-960x540.webp"
+   },
    {
     "titel": "Engelse Greaves eerste vrouw ooit in achtste finales WK darts",
     "normalized": "engelse greaves eerste vrouw ooit in achtste finales wk darts",
@@ -20,15 +29,6 @@
     "datum": "2026-12-28T00:10:38.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/28/ANP-519169059.jpg?itok=4OmCAbVN&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Man met steekwonden rijdt met auto woning in Poortugaal binnen en overlijdt",
-    "normalized": "man met steekwonden rijdt met auto woning in poortugaal binnen en overlijdt",
-    "link": "https://www.nu.nl/binnenland/6421133/man-met-steekwonden-rijdt-met-auto-woning-in-poortugaal-binnen-en-overlijdt.html",
-    "samenvatting": "Een 39-jarige man uit Hoogvliet is zondagavond omgekomen. Hij reed met zijn auto een woning aan de Kruisdijk in Poortugaal binnen, meldt de politie. De man bleek meerdere steekwonden te hebben.",
-    "datum": "2026-12-28T00:01:45.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/lfoxquyagk0k_sqr256/0/0/4667/4667/man-met-steekwonden-rijdt-met-auto-woning-in-poortugaal-binnen-en-overlijdt.jpg"
    },
    {
     "titel": "Ongehoord Nederland behoudt voorlopig toch uitzendlicentie, oordeelt rechter",
@@ -276,13 +276,13 @@
   ],
   "binnenland": [
    {
-    "titel": "Man met steekwonden rijdt met auto woning in Poortugaal binnen en overlijdt",
-    "normalized": "man met steekwonden rijdt met auto woning in poortugaal binnen en overlijdt",
-    "link": "https://www.nu.nl/binnenland/6421133/man-met-steekwonden-rijdt-met-auto-woning-in-poortugaal-binnen-en-overlijdt.html",
-    "samenvatting": "Een 39-jarige man uit Hoogvliet is zondagavond omgekomen. Hij reed met zijn auto een woning aan de Kruisdijk in Poortugaal binnen, meldt de politie. De man bleek meerdere steekwonden te hebben.",
-    "datum": "2026-12-28T00:01:45.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/lfoxquyagk0k_sqr256/0/0/4667/4667/man-met-steekwonden-rijdt-met-auto-woning-in-poortugaal-binnen-en-overlijdt.jpg"
+    "titel": "Neergestoken man rijdt met auto huis binnen in Poortugaal en overlijdt",
+    "normalized": "neergestoken man rijdt met auto huis binnen in poortugaal en overlijdt",
+    "link": "https://nos.nl/l/2645568",
+    "samenvatting": "In Poortugaal, ten zuiden van Rotterdam, is een automobilist een woning ingereden. De bestuurder is overleden. De 39-jarige man was bij een eerder incident gewond geraakt. Hij zat met steekwonden achter het stuur, schrijft regionale omroep Rijnmond op basis van de politie. De automobilist zou zijn n",
+    "datum": "2026-12-28T01:41:32.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/C/D/F/3/C/yX3eKyNuXN2ZtvgtR41qvoPSv3U75yU47ne8ktQ/108x95x960x540-960x540.webp"
    },
    {
     "titel": "Ongehoord Nederland behoudt voorlopig toch uitzendlicentie, oordeelt rechter",
@@ -1295,7 +1295,7 @@
     "titel": "Beau Greaves eerste vrouw ooit bij laatste zestien WK darts na zege op Drayton",
     "normalized": "beau greaves eerste vrouw ooit bij laatste zestien wk darts na zege op drayton",
     "link": "https://www.nu.nl/darts/6421125/beau-greaves-eerste-vrouw-ooit-bij-laatste-zestien-wk-darts-na-zege-op-drayton.html",
-    "samenvatting": "Beau Greaves heeft zondag als eerste vrouw ooit de laatste zestien van het WK darts bereikt. 'Beau 'n' Arrow' versloeg Jack Drayton met 4-2 en is Fallon Sherrock nu voorbij als beste vrouw ooit in Ally Pally.",
+    "samenvatting": "Beau Greaves heeft zondag als eerste vrouw ooit de laatste zestien van het WK darts bereikt. 'Beau 'n' Arrow' versloeg Jack Drayton en is Fallon Sherrock nu voorbij als beste vrouw ooit in Ally Pally.",
     "datum": "2026-12-27T21:58:04.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/5i1xyqrahshg_sqr256/349/0/1598/1598/beau-greaves-eerste-vrouw-ooit-bij-laatste-zestien-wk-darts-na-zege-op-drayton.jpg"
@@ -1319,13 +1319,13 @@
     "foto": "https://images.nu.nl/m/orexxyuaqdi6_sqr256/906/0/3196/3196/duitser-schindler-gooit-eerste-negendarter-op-wk-darts-in-exact-twee-jaar.jpg"
    },
    {
-    "titel": "Teruglezen | WK darts | Vreugde en opluchting bij Littler na zege in derde ronde",
-    "normalized": "teruglezen wk darts vreugde en opluchting bij littler na zege in derde ronde",
-    "link": "https://www.nu.nl/sport-overig/6421122/wk-darts-vreugde-en-opluchting-bij-littler-na-zege-in-derde-ronde.html",
+    "titel": "Live | WK darts | Beau Greaves boekt historische zege, later Littler in actie",
+    "normalized": "live wk darts beau greaves boekt historische zege later littler in actie",
+    "link": "https://www.nu.nl/sport-overig/6421122/wk-darts-beau-greaves-boekt-historische-zege-later-littler-in-actie.html",
     "samenvatting": "Goedenavond en welkom in dit liveblog. Hier houden we je op de hoogte van het WK darts. Veel plezier!",
     "datum": "2026-12-27T20:29:33.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/uvlxjweasebv_sqr256/1023/0/3856/3856/wk-darts-vreugde-en-opluchting-bij-littler-na-zege-in-derde-ronde.jpg"
+    "foto": "https://images.nu.nl/m/uafx2deawqao_sqr256/698/0/2779/2779/wk-darts-beau-greaves-boekt-historische-zege-later-littler-in-actie.jpg"
    },
    {
     "titel": "Gehavende Chris Huizinga verrast op NK na fietsongeval: 'Knap wat hij doet'",
@@ -1919,6 +1919,15 @@
     "foto": ""
    },
    {
+    "titel": "Zeeuwse Heather maakt indruk in halve finale Heel Holland Bakt: ‘Alle smaken zijn heel verfijnd’",
+    "normalized": "zeeuwse heather maakt indruk in halve finale heel holland bakt alle smaken zijn heel verfijnd",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX1FuaW01aHBEMXo1VXNZNnhrd0hwVGk0d0ZsTC1XVVlUaExCaGU0c1JzU0VpZmRQVkstckdyWWM1M3dqMEN5R2lyS0JMM3lUcG81VzBDV2VERVJkRk5LZHhlRmhEeUl5bFktbkFLMER5RzNUZjFocnpOOFZaWEFyWVM4cDVxODJMT3k5V1VsUlV5OXVDZVZUMEw2WVdOdmVIV3o4UlFWR1JTbTdFNFBxeFFrNW9CeWkxLWN4VHd1c015TzBlVk1NY0lpNmI?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-27T20:37:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Dodental door vermeende Saudische aanval op markt Jemen loopt op",
     "normalized": "dodental door vermeende saudische aanval op markt jemen loopt op",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSml1dEFJYkxHbmR5aFdMMm9Yam5aQ1UzbFdtTU9BcldaczJxd0xvTndFSDFORXI3a29JTE1JZlNwMl9SVy1CUXU1RElTaHJ0VE1VdXgxZUZnNm5zdllIVXBJMUJmdW1iclpRaTJMOUcwZFBZZWs3ODFLYzFLSjdtWi1IM0o3U2ptdHBraS1Rck5tbC15cnRVVXNyc0pEZw?oc=5",
@@ -1928,29 +1937,11 @@
     "foto": ""
    },
    {
-    "titel": "‘Nederland mag me omarmen’, maar het fluitconcert tegen Barney is de 2,08 meter lange Cor Dekker nog niet vergeten",
-    "normalized": "nederland mag me omarmen maar het fluitconcert tegen barney is de 2 08 meter lange cor dekker nog niet vergeten",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTGt1RzNjR2gtQ1JOamdnaVVhY0V1d2F4NktqWmFMNW1PNk5faEl1LUpkZThKbHlFejBybFY0aTd6b2JaZlZxZkFNdWtEUzFXWjNkcVY0Y29waWJyc3pXQ3M2bDNpb19nOUUweGNwUk10bFNDaXhLTGJjMm1DUFB5YVBJY0pjWGRnTDZKeUM4ZnJySlk5RFNIZ3BvOXFYQXA3cTRWTVB3dzNPWW5ZWXR5cldmZGZJSldiNHY2d25GMGJUN1dkUjYydFgwSXRjSC1vQW9uLXNQdkdpY0Vjb2s0?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-27T19:08:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Kiki Lauwers (42) is ceo van kernreactorbouwer Thorizon en jaagt op miljoenen: ’In 2034 draaien wij in Zeeland’",
     "normalized": "kiki lauwers 42 is ceo van kernreactorbouwer thorizon en jaagt op miljoenen in 2034 draaien wij in zeeland",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdzA5Uk9MSF9abEZMYVg5WVFzMS03enR4SzExNmMtV3QwRVd2WGNNcmVUU094UEtRakcxZWFmTnZxWmdUUGVUZTVNZ0d0dXcyc0pwamRHZmRHUVViQzJ2a2RnMW1PaVFiclYtbFAwa2o5aFN5M1BmQkxyWDJ0cDBNQy1aUVlQUFlqdVVzaUFpUGlobjl1Z3NQNWdJNXdENzZVU0l1SDRvdy1BVVo4R25tVS0tYlhPcGxCMTJReUQtMTNLUkltRjQ2Vm8yeDdtMkVpVHcycGZrVXg5SFpTOUtnbkZjWE1oVjZnaHNlcm9B?oc=5",
     "samenvatting": "",
     "datum": "2026-12-27T19:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Popmuziek als preek: Top 2000 klinkt door de Johanneskerk in Domburg",
-    "normalized": "popmuziek als preek top 2000 klinkt door de johanneskerk in domburg",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM25tUVF2RURhSm5RN0FIUi0tWS1fWHhxR3RHeTFfSVhaRnNHdElwYzJTaGxYcmg5Y0xrR0M0RjVseXhJTF9vNjhmQ2oyVmpXY1lSMm9CVnhBSmhRZ0E1M2hyUkp5elJmc3NkVm9lZnA5cF9ETVpsOUdQdFlDR1gyb18wM0l2b192QWhqTzEyOFJvNE9Hc1hKUWdYem1ud1IzbmtURw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-27T16:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2095,6 +2086,15 @@
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYVRFamZ1ZlkwMUwzRjhnZkpCbkszQ1NWUDFPVU1wRFpVMG5Sd1BVeEc1LTFqREFMNnRURkNwV1liQk93bG5nME5yalpXVktQYWU3dWpEOWxqZ1M2TlpWcGdGYjVkZUN2enFwQVd6WkJnRm9aaTYzYnpDWElqRUMybzB3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-27T07:29:25.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Pro-Iraanse militie draagt strijders op niets te ondernemen",
+    "normalized": "pro iraanse militie draagt strijders op niets te ondernemen",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUYtRUlERThTaHQwTVlpZTBWc1ZjR1NDTGxPbi1XTkNHNFZtdndqRlNqVTJCSzRCanZiZmkyRWszTTJQc0xNeEVmWmc5cVYwLTF3WWR6LXlOdE4zZTBzbC1CVHpFSExpSE83ejZoalJfYS1rWG1jb1ByREtUbDZNWHlUcXpTbC0xdDl1Y3Iwa3VsOHV3cUlz?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-27T04:00:29.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
