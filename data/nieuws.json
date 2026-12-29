@@ -1,8 +1,44 @@
 {
- "gegenereerd": "2026-12-29T05:16:41.153Z",
+ "gegenereerd": "2026-12-29T05:42:13.811Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Wekdienst 29/12: Demonstratie na aanval Cuba • Zitting moord terras Amsterdam-Noord",
+    "normalized": "wekdienst 29 12 demonstratie na aanval cuba zitting moord terras amsterdam noord",
+    "link": "https://nos.nl/l/2645697",
+    "samenvatting": "Goedemorgen! In Amsterdam wordt gedemonstreerd tegen de Amerikaanse aanval op Cuba van gisteren en de 37-jarige verdachte Amin D. moet voor de rechter verschijnen in een eerste pro-formazitting na de moord op een gevangenismedewerker op een terras in Amsterdam-Noord afgelopen september. Eerst het we",
+    "datum": "2026-12-29T05:38:19.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/3/K/B/f/m/Kqqnfb7SQ7ye8MDKTMno5hdG9umdHsMC6uXfjZP/0x0x1920x1080-1024x576.webp"
+   },
+   {
+    "titel": "Bob verloor drie vingers door vuurwerk: 'Ze noemen me stompje'",
+    "normalized": "bob verloor drie vingers door vuurwerk ze noemen me stompje",
+    "link": "https://www.rtl.nl/nieuws/binnenland/video/613b8f5f-9bc5-4a49-ae9e-cae3ad278e6a/vuurwerk-drie-vingers-verloren-oud-en",
+    "samenvatting": "Afgelopen Oudejaarsavond verloor de destijds 17-jarige Bob drie vingers aan zijn linkerhand toen hij illegaal vuurwerk opraapte en afstak. Na het ongeluk plaatste hij video's van zijn herstel op TikTok, deze werden al snel populair. In de video's waarschuwt Bob onder andere voor de gevaren van vuurw",
+    "datum": "2026-12-29T05:35:55.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=613b8f5f-9bc5-4a49-ae9e-cae3ad278e6a"
+   },
+   {
+    "titel": "Champagne verliest terrein: Nederlanders kiezen steeds vaker voor cava",
+    "normalized": "champagne verliest terrein nederlanders kiezen steeds vaker voor cava",
+    "link": "https://www.nu.nl/economie/6421175/champagne-verliest-terrein-nederlanders-kiezen-steeds-vaker-voor-cava.html",
+    "samenvatting": "Wie tijdens de feestdagen een fles bubbels opentrekt, heeft steeds vaker cava in handen. De Spaanse mousserende wijn is inmiddels de meest geïmporteerde bubbel van Nederland. Ook prosecco is steeds gewilder. De invoer van champagne loopt juist terug.",
+    "datum": "2026-12-29T05:31:16.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/y1wxoiqa5bf2_sqr256/1000/0/4800/4800/champagne-verliest-terrein-nederlanders-kiezen-steeds-vaker-voor-cava.jpg"
+   },
+   {
+    "titel": "Eric de Munck verkiest nieuwe Harry Potter boven Daniel Radcliffe: 'Hij zit echt in die rol'",
+    "normalized": "eric de munck verkiest nieuwe harry potter boven daniel radcliffe hij zit echt in die rol",
+    "link": "https://www.rtl.nl/boulevard/video/97106203-cd07-4729-a1ce-ed947ad656f0/eric-de-munck-verkiest-nieuwe-harry-potter",
+    "samenvatting": "Sinds de première van de nieuwe serie 'Harry Potter' zitten fans massaal aan de buis gekluisterd. De serie staat inmiddels in tientallen landen op nummer één bij HBO Max. Een magische start, al klinkt er ook kritiek.",
+    "datum": "2026-12-29T05:30:45.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=97106203-cd07-4729-a1ce-ed947ad656f0"
+   },
    {
     "titel": "Wie zei dat ook alweer? Check hoe goed jij het nieuws hebt gevolgd in de Eindejaarsquiz",
     "normalized": "wie zei dat ook alweer check hoe goed jij het nieuws hebt gevolgd in de eindejaarsquiz",
@@ -130,15 +166,6 @@
     "foto": "https://images.cdn.nos.nl/3/B/N/G/Y/n/vXREnWULdFGZqfdm4R1NLgi1CJxGSNDhHkR6LRY/0x74x3504x1971-1024x576.webp"
    },
    {
-    "titel": "Aaron Taylor-Johnson gunt Pattinson rol van James Bond",
-    "normalized": "aaron taylor johnson gunt pattinson rol van james bond",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672968/aaron-taylor-johnson-gunt-pattinson-rol-van-james-bond",
-    "samenvatting": "Aaron Taylor-Johnson gunt Robert Pattinson de rol van James Bond. Volgens de Britse acteur, die zelf ook werd genoemd als mogelijke opvolger van Daniel Craig, is er geen sprake van \"vijandigheid\". Dat vertelt hij in een interview met het vakblad Variety.",
-    "datum": "2026-12-28T22:28:13.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP281226141-1.jpg?itok=A8RAwFWL&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
     "titel": "Stroomstoring na waterlekkage in Rotterdamse gevangenis De Schie voorbij",
     "normalized": "stroomstoring na waterlekkage in rotterdamse gevangenis de schie voorbij",
     "link": "https://www.nu.nl/binnenland/6421204/stroomstoring-na-waterlekkage-in-rotterdamse-gevangenis-de-schie-voorbij.html",
@@ -245,36 +272,18 @@
     "datum": "2026-12-28T20:49:36.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/28/Splitscreen%202025%20%281%29.jpg?itok=OYsuAa1w&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1200&amp;cropHeight=675&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Remco en Janice in paniek tijdens De Moeite Waard?!: bouwbudget ruim 100.000 euro overschreden",
-    "normalized": "remco en janice in paniek tijdens de moeite waard bouwbudget ruim 100 000 euro overschreden",
-    "link": "https://www.rtl.nl/boulevard/artikel/5672829/astronomisch-bouwbudget-de-moeite-waard",
-    "samenvatting": "Voor Remco en Janice staat er behoorlijk wat op het spel in 'De Moeite Waard?!'. Het stel investeert maar liefst 895.000 euro in een bouwval in Rijnsaterwoude. Hoewel ze het huis uiteindelijk met winst hopen te verkopen, loopt het bouwbudget flink uit de hand. Ook presentator Tijl Beckand (52) benad",
-    "datum": "2026-12-28T20:49:27.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/28/Scherm%C2%ADafbeelding%202026-12-28%20om%2009.45.11.png?itok=hohUX9n5&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Van blijdschap tot protest: Cubanen in Nederland reageren op aanval",
-    "normalized": "van blijdschap tot protest cubanen in nederland reageren op aanval",
-    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672917/cuba-aanval-amerika-nederlanders",
-    "samenvatting": "Cubanen in Nederland reageren verschillend op de Amerikaanse aanval op hun land: waar de een hoopt op verandering, vrezen anderen voor de gevolgen van Amerikaanse inmenging. Vanavond verzamelden betogers die tegen aanval zijn in Amsterdam, en ook morgen staat een demonstratie in de hoofdstad gepland",
-    "datum": "2026-12-28T20:38:43.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/28/ANP-579677194.jpg?itok=y5TO-ctP&amp;offsetX=0&amp;offsetY=134&amp;cropWidth=1280&amp;cropHeight=720&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Cuba ontkent contact te hebben gezocht met VS: 'Geen dialoog onder dwang'",
-    "normalized": "cuba ontkent contact te hebben gezocht met vs geen dialoog onder dwang",
-    "link": "https://www.nu.nl/buitenland/6421198/cuba-ontkent-contact-te-hebben-gezocht-met-vs-geen-dialoog-onder-dwang.html",
-    "samenvatting": "De Cubaanse president Miguel Díaz-Canel ontkent maandag dat zijn land contact heeft gezocht met de Verenigde Staten na de aanval op het eiland. Ook de Cubaanse ambassadeur bij de VN spreekt de beweringen van de Amerikaanse president Donald Trump daarover tegen.",
-    "datum": "2026-12-28T20:34:21.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/chmxd1baqh9k_sqr256/962/659/2674/2674/cuba-ontkent-contact-te-hebben-gezocht-met-vs-geen-dialoog-onder-dwang.jpg"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Wekdienst 29/12: Demonstratie na aanval Cuba • Zitting moord terras Amsterdam-Noord",
+    "normalized": "wekdienst 29 12 demonstratie na aanval cuba zitting moord terras amsterdam noord",
+    "link": "https://nos.nl/l/2645697",
+    "samenvatting": "Goedemorgen! In Amsterdam wordt gedemonstreerd tegen de Amerikaanse aanval op Cuba van gisteren en de 37-jarige verdachte Amin D. moet voor de rechter verschijnen in een eerste pro-formazitting na de moord op een gevangenismedewerker op een terras in Amsterdam-Noord afgelopen september. Eerst het we",
+    "datum": "2026-12-29T05:38:19.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/3/K/B/f/m/Kqqnfb7SQ7ye8MDKTMno5hdG9umdHsMC6uXfjZP/0x0x1920x1080-1024x576.webp"
+   },
    {
     "titel": "100 vallende sterren per uur te zien aan het begin van het nieuwe jaar",
     "normalized": "100 vallende sterren per uur te zien aan het begin van het nieuwe jaar",
@@ -535,18 +544,18 @@
     "datum": "2026-12-27T12:05:05.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/rnhxx20ak85n_sqr256/873/0/3064/3064/winterse-temperaturen-maken-comeback-op-oudejaarsdag.jpg"
-   },
-   {
-    "titel": "Nederland stevent af op recordexport stroom, België dit jaar grootafnemer",
-    "normalized": "nederland stevent af op recordexport stroom belgie dit jaar grootafnemer",
-    "link": "https://nos.nl/l/2645478",
-    "samenvatting": "Het jaar is nog niet voorbij, maar nu is al duidelijk dat Nederland dit jaar een recordhoeveelheid stroom zal uitvoeren. Ruim 10 procent van alle opgewekte stroom ging in 2026 naar het buitenland. Daarbij vloeide veruit het grootste deel naar België. Afgelopen zomer leverde Nederland op sommige mome",
-    "datum": "2026-12-27T10:51:51.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/3/C/e/F/h/K/FvbMsvgRbkWGzns3ywMk35Z28XJB7EvoNaqyPw/1053x760x1968x1107-1024x576.webp"
    }
   ],
   "buitenland": [
+   {
+    "titel": "Wekdienst 29/12: Demonstratie na aanval Cuba • Zitting moord terras Amsterdam-Noord",
+    "normalized": "wekdienst 29 12 demonstratie na aanval cuba zitting moord terras amsterdam noord",
+    "link": "https://nos.nl/l/2645697",
+    "samenvatting": "Goedemorgen! In Amsterdam wordt gedemonstreerd tegen de Amerikaanse aanval op Cuba van gisteren en de 37-jarige verdachte Amin D. moet voor de rechter verschijnen in een eerste pro-formazitting na de moord op een gevangenismedewerker op een terras in Amsterdam-Noord afgelopen september. Eerst het we",
+    "datum": "2026-12-29T05:38:19.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/3/K/B/f/m/Kqqnfb7SQ7ye8MDKTMno5hdG9umdHsMC6uXfjZP/0x0x1920x1080-1024x576.webp"
+   },
    {
     "titel": "Het internet omarmde dit jaar China en die hype komt de autoriteiten goed uit",
     "normalized": "het internet omarmde dit jaar china en die hype komt de autoriteiten goed uit",
@@ -560,7 +569,7 @@
     "titel": "Zoektocht naar vermisten na instorten woningcomplex Leverkusen gaat door",
     "normalized": "zoektocht naar vermisten na instorten woningcomplex leverkusen gaat door",
     "link": "https://nos.nl/l/2645695",
-    "samenvatting": "De zoektocht naar overlevenden onder het puin van een ingestort appartementencomplex in Leverkusen gaat door. Nog tien mensen worden vermist. Hulpdiensten verwijderen laag voor laag het puin van het gebouw, meldt het Duitse nieuwsprogramma Tagesschau . Tot nu toe zijn er twee doden gevallen. Drie me",
+    "samenvatting": "De zoektocht naar overlevenden onder het puin van een ingestort appartementencomplex in Leverkusen gaat door. Nog tien mensen worden vermist. Hulpdiensten verwijderen laag voor laag het puin van het gebouw, meldt het Duitse nieuwsprogramma Tagesschau . Tot nu toe zijn twee mensen om het leven gekome",
     "datum": "2026-12-29T04:39:26.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/3/U/5/e/6/rupUUHdCRBVWPg2B1687VRPTx1iyLQEMMw3ftq4/8x178x3984x2241-1024x576.webp"
@@ -807,15 +816,6 @@
     "datum": "2026-12-28T07:12:40.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/8/A/f/C/i/8/imSitgsuf9MeRpHeivnX2SNwRYY39K7vPbLyzyz/8x284x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Flat in Duitsland stort in na explosie: één dode en nog elf mensen onder puin",
-    "normalized": "flat in duitsland stort in na explosie een dode en nog elf mensen onder puin",
-    "link": "https://www.nu.nl/buitenland/6421137/flat-in-duitsland-stort-in-na-explosie-een-dode-en-nog-elf-mensen-onder-puin.html",
-    "samenvatting": "Bij de instorting van een appartementencomplex in het Duitse Leverkusen zijn maandag zeker één dode en vier gewonden gevallen. Minstens elf mensen liggen nog onder het puin, denkt de brandweer.",
-    "datum": "2026-12-28T06:58:38.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/nokx590ad30f_sqr256/564/0/3667/3667/flat-in-duitsland-stort-in-na-explosie-een-dode-en-nog-elf-mensen-onder-puin.jpg"
    }
   ],
   "politiek": [
@@ -1001,6 +1001,15 @@
    }
   ],
   "economie": [
+   {
+    "titel": "Champagne verliest terrein: Nederlanders kiezen steeds vaker voor cava",
+    "normalized": "champagne verliest terrein nederlanders kiezen steeds vaker voor cava",
+    "link": "https://www.nu.nl/economie/6421175/champagne-verliest-terrein-nederlanders-kiezen-steeds-vaker-voor-cava.html",
+    "samenvatting": "Wie tijdens de feestdagen een fles bubbels opentrekt, heeft steeds vaker cava in handen. De Spaanse mousserende wijn is inmiddels de meest geïmporteerde bubbel van Nederland. Ook prosecco is steeds gewilder. De invoer van champagne loopt juist terug.",
+    "datum": "2026-12-29T05:31:16.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/y1wxoiqa5bf2_sqr256/1000/0/4800/4800/champagne-verliest-terrein-nederlanders-kiezen-steeds-vaker-voor-cava.jpg"
+   },
    {
     "titel": "Klimaatverandering had dit jaar meer invloed op het weer dan El Niño",
     "normalized": "klimaatverandering had dit jaar meer invloed op het weer dan el nino",
@@ -1261,15 +1270,6 @@
     "datum": "2026-12-25T09:08:28.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/f7axtdka57s5_sqr256/1094/0/2343/2343/tekort-aan-contant-geld-in-canada-na-waarschuwing-voor-cyberaanval.jpg"
-   },
-   {
-    "titel": "Europa is boos omdat boeren VS 'Amerikaanse' brie en pecorino mogen verkopen",
-    "normalized": "europa is boos omdat boeren vs amerikaanse brie en pecorino mogen verkopen",
-    "link": "https://www.nu.nl/economie/6420965/europa-is-boos-omdat-boeren-vs-amerikaanse-brie-en-pecorino-mogen-verkopen.html",
-    "samenvatting": "Europese voedselproducenten veroordelen een nieuwe Amerikaanse wet. De wet biedt Amerikaanse boeren de mogelijkheid producten te exporteren onder de namen van bekende Europese specialiteiten, zoals Goudse kaas, camembert en prosciutto.",
-    "datum": "2026-12-25T07:11:43.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/m0zx3ulaxjkr_sqr256/101/0/3684/3684/europa-is-boos-omdat-boeren-vs-amerikaanse-brie-en-pecorino-mogen-verkopen.jpg"
    }
   ],
   "sport": [
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Meeste verkeersdoden in Zeeland sinds 2014: ‘Wie zich niet aan de regels houdt, hoort niet op de weg’",
+    "normalized": "meeste verkeersdoden in zeeland sinds 2014 wie zich niet aan de regels houdt hoort niet op de weg",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMWFaQzFEMkUyNkN3eHZQSnl6UzhuMGRiaXBXQWY2dHM2S1NPaWQ2TzAxNTZzM2JkSnZDMC1wd2FZOUNrQnQ0MEdKZnM0ZmVHaU5Od1RXOS1veExPWDBsRERnMUlHNHZlaVBSZjhqTFJOVUppaGUtYTk5YVF6RzhpaHhJQnVLSTNoS3d6OWlkbUJWWmxXY0RWNFpoWWp6SkNZcHJiUTFidzcyV2szOXhpak1FWlpiN2JjTS1wTFhIcWgxQlJRVmJ1dHB2SVpkVHFMVmc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T05:15:04.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Bermbrand voor brandweerkazerne Zoutelande",
     "normalized": "bermbrand voor brandweerkazerne zoutelande",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3IwejN4SnJjTl9DeG5DNlFkXzhPcTZRSWxqR1NvdWJ0MUpDN0UwN0NrZmVJVFR1WVBWSXlabkJHNEhhZUh6aXhfOGFtRm0wbV9lYkZTWk9jVzV6aTVhU1pKTWthRGpndHpIME0xQUI0NFZiSjEycUFSMzROdVlhT0kxcDA1ZjQ0?oc=5",
@@ -1987,6 +1996,15 @@
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSV9Fc2xsVUtJdnhmaFc4TXJ6TzVYQ1ZndEs3MkNybXlsVXB3X0pYMkU5RFZhdzZVYzhrZEEzdGpEVHByWFlCVVJkX0hFT0NNekJmZ1B0NEtSbnVsZUI5MkpVbl82V21jV2JnMHJUT0Z2Z2I1TlVVZUZLQzNiWlE0UHRXNVhlZUhrOXFndw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T16:31:31.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Goes krijgt 75.000 euro tegen overlast asielzoekers, maar kiest voor verbinding in plaats van camera’s",
+    "normalized": "goes krijgt 75 000 euro tegen overlast asielzoekers maar kiest voor verbinding in plaats van camera s",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVJaTk1NZDlwTGxOWXZRVGt5TV9xclB3dDk5aTFNOWhkUWZCRXc2aFFLcWVQRDZ5cWcwbkZ0T0RvbXNNT0diWERQZFpJNDN6aG1SaUdWV2g3dUVQRHpwdkZaY3l3dkF2cXp1b1ZqZXFxSVBGcHdXWUU2dDQwa0JEY2tUZHpmbThvSXd2UUlMV3RoT0lKcTdXSHJMUmtiSC1hUkl4YWJTa01PS1ZvbGlSbTM1TFZET3FqSUFwZ052ckVKZmFQR3FSN01SaTdLZDA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-28T16:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2160,27 +2178,27 @@
     "datum": "2026-12-28T09:37:39.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Hegseth deelt foto's van drones na aanval op Cuba",
-    "normalized": "hegseth deelt foto s van drones na aanval op cuba",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRFphN1BQckI0enFNd0ZEWjZ1OHVfcU1rRGR3U1BPZUFJekZtOE5abHJiZDNJMGdIY19yUndZWTJ1ZTh0TjVPLS0tSnVlTk5FNE1wdmR0TUFkblVSTHRIU1lFNEpGem94TXlsZkp0dHhLRkVYN1pRUjFIbnA4Z196LW9fdHZqUU9f?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-28T08:11:17.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Ard-Jan uit Goes gooide in 2026 de beuk(er) erin: ‘Ik heb mijn roeping gevonden’",
-    "normalized": "ard jan uit goes gooide in 2026 de beuk er erin ik heb mijn roeping gevonden",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObVBTLUVnZHRBVGFFLTBYV0k2dXRhaUNZTFRtbExpTjhqeWVERHpVU1U3TFBWMHNET2RFN2t2dXBoOEx0SGpGNmhHUUdZdUlEaUFXZVlpLXZpNDZwNXEzR2tHOVdQQmlGT3hTMzN0cUN5V1VKb2RvS3FGaVlVMTZVVmZkeV9laHM2WXNTR2g3Tm1KcV9PY1dtSm5hTFhJZXZ1dXJPSEtfUk00c1FfN2tB?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-28T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Eindhovenaar verstopt drugs in kinderpuzzels en krijgt vier jaar cel",
+    "normalized": "eindhovenaar verstopt drugs in kinderpuzzels en krijgt vier jaar cel",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041207/eindhovenaar-verstopt-drugs-in-kinderpuzzels-en-krijgt-vier-jaar-cel",
+    "samenvatting": "Een man uit Eindhoven die drugs in kinderpuzzels verstopte en die naar het buitenland stuurde, moet vier jaar de gevangenis in. Dat heeft de rechtbank in Den Bosch bepaald. Bij een doorzoeking van zijn huis vond de politie op 8 januari dit jaar, naast kilo's drugs ook zo'n zestig kinderpuzzels. &#xD",
+    "datum": "2026-12-29T05:30:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzMzMjkwODctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1kcVRyOTlPbiUyRlljNHhiakxTc0RHY1F2NCUyRlpEMzJMUGdpVmd5c3dzazNhbyUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
+   },
+   {
+    "titel": "Drukte bij vuurwerkverkopers, maar financiële kater door verbod blijft",
+    "normalized": "drukte bij vuurwerkverkopers maar financiele kater door verbod blijft",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041197/drukte-bij-vuurwerkverkopers-maar-financiele-kater-door-verbod-blijft",
+    "samenvatting": "Een enorme kater: zo omschrijven Brabantse vuurwerkverkopers het vuurwerkverbod. Ze mogen alleen nog licht vuurwerk verkopen, zoals sterretjes, maar daarmee kunnen ze het financi&euml;le gat niet dichten. Ondertussen maken oogartsen zich ook met dit lichtere vuurwerk ernstig zorgen over de jaarwisse",
+    "datum": "2026-12-29T05:15:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzU2NzMtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz16WTUydk1DV1ljSFFSdFVXRXVoYlNESWJYS25LUUZ4bElRV28xeW0lMkZMQ2clM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
    {
     "titel": "Deze buren zien Macharen in vijftig jaar veranderen: &#39;Dorp bloedt dood&#39;",
     "normalized": "deze buren zien macharen in vijftig jaar veranderen 39 dorp bloedt dood 39",
@@ -2189,6 +2207,15 @@
     "datum": "2026-12-29T05:00:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzE0NzMtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1HWG9GbnBsU0JjWThyNEg0TzhXRmxWajFnSWlUUHFySTMwdTN5VkFuYlBrJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
+   {
+    "titel": "Bestelbus brandt volledig uit op parkeerplaats in Westerhoven",
+    "normalized": "bestelbus brandt volledig uit op parkeerplaats in westerhoven",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041227/bestelbus-brandt-volledig-uit-op-parkeerplaats-in-westerhoven",
+    "samenvatting": "Een bestelbus is in de nacht van maandag op dinsdag volledig uitgebrand op de parkeerplaats van voetbalvereniging ZSC in Westerhoven. Voorbijgangers zagen de bus rond kwart voor &eacute;&eacute;n in lichterlaaie staan en belden de brandweer. &#xD;&#xA; De brandweer bluste het vuur en brak de Mercede",
+    "datum": "2026-12-29T04:37:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzU4MjgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1kWGlLOVhiWUNla2RyVkFqb0pheEhNVnp0WjBsMVF2ZHN2N1AycGRqc05jJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    },
    {
     "titel": "Gian van Veen geeft het compleet weg en is uitgeschakeld op WK Darts",
@@ -2344,15 +2371,6 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.48/cmV2aXNpb25zLzQ5NDE0MjktMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz15M0NTeE5VVnFMWHlIMXdLQXJiT0UzZEFKVktSZWxZeEJEbUZHckswRzZzJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    },
    {
-    "titel": "Dennis maakt binnen drie minuten een stripfiguur van je",
-    "normalized": "dennis maakt binnen drie minuten een stripfiguur van je",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041183/dennis-maakt-binnen-drie-minuten-een-stripfiguur-van-je",
-    "samenvatting": "Hij klapt z'n standaard uit en controleert of z'n stiften nog werken. Een paar keer kijkt hij je aan en de eerste streken worden gezet. &#34;Ik ga jou tekenen&#34;, zegt karikaturist Dennis Baggerman tegen de verslaggever. &#34;Meteen een goed onderwerp.&#34; &#xD;&#xA; Al op jonge leeftijd begon De",
-    "datum": "2026-12-28T14:31:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzU1MzAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0xSFQ3SHhDSEtXN2FHWDQ1alJmJTJCVVN2WkczcnBjRCUyQkJGUyUyRlhqdm5nSU9jJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
     "titel": "Man (25) opgepakt voor betrokkenheid bij vuurwerkfabriek: dit weten we nu",
     "normalized": "man 25 opgepakt voor betrokkenheid bij vuurwerkfabriek dit weten we nu",
     "link": "https://www.omroepbrabant.nl/nieuws/6041168/man-25-opgepakt-voor-betrokkenheid-bij-vuurwerkfabriek-dit-weten-we-nu",
@@ -2378,24 +2396,6 @@
     "datum": "2026-12-28T12:35:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzUxNDktMi5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz10ZlRWSUtCd010M1Fqc1pSZ3dYNXllT3cxYWpHUE5ZY0xJJTJCdEZ3SFgxaFklM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
-   },
-   {
-    "titel": "Kerstkringloop brengt 72.000 euro op, al het geld gaat naar het goede doel",
-    "normalized": "kerstkringloop brengt 72 000 euro op al het geld gaat naar het goede doel",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041174/kerstkringloop-brengt-72000-euro-op-al-het-geld-gaat-naar-het-goede-doel",
-    "samenvatting": "De kerstkringloop in Nuenen heeft dit jaar 72.000 euro bij elkaar opgehaald voor vier goede doelen. &#34;De opbrengst is gigantisch&#34;, zegt Hub van Loon van de organisatie. Dit jaar was de kerstwinkel voor het eerst te vinden in Nuenen. &#xD;&#xA; Met sinterklaas liep Hub wat gespannen door de ke",
-    "datum": "2026-12-28T12:30:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMTUyOTktMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1QZmNuQ0h3NHVvNmEwcDAlMkZCckpZeWwlMkZndXVvZllSMFNtUTVsQ0tESDFXQSUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
-   },
-   {
-    "titel": "Politie: dodelijke aanrijding op de A59 was noodlottig ongeluk",
-    "normalized": "politie dodelijke aanrijding op de a59 was noodlottig ongeluk",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041167/politie-dodelijke-aanrijding-op-de-a59-was-noodlottig-ongeluk",
-    "samenvatting": "De aanrijding op de A59, waarbij zondagavond een vrouw om het leven kwam, is een noodlottig ongeval. Dat laat de politie weten aan Omroep Brabant. &#34;Geen van de bestuurders zijn als verdachten aangemerkt&#34;, zegt een woordvoerder. De aangereden vrouw is nog gereanimeerd, maar de hulp mocht niet",
-    "datum": "2026-12-28T12:04:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzUxNjUtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1uRCUyRk5RMEhSSFpZZG9rdTVReEdRYnZQb3E4TkpqR3VpVWdZenBZZU40SWclM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
     "titel": "Gescheiden ouders? Twee oneven weken zorgen voor gedoe rond de feestdagen",
@@ -2607,15 +2607,6 @@
     "foto": ""
    },
    {
-    "titel": "Workshops in Zeeuwse dorpen over digitaal meedoen",
-    "normalized": "workshops in zeeuwse dorpen over digitaal meedoen",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSHBPeGVSdWM3V0tzcWJma2h6UklBTFRjTWljTlNiNGpKMGRUZFlUUC1VNW1UcjcxXzFoaDBzc3BlRTczTy1IdTBxekJybHhYcEIxR3BaSlN3SkZmUGVBc3lGVi1lQnJsbGV6b2pab3ZrOHZIM1VTV21veUhBVnVmclB3NWk4SHRMQnpHUm9GN1phdVN5VWNxNDRYeWwwTzBrd1E?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T10:10:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Borsele vruchtbaarste gemeente van Zuid-Beveland",
     "normalized": "borsele vruchtbaarste gemeente van zuid beveland",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV045cXFLMGFqdzdlZWZGQ19sZnc2blo3M1NxcEh0dy1oZHo3X3hHczdSNU1IU3pkT2E3Y09EQms1MnBnRXd3VDNfMHdYNkF1bXRJeXExLWJXeHFNNGN4Z2xwQzNFN2ZKck5zTFFLSk9JNDlWWkZVajJVa1JqOEVRaGRQdVBZOFE4R0x0N3VJQnFWMWV2N2xxaFJSWE43eVVv?oc=5",
@@ -2661,20 +2652,29 @@
     "foto": ""
    },
    {
-    "titel": "Positief beeld voor Zeeuws hoogspanningsnet",
-    "normalized": "positief beeld voor zeeuws hoogspanningsnet",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX2JSdWVOY1BwMWswUFJ3OWpmOWhNcmJmcmlOTnpvcVZTNkJZM0daajVIcnJtOUVteXIyYi1UVG83Z0JvbFdXYjZQVXQxM0o5WlVJaVdhZlhuSFFCRzlOZmN1c0U4T2hma1U4Vk5pLWs5aTNyZFJhVTZ2TlJMQXdKN09ucUpmWGVzd29uMWJDdENpTFVRYnZScE9n?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-17T08:50:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Feestelijk moment voor nieuwe Nederlanders in Borsele",
     "normalized": "feestelijk moment voor nieuwe nederlanders in borsele",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWk1Jck4zQzFOYXBNSjd3eTVrUEZtZ0ZiUTZ3NW13WjdFUXhyU2RJeGR2QXFVenBCeXJNWFdQSy15S29aQnhyMVE1SXdZVGNxWm95QTRxQjR2azFlVzh0YmUwQ0Y3bElZOHR3amdLV3g1MnFrY1lNOF9NUi10Z2JwN0JtX1drV0tNR3JpSnJqTzM4dkhtZTVYT1RNX2hDV1dHLTJiT1pIOA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T09:24:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Borsele verlengt opvang Oekraïners op vakantiepark Hof van Zeeland",
+    "normalized": "borsele verlengt opvang oekrainers op vakantiepark hof van zeeland",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDI5aFg1WXpXaURKRVZQUXZxUFVJVkRPRTNIZ0lEMi0xZ0QwMDBnMURvTFdBVFVfYW5TR3lDaU13Wm1FaFQxbVk2SVR1RVVIQWdEcm5IU2c2Uk5uUTl0aE9jM18zQ2VxTjJHYzRPNWYwbGp5SWZmdldvUzhHbkgzTXc5bGtabkZrRHVGOFFrYWZGR3cwWGJNZy1OTGw5aVNreE9iUA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Tientallen overtredingen bij controles in havens, ook Borsele deed mee",
+    "normalized": "tientallen overtredingen bij controles in havens ook borsele deed mee",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX0FEYXlJc1dnWkJTT014T3hDLXVEZjQyNEY5anZsTG9TOG9zUjhEQzJrVXBUN2FPZ2NuTy1RMU85QkljeUFSanA4Ri02V01RZ2ZRMDdQMzljVUo2dlZSUGZpQXZ4V1pwS1YxMkptVGR3QlR6S2JSS0diX3AxTkVOdUYzUER3OUh6OWMxTUxDeGp6SzVZQXVwLTVVeEdZNXVta1FrZ2tfSERxT0ctc2pjMDRR?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-11T12:24:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3043,6 +3043,15 @@
     "foto": ""
    },
    {
+    "titel": "Vergunning voor uitbreiding woning aan Wouwseweg in Roosendaal",
+    "normalized": "vergunning voor uitbreiding woning aan wouwseweg in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMklrdmFnWWhfTjJrd2liZy1sZXB3QkRnWW4yU0FnWkotcldPQlgxMWlCN1JrdWZSTlREQ0VxVDdWTks2Y3AtT29zSXhxWTNZQnNtWW9yeW5yRXNLNjRqckZKY3dDaWlOdVpZYTdQaEZFSzFXaXBiajdNOEFTUHoxazE4bUE5WjAyc3J2WjlLbUVWMHgzX2FiZWNpU3FaaTBtMnRXRENnMDItUQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-28T08:32:02.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "De Gildezonen start jubileumjaar met nieuwjaarsconcert.",
     "normalized": "de gildezonen start jubileumjaar met nieuwjaarsconcert",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSXY4b2RLaTRvQzhzSVIteXF0Uzk5aWxKYjJONl92VTFjTm5BWTdTRXczWXN6UGpJejhlU3YtUFBxbFppRnlpT1VMd0NlYzBCdktTY29uZF9PajBTY3VlZWtobmRpa0FMZ3ZnMHh3VjhPeUxhd1ZGNzdwSDRtRGcxN0U4U2xvSHBxeDlUSUtpektnWWpuazE5RlhaeGJyX2lVWHZV?oc=5",
@@ -3124,6 +3133,15 @@
     "foto": ""
    },
    {
+    "titel": "Rottier Dance Studio start dansseizoen sterk",
+    "normalized": "rottier dance studio start dansseizoen sterk",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVE1fWTl1eG81NmZVRWxsUVJSRHZKTjlJaXZaUWI2dmpLYkhoNlNhc1F0cDF3eHNxbGtIS3hKS09VRThWd00ycDdiNE5oMjlfUUFGYUdxUHFQbFQ2N2IyTHFFblJRY0phb0hibnZ0dWF3SHNnNGZMTFFXTVRfc2tZWUd4YXNjdWpNanhEZWlsRkY5ZUpr?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-26T08:02:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Ongeval met letsel op Burgerhoutsestraat in Roosendaal",
     "normalized": "ongeval met letsel op burgerhoutsestraat in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWFpGQXNWdVNvQmhLRkloU2otWnktTFpBNUlUVGxVMzZFSHlKdkwwNUtzcjVNVi00NG45dmx1WGNfZWNselV6MVhpT1FUQ3VUWFU1S0x0dVFfZGJ6aDhaX19LVnRBcHc2YVozb3UxNVdQbzNCVjhVQThNaUt2TzhtcTJTeXdiblY4ZVhCUkhPX3dveVBBSzA2eG1sWjdPRktqV1BGWGVPQ3RVNVlqZGNJ?oc=5",
@@ -3201,24 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVU80d0tXZ0RxckVFMFNjVDFSMHhjaGJlNm9ZLTlGZXo3SVNnc0p4RnV2Zm0xTE1pOEc5TF9DQkotTmhheER1akJFeGNLakl1aE9RaUMzR3NwR1FUZFNqWVpvT3VUNnhEY2RFOW1BTkFZdGpiOU91YWR4Q1RGdmdad0w3OXJoWW9GYzl2bWxza3NOYmxURjlnbU1BSQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-24T15:24:18.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Gemeente, politie en partners blijven alert op vuurwerkoverlast richting jaarwisseling",
-    "normalized": "gemeente politie en partners blijven alert op vuurwerkoverlast richting jaarwisseling",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWDAtcThaZ2xLSDhhbEUxdEpTNXNDc0FuNUduemVVUnNLWGk0ekt6NGN4NXJYVUpGWjFvTm9IVExIa0ZPdVk2Mm9vTU5DWDVCVHh0NTczdEJ4UWhVUWJ1YU5oMDlTS3RNMDBBV2ljQTFWazgtM19Gel9rMWFQYU5EbkJ3UnFhZzZiRFlndGRoaVN1S2ppV1FReUhHdVVNSWZ1RTd3NWVoUnd0bkhVTE1jZVJHVGQ0d1pVOFE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T14:29:31.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Honderden kaarsen verlichten oorlogsgraven op kerstavond tijdens lichtjesavond",
-    "normalized": "honderden kaarsen verlichten oorlogsgraven op kerstavond tijdens lichtjesavond",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVNOVVZ4NUhfVUF0RVNCVjNsbWJlSlhQTU5sUGYwMmZScE0tYUdMb2tpVl9NTEstR2NjUnBzRGJ5TC1yLU0wLTUwZEJfZDR4SkFUNFIxWTVCNTVUZEtDNTBkWDRmTmxzRnR5a1Zfa1NEaTRRa2NhVG1OU3RMR0Q4WDliNTU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T12:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
