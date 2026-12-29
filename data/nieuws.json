@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-29T23:06:57.133Z",
+ "gegenereerd": "2026-12-29T23:32:32.856Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Nederlandse automobilist crasht bij achtervolging, vuurwerk in auto gevonden",
+    "normalized": "nederlandse automobilist crasht bij achtervolging vuurwerk in auto gevonden",
+    "link": "https://nos.nl/l/2645811",
+    "samenvatting": "Een Nederlandse automobilist is gewond geraakt toen hij bij de grens met Duitsland aan de politie probeerde te ontkomen. Duitse media berichten dat de man van 34 bij Bunde, net over de grens bij de provincie Groningen, van de weg raakte en in een greppel belandde. De Nederlander was volgens Die Zeit",
+    "datum": "2026-12-29T23:23:15.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/G/e/5/e/E/pNce9QGG7RxpTb63dKCbYsZ2uX8edpadPBtXU9o/5x92x2192x1233-1024x576.webp"
+   },
    {
     "titel": "Manchester City loopt na 0-0 tegen Everton niet in op Arsenal",
     "normalized": "manchester city loopt na 0 0 tegen everton niet in op arsenal",
@@ -263,26 +272,26 @@
     "datum": "2026-12-29T19:09:02.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2025/11/12/ANP-541922303.jpg?itok=8h_v1mxe&amp;offsetX=0&amp;offsetY=104&amp;cropWidth=1997&amp;cropHeight=1123&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Rob en Thaila Buddenbruck zagen dochter wekenlang vechten voor haar leven",
-    "normalized": "rob en thaila buddenbruck zagen dochter wekenlang vechten voor haar leven",
-    "link": "https://www.rtl.nl/boulevard/video/a89374bb-e61d-4b4e-bd61-05d0b8a16f96/rob-thaila-buddenbruck-dochter-shaelle",
-    "samenvatting": "De familie Buddenbruck, bekend van 'Een Huis Vol', heeft een bijzonder zware periode achter de rug. Het gezin raakte vorige maand betrokken bij een ernstig verkeersongeval, waarbij de 9-jarige dochter Shaëlle zwaargewond raakte. Wekenlang was het onzeker of het meisje het zou overleven. Rob en Thail",
-    "datum": "2026-12-29T19:01:49.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=a89374bb-e61d-4b4e-bd61-05d0b8a16f96"
    }
   ],
   "binnenland": [
    {
-    "titel": "Zware crash over grens bij Bad Nieuweschans, automobilist vluchtte voor politie",
-    "normalized": "zware crash over grens bij bad nieuweschans automobilist vluchtte voor politie",
-    "link": "https://www.nu.nl/binnenland/6421308/zware-crash-over-grens-bij-bad-nieuweschans-automobilist-vluchtte-voor-politie.html",
-    "samenvatting": "Een Nederlandse automobilist is dinsdagavond zwaargewond geraakt bij een crash net over de grens in Duitsland. De bestuurder sloeg op de vlucht voor de Nederlandse politie na het negeren van een stopsignaal voor een vuurwerkcontrole.",
+    "titel": "Nederlandse automobilist crasht bij achtervolging, vuurwerk in auto gevonden",
+    "normalized": "nederlandse automobilist crasht bij achtervolging vuurwerk in auto gevonden",
+    "link": "https://nos.nl/l/2645811",
+    "samenvatting": "Een Nederlandse automobilist is gewond geraakt toen hij bij de grens met Duitsland aan de politie probeerde te ontkomen. Duitse media berichten dat de man van 34 bij Bunde, net over de grens bij de provincie Groningen, van de weg raakte en in een greppel belandde. De Nederlander was volgens Die Zeit",
+    "datum": "2026-12-29T23:23:15.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/G/e/5/e/E/pNce9QGG7RxpTb63dKCbYsZ2uX8edpadPBtXU9o/5x92x2192x1233-1024x576.webp"
+   },
+   {
+    "titel": "Zware crash over grens bij Bad Nieuweschans, auto vluchtte voor politie",
+    "normalized": "zware crash over grens bij bad nieuweschans auto vluchtte voor politie",
+    "link": "https://www.nu.nl/binnenland/6421308/zware-crash-over-grens-bij-bad-nieuweschans-auto-vluchtte-voor-politie.html",
+    "samenvatting": "Een Nederlandse automobilist is dinsdagavond zwaargewond geraakt bij een crash net over de grens in Duitsland. De wagen sloeg op de vlucht voor de Nederlandse politie na het negeren van een stopsignaal voor een vuurwerkcontrole.",
     "datum": "2026-12-29T22:08:32.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/kckxcwrayog8_sqr256/360/0/1080/1080/zware-crash-over-grens-bij-bad-nieuweschans-automobilist-vluchtte-voor-politie.jpg"
+    "foto": "https://images.nu.nl/m/kckxcwrayog8_sqr256/360/0/1080/1080/zware-crash-over-grens-bij-bad-nieuweschans-auto-vluchtte-voor-politie.jpg"
    },
    {
     "titel": "Aanloop naar eerste oud en nieuw met vuurwerkverbod: minder overlast, maar niet overal",
@@ -535,15 +544,6 @@
     "datum": "2026-12-28T15:07:03.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/7/5/i/d/Q/f/HqYsw6F4sKNiEJfFLVBxpKthXnhL6YLch4tdQvb/7x452x3968x2232-1024x576.webp"
-   },
-   {
-    "titel": "Arrestatie na grote vuurwerkvondst in loods Nuenen",
-    "normalized": "arrestatie na grote vuurwerkvondst in loods nuenen",
-    "link": "https://nos.nl/l/2645636",
-    "samenvatting": "Een 25-jarige man uit Vught is gisteravond aangehouden na de vondst van vuurwerk in een loods in Nuenen. De politie heeft ruim 400 kilo aan zwaar vuurwerk in beslag genomen. In de loods zou ook zwaar vuurwerk gefabriceerd zijn. De verdachte trok gisteravond met zijn rijgedrag de aandacht van agenten",
-    "datum": "2026-12-28T14:56:15.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/5/n/W/5/T/zDKwFao7SKeZARNRWSRUWsX8duxQkXvP9xJXxNy/0x105x1920x1080-1024x576.webp"
    }
   ],
   "buitenland": [
@@ -1928,6 +1928,15 @@
     "foto": ""
    },
    {
+    "titel": "Kees is woest én verdrietig om diefstal van boten in haven van Stavenisse: ‘Dit is mijn lust en mijn leven’",
+    "normalized": "kees is woest en verdrietig om diefstal van boten in haven van stavenisse dit is mijn lust en mijn leven",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzRacDVwVFFGaURWUkt6Z3QxYWE1cVRONU5PU3pmYVVSYkhqUDg3NGZRSk9jekFrMUFMLVNnR0VfWWlORWtMalI0Z0dvdmEzN0pTYjQxU2lxbTlyRmFMR2M0Q3FsaU1nbWhndUZjZk9fa0lsR0hfOHNLcHFxQ1BWc1BmSUl5LThhUnpzVDhMV2QyZjBKcDRULXhGR0I3MF9HLU51UlhXcjJHc3hBSzlCdEJIZFJyOWNZZTl0V1FZc0s5Yk5icHZZWWowS0xKVm5BamFPQS1TOA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T19:51:27.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Hacker breekt in bij systeem Google en steelt code van AI-model",
     "normalized": "hacker breekt in bij systeem google en steelt code van ai model",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObHQyUmpyMTcwZmMyclQtOFZNNzM1N1pFSl9JdE5nMjlIWjZoSzNCN1VGTTNac05LOGU5TTlwOWI1NF95dmxQT0plY0U0ZUlYY2NJR1NJUGJhYlFPbXJuVG9PbWRENWZFZDJyWUZMTXh0YUpQZ0Nxd2R2cDZPUXFGak8waWpTUkttOXZHMGxWU1FJS0dncV9QRnlTZzk?oc=5",
@@ -1957,7 +1966,7 @@
    {
     "titel": "Hugo de Jonge werkt ‘70 tot 80 uur per week’ aan Zeeland, maar heeft daarbuiten ook genoeg op zijn bordje",
     "normalized": "hugo de jonge werkt 70 tot 80 uur per week aan zeeland maar heeft daarbuiten ook genoeg op zijn bordje",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMGRVTHpaaWZfVWctbkx1WXZ5YzJIQ1A2cnQ0ZkN5djk5ZTBRdEIxQ1lVbTlNbkN0THZUZmNKNTh3MFE5dkxaekMxVFlUcUNHUlBkWTdDU3F3TEM1aU5Ka0p4UjVsUENINXNvMzcyRFBKVVg0X3BJbGRQRjZVWXN5VXpzQVgzU3Rwb3A4MkR4MkNkUlJzRUxKWVA5Y1h1UU9lenRaVmJacGE1TTRCUTVDTF9aaGFfNlFqQUN0SXl5VzFER1F5dlgyLXRfM1NGYjcxRjBsRjNsdk9zZw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdHBWb0ZXRFlibDVVM1h0T1d1bmNXMjBIQlJPUWFjWGlOVXBGdkl0am1UUHhGaE9VVEtTRE1jd1JlVmxLSGZIU21nWGZFeDBHR3lVOEdMSDVaNkhDS3drQlBQaDJueU43SUlaY0g5bmV2Qi1NWnpqTnRpbEl4Y0tIWXBreEFHSldnYU81NVp6RjJGVnh2ckM0WEwzVmp0STNuT0VlVG5HblFUWkVhQk1fQmRmUjY4MjVCUmUwVmZkNXpLeUNKdGljcWJhdy1mV0NLaGlNSjhjZ08?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T18:30:00.000Z",
     "bron": "Google Nieuws",
@@ -2018,15 +2027,6 @@
     "foto": ""
    },
    {
-    "titel": "Gehandicapten in Goes betalen straks niks meer voor parkeerkaart: ‘Niemand kiest ervoor zo’n kaart nodig te hebben’",
-    "normalized": "gehandicapten in goes betalen straks niks meer voor parkeerkaart niemand kiest ervoor zo n kaart nodig te hebben",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ3RvRW9PVGRSSE0tUEtrTHpsVmJCeldGTkFGaDV0VEtnd2JJa0JndWwtc0xhc0oxV20wRzA1NHNOOExCNC1GRU5zbXFCZE9LcXAya0tmNUZLLU9tUWV2SkdEQ2Q4TlltUlA5SmlsR1NoRDRaS3VXTFZVdWdpeUZRdGdpb25KR2QzWldnYVlvZXdKOFFYZ0pFWGFVTkRqMlhQMUFOeUtkVjBhX096dFdGelN3Q1BudjVTUGI1NS1MZHpEZldQMEhVbjRLSWoyemxZOVV0TTFWR2Y0SkRrY0E?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T16:00:19.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Topdiplomaat VN noemt Amerikaanse aanval op Cuba ‘gevaarlijke escalatie’",
     "normalized": "topdiplomaat vn noemt amerikaanse aanval op cuba gevaarlijke escalatie",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOWJLQjUxSHN0anE4Z19tdnctWjdoUGU4ekVBNEYxYVBWTEZVN1hoSWQyYnBZZC1MNDBLdlhFSmZ5WEpxSm5LcmR1UlhIU3U5N0hOcTljdk5XajZMd0RJdTFLOWl6RTJ3dHY0Yy1DbGgzZUFfeUxZTWpsV1NFd1pQQlRRbjh2N25yV2s3Wkxva01faXZBdlQwRGJVMVlxZVV0WmlMdGxrUzZuNHJXbU9J?oc=5",
@@ -2047,7 +2047,7 @@
    {
     "titel": "Oliebollen, vuurwerk en daarna feesten: dit zijn de mogelijkheden met oud en nieuw in Zeeland",
     "normalized": "oliebollen vuurwerk en daarna feesten dit zijn de mogelijkheden met oud en nieuw in zeeland",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRDFrTUJ2aFhfVnlMcGttZkpzTk1uV3JsNkV1MXFuN091SjFlbUx5bFFVSlIzbXR1VEtfdHA1ck5xTS01bUk3Rm9aVnBmSzFfeVRsb0NmREtIUVBCaTEzeXUwaG1lRDdrXzR1YUVHVnRZdW1kMkoyZ1NJd1Q0Tk9XMm5ZNGkxY2xnTXZmbWtxcFk1X2dXdXZDZEtjYXBuTENpSEVOVHZJdU44N0g2dERpVXdOQkRNdklIb09BamcwZ2JNXzdZRXkwV2FLb21nNXYy?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWkNadnEwMTZ3alNxOWpKd0xENFpTZENvbUcydW52bUdUWHhpZ245dkFGeHcxdGt1aGszejJGc05mZ1JQNFI5Tm8xOFhyR3VGN3NtWElHcHc4WlN2RG9HVUozVjJGSFZhT0RBQ0F6TzFzc1M5SG9hN0I4ZGNtMlZMaUh3NzBDdkJfWENBZEROUGF4QVR5elllSWlhWDZBSkE4MWFCQmo5Q1E2WmhlbWZmWVBOTU15a2tzeFp4N3gtUGs5OEVMMzJqbDlkUQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T14:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2445,15 +2445,6 @@
     "foto": ""
    },
    {
-    "titel": "Diamanten echtpaar in Heinkenszand",
-    "normalized": "diamanten echtpaar in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ2FUYzhEOGpBVmZoRUV6ZXBBUmx2a3FWWThmWmh1UkkzaTJLcWRDRkNFV0ZoMjd3aTgxd3MtZHk0bG5Hcjg4S1pBN3NtM2xpalNqNEg4TWR4cXM1bVZsd1FiTUhoTnRWb2FjYWRHME9tNnY0WGdsdlJCM0prV1dNaEd0RXB6MVVWRUREM0pB?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T08:03:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Verlichting in deel van ‘s-Gravenpolder uitgevallen",
     "normalized": "verlichting in deel van s gravenpolder uitgevallen",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVlEyMVgyNEFKVEIxT3RsT0ptYXNacTAxX045azVPNmRobW1tM2cxbS1Ia1M0RUdFVEY4U21Hckt1bTJpTE43QVpfZ3JpS0hsb2hfWmVkbW9lNjNQYWRIcWpnY3V5TkNFeDQxNHdiMm1QMkd5eGxjSER2bm9jQVRyX19VLTBKeTlGYTRsOHVyRzBOYk5oVmEyOTE5SDJIajJBWUZB?oc=5",
@@ -2501,7 +2492,7 @@
    {
     "titel": "Wat weet jij over het afgelopen jaar in Borsele? Test je kennis met deze eindejaarsquiz",
     "normalized": "wat weet jij over het afgelopen jaar in borsele test je kennis met deze eindejaarsquiz",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYzhUQjFsZ0lXQjR2ajZxZHhKSU9xRFlQNVFES2ZSWFlkS0s1MnFWdm1oTVVjZFBhTGF2RFJfNzA4LVJ6azlqWDEzUlJKS2VTeGtqelNTVTVnSjJwaXc2M0RESDNpZTU1M3U0UUN0bGxlU01TRkZIYXlPczlqckdfX3ZKek1zWksyNF9nODRRZGxkSVhhc1EtSkx6VnlEWVY0QmNUSHU5TmFVRDhmdVB5ZHNXTm9PTlNHV053S18waTU?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaDZsendVMUZiSTJ4VWp2MTVmSk52VUZpNmdZT1NrVU81bGtBd18yZGJYNUJYcXhBa2JmZ0JzTnAxTjZDMWRRSHNyUVJlUVZzeFoyNFlfQTdKd1hvNUM1WnZGTEZDT1lsai1GSDItRkYwWlhVcTdSZ3U4SVpmdHUxVVpFS05ld3R0el9zRlZZWTd6N3ZaSlZ2X2hSMng1MFZYOTZpbUE1dlRGa2pxbkx6WlNLNldSQ21mSWZCaEFUZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-27T08:01:00.000Z",
     "bron": "Google Nieuws",
@@ -2531,6 +2522,15 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFdLdy1EdXQyZl9lbXBBcVdjRVJDMVZLSWVGYWREX1lfVW1JREJ2Z0syTXd5Mk0tWTUwMGM5U0hwWXRCcGxkN3A4Rnh6TVpEYVZaWEl6NXNBZkV1RVpJNFJYN0JvT0k5UFVrUFR0djNlNmxraFJuZlBOdGw1a094S0hScC1Eai1mb1BKNGhZUWFYeER4blA2VnFsQi1Uck45OUV6T0xNMA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T13:33:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Geen GTA, maar slabberjan: broers Bosselaar brengen vergeten spel terug naar het dorp",
+    "normalized": "geen gta maar slabberjan broers bosselaar brengen vergeten spel terug naar het dorp",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPelRXdzhBZmJfdFA4M2sxdEdOQTlWbW9kZmllM2hiczFvRnJ1TF85bTZKclpxMndhN2FfcEttbElaSXpQYWd4MDdGUldkWjc3RW5KbTVKWS1nZE1xclpDWDBicldBWkI3Q2VEMVRxR2IzZWI3SXVMU2VGLVRkYWNLWjNWTzl3M2xuUzV4MUkyS2V3SXVIMjdDc0pLLUw0T1B1Ukg0TkF5M2N5V2NWbkFuZHZldmFaYW9FM3JR?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-25T09:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2661,18 +2661,18 @@
     "foto": ""
    },
    {
-    "titel": "Vijftien basisscholen in Borsele doen mee aan Trommel zonder rommel-dag",
-    "normalized": "vijftien basisscholen in borsele doen mee aan trommel zonder rommel dag",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYjFUay1XZWoycWg5T2ZnbVB2eGJPbjN1R01ndG11LU5YWlFZNkIxc1lrZXNPR0dQUi1zTmVXdFJaOGdTTV9OczJwRjBNRmx4VFNKYkpKY05IQ3k1cHdBZjZrVC04V2wwTE5xMWJUQmRpc3owQzd0bngwNkJ0SWpDdVRrTk93eHFkSFJtMTNrUm1idy1WY2lZR2RHNkU2Z18tZWY5YkVoOU5wMGhW?oc=5",
+    "titel": "Diamanten huwelijk in Borsele",
+    "normalized": "diamanten huwelijk in borsele",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk9uSFVnTVBPZ1NDTEJraDhsSXAwZ2sxZkN1NF9WMDl2S3VjOTNGR1M4elFSbDc3SjVJY0NXUmd1SXhzcmM3R3ZueU1xeUVyelF0YlpTLXVVYXJzRnh2Y2RKdVA2bDBhWVJNOTdlNGpCek5aTW1qa3pTbk0xWVJrTWZBWHJzbUk?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Diamanten huwelijk in Borsele",
-    "normalized": "diamanten huwelijk in borsele",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWk9uSFVnTVBPZ1NDTEJraDhsSXAwZ2sxZkN1NF9WMDl2S3VjOTNGR1M4elFSbDc3SjVJY0NXUmd1SXhzcmM3R3ZueU1xeUVyelF0YlpTLXVVYXJzRnh2Y2RKdVA2bDBhWVJNOTdlNGpCek5aTW1qa3pTbk0xWVJrTWZBWHJzbUk?oc=5",
+    "titel": "Vijftien basisscholen in Borsele doen mee aan Trommel zonder rommel-dag",
+    "normalized": "vijftien basisscholen in borsele doen mee aan trommel zonder rommel dag",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYjFUay1XZWoycWg5T2ZnbVB2eGJPbjN1R01ndG11LU5YWlFZNkIxc1lrZXNPR0dQUi1zTmVXdFJaOGdTTV9OczJwRjBNRmx4VFNKYkpKY05IQ3k1cHdBZjZrVC04V2wwTE5xMWJUQmRpc3owQzd0bngwNkJ0SWpDdVRrTk93eHFkSFJtMTNrUm1idy1WY2lZR2RHNkU2Z18tZWY5YkVoOU5wMGhW?oc=5",
     "samenvatting": "",
     "datum": "2026-12-11T08:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2686,15 +2686,6 @@
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hc2h2amdWWF9HYWt2MG01dTgyS3VDSUhURFBtUk1YSzIxZTRYU1FYZkh3ZlNRTFd1WTl5b3hwYngwaDZKcFRtRTVVaUJmQ3ZUNVozV1dOTFVoMTREVFJ6MHhhMnotMDRrdGdjbDdZYXNVOTg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T00:48:36.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Groepsuitje - 23 december 2026 op 23 december 2026 in Kwadendamme",
-    "normalized": "groepsuitje 23 december 2026 op 23 december 2026 in kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HTWtxYmo3bm01MVlBSFdjejBZQlVuYm9vZFZxY19BVmNTT3NBY2xjOEpfOTdXR0tjSkVPVElKdGxkTFBwUHNoQjUwMnhZR29Vd3VNMDdfaFpWVGxzdXV2SUZQdHctN0otOThtOTBFVndZTVhmV0luQXlsdXRuQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T11:27:56.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2713,15 +2704,6 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVZnUWpVeVBCT3FibEo1QXVoczNrbHhQTkRuNjFFY1gyMTNTaS1DR3lhajRjbUZyb01ORlhiT01wVy1Ebk5vQ0x5bHJJbW1DWWpIXzNUOHU1RFdMbjBNbkdPa2pGM3haRHBydGFTNm1hY3FQZ3diSTh4YnVfUGxLd3IzWWRvQTFUX2tFenkxb1U5RnVjWFFHM2dURTBPSjQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Inbrekers actief in Ovezande en Kwadendamme",
-    "normalized": "inbrekers actief in ovezande en kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQazViVEJrMHlUTnRJbGM3Y3dXejktclRCY2owYTFENFZuWmF2Zm9zQ1ZhNm5KTDRwUkcxLWNycDBnTS1vZ0gzTWpZZW5DUXpQanJNOWZIU3g5b3o5a1dYanZ1TEgwakRDcURhSXFwazJQQzVYelktTXU1RVo4WHYycXhQLUV2eXlmNW92bUxfdTZkNUJqbER4VkdIQ3NnZWt4LW9uNHlsMmtJLUpMV3FyUUJDUGYwZ2RWdzJFdzhrdkZiYi1xa1RqYmJSLVVPTXFWQ3poOUNrbE1LTHh4ZEk0M09vQlI5MS1yUldYOHdzaXdPdGlEZWJDNmtnZTFRSWpEWEpBdlFqU3lLRkk5TlBBVFA4UHoyTGdEekJEWkUxcWFTRWgyMlAyZmpULXduTlJsTDluRDBybzc0eVRlWmYxNDBqSFZ3THp1eEZ5XzhjUjRRaVpuUnYwOHpHaG9NczFvbEQ0UW9LVU5Qd1IwYnV2NEY3M2U?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2947,6 +2929,24 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGloTHpUY25WYldDV3FqQW9PWk9TZDBhUmhUNy1pQUg1LW5hcTBUMkx2c25iczRGMEFzV0drUHRHeF9zRG5QWUMzRXZXQlVXQmFzYmM4VkltOGpfNF9OUHc2aGgteUlmVnNsN0lUQjBvTW05LXFfTVEyVDB5UkQ2b0dUaDdhNE1QUzR2TXdNNzJaT19RN1pFS2F4aWlhdw?oc=5",
     "samenvatting": "",
     "datum": "2026-05-11T21:57:48.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Trouwe bluesfan Joop (84) slaapt in tent van 60 jaar oud in Kwadendamme: 'Ik ga er altijd met open vizier in'",
+    "normalized": "trouwe bluesfan joop 84 slaapt in tent van 60 jaar oud in kwadendamme ik ga er altijd met open vizier in",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2w1RWFEUE1LSzlkaUZuWnJUeTlZYTRDVlh6SlRmVkg0akdtNVFka2c0ZFYwTy1FbVk1N05DYmdlRFhCc3NZbE9tWE53RlpTN2x6aXZtaWpCaThVSF9CeVNlTWJaa1dWdFhCSEdmOEFJbmR5ZlRnc050MF9mRXNrNVBpNmdGa2Y1bXNXSVFSa2dKT0VNQlVzMDMtM0JjZUdlaFhIRmhYX0ZBWWFNd3p0VGI2UkQ4ZHVYWFNhajg1V0YyRVpQQjY3WEpIYWlBd01iZmtpVkZKSFM?oc=5",
+    "samenvatting": "",
+    "datum": "2026-05-10T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Al 32 jaar vaste prik: Jan ontwerpt affiches, tapt bier én geniet op het Bluesfestival Kwadendamme",
+    "normalized": "al 32 jaar vaste prik jan ontwerpt affiches tapt bier en geniet op het bluesfestival kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa0lVbzZlZktpN09vNEF5dk1YOU56WkJvZHNram41RDRvaGZEend1LUxPSklqeHEtRDltbnV1cU9nNk4yS25LaFBwTkJhaG1yWUkxWjQ1dDNmTHRWeTRsdGo4aDZBWTlFMm1hczJESWthaElEZFpCbGZpYlNLZFNxT1A1VnBaM2Y4QU5DMURUTjJEVU1OMG11QlF5NkI0bjFCNl9STTd3SWt0T28yVnZuV3p3UzJvZnloSGRiZFAxaHBIeGtXeU1TQ0hBSW9ZQQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-05-10T07:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
