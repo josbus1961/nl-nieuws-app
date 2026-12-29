@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-29T22:16:03.819Z",
+ "gegenereerd": "2026-12-29T22:41:29.699Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Manchester City loopt na 0-0 tegen Everton niet in op Arsenal",
+    "normalized": "manchester city loopt na 0 0 tegen everton niet in op arsenal",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5673154/manchester-city-loopt-na-0-0-tegen-everton-niet-op-arsenal",
+    "samenvatting": "Manchester City is in de Premier League niet verder gekomen dan een doelpuntloos gelijkspel tegen Everton. De ploeg van coach Enzo Maresca verzuimde zo in te lopen op koploper Arsenal, dat een voorsprong van 3 punten behoudt.",
+    "datum": "2026-12-29T22:25:49.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP291226178-1.jpg?itok=aY3FBH52&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Lil Wayne krijgt volgend jaar als eerste een ster op Walk of Fame",
+    "normalized": "lil wayne krijgt volgend jaar als eerste een ster op walk of fame",
+    "link": "https://www.rtl.nl/boulevard/artikel/5673153/lil-wayne-krijgt-volgend-jaar-als-eerste-een-ster-op-walk-fame",
+    "samenvatting": "Lil Wayne is komend jaar de eerste beroemdheid die een tegel op de Hollywood Walk of Fame krijgt. De onthullingsceremonie staat gepland op donderdag 14 januari, meldt muziekplatform Billboard.",
+    "datum": "2026-12-29T22:23:29.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP291226177-1.jpg?itok=cqx2dUPC&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Nederlander (34) crasht met auto na vlucht voor vuurwerkcontrole",
     "normalized": "nederlander 34 crasht met auto na vlucht voor vuurwerkcontrole",
@@ -254,35 +272,17 @@
     "datum": "2026-12-29T19:01:49.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=a89374bb-e61d-4b4e-bd61-05d0b8a16f96"
-   },
-   {
-    "titel": "Koning Willem-Alexander zoekt nieuwe medewerker en biedt vorstelijk salaris",
-    "normalized": "koning willem alexander zoekt nieuwe medewerker en biedt vorstelijk salaris",
-    "link": "https://www.rtl.nl/boulevard/video/daeded8a-4c2c-47cb-b803-9f330743b8b2/koning-willem-alexander-nieuwe-medewerker",
-    "samenvatting": "Het Koninklijk Huis is op zoek naar een nieuwe Manager Dienstverlening. De toekomstige medewerker krijgt de verantwoordelijkheid over verschillende afdelingen binnen de huishouding van koning Willem-Alexander (59). Daaronder vallen onder meer de Bloemenkamer, Garderobe, Linnenkamer, Zilverkamer, Wij",
-    "datum": "2026-12-29T18:57:56.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=daeded8a-4c2c-47cb-b803-9f330743b8b2"
-   },
-   {
-    "titel": "Timothy uit B&B Vol Liefde reageert op haters na relatiebreuk",
-    "normalized": "timothy uit b b vol liefde reageert op haters na relatiebreuk",
-    "link": "https://www.rtl.nl/boulevard/artikel/5673110/timothy-michael-bb-vol-liefde",
-    "samenvatting": "Timothy uit 'B&B Vol Liefde' heeft bekendgemaakt dat zijn relatie met Michaël voorbij is. De realityster deelt het nieuws op Instagram, waar hij alvast inspeelt op de reacties die hij verwacht te krijgen. Timothy lijkt weinig behoefte te hebben aan mensen die achteraf beweren dat ze de breuk al zage",
-    "datum": "2026-12-29T18:57:39.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/29/TIMOTHY_MICHAEL.png?itok=l6kCakdf&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    }
   ],
   "binnenland": [
    {
-    "titel": "Zware crash over grens bij Bad Nieuweschans, auto vluchtte mogelijk voor politie",
-    "normalized": "zware crash over grens bij bad nieuweschans auto vluchtte mogelijk voor politie",
-    "link": "https://www.nu.nl/binnenland/6421308/zware-crash-over-grens-bij-bad-nieuweschans-auto-vluchtte-mogelijk-voor-politie.html",
-    "samenvatting": "Een automobilist is dinsdagavond zwaargewond geraakt bij een crash net over de grens in Duitsland. Mogelijk was de wagen met een Nederlands kenteken op de vlucht voor de Nederlandse politie na het negeren van een stopsignaal.",
+    "titel": "Zware crash over grens bij Bad Nieuweschans, automobilist vluchtte voor politie",
+    "normalized": "zware crash over grens bij bad nieuweschans automobilist vluchtte voor politie",
+    "link": "https://www.nu.nl/binnenland/6421308/zware-crash-over-grens-bij-bad-nieuweschans-automobilist-vluchtte-voor-politie.html",
+    "samenvatting": "Een Nederlandse automobilist is dinsdagavond zwaargewond geraakt bij een crash net over de grens in Duitsland. De bestuurder sloeg op de vlucht voor de Nederlandse politie na het negeren van een stopsignaal voor een vuurwerkcontrole.",
     "datum": "2026-12-29T22:08:32.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/kckxcwrayog8_sqr256/360/0/1080/1080/zware-crash-over-grens-bij-bad-nieuweschans-auto-vluchtte-mogelijk-voor-politie.jpg"
+    "foto": "https://images.nu.nl/m/kckxcwrayog8_sqr256/360/0/1080/1080/zware-crash-over-grens-bij-bad-nieuweschans-automobilist-vluchtte-voor-politie.jpg"
    },
    {
     "titel": "Aanloop naar eerste oud en nieuw met vuurwerkverbod: minder overlast, maar niet overal",
@@ -393,8 +393,8 @@
     "foto": "https://images.nu.nl/m/kh9xib0amyzv_sqr256/1450/0/5459/5459/man-die-cipier-doodschoot-op-vol-terras-belde-zelf-112-is-uit-de-hand-gelopen.jpg"
    },
    {
-    "titel": "29/12 in Nieuwsuur: Ambassadeur Cuba reageert • Welke oudjaarstradities blijven wel overeind?",
-    "normalized": "29 12 in nieuwsuur ambassadeur cuba reageert welke oudjaarstradities blijven wel overeind",
+    "titel": "29/12 in Nieuwsuur: Ambassadeur Cuba reageert • Welke oudjaarstradities blijven wel overeind? • Duitse burgemeester heeft antwoord op AfD",
+    "normalized": "29 12 in nieuwsuur ambassadeur cuba reageert welke oudjaarstradities blijven wel overeind duitse burgemeester heeft antwoord op afd",
     "link": "https://nos.nl/l/2645730",
     "samenvatting": "Ambassadeur Cuba reageert De Cubaanse ambassadeur in Nederland, Eva Yelina Silva Walker, reageert op de situatie in haar thuisland na de Amerikaanse aanval op de haven van Havana. Wat betekent de aanval voor Cuba en hoe kijkt de Cubaanse regering naar de oplopende spanningen met de Verenigde Staten?",
     "datum": "2026-12-29T11:06:02.000Z",
@@ -728,8 +728,8 @@
     "foto": "https://images.cdn.nos.nl/8/2/3/f/t/S/zGhHVWKaDvj5UHhedgw1zW8F21SDqscaA9f9WAG/8x297x3984x2241-1024x576.webp"
    },
    {
-    "titel": "29/12 in Nieuwsuur: Ambassadeur Cuba reageert • Welke oudjaarstradities blijven wel overeind?",
-    "normalized": "29 12 in nieuwsuur ambassadeur cuba reageert welke oudjaarstradities blijven wel overeind",
+    "titel": "29/12 in Nieuwsuur: Ambassadeur Cuba reageert • Welke oudjaarstradities blijven wel overeind? • Duitse burgemeester heeft antwoord op AfD",
+    "normalized": "29 12 in nieuwsuur ambassadeur cuba reageert welke oudjaarstradities blijven wel overeind duitse burgemeester heeft antwoord op afd",
     "link": "https://nos.nl/l/2645730",
     "samenvatting": "Ambassadeur Cuba reageert De Cubaanse ambassadeur in Nederland, Eva Yelina Silva Walker, reageert op de situatie in haar thuisland na de Amerikaanse aanval op de haven van Havana. Wat betekent de aanval voor Cuba en hoe kijkt de Cubaanse regering naar de oplopende spanningen met de Verenigde Staten?",
     "datum": "2026-12-29T11:06:02.000Z",
@@ -1274,6 +1274,15 @@
   ],
   "sport": [
    {
+    "titel": "Manchester City én Brighton verzuimen koploper Arsenal onder druk te zetten",
+    "normalized": "manchester city en brighton verzuimen koploper arsenal onder druk te zetten",
+    "link": "https://www.nu.nl/voetbal/6421301/manchester-city-en-brighton-verzuimen-koploper-arsenal-onder-druk-te-zetten.html",
+    "samenvatting": "Manchester City én Brighton &amp; Hove Albion hebben dinsdag punten gemorst in de Premier League. Dat is goed nieuws voor koploper Arsenal, dat woensdag de voorsprong kan vergroten.",
+    "datum": "2026-12-29T22:24:26.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/19axj6gaita8_sqr256/61/0/1986/1986/manchester-city-en-brighton-verzuimen-koploper-arsenal-onder-druk-te-zetten.jpg"
+   },
+   {
     "titel": "Avontuur Beau Greaves op WK darts voorbij na belabberd begin tegen Rob Cross",
     "normalized": "avontuur beau greaves op wk darts voorbij na belabberd begin tegen rob cross",
     "link": "https://www.nu.nl/darts/6421306/avontuur-beau-greaves-op-wk-darts-voorbij-na-belabberd-begin-tegen-rob-cross.html",
@@ -1283,10 +1292,10 @@
     "foto": "https://images.nu.nl/m/ggrxc89ai1e9_sqr256/1036/472/3312/3312/avontuur-beau-greaves-op-wk-darts-voorbij-na-belabberd-begin-tegen-rob-cross.jpg"
    },
    {
-    "titel": "Spurs en Brighton houden punt over aan duel vol oude bekenden",
-    "normalized": "spurs en brighton houden punt over aan duel vol oude bekenden",
+    "titel": "Spurs en Brighton houden punt over aan duel vol bekenden, zwak City dankt Rulli",
+    "normalized": "spurs en brighton houden punt over aan duel vol bekenden zwak city dankt rulli",
     "link": "https://nos.nl/l/2645806",
-    "samenvatting": "Tottenham Hotspur en Brighton & Hove Albion hebben het kalenderjaar afgesloten met een vermakelijke remise in Londen: 1-1. De Spurs zijn daardoor in eigen stadion al zeven duels op rij ongeslagen. Brighton stijgt naar de tweede plek in de Premier League, maar wordt van die plek verstoten als Manches",
+    "samenvatting": "Manchester City heeft het kalenderjaar afgesloten met een teleurstellende 0-0 bij middenmoter Everton. Vermakelijker was de remise tussen Tottenham Hotspur en Brighton & Hove Albion, vol Oranje-internationals en oude bekenden: 1-1. Manchester City en Brighton sluiten het jaar af als de nummers twee ",
     "datum": "2026-12-29T21:40:27.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/F/K/M/r/T/2z6xXU2RAwXunwq1kTufwwvyRRTh3D3zXBVn8NL/1x160x2320x1305-1024x576.webp"
@@ -1299,6 +1308,15 @@
     "datum": "2026-12-29T21:30:13.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/F/p/v/N/z/CEEBn3votKbDyzqSe56KSPUqpzdiMeJJaD9r119/539x29x2352x1323-1024x576.webp"
+   },
+   {
+    "titel": "Zwakke Van Gerwen uitgeschakeld, ook WK-sensatie Greaves naar huis",
+    "normalized": "zwakke van gerwen uitgeschakeld ook wk sensatie greaves naar huis",
+    "link": "https://nos.nl/l/2645798",
+    "samenvatting": "Michael van Gerwen is in de derde ronde van het WK darts verrassend uitgeschakeld door Ryan Joyce. De drievoudig wereldkampioen kwam pas na drie ondermaatse sets in zijn ritme en dat bleek te laat, Van Gerwen verloor met 4-2. Omdat eerder op de dag ook Raymond van Barneveld het toernooi had moeten v",
+    "datum": "2026-12-29T20:28:38.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/5/U/y/u/G/WeAr1eaYZozAuDmtHsdEEvXnFHpGJdJFtumMdPA/0x0x1920x1080-1024x576.webp"
    },
    {
     "titel": "Ook Michael van Gerwen klaar op WK darts na pijnlijk verlies tegen Ryan Joyce",
@@ -1373,13 +1391,13 @@
     "foto": "https://images.nu.nl/m/t03xy0xala4s_sqr256/668/0/3993/3993/tibor-del-grosso-soleert-naar-eerste-veldritzege-van-seizoen.jpg"
    },
    {
-    "titel": "Live | WK darts | Littler tegen Nederlandse Noor Dekker, Greaves is klaar",
-    "normalized": "live wk darts littler tegen nederlandse noor dekker greaves is klaar",
-    "link": "https://www.nu.nl/darts/6421275/wk-darts-littler-tegen-nederlandse-noor-dekker-greaves-is-klaar.html",
+    "titel": "Live | WK darts | Littler pakt met moeite derde set tegen Noor Dekker",
+    "normalized": "live wk darts littler pakt met moeite derde set tegen noor dekker",
+    "link": "https://www.nu.nl/darts/6421275/wk-darts-littler-pakt-met-moeite-derde-set-tegen-noor-dekker.html",
     "samenvatting": "Goedendag en welkom in dit liveblog. Hier houd ik (Thom van de Loosdrecht) je op de hoogte van het WK darts, waar vandaag Raymond van Barneveld en Michael van Gerwen in actie komen. Veel plezier!",
     "datum": "2026-12-29T15:12:28.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/i9sxlada6sm2_sqr256/1269/0/3804/3804/wk-darts-littler-tegen-nederlandse-noor-dekker-greaves-is-klaar.jpg"
+    "foto": "https://images.nu.nl/m/i9sxlada6sm2_sqr256/1269/0/3804/3804/wk-darts-littler-pakt-met-moeite-derde-set-tegen-noor-dekker.jpg"
    },
    {
     "titel": "NEC presenteert aanvallend ingestelde Duitser Titz als opvolger van Schreuder",
@@ -1524,24 +1542,6 @@
     "datum": "2026-12-29T06:00:12.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/5/a/z/J/j/aVZhK5UAKExJoEAVBLbGn278R2PmCuFcSjVrdNA/8x260x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Mondiale nummer twee Van Veen sneuvelt al in derde ronde op WK darts",
-    "normalized": "mondiale nummer twee van veen sneuvelt al in derde ronde op wk darts",
-    "link": "https://nos.nl/l/2645692",
-    "samenvatting": "Gian van Veen is er niet in geslaagd de achtste finales van het WK darts te bereiken. In een slordige wedstrijd, waarin de nummer twee van de wereldranglijst moeite had met uitgooien, moest hij zijn meerdere erkennen in de Noord-Ier Daryl Gurney: 3-4. Van Veen verspeelde een 3-1 voorsprong in sets e",
-    "datum": "2026-12-28T22:47:35.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/6/L/v/6/M/s/DwR2asVRe7NNX9gGqUqrXHi8X6X5XTinXuT96v/1006x55x2128x1197-1024x576.webp"
-   },
-   {
-    "titel": "Gian van Veen al vroeg klaar op WK darts door pijnlijke nederlaag tegen Gurney",
-    "normalized": "gian van veen al vroeg klaar op wk darts door pijnlijke nederlaag tegen gurney",
-    "link": "https://www.nu.nl/darts/6421205/gian-van-veen-al-vroeg-klaar-op-wk-darts-door-pijnlijke-nederlaag-tegen-gurney.html",
-    "samenvatting": "Gian van Veen is maandag zeer verrassend uitgeschakeld in de derde ronde van het WK darts in Londen. De verliezend finalist van vorig jaar gaf tegen Daryl Gurney een 3-1-voorsprong in sets weg en leed een pijnlijke nederlaag: 4-3.",
-    "datum": "2026-12-28T22:42:28.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/heuxcu8aztmo_sqr256/1121/306/3153/3153/gian-van-veen-al-vroeg-klaar-op-wk-darts-door-pijnlijke-nederlaag-tegen-gurney.jpg"
    }
   ],
   "cultuur": [
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Persoon nagekeken na aanrijding A58 Nieuw- en Sint Joosland",
+    "normalized": "persoon nagekeken na aanrijding a58 nieuw en sint joosland",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSUlBRWVFb085LVBSb1U1cFU5alFHUzlZTmQwajdjemZnMkJXSmZGUjh3TVNhTDZWNi0yVlg5ajZ0SG9RajBFS2FXVV9JYlpjaXBQQ2ZJSW9WOTZHTzhlVV9ZZFAxTEZiVUhlRWxSaUJnWHJnTGxMdWZyUVBGQTFoT1BjU19QdW04TFUyWXVKV1B4UXF0bXR2THR2YjdLQQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T20:27:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Hacker breekt in bij systeem Google en steelt code van AI-model",
     "normalized": "hacker breekt in bij systeem google en steelt code van ai model",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObHQyUmpyMTcwZmMyclQtOFZNNzM1N1pFSl9JdE5nMjlIWjZoSzNCN1VGTTNac05LOGU5TTlwOWI1NF95dmxQT0plY0U0ZUlYY2NJR1NJUGJhYlFPbXJuVG9PbWRENWZFZDJyWUZMTXh0YUpQZ0Nxd2R2cDZPUXFGak8waWpTUkttOXZHMGxWU1FJS0dncV9QRnlTZzk?oc=5",
@@ -1939,7 +1948,7 @@
    {
     "titel": "Hugo de Jonge werkt ‘70 tot 80 uur per week’ aan Zeeland, maar heeft daarbuiten ook genoeg op zijn bordje",
     "normalized": "hugo de jonge werkt 70 tot 80 uur per week aan zeeland maar heeft daarbuiten ook genoeg op zijn bordje",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMGRVTHpaaWZfVWctbkx1WXZ5YzJIQ1A2cnQ0ZkN5djk5ZTBRdEIxQ1lVbTlNbkN0THZUZmNKNTh3MFE5dkxaekMxVFlUcUNHUlBkWTdDU3F3TEM1aU5Ka0p4UjVsUENINXNvMzcyRFBKVVg0X3BJbGRQRjZVWXN5VXpzQVgzU3Rwb3A4MkR4MkNkUlJzRUxKWVA5Y1h1UU9lenRaVmJacGE1TTRCUTVDTF9aaGFfNlFqQUN0SXl5VzFER1F5dlgyLXRfM1NGYjcxRjBsRjNsdk9zZw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdHBWb0ZXRFlibDVVM1h0T1d1bmNXMjBIQlJPUWFjWGlOVXBGdkl0am1UUHhGaE9VVEtTRE1jd1JlVmxLSGZIU21nWGZFeDBHR3lVOEdMSDVaNkhDS3drQlBQaDJueU43SUlaY0g5bmV2Qi1NWnpqTnRpbEl4Y0tIWXBreEFHSldnYU81NVp6RjJGVnh2ckM0WEwzVmp0STNuT0VlVG5HblFUWkVhQk1fQmRmUjY4MjVCUmUwVmZkNXpLeUNKdGljcWJhdy1mV0NLaGlNSjhjZ08?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T18:30:00.000Z",
     "bron": "Google Nieuws",
@@ -1991,6 +2000,15 @@
     "foto": ""
    },
    {
+    "titel": "Liefdessprookje Timothy en Michaël uit B&amp;B vol liefde voorbij: ‘Afgelopen maanden ontzettend veel gebeurd’",
+    "normalized": "liefdessprookje timothy en michael uit b amp b vol liefde voorbij afgelopen maanden ontzettend veel gebeurd",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbUdHMkpBYXltWi1QeTJqREh3Y0dQb243N0VScVp5Ny1NVXcwNjNsUlFpUzVxY2pDOUFJeFdhZEFrTUpITlRFd1BHOTN4SmtPbFc5eW9PV3N1M01nRnA4NWtaWHJESzh5TEdGdWJpc1E0UmZEOHVMTVFrSUZTbXhaaXIyVWxTZDNBQjA5eWRzdGluakoyTFhMeURYclNwX1N2TEp5eWU4SW1sRTV0b09xV04tNFlzTmttZTlrdUZMUjRNT0wzNTJHeVRZSlY0VHlJd2FkNA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T16:14:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Gehandicapten in Goes betalen straks niks meer voor parkeerkaart: ‘Niemand kiest ervoor zo’n kaart nodig te hebben’",
     "normalized": "gehandicapten in goes betalen straks niks meer voor parkeerkaart niemand kiest ervoor zo n kaart nodig te hebben",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ3RvRW9PVGRSSE0tUEtrTHpsVmJCeldGTkFGaDV0VEtnd2JJa0JndWwtc0xhc0oxV20wRzA1NHNOOExCNC1GRU5zbXFCZE9LcXAya0tmNUZLLU9tUWV2SkdEQ2Q4TlltUlA5SmlsR1NoRDRaS3VXTFZVdWdpeUZRdGdpb25KR2QzWldnYVlvZXdKOFFYZ0pFWGFVTkRqMlhQMUFOeUtkVjBhX096dFdGelN3Q1BudjVTUGI1NS1MZHpEZldQMEhVbjRLSWoyemxZOVV0TTFWR2Y0SkRrY0E?oc=5",
@@ -2005,24 +2023,6 @@
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOWJLQjUxSHN0anE4Z19tdnctWjdoUGU4ekVBNEYxYVBWTEZVN1hoSWQyYnBZZC1MNDBLdlhFSmZ5WEpxSm5LcmR1UlhIU3U5N0hOcTljdk5XajZMd0RJdTFLOWl6RTJ3dHY0Yy1DbGgzZUFfeUxZTWpsV1NFd1pQQlRRbjh2N25yV2s3Wkxva01faXZBdlQwRGJVMVlxZVV0WmlMdGxrUzZuNHJXbU9J?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T15:46:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Politie schiet twee agressieve honden dood in Drents Nieuwlande",
-    "normalized": "politie schiet twee agressieve honden dood in drents nieuwlande",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeFEyMGlBS2dpN0NwaTZaaHJfTlJLN3JfVXNjSlVnc3E1UnJMQlBBcGlhamc1M19wM3hVZFVwMWJVWTVIYnRTaEZodUprazZQYTc0VXByQmN2ZWdEOWozZ0NIQ2xUNTNxS1pmR0tmN0doQl9uTzVpREFyZHFhdk1DRVN2QlNlNU5aNzBMRmVqc3JkMHhRN3hXZDZza0U?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T15:12:12.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Bananen en friet spelen een rol in het al meer dan 65 jaar durende liefdesverhaal van Bram en Lies",
-    "normalized": "bananen en friet spelen een rol in het al meer dan 65 jaar durende liefdesverhaal van bram en lies",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM2E4VEtnbWRNUE02MVR3OURLeTJRUnBud0hpNS1VZlVhZGhvUTEyX1ZDQW9iUjFVelhJc0tnVG9zSWxMMjEzT3l1Y21qQnpxeVZ4UkVBa3hSLU1QbW1aODJFZ01nLTBfODFZZG1McWQzT0lvTnV5SWcyTVI5SVVhLUJnNmNFM3NJYUEyV1FMLW9TWXJPdVhiUEpWM0tVSm1BR0RDYTFSZGVHcWJzX0hnbkdaTUpFMFYxRlBRNG44T3M1WUx4MEVZTWp5Ry1yeGFPaXBwLThFblp0dw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T15:01:15.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2146,7 +2146,7 @@
    {
     "titel": "Dramatisch verkeersjaar in Zeeland: meeste doden sinds twaalf jaar, roep om keiharde aanpak groeit",
     "normalized": "dramatisch verkeersjaar in zeeland meeste doden sinds twaalf jaar roep om keiharde aanpak groeit",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNUR6elJiNUhOYUZoeUxEZWpuT2NzMjAxbER2VGg4S0lOdERTVm5PNm9oVl9VRldzczYwME5wMUx3a2RuY3hrSUZZVVQ2Y01ic195VGRvQVBqWlRrMEdBY2ZSR0Q4RDFVbllFeWZ3cER1cHlOaUE2ZmJLaXpnUi0zb0t6S2RZc1A5cDlQNlhrWGdtakpVc1RneU4xMEQ5eVNSX1paX0llVjk1eTlOa016OGpRLVFwVkFCd1VxQUtqcGVpZ3pLUW50aVVMQlIwLUN1MUxtUkZXdw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONUdvM0o0RS16TjY3UDY0ODVHZE92aFp1M2tjUGVpSzhnNzNVNjBoaFRWTDQ3cG8tVGRweExhMmFKVVROMG1Dc1VMRW83cHJCekhfLUNGNmFLUkJEZUVETUJWSUJrNzBzaGpHMHZNV1hTYkx2d1cxcjI1alVtT01LbUpYMENXdzZ1R0JMdkVxYTZQNFRRUWdTRmVFMnlqeWZydGwyMndVRDIxWkhfTDVQZF8tSm1NYkQyVTFPVC1TTFNpUXdIZC1IV3NsbDYtN3RM?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T05:15:00.000Z",
     "bron": "Google Nieuws",
@@ -2690,15 +2690,6 @@
     "foto": ""
    },
    {
-    "titel": "Groepsuitje - 23 december 2026 op 23 december 2026 in Kwadendamme",
-    "normalized": "groepsuitje 23 december 2026 op 23 december 2026 in kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HTWtxYmo3bm01MVlBSFdjejBZQlVuYm9vZFZxY19BVmNTT3NBY2xjOEpfOTdXR0tjSkVPVElKdGxkTFBwUHNoQjUwMnhZR29Vd3VNMDdfaFpWVGxzdXV2SUZQdHctN0otOThtOTBFVndZTVhmV0luQXlsdXRuQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T11:27:56.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Kwadendamme Bluesfestival 2027: eerste tien namen bekend",
     "normalized": "kwadendamme bluesfestival 2027 eerste tien namen bekend",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhMDh2XzZYbklDOVBVY0pMRTNCUjFIWV9NSmZqa2JmMTgtMWtrT0o0VXhYeExyZVdkbGQ1bUFOLUY3ejVha1hQNkNmLVJQTHhsRVRwTzRBT201YTRYZC01R3o5LXpMSk5CRW5CQQ?oc=5",
@@ -2713,15 +2704,6 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVZnUWpVeVBCT3FibEo1QXVoczNrbHhQTkRuNjFFY1gyMTNTaS1DR3lhajRjbUZyb01ORlhiT01wVy1Ebk5vQ0x5bHJJbW1DWWpIXzNUOHU1RFdMbjBNbkdPa2pGM3haRHBydGFTNm1hY3FQZ3diSTh4YnVfUGxLd3IzWWRvQTFUX2tFenkxb1U5RnVjWFFHM2dURTBPSjQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Inbrekers actief in Ovezande en Kwadendamme",
-    "normalized": "inbrekers actief in ovezande en kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQazViVEJrMHlUTnRJbGM3Y3dXejktclRCY2owYTFENFZuWmF2Zm9zQ1ZhNm5KTDRwUkcxLWNycDBnTS1vZ0gzTWpZZW5DUXpQanJNOWZIU3g5b3o5a1dYanZ1TEgwakRDcURhSXFwazJQQzVYelktTXU1RVo4WHYycXhQLUV2eXlmNW92bUxfdTZkNUJqbER4VkdIQ3NnZWt4LW9uNHlsMmtJLUpMV3FyUUJDUGYwZ2RWdzJFdzhrdkZiYi1xa1RqYmJSLVVPTXFWQ3poOUNrbE1LTHh4ZEk0M09vQlI5MS1yUldYOHdzaXdPdGlEZWJDNmtnZTFRSWpEWEpBdlFqU3lLRkk5TlBBVFA4UHoyTGdEekJEWkUxcWFTRWgyMlAyZmpULXduTlJsTDluRDBybzc0eVRlWmYxNDBqSFZ3THp1eEZ5XzhjUjRRaVpuUnYwOHpHaG9NczFvbEQ0UW9LVU5Qd1IwYnV2NEY3M2U?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2949,6 +2931,24 @@
     "datum": "2026-05-11T21:57:48.000Z",
     "bron": "Google Nieuws",
     "foto": ""
+   },
+   {
+    "titel": "Trouwe bluesfan Joop (84) slaapt in tent van 60 jaar oud in Kwadendamme: 'Ik ga er altijd met open vizier in'",
+    "normalized": "trouwe bluesfan joop 84 slaapt in tent van 60 jaar oud in kwadendamme ik ga er altijd met open vizier in",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2w1RWFEUE1LSzlkaUZuWnJUeTlZYTRDVlh6SlRmVkg0akdtNVFka2c0ZFYwTy1FbVk1N05DYmdlRFhCc3NZbE9tWE53RlpTN2x6aXZtaWpCaThVSF9CeVNlTWJaa1dWdFhCSEdmOEFJbmR5ZlRnc050MF9mRXNrNVBpNmdGa2Y1bXNXSVFSa2dKT0VNQlVzMDMtM0JjZUdlaFhIRmhYX0ZBWWFNd3p0VGI2UkQ4ZHVYWFNhajg1V0YyRVpQQjY3WEpIYWlBd01iZmtpVkZKSFM?oc=5",
+    "samenvatting": "",
+    "datum": "2026-05-10T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Al 32 jaar vaste prik: Jan ontwerpt affiches, tapt bier én geniet op het Bluesfestival Kwadendamme",
+    "normalized": "al 32 jaar vaste prik jan ontwerpt affiches tapt bier en geniet op het bluesfestival kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa0lVbzZlZktpN09vNEF5dk1YOU56WkJvZHNram41RDRvaGZEend1LUxPSklqeHEtRDltbnV1cU9nNk4yS25LaFBwTkJhaG1yWUkxWjQ1dDNmTHRWeTRsdGo4aDZBWTlFMm1hczJESWthaElEZFpCbGZpYlNLZFNxT1A1VnBaM2Y4QU5DMURUTjJEVU1OMG11QlF5NkI0bjFCNl9STTd3SWt0T28yVnZuV3p3UzJvZnloSGRiZFAxaHBIeGtXeU1TQ0hBSW9ZQQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-05-10T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
    }
   ],
   "roosendaal": [
@@ -3025,15 +3025,6 @@
     "foto": ""
    },
    {
-    "titel": "Bpost plaatst nieuwe pakjesautomaten in Essen: ook Horendonk krijgt er binnenkort een",
-    "normalized": "bpost plaatst nieuwe pakjesautomaten in essen ook horendonk krijgt er binnenkort een",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMzNsdXdoSEdldFktbXkyX1F1TmhvdUQtZXVLbFNTYWhhaXdiNlA0dExrREluTkJkOEJUN1pCeFhPNUF5ZEtuQ1Fmc0I5QU14cGN4XzdVdm84cVVQeDByUVJZRk5RVF8yOTdkbjc2bDBGWHhObnF2aUxSakhCSzRBanZtLVhLX2FWZ0tJNmVuUUNiQ0c5clpNcnc3eXJBSWhTUHM2NkJ3V0piRU1hTGNndG1KWVZzd1B4WHVyTld2bW1GUQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T10:38:12.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Ook gemeente Roosendaal getroffen door problemen bij BNG Bank",
     "normalized": "ook gemeente roosendaal getroffen door problemen bij bng bank",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVlBsRzdsdVRmYktMS1FjekFYSWxjWnlRS2owWmJoX2FhVFR5aHJnbnFFM2Z1MEswT3NJV0F0QXVuUHZZMWg4MnVaZnItamNqX1FQWEJkSjQyX0R6LWFrZkQwaGpOQk95dFRmN25fRGxMam84OF9JckZGYS1FV3VSZGdPU3ZNOXB1SHdyUzFLYi1rNUtPd2lyMzlSazhQRUYxRUhXOTNsaXZRcjg?oc=5",
@@ -3084,6 +3075,15 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMjNXTjA3WEJJRHRKV05CQW1zVGE2eDVVTWNzeEF5SUhrallMZFRCajV6SlBobnVIeWxuMmVzOXdxaE54WXhXdS13UDV0LXFXbnpJT2lJeHQ5Z3RqTTQ5X1VaTVpZSm13aUNSXzY2S0x4SlNodE9zekpLZEFJbklkM2drSklkZGh5dC1QakcwZFhTTGx1LS1BZlRhRHhwYkNwT1VXVkgtS2h3MENITWxUMVpOUEU?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T08:04:49.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Piet van O. (23) vecht celstraf aan na dodelijke vlucht: ‘Staat niet vast dat hij een vuurwapen had’",
+    "normalized": "piet van o 23 vecht celstraf aan na dodelijke vlucht staat niet vast dat hij een vuurwapen had",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVGYwTElYNzNWclYzSlJETzROT1lpQ2RwX3RqRkJKVGQ4RjFEMEZXYlpvaE16SFB2b3R3WUFkdVR4TjdwMUJlNzZUVUxXTzFfakFRckFjTzNxYmFfUVFZT1hvekRFRklMVFB2WGQwSWJoeExZZEJWemJlTzFWTjR2SE1RMGFtS0YweTRaXzVqVzF0c0FoRU10MTluTkpZS1JUdE82M3RtQUU5emdCUHFKaWRLajk3UDRfOF9sMjJ4SjB1NVpVOE1tTldEVmFsVXpjS2c?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T05:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
