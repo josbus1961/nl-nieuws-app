@@ -1,8 +1,35 @@
 {
- "gegenereerd": "2026-12-29T04:25:54.056Z",
+ "gegenereerd": "2026-12-29T04:51:18.073Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Zachte dag met een paar lichte buien, maar morgen wordt het kletsnat",
+    "normalized": "zachte dag met een paar lichte buien maar morgen wordt het kletsnat",
+    "link": "https://www.rtl.nl/nieuws/weer/artikel/5672975/weer-zachte-dag-lichte-buien-kletsnat",
+    "samenvatting": "Vandaag vallen er vooral landinwaarts een paar lichte buien. Met een temperatuur die plaatselijk oploopt naar 10 graden blijft het zacht. Morgen wordt het een kletsnatte dag.",
+    "datum": "2026-12-29T04:44:15.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/29/Vivian%20Kramer%20-%20Colijnsplaat.jpg?itok=n5rDOyVw&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Zoektocht naar vermisten na instorten woningcomplex Leverkusen gaat door",
+    "normalized": "zoektocht naar vermisten na instorten woningcomplex leverkusen gaat door",
+    "link": "https://nos.nl/l/2645695",
+    "samenvatting": "De zoektocht naar overlevenden onder het puin van een ingestort appartementencomplex in Leverkusen gaat door. Nog tien mensen worden vermist. Hulpdiensten verwijderen laag voor laag het puin van het gebouw, meldt het Duitse nieuwsprogramma Tagesschau . Tot nu toe zijn er twee doden gevallen. Drie me",
+    "datum": "2026-12-29T04:39:26.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/3/U/5/e/6/rupUUHdCRBVWPg2B1687VRPTx1iyLQEMMw3ftq4/8x178x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Tijd dringt in zoektocht naar tien vermisten onder puin van flat in Leverkusen",
+    "normalized": "tijd dringt in zoektocht naar tien vermisten onder puin van flat in leverkusen",
+    "link": "https://www.nu.nl/buitenland/6421208/tijd-dringt-in-zoektocht-naar-tien-vermisten-onder-puin-van-flat-in-leverkusen.html",
+    "samenvatting": "Onder het puin van een ingestort flatgebouw in het Duitse Leverkusen is in de nacht van maandag op dinsdag door honderden reddingswerkers gezocht naar tien vermisten. De hoop is nog niet opgegeven dat er mensen gered kunnen worden, zei een woordvoerder van de brandweer.",
+    "datum": "2026-12-29T04:37:18.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/rvwx0t5au072_sqr256/1044/0/4194/4194/tijd-dringt-in-zoektocht-naar-tien-vermisten-onder-puin-van-flat-in-leverkusen.jpg"
+   },
    {
     "titel": "Palestijnen melden 75.000 doden sinds begin Gaza-oorlog ruim 3 jaar geleden",
     "normalized": "palestijnen melden 75 000 doden sinds begin gaza oorlog ruim 3 jaar geleden",
@@ -61,10 +88,10 @@
     "titel": "Gian van Veen al vroeg klaar op WK darts door pijnlijke nederlaag tegen Gurney",
     "normalized": "gian van veen al vroeg klaar op wk darts door pijnlijke nederlaag tegen gurney",
     "link": "https://www.nu.nl/darts/6421205/gian-van-veen-al-vroeg-klaar-op-wk-darts-door-pijnlijke-nederlaag-tegen-gurney.html",
-    "samenvatting": "Gian van Veen is maandagavond zeer verrassend uitgeschakeld in de derde ronde van het WK darts in Londen. De verliezend finalist van vorig jaar gaf tegen Daryl Gurney een 3-1-voorsprong weg en leed een pijnlijke nederlaag.",
+    "samenvatting": "Gian van Veen is maandagavond zeer verrassend uitgeschakeld in de derde ronde van het WK darts in Londen. De verliezend finalist van vorig jaar gaf tegen Daryl Gurney een 3-1-voorsprong weg en leed een pijnlijke nederlaag: 4-3.",
     "datum": "2026-12-28T22:42:28.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/03pxq9mawd70_sqr256/829/0/3332/3332/gian-van-veen-al-vroeg-klaar-op-wk-darts-door-pijnlijke-nederlaag-tegen-gurney.jpg"
+    "foto": "https://images.nu.nl/m/am2xd5gasv41_sqr256/1007/0/3568/3568/gian-van-veen-al-vroeg-klaar-op-wk-darts-door-pijnlijke-nederlaag-tegen-gurney.jpg"
    },
    {
     "titel": "100 vallende sterren per uur te zien aan het begin van het nieuwe jaar",
@@ -85,13 +112,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP281226141-1.jpg?itok=A8RAwFWL&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Rotterdamse gevangenis De Schie kampt met lekkage en stroomuitval",
-    "normalized": "rotterdamse gevangenis de schie kampt met lekkage en stroomuitval",
-    "link": "https://www.nu.nl/binnenland/6421204/rotterdamse-gevangenis-de-schie-kampt-met-lekkage-en-stroomuitval.html",
-    "samenvatting": "Gevangenis De Schie in Rotterdam kampt met een waterlekkage en uit voorzorg is ook een deel van de stroomvoorziening uitgeschakeld. De cellen zijn droog. De precieze gevolgen voor gedetineerden zijn nog onduidelijk.",
+    "titel": "Stroomstoring na waterlekkage in Rotterdamse gevangenis De Schie voorbij",
+    "normalized": "stroomstoring na waterlekkage in rotterdamse gevangenis de schie voorbij",
+    "link": "https://www.nu.nl/binnenland/6421204/stroomstoring-na-waterlekkage-in-rotterdamse-gevangenis-de-schie-voorbij.html",
+    "samenvatting": "Gevangenis De Schie in Rotterdam kampte maandagavond met een waterlekkage en uit voorzorg werd ook een deel van de stroomvoorziening uitgeschakeld. De cellen bleven droog. In de nacht van maandag op dinsdag werden de problemen opgelost.",
     "datum": "2026-12-28T22:04:25.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/9ogxkgyaxjff_sqr256/524/0/3830/3830/rotterdamse-gevangenis-de-schie-kampt-met-lekkage-en-stroomuitval.jpg"
+    "foto": "https://images.nu.nl/m/9ogxkgyaxjff_sqr256/524/0/3830/3830/stroomstoring-na-waterlekkage-in-rotterdamse-gevangenis-de-schie-voorbij.jpg"
    },
    {
     "titel": "Schaatsen in Friesland op de Winterspelen? Thialf bereidt zich voor",
@@ -245,33 +272,6 @@
     "datum": "2026-12-28T20:09:42.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=f36c48bf-65bf-46a3-87c7-8d0a6f6a13c5"
-   },
-   {
-    "titel": "Drie mannen verdacht van poging tot moord Poortugaal",
-    "normalized": "drie mannen verdacht van poging tot moord poortugaal",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5672955/drie-mannen-vooralsnog-verdacht-van-poging-tot-moord-poortugaal",
-    "samenvatting": "De drie mannen die zondagavond zijn aangehouden na de dood van een 39-jarige man uit Rotterdam Hoogvliet, worden vooralsnog verdacht van poging tot moord dan wel doodslag. Dat meldt de politie.",
-    "datum": "2026-12-28T20:05:43.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/28/auto%20poortugaal.jpg?itok=caI5ZQRs&amp;offsetX=0&amp;offsetY=110&amp;cropWidth=1797&amp;cropHeight=1011&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Van schaatswonder tot Nederlands kampioen: dit is Angel Daleman",
-    "normalized": "van schaatswonder tot nederlands kampioen dit is angel daleman",
-    "link": "https://www.rtl.nl/boulevard/video/be70d794-15e7-490d-a213-1a9d043c30c9/van-schaatswonder-tot-nederlands-kampioen-dit",
-    "samenvatting": "Het NK sprint in Thialf zit erop en Angel Daleman (19) mag de Nederlandse titel mee naar huis nemen. De jonge schaatsster verkeert in absolute topvorm. RTL Boulevard ging bij haar langs om te ontdekken wie Angel naast de schaatsbaan is.",
-    "datum": "2026-12-28T20:04:51.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=be70d794-15e7-490d-a213-1a9d043c30c9"
-   },
-   {
-    "titel": "Red Bull legt twee kopstukken langer vast met Waché en Hodgkinson",
-    "normalized": "red bull legt twee kopstukken langer vast met wache en hodgkinson",
-    "link": "https://www.nu.nl/formule-1/6421197/red-bull-legt-twee-kopstukken-langer-vast-met-wache-en-hodgkinson.html",
-    "samenvatting": "Red Bull Racing heeft maandag de contracten van twee belangrijke kopstukken verlengd. Technisch directeur Pierre Waché en Ben Hodgkinson, de technische baas van de motorenafdeling van de renstal van Max Verstappen, hebben beiden nieuwe langdurige contracten bij het team getekend.",
-    "datum": "2026-12-28T20:00:35.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/j88xz3aak4ye_sqr256/421/0/3992/3992/red-bull-legt-twee-kopstukken-langer-vast-met-wache-en-hodgkinson.jpg"
    }
   ],
   "binnenland": [
@@ -548,6 +548,24 @@
   ],
   "buitenland": [
    {
+    "titel": "Zoektocht naar vermisten na instorten woningcomplex Leverkusen gaat door",
+    "normalized": "zoektocht naar vermisten na instorten woningcomplex leverkusen gaat door",
+    "link": "https://nos.nl/l/2645695",
+    "samenvatting": "De zoektocht naar overlevenden onder het puin van een ingestort appartementencomplex in Leverkusen gaat door. Nog tien mensen worden vermist. Hulpdiensten verwijderen laag voor laag het puin van het gebouw, meldt het Duitse nieuwsprogramma Tagesschau . Tot nu toe zijn er twee doden gevallen. Drie me",
+    "datum": "2026-12-29T04:39:26.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/3/U/5/e/6/rupUUHdCRBVWPg2B1687VRPTx1iyLQEMMw3ftq4/8x178x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Tijd dringt in zoektocht naar tien vermisten onder puin van flat in Leverkusen",
+    "normalized": "tijd dringt in zoektocht naar tien vermisten onder puin van flat in leverkusen",
+    "link": "https://www.nu.nl/buitenland/6421208/tijd-dringt-in-zoektocht-naar-tien-vermisten-onder-puin-van-flat-in-leverkusen.html",
+    "samenvatting": "Onder het puin van een ingestort flatgebouw in het Duitse Leverkusen is in de nacht van maandag op dinsdag door honderden reddingswerkers gezocht naar tien vermisten. De hoop is nog niet opgegeven dat er mensen gered kunnen worden, zei een woordvoerder van de brandweer.",
+    "datum": "2026-12-29T04:37:18.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/rvwx0t5au072_sqr256/1044/0/4194/4194/tijd-dringt-in-zoektocht-naar-tien-vermisten-onder-puin-van-flat-in-leverkusen.jpg"
+   },
+   {
     "titel": "Cuba ontkent contact te hebben gezocht met VS: 'Geen dialoog onder dwang'",
     "normalized": "cuba ontkent contact te hebben gezocht met vs geen dialoog onder dwang",
     "link": "https://www.nu.nl/buitenland/6421198/cuba-ontkent-contact-te-hebben-gezocht-met-vs-geen-dialoog-onder-dwang.html",
@@ -746,13 +764,13 @@
     "foto": "https://images.cdn.nos.nl/6/C/7/k/y/8/en793i3VyMiihf3ShiNLEFtnNSA9kZUr2eGr4pk/8x211x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Live | Aanval Cuba | Rusland en China willen spoedoverleg VN-Veiligheidsraad",
-    "normalized": "live aanval cuba rusland en china willen spoedoverleg vn veiligheidsraad",
-    "link": "https://www.nu.nl/live/6421086/aanval-cuba-rusland-en-china-willen-spoedoverleg-vn-veiligheidsraad.html",
+    "titel": "Teruglezen | Teruglezen aanval Cuba | Rusland kondigt spoedzitting Veiligheidsraad aan",
+    "normalized": "teruglezen teruglezen aanval cuba rusland kondigt spoedzitting veiligheidsraad aan",
+    "link": "https://www.nu.nl/live/6421086/teruglezen-aanval-cuba-rusland-kondigt-spoedzitting-veiligheidsraad-aan.html",
     "samenvatting": "Hallo en welkom in dit liveblog. Hier houden we je op de hoogte van de Amerikaanse aanvallen in Cuba.",
     "datum": "2026-12-28T07:28:58.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/0rexyxja9kil_sqr256/1275/0/3217/3217/aanval-cuba-rusland-en-china-willen-spoedoverleg-vn-veiligheidsraad.jpg"
+    "foto": "https://images.nu.nl/m/ilbx7oma8zg2_sqr256/1079/0/3817/3817/teruglezen-aanval-cuba-rusland-kondigt-spoedzitting-veiligheidsraad-aan.jpg"
    },
    {
     "titel": "Trump: VS valt Cuba aan, militaire doelen in haven van Havana geraakt",
@@ -798,24 +816,6 @@
     "datum": "2026-12-28T06:44:48.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/H/S/Q/4/E/CUh2A6kghX5cWaDqLacTJin6GHzv3vwSJ4dzxFv/8x420x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Trump beweert dat Cuba 'overal' wapens heeft en voedt geruchten over invasie",
-    "normalized": "trump beweert dat cuba overal wapens heeft en voedt geruchten over invasie",
-    "link": "https://www.nu.nl/buitenland/6421134/trump-beweert-dat-cuba-overal-wapens-heeft-en-voedt-geruchten-over-invasie.html",
-    "samenvatting": "De Amerikaanse president Donald Trump heeft in het licht van de oplopende spanningen met Cuba gewaarschuwd voor de wapens waarover het eiland volgens hem beschikt. Cuba zou daarmee een directe bedreiging vormen voor de VS. Republikeinse en Democratische politici vrezen dat een militaire operatie aan",
-    "datum": "2026-12-28T06:26:26.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/gtax740at7lk_sqr256/479/0/3998/3998/trump-beweert-dat-cuba-overal-wapens-heeft-en-voedt-geruchten-over-invasie.jpg"
-   },
-   {
-    "titel": "In de wereldwijde energietransitie bezit Mali belangrijke troefkaarten",
-    "normalized": "in de wereldwijde energietransitie bezit mali belangrijke troefkaarten",
-    "link": "https://nos.nl/l/2645575",
-    "samenvatting": "De wereld snakt naar grondstoffen en Afrika heeft ze in huis. Het continent bezit naar schatting 30 procent van de wereldwijde reserves aan kritieke mineralen. Ook in Mali beseffen mensen dat ze een rol kunnen spelen in de mondiale energietransitie. Mali is voor buitenlandse partijen aantrekkelijk, ",
-    "datum": "2026-12-28T06:20:02.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/G/X/H/2/8/X2fYk5qskHKT9sEELuB5WjibeJVe6mrCY6n2uzJ/8x397x3984x2241-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1289,7 +1289,7 @@
     "samenvatting": "Gian van Veen is maandagavond zeer verrassend uitgeschakeld in de derde ronde van het WK darts in Londen. De verliezend finalist van vorig jaar gaf tegen Daryl Gurney een 3-1-voorsprong weg en leed een pijnlijke nederlaag: 4-3.",
     "datum": "2026-12-28T22:42:28.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/03pxq9mawd70_sqr256/829/0/3332/3332/gian-van-veen-al-vroeg-klaar-op-wk-darts-door-pijnlijke-nederlaag-tegen-gurney.jpg"
+    "foto": "https://images.nu.nl/m/am2xd5gasv41_sqr256/1007/0/3568/3568/gian-van-veen-al-vroeg-klaar-op-wk-darts-door-pijnlijke-nederlaag-tegen-gurney.jpg"
    },
    {
     "titel": "Fem van Empel onthult reden voor wielerpauze: 'Had 7 jaar geen menstruatie'",
@@ -2000,15 +2000,6 @@
     "foto": ""
    },
    {
-    "titel": "Goes krijgt 75.000 euro tegen overlast asielzoekers, maar kiest voor verbinding in plaats van camera’s",
-    "normalized": "goes krijgt 75 000 euro tegen overlast asielzoekers maar kiest voor verbinding in plaats van camera s",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVJaTk1NZDlwTGxOWXZRVGt5TV9xclB3dDk5aTFNOWhkUWZCRXc2aFFLcWVQRDZ5cWcwbkZ0T0RvbXNNT0diWERQZFpJNDN6aG1SaUdWV2g3dUVQRHpwdkZaY3l3dkF2cXp1b1ZqZXFxSVBGcHdXWUU2dDQwa0JEY2tUZHpmbThvSXd2UUlMV3RoT0lKcTdXSHJMUmtiSC1hUkl4YWJTa01PS1ZvbGlSbTM1TFZET3FqSUFwZ052ckVKZmFQR3FSN01SaTdLZDA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-28T16:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Stubb: raket kwam volgens Poetin per ongeluk in Fins luchtruim",
     "normalized": "stubb raket kwam volgens poetin per ongeluk in fins luchtruim",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTEdYTmF1Ml95ak9jWnkwbFYxUlpEN1ROUjFmUWo1dW14UU1HNzRZUGxwamdsUVYxWnJfYjRNalpfY084UF94NUpIdm54T3FMN0d4RnhDbFAwdVUwbF8xQTJOQjB5d1M3dE1za1F6VXZpcUlXM0hURUxFRjR4Y1BBVllMTDJaWmhQR0VMVl9rRVljT1hqaEhEb05B?oc=5",
@@ -2128,7 +2119,7 @@
    {
     "titel": "Cabaretfestival opent in Zeeland: ‘Het is zonde als je jezelf kleiner maakt, terwijl de ruimte zo groot is’",
     "normalized": "cabaretfestival opent in zeeland het is zonde als je jezelf kleiner maakt terwijl de ruimte zo groot is",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONEVGUG9PdjY5RUZ2QW1KOExHYy1YejROOGppZFBwYU1DNkRqN0JrLVlyZTZaQjQ4LTFxOXUwaF9ZNG1MNUJqemFCMWJkRWlnd1JYdTBPbXotSmNqMnVyTXFPYnZOdmpTRzVHSWJHMXhFZVBBRF9LYVJQRHhySEhTQ1dnQ3E4d2lqZlBHUXVFRGNZcE5GWlVEcHlONGpRVkVMa0xUbzFRS2lUWUZwdC1VVzF2S3d4aVlpbnBNZXliMTVNOGxoMXpDaWFoV3pTa3czbERidzF3RVZ1UDQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMU01dkZueXp4anZCQjcycmg3cnZyb0x3TVdLc19mbUphX2padUxGOEFkMEFxT2JHWWpqekxXaXFXRl9DcUdSQVkwS2VWb3E1SmR4bDdpNThSZ3QzZ0NUT1E2RkN6cHI5clBGc280c0Y0anlIWVlNY1VyeVN6NnFoRzMtRHJDUTRpRGc5cFZOT0hCVEFXc0pNdDVaWVFfY2wta1I0SHhfb25MS1Y5bzlUX2wxVnROaWZuTTdqdm9LX0kzRDVaV2tlZlNmWlZRa2RfVWtSZWxSSFZEVVZ3dXc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T11:00:16.000Z",
     "bron": "Google Nieuws",
@@ -2176,6 +2167,15 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRFphN1BQckI0enFNd0ZEWjZ1OHVfcU1rRGR3U1BPZUFJekZtOE5abHJiZDNJMGdIY19yUndZWTJ1ZTh0TjVPLS0tSnVlTk5FNE1wdmR0TUFkblVSTHRIU1lFNEpGem94TXlsZkp0dHhLRkVYN1pRUjFIbnA4Z196LW9fdHZqUU9f?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T08:11:17.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Ard-Jan uit Goes gooide in 2026 de beuk(er) erin: ‘Ik heb mijn roeping gevonden’",
+    "normalized": "ard jan uit goes gooide in 2026 de beuk er erin ik heb mijn roeping gevonden",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObVBTLUVnZHRBVGFFLTBYV0k2dXRhaUNZTFRtbExpTjhqeWVERHpVU1U3TFBWMHNET2RFN2t2dXBoOEx0SGpGNmhHUUdZdUlEaUFXZVlpLXZpNDZwNXEzR2tHOVdQQmlGT3hTMzN0cUN5V1VKb2RvS3FGaVlVMTZVVmZkeV9laHM2WXNTR2g3Tm1KcV9PY1dtSm5hTFhJZXZ1dXJPSEtfUk00c1FfN2tB?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-28T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2463,6 +2463,15 @@
     "foto": ""
    },
    {
+    "titel": "Rubriek Uit de Oude Krantenbak: Het Kruissetunneltje",
+    "normalized": "rubriek uit de oude krantenbak het kruissetunneltje",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVGxNM2FPQkkyaXpLZzZJQ2hmU3NuUTFGdUxoRFRtLUVtTXlPaXl5cERpZWk0UE5IZWFfdEhnRFdvNkVERVc1SFdUQ0xfTG8yUC04TTFGSTRCaG9kYl9fSmtZTjc4OXVqY1ZMQmFFVlFINS1NOW9vbmZmVnF0UC1hWEF5U2NuQ2NGU2dzZldETl90Uk9Pc1c5TVp4T3JqLVNzYjh3bA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-27T11:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Divisieploegen weer in actie tijdens Borsele Sloepoort Cup, ook veel animo voor toernooi met lager spelende clubs",
     "normalized": "divisieploegen weer in actie tijdens borsele sloepoort cup ook veel animo voor toernooi met lager spelende clubs",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbU16U0sxc3J2cXhXaDd5YkRCUVc1amdoNThvS2E1VkUyejlHS2VKeUZKSVE2cEozZXVMRG56UWFCR2tIb3RBOU5LaVhlYXl2bTlWMzFUbXdab0FzMjk4WWZRbGp0NzJyeE1pVktKR192ZGUtZmttcmZQZzJDTXFHN2ZYT2FkWTF0eHQ5MC1xeXY0dHpPRllaZVpRQ0hnRE5rU0lpckVYRkFMWkxyemkzc3l1c1Iza3RTQmV0NmVmUkdtRHZQU0xhN2VqcHVHSDNjcWt0ZnZoc0JzamhnSXhadDJGUmZKVGpJWTh1b0N3?oc=5",
@@ -2474,7 +2483,7 @@
    {
     "titel": "Wat weet jij over het afgelopen jaar in Borsele? Test je kennis met deze eindejaarsquiz",
     "normalized": "wat weet jij over het afgelopen jaar in borsele test je kennis met deze eindejaarsquiz",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYzhUQjFsZ0lXQjR2ajZxZHhKSU9xRFlQNVFES2ZSWFlkS0s1MnFWdm1oTVVjZFBhTGF2RFJfNzA4LVJ6azlqWDEzUlJKS2VTeGtqelNTVTVnSjJwaXc2M0RESDNpZTU1M3U0UUN0bGxlU01TRkZIYXlPczlqckdfX3ZKek1zWksyNF9nODRRZGxkSVhhc1EtSkx6VnlEWVY0QmNUSHU5TmFVRDhmdVB5ZHNXTm9PTlNHV053S18waTU?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaDZsendVMUZiSTJ4VWp2MTVmSk52VUZpNmdZT1NrVU81bGtBd18yZGJYNUJYcXhBa2JmZ0JzTnAxTjZDMWRRSHNyUVJlUVZzeFoyNFlfQTdKd1hvNUM1WnZGTEZDT1lsai1GSDItRkYwWlhVcTdSZ3U4SVpmdHUxVVpFS05ld3R0el9zRlZZWTd6N3ZaSlZ2X2hSMng1MFZYOTZpbUE1dlRGa2pxbkx6WlNLNldSQ21mSWZCaEFUZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-27T08:01:00.000Z",
     "bron": "Google Nieuws",
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWk1Jck4zQzFOYXBNSjd3eTVrUEZtZ0ZiUTZ3NW13WjdFUXhyU2RJeGR2QXFVenBCeXJNWFdQSy15S29aQnhyMVE1SXdZVGNxWm95QTRxQjR2azFlVzh0YmUwQ0Y3bElZOHR3amdLV3g1MnFrY1lNOF9NUi10Z2JwN0JtX1drV0tNR3JpSnJqTzM4dkhtZTVYT1RNX2hDV1dHLTJiT1pIOA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T09:24:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Nieuwjaarsbal Baarland 2027",
-    "normalized": "nieuwjaarsbal baarland 2027",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVBEQUJwei16TmJLRTVRclJsTVNwQk0zWWowVXliLVFoOHYzb3d1TXNOUGQyc1I2V0FFcWJBVzJoQjRaQlMwaWc0WG1tQTFUUTBBc0JTZlM5Q2V2R3NZazZRY0haOUdyM2Q4OWlBQl9YMFZpaWJBLUdnZnV5RV9uQ2Y0ZTQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-16T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2973,7 +2973,7 @@
    {
     "titel": "Kruispunt Heikantlaan-Epicealaan in Essen ruim twee weken afgesloten voor rioleringswerken",
     "normalized": "kruispunt heikantlaan epicealaan in essen ruim twee weken afgesloten voor rioleringswerken",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNWIzbjZpQU44NHE0UVJKazZ5NV9iQTNlbXpYS253eTQ1WnR2ZlpvOXRYMnZmZEdCUWo3UGtvMC1FWHdhcGItVkZKdUpydzVBWkpCdXhXcDRuMzcyTzNpZ0hfZFRfU3ZUMlhpbi1JU2lGa1liSzVTXzZPNlRrWmdFQ3htOF9DTk5QX1BUT1Z3N2VUaXdRZUFwM3F5YVpKWGNxa2kwSDladHp4Ml9hOEt1SzE2ZVpCTmRhQ1l4UkM0VjhqYVB2Yjg1TVJ3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaENpZUxyRlJ2by1WaG9uOVo2RGdHbC16VEt3RDNwODktNTRSOXNXczlnZDNab1J3OE01UTYwQmRMeThmU2RzMGNVczh0dE5oeDVsQ3AwN1ZRNTJBckNYbm9kQ1NCb3B0NmlQR3hvQ2pnWFFqN1M5ZlRfM18yczRneFNFRnlnbHQ5eW5xTEpUcUJTSlRGbzFMMTJDQlNUdkZGNzdGWUt4UWtHODFORDRNSWNhamdXSmZpNGZOanh6Wm5TNWxBZ2wyUlRWSWx2elAz?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T16:48:00.000Z",
     "bron": "Google Nieuws",
@@ -3124,6 +3124,15 @@
     "foto": ""
    },
    {
+    "titel": "Rottier Dance Studio start dansseizoen sterk",
+    "normalized": "rottier dance studio start dansseizoen sterk",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVE1fWTl1eG81NmZVRWxsUVJSRHZKTjlJaXZaUWI2dmpLYkhoNlNhc1F0cDF3eHNxbGtIS3hKS09VRThWd00ycDdiNE5oMjlfUUFGYUdxUHFQbFQ2N2IyTHFFblJRY0phb0hibnZ0dWF3SHNnNGZMTFFXTVRfc2tZWUd4YXNjdWpNanhEZWlsRkY5ZUpr?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-26T08:02:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Ongeval met letsel op Burgerhoutsestraat in Roosendaal",
     "normalized": "ongeval met letsel op burgerhoutsestraat in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWFpGQXNWdVNvQmhLRkloU2otWnktTFpBNUlUVGxVMzZFSHlKdkwwNUtzcjVNVi00NG45dmx1WGNfZWNselV6MVhpT1FUQ3VUWFU1S0x0dVFfZGJ6aDhaX19LVnRBcHc2YVozb3UxNVdQbzNCVjhVQThNaUt2TzhtcTJTeXdiblY4ZVhCUkhPX3dveVBBSzA2eG1sWjdPRktqV1BGWGVPQ3RVNVlqZGNJ?oc=5",
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWDAtcThaZ2xLSDhhbEUxdEpTNXNDc0FuNUduemVVUnNLWGk0ekt6NGN4NXJYVUpGWjFvTm9IVExIa0ZPdVk2Mm9vTU5DWDVCVHh0NTczdEJ4UWhVUWJ1YU5oMDlTS3RNMDBBV2ljQTFWazgtM19Gel9rMWFQYU5EbkJ3UnFhZzZiRFlndGRoaVN1S2ppV1FReUhHdVVNSWZ1RTd3NWVoUnd0bkhVTE1jZVJHVGQ0d1pVOFE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-24T14:29:31.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Honderden kaarsen verlichten oorlogsgraven op kerstavond tijdens lichtjesavond",
-    "normalized": "honderden kaarsen verlichten oorlogsgraven op kerstavond tijdens lichtjesavond",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVNOVVZ4NUhfVUF0RVNCVjNsbWJlSlhQTU5sUGYwMmZScE0tYUdMb2tpVl9NTEstR2NjUnBzRGJ5TC1yLU0wLTUwZEJfZDR4SkFUNFIxWTVCNTVUZEtDNTBkWDRmTmxzRnR5a1Zfa1NEaTRRa2NhVG1OU3RMR0Q4WDliNTU?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T12:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
