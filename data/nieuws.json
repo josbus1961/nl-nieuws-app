@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-29T07:49:39.977Z",
+ "gegenereerd": "2026-12-29T08:15:08.816Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Problemen bij meerdere banken houden aan, inloggen nog niet mogelijk",
+    "normalized": "problemen bij meerdere banken houden aan inloggen nog niet mogelijk",
+    "link": "https://www.nu.nl/economie/6421216/problemen-bij-meerdere-banken-houden-aan-inloggen-nog-niet-mogelijk.html",
+    "samenvatting": "Klanten van verschillende banken kunnen nog altijd niet inloggen vanwege storingen. BNG Bank verwacht dat de problemen dinsdag nog niet worden opgelost.",
+    "datum": "2026-12-29T08:08:05.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ksmx3yvajqho_sqr256/0/0/2614/2614/problemen-bij-meerdere-banken-houden-aan-inloggen-nog-niet-mogelijk.jpg"
+   },
    {
     "titel": "Israëlische buschauffeurs krijgen beveiliging na toename racistische aanvallen",
     "normalized": "israelische buschauffeurs krijgen beveiliging na toename racistische aanvallen",
@@ -13,13 +22,13 @@
     "foto": "https://images.nu.nl/m/akxxxv7ab56l_sqr256/16/0/682/682/israelische-buschauffeurs-krijgen-beveiliging-na-toename-racistische-aanvallen.jpg"
    },
    {
-    "titel": "Gian van Veen ontdaan door vroege WK-exit: 'Een van mijn grootste tikken ooit'",
-    "normalized": "gian van veen ontdaan door vroege wk exit een van mijn grootste tikken ooit",
-    "link": "https://www.nu.nl/darts/6421206/gian-van-veen-ontdaan-door-vroege-wk-exit-een-van-mijn-grootste-tikken-ooit.html",
+    "titel": "Gian van Veen is ziek van WK-uitschakeling: 'Had vorm voor een wereldtitel'",
+    "normalized": "gian van veen is ziek van wk uitschakeling had vorm voor een wereldtitel",
+    "link": "https://www.nu.nl/darts/6421206/gian-van-veen-is-ziek-van-wk-uitschakeling-had-vorm-voor-een-wereldtitel.html",
     "samenvatting": "Na zijn verloren finale van vorig jaar droomde Gian van Veen ervan om dit jaar de wereldtitel te pakken. Maar na een ineenstorting tegen Daryl Gurney (4-3-verlies) zit zijn WK er al na drie potjes op. \"Ik had de vorm om wereldkampioen te worden.\"",
     "datum": "2026-12-29T07:36:51.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/03pxq9mawd70_sqr256/829/0/3332/3332/gian-van-veen-ontdaan-door-vroege-wk-exit-een-van-mijn-grootste-tikken-ooit.jpg"
+    "foto": "https://images.nu.nl/m/03pxq9mawd70_sqr256/829/0/3332/3332/gian-van-veen-is-ziek-van-wk-uitschakeling-had-vorm-voor-een-wereldtitel.jpg"
    },
    {
     "titel": "Kerst net klaar en ja hoor: de paasartikelen liggen alweer in de winkel",
@@ -263,15 +272,6 @@
     "datum": "2026-12-28T22:04:25.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/9ogxkgyaxjff_sqr256/524/0/3830/3830/stroomvoorziening-in-rotterdamse-gevangenis-de-schie-hersteld-na-waterlekkage.jpg"
-   },
-   {
-    "titel": "Schaatsen in Friesland op de Winterspelen? Thialf bereidt zich voor",
-    "normalized": "schaatsen in friesland op de winterspelen thialf bereidt zich voor",
-    "link": "https://www.rtl.nl/nieuws/binnenland/video/41cadda3-bdb8-4901-97a2-ce61ad5da595/schaatsen-friesland-op-de-winterspelen",
-    "samenvatting": "De Olympische Spelen van 2030 zijn in Frankrijk, maar de schaatswedstrijden zijn in Heerenveen. Thialf is al druk bezig met de voorbereidingen. Over drie jaar komen vele fans én atleten naar de schaatstempel.",
-    "datum": "2026-12-28T21:51:34.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=41cadda3-bdb8-4901-97a2-ce61ad5da595"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Israëlische buschauffeurs krijgen beveiliging na toename racistische aanvallen",
+    "normalized": "israelische buschauffeurs krijgen beveiliging na toename racistische aanvallen",
+    "link": "https://www.nu.nl/buitenland/6421214/israelische-buschauffeurs-krijgen-beveiliging-na-toename-racistische-aanvallen.html",
+    "samenvatting": "Buschauffeurs in Jeruzalem en vijf andere Israëlische steden krijgen oud-militairen als beveiliging, melden Israëlische media. De chauffeurs zijn veelal Palestijnse burgers en krijgen steeds vaker te maken met racistisch geweld. Als het plan werkt, krijgt het navolging in meer steden.",
+    "datum": "2026-12-29T07:47:34.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/akxxxv7ab56l_sqr256/16/0/682/682/israelische-buschauffeurs-krijgen-beveiliging-na-toename-racistische-aanvallen.jpg"
+   },
+   {
     "titel": "Het jaar van geopolitieke aardverschuivingen: 'Er is geen weg meer terug'",
     "normalized": "het jaar van geopolitieke aardverschuivingen er is geen weg meer terug",
     "link": "https://nos.nl/l/2645698",
@@ -807,15 +816,6 @@
     "datum": "2026-12-28T07:19:12.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/8/C/G/n/f/f/azV3nYwkchmVQoFiL6pM1DrJsbDsFBKNvzMmXnZ/1x83x1584x891-1024x576.webp"
-   },
-   {
-    "titel": "VS valt Cuba aan, Trump spreekt van 'succesvolle precisieaanval'",
-    "normalized": "vs valt cuba aan trump spreekt van succesvolle precisieaanval",
-    "link": "https://www.nu.nl/buitenland/6421140/vs-valt-cuba-aan-trump-spreekt-van-succesvolle-precisieaanval.html",
-    "samenvatting": "Het Amerikaanse leger heeft een aanval uitgevoerd op Cuba, schrijft president Donald Trump in een bericht op Truth Social . Volgens Trump zijn een militaire faciliteit en een scheepswerf in de hoofdstad Havana verwoest. De \"precisieaanval\" was \"volledig succesvol\", schrijft hij.",
-    "datum": "2026-12-28T07:14:55.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3mgxrsza40to_sqr256/1743/0/5174/5174/vs-valt-cuba-aan-trump-spreekt-van-succesvolle-precisieaanval.jpg"
    }
   ],
   "politiek": [
@@ -1001,6 +1001,15 @@
    }
   ],
   "economie": [
+   {
+    "titel": "Problemen bij meerdere banken houden aan, inloggen nog niet mogelijk",
+    "normalized": "problemen bij meerdere banken houden aan inloggen nog niet mogelijk",
+    "link": "https://www.nu.nl/economie/6421216/problemen-bij-meerdere-banken-houden-aan-inloggen-nog-niet-mogelijk.html",
+    "samenvatting": "Klanten van verschillende banken kunnen nog altijd niet inloggen vanwege storingen. BNG Bank verwacht dat de problemen dinsdag nog niet worden opgelost.",
+    "datum": "2026-12-29T08:08:05.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ksmx3yvajqho_sqr256/0/0/2614/2614/problemen-bij-meerdere-banken-houden-aan-inloggen-nog-niet-mogelijk.jpg"
+   },
    {
     "titel": "Champagne verliest terrein: Nederlanders kiezen steeds vaker voor cava",
     "normalized": "champagne verliest terrein nederlanders kiezen steeds vaker voor cava",
@@ -1261,35 +1270,26 @@
     "datum": "2026-12-25T13:02:51.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/md2xxx9awb6k_sqr256/2088/0/5274/5274/hackers-zien-betaalgegevens-in-van-honderdduizenden-verzekerden.jpg"
-   },
-   {
-    "titel": "Tekort aan contant geld in Canada na waarschuwing voor cyberaanval",
-    "normalized": "tekort aan contant geld in canada na waarschuwing voor cyberaanval",
-    "link": "https://www.nu.nl/economie/6420972/tekort-aan-contant-geld-in-canada-na-waarschuwing-voor-cyberaanval.html",
-    "samenvatting": "De vraag naar contant geld in Canada groeit nadat de overheid had gewaarschuwd voor cyberaanvallen. Veel mensen konden niet het gewenste bedrag opnemen vanwege een tekort aan cash bij banken.",
-    "datum": "2026-12-25T09:08:28.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/f7axtdka57s5_sqr256/1094/0/2343/2343/tekort-aan-contant-geld-in-canada-na-waarschuwing-voor-cyberaanval.jpg"
    }
   ],
   "sport": [
    {
-    "titel": "Gian van Veen ontdaan door vroege WK-exit: 'Een van mijn grootste tikken ooit'",
-    "normalized": "gian van veen ontdaan door vroege wk exit een van mijn grootste tikken ooit",
-    "link": "https://www.nu.nl/darts/6421206/gian-van-veen-ontdaan-door-vroege-wk-exit-een-van-mijn-grootste-tikken-ooit.html",
+    "titel": "Gian van Veen is ziek van WK-uitschakeling: 'Had vorm voor een wereldtitel'",
+    "normalized": "gian van veen is ziek van wk uitschakeling had vorm voor een wereldtitel",
+    "link": "https://www.nu.nl/darts/6421206/gian-van-veen-is-ziek-van-wk-uitschakeling-had-vorm-voor-een-wereldtitel.html",
     "samenvatting": "Na zijn verloren finale van vorig jaar droomde Gian van Veen ervan om dit jaar de wereldtitel te pakken. Maar na een ineenstorting tegen Daryl Gurney (4-3-verlies) zit zijn WK er al na drie potjes op. \"Ik had de vorm om wereldkampioen te worden.\"",
     "datum": "2026-12-29T07:36:51.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/03pxq9mawd70_sqr256/829/0/3332/3332/gian-van-veen-ontdaan-door-vroege-wk-exit-een-van-mijn-grootste-tikken-ooit.jpg"
+    "foto": "https://images.nu.nl/m/03pxq9mawd70_sqr256/829/0/3332/3332/gian-van-veen-is-ziek-van-wk-uitschakeling-had-vorm-voor-een-wereldtitel.jpg"
    },
    {
     "titel": "Vrouwelijke ex-darters over WK-sensatie Greaves: 'Nu gaat ze het zwaar krijgen'",
     "normalized": "vrouwelijke ex darters over wk sensatie greaves nu gaat ze het zwaar krijgen",
     "link": "https://nos.nl/l/2645699",
-    "samenvatting": "\"Nu gaat ze het zwaar krijgen\", voorspelt oud-darter Francis Hoenselaar over Beau Greaves, de eerste vrouw ooit die de achtste finales haalde op een WK darts en het daarin opneemt tegen oud-wereldkampioen Rob Cross. Hoenselaar won in 2009 het vrouwen-WK en speelde dat jaar op de Grand Slam tegen ond",
+    "samenvatting": "\"Nu gaat ze het zwaar krijgen\", voorspelt oud-darter Francis Hoenselaar over Beau Greaves, de eerste vrouw ooit die de achtste finales heeft gehaald op een WK darts en het daarin opneemt tegen oud-wereldkampioen Rob Cross. Hoenselaar won in 2009 het vrouwen-WK en speelde dat jaar op de Grand Slam te",
     "datum": "2026-12-29T06:00:12.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/H/g/F/G/h/WiPEbEurd7csG14tPYA8hrLvdKwYYFZ5y9APZHh/8x271x3984x2241-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/5/5/a/z/J/j/aVZhK5UAKExJoEAVBLbGn278R2PmCuFcSjVrdNA/8x260x3984x2241-1024x576.webp"
    },
    {
     "titel": "Mondiale nummer twee Van Veen sneuvelt al in derde ronde op WK darts",
@@ -1928,6 +1928,15 @@
     "foto": ""
    },
    {
+    "titel": "Onrust bij banken door cyberincident: ‘We kunnen geen betalingen uitvoeren, zoals uitkeringen’",
+    "normalized": "onrust bij banken door cyberincident we kunnen geen betalingen uitvoeren zoals uitkeringen",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNzFoUVBYVWJsM3JJaGJUQUJWcG91a1JDeW1zOE5RbFplWUZNSVBoSGZFQ1hzV24yVG81a1h6WWpHbE5PYTlvZElnSE1DaVBXRFUzLW9yUnRpZnQ5SFlnaExpMWxNcjhMMHNUR01hV0daNGRXU282Z1VqTE0wd3dCNG0wNVlYVHlDTmVWRTMwMW9sUTk4cjZRbUg4TTA4cU96MndCYm1lMFJpdzlUSXl2dHYwTVBkWWExRXpCUjBEUVdWQQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T07:06:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Droomvakantie in Turks sterrenresort eindigt voor Peter (59) in ziekenhuis en later met dodelijke diagnose",
     "normalized": "droomvakantie in turks sterrenresort eindigt voor peter 59 in ziekenhuis en later met dodelijke diagnose",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLTc5WjFFLUZTVlJqb0FrVFUzek8yVHI5UDE0ZVVIMXlpX0tGejFaaEEza2JqdVlicE9fOW50WHhlUm5ScER6cjl0Nk9iZXRQM0M0RTNUWG41TlN4YlhYLVpicGZYaDFPMlMxRWZqSzJkZk9yX1p6SFg1SFVkTDZjdmF5aVNQLXI3Tm1nSFVTNWxrcUNYeVZyZTZJcExiYmN1ZWxaVm5qYU5FeHVTbTg3YnppTzNCaUVTc3BtYTZpeS1oYUR6SzNIRmQ5UFRaN192enlKdnlaYXp3MkdC?oc=5",
@@ -2020,7 +2029,7 @@
    {
     "titel": "Jaarwisseling is onvoorspelbaarder dan ooit: ‘We moeten snel schakelen’, zegt politiechef West-Brabant en Zeeland",
     "normalized": "jaarwisseling is onvoorspelbaarder dan ooit we moeten snel schakelen zegt politiechef west brabant en zeeland",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTTFDUU9tSENaaFctRmp6dWo5TzVGWXdrVHNTenJqZ1Zod2RHOWhGSk5FME9QelhWYzUyQU5YbHRONE9uR3JJNWtTZHJpV2hyQTI2YVR6cXU2S2pQSWk3UUc4N1N6amZzZHZpakVmMk9iUnBhbmYtYUoyVW5LOUxyUVoxNUtEakFRbUNFcU9PcWV5WlNUanotZ1NIQlZrSldqVUJpSlB3eHJqUnp6V1d6MWJ3ckdjamlSbU1KTXFxYS1ONm0wa3BOcTFqMHRrd25RMmZQT01INTJGLWt3cnJwQnZ3Zw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaHRHd01ydzJzaG1ubTUyaG5tVGl4TUI4RDZScDA1UEV2Y2czZG5ZY2stdm1BVGxLcDUyT2VfZzRGZ2tSY2dKY1JlcktnUTNtN05fSE9zcjJjUTZVdExQZnhzQy1NM3J1YTd2NW5rYWQySmMxZ09ESE1lbXJFTjVMdk9ZOWg5N3ZJeWYwckZkc1cwbUhIenR1RXUwQjN5Z1kwcnNiZFJTWnJTeDR0aXVlWWs3Vl96SkMwZS11dllWN3R3WEJPWFBzZnFlUE5YU3FXVHNqUmJSS0FEUjdOZ1E?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T17:54:17.000Z",
     "bron": "Google Nieuws",
@@ -2032,15 +2041,6 @@
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdGs4eWJTR3Q4UVR2QmJxeUVSU01yNjJ0T3BQWG9YbmtQalJfOFppZ0N4YV9vaG0zX3VFZzJlak5uZzJMM2ExNjlFMTZZVGVSNS1WVlZ4Wk93VWZJMnZsaWVOQzJzQkFIQnh0Z242VzZkZzNtQzE5MFRHaHpCSGV2LXQ2LW0yQ2xGekcyN2g0bXYtN0stUHJRaTg3eEdROXNuVGNRVktPQUdHOTJ0Y3FOMmN1WG12d1BpZy03MFZtSUxpblB3MWpUSlNENlRWRUlMLWlJank0OXo2U3NWRkVvZ1VBSUNLUnFsWjdfem5hc2I?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T17:00:58.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Cuba verbreekt diplomatieke banden met VS om aanval",
-    "normalized": "cuba verbreekt diplomatieke banden met vs om aanval",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSV9Fc2xsVUtJdnhmaFc4TXJ6TzVYQ1ZndEs3MkNybXlsVXB3X0pYMkU5RFZhdzZVYzhrZEEzdGpEVHByWFlCVVJkX0hFT0NNekJmZ1B0NEtSbnVsZUI5MkpVbl82V21jV2JnMHJUT0Z2Z2I1TlVVZUZLQzNiWlE0UHRXNVhlZUhrOXFndw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-28T16:31:31.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2266,7 +2266,7 @@
     "titel": "Eetcafé moet direct dicht na vondst van 152 kilo illegaal vuurwerk",
     "normalized": "eetcafe moet direct dicht na vondst van 152 kilo illegaal vuurwerk",
     "link": "https://www.omroepbrabant.nl/nieuws/6041221/eetcafe-moet-direct-dicht-na-vondst-van-152-kilo-illegaal-vuurwerk",
-    "samenvatting": "Eetcaf&eacute; 't Trefpunt in 's-Gravenmoer moet per direct sluiten en gesloten blijven. Dat heeft de burgemeester van de gemeente Dongen maandag besloten, omdat daar eerder deze maand 152 kilo illegaal vuurwerk is gevonden.&nbsp; &#xD;&#xA; Tijdens een controle vond de politie op 16 december de gro",
+    "samenvatting": "Eetcaf&eacute; 't Trefpunt in 's-Gravenmoer moet per direct sluiten en gesloten blijven. Dat heeft de burgemeester van de gemeente Dongen maandag besloten, omdat er eerder deze maand 152 kilo illegaal vuurwerk is gevonden. &#xD;&#xA; Tijdens een controle op 16 december vond de politie de&nbsp; grote",
     "datum": "2026-12-28T20:57:38.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzU3OTUtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1hZENBTkpyRFdRUEE5b0FzJTJGT092YXV1dE9ZJTJGT05JOUxYZ0tEMDNweCUyRkM0JTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
@@ -2279,15 +2279,6 @@
     "datum": "2026-12-28T20:25:29.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.46/0.33/cmV2aXNpb25zLzUwMzI4MDEtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz00MXd5ZSUyRlBIJTJCaFlUN3lTZmY0cFJYNHZhUjB2dGlzM1VWbmphVlhuOE5wUSUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
-   },
-   {
-    "titel": "Fem van Empel werd zeven jaar lang niet ongesteld: &#39;Je moest eens weten&#39;",
-    "normalized": "fem van empel werd zeven jaar lang niet ongesteld 39 je moest eens weten 39",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041217/fem-van-empel-werd-zeven-jaar-lang-niet-ongesteld-je-moest-eens-weten",
-    "samenvatting": "Veldrijdster Fem van Empel (24) uit Den Dungen heeft jarenlang last gehad van het syndroom RED-S. Door een tekort aan energie raakte haar lichaam volledig uit balans. Ze werd zeven jaar lang niet ongesteld, had het altijd koud en voelde nauwelijks nog emoties. In een documentaire op haar eigen YouTu",
-    "datum": "2026-12-28T20:20:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.51/0.58/cmV2aXNpb25zLzUwMzU3ODEtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1qTDdoMnppMEFESGZENEREOUxnZ1Jmb0lKc0lrQjJXVUFCZHZFSzVWWjFFJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    },
    {
     "titel": "Aan deze TrekkerTrek doen kleine liefhebbers mee: &#39;Opstap naar het grotere&#39;",
@@ -2405,6 +2396,15 @@
     "datum": "2026-12-28T14:31:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzU1MzAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0xSFQ3SHhDSEtXN2FHWDQ1alJmJTJCVVN2WkczcnBjRCUyQkJGUyUyRlhqdm5nSU9jJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
+   {
+    "titel": "Bijna een jaar na diefstal krijgt Nieuw-Vossemeer een nieuw Merijntje",
+    "normalized": "bijna een jaar na diefstal krijgt nieuw vossemeer een nieuw merijntje",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041171/bijna-een-jaar-na-diefstal-krijgt-nieuw-vossemeer-een-nieuw-merijntje",
+    "samenvatting": "Bijna elf maanden na de diefstal krijgt Nieuw-Vossemeer zijn Merijntje terug. Op vrijdag 15 januari wordt een nieuw bronzen beeld onthuld voor het A.M. de Jongmuseum. De gemeente Steenbergen heeft het aangewezen als gemeentelijk monument. &#xD;&#xA; Het oude beeld verdween in de nacht van 25 op 26 f",
+    "datum": "2026-12-28T14:07:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzQ4NTg5MzAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0ySFBsTzZ6QlRIQlhzOCUyRlZHTm44MUVSYnRpOUd3YnJPQWUlMkI2MzJ2USUyQlNzJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    }
   ],
   "borsele": [
@@ -2420,7 +2420,7 @@
    {
     "titel": "Ruim de helft van de vrouwen in Borsele verdient genoeg om van hun eigen inkomen te leven, verschil met mannen groter dan gemiddeld",
     "normalized": "ruim de helft van de vrouwen in borsele verdient genoeg om van hun eigen inkomen te leven verschil met mannen groter dan gemiddeld",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVVdUMWJ5Z0sxQ1NHcWZCc3RCSXpETDFoc1ZDNDE3X3FLNlRkMVJMcmVrVXB3d01yeHh0NUt3bE1ubE90bnhyamhMVmNEeEtmVTNReTdmcmRTVGMzekE0VWhaRFlHb1oxZ0ZUaGhqd3FGcTY2NGFidUVKVGhQMzY1WnpVY1ZWbjlkNzRRTTFxaEx3MDg3QUhZOFJqZUNJNmJBWlNpNVNtZ2dRMHdwZnFkSGlsOWYwNXVXSW5GQzdzd29vTGdBMDNOVlpHU3p4R1p0T0t1OF81WmItTDNEaTRJSkhORU84bkExcjgwbDM2bUFFS0ZQczF6TEVKWQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMThGUy1WQlRXaklsaE5BRlIzNFVpckRUZm1iai1ER2tmVENfWU43UXE0bDc4VXhRaEE5c0RNd0R5RWZZSmJjN3JqV2E3STQwbVB3ZjJXZkcxbldnVDRqQTlyVTNJSTlVSDB4eXR1N09XSlFOVmlnbjlpYlA0MkF5NWxldEF1RjJtVmprTnBaVUlGWlZCMDNtVERPdC00UnRDcXAybzdlZ1pxem5vRTNSdURYTWRaTEc3cVFxMEpLbmhMZnlSQjZETEdleTNkZV9sQ0RCWWdrZkhOVEhoVm52QzlPeW5IOWFHWWdIQjl3Z1B1QzU3dmhDQjJR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T10:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2429,7 +2429,7 @@
    {
     "titel": "Verlichting in deel van 's-Gravenpolder brandt niet vanwege storing",
     "normalized": "verlichting in deel van s gravenpolder brandt niet vanwege storing",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRUR1cmhqdWF5STBNU2toWUR4Wm9FQmhYLUJHal96Mnl3c1U5VzE3bWREZEFELThPSHZraWd5NURvY05RWjd4WHJmZzVxYXQwX2hWbjZwcTc5TGJZR25TZ2MzRzltSVBWbjZLZkVBa0lRZk5NMFRmWFIwbzhndUl5c1hFRFNXYmd1aEVSVGVUNmIzbFRNYm5XbUVBek1odmxDcE1seA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2d2UVZTeFJ2M3JGS1FtbFNFcnFRQlVfRm0xc3lPMk10Vkd1VTEzbDZqQUJweG54bzBCMDZZX1NyV25rX3VqLUF2eEk2YjBiSWdZOEhNN3ZuZkZQTEl1TjFDYWFlN0F6UllpLW0zWml6LVBRcGEzQ0o5R0lpd1lhcndnbHQ2SVhhV2tMeVh2NUUzYVcxSkF1ZnplUFJScTdCNDFPZHhR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T09:39:05.000Z",
     "bron": "Google Nieuws",
@@ -2591,18 +2591,9 @@
    {
     "titel": "Openbare vuilnisbakken in Borsele gaan tijdelijk dicht rond jaarwisseling",
     "normalized": "openbare vuilnisbakken in borsele gaan tijdelijk dicht rond jaarwisseling",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXVuQ2xuU3RicU5kU2thZ1NyS0FWcjBxbHo5NGV4bkpTUWJvOE9BQ2xrdVlnVGpOYzVINGdwWUxqMDVDQ3l1bC1SdUxYNVBucE9GR3RCUjJtdTZ6RHlkNVYwUUY2T2lyUkZqUXgwNTE4b0M4OTRIMnQxUzljNzRIRVVWZjQtTV9ObF9aVzN3REd5QXMtUXdVNEZ6QXR2ZlZTOG5PTk5KMlVEenRRb2c?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0JnejNjVjYxQVVRczZzVU5qTEZqVkM2T01DZlJldVpYUXUwUi1YN2l3TDB6ZWEzNTlqY0JydTAwUVNDb3B6eTh6NTVoQkVqY1FaRDl6SmVqZ3hsMXJfc1VSZVdNa2lNSC1KZ19YendGREs0Tnh5OEVFbG14dDI4bmpyMmYyX0RwekNjMFVZMzBTVjVUQ0hHMTlVSnVWS1pSa2ZrNHhpZUVCQ1RERjl3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T13:35:24.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Workshops in Zeeuwse dorpen over digitaal meedoen",
-    "normalized": "workshops in zeeuwse dorpen over digitaal meedoen",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSHBPeGVSdWM3V0tzcWJma2h6UklBTFRjTWljTlNiNGpKMGRUZFlUUC1VNW1UcjcxXzFoaDBzc3BlRTczTy1IdTBxekJybHhYcEIxR3BaSlN3SkZmUGVBc3lGVi1lQnJsbGV6b2pab3ZrOHZIM1VTV21veUhBVnVmclB3NWk4SHRMQnpHUm9GN1phdVN5VWNxNDRYeWwwTzBrd1E?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-22T10:10:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2643,6 +2634,15 @@
     "foto": ""
    },
    {
+    "titel": "Stroomnet in Borsele is rond etenstijd 61 procent drukker dan gemiddeld: zo piekt het in jouw buurt",
+    "normalized": "stroomnet in borsele is rond etenstijd 61 procent drukker dan gemiddeld zo piekt het in jouw buurt",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeFlyRzcxUHAxeW1iOFRwNVhqQnVWdXhOMVB3WGtVVzJIQk5Tc1dNNkJfNnM1QWtlVHRkSEh4cjhKVU9kZHJSWDRFbUNPbG1zWnBVYVB5SWZVMFlwQ2k4MFBkSjF1dUxzTHlBNW1Nd09wWExxaFdfM1N0NGU3THVBeXFva3c5UWk0XzJ5d1pFT3JjdzktVS1MWU05VVpvWTBSR09BNXVtdF9ja3NnNDBvek1tYXRxWmZXeEI4bVFGSGtjOUhQUC1YaHotZDd5RlM5?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-17T16:34:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Gemeente Borsele waarschuwt voor misleidende berichten over gratis thuisbatterijen",
     "normalized": "gemeente borsele waarschuwt voor misleidende berichten over gratis thuisbatterijen",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeW5jQ2lfYTJYRUViOE43RWZ5Mk1sVmhKakNuX0FjbjRQTElvUjRmUFhOVzB3dE1Bc292cVpwTng4Y001M21jTWZvSzB4VnQ2cU5kdFhHMFFKVERjUmtnNExvOXdoYmhLUjRoNThfLWNtZ1NFNWlzLWdRdnlLZmxaNnk3czFnZFFUQlMwOU16akpPWTF4UXhLX3YweGk5LXZRRldZQ0dxZ19ES1FHb01raWV3?oc=5",
@@ -2670,11 +2670,11 @@
     "foto": ""
    },
    {
-    "titel": "Tientallen overtredingen bij controles in havens, ook Borsele deed mee",
-    "normalized": "tientallen overtredingen bij controles in havens ook borsele deed mee",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX0FEYXlJc1dnWkJTT014T3hDLXVEZjQyNEY5anZsTG9TOG9zUjhEQzJrVXBUN2FPZ2NuTy1RMU85QkljeUFSanA4Ri02V01RZ2ZRMDdQMzljVUo2dlZSUGZpQXZ4V1pwS1YxMkptVGR3QlR6S2JSS0diX3AxTkVOdUYzUER3OUh6OWMxTUxDeGp6SzVZQXVwLTVVeEdZNXVta1FrZ2tfSERxT0ctc2pjMDRR?oc=5",
+    "titel": "Maaltijd Thuis Borsele zoekt bezorgers in Heinkenszand",
+    "normalized": "maaltijd thuis borsele zoekt bezorgers in heinkenszand",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVpoT2ZEdVFNdGpxMVlMdTFlLTBZUklOeWNQRjgtVnpCTVBsdHM5UHRZeTJicmNPbzJBYng2aFdOS2JJOWJQdTVTdXFyNlk0VVVURU5GOU5BOHo0OWoyYm8yU0Q2UkFuMUlpRXBJVlM3c3dGcmJFXzlZQmUyVGtCZEVOeVRQdlVCdV9VZGF6ZTZxUkpTaXc?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-11T12:24:00.000Z",
+    "datum": "2026-12-11T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2953,6 +2953,24 @@
   ],
   "roosendaal": [
    {
+    "titel": "Aangepaste openingstijden en afvalinzameling rond de jaarwisseling",
+    "normalized": "aangepaste openingstijden en afvalinzameling rond de jaarwisseling",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOW5IRHQ1X20yVzhUMmNoUTdXN3I5d2U1WGsxdWNZR1ZBem1sTG8zcHFybEFtNGhyb3BJbFA4XzJtN1UzQ0xBWEUtNkdkS0VIZkdxWm1VYzVWa2k5Rm9DRVYzbVVBYklpSUJSY1BFX21HMzNGbzBwRlU4QmNVVkJrWkN5LXlsZlJBZnF6NTUtTldjdjFEQVZkVGUzWXRSQ3FQcTluVmpPMjNlNXlXWnlOLTJFU3M3b29ZUXdz?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T08:13:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Training in Roosendaal richt zich op mantelzorgers met levend verlies",
+    "normalized": "training in roosendaal richt zich op mantelzorgers met levend verlies",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVlY2bmVNbl9hR0dlcVZDR1ozUVZvVE5Gc3YyZlI2YWF3WlBjSVoyR2hMakhURkVINl9MamNpX21sY1NwTUFYTWJ0cTJmMFpHMTd5MXZRYkFmUi1zNzZSRE03MlFHbkRLUEJXUGI0bWZKSW02cFJHVDc1dk5MU3FtX1BwUFFqcUpiSUh2RlJjQWItLUFpUU9ONzNKTU1iSHhjbUxZRVpVWk5mRXBo?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T08:04:49.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Voertuigbrand op President Kennedylaan in Roosendaal",
     "normalized": "voertuigbrand op president kennedylaan in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWk0QVRMWHhOdWxQYWpCZFpaazUxeEFzbXRiTlFRY3JkYU9sT0ZyTzl1ZXlHYnpyVEdTWG5zaXR3ZTNvd1FDazl2VmtRa2dpenVxbndVZWRpcTExdFZfcjhKZnkwWlE2eHR3M3BFVHFWUTlZTE9wbVhpQ284MzdhaEV4R0Y5UmtUX0hlcUVvWWJERGlCazc2bkpvOExDamJmTlluYUVkUXR4Vk5C?oc=5",
@@ -2991,7 +3009,7 @@
    {
     "titel": "Roosendaal houdt kerstbomeninzameling op 9 januari",
     "normalized": "roosendaal houdt kerstbomeninzameling op 9 januari",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa2gyQkNVSTdLWDBsQk9nMTF1U0hIdERiamJaUHBGS3NfbVRWU1BTNVVnWlg4Tko3ajVBZlNkLWJQMmZrMkNSRGlYbXlKUTltVmQ2NGlDTGNxRVdMNEFlRFBrak9QaU1SUUcwb2lhSEY4QXRoaF9vQ1dKNldIaXpIM2JieUhlTnZza2g1UzFCMlpKMTA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMWk5TVQ3bFBfYWpyeGM2ODNYMHlROVdkaUF0UnIwN1EwSXFXbng5V3pzZGFXY0ZnUXBlRU5BdnBja1hZS3J1YW5NTkNINTBRZFo3MWgtcnZaRHV3N2RMOHpiYmhrNGxXMkF5N0E1SjlyWDlWVzJwWEZEYldUaVZhaWZ1ZHlCYjRtaG50ejR4TURGQjJ0?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T13:56:00.000Z",
     "bron": "Google Nieuws",
@@ -3027,18 +3045,9 @@
    {
     "titel": "Bijna zes op de tien vrouwen in Roosendaal verdienen genoeg om van hun eigen inkomen te leven",
     "normalized": "bijna zes op de tien vrouwen in roosendaal verdienen genoeg om van hun eigen inkomen te leven",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTC03cWt0NFRZTmpQZVdKZGdtLTJRTGozNEZmd3pXSklwQ0N0Ni02dFlRcDVGWVlMUTM0M1gyU1J4a3RNUGU2YS00Q3NiZEtkMnVtUEdTY0dmUnEyMFJIT3JqT2lLRVFkV0dkWldQeW5VQlFOYTduZVkzOFgzdHZpS0YtQ0xycWw4VXE4aHFnVFVoTWRTWWp2UnJOVjcyMkZvelhwOXd2OFVodHBTYk5nOUNTb3FESUFlR09RNU9VN0ZyRm5aOTA4S3dRSURXZw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcHNmVUNtT1M0SGpEMUFuanNSTzlWNzh5eDI1U3VGZDd4QlNZX1Q2UFdYR0N0UklZeW9JeVRWMlllTVQxSXpEYlROT05xQWtrMVcyOUMzMkFuTVRVbmZvaXV3dFpDamUtX1NDY2dHNjdZR1d5ZzR5QlJPNGlSN2M1OElaSnVXb3RvdG15NjRCb19JcTJNdDZmVTNjVWdLWHdxLTFKaTk4LXVweUZvTXdwb0VKd0RKTVFTQjV6X0RRWlI5MGJzeWNPUnpJV01fMjNZNDliag?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T10:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Roosendaal stelt nieuwe regels vast voor ondersteuning naar werk",
-    "normalized": "roosendaal stelt nieuwe regels vast voor ondersteuning naar werk",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOekpfTjVJT1Z5SF8zOGp3eUhlejh5V2YyVmtaREI2OC1yUDRVUTBPYm04dVdVUFY5Rk9jSl9qQVAtNnZTR0lFeFo2Yi15cmxydFd4TlF5WUNnR2ZLYTdhRU0xTV9LQWduS21GYUtkR1NIYld1WFVQUDFxQ2U1U3NYU19sNTVIWEx0MzVWWmc3TGQtdGcxLWFZUzBOelNZcWk5NWJpZGNSN2VqcS1X?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-28T08:32:02.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3046,6 +3055,15 @@
     "titel": "Vergunning voor uitbreiding woning aan Wouwseweg in Roosendaal",
     "normalized": "vergunning voor uitbreiding woning aan wouwseweg in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMklrdmFnWWhfTjJrd2liZy1sZXB3QkRnWW4yU0FnWkotcldPQlgxMWlCN1JrdWZSTlREQ0VxVDdWTks2Y3AtT29zSXhxWTNZQnNtWW9yeW5yRXNLNjRqckZKY3dDaWlOdVpZYTdQaEZFSzFXaXBiajdNOEFTUHoxazE4bUE5WjAyc3J2WjlLbUVWMHgzX2FiZWNpU3FaaTBtMnRXRENnMDItUQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-28T08:32:02.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Roosendaal stelt nieuwe regels vast voor ondersteuning naar werk",
+    "normalized": "roosendaal stelt nieuwe regels vast voor ondersteuning naar werk",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOekpfTjVJT1Z5SF8zOGp3eUhlejh5V2YyVmtaREI2OC1yUDRVUTBPYm04dVdVUFY5Rk9jSl9qQVAtNnZTR0lFeFo2Yi15cmxydFd4TlF5WUNnR2ZLYTdhRU0xTV9LQWduS21GYUtkR1NIYld1WFVQUDFxQ2U1U3NYU19sNTVIWEx0MzVWWmc3TGQtdGcxLWFZUzBOelNZcWk5NWJpZGNSN2VqcS1X?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T08:32:02.000Z",
     "bron": "Google Nieuws",
@@ -3117,7 +3135,7 @@
    {
     "titel": "Wat weet jij over het afgelopen jaar in Roosendaal? Test je kennis met deze eindejaarsquiz",
     "normalized": "wat weet jij over het afgelopen jaar in roosendaal test je kennis met deze eindejaarsquiz",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZlBoTjY3TUFjMDU4VExvVzdQeVZHTDE1NHNJeUZQajNxNTZDX0hyalROS0gzTmVmNXJBYjJrTE91ZWxrcGpDdFRtcnpJcHdfNG9XV2FfdGJicW1FLTB1TlJmdW5POG1makVWWUpTVzRBS3lYM1VLbE9VZjZaZHhZdVc2Wk5rRktDYm5nbUV3anF4MVNaMjBIbnhjSWlEZmNoazJ2NGY4ZC1rcDBDVUVBWGw4dnE3blJxaVZWeXROLUVfUUdja2xn?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOG0xRFVxdzR1X1E4bFhJa3pGLWRmb0J6bUZudm5uLUtwZ1RrZ3FTeXg0RXZDd0VxRk1YREVsTEdQNzlFdm51Zjh2VkR5QlZFLW8yeW5YZWIwVWtObGRJMzRMMG92ejBpVkxjdE1BMTVQa2RSeWZQUTk2TnhkTkRXblhROTZ6aVdJbmZWWUJLVEwyQXJnVXZyZFYxVWlwSkxhd1F5bFJGRjBCbmlrY3pfVWVPR2FqWWZkaFRnemdwbzBlS1ViTWs4NkRHWWNBUHc?oc=5",
     "samenvatting": "",
     "datum": "2026-12-27T08:01:00.000Z",
     "bron": "Google Nieuws",
@@ -3201,24 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbElFcGp6aC1jeGNMTm5HUVBWaVpqZVV0LVkxYm9uNzU3OHFhMGJ4Y3hZcFFuTWFiVVhPOGZpZTBwcHU0a2tfWFBFQ3RTRmxTaXZzbVFPLV9adnhSbUFXSVVYSWtyeDFFTjlRTjdMVWozSTRNZWtBMnJpMHhlR0ZQYjBtLXRuZUYwYUt4cmlDU2QzTi1XRHowZ0JudWZrNmJUeGZlVjljX2VLQW1CYTF3bG5IY2NfakM2M3Z4bkd0Q0h5a3RQaUprNg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-25T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Politie en gemeente alert op vuurwerkoverlast in aanloop naar oud en nieuw",
-    "normalized": "politie en gemeente alert op vuurwerkoverlast in aanloop naar oud en nieuw",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON0QtZVNncFZNRjBjYUVsa3RjTVBaZm9jM21ZOGotNk91bjJxRFQ3TkdDRGh0bXNITXZPdFdUOHotaHYwX0ZRelBpaHpyMnhwOG1wd1Buc0VwcS11cnNLZGxSeko2Z3Y4amFTT2RVcm1BZVhzN3h5LWx4cGNlLXlINi01ekZPS19URzBuMXVjVnRxZw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T17:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Roosendaal houdt extra toezicht op vuurwerkoverlast",
-    "normalized": "roosendaal houdt extra toezicht op vuurwerkoverlast",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVU80d0tXZ0RxckVFMFNjVDFSMHhjaGJlNm9ZLTlGZXo3SVNnc0p4RnV2Zm0xTE1pOEc5TF9DQkotTmhheER1akJFeGNLakl1aE9RaUMzR3NwR1FUZFNqWVpvT3VUNnhEY2RFOW1BTkFZdGpiOU91YWR4Q1RGdmdad0w3OXJoWW9GYzl2bWxza3NOYmxURjlnbU1BSQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-24T15:24:18.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
