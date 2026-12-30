@@ -1,8 +1,35 @@
 {
- "gegenereerd": "2026-12-30T16:35:05.293Z",
+ "gegenereerd": "2026-12-30T17:00:35.104Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Zwaargewonde verdachte explosie Leverkusen beschuldigd van meervoudige moord",
+    "normalized": "zwaargewonde verdachte explosie leverkusen beschuldigd van meervoudige moord",
+    "link": "https://www.nu.nl/buitenland/6421391/zwaargewonde-verdachte-explosie-leverkusen-beschuldigd-van-meervoudige-moord.html",
+    "samenvatting": "De verdachte in het onderzoek naar de dodelijke instorting van een appartementencomplex in het Duitse Leverkusen wordt onder meer verdacht van meervoudige moord. Omdat de man zelf zwaargewond raakte bij het incident, is hij nog niet verhoord.",
+    "datum": "2026-12-30T16:56:37.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/cnhxmf9ai4rk_sqr256/1753/0/5111/5111/zwaargewonde-verdachte-explosie-leverkusen-beschuldigd-van-meervoudige-moord.jpg"
+   },
+   {
+    "titel": "Gucci-eigenaar door het stof na uitspraken over klanten: 'Uitmelken als koeien'",
+    "normalized": "gucci eigenaar door het stof na uitspraken over klanten uitmelken als koeien",
+    "link": "https://www.nu.nl/economie/6421393/gucci-eigenaar-door-het-stof-na-uitspraken-over-klanten-uitmelken-als-koeien.html",
+    "samenvatting": "De topman van het moederbedrijf van Gucci is door het stof gegaan vanwege uitspraken over klanten van het luxebedrijf. Hij zei eerder deze maand onder meer dat zijn bedrijf klanten \"uitmelkt als koeien\".",
+    "datum": "2026-12-30T16:54:09.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/iiixyy2anrl2_sqr256/739/0/4000/4000/gucci-eigenaar-door-het-stof-na-uitspraken-over-klanten-uitmelken-als-koeien.jpg"
+   },
+   {
+    "titel": "Nederlander (73) filmt vrouwen op strand Mallorca terwijl hij masturbeert",
+    "normalized": "nederlander 73 filmt vrouwen op strand mallorca terwijl hij masturbeert",
+    "link": "https://www.nu.nl/buitenland/6421389/nederlander-73-filmt-vrouwen-op-strand-mallorca-terwijl-hij-masturbeert.html",
+    "samenvatting": "De Spaanse politie heeft vorige week een 73-jarige Nederlander gearresteerd omdat hij vrouwen op het strand filmde terwijl hij zichzelf bevredigde. Daarbij maakte hij ook denigrerende opmerkingen richting de vrouwen.",
+    "datum": "2026-12-30T16:36:35.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/tl1xvtga4t7y_sqr256/0/0/5496/5496/nederlander-73-filmt-vrouwen-op-strand-mallorca-terwijl-hij-masturbeert.jpg"
+   },
    {
     "titel": "Cyber Security Centrum: aanvallen op banken vaak onsuccesvol, 'verkennend van aard'",
     "normalized": "cyber security centrum aanvallen op banken vaak onsuccesvol verkennend van aard",
@@ -15,7 +42,7 @@
    {
     "titel": "Noá Braaf leeft in een 'waas' na huwelijksaanzoek: 'Ik zit op een wolk'",
     "normalized": "noa braaf leeft in een waas na huwelijksaanzoek ik zit op een wolk",
-    "link": "https://www.rtl.nl/boulevard/video/video/107b8f02-70f3-4863-975b-9ff672dc4269/noa-braaf-leeft-een-waas-na",
+    "link": "https://www.rtl.nl/boulevard/video/107b8f02-70f3-4863-975b-9ff672dc4269/noa-braaf-leeft-een-waas-na-huwelijksaanzoek",
     "samenvatting": "Noá Braaf (26) is nog altijd aan het nagenieten van haar verloving. In een video op TikTok deelt ze dat ze op een grote wolk zit en nog helemaal in een waas leeft. Voor ze uitgebreid bijpraat over het bijzondere moment, moet ze eerst nog even bijkomen van alle emoties.",
     "datum": "2026-12-30T16:31:35.000Z",
     "bron": "RTL Nieuws",
@@ -25,19 +52,19 @@
     "titel": "Ook Marktplaats doet Meta-camerabrillen in de ban",
     "normalized": "ook marktplaats doet meta camerabrillen in de ban",
     "link": "https://www.rtl.nl/nieuws/economie/artikel/5673290/meta-bril-marktplaats-verbod",
-    "samenvatting": "Marktplaats staat de verkoop van Meta-camerabrillen, zowel nieuw als tweedehands, niet langer toe. Advertenties worden verwijderd en adverteerders ontvangen daar bericht over. Desondanks worden de brillen vooralsnog gewoon te koop aangeboden op het platform.",
+    "samenvatting": "Marktplaats staat de verkoop van Meta-camerabrillen, zowel nieuw als tweedehands, niet langer toe. Het platform heeft de advertenties van de camerabrillen verwijderd. Desondanks worden de brillen daar nog te koop aangeboden.",
     "datum": "2026-12-30T16:29:23.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/30/ANP-574524010.jpg?itok=ya92FUHl&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1277&amp;cropHeight=718&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Snapchat past app aan in VS na beschuldigingen over socialemediaverslaving",
-    "normalized": "snapchat past app aan in vs na beschuldigingen over socialemediaverslaving",
-    "link": "https://www.nu.nl/tech/6421388/snapchat-past-app-aan-in-vs-na-beschuldigingen-over-socialemediaverslaving.html",
+    "titel": "Megaschikking Snapchat: app gaat content voor tieners in VS beperken",
+    "normalized": "megaschikking snapchat app gaat content voor tieners in vs beperken",
+    "link": "https://www.nu.nl/tech/6421388/megaschikking-snapchat-app-gaat-content-voor-tieners-in-vs-beperken.html",
     "samenvatting": "Snap, de eigenaar van de populaire app Snapchat, gaat 350 miljoen dollar betalen aan tientallen Amerikaanse staten na een schikking in een rechtszaak. Het bedrijf zal ook de app aanpassen om die minder verslavend te maken voor kinderen.",
     "datum": "2026-12-30T16:24:14.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/bkyx1nba1o26_sqr256/1219/7/2781/2781/snapchat-past-app-aan-in-vs-na-beschuldigingen-over-socialemediaverslaving.jpg"
+    "foto": "https://images.nu.nl/m/bkyx1nba1o26_sqr256/1219/7/2781/2781/megaschikking-snapchat-app-gaat-content-voor-tieners-in-vs-beperken.jpg"
    },
    {
     "titel": "Piek coronavirus lijkt voorbij, minder deeltjes in rioolwater",
@@ -245,33 +272,6 @@
     "datum": "2026-12-30T14:13:34.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/22/WhatsApp%20Image%202026-12-18%20at%2014.58.23%20%281%29.jpeg?itok=NrQJPEMA&amp;offsetX=99&amp;offsetY=7&amp;cropWidth=743&amp;cropHeight=418&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Club Brugge ontslaat Leko en stelt Alfred Schreuder aan als coach",
-    "normalized": "club brugge ontslaat leko en stelt alfred schreuder aan als coach",
-    "link": "https://www.rtl.nl/nieuws/sport/artikel/5673263/club-brugge-ontslaat-leko-en-stelt-alfred-schreuder-aan-als-coach",
-    "samenvatting": "Club Brugge heeft per direct hoofdtrainer Ivan Leko ontslagen en Alfred Schreuder als zijn opvolger aangesteld. Dat meldt de Belgische club op zijn website.",
-    "datum": "2026-12-30T14:12:15.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP301226112-1.jpg?itok=F8lmd6Y3&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Organisatie baalt: vreugdevuren verplaatst naar vanavond vanwege harde wind",
-    "normalized": "organisatie baalt vreugdevuren verplaatst naar vanavond vanwege harde wind",
-    "link": "https://www.rtl.nl/nieuws/binnenland/video/8532a70e-57c3-4253-9059-cbad27a9ec8d/vreugdevuren-verplaatst-naar-vanavond",
-    "samenvatting": "Het Scheveningse vreugdevuur is afgelast op oudjaarsavond. In plaats daarvan wordt de brandstapel een dag eerder afgestoken.",
-    "datum": "2026-12-30T14:08:19.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=8532a70e-57c3-4253-9059-cbad27a9ec8d"
-   },
-   {
-    "titel": "Prominente kardinaal treedt af vanwege beschuldigingen van aanranding",
-    "normalized": "prominente kardinaal treedt af vanwege beschuldigingen van aanranding",
-    "link": "https://www.nu.nl/buitenland/6421352/prominente-kardinaal-treedt-af-vanwege-beschuldigingen-van-aanranding.html",
-    "samenvatting": "De Spaanse kardinaal Cristóbal López Romero is afgetreden als aartsbisschop van Rabat, heeft het Vaticaan woensdag bekendgemaakt. Hij wordt beschuldigd van seksueel wangedrag.",
-    "datum": "2026-12-30T14:07:30.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/px7xnniair13_sqr256/618/4/2929/2929/prominente-kardinaal-treedt-af-vanwege-beschuldigingen-van-aanranding.jpg"
    }
   ],
   "binnenland": [
@@ -548,7 +548,25 @@
   ],
   "buitenland": [
    {
-    "titel": "Megaschikking Snapchat, app gaat content voor tieners in VS beperken",
+    "titel": "Zwaargewonde verdachte explosie Leverkusen beschuldigd van meervoudige moord",
+    "normalized": "zwaargewonde verdachte explosie leverkusen beschuldigd van meervoudige moord",
+    "link": "https://www.nu.nl/buitenland/6421391/zwaargewonde-verdachte-explosie-leverkusen-beschuldigd-van-meervoudige-moord.html",
+    "samenvatting": "De verdachte in het onderzoek naar de dodelijke instorting van een appartementencomplex in het Duitse Leverkusen wordt onder meer verdacht van meervoudige moord. Omdat de man zelf zwaargewond raakte bij het incident, is hij nog niet verhoord.",
+    "datum": "2026-12-30T16:56:37.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/cnhxmf9ai4rk_sqr256/1753/0/5111/5111/zwaargewonde-verdachte-explosie-leverkusen-beschuldigd-van-meervoudige-moord.jpg"
+   },
+   {
+    "titel": "Nederlander (73) filmt vrouwen op strand Mallorca terwijl hij masturbeert",
+    "normalized": "nederlander 73 filmt vrouwen op strand mallorca terwijl hij masturbeert",
+    "link": "https://www.nu.nl/buitenland/6421389/nederlander-73-filmt-vrouwen-op-strand-mallorca-terwijl-hij-masturbeert.html",
+    "samenvatting": "De Spaanse politie heeft vorige week een 73-jarige Nederlander gearresteerd omdat hij vrouwen op het strand filmde terwijl hij zichzelf bevredigde. Daarbij maakte hij ook denigrerende opmerkingen richting de vrouwen.",
+    "datum": "2026-12-30T16:36:35.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/tl1xvtga4t7y_sqr256/0/0/5496/5496/nederlander-73-filmt-vrouwen-op-strand-mallorca-terwijl-hij-masturbeert.jpg"
+   },
+   {
+    "titel": "Megaschikking Snapchat: app gaat content voor tieners in VS beperken",
     "normalized": "megaschikking snapchat app gaat content voor tieners in vs beperken",
     "link": "https://www.nu.nl/tech/6421388/megaschikking-snapchat-app-gaat-content-voor-tieners-in-vs-beperken.html",
     "samenvatting": "Snap, de eigenaar van de populaire app Snapchat, gaat 350 miljoen dollar betalen aan tientallen Amerikaanse staten na een schikking in een rechtszaak. Het bedrijf zal ook de app aanpassen om die minder verslavend te maken voor kinderen.",
@@ -798,24 +816,6 @@
     "datum": "2026-12-29T18:49:01.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/2/g/2/9/H/U/k2ez2R6Bsp4F4E7rrfPEAh5FXqqHgdVcRPssuP/0x750x4000x2250-1024x576.webp"
-   },
-   {
-    "titel": "Astronauten ISS weten defect koelsysteem na een week te repareren",
-    "normalized": "astronauten iss weten defect koelsysteem na een week te repareren",
-    "link": "https://www.nu.nl/buitenland/6421298/astronauten-iss-weten-defect-koelsysteem-na-een-week-te-repareren.html",
-    "samenvatting": "Astronauten van het ISS zijn erin geslaagd de koeling van het internationale ruimtestation te repareren, meldt NASA dinsdag op X . Een van de twee koelsystemen, die nodig zijn om de boordtemperatuur te reguleren, viel vorige week maandag plotseling uit.",
-    "datum": "2026-12-29T18:39:06.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/fxexwisahfyy_sqr256/296/2/1424/1424/astronauten-iss-weten-defect-koelsysteem-na-een-week-te-repareren.jpg"
-   },
-   {
-    "titel": "Van Maduro tot Havana: Trumps tweede termijn staat bol van militair geweld",
-    "normalized": "van maduro tot havana trumps tweede termijn staat bol van militair geweld",
-    "link": "https://www.nu.nl/buitenland/6421270/van-maduro-tot-havana-trumps-tweede-termijn-staat-bol-van-militair-geweld.html",
-    "samenvatting": "Donald Trump is halverwege zijn tweede presidentstermijn, maar heeft al een flink militair trackrecord. Niet iedere militaire interventie die de Verenigde Staten onder zijn gezag zijn begonnen, was even succesvol.",
-    "datum": "2026-12-29T18:24:06.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/2c3xyt5amkf1_sqr256/1541/0/4939/4939/van-maduro-tot-havana-trumps-tweede-termijn-staat-bol-van-militair-geweld.jpg"
    }
   ],
   "politiek": [
@@ -1002,6 +1002,15 @@
   ],
   "economie": [
    {
+    "titel": "Gucci-eigenaar door het stof na uitspraken over klanten: 'Uitmelken als koeien'",
+    "normalized": "gucci eigenaar door het stof na uitspraken over klanten uitmelken als koeien",
+    "link": "https://www.nu.nl/economie/6421393/gucci-eigenaar-door-het-stof-na-uitspraken-over-klanten-uitmelken-als-koeien.html",
+    "samenvatting": "De topman van het moederbedrijf van Gucci is door het stof gegaan vanwege uitspraken over klanten van het luxebedrijf. Hij zei eerder deze maand onder meer dat zijn bedrijf klanten \"uitmelkt als koeien\".",
+    "datum": "2026-12-30T16:54:09.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/iiixyy2anrl2_sqr256/739/0/4000/4000/gucci-eigenaar-door-het-stof-na-uitspraken-over-klanten-uitmelken-als-koeien.jpg"
+   },
+   {
     "titel": "Cyber Security Centrum: aanvallen op banken vaak onsuccesvol, 'verkennend van aard'",
     "normalized": "cyber security centrum aanvallen op banken vaak onsuccesvol verkennend van aard",
     "link": "https://nos.nl/l/2645892",
@@ -1011,13 +1020,13 @@
     "foto": "https://images.cdn.nos.nl/6/9/T/8/M/7/BsRpMabr6fZwbDPbTWi948C5WTMzt22syDTZCdx/856x3x2624x1476-1024x576.webp"
    },
    {
-    "titel": "Snapchat past app aan in VS na beschuldigingen over socialemediaverslaving",
-    "normalized": "snapchat past app aan in vs na beschuldigingen over socialemediaverslaving",
-    "link": "https://www.nu.nl/tech/6421388/snapchat-past-app-aan-in-vs-na-beschuldigingen-over-socialemediaverslaving.html",
+    "titel": "Megaschikking Snapchat: app gaat content voor tieners in VS beperken",
+    "normalized": "megaschikking snapchat app gaat content voor tieners in vs beperken",
+    "link": "https://www.nu.nl/tech/6421388/megaschikking-snapchat-app-gaat-content-voor-tieners-in-vs-beperken.html",
     "samenvatting": "Snap, de eigenaar van de populaire app Snapchat, gaat 350 miljoen dollar betalen aan tientallen Amerikaanse staten na een schikking in een rechtszaak. Het bedrijf zal ook de app aanpassen om die minder verslavend te maken voor kinderen.",
     "datum": "2026-12-30T16:24:14.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/bkyx1nba1o26_sqr256/1219/7/2781/2781/snapchat-past-app-aan-in-vs-na-beschuldigingen-over-socialemediaverslaving.jpg"
+    "foto": "https://images.nu.nl/m/bkyx1nba1o26_sqr256/1219/7/2781/2781/megaschikking-snapchat-app-gaat-content-voor-tieners-in-vs-beperken.jpg"
    },
    {
     "titel": "Cyberproblemen bij banken houden aan, Ayvens-klant kan weer geld overmaken",
@@ -1261,26 +1270,26 @@
     "datum": "2026-12-29T11:40:46.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/6xvxet9abit1_sqr256/1111/0/3949/3949/dnb-volgt-storingen-nauwlettend-en-adviseert-om-contant-geld-in-huis-te-hebben.jpg"
-   },
-   {
-    "titel": "Al meer dan de helft van de vuurwerkverkopers vraagt nadeelcompensatie aan",
-    "normalized": "al meer dan de helft van de vuurwerkverkopers vraagt nadeelcompensatie aan",
-    "link": "https://nos.nl/l/2645731",
-    "samenvatting": "Nog een paar weken en dan sluit het loket om compensatie aan te vragen voor vuurwerkondernemers die deze jaarwisseling inkomsten mislopen door het vuurwerkverbod. Zo'n 850 ondernemers komen in aanmerking. Volgens de laatste cijfers die de NOS heeft opgevraagd bij de Rijksdienst voor Ondernemend Nede",
-    "datum": "2026-12-29T11:17:28.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/E/V/2/G/h/DKXvj2G8ahJXmb8SW9a6jnLTPsBzaYuV8Mqp3ja/7x4x3984x2241-1024x576.webp"
    }
   ],
   "sport": [
    {
-    "titel": "Alfred Schreuder verlaat Turkije en wordt nieuwe trainer Club Brugge",
-    "normalized": "alfred schreuder verlaat turkije en wordt nieuwe trainer club brugge",
+    "titel": "Anderson verliest slechts drie legs en dendert door naar kwartfinales WK darts",
+    "normalized": "anderson verliest slechts drie legs en dendert door naar kwartfinales wk darts",
+    "link": "https://www.nu.nl/darts/6421392/anderson-verliest-slechts-drie-legs-en-dendert-door-naar-kwartfinales-wk-darts.html",
+    "samenvatting": "Gary Anderson heeft woensdag ook in de achtste finales van het WK darts veel indruk gemaakt. De tweevoudig wereldkampioen verloor slechts drie legs tegen Daryl Gurney, die in de vorige ronde Gian van Veen had verslagen.",
+    "datum": "2026-12-30T16:43:01.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/29jxqitaymj4_sqr256/1690/702/3294/3294/anderson-verliest-slechts-drie-legs-en-dendert-door-naar-kwartfinales-wk-darts.jpg"
+   },
+   {
+    "titel": "Alfred Schreuder verlaat Turkije en wordt opnieuw trainer Club Brugge",
+    "normalized": "alfred schreuder verlaat turkije en wordt opnieuw trainer club brugge",
     "link": "https://nos.nl/l/2645882",
     "samenvatting": "Alfred Schreuder is de nieuwe trainer van Club Brugge. De 54-jarige coach vertrekt bij het Turkse Kasimpasa en wordt bij de Belgische landskampioen de opvolger van de ontslagen Ivan Leko. Het bestuur van Club Brugge houdt de 48-jarige Kroaat verantwoordelijk voor de neerwaartse spiraal waarin de clu",
     "datum": "2026-12-30T14:20:12.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/B/A/V/s/D/Ae1cmCFDkjorNZ8keHynF3myJ5rMq7WL2dsj271/719x170x2352x1323-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/3/A/s/F/6/F/rA8uqWQfYKMgDftHdGX3NWhuVcPKfSoig4HgHKF/854x321x2256x1269-1024x576.webp"
    },
    {
     "titel": "Alfred Schreuder keert na 4,5 jaar terug als trainer van Club Brugge",
@@ -1533,15 +1542,6 @@
     "datum": "2026-12-29T14:29:30.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/3/G/k/t/p/G/xE3o9zqJkBs9bAM2GaAxRUK4Y6nAAhLpYBxVeWH/268x195x1504x846-1024x576.webp"
-   },
-   {
-    "titel": "NEC ziet Schreuder naar Kansas City vertrekken en stelt Titz aan als opvolger",
-    "normalized": "nec ziet schreuder naar kansas city vertrekken en stelt titz aan als opvolger",
-    "link": "https://www.nu.nl/voetbal/6420833/nec-ziet-schreuder-naar-kansas-city-vertrekken-en-stelt-titz-aan-als-opvolger.html",
-    "samenvatting": "Dick Schreuder is dinsdag definitief vertrokken bij NEC. De coach stapt over naar het Amerikaanse Sporting Kansas City. De Duitser Christian Titz is zijn opvolger.",
-    "datum": "2026-12-29T14:08:03.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/f16xcy6asfcv_sqr256/193/0/1200/1200/nec-ziet-schreuder-naar-kansas-city-vertrekken-en-stelt-titz-aan-als-opvolger.jpg"
    }
   ],
   "cultuur": [
@@ -1919,6 +1919,15 @@
     "foto": ""
    },
    {
+    "titel": "Auto eindigt tegen verkeerszuil na botsing met trekker in Goes",
+    "normalized": "auto eindigt tegen verkeerszuil na botsing met trekker in goes",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa25BdFNYeTdXa0tseVNvU0pNRERiM2pnRnhWMzFfaHBudVFpdUNZdFNVN20yZVY4Znpyc09FS0FFV1ZLRlg3RnhKRzZFZ1RxZTg0ZmVFWjhzNjVxLWZmQlJ6ZlRzVGpoVVJLZi02OXVTaFdsbWRBY3Nvck1HeW9xa1VmOUo4Slg5NGZBa0NmLUtZU2IyN2ZScVBNOXlSbFo0NXlz?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T14:03:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Peter Hossfeld (100) overleden: Door hem kwam Zierikzee tijdens de Ramp in contact met de buitenwereld",
     "normalized": "peter hossfeld 100 overleden door hem kwam zierikzee tijdens de ramp in contact met de buitenwereld",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZGp1LXdZeEp2SHF3QWgxMWRTTTlOZllBV2ltMlNjaWpFaVZWdXVnT3MzVkpXMlpvSXA0Z3k0OG9lV0dJcUJxc1VMMVhxQk1CcndyYUFhYmYtOUhMaFo3YU53eC0tTkplVWpDMG9iS1VNTjF4VVI2NFluSmhHWXhwenFsa3ZMNVFxTVV0SHJuUTlkVmJjeHU1SmFiUFNVQ01CbVJDSkkyTWJndXBUZGRGbVA0eGZVakN5bEMzMVg3Q0MwZWxPQ3dNOVd5T05RSkNqUFhLQ1ZmTTl1cTR6bm0yTQ?oc=5",
@@ -1933,6 +1942,15 @@
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb1cySnpGOHc1ckRyUzgyS2RRejVVZV8wTVloVUhYNWo2VmxhTlhYV19jR0MtUXNwQzBBZGcyaXp5akJYcGhOZFlHcmZ6SEowM3pCdGU3cmpJRlRCell2Rk5ZbVZJRTloWG04Y0d1Y0IzVkhWWnp4YUdpUnRGY3BkbjhlYkZpckttUHFFMDdQN3RxMVhER3NNM0FidWpxNzU1d1FYb0NRdnNmR0FwMGJLdkQwZ1hwMEMtYmY3cDBQd0ttdmFhQjRn?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T13:22:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Vreugdevuren Haags strand woensdag al aangestoken om harde wind",
+    "normalized": "vreugdevuren haags strand woensdag al aangestoken om harde wind",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVG92NkZoOGl5NUNTUk12NHNPTVYtYVdTeEtJSXRlVXZTSGJscjJORTdvTEpnVHpmSFVobVc1Y2FpbDFOdDJrNDMyQ3RIcS1nSFNtaE5ZWE5mQ21xRTBVOGdFbVR6dnZvdlZ6Rk84YVlFdk9zLVptd1VacTkzaWRLaUxabEUwMmI3dGVUZGw2MmtIWkJYVFVkRHZySFA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T12:59:36.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1955,20 +1973,20 @@
     "foto": ""
    },
    {
-    "titel": "Bent u voorbereid op een bankstoring en heeft u cash geld in huis?",
-    "normalized": "bent u voorbereid op een bankstoring en heeft u cash geld in huis",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOVV5TWpjRHp0U0F2dzZqa1FBdG4wU1ZqVUQ4UEpjYlY2cEVadjgxYkNfbEI4ak4zSU50QTFoU01uUEhhRVVHYVZMWDQ0YTNHYzlMM1loVkNPWk9xcGktWmtObzBLSExMQ3ZqMjJBMm9kNUM5QjhjazlHMWNNaXIzRUdQbmY1NVhFMnZfa1hSeWNJMHU1dU9PV2VFbXJsSmVTUk9kOG1JTQ?oc=5",
+    "titel": "Deel van harde kern Napoli keert zich tegen De Bruyne",
+    "normalized": "deel van harde kern napoli keert zich tegen de bruyne",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd2FibVFxRTF5ejZveHRmZmJhSGUyUlVGMk1rREhLb2t3dEN4R3NWWnd5b0RhQmtwcDRqWlRmckpRdFF6SUtCa2xZTlVCamluTlNfSkNPWmVSQnpYNFk2Y2RkMVhYTGNQdDU4R3I3UTZMN3hMZDVPZmp2Z05JSFVYeEIxTlYwRFV3NTRydzNHOA?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-30T10:55:05.000Z",
+    "datum": "2026-12-30T11:48:40.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Zegt u 't Maar - Omroep Zeeland",
-    "normalized": "zegt u t maar omroep zeeland",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qRFp6NWcyQWhKLXNBUGdqdzBnWjRnc2xaRWRrVHAyWk1kRldOaTRaRHVWOFhkVVhaVnZIc2N2MlNtSkNzSmsyd1FsZVBuUmpFS2ZiM3JTQ2NzT0c1MmFnRy16RlMtc2I1RnVVYmEzSHZFM3BuS005bQ?oc=5",
+    "titel": "Alex (32) neemt het stokje over in twee Goese boekwinkels: ‘Eerst wilde ik leraar worden, maar dit is mijn passie’",
+    "normalized": "alex 32 neemt het stokje over in twee goese boekwinkels eerst wilde ik leraar worden maar dit is mijn passie",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTlZSU3o4S3JGdmJvUVJNTi1YVUVZS2V6Q0tiLThUMG5XSzR6bWtDcXplS2xpSFdWbm92MWE1d0R6SC1EZVZ6VUxqdklqVjVoZGJ0RTVJaWNMdGVJMkRKTkVZWjJ4VXh2S3dkQzdyV3MtSmllVk5FVThDVWVmdzFPdF9tRnF1d09IcE9raEEzLW1DUy0xa2x4RThZVU1rSGREUDYyV1RkdTJxY0cyLTVUSlVwZXJCc0pGNTV3eFFjLXNyZkllTFk5R2FkcFAtemI2NlUzWEZGRTZ2UQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-30T10:52:58.000Z",
+    "datum": "2026-12-30T11:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2018,6 +2036,15 @@
     "foto": ""
    },
    {
+    "titel": "Broers Van Hecke springen elkaar tijdens het WK op de tribune in de armen: ‘Heel bijzonder dat we dat samen mee mochten maken’",
+    "normalized": "broers van hecke springen elkaar tijdens het wk op de tribune in de armen heel bijzonder dat we dat samen mee mochten maken",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUEhGMDZHVTM4ZnVzS1BsTVFKVTJsNXBmZElCTEtPTktlaGFqeFlreXF0bXBBdWIxU29wSERtVDNiVFpGZER5WG40UWY0YXYybnc0ZjNjakxEcmdIVTI0cVVaME5DVnFxejRSdFhtYUdJSl9UeVVkSVRDU0NrRmM5ZFFJTkFBRm1DYndDc2ZyMjZ4Tkw2TkpzRGh4VFkxaFpDYzhvQWJ2RnE5Ym1EYm1DRDg0RndyV244VkJRQkt1RTBhc2dMbG9zVjdVdC0zSGgxb0oxeWVnNVo2dmNMbE9VWld5Z25fTkNNZ2IxOHhjRm93Vk0zS01nYkxwSQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T08:00:16.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Gedupeerde Ford Kuga-eigenaren opgeroepen zich te melden",
     "normalized": "gedupeerde ford kuga eigenaren opgeroepen zich te melden",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzhpc2NMZXRvQXFsOGxlbXBDZWViR3pWSWo4djBETDZMMEFBbjhSZFROeml1ZU9tdXJVWXFUOVMwZEFRSDVtc2FWbzdwdS1JUjczNXVaQi04NXZPQmRaUS1ZUGhXX1hZd3RBT0ZuMUlmaDFRaHplNHlZYm9hTG9JTFRWc0RBckpEaXpTRTRMaUlMMTg?oc=5",
@@ -2027,20 +2054,29 @@
     "foto": ""
    },
    {
-    "titel": "Laatste vermiste geborgen in ingestort gebouw Leverkusen",
-    "normalized": "laatste vermiste geborgen in ingestort gebouw leverkusen",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZEhBeHlkTFppcjJ5OFdRZ2hxNWtPaEdyVW83TmJ0SWJDdkcycy1yMnlwSmpvZnFEb1o5RFR5UjZ5a0hQbkNhTTN4Q0ttMXdKcVpPTUtGWnFRcWRlT2huNlY1dFNpMEtpcUhHeTgyQm84N0R6VndGbDg5QXFDM1QzZ3ZoNWNCRlc1WTBOZjJVNGNvbXM?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-30T07:25:52.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Zonnepanelen zijn nog steeds een slimme investering, zegt Delta-directeur",
     "normalized": "zonnepanelen zijn nog steeds een slimme investering zegt delta directeur",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeFBqaWpDaWhIQjlKczVKV1luT0NNVnFEWjRMSEoxT3JYQ0FFX2xEOUs0Y1NJUk5fQThMV2NLcXZ1bE9OdTdxQ1dmeVoydEZQZEZhVkZHMXEwbG9aMktTNFlCdEF6TF9Nb19rb0pwLUtHSGFYRi03UUVQM3pvMzRCSlFjaUN5NE1NV3p6UjdEYk5wNFBxTi05Z3pqdXN3bnoyV2VPSTVjNVc4aDdSdU53Y21B?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Moeder, 11 maanden oude zoon en nanny al overleden: ploeggenoot Neymar al halve dag vermist na tragisch bootongeval",
+    "normalized": "moeder 11 maanden oude zoon en nanny al overleden ploeggenoot neymar al halve dag vermist na tragisch bootongeval",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQczZxWjljckdrSGNyUGQteTcwN3czTGNxWjExS0xtQXlMTnJGMnJUaVF2OUUydE1TRUx5ZXJmRUVIWnpvN19pU2ViamgtRFJCckdfQTdxT0xKV1BxRER6a29XV2RCUlItN3l0UlZUazZmNlpIcTB5REZjSHR6WGxrekw3RUdHaXNIQnUtVktpTllRTkxkSlU3YWk1aExSVG9UTzNKWXhKSWQxNURfcTJMWTV4MmxYYkpZTWZBOW9sclhrSXZUZnM2dGg4djNWSGZJM2xWby1UOThDUnJZNVFfLUlNM2s?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T06:14:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Goedemorgen! Carbidschieten, kampioenschap Slabberjan en open dag sterrenwacht",
+    "normalized": "goedemorgen carbidschieten kampioenschap slabberjan en open dag sterrenwacht",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlkwRGU0OVJnYXp6NXlLNlFnRjBpUC1kU2RBSS1xaFp0ckZsN2RHUXJkdEszUmIyY01LNHFXcTN2Vl9MRGg5OHJsNF8tY1loTEpiZlc4djZzbUhuR05CM2lCRDBsSy1fOG9oZFZ4Zk9fZm1JS3hlLXcwM0pBdzdlcFQybU90d2QwYWVDZ0pBMTJRa2MxMU1RMnhhRm9iQl9yOWZYY3NXRlBCeFdEZHFIWWM3Z1dSbEg4Q0dlMjZB?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T05:07:57.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2101,7 +2137,7 @@
    {
     "titel": "Hugo de Jonge werkt ‘70 tot 80 uur per week’ aan Zeeland, maar heeft daarbuiten ook genoeg op zijn bordje",
     "normalized": "hugo de jonge werkt 70 tot 80 uur per week aan zeeland maar heeft daarbuiten ook genoeg op zijn bordje",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdHBWb0ZXRFlibDVVM1h0T1d1bmNXMjBIQlJPUWFjWGlOVXBGdkl0am1UUHhGaE9VVEtTRE1jd1JlVmxLSGZIU21nWGZFeDBHR3lVOEdMSDVaNkhDS3drQlBQaDJueU43SUlaY0g5bmV2Qi1NWnpqTnRpbEl4Y0tIWXBreEFHSldnYU81NVp6RjJGVnh2ckM0WEwzVmp0STNuT0VlVG5HblFUWkVhQk1fQmRmUjY4MjVCUmUwVmZkNXpLeUNKdGljcWJhdy1mV0NLaGlNSjhjZ08?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMGRVTHpaaWZfVWctbkx1WXZ5YzJIQ1A2cnQ0ZkN5djk5ZTBRdEIxQ1lVbTlNbkN0THZUZmNKNTh3MFE5dkxaekMxVFlUcUNHUlBkWTdDU3F3TEM1aU5Ka0p4UjVsUENINXNvMzcyRFBKVVg0X3BJbGRQRjZVWXN5VXpzQVgzU3Rwb3A4MkR4MkNkUlJzRUxKWVA5Y1h1UU9lenRaVmJacGE1TTRCUTVDTF9aaGFfNlFqQUN0SXl5VzFER1F5dlgyLXRfM1NGYjcxRjBsRjNsdk9zZw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T18:30:00.000Z",
     "bron": "Google Nieuws",
@@ -2142,42 +2178,6 @@
     "datum": "2026-12-29T17:01:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Drie oplichters opgepakt na diefstal sieraden in Sint-Maartensdijk",
-    "normalized": "drie oplichters opgepakt na diefstal sieraden in sint maartensdijk",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT2Zub0V5VVJBb2RzcEdSOWZLYVEwR2RtdDFkTURDVVFCc1o4dzRsLWozVFA5SG5NZTB4R2hNWnB4TXcxQWMzN2lkSFJ6ZWJYVTA0Z0RfSzQ1UzlWQnZrT1YxVXdJY2J2SGprZ2ItY2lRSWVfN3BFMlg0SFlDd1hDc044RFpnS1NTNkF6OXZ2MDVoaGd0UHY0N01ISUxlcG9HY180M0pwR2I?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T16:53:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Nepagenten slaan toe in provincie Zeeland, meisje (15) uit Deurne en vrouw (18) uit Eindhoven opgepakt",
-    "normalized": "nepagenten slaan toe in provincie zeeland meisje 15 uit deurne en vrouw 18 uit eindhoven opgepakt",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSkh0c1BPSEdxVGVrUDB6MnhNLThqRmJSZjJwVEExNW9TQVhwblh1VzNSbzh6WkJtYkh4djcydEJJaGVpSXRhdzdJUmt2bmp2bHVjYnVIbnJFalcwT1E1R01Sbm1oeXh1bG9pUVE2X3B2NTdDX3I4bFFxVDNBbTlMZW9mU29LbnllbTJDRVpKeHo2V1VDTThXWmh2ekdLRHV5UG1FU1NmdjMwOVloZHR2cS1hcXc1Wno3UWxhS3MtQmlLWGl3RlZJTkhlTzBlS2hxdUFRUjZVS2hMdklQWDlV?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T16:31:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Topdiplomaat VN noemt Amerikaanse aanval op Cuba ‘gevaarlijke escalatie’",
-    "normalized": "topdiplomaat vn noemt amerikaanse aanval op cuba gevaarlijke escalatie",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOWJLQjUxSHN0anE4Z19tdnctWjdoUGU4ekVBNEYxYVBWTEZVN1hoSWQyYnBZZC1MNDBLdlhFSmZ5WEpxSm5LcmR1UlhIU3U5N0hOcTljdk5XajZMd0RJdTFLOWl6RTJ3dHY0Yy1DbGgzZUFfeUxZTWpsV1NFd1pQQlRRbjh2N25yV2s3Wkxva01faXZBdlQwRGJVMVlxZVV0WmlMdGxrUzZuNHJXbU9J?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T15:46:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Goede voornemens in eigen huis: met deze tips bespaar je honderden euro's in het jaar",
-    "normalized": "goede voornemens in eigen huis met deze tips bespaar je honderden euro s in het jaar",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVGdSaUk2UUF3azZCTktDc1hjX2JYOUx0VnpuYkpYem5wOThReS0telRNNjlQOHZBR1o1bFVFMDZrTWJ5b3hub0dLY3Z2NU9yaG9KZDlDMVlOQ19GNUMwNVFnZW9xVWlrQURMeFlNcWRQdHJHZGVrVThJODBkMzBtZFVFa0toT2xVZnZtWEhJTXI3OGg3NFNSU1Rwd2NlUG5mT0FubFBKRklJMGRXVDZ4NkFkbzRCX3ZTYjhkTEhGVnZxcmJUV2E4?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T15:02:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
@@ -2191,9 +2191,9 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzY1MTItMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1WJTJGMzROaUtMJTJCYURvMHU2SCUyRmlSOXhIa29wMDklMkJLSjJVU1JKUGpDak10S00lM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
-    "titel": "Camera&#39;s op de wc en een knuffelbeer vol drugs: zo ging Marco V. in de fout",
-    "normalized": "camera 39 s op de wc en een knuffelbeer vol drugs zo ging marco v in de fout",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041300/cameras-op-de-wc-en-een-knuffelbeer-vol-drugs-zo-ging-marco-v-in-de-fout",
+    "titel": "Snackbarbaas Marco filmde zijn personeel op de wc, zo werd hij gesnapt",
+    "normalized": "snackbarbaas marco filmde zijn personeel op de wc zo werd hij gesnapt",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041300/snackbarbaas-marco-filmde-zijn-personeel-op-de-wc-zo-werd-hij-gesnapt",
     "samenvatting": "Ze durven niet meer zomaar naar het toilet, de slachtoffers van cafetariabaas Marco V. uit Werkendam. Jarenlang filmde hij klanten en personeel met verborgen camera's op de vrouwen-wc van zijn cafetaria en in de douche. Praktijken waarvoor hij onlangs voor de rechter moest verschijnen. &#xD;&#xA; He",
     "datum": "2026-12-30T16:15:00.000Z",
     "bron": "Omroep Brabant",
@@ -2368,7 +2368,7 @@
     "samenvatting": "Voor Jos Korthout (74) is een rondje door Woudrichem nooit zomaar een wandeling. Met een plastic zak en een knijper in zijn hand houdt hij de vesting schoon, maar ondertussen waakt hij ook over het karakter en de leefbaarheid van zijn stad. &#34;De kracht zit 'm hier in de mensen zelf.&#34; &#xD;&#x",
     "datum": "2026-12-30T05:00:00.000Z",
     "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMjg3NjgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1lOU4lMkJyRFVsdTRpZmhVcDVRdVklMkJwVFNScEU1QzdBWTJUb1Q4ckFib0szYyUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzY3NDctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1TZ0RzNXRVeGN3TjFkSm53NXJDJTJCblJidEtZQnNSWHQyODRsOWhpMFdMdVElM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
     "titel": "Vuurwerk uit illegale fabriek tot ontploffing gebracht en zo ziet dat eruit",
@@ -2408,6 +2408,15 @@
    }
   ],
   "borsele": [
+   {
+    "titel": "Woningcorporatie bouwt voor eerst in drie jaar meer sociale huurwoningen in Borsele dan ze er sloopt",
+    "normalized": "woningcorporatie bouwt voor eerst in drie jaar meer sociale huurwoningen in borsele dan ze er sloopt",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVGo5M3pVQlJ0NEJJXzlOa1ZISTNZSkxsMUVxcjNxRkJPbDNONlkxQXk2TjZaT0ZHRXV3VktJbjlYUWdwN0dad2JOaFhyTWdXXzVXNWt0RWlHM3J5ekxIV3RVLTdWc3BNWjNMOWkzVWh0aFNFSVNIUmhtR3lzZEl3V3pMSUhSdnVRYU5EQzVsQ0U3MkpFcGFVdWRrR1g2dkZlWUg1bG9PY1A3ZEFMbkZkTWZ3WjEyQU1IVUdfMjhHcWYtUDFrRGFRVjlPcmVhN3RrVHc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T16:30:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
    {
     "titel": "Culturele broedplaatsen in Zeeland: Terneuzen eerste met een vleugje",
     "normalized": "culturele broedplaatsen in zeeland terneuzen eerste met een vleugje",
@@ -2477,6 +2486,15 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkZqYVltVVd2SVdic19NY1FqRTNwNTRiQUhWRkRyRElxQlM3ckdYOER0aVdZcUU0NUVvZXNNQXB6dDF5RjRFaTN3eXJhVVhXUG00STZXUjdIU1Q0MGJRbjgwSkxINW1ZVTA0MURESXNaeUFOT2pYeWNJcTJuTHNuaTdRVGd3RXBiQVVYVHdibnhrak1jWm8wUmFLdw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T14:04:38.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Diamanten echtpaar in Heinkenszand",
+    "normalized": "diamanten echtpaar in heinkenszand",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ2FUYzhEOGpBVmZoRUV6ZXBBUmx2a3FWWThmWmh1UkkzaTJLcWRDRkNFV0ZoMjd3aTgxd3MtZHk0bG5Hcjg4S1pBN3NtM2xpalNqNEg4TWR4cXM1bVZsd1FiTUhoTnRWb2FjYWRHME9tNnY0WGdsdlJCM0prV1dNaEd0RXB6MVVWRUREM0pB?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T08:03:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2625,15 +2643,6 @@
     "foto": ""
    },
    {
-    "titel": "Spreekuren wijkagent Borsele in januari en februari",
-    "normalized": "spreekuren wijkagent borsele in januari en februari",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXJNTlFVRkhyZGF0aHhCRnZfai0yb2FRUWlVb1RCVlY5N2o2b0FpYW9sc2FfckVmZVZhNkF3RGc5WnZuM1VTYzV0N2pxRDluVWVFTVJIazVteWtXT1dIeTE4VlVrTzdUVkU5RUpzenhGb0RzV0QtbmZzcFhodVl3bUhMeWZQU3AyZnMyQVBDNFgzVnVKXzQ4b3dsbl9HTmpLc2pEaA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-21T09:35:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Aantal leegstaande huizen in Borsele neemt iets toe",
     "normalized": "aantal leegstaande huizen in borsele neemt iets toe",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHNhTTJGR2RxZGppcU81SmVMQ2lVTGtwYndPRDFJV291NTZ0Z05oMl9JUWJTLXZfeGZQREs5YUp2Zm04ODVlMVhYZkFWSGY3OFhfY3ZGeE9zd0pLeGlxSzdibkRyM1pkOGNVemR1YUdPeTVjX0NIdUhrWDZGUnZIQ0pGd3BUSzViZ01WVTRNZ2M?oc=5",
@@ -2668,15 +2677,6 @@
     "datum": "2026-12-14T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Maaltijd Thuis Borsele zoekt bezorgers in Heinkenszand",
-    "normalized": "maaltijd thuis borsele zoekt bezorgers in heinkenszand",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVpoT2ZEdVFNdGpxMVlMdTFlLTBZUklOeWNQRjgtVnpCTVBsdHM5UHRZeTJicmNPbzJBYng2aFdOS2JJOWJQdTVTdXFyNlk0VVVURU5GOU5BOHo0OWoyYm8yU0Q2UkFuMUlpRXBJVlM3c3dGcmJFXzlZQmUyVGtCZEVOeVRQdlVCdV9VZGF6ZTZxUkpTaXc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "kwadendamme": [
@@ -2704,6 +2704,15 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVZnUWpVeVBCT3FibEo1QXVoczNrbHhQTkRuNjFFY1gyMTNTaS1DR3lhajRjbUZyb01ORlhiT01wVy1Ebk5vQ0x5bHJJbW1DWWpIXzNUOHU1RFdMbjBNbkdPa2pGM3haRHBydGFTNm1hY3FQZ3diSTh4YnVfUGxLd3IzWWRvQTFUX2tFenkxb1U5RnVjWFFHM2dURTBPSjQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Inbrekers actief in Ovezande en Kwadendamme",
+    "normalized": "inbrekers actief in ovezande en kwadendamme",
+    "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQazViVEJrMHlUTnRJbGM3Y3dXejktclRCY2owYTFENFZuWmF2Zm9zQ1ZhNm5KTDRwUkcxLWNycDBnTS1vZ0gzTWpZZW5DUXpQanJNOWZIU3g5b3o5a1dYanZ1TEgwakRDcURhSXFwazJQQzVYelktTXU1RVo4WHYycXhQLUV2eXlmNW92bUxfdTZkNUJqbER4VkdIQ3NnZWt4LW9uNHlsMmtJLUpMV3FyUUJDUGYwZ2RWdzJFdzhrdkZiYi1xa1RqYmJSLVVPTXFWQ3poOUNrbE1LTHh4ZEk0M09vQlI5MS1yUldYOHdzaXdPdGlEZWJDNmtnZTFRSWpEWEpBdlFqU3lLRkk5TlBBVFA4UHoyTGdEekJEWkUxcWFTRWgyMlAyZmpULXduTlJsTDluRDBybzc0eVRlWmYxNDBqSFZ3THp1eEZ5XzhjUjRRaVpuUnYwOHpHaG9NczFvbEQ0UW9LVU5Qd1IwYnV2NEY3M2U?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-14T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2926,7 +2935,7 @@
    {
     "titel": "Dit was het Bluesfestival Kwadendamme",
     "normalized": "dit was het bluesfestival kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRUJ1aHRvd3lCNVlSdl9mZGZBVEw0M2tXb3NROWZ5Y183VkdzSWpuQlJmZnlRcTA5TldlVUpUYlZkaXp3aTJ4MDRvanA2Y1JaLW9EeVJabHlIMW91dEZmMncyOTdsQkRtUkF3bDVLdHhXaG1FYzNtb0d6UnkyeGFUUERmV0ZwSjlx?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdzdFM3BrNkY4aWZCd1hRbTF6UFZmb1lQSWlpS1RlMW82eEduSUlWeHlmM1BuV2pVclNSQ1EwS0JDdmMwbHYwdDNHR2FKYXNXYmJwTXl6RHY2TEttLVl5S0Vnd1MyN3U1UUJpT2hVSHpZUjc5cF81Z1dUMEpUZkUybzVIRjhrdkJy?oc=5",
     "samenvatting": "",
     "datum": "2026-05-12T07:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2940,18 +2949,18 @@
     "datum": "2026-05-11T21:57:48.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Trouwe bluesfan Joop (84) slaapt in tent van 60 jaar oud in Kwadendamme: 'Ik ga er altijd met open vizier in'",
-    "normalized": "trouwe bluesfan joop 84 slaapt in tent van 60 jaar oud in kwadendamme ik ga er altijd met open vizier in",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2w1RWFEUE1LSzlkaUZuWnJUeTlZYTRDVlh6SlRmVkg0akdtNVFka2c0ZFYwTy1FbVk1N05DYmdlRFhCc3NZbE9tWE53RlpTN2x6aXZtaWpCaThVSF9CeVNlTWJaa1dWdFhCSEdmOEFJbmR5ZlRnc050MF9mRXNrNVBpNmdGa2Y1bXNXSVFSa2dKT0VNQlVzMDMtM0JjZUdlaFhIRmhYX0ZBWWFNd3p0VGI2UkQ4ZHVYWFNhajg1V0YyRVpQQjY3WEpIYWlBd01iZmtpVkZKSFM?oc=5",
-    "samenvatting": "",
-    "datum": "2026-05-10T07:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "roosendaal": [
+   {
+    "titel": "Nieuwsanalyse – Het jaar van opgeschudde kussens en verschuivende macht",
+    "normalized": "nieuwsanalyse het jaar van opgeschudde kussens en verschuivende macht",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTWR2R0tjS2RVREZXR0RoNmR6WWNpSjdndXJZTmZpX1F5SkU2X1hRYXRDV0NRRTM1STBYcnhBemVIck5FVjJva09Za0NuT2FQWlhFNjRvOTkzT1BNYUFfUUNFMUhQYm41N0NoSEpNdW9oamZQZDhEUk9jb0dDNjVVY3JRbw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T17:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
    {
     "titel": "Woningcorporaties bouwen voor het tweede jaar op rij meer sociale huurwoningen in Roosendaal dan ze er slopen",
     "normalized": "woningcorporaties bouwen voor het tweede jaar op rij meer sociale huurwoningen in roosendaal dan ze er slopen",
@@ -2973,7 +2982,7 @@
    {
     "titel": "Jos (70) wilde eigenlijk een Kattenrug, maar deze oude Amazon won het toch",
     "normalized": "jos 70 wilde eigenlijk een kattenrug maar deze oude amazon won het toch",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcUFXTmVyQzBnbXZNaVZ4bkxSeVdKTE1TOFY5U1V1NlhkMzRPeVFoMDgtN2s1ZHpLQlNPWGZ5OEl1V0tNSWpvN3RQajh4WVhZWFVMMXlsdzFWQjY4dFF1T2Q0VmIzWmgtc29XLXRuRnB6MEJaUEZENUUtWmo3a3U2RXFOdFhUUkMyTUtOUHZtMmMwd0lhb2E0TDlJSE0yN2xxUHpxellkcW5wYnN0b2VtUVhWTjhjbEk?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR1hHNG9IbGhCNDBVLWZjNUFGMDFURmt2V051Q3Y4VjhkVFpQd1hiU09oMUNKbUZoSDNXdDJqOXV1aTJJNlE5czZydGlXRHlPdWMzSW50V2c5LUI1dTlQeEswV3loaUtlc3NqSmROVEJFcWdsbjItY3l1bjYwMEhxYi1meW1iWVVodlh5TWJIMzdMNHpXako5Zm9JTk13ZGdUQlFBSmt6TDhrSElxNTBz?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T12:00:41.000Z",
     "bron": "Google Nieuws",
@@ -2982,9 +2991,9 @@
    {
     "titel": "Ongeval met letsel op Nieuwe Markt in Roosendaal",
     "normalized": "ongeval met letsel op nieuwe markt in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeEV6YXJwMlBGOHV6cVpvRjF1Wm1HdXBMY05EelVhVWZkRHJxb1E5UjloWUJjelY1dkgzTG9YdzJnVUc0bXVsVUo5TVI3aldJd21VWGdNMXppNnYyZDhJeWwtQ2RORnRBUVlsR2VKbF9QWGJkSWFxVUpEV2FfcUNyYWtQWW9fU0stTkdJeXVGQTd1NWpMT2pJMy0yQjV4TW83NXNzdGw0VQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdnR0UjM1YXBiU29CSG1WNGFOTm5LVm9JR0hZN0xfMjYwSllQaFdUMnpKcC14NmJBbVdyRUx6WlV3ejM3QWFhSThKSklPd3J1bXFrQ2g3VktNaWUxWFpPNXcwSUtBdUVtY3h3YUFqd3NUZ0xlc1BDWXhoRUdTZVU5TGtHVmxDdVY5WWQ0U1YtWVRCUGt4MDNfUWNERV9wR2ZJRlpFX0RaWQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-30T10:49:39.000Z",
+    "datum": "2026-12-30T10:49:42.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3045,7 +3054,7 @@
    {
     "titel": "Ongeval met letsel op De Stok in Roosendaal",
     "normalized": "ongeval met letsel op de stok in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXBmMEFCaVlzd01qSHRTVFZzSGdsVEg1VEVJRnM2OGVOM01sZUQ1MHR6RXJUaHFMQUU0ZHlIOWlpX210eXNDeGNuMVJMTC1aZ2YzZ3RXNWQ1Z1FwbkZGaWU3U3Buc1EtZXBRNlljVHdDQngxLWhET0w5eG9DZHR0MjdvT3JiZU1xSW5CMXRsWTcwMEZ4eWdyRlp3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaXN1VHdVZVFLY1BXdkNhUzJmZ0RreEVUb2dQaU9GdUx6Zk1FeFFlVFVJZnNMRlpZQTVXSFVrLU8wSUVlY1lrTmdUejdjbktpZnlrMzQwa1dPdkY1dUE0b1VOc3o0M3dpb0xtSlVOX3VzSmhYQTZScGJ3ZTIxVHNOaFNIdzVHNmNqc1BvWnFKWGpTSHo2aGM0RTlqSlRoVTdS?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T05:59:48.000Z",
     "bron": "Google Nieuws",
@@ -3057,6 +3066,15 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVTFONldReWlOZUl5UFk1NG92cTNOU29nSk4zLU45UXl2ZG9MZEFmN0pTX25SSkNyT3hvNnBUdlh4SERLeE1qdERSSF80dGNxSnNlMkpnYmU4MkxqSmhkeDFtSnh5SVpRaFlRdmFHaHRvNjdJblFBN2RVQ3dOUWItMmpLdFNqTy1NWGxlakd1MEVXSFBNQXU4ZWYyN3Y?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T05:02:18.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Terugblik op 2026: 150 jaar Wouwse Plantage, fietsongeluk burgemeester Buijs en laatste Graffiti Jam",
+    "normalized": "terugblik op 2026 150 jaar wouwse plantage fietsongeluk burgemeester buijs en laatste graffiti jam",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOT0xRLWdQVmROM01Pd0FMTFFzTGVRbXZuMVZnbVFkbFRHN1JlN1NKVWt0UlNHVXNzYWlOLXZJMVdXWlpLRTZ5ZTh3NTVGbWttbGtRZnJSWV9aWTV3MEpXVHVfYXZGM1U3elZNdEF3YTlEX2prLVY0LXVMTmwzWG1QTmQyNF81dXFFYlhJZzFZNW9FeWJnZlA1VzZpWW1RLWlCVjFBRTJ3eElOVHV3a1hUZmQ1amRScDZ3ZzdHM1VNYnVZQlo4Q2RBeUxoS2xNQTFFdWlxYVc3YlpDd2RBblVSLWFaMVJEaDdCdUhTNU9LSm9IcV9a?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T17:34:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3201,24 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMjNXTjA3WEJJRHRKV05CQW1zVGE2eDVVTWNzeEF5SUhrallMZFRCajV6SlBobnVIeWxuMmVzOXdxaE54WXhXdS13UDV0LXFXbnpJT2lJeHQ5Z3RqTTQ5X1VaTVpZSm13aUNSXzY2S0x4SlNodE9zekpLZEFJbklkM2drSklkZGh5dC1QakcwZFhTTGx1LS1BZlRhRHhwYkNwT1VXVkgtS2h3MENITWxUMVpOUEU?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T08:04:49.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Voertuigbrand op President Kennedylaan in Roosendaal",
-    "normalized": "voertuigbrand op president kennedylaan in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRXNtbTBDSHhtaEhnQ2FmQ0NhRW5zcFN2NUVnQTB0UHNhR1poWEVxc3BEMkcxWmEwb09HRENxSWVCeVFUNzQzeDhqa1RlZ2NCckZaaGdLWjBPcDcwcE5LR2VnWEtIQlNhM0h3VnJkbHhxc2tDeS14dmRtMXpZWXhrZ2lxRk1TTUFEWWFGclRQSDNIdURWUkZ5d2J5aWZtZklVYWZKVA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T03:20:20.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Roosendaal houdt kerstbomeninzameling op 9 januari",
-    "normalized": "roosendaal houdt kerstbomeninzameling op 9 januari",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXVVd2RwdGg5bm5PQkJvXzZlWkthWFVEZUdLeDFNZVlFNmVtcndabWtGZUtGbUVsdTY5aTV6THFaVkdMNkx6ZzV3anNqaW1jTl9td2t6eGVueTRkb0ZhREh6bEtUOG9BU0VrNFZJQmtTWmVuTFd0NlpWQTBkcnBkM0ZiTXdSZHFhZ3AzTVoxbVE4ZFVRMVVLbTNzOA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-28T13:56:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
