@@ -1,8 +1,53 @@
 {
- "gegenereerd": "2026-12-30T11:52:47.427Z",
+ "gegenereerd": "2026-12-30T12:18:11.506Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Datalek bij Efteling: persoonsgegevens gasten en medewerkers buitgemaakt",
+    "normalized": "datalek bij efteling persoonsgegevens gasten en medewerkers buitgemaakt",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5673233/efteling-hack-persoonsgegevens",
+    "samenvatting": "Bij een datalek bij de Efteling zijn persoonsgegevens van bezoekers, medewerkers en zakelijke relaties buitgemaakt. Het park ontdekte het data lek op 21 december, maar maakt het incident vandaag, ruim een week later, bekend.",
+    "datum": "2026-12-30T12:12:40.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP290922129-1.jpg?itok=_r7sqGCO&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Hackers kopiëren gegevens van Efteling-bezoekers bij data-incident",
+    "normalized": "hackers kopieren gegevens van efteling bezoekers bij data incident",
+    "link": "https://www.nu.nl/economie/6421353/hackers-kopieren-gegevens-van-efteling-bezoekers-bij-data-incident.html",
+    "samenvatting": "Hackers hebben de gegevens van een deel van de bezoekers van de Efteling in handen gekregen. Het gaat om namen, adressen en e-mailadressen van mensen die een kaartje voor het pretpark hadden gekocht. Betaalgegevens zijn niet buitgemaakt, meldt de Efteling.",
+    "datum": "2026-12-30T12:10:01.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/jl4xoz5aqd0s_sqr256/1312/4/5723/5723/hackers-kopieren-gegevens-van-efteling-bezoekers-bij-data-incident.jpg"
+   },
+   {
+    "titel": "Politie vindt mes in Poortugaal, meer aanhoudingen na dood Ben (39)",
+    "normalized": "politie vindt mes in poortugaal meer aanhoudingen na dood ben 39",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5673228/politie-mes-poortugaal",
+    "samenvatting": "De politie Rotterdam heeft een steekwapen gevonden op de plek in Poortugaal waar de 39-jarige Ben zondagavond vermoedelijk steekwonden opliep. De man reed daarna met zijn auto een woning binnen en overleed. Ook zijn er vandaag twee verdachten aangehouden, wat het totaal op vijf brengt.",
+    "datum": "2026-12-30T12:04:36.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/30/poortugaal%20%281%29.jpg?itok=clYJTVa-&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Europa treedt vanaf vandaag op tegen ontbossing: geen bomen om voor chocola",
+    "normalized": "europa treedt vanaf vandaag op tegen ontbossing geen bomen om voor chocola",
+    "link": "https://nos.nl/l/2645868",
+    "samenvatting": "De consumptie in Europa mag niet bijdragen aan ontbossing , waar dan ook ter wereld. Dat is het idee achter de nieuwe Europese bossenwet EUDR die vandaag ingaat. De wet richt zich op zeven productgroepen: hout, soja, rundvlees, cacao, rubber, palmolie en koffie. Wil je als groot bedrijf bijvoorbeeld",
+    "datum": "2026-12-30T12:00:01.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/C/X/g/1/E/zrNcsTPH3F9NTfJ8fwqdNgwKc1JsaYtULHExcY6/8x255x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Almelo teruggefloten na AI-advies om man in bijstand slechts één mes te geven",
+    "normalized": "almelo teruggefloten na ai advies om man in bijstand slechts een mes te geven",
+    "link": "https://www.nu.nl/binnenland/6421351/almelo-teruggefloten-na-ai-advies-om-man-in-bijstand-slechts-een-mes-te-geven.html",
+    "samenvatting": "De rechter heeft ingegrepen nadat de gemeente Almelo een AI-chatbot om hulp had gevraagd bij het bepalen van bijzondere bijstand. Daardoor kreeg een man slechts één mes, één vork en één lepel. Dat is \"naar menselijke maatstaven ontoereikend\", oordeelde de rechter.",
+    "datum": "2026-12-30T11:53:32.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ovyxfq9ai3kp_sqr256/969/6/4154/4154/almelo-teruggefloten-na-ai-advies-om-man-in-bijstand-slechts-een-mes-te-geven.jpg"
+   },
    {
     "titel": "Ook collega's vinden Verstappen de beste coureur van het jaar",
     "normalized": "ook collega s vinden verstappen de beste coureur van het jaar",
@@ -40,13 +85,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/30/CO2.jpg?itok=mPpI9cvZ&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "Huidverzorgingsmerk Brad Pitt verwikkeld in rechtszaak met fabrikant peniscrème",
-    "normalized": "huidverzorgingsmerk brad pitt verwikkeld in rechtszaak met fabrikant peniscreme",
-    "link": "https://www.nu.nl/achterklap/6421337/huidverzorgingsmerk-brad-pitt-verwikkeld-in-rechtszaak-met-fabrikant-peniscreme.html",
+    "titel": "Fabrikant van peniscrème klaagt bedrijf Brad Pitt aan vanwege merknaam",
+    "normalized": "fabrikant van peniscreme klaagt bedrijf brad pitt aan vanwege merknaam",
+    "link": "https://www.nu.nl/achterklap/6421337/fabrikant-van-peniscreme-klaagt-bedrijf-brad-pitt-aan-vanwege-merknaam.html",
     "samenvatting": "Beau Domaine, het huidverzorgingsbedrijf van Brad Pitt, is verwikkeld in een rechtszaak met de fabrikant van een luxe peniscrème. Die beweert dat het bedrijf van de 63-jarige Amerikaanse acteur inbreuk heeft gemaakt op zijn handelsmerken, meldt TMZ .",
     "datum": "2026-12-30T11:19:44.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/050x7coa4mpd_sqr256/850/0/3148/3148/huidverzorgingsmerk-brad-pitt-verwikkeld-in-rechtszaak-met-fabrikant-peniscreme.jpg"
+    "foto": "https://images.nu.nl/m/050x7coa4mpd_sqr256/850/0/3148/3148/fabrikant-van-peniscreme-klaagt-bedrijf-brad-pitt-aan-vanwege-merknaam.jpg"
    },
    {
     "titel": "Tiener aangehouden voor reeks fatbike-aanrandingen in Haarlem",
@@ -227,54 +272,18 @@
     "datum": "2026-12-30T09:40:15.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/30/Splitscreen%202025%20%281%29_0.jpg?itok=wzLeetdn&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Yolanthe Cabau vond invriezen van eicellen hoogtepunt van het jaar",
-    "normalized": "yolanthe cabau vond invriezen van eicellen hoogtepunt van het jaar",
-    "link": "https://www.nu.nl/achterklap/6421332/yolanthe-cabau-vond-invriezen-van-eicellen-hoogtepunt-van-het-jaar.html",
-    "samenvatting": "Voor Yolanthe Cabau was het laten invriezen van haar eicellen \"een van de hoogtepunten\" van het afgelopen jaar. In haar Netflix-serie YOLANTHE vertelde de 41-jarige actrice en realityster openhartig over het proces en haar kinderwens.",
-    "datum": "2026-12-30T09:33:42.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/4cvxrupaj3aq_sqr256/133/0/533/533/yolanthe-cabau-vond-invriezen-van-eicellen-hoogtepunt-van-het-jaar.jpg"
-   },
-   {
-    "titel": "Frans Bauer staat op verjaardag stil bij familiegeluk: 'Ga het leven vieren'",
-    "normalized": "frans bauer staat op verjaardag stil bij familiegeluk ga het leven vieren",
-    "link": "https://www.rtl.nl/boulevard/artikel/5673205/jarige-frans-bauer-dankbaar-voor-afgelopen-jaar",
-    "samenvatting": "Frans Bauer (53) viert dat hij woensdag 53 jaar is geworden. 'Een jaartje ouder een jaartje wijzer, hopelijk wordt het leven alleen maar mooier en fijner', schrijft de volkszanger op Instagram.",
-    "datum": "2026-12-30T09:33:39.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/07/07/ANP-560103773%20%281%29.jpg?itok=E8g_XYEW&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1997&amp;cropHeight=1123&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Na de Labubu is er nu de Mirumi: wat maakt deze 'bag charm' bijzonder?",
-    "normalized": "na de labubu is er nu de mirumi wat maakt deze bag charm bijzonder",
-    "link": "https://www.rtl.nl/nieuws/editienl/video/6d82fe54-d140-4522-bf83-906f942f9fc9/na-de-labubu-er-nu-de-mirumi-wat-maakt",
-    "samenvatting": "De Japanse Mirumi lijkt de nieuwe Labubu te worden: een aaibaar hebbeding dat je aan je tas hangt. Waar de Labubu in korte tijd uitgroeide tot een wereldwijde hype, lijkt die populariteit nu verdwenen. Maar waarom willen we zo graag gezien worden met een beestje aan onze tas?",
-    "datum": "2026-12-30T09:32:00.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=6d82fe54-d140-4522-bf83-906f942f9fc9"
-   },
-   {
-    "titel": "Neef en nicht Johnny de Mol en Noa Vahle troeven elkaar af in Postcode Loterij Spel van het Jaar",
-    "normalized": "neef en nicht johnny de mol en noa vahle troeven elkaar af in postcode loterij spel van het jaar",
-    "link": "https://www.rtl.nl/boulevard/video/277d9eff-32a5-4700-88e8-64b923cf1cf9/neef-en-nicht-johnny-de-mol-en-noa-vahle",
-    "samenvatting": "Een groep bekende Nederlanders stelt in 'Postcode Loterij Spel van het Jaar' hun kennis over 2026 op de proef. Van de veelbesproken eyelinertraan van Jutta Leerdam (27) tot de indrukwekkende wereldgoal van Cody Gakpo (27): de meest opvallende gebeurtenissen van het afgelopen jaar komen voorbij. De f",
-    "datum": "2026-12-30T09:30:48.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=277d9eff-32a5-4700-88e8-64b923cf1cf9"
-   },
-   {
-    "titel": "Weduwe Maarten Spanjer blikt terug op turbulente liefde: 'Zoveel tijd verspild'",
-    "normalized": "weduwe maarten spanjer blikt terug op turbulente liefde zoveel tijd verspild",
-    "link": "https://www.rtl.nl/boulevard/artikel/5673184/liefdesleven-weduwe-maarten-spanjer",
-    "samenvatting": "De liefde tussen Maarten Spanjer en Monique Waterham (66) kende in achttien jaar tijd de nodige pieken en dalen. Hoewel de twee elkaar telkens weer wisten te vinden, zijn er dingen die ze achteraf liever anders hadden aangepakt, vertelt Monique in gesprek met De Telegraaf.",
-    "datum": "2026-12-30T09:21:49.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/30/ANP-73446729.jpg?itok=Sfa3XjRv&amp;offsetX=0&amp;offsetY=104&amp;cropWidth=1997&amp;cropHeight=1123&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Almelo teruggefloten na AI-advies om man in bijstand slechts één mes te geven",
+    "normalized": "almelo teruggefloten na ai advies om man in bijstand slechts een mes te geven",
+    "link": "https://www.nu.nl/binnenland/6421351/almelo-teruggefloten-na-ai-advies-om-man-in-bijstand-slechts-een-mes-te-geven.html",
+    "samenvatting": "De rechter heeft ingegrepen nadat de gemeente Almelo een AI-chatbot om hulp had gevraagd bij het bepalen van bijzondere bijstand. Daardoor kreeg een man slechts één mes, één vork en één lepel. Dat is \"naar menselijke maatstaven ontoereikend\", oordeelde de rechter.",
+    "datum": "2026-12-30T11:53:32.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/ovyxfq9ai3kp_sqr256/969/6/4154/4154/almelo-teruggefloten-na-ai-advies-om-man-in-bijstand-slechts-een-mes-te-geven.jpg"
+   },
    {
     "titel": "Justitie in Emiraten klaagt copiloot Flydubai aan voor kaping en terreur",
     "normalized": "justitie in emiraten klaagt copiloot flydubai aan voor kaping en terreur",
@@ -351,7 +360,7 @@
     "titel": "Nederlandse automobilist crasht bij achtervolging, vuurwerk in auto gevonden",
     "normalized": "nederlandse automobilist crasht bij achtervolging vuurwerk in auto gevonden",
     "link": "https://nos.nl/l/2645811",
-    "samenvatting": "Een Nederlandse automobilist is gewond geraakt toen hij bij de grens met Duitsland aan de politie probeerde te ontkomen. Duitse media berichten dat de man van 34 bij Bunde, net over de grens bij de provincie Groningen, van de weg raakte en in een greppel belandde. De Nederlander was volgens Die Zeit",
+    "samenvatting": "Een Nederlandse automobilist is gewond geraakt toen hij bij de grens met Duitsland aan een vuurwerkcontrole van de politie probeerde te ontkomen. Duitse media berichten dat de man van 34 bij Bunde, net over de grens bij de provincie Groningen, van de weg raakte en in een greppel belandde. RTV Noord ",
     "datum": "2026-12-29T23:23:15.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/G/e/5/e/E/pNce9QGG7RxpTb63dKCbYsZ2uX8edpadPBtXU9o/5x92x2192x1233-1024x576.webp"
@@ -535,18 +544,18 @@
     "datum": "2026-12-28T22:33:38.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/3/B/N/G/Y/n/vXREnWULdFGZqfdm4R1NLgi1CJxGSNDhHkR6LRY/0x74x3504x1971-1024x576.webp"
-   },
-   {
-    "titel": "Stroomvoorziening in Rotterdamse gevangenis De Schie hersteld na waterlekkage",
-    "normalized": "stroomvoorziening in rotterdamse gevangenis de schie hersteld na waterlekkage",
-    "link": "https://www.nu.nl/binnenland/6421204/stroomvoorziening-in-rotterdamse-gevangenis-de-schie-hersteld-na-waterlekkage.html",
-    "samenvatting": "Gevangenis De Schie in Rotterdam kampte maandagavond met een waterlekkage. Daarom werd uit voorzorg een deel van de stroomvoorziening uitgeschakeld. De cellen bleven droog. In de nacht van maandag op dinsdag werden de problemen opgelost.",
-    "datum": "2026-12-28T22:04:25.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/9ogxkgyaxjff_sqr256/524/0/3830/3830/stroomvoorziening-in-rotterdamse-gevangenis-de-schie-hersteld-na-waterlekkage.jpg"
    }
   ],
   "buitenland": [
+   {
+    "titel": "Europa treedt vanaf vandaag op tegen ontbossing: geen bomen om voor chocola",
+    "normalized": "europa treedt vanaf vandaag op tegen ontbossing geen bomen om voor chocola",
+    "link": "https://nos.nl/l/2645868",
+    "samenvatting": "De consumptie in Europa mag niet bijdragen aan ontbossing , waar dan ook ter wereld. Dat is het idee achter de nieuwe Europese bossenwet EUDR die vandaag ingaat. De wet richt zich op zeven productgroepen: hout, soja, rundvlees, cacao, rubber, palmolie en koffie. Wil je als groot bedrijf bijvoorbeeld",
+    "datum": "2026-12-30T12:00:01.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/C/X/g/1/E/zrNcsTPH3F9NTfJ8fwqdNgwKc1JsaYtULHExcY6/8x255x3984x2241-1024x576.webp"
+   },
    {
     "titel": "Doelman Braziliaanse club Santos vermist na bootongeluk, zoontje omgekomen",
     "normalized": "doelman braziliaanse club santos vermist na bootongeluk zoontje omgekomen",
@@ -560,7 +569,7 @@
     "titel": "VAE vervolgt piloot die vliegtuig wilde laten crashen in Israël",
     "normalized": "vae vervolgt piloot die vliegtuig wilde laten crashen in israel",
     "link": "https://www.nu.nl/buitenland/6421341/vae-vervolgt-piloot-die-vliegtuig-wilde-laten-crashen-in-israel.html",
-    "samenvatting": "Het Openbaar Ministerie (OM) van de Verenigde Arabische Emiraten gaat de piloot die in september een vliegtuig wilde laten crashen in Israël strafrechtelijk vervolgen. Dat vliegtuig was vertrokken in Dubai. De piloot zou terreurgroep Al Qaida verheerlijken.",
+    "samenvatting": "Het openbaar ministerie van de Verenigde Arabische Emiraten gaat de piloot strafrechtelijk vervolgen die in september een vliegtuig wilde laten crashen in Israël. Het toestel was vertrokken vanuit Dubai. De piloot zou terreurgroep Al Qaida hebben verheerlijkt.",
     "datum": "2026-12-30T10:03:07.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/0cbxc81a9czu_sqr256/374/0/4202/4202/vae-vervolgt-piloot-die-vliegtuig-wilde-laten-crashen-in-israel.jpg"
@@ -807,15 +816,6 @@
     "datum": "2026-12-29T14:51:25.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/jdtx0oua3i1l_sqr256/1365/0/4555/4555/trumps-uitspraken-over-gevaarlijke-cubaanse-drones-raken-kant-noch-wal.jpg"
-   },
-   {
-    "titel": "Mongolië benoemt elfjarige jongen tot nieuwe boeddhistische leider",
-    "normalized": "mongolie benoemt elfjarige jongen tot nieuwe boeddhistische leider",
-    "link": "https://www.nu.nl/buitenland/6421241/mongolie-benoemt-elfjarige-jongen-tot-nieuwe-boeddhistische-leider.html",
-    "samenvatting": "Mongolië heeft dinsdag een elfjarige jongen verwelkomd als de nieuwe spirituele leider van het land. Hij wordt erkend als de tiende reïncarnatie van de jebtsundamba koetoektoe, de leider van het Tibetaans boeddhisme in Mongolië. De benoeming kan leiden tot spanningen met buurland China.",
-    "datum": "2026-12-29T13:59:26.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/tytxdteakynx_sqr256/406/0/2065/2065/mongolie-benoemt-elfjarige-jongen-tot-nieuwe-boeddhistische-leider.jpg"
    }
   ],
   "politiek": [
@@ -1001,6 +1001,15 @@
    }
   ],
   "economie": [
+   {
+    "titel": "Hackers kopiëren gegevens van Efteling-bezoekers bij data-incident",
+    "normalized": "hackers kopieren gegevens van efteling bezoekers bij data incident",
+    "link": "https://www.nu.nl/economie/6421353/hackers-kopieren-gegevens-van-efteling-bezoekers-bij-data-incident.html",
+    "samenvatting": "Hackers hebben de gegevens van een deel van de bezoekers van de Efteling in handen gekregen. Het gaat om namen, adressen en e-mailadressen van mensen die een kaartje voor het pretpark hadden gekocht. Betaalgegevens zijn niet buitgemaakt, meldt de Efteling.",
+    "datum": "2026-12-30T12:10:01.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/jl4xoz5aqd0s_sqr256/1312/4/5723/5723/hackers-kopieren-gegevens-van-efteling-bezoekers-bij-data-incident.jpg"
+   },
    {
     "titel": "BNG Bank nog steeds onbereikbaar door cyberincident",
     "normalized": "bng bank nog steeds onbereikbaar door cyberincident",
@@ -1261,15 +1270,6 @@
     "datum": "2026-12-28T23:37:16.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/B/a/T/z/B/wetS7ig183g5EjaWbxFU6BeJjYQc9P1G3hXRc6Q/8x15x3840x2160-1024x576.webp"
-   },
-   {
-    "titel": "Sommige gemeenten kunnen geen uitkeringen uitbetalen door incident bij bank",
-    "normalized": "sommige gemeenten kunnen geen uitkeringen uitbetalen door incident bij bank",
-    "link": "https://www.nu.nl/economie/6421196/sommige-gemeenten-kunnen-geen-uitkeringen-uitbetalen-door-incident-bij-bank.html",
-    "samenvatting": "Een aantal gemeenten kan geen uitkeringen uitbetalen als gevolg van een beveiligingsincident bij BNG Bank, die de betalingen van Nederlandse gemeenten verzorgt. De bank heeft uit voorzorg systemen buiten werking gesteld.",
-    "datum": "2026-12-28T19:49:27.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/2m4xcfkat48o_sqr256/1284/0/5573/5573/sommige-gemeenten-kunnen-geen-uitkeringen-uitbetalen-door-incident-bij-bank.jpg"
    }
   ],
   "sport": [
@@ -1292,13 +1292,13 @@
     "foto": "https://images.cdn.nos.nl/8/D/s/6/7/i/4NcKtiuNTFeMi6kVP7QVf5VRqej2DgQzZ9GUtYL/696x429x1952x1098-1024x576.webp"
    },
    {
-    "titel": "Santos-keeper vermist na dodelijk bootongeluk in Brazilië, Neymar slaat alarm",
-    "normalized": "santos keeper vermist na dodelijk bootongeluk in brazilie neymar slaat alarm",
-    "link": "https://www.nu.nl/voetbal/6421328/santos-keeper-vermist-na-dodelijk-bootongeluk-in-brazilie-neymar-slaat-alarm.html",
+    "titel": "Santos-doelman vermist na dodelijk bootongeluk in Brazilië",
+    "normalized": "santos doelman vermist na dodelijk bootongeluk in brazilie",
+    "link": "https://www.nu.nl/voetbal/6421328/santos-doelman-vermist-na-dodelijk-bootongeluk-in-brazilie.html",
     "samenvatting": "Santos-doelman Diógenes wordt sinds dinsdag vermist na een bootongeluk in Brazilië. De moeder en de elf maanden oude zoon van de Braziliaanse teamgenoot van Neymar kwamen bij het ongeval om het leven, net als de kinderoppas.",
     "datum": "2026-12-30T08:36:20.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/bapxymnankr1_sqr256/288/0/2271/2271/santos-keeper-vermist-na-dodelijk-bootongeluk-in-brazilie-neymar-slaat-alarm.jpg"
+    "foto": "https://images.nu.nl/m/bapxymnankr1_sqr256/288/0/2271/2271/santos-doelman-vermist-na-dodelijk-bootongeluk-in-brazilie.jpg"
    },
    {
     "titel": "Hockeyster Nunnink stopt na 205 interlands bij Oranje",
@@ -1325,7 +1325,7 @@
     "samenvatting": "Het was een spectaculair sportjaar, met grote toernooien als de Olympische Spelen en het WK voetbal. Wij vroegen rond op de sportredactie: welk moment is je het meest bijgebleven? Het werd een scala aan hoogte- én dieptepunten.",
     "datum": "2026-12-30T06:10:19.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/agfxsdqa5i0m_sqr256/484/0/1076/1076/mascara-op-de-wangen-en-reclame-voor-voetbal-sportjaar-2026-door-onze-ogen.jpg"
+    "foto": "https://images.nu.nl/m/agfxsdqa5i0m_sqr256/483/0/1078/1078/mascara-op-de-wangen-en-reclame-voor-voetbal-sportjaar-2026-door-onze-ogen.jpg"
    },
    {
     "titel": "Cambuur haalde recordbreker Hamache puur op basis van data: 'Geen tijd om hem te bekijken'",
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Op het nippertje gered: ruim 4100 Walcherse uitkeringen alsnog betaald ondanks bankstoring",
+    "normalized": "op het nippertje gered ruim 4100 walcherse uitkeringen alsnog betaald ondanks bankstoring",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZm82TmdlQ085dGxmLXlSMU8xV2VxMnprNXdSYUJQRTBGckRPd19uNUJMNFhqQUpXeUYxRWRPZlVXSkVPVFptc1Y3NXdSUlBhWDZfaHd4YkZsMGE3dG8xRWdGMERmdXg2QW5idWRFMU0xWHhwX2hYdVlQUnZaNTFNdTRQdEhKV3lEdEM3XzBvSXJNdmlkT2Rrc1NDaGJVM2ttdXpSMFd4MHZOaHBGbDBZVGx1RS1FNXl5UjY5bnUtUUxaWGdueVJ3WA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T09:57:20.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Zuid-Koreaanse miljardenbestelling bij chipmachinemaker ASML",
     "normalized": "zuid koreaanse miljardenbestelling bij chipmachinemaker asml",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXdwYk9LSzVJR1B2LXM1a1dtaTBmLXYtQjVMcGZLMXRTbVp3ZXI3ODNXSl9fUXlMOC01S3JWTk8tdzFqdkZxR0dHbUJkc01vay05eGNDd2dUaUV3aGNFc3YtemN1R1NLZ1BQOTF6R0hDRlNmbUZfZWN0VjBKVG5DVjFpd1U0UG1rOG01ZFg2dkpqd1VHY3JpQw?oc=5",
@@ -2135,15 +2144,6 @@
     "foto": ""
    },
    {
-    "titel": "Agenten schieten twee agressieve honden dood na bijtincident in Nieuwlande",
-    "normalized": "agenten schieten twee agressieve honden dood na bijtincident in nieuwlande",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaG10V0pfb2tvdlkta0pYN1V0YlctSUFickVaTlIyd3NiajhpMmROc2w4QjRRMHFZc0Q4LVEwbWJxbmsxdG9PY3lfYVpfSTc1ZmxwRHJyaGFJUGg0MG1GZWxDcDNSSnUtWmZRQW9pM3NaelprT1JqbTRTY01GSDN4RFpIZjYweTNaR29PRVdKdXFZVktvXzZsNEZoN2JXX0lNTlBPcHFPbUtLS3o3aUFoVVhRdEk?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T14:58:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Van Hometown tot De Paerdestal: hier kun je in Zeeland uit je dak gaan met oud en nieuw",
     "normalized": "van hometown tot de paerdestal hier kun je in zeeland uit je dak gaan met oud en nieuw",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXd3Y0ZpRGlUZnc2aFdmWnNEZ0N0SmdMNUh6YmxTNjdPN2FTZ1drVTJQYUE5Mk9NUEpiNTEwTUdpSUJVV0dQQXpyY1BsZlJndDIyN2FpbV8wazRVQ0NaREdBNWRCanNYYnhhYkRRWEdoWHF1Sy1SWlJTX2M4UVotM2hjRXF6WVNpUDMwd1I3LXYyLVVHeFFDNHlNejhhakREVVJHTElSd0V4RWJ1R1RGWGljWUU3dk1fbm9OMVVIYVpoRUVP?oc=5",
@@ -2182,6 +2182,15 @@
   ],
   "brabant": [
    {
+    "titel": "Dieven breken met brandweergereedschap in bij juwelier in Budel",
+    "normalized": "dieven breken met brandweergereedschap in bij juwelier in budel",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041510/dieven-breken-met-brandweergereedschap-in-bij-juwelier-in-budel",
+    "samenvatting": "Met gereedschap dat de brandweer gebruikt om mensen uit auto's te bevrijden, hebben dieven ingebroken bij juwelier Wyczisk aan de Nieuwstraat in Budel. De politie zette met hoge snelheid de achtervolging in, maar raakte de inbrekers in Belgi&euml; kwijt. &#xD;&#xA; Op camerabeelden was te zien hoe m",
+    "datum": "2026-12-30T12:03:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzY1NzgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0xb2xjOGxON3BERzZzU0JFc3NJNUhqcVJ5dyUyRnlYYzZKRDdrWjhZR1J5a0klM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
+   {
     "titel": "Politie vindt 690 cobra&#39;s in Tilburg na anonieme tip",
     "normalized": "politie vindt 690 cobra 39 s in tilburg na anonieme tip",
     "link": "https://www.omroepbrabant.nl/nieuws/6041509/politie-vindt-690-cobras-in-tilburg-na-anonieme-tip",
@@ -2200,9 +2209,9 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzY0NjEtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1JUmhNWkxBcnFtbGdMZGdBb21CTXRyUGVXWHN3M2lzcENteFRUQWc1ZCUyRmMlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
-    "titel": "Efteling gehackt, gegevens van bezoekers en medewerkers gestolen",
-    "normalized": "efteling gehackt gegevens van bezoekers en medewerkers gestolen",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041507/efteling-gehackt-gegevens-van-bezoekers-en-medewerkers-gestolen",
+    "titel": "Hackers slaan toe bij de Efteling, pretpark waarschuwt voor oplichters",
+    "normalized": "hackers slaan toe bij de efteling pretpark waarschuwt voor oplichters",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041507/hackers-slaan-toe-bij-de-efteling-pretpark-waarschuwt-voor-oplichters",
     "samenvatting": "De Efteling is gehackt. Daarbij zijn persoonsgegevens van bezoekers en medewerkers in verkeerde handen gevallen. Het gaat onder meer om namen, adressen, telefoonnummers en e-mailadressen. Het attractiepark in Kaatsheuvel waarschuwt voor oplichters. &#xD;&#xA; De Efteling ontdekte op 21 december dat ",
     "datum": "2026-12-30T11:20:05.000Z",
     "bron": "Omroep Brabant",
@@ -2263,9 +2272,9 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzMxODU0MTUtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1mSG0xR3ZGZFVkTSUyQkRBdU5OUWRIbzBMMHI1OVFwWHlkZDZXQWphT2EyVTAlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
-    "titel": "Mats (6) komt speciaal voor Pokémonkaartenautomaat naar de supermarkt",
-    "normalized": "mats 6 komt speciaal voor pokemonkaartenautomaat naar de supermarkt",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041385/mats-6-komt-speciaal-voor-pokemonkaartenautomaat-naar-de-supermarkt",
+    "titel": "Matz (6) komt speciaal voor Pokémonkaartenautomaat naar de supermarkt",
+    "normalized": "matz 6 komt speciaal voor pokemonkaartenautomaat naar de supermarkt",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041385/matz-6-komt-speciaal-voor-pokemonkaartenautomaat-naar-de-supermarkt",
     "samenvatting": "Vergeet de verse tomaten, de zakken chips of wasmiddel. Bij de Plus Heyhoef in Tilburg koop je sinds deze maand ook Pok&eacute;monkaarten. Waar jonge klanten precies weten wat er te halen valt, kijken anderen vooral verbaasd naar de automaat. &#xD;&#xA; Prominent naast de zelfscanapparaten staat de ",
     "datum": "2026-12-30T05:45:00.000Z",
     "bron": "Omroep Brabant",
@@ -2378,15 +2387,6 @@
     "datum": "2026-12-29T17:30:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.38/cmV2aXNpb25zLzQ5OTU2NTUtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1rVkdVS1pzQkw5MiUyQjBYbVJmdUZXOW1valRUdjN5JTJGJTJCQnBPTFdhT0h6WG1ZJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Chris ruimt luiers, tampons en condooms op: &#39;Het is echt heel smerig&#39;",
-    "normalized": "chris ruimt luiers tampons en condooms op 39 het is echt heel smerig 39",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041199/chris-ruimt-luiers-tampons-en-condooms-op-het-is-echt-heel-smerig",
-    "samenvatting": "Met een karretje en een grijper gaat Chris van den Diepstraten uit Made op pad. Zo houdt hij z'n gemeente schoon en komt hij ook meteen even lekker buiten. Helaas komt hij regelmatig behoorlijk vieze dingen tegen: &#34;Af en toe, dat is echt heel smerig, kom je volle luiers tegen.&#34; &#xD;&#xA; Ie",
-    "datum": "2026-12-29T17:15:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzU3MTYtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz12bkpiZlhHUHlvOUpuUEpYVlZCakE3Q0RDQ2htS1dibkh6SjZmb0JXR0pzJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    },
    {
     "titel": "Andere bank schiet gemeenten te hulp om uitkeringen toch op tijd te betalen",
@@ -2625,6 +2625,15 @@
     "foto": ""
    },
    {
+    "titel": "Spreekuren wijkagent Borsele in januari en februari",
+    "normalized": "spreekuren wijkagent borsele in januari en februari",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXJNTlFVRkhyZGF0aHhCRnZfai0yb2FRUWlVb1RCVlY5N2o2b0FpYW9sc2FfckVmZVZhNkF3RGc5WnZuM1VTYzV0N2pxRDluVWVFTVJIazVteWtXT1dIeTE4VlVrTzdUVkU5RUpzenhGb0RzV0QtbmZzcFhodVl3bUhMeWZQU3AyZnMyQVBDNFgzVnVKXzQ4b3dsbl9HTmpLc2pEaA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T09:35:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Aantal leegstaande huizen in Borsele neemt iets toe",
     "normalized": "aantal leegstaande huizen in borsele neemt iets toe",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHNhTTJGR2RxZGppcU81SmVMQ2lVTGtwYndPRDFJV291NTZ0Z05oMl9JUWJTLXZfeGZQREs5YUp2Zm04ODVlMVhYZkFWSGY3OFhfY3ZGeE9zd0pLeGlxSzdibkRyM1pkOGNVemR1YUdPeTVjX0NIdUhrWDZGUnZIQ0pGd3BUSzViZ01WVTRNZ2M?oc=5",
@@ -2668,15 +2677,6 @@
     "datum": "2026-12-11T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Vijftien basisscholen in Borsele doen mee aan Trommel zonder rommel-dag",
-    "normalized": "vijftien basisscholen in borsele doen mee aan trommel zonder rommel dag",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYjFUay1XZWoycWg5T2ZnbVB2eGJPbjN1R01ndG11LU5YWlFZNkIxc1lrZXNPR0dQUi1zTmVXdFJaOGdTTV9OczJwRjBNRmx4VFNKYkpKY05IQ3k1cHdBZjZrVC04V2wwTE5xMWJUQmRpc3owQzd0bngwNkJ0SWpDdVRrTk93eHFkSFJtMTNrUm1idy1WY2lZR2RHNkU2Z18tZWY5YkVoOU5wMGhW?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-11T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "kwadendamme": [
@@ -2686,15 +2686,6 @@
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hc2h2amdWWF9HYWt2MG01dTgyS3VDSUhURFBtUk1YSzIxZTRYU1FYZkh3ZlNRTFd1WTl5b3hwYngwaDZKcFRtRTVVaUJmQ3ZUNVozV1dOTFVoMTREVFJ6MHhhMnotMDRrdGdjbDdZYXNVOTg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-28T00:48:36.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Groepsuitje - 23 december 2026 op 23 december 2026 in Kwadendamme",
-    "normalized": "groepsuitje 23 december 2026 op 23 december 2026 in kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HTWtxYmo3bm01MVlBSFdjejBZQlVuYm9vZFZxY19BVmNTT3NBY2xjOEpfOTdXR0tjSkVPVElKdGxkTFBwUHNoQjUwMnhZR29Vd3VNMDdfaFpWVGxzdXV2SUZQdHctN0otOThtOTBFVndZTVhmV0luQXlsdXRuQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T11:27:56.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2713,15 +2704,6 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVZnUWpVeVBCT3FibEo1QXVoczNrbHhQTkRuNjFFY1gyMTNTaS1DR3lhajRjbUZyb01ORlhiT01wVy1Ebk5vQ0x5bHJJbW1DWWpIXzNUOHU1RFdMbjBNbkdPa2pGM3haRHBydGFTNm1hY3FQZ3diSTh4YnVfUGxLd3IzWWRvQTFUX2tFenkxb1U5RnVjWFFHM2dURTBPSjQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Inbrekers actief in Ovezande en Kwadendamme",
-    "normalized": "inbrekers actief in ovezande en kwadendamme",
-    "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQazViVEJrMHlUTnRJbGM3Y3dXejktclRCY2owYTFENFZuWmF2Zm9zQ1ZhNm5KTDRwUkcxLWNycDBnTS1vZ0gzTWpZZW5DUXpQanJNOWZIU3g5b3o5a1dYanZ1TEgwakRDcURhSXFwazJQQzVYelktTXU1RVo4WHYycXhQLUV2eXlmNW92bUxfdTZkNUJqbER4VkdIQ3NnZWt4LW9uNHlsMmtJLUpMV3FyUUJDUGYwZ2RWdzJFdzhrdkZiYi1xa1RqYmJSLVVPTXFWQ3poOUNrbE1LTHh4ZEk0M09vQlI5MS1yUldYOHdzaXdPdGlEZWJDNmtnZTFRSWpEWEpBdlFqU3lLRkk5TlBBVFA4UHoyTGdEekJEWkUxcWFTRWgyMlAyZmpULXduTlJsTDluRDBybzc0eVRlWmYxNDBqSFZ3THp1eEZ5XzhjUjRRaVpuUnYwOHpHaG9NczFvbEQ0UW9LVU5Qd1IwYnV2NEY3M2U?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2915,6 +2897,15 @@
     "foto": ""
    },
    {
+    "titel": "Wethouder opent vernieuwd dorpshuis in Kwadendamme: van (te) klein keukentje tot grote renovatie",
+    "normalized": "wethouder opent vernieuwd dorpshuis in kwadendamme van te klein keukentje tot grote renovatie",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPREJfeDFDdFVRdmdhTHhVVmk5Y3N3NWozajBDSTZrS1VkaEtaRy0wVDdsRWFGSWVvcmFKaVVySzBDb25sZjNKd3ltdDJnb3U2bFZQOWdMaklOYlNJU0ZxVHZfdlBxSWJQLXRmRmFOczBoeTlrdjZyYWZNZnpBeXRWYjVqRWVWUzNaMmMwdkhPbFFybHRKdm1NUG94clpkX29IdlAyeUlZNXZJMERRNDU1STgwcGxZdjRud1VMNDdtNGx4U2NhMHlNRTdn?oc=5",
+    "samenvatting": "",
+    "datum": "2026-05-28T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Arjaan Kaas vertelt over de oorlog in Kwadendamme: 'Ze schoten de ene granaat na de andere'",
     "normalized": "arjaan kaas vertelt over de oorlog in kwadendamme ze schoten de ene granaat na de andere",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTUZqa2JGQ2pMY3dtNnFvaGRLczJyX2dsWTRLYS0wRi1mdXE3Vy16emxsWWtmV1NSdUNRQklfU3BzM0RzU2tGdTAtUDFwYllyQUtXZHF3WTg0cHRCUFF5d1U3dEstZHdLdmJXYlpBWU4tSEpXRzBoSXVRWWZ6TnJBVE5GbnVHanFHa0ZNWDBuX2daR0ZaN1VYMV9FZVZkTzF4Tm94WVJaVG1sc1hCMHhPV1EtaEQtRWZwYUk3My1FQnVkUmlMbHQ0VFJmVURlUQ?oc=5",
@@ -2949,9 +2940,27 @@
     "datum": "2026-05-11T21:57:48.000Z",
     "bron": "Google Nieuws",
     "foto": ""
+   },
+   {
+    "titel": "Trouwe bluesfan Joop (84) slaapt in tent van 60 jaar oud in Kwadendamme: 'Ik ga er altijd met open vizier in'",
+    "normalized": "trouwe bluesfan joop 84 slaapt in tent van 60 jaar oud in kwadendamme ik ga er altijd met open vizier in",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2w1RWFEUE1LSzlkaUZuWnJUeTlZYTRDVlh6SlRmVkg0akdtNVFka2c0ZFYwTy1FbVk1N05DYmdlRFhCc3NZbE9tWE53RlpTN2x6aXZtaWpCaThVSF9CeVNlTWJaa1dWdFhCSEdmOEFJbmR5ZlRnc050MF9mRXNrNVBpNmdGa2Y1bXNXSVFSa2dKT0VNQlVzMDMtM0JjZUdlaFhIRmhYX0ZBWWFNd3p0VGI2UkQ4ZHVYWFNhajg1V0YyRVpQQjY3WEpIYWlBd01iZmtpVkZKSFM?oc=5",
+    "samenvatting": "",
+    "datum": "2026-05-10T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
    }
   ],
   "roosendaal": [
+   {
+    "titel": "Jos (70) wilde eigenlijk een Kattenrug, maar deze oude Amazon won het toch",
+    "normalized": "jos 70 wilde eigenlijk een kattenrug maar deze oude amazon won het toch",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcUFXTmVyQzBnbXZNaVZ4bkxSeVdKTE1TOFY5U1V1NlhkMzRPeVFoMDgtN2s1ZHpLQlNPWGZ5OEl1V0tNSWpvN3RQajh4WVhZWFVMMXlsdzFWQjY4dFF1T2Q0VmIzWmgtc29XLXRuRnB6MEJaUEZENUUtWmo3a3U2RXFOdFhUUkMyTUtOUHZtMmMwd0lhb2E0TDlJSE0yN2xxUHpxellkcW5wYnN0b2VtUVhWTjhjbEk?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T12:00:41.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
    {
     "titel": "Ongeval met letsel op Nieuwe Markt in Roosendaal",
     "normalized": "ongeval met letsel op nieuwe markt in roosendaal",
@@ -3027,7 +3036,7 @@
    {
     "titel": "Ongeval met letsel op De Stok in Roosendaal",
     "normalized": "ongeval met letsel op de stok in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRXk0aFgtdllDbFhrVllRUkF3bTNDN1hTSHpsekV3ZnpKMEQtN3ZBX3M4SFZXTXJVZGpLNWdzS3U2bUlrTW1aUFlPZGlaTG1ROFdKT1BIYU01eTdTc003aHVBNWYwUUQ2QmNxcnhtcmZDelFrVXdMczJoMDQ3SXpmWTk0dXk3d3RZSjljUmIwYjZ5WGRsQkV2bA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXBmMEFCaVlzd01qSHRTVFZzSGdsVEg1VEVJRnM2OGVOM01sZUQ1MHR6RXJUaHFMQUU0ZHlIOWlpX210eXNDeGNuMVJMTC1aZ2YzZ3RXNWQ1Z1FwbkZGaWU3U3Buc1EtZXBRNlljVHdDQngxLWhET0w5eG9DZHR0MjdvT3JiZU1xSW5CMXRsWTcwMEZ4eWdyRlp3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T05:59:48.000Z",
     "bron": "Google Nieuws",
@@ -3039,6 +3048,15 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVTFONldReWlOZUl5UFk1NG92cTNOU29nSk4zLU45UXl2ZG9MZEFmN0pTX25SSkNyT3hvNnBUdlh4SERLeE1qdERSSF80dGNxSnNlMkpnYmU4MkxqSmhkeDFtSnh5SVpRaFlRdmFHaHRvNjdJblFBN2RVQ3dOUWItMmpLdFNqTy1NWGxlakd1MEVXSFBNQXU4ZWYyN3Y?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T05:02:18.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Blijf jij thuis als je ziek bent? Deze lezers niet, maar: ‘Ik vermijd zo veel mogelijk contact’",
+    "normalized": "blijf jij thuis als je ziek bent deze lezers niet maar ik vermijd zo veel mogelijk contact",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdUVvMXZTa3VuV0hWVnlUMXV1d3ZwdlMwb3NOYnpBZ0hibFNPS3JNM3RZaEZ4cnRVYUlBQ29Kc1BpNk8yV19BNkRRNFBYbGExNmNUcTM5Y2J2X0VkVGRpbWZBbDFHWTYtdktHblNLdmRHbkZGcEdJcTNSSUVySW5WNXN1N19tQXZzREFXSlF6UWpXV2VmX1Y2aWh5UHZINTZfcnZ5dzZxcWFLa1UxRmRJSWZLQVM0TVlsb3EySHBfMWZUaW44WWFtZFByX3RaX01kNFZ5UjBn?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T20:30:18.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3063,7 +3081,7 @@
    {
     "titel": "Mervo Sport sluit na vijftig jaar, maar is níet failliet: dit is de reden",
     "normalized": "mervo sport sluit na vijftig jaar maar is niet failliet dit is de reden",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3IxR2FfMGNGb19rLUgzV1hzUW9TU2FDSzJsb2R0Ykl5akNNcnFzcVVnUkh5SmtsM2NWazJBb1VISWszcG12VGt2cHUwYkxpWEhiZUtRRzVmSmlJZVdCdjlmcFdFRnZJcHB5a1dYdUxCV3Fpa0pUMjJQYTZmZTNhQW9PZlBDOFBtcy1lTHA0NENWbjRBT2JsRmdIU2RqanE0VHlLS1Z4RlF3M3N0TmNr?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcjc4SHc3TzY1VTExaFdScGJUZW1WVHBwTWwxOHE1MnY5cGFYOV9rdnE0XzRrM09OeDVnZ3V3ZG9IdEtqT0lTTjFKOXVGTnQ5SmRXLWJ6X0RpbXRhaXg3NS00MnNwMzIxUzdpUG51cE9QQkhqVzZibERiTXdFUU9EbDZRRDZPblFJOFFOVHBObndMZHB5X3JSd1NnejZ5QW56TjlOLXJEMDZkc1hrb3NlTVNGZWc1Z2M?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T16:04:00.000Z",
     "bron": "Google Nieuws",
@@ -3198,27 +3216,9 @@
    {
     "titel": "Voertuigbrand op President Kennedylaan in Roosendaal",
     "normalized": "voertuigbrand op president kennedylaan in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWk0QVRMWHhOdWxQYWpCZFpaazUxeEFzbXRiTlFRY3JkYU9sT0ZyTzl1ZXlHYnpyVEdTWG5zaXR3ZTNvd1FDazl2VmtRa2dpenVxbndVZWRpcTExdFZfcjhKZnkwWlE2eHR3M3BFVHFWUTlZTE9wbVhpQ284MzdhaEV4R0Y5UmtUX0hlcUVvWWJERGlCazc2bkpvOExDamJmTlluYUVkUXR4Vk5C?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRXNtbTBDSHhtaEhnQ2FmQ0NhRW5zcFN2NUVnQTB0UHNhR1poWEVxc3BEMkcxWmEwb09HRENxSWVCeVFUNzQzeDhqa1RlZ2NCckZaaGdLWjBPcDcwcE5LR2VnWEtIQlNhM0h3VnJkbHhxc2tDeS14dmRtMXpZWXhrZ2lxRk1TTUFEWWFGclRQSDNIdURWUkZ5d2J5aWZtZklVYWZKVA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T03:20:20.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Terugblik op 2026: Sneeuw, carnaval, stemmen en eervol bezoek",
-    "normalized": "terugblik op 2026 sneeuw carnaval stemmen en eervol bezoek",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSGtBM182ekZUVGl4b2NtaHR2TThZQUgwaE1VNW9Nek1pSW5vaExiN0U1SjZGMnhvcDZXaWROUVRYYS1wUHhXTmFkQmR3Z29JaDdfNEFPbkk5V1RIZm9KUmpqWHVWOVZ4eF9vZkdOYXN4SDRYVFdnWHVuSjMtV1pSeWVzVWtfQzVhS09qeUFuSWg3OU8wZkFraWI4MUpSTmp5Z2Y5b1hMUQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-28T17:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Kruispunt Heikantlaan-Epicealaan in Essen ruim twee weken afgesloten voor rioleringswerken",
-    "normalized": "kruispunt heikantlaan epicealaan in essen ruim twee weken afgesloten voor rioleringswerken",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQlNZbmhDblFSazF4T19xZFlqNUFCUDRrTWcwdEhSdXBsZHV0UkdlUk50VnRBR1BZSnhzdll5THhUNHRNSHhydmh4WnlsRUhlSjRlM1d3UUhMV3B6MmZVNklPems1TU9kaGV2a2d3NFBJcmhsUFhQNFR0eWZnMUJMN05KNzRiRnJ1ZXJuOU1MakVmVU80OGhjLVRRcER0aWFjbGVIclExT25kRnhQRGdrNldpZmtmeDROZkxFMm4ta01QSElwRk9PLQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-28T16:48:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
