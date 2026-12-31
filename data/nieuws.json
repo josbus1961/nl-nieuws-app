@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-30T23:50:14.535Z",
+ "gegenereerd": "2026-12-31T00:15:43.348Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Politie blijft illegaal vuurwerk vinden: 3000 kilo in Wateringen, bij Den Haag",
+    "normalized": "politie blijft illegaal vuurwerk vinden 3000 kilo in wateringen bij den haag",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5673349/politie-vindt-3000-kilo-illegaal-vuurwerk-wateringen",
+    "samenvatting": "De politie blijft in aanloop naar de jaarwisseling illegaal vuurwerk vinden. In Wateringen, bij Den Haag, werd gisteravond ruim 3000 kilo vuurwerk in beslag genomen. Het vuurwerk lag in een bedrijfspand en een 68-jarige man uit Den Haag is aangehouden.",
+    "datum": "2026-12-30T23:59:09.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/31/ANP-579781951.jpg?itok=jhT4OrZj&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
    {
     "titel": "Vreugdevuren Den Haag vervroegd aangestoken, ook vuurwerk al de lucht in",
     "normalized": "vreugdevuren den haag vervroegd aangestoken ook vuurwerk al de lucht in",
@@ -40,13 +49,13 @@
     "foto": "https://images.cdn.nos.nl/3/3/r/N/Z/m/C8PD2XLN7XSYJN7Q7DvDnpD1RdPHn3YbYz8ZTZD/61x19x1856x1044-1024x576.webp"
    },
    {
-    "titel": "Chinese advocaat met banden in Peking had seks met Amerikaanse diplomaten",
-    "normalized": "chinese advocaat met banden in peking had seks met amerikaanse diplomaten",
-    "link": "https://www.nu.nl/buitenland/6421418/chinese-advocaat-met-banden-in-peking-had-seks-met-amerikaanse-diplomaten.html",
+    "titel": "Chinese advocaat had seks met Amerikaanse diplomaten om hen onder druk te zetten",
+    "normalized": "chinese advocaat had seks met amerikaanse diplomaten om hen onder druk te zetten",
+    "link": "https://www.nu.nl/buitenland/6421418/chinese-advocaat-had-seks-met-amerikaanse-diplomaten-om-hen-onder-druk-te-zetten.html",
     "samenvatting": "Het Amerikaanse ministerie van Justitie doet onderzoek naar een voormalige medewerker van een groot Amerikaans advocatenkantoor. De Chinese advocaat zou seks hebben gehad met Amerikaanse diplomaten terwijl ze in contact stond met Chinese inlichtingendiensten.",
     "datum": "2026-12-30T22:03:22.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/goexnsyai5du_sqr256/1522/0/3825/3825/chinese-advocaat-met-banden-in-peking-had-seks-met-amerikaanse-diplomaten.jpg"
+    "foto": "https://images.nu.nl/m/goexnsyai5du_sqr256/1522/0/3825/3825/chinese-advocaat-had-seks-met-amerikaanse-diplomaten-om-hen-onder-druk-te-zetten.jpg"
    },
    {
     "titel": "Clint Eastwood stierf natuurlijke dood",
@@ -263,15 +272,6 @@
     "datum": "2026-12-30T20:13:49.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP301226154-1.jpg?itok=8XOiYViC&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Fajah Lourens voor de tweede keer oma geworden: dochter bevallen van meisje",
-    "normalized": "fajah lourens voor de tweede keer oma geworden dochter bevallen van meisje",
-    "link": "https://www.rtl.nl/boulevard/artikel/5673327/fajah-lourens-opnieuw-oma-geworden",
-    "samenvatting": "Fajah Lourens (45) heeft een bijzondere kerst achter de rug. Haar dochter Irem (27) is onlangs bevallen van haar tweede kind. Daarmee is de actrice en fitnessondernemer opnieuw oma geworden van een meisje.",
-    "datum": "2026-12-30T20:10:39.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/11/20/ANP-574650868%20%281%29.jpg?itok=tttcVY5T&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1998&amp;cropHeight=1124&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
@@ -557,13 +557,13 @@
     "foto": "https://images.cdn.nos.nl/3/3/r/N/Z/m/C8PD2XLN7XSYJN7Q7DvDnpD1RdPHn3YbYz8ZTZD/61x19x1856x1044-1024x576.webp"
    },
    {
-    "titel": "Chinese advocaat met banden in Peking had seks met Amerikaanse diplomaten",
-    "normalized": "chinese advocaat met banden in peking had seks met amerikaanse diplomaten",
-    "link": "https://www.nu.nl/buitenland/6421418/chinese-advocaat-met-banden-in-peking-had-seks-met-amerikaanse-diplomaten.html",
+    "titel": "Chinese advocaat had seks met Amerikaanse diplomaten om hen onder druk te zetten",
+    "normalized": "chinese advocaat had seks met amerikaanse diplomaten om hen onder druk te zetten",
+    "link": "https://www.nu.nl/buitenland/6421418/chinese-advocaat-had-seks-met-amerikaanse-diplomaten-om-hen-onder-druk-te-zetten.html",
     "samenvatting": "Het Amerikaanse ministerie van Justitie doet onderzoek naar een voormalige medewerker van een groot Amerikaans advocatenkantoor. De Chinese advocaat zou seks hebben gehad met Amerikaanse diplomaten terwijl ze in contact stond met Chinese inlichtingendiensten.",
     "datum": "2026-12-30T22:03:22.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/goexnsyai5du_sqr256/1522/0/3825/3825/chinese-advocaat-met-banden-in-peking-had-seks-met-amerikaanse-diplomaten.jpg"
+    "foto": "https://images.nu.nl/m/goexnsyai5du_sqr256/1522/0/3825/3825/chinese-advocaat-had-seks-met-amerikaanse-diplomaten-om-hen-onder-druk-te-zetten.jpg"
    },
    {
     "titel": "Nieuw bestand tussen Rusland en Oekraïne ingegaan, na dag vol wapengekletter",
@@ -1002,13 +1002,13 @@
   ],
   "economie": [
    {
-    "titel": "Anthropic ontzegt medewerkers Musk toegang tot Claude omdat ze Grok trainen",
-    "normalized": "anthropic ontzegt medewerkers musk toegang tot claude omdat ze grok trainen",
-    "link": "https://www.nu.nl/tech/6421410/anthropic-ontzegt-medewerkers-musk-toegang-tot-claude-omdat-ze-grok-trainen.html",
-    "samenvatting": "Anthropic heeft medewerkers van SpaceX en Tesla de toegang tot zijn AI-modellen ontzegd, meldt The New York Times woensdagavond. Medewerkers van SpaceX zouden stiekem de AI-modellen van Anthropic gebruiken om Elon Musks chatbot Grok te trainen.",
+    "titel": "Anthropic weert SpaceX- en Tesla-personeel van AI-model omdat Grok meekijkt",
+    "normalized": "anthropic weert spacex en tesla personeel van ai model omdat grok meekijkt",
+    "link": "https://www.nu.nl/tech/6421410/anthropic-weert-spacex-en-tesla-personeel-van-ai-model-omdat-grok-meekijkt.html",
+    "samenvatting": "Anthropic heeft medewerkers van SpaceX en Tesla de toegang tot zijn AI-modellen ontzegd, meldt The New York Times woensdagavond. Volgens de krant gebruiken medewerkers van SpaceX stiekem de AI-modellen van Anthropic om hun eigen chatbot, Grok, te trainen.",
     "datum": "2026-12-30T20:05:56.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/5zoxkxvag5eu_sqr256/1607/0/3667/3667/anthropic-ontzegt-medewerkers-musk-toegang-tot-claude-omdat-ze-grok-trainen.jpg"
+    "foto": "https://images.nu.nl/m/5zoxkxvag5eu_sqr256/1607/0/3667/3667/anthropic-weert-spacex-en-tesla-personeel-van-ai-model-omdat-grok-meekijkt.jpg"
    },
    {
     "titel": "De euro is 25 jaar: stormen doorstaan, maar nieuwe uitdagingen in zicht",
@@ -1982,15 +1982,6 @@
     "foto": ""
    },
    {
-    "titel": "Het was de week van Heather en Ruth: ‘Gelukkig bestaan er nog steeds lieve mensen met een groot hart’",
-    "normalized": "het was de week van heather en ruth gelukkig bestaan er nog steeds lieve mensen met een groot hart",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWjMycDUtdUdqU3hzNFJ5ZGpSNkp0dUhBUVUyUWlaY0hvbllLNEpTbHAwaEJoZWptNkRnR25PVU5xLVpqX2psZVpvMWNXY2otbTJsSTkwR1ZuRGJobjdzb2dCU0NZX0d4b0dUWmF4T045bFhEY3h1QVRQODFNYWw2ZG9YalhVWnRkMnVQRVNmaVB3Nzdfd3I2ODkteVl0ZnJldElvNzU5MVY3aW1fOTczOEcxWGFjRzhabFBRVjhKWkZGeHJ5YjAxNFJyUzREaFE1enMw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-30T18:00:10.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Werd hier soms het spektakelstuk van Heather uit Heel Holland Bakt verkocht?",
     "normalized": "werd hier soms het spektakelstuk van heather uit heel holland bakt verkocht",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMEJEbkd2ZVVHYzl2TExoRzZnUWFYMWREVU5iZ3NjeUFWMFNOVGtIc0psYVVKTG05R3JKUTJQOHlRdzlYWFBoVlRLWG5NZTRyWVVpZzFTMkhoZzNLME5zejZpMlBDS3M2R193ODRUZHJXZ01uaVlSVVVGaEhTU2t2OG9qNGswdmtUVGRIQ1ZhMWEwM0J1UmdFTTBiQWN2R1prcGZWaHlWbENmdkJKUFNGSVJHNk4?oc=5",
@@ -2086,6 +2077,15 @@
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTlZSU3o4S3JGdmJvUVJNTi1YVUVZS2V6Q0tiLThUMG5XSzR6bWtDcXplS2xpSFdWbm92MWE1d0R6SC1EZVZ6VUxqdklqVjVoZGJ0RTVJaWNMdGVJMkRKTkVZWjJ4VXh2S3dkQzdyV3MtSmllVk5FVThDVWVmdzFPdF9tRnF1d09IcE9raEEzLW1DUy0xa2x4RThZVU1rSGREUDYyV1RkdTJxY0cyLTVUSlVwZXJCc0pGNTV3eFFjLXNyZkllTFk5R2FkcFAtemI2NlUzWEZGRTZ2UQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T11:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Zegt u 't Maar - Omroep Zeeland",
+    "normalized": "zegt u t maar omroep zeeland",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qRFp6NWcyQWhKLXNBUGdqdzBnWjRnc2xaRWRrVHAyWk1kRldOaTRaRHVWOFhkVVhaVnZIc2N2MlNtSkNzSmsyd1FsZVBuUmpFS2ZiM3JTQ2NzT0c1MmFnRy16RlMtc2I1RnVVYmEzSHZFM3BuS005bQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T10:52:58.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2953,11 +2953,11 @@
   ],
   "roosendaal": [
    {
-    "titel": "Statbel bevraagt Essense gezinnen over hun inkomen en levensomstandigheden",
-    "normalized": "statbel bevraagt essense gezinnen over hun inkomen en levensomstandigheden",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM1VmWWxrajFzQVlKb3hvV190cjRjNW5tSE9sd1FUMmZFMG1HV0o3MVpZR3E3UlJScVNhMTVYU3Z2dVVuYWs4RGFiSFVhTVU1Vkd0SnVMNzlLd1Q1cHNRbHFKeFQ4VHhwOUlJVDlYblpIbG5RX0xFU204MTdTdll1bGE1SDhoRWZWLXNWM1JvNnpleWd6Q2lMMUFKVWt2aDhfVXV4a2F6NXMwUmdYRk4yTTB6T2c?oc=5",
+    "titel": "Speurtocht in de bieb | Jij &amp; Ik",
+    "normalized": "speurtocht in de bieb jij amp ik",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd3J4djlMNl9kNHFmZjhqR2w0cFVlYWhMWW1RaGpGeWFzVmhZbWU3UWUycW5OZG5PUHlsVy1uU1NKNmZFZ3p3ZG5kazVSUGhlcGJ2REpOVFJKOF9OeTJ3QXFBOWV1TXZVWU5GQXpvbGw3VkRpYWpwMDJTZnJoX0N3Zm1PSDE5aFV1b3NzSmxnaGt2MmJ0RkRF?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-30T18:02:38.000Z",
+    "datum": "2026-12-31T00:00:38.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3000,7 +3000,7 @@
    {
     "titel": "‘Direct bij aankomst van de eerste huurder’ was er overlast bij deze illegaal verhuurde woning in Roosendaal: ‘Geur misselijkmakend’",
     "normalized": "direct bij aankomst van de eerste huurder was er overlast bij deze illegaal verhuurde woning in roosendaal geur misselijkmakend",
-    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxObm5pOE5VTnF0eEtPQUNGMmFoRnVqMmlNc2hWZWdIR053U1JvQWpqMGZZbWFiRUJyZmpSSmlVYXNXY0YyWGFuakZpMEVldkZaVi1XOGNKVGxQdTBpYk1fZjdCc21PbGpqeS1OQ1VzNHNKZ0JkaFJaM3V2MDBTWk1feUhpU3RSblpFSWdIaDJNSVpTT1RHaUVHYWJlMl9fenNzZEJrSXFWX3lwNTNtVmljNVowUjg3TmMxd3p0b2Q1M3Q4dlIzMXNNdkFmVjdXVnNSNmVZZGxaTWhCTmhraFcxNGJEUlNDU3Z6ZzM3ejllNWR1cWp2MFdYU25TeVR2cXA3TXkw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOWJzMDR2dm5VNG14aGR0S2NmRmNtY0xpbm1Pb3A3cndyUG5qWF9CZ2FkR09zWkpTLV9MWmtTMkc5SnpQdGZ2eVAwYkxvQUJ4aDJiaDI5RG5sNkJ4M0NLTW54alFzenlQYnk0NzZMQTQ4dWpHa3VQZXkwdldrQ25TV1RMd0dGOHEzVVA2RTZJUng4NUZqQmZnWVJXSzJRbDhJdzJMd3dBdlZmRXB4OVU0SDExR1NxVG1mdWcyb2hWSk9EWWRRY3I3dTExNVBnYjM5REE3UG4ySjFMZURHcHE4WEcxRjFGMmQ5SkkwUjdVMDB3c2xRNjAxMDJ3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T17:02:30.000Z",
     "bron": "Google Nieuws",
@@ -3133,15 +3133,6 @@
     "foto": ""
    },
    {
-    "titel": "MijnRoosendaal vernieuwd: zaken regelen moet makkelijker gaan",
-    "normalized": "mijnroosendaal vernieuwd zaken regelen moet makkelijker gaan",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaTZzM2JlWUROVjU0LVB0REhjWVQ5RngyQnRlZXd2WGl4WGxEZFprdDMyS0hOY0RxT0JtcWRXbGgtUXZpaXlsMkxjZmJyMW5TaXEwd1A3VXVlREZzMFBPTVRLTGZvbHdFUWJweXZ5ckFIckF1Vm9iaHpjV1RhZ2dabGEyZ2lxSmdzc25VNnNzNHVUWjBYZllrdFUwX1p0bUpmV0lnQV9ZOA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T14:43:09.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "René Jaspers wint de Kerstverschieting 2026",
     "normalized": "rene jaspers wint de kerstverschieting 2026",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONzYwMmsyT2xZV0t5eHNxTUZJVjMzQVBJOENqUWZ4Tnh3Z3h1LUdPb0VCZm9WN0c1cWFXekpMczBxNHdzMUpDSXRhUkk0TXY2RmFIUjBRN29yMDVMWjFJVzMtOTZiS2I4QWwteGVhV2t2UFROcUdOMGJ2d3VJUXFHbFMySUpwNDVzSkEwRUhzbFV1Znd0Y2hWNmxzVQ?oc=5",
@@ -3156,15 +3147,6 @@
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZU1iczJ1aGNvcXI2c3lKeDZSMk1hOHUweFNaZWIwUTdhaF8zUmtlZDB2dkZKUi00ZFdhb2d6cXRxVU5ubHkzTTZlemhObFZMOEhzN0lpLVFsUU5TTVdVT0g1MDFJWUVYd0dKUkd6dDEwc0VqcE9WY28xZUlGSk1XcWVoNW1TLVJIbkFHQ2w2Z0lxaXM0ZHNRVlQtYlNjczFfMHkyQ1laZEIwQ29EYmpLc1B3WU9KYV9ZQ3B2aXI0M01xUnF5WkswcVRuSy0?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T11:30:17.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Braziliaanse dans, muziek en vechtsport nemen Essense spiegeltent over",
-    "normalized": "braziliaanse dans muziek en vechtsport nemen essense spiegeltent over",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSUZPVUtGenZSNlhxSjNBOVVJV2ZhUDMxQjJMQUFWNlhla3dqVDgtVjJ5RVBmdHJKMVhBcjZ5c1d5MUVEUExCbXFhWmVncHR1X0tZVF93THN5cXo5SjcwQ01uVjBqRjFIdnNzbjZNeFZfRW45RFZyb0xmaGdJcWlma25QTzVfdGhqeUR4bDUzMzdMblhfMW1lckVuTUhfMGpqek1YMTdwSlZqM2ZoWWplb1lVZEc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T11:28:19.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3219,6 +3201,24 @@
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaWdUUGNhWUgwRUVKeTExbW1rOUE2bkdrOGh5bjkxRlZ3d0Q0YjczS2dxbVpfTk5ydW9WQlhDZUVlMTdabmhVcktxSGZyUUJud2dvaDRYYXNCQzFWWmN2c0U0bjZxVHNTTHFNak1NWG5aNUxIN0lqSjVyc0NWQVM3WnF6NmpaMVhQVExjb0hZUGR4T2tPeFphR3pYWm51LU5TclBlcnN6aGRsLXV4M2ZCd0pCc3RIcG5BS0dvSFNsRlBDd0d6TlBwMG5qRTNwY0kwb3hNdW9aTQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T09:26:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Kom naar balletvoorstelling 'Het Zwanenmeer' in Roosendaal",
+    "normalized": "kom naar balletvoorstelling het zwanenmeer in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXdGLUhQSlZUQWgzMnNWelNGWGlRcHI0XzRzX1YxNjkyV0phY0haZHdVeUczVGhWaDEteXJRMXh3emRqTHZUZm4tN1pTZHgybXlPNGZsOUJpRExGd2FNNHh3R3c5VXE1RWJyWlQ4b0wwSGxQVGdfeUg3d0hMWC1iVllUNm5vOTBpb0ZjSVY1WHp2VnhOV2xrZXJSTQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T08:24:30.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Aangepaste openingstijden en afvalinzameling rond de jaarwisseling",
+    "normalized": "aangepaste openingstijden en afvalinzameling rond de jaarwisseling",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOW5IRHQ1X20yVzhUMmNoUTdXN3I5d2U1WGsxdWNZR1ZBem1sTG8zcHFybEFtNGhyb3BJbFA4XzJtN1UzQ0xBWEUtNkdkS0VIZkdxWm1VYzVWa2k5Rm9DRVYzbVVBYklpSUJSY1BFX21HMzNGbzBwRlU4QmNVVkJrWkN5LXlsZlJBZnF6NTUtTldjdjFEQVZkVGUzWXRSQ3FQcTluVmpPMjNlNXlXWnlOLTJFU3M3b29ZUXdz?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T08:13:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
