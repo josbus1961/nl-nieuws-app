@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-31T07:04:38.176Z",
+ "gegenereerd": "2026-12-31T07:30:04.021Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Deze mensen stonden al om 6 uur in de rij voor oliebollen",
+    "normalized": "deze mensen stonden al om 6 uur in de rij voor oliebollen",
+    "link": "https://www.rtl.nl/nieuws/binnenland/video/d68caaa4-18b5-4dd5-8972-76d2631aa67c/deze-mensen-stonden-al-om-6-uur-de-rij",
+    "samenvatting": "Al om 3 uur 's nachts stonden bij deze Rotterdamse oliebollenkraam de mensen in de rij om de beste oliebollen in huis te halen voor de jaarwisseling.",
+    "datum": "2026-12-31T07:14:59.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=d68caaa4-18b5-4dd5-8972-76d2631aa67c"
+   },
+   {
+    "titel": "John Legend diepbedroefd door overlijden vader",
+    "normalized": "john legend diepbedroefd door overlijden vader",
+    "link": "https://www.rtl.nl/boulevard/artikel/5673373/john-legend-diepbedroefd-door-overlijden-vader",
+    "samenvatting": "John Legend is diepbedroefd door het overlijden van zijn vader Ronald Lamar Stephens. \"Ik kan me niet herinneren dat ik ooit zoveel heb gehuild in mijn leven\", schrijft Legend op Instagram.",
+    "datum": "2026-12-31T07:13:22.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP311226049-1.jpg?itok=nHHPgzH-&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Ellemieke Vermolen maakt korte metten met kritiek op haar 'botoxhoofd'",
     "normalized": "ellemieke vermolen maakt korte metten met kritiek op haar botoxhoofd",
@@ -13,10 +31,10 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/30/Ellemieke%20Vermolen%20.jpg?itok=Xa6mmDb2&amp;offsetX=0&amp;offsetY=23&amp;cropWidth=1198&amp;cropHeight=674&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    },
    {
-    "titel": "ASN Bank: tijdelijk geen nieuwe rekening of verzekering om cybercriminaliteit",
-    "normalized": "asn bank tijdelijk geen nieuwe rekening of verzekering om cybercriminaliteit",
+    "titel": "Tijdelijk geen nieuwe rekening, verzekering bij ASN Bank om cybercriminaliteit",
+    "normalized": "tijdelijk geen nieuwe rekening verzekering bij asn bank om cybercriminaliteit",
     "link": "https://nos.nl/l/2645947",
-    "samenvatting": "Het is voorlopig niet mogelijk om nieuwe rekeningen of verzekeringen af te sluiten bij ASN Bank. De bank spreekt van preventieve maatregelen vanwege \"aanhoudende dreiging van cybercriminaliteit\". Klanten kunnen wel gebruik blijven maken van bestaande rekeningen en bijvoorbeeld geld overmaken. Het is",
+    "samenvatting": "Het is voorlopig niet mogelijk om nieuwe rekeningen of verzekeringen af te sluiten bij ASN Bank. De bank spreekt van preventieve maatregelen vanwege \"aanhoudende dreiging van cybercriminaliteit\". Klanten kunnen wel gebruik blijven maken van bestaande rekeningen. Geld overmaken blijft volgens de bank",
     "datum": "2026-12-31T06:55:31.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/A/h/t/1/F/mn73Gmx6ykX7uS9UmF9c4XWRSpB4wjykxESNYRz/329x304x3344x1881-1024x576.webp"
@@ -52,7 +70,7 @@
     "titel": "Dode bij steekpartij in Overijssels Vollenhove, twee verdachten aangehouden",
     "normalized": "dode bij steekpartij in overijssels vollenhove twee verdachten aangehouden",
     "link": "https://www.nu.nl/binnenland/6421426/dode-bij-steekpartij-in-overijssels-vollenhove-twee-verdachten-aangehouden.html",
-    "samenvatting": "Bij een steekpartij in het Overijsselse Vollenhove is donderdagavond een persoon om het leven gekomen. De politie heeft twee verdachten aangehouden. Een van hen raakte bij het incident gewond en is naar het ziekenhuis gebracht. De andere is naar het politiebureau gebracht.",
+    "samenvatting": "Bij een steekpartij in het Overijsselse Vollenhove is in de nacht van woensdag op donderdag een persoon om het leven gekomen. De politie heeft twee verdachten aangehouden. Een van hen raakte bij het incident gewond en is naar het ziekenhuis gebracht.",
     "datum": "2026-12-31T06:34:33.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/cjixbusacqy8_sqr256/646/0/1777/1777/dode-bij-steekpartij-in-overijssels-vollenhove-twee-verdachten-aangehouden.jpg"
@@ -67,13 +85,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/31/GettyImages-2311574797.jpg?itok=PksYpW_j&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Fiasco voor Nederland op WK darts: 'Terwijl het historisch goed gaat'",
-    "normalized": "fiasco voor nederland op wk darts terwijl het historisch goed gaat",
-    "link": "https://www.nu.nl/darts/6421382/fiasco-voor-nederland-op-wk-darts-terwijl-het-historisch-goed-gaat.html",
+    "titel": "Deceptie voor Nederland op WK darts: 'Eigenlijk is alles verkeerd gevallen'",
+    "normalized": "deceptie voor nederland op wk darts eigenlijk is alles verkeerd gevallen",
+    "link": "https://www.nu.nl/darts/6421382/deceptie-voor-nederland-op-wk-darts-eigenlijk-is-alles-verkeerd-gevallen.html",
     "samenvatting": "Door de uitschakeling van Jermaine Wattimena zijn alle Nederlanders al voor de kwartfinales klaar op het WK darts. Dat is pijnlijk, zeker omdat het in de breedte \"historisch goed\" gaat met het Nederlandse darts. \"Zorgen zijn totaal niet nodig.\"",
     "datum": "2026-12-31T06:18:43.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/yrlx8fvaig27_sqr256/983/0/3151/3151/fiasco-voor-nederland-op-wk-darts-terwijl-het-historisch-goed-gaat.jpg"
+    "foto": "https://images.nu.nl/m/yrlx8fvaig27_sqr256/983/0/3151/3151/deceptie-voor-nederland-op-wk-darts-eigenlijk-is-alles-verkeerd-gevallen.jpg"
    },
    {
     "titel": "23 doden en 25 gewonden nadat toeristenbus van klif is gestort in Turkije",
@@ -142,7 +160,7 @@
     "titel": "Grote brand in oude binnenstad Harderwijk, niemand gewond",
     "normalized": "grote brand in oude binnenstad harderwijk niemand gewond",
     "link": "https://nos.nl/l/2645940",
-    "samenvatting": "In de middeleeuwse binnenstad van Harderwijk heeft vanochtend urenlang een grote brand gewoed. 25 mensen moesten volgens de veiligheidsregio hun huis moeten verlaten. Zij worden elders opgevangen. Niemand raakte gewond. De brandweer werd net voor 05.30 uur gealarmeerd. De brand ontstond in een wonin",
+    "samenvatting": "In de middeleeuwse binnenstad van Harderwijk heeft vanochtend urenlang een grote brand gewoed. 25 mensen moesten volgens de veiligheidsregio hun huis verlaten. Zij worden elders opgevangen. Niemand raakte gewond. De brandweer werd net voor 05.30 uur gealarmeerd. De brand ontstond in een woning boven",
     "datum": "2026-12-31T05:52:38.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/B/3/u/R/w/tiNKveGywrhbYvrNvkPtQZoGjwUVpKej8vNtpqE/0x98x1104x621-1024x576.webp"
@@ -247,31 +265,13 @@
     "foto": "https://images.cdn.nos.nl/7/4/8/f/z/H/N1FBAAfUJDLSBHHBQeEJs1eGcd988d4oo9nE8ft/218x340x3376x1899-1024x576.webp"
    },
    {
-    "titel": "Amanda Seyfried sloeg terugkeer in vervolg op Mamma Mia bijna af",
-    "normalized": "amanda seyfried sloeg terugkeer in vervolg op mamma mia bijna af",
+    "titel": "Amanda Seyfried twijfelde na bevalling over Mamma Mia-vervolg",
+    "normalized": "amanda seyfried twijfelde na bevalling over mamma mia vervolg",
     "link": "https://www.rtl.nl/boulevard/artikel/5673352/amanda-seyfried-sloeg-terugkeer-vervolg-op-mamma-mia-bijna-af",
-    "samenvatting": "Amanda Seyfried had bijna niet opnieuw meegespeeld in het vervolg op de film Mamma Mia! uit 2018. De actrice was net bevallen toen de film Mamma Mia: Here We Go Again! groen licht had gekregen, vertelt ze in gesprek met Harper's Bazaar. Seyfried speelde in Mamma Mia! uit 2008 ook al de rol van Sophi",
+    "samenvatting": "Amanda Seyfried (41) had bijna niet opnieuw meegespeeld in het vervolg op de film 'Mamma Mia!' uit 2018. De actrice was net bevallen toen de film 'Mamma Mia: Here We Go Again!' groen licht had gekregen, vertelt ze in gesprek met Harper's Bazaar. Amanda speelde in 'Mamma Mia!' uit 2008 ook al de rol ",
     "datum": "2026-12-31T02:34:00.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP301226165-1.jpg?itok=BMJBRQ7K&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Politie vindt ruim 3000 kilo sier- en knalvuurwerk, 68-jarige man aangehouden",
-    "normalized": "politie vindt ruim 3000 kilo sier en knalvuurwerk 68 jarige man aangehouden",
-    "link": "https://nos.nl/l/2645933",
-    "samenvatting": "De politie heeft ruim 3000 kilo vuurwerk gevonden in een bedrijfspand in Wateringen. Een 68-jarige man uit Den Haag is aangehouden voor het bezitten en verhandelen van illegaal vuurwerk. In het pand werden onder meer siervuurwerk en F3-vuurwerk aangetroffen, meldt de politie. Dat is middelzwaar vuur",
-    "datum": "2026-12-31T02:16:17.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/H/S/X/6/e/Jjb35sBPJs9ri6EjTqk5vkiGDVmpWx6jNG6y4Kb/0x0x800x450-800x450.webp"
-   },
-   {
-    "titel": "Politie blijft illegaal vuurwerk vinden: 3000 kilo in Wateringen, bij Den Haag",
-    "normalized": "politie blijft illegaal vuurwerk vinden 3000 kilo in wateringen bij den haag",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5673349/politie-vindt-3000-kilo-illegaal-vuurwerk-wateringen",
-    "samenvatting": "De politie blijft in aanloop naar de jaarwisseling illegaal vuurwerk vinden. In Wateringen, bij Den Haag, werd gisteravond ruim 3000 kilo vuurwerk in beslag genomen. Het vuurwerk lag in een bedrijfspand en een 68-jarige man uit Den Haag is aangehouden.",
-    "datum": "2026-12-30T23:59:09.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/31/ANP-579781951.jpg?itok=jhT4OrZj&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2025/03/21/GettyImages-2203628304%20%281%29.jpg?itok=fw4yQ23h&amp;offsetX=40&amp;offsetY=0&amp;cropWidth=1923&amp;cropHeight=1082&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
@@ -1002,10 +1002,28 @@
   ],
   "economie": [
    {
-    "titel": "ASN Bank: tijdelijk geen nieuwe rekening of verzekering om cybercriminaliteit",
-    "normalized": "asn bank tijdelijk geen nieuwe rekening of verzekering om cybercriminaliteit",
+    "titel": "Trump verlengt verbod op Chinese auto's in VS tot 2042",
+    "normalized": "trump verlengt verbod op chinese auto s in vs tot 2042",
+    "link": "https://www.nu.nl/economie/6421430/trump-verlengt-verbod-op-chinese-autos-in-vs-tot-2042.html",
+    "samenvatting": "President Donald Trump heeft wetgeving ondertekend die Chinese auto's tot ten minste 2042 verbiedt in de Verenigde Staten. Dat heeft een functionaris van het Witte Huis aan persbureau Reuters laten weten. Auto's uit China waren vanwege eerdere wetgeving al niet meer te",
+    "datum": "2026-12-31T07:25:09.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/afuxgosa240b_sqr256/0/0/767/767/trump-verlengt-verbod-op-chinese-autos-in-vs-tot-2042.jpg"
+   },
+   {
+    "titel": "ASN Bank legt openen van nieuwe rekeningen stil wegens cyberdreiging",
+    "normalized": "asn bank legt openen van nieuwe rekeningen stil wegens cyberdreiging",
+    "link": "https://www.nu.nl/economie/6421433/asn-bank-legt-openen-van-nieuwe-rekeningen-stil-wegens-cyberdreiging.html",
+    "samenvatting": "Nieuwe klanten kunnen tijdelijk geen nieuwe betaal- of spaarrekening openen bij ASN Bank. Daarnaast kunnen ook geen verzekeringen worden afgesloten. De bank neemt de maatregel uit voorzorg door de dreiging van cyberaanvallen.",
+    "datum": "2026-12-31T07:18:50.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/fjnxr09amtsi_sqr256/1149/0/4000/4000/asn-bank-legt-openen-van-nieuwe-rekeningen-stil-wegens-cyberdreiging.jpg"
+   },
+   {
+    "titel": "Tijdelijk geen nieuwe rekening, verzekering bij ASN Bank om cybercriminaliteit",
+    "normalized": "tijdelijk geen nieuwe rekening verzekering bij asn bank om cybercriminaliteit",
     "link": "https://nos.nl/l/2645947",
-    "samenvatting": "Het is voorlopig niet mogelijk om nieuwe rekeningen of verzekeringen af te sluiten bij ASN Bank. De bank spreekt van preventieve maatregelen vanwege \"aanhoudende dreiging van cybercriminaliteit\". Klanten kunnen wel gebruik blijven maken van bestaande rekeningen en bijvoorbeeld geld overmaken. Het is",
+    "samenvatting": "Het is voorlopig niet mogelijk om nieuwe rekeningen of verzekeringen af te sluiten bij ASN Bank. De bank spreekt van preventieve maatregelen vanwege \"aanhoudende dreiging van cybercriminaliteit\". Klanten kunnen wel gebruik blijven maken van bestaande rekeningen. Geld overmaken blijft volgens de bank",
     "datum": "2026-12-31T06:55:31.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/1/A/h/t/1/F/mn73Gmx6ykX7uS9UmF9c4XWRSpB4wjykxESNYRz/329x304x3344x1881-1024x576.webp"
@@ -1252,24 +1270,6 @@
     "datum": "2026-12-29T15:40:48.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/68kxwjfao1zl_sqr256/2409/0/5504/5504/zorgen-over-vaste-lasten-en-leefgeld-door-betalingsproblemen-bij-gemeenten.jpg"
-   },
-   {
-    "titel": "Verboden Meta-bril ook niet meer te koop bij Zalando en Marktplaats",
-    "normalized": "verboden meta bril ook niet meer te koop bij zalando en marktplaats",
-    "link": "https://www.nu.nl/economie/6421272/verboden-meta-bril-ook-niet-meer-te-koop-bij-zalando-en-marktplaats.html",
-    "samenvatting": "Zalando en Marktplaats stoppen met de verkoop van de Meta-bril. Advertenties voor de camerabrillen verdwijnen zowel uit de kledingwebshop als van het verkoopplatform. De ingreep volgt op een uitspraak van de rechtbank in Amsterdam, die de verkoop vorige week verbood.",
-    "datum": "2026-12-29T15:28:46.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/82jxp1fa9fwk_sqr256/2032/0/4335/4335/verboden-meta-bril-ook-niet-meer-te-koop-bij-zalando-en-marktplaats.jpg"
-   },
-   {
-    "titel": "Storing bij BNG Bank raakt ook woningcorporaties en armoedehulp",
-    "normalized": "storing bij bng bank raakt ook woningcorporaties en armoedehulp",
-    "link": "https://www.nu.nl/tech/6421264/storing-bij-bng-bank-raakt-ook-woningcorporaties-en-armoedehulp.html",
-    "samenvatting": "De gevolgen van de storing bij BNG Bank worden steeds duidelijker. Niet alleen gemeenten hebben problemen met betalingen, ook sommige woningcorporaties kunnen hun rekeningen niet voldoen. Daarnaast maken armoedehulporganisaties zich zorgen over mensen die afhankelijk zijn van uitkeringen en leefgeld",
-    "datum": "2026-12-29T13:58:32.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3rcxrw8arkrd_sqr256/1078/0/3998/3998/storing-bij-bng-bank-raakt-ook-woningcorporaties-en-armoedehulp.jpg"
    }
   ],
   "sport": [
@@ -1937,6 +1937,15 @@
     "foto": ""
    },
    {
+    "titel": "Stroopwafels bij Top 2000 ter ere van overleden Van der Graaf",
+    "normalized": "stroopwafels bij top 2000 ter ere van overleden van der graaf",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT1F0R2hENEV4NFlzSDQ0NTVFRWlMR19LXzh6aDIwTG1zb2MyQW5lZmVBODNnbDhEeGx6S1NVcDNKM2cyemI3bndDSU9RTjRRcVo2clBDeHYza3FwVkxzZWRKSzlvU09OZk1QZ1llTDlNelBUdFFvMGk0LUFHOTB0SDctbkZLdTE4THFGcGlzV2RUM1BxOUlQWkN3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T02:40:18.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Rijbewijs ingenomen na ongeluk waarbij auto op kop belandde",
     "normalized": "rijbewijs ingenomen na ongeluk waarbij auto op kop belandde",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2sxd2JOblRZUGdybU1nZzRnVUhmVVJJTVV0VWkwRDNfN0hmVkM4bXZmZ2EzbXNzdGMxdkVVakxncldBckZIZ1F1aHRDckhKOFhSLS13Z3NxNHhWdnBRSUdCeWpRY3FNRV9zWHI1UEMxQ1RzeDdWZDMxMkN4aXhuR1luRnA4XzFfNklfc0UzQ2M1VUZ6YmotSTB0NDUxbHc?oc=5",
@@ -1946,11 +1955,11 @@
     "foto": ""
    },
    {
-    "titel": "Nieuws Vrije Tijd en Recreatie over zeeland met kinderen op 31 december 2026",
-    "normalized": "nieuws vrije tijd en recreatie over zeeland met kinderen op 31 december 2026",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QVnR5STBmNmFKdVVfTGtaOVZEa3FYQkdkMWZSQXVWY1V2bXBoTGpuWjdQd3JLRXI4YkNLVUNrVDhLaHViUTBFWUpCTEtaMFlLdmxYTnhTa05WLUw5Sl95cWtFUVBTdlcxajhCaVF0YkFMQQ?oc=5",
+    "titel": "Brandweer blust brandende autoband op fietspad Westkapelle",
+    "normalized": "brandweer blust brandende autoband op fietspad westkapelle",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcFBHSndRYUtwM3N3SWlyZEJKMC1HT0NLZXRQcWt6QkhxOGxQWmJYb2pWT1hhZHFqOTBkeFljTUI1RzZHQXpOYU9Fa0tMSGhBdWIwU0FaVldPNmlTMVh6aFhkLThpZ2IxMjJRSDFUUTlSWUctQnhKVVUtRjFxeFJ1VDVkTjJ5Sm9qUUZZTk9hcTJYNmd2TlNuaUlUR0wydw?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-30T23:28:05.000Z",
+    "datum": "2026-12-30T23:15:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2020,7 +2029,7 @@
    {
     "titel": "Strandgangers in Nieuw-Zeeland verrast door orka's die heel dichtbij komen",
     "normalized": "strandgangers in nieuw zeeland verrast door orka s die heel dichtbij komen",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1JGQ1ZpbmlSSC1jU0NBV3BqejJ0eVg0NjRsVTFKUzNQYlhVMDU0bWV1dFZhZzBZT3dZSTJKc0VjOFhqY2Q1WHJVOW5VNW9WN2NfUVBqMlg1cmFBWGpIS0dpYlVYVGkxZGIyS1Y2Tk9ZQTlLbGZ2b3QzQTNTckMwLVM0bXVWR1NIN05SU1ZRZFFIN0hlVFBEb2doTHVFSXhLWksyV0hDemJQNFA5VVozN2RZOU9uSDZFdE9LTGlfVQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNckhZYUlweEZPZ2hVWnRhcVp4NzBfcUtjTU9wdzBIdzl4VVplM1BnVEFpQmM5a1Zvc21FY2FtSHhwdFIyblRtbkhWSWpfUGMtLVFMOHVUSlpIY2d2UFBIOVFiMk5OT1g1dWFOWUFIVlZGeV9QRmw1VUlxU1BkR0lWcktFTHcwdC0xVUZLNjUyOHlYcFVwbXp1RDhKbkZKYVdRQ3EyWk9selB3cmVKX2lHSEcwRXp0bW8?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T17:48:14.000Z",
     "bron": "Google Nieuws",
@@ -2038,7 +2047,7 @@
    {
     "titel": "Hondenpensions in Zeeland zitten vol: ‘Baasjes hebben nog weinig vertrouwen in een jaarwisseling zonder knallen’",
     "normalized": "hondenpensions in zeeland zitten vol baasjes hebben nog weinig vertrouwen in een jaarwisseling zonder knallen",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZHhvTlhTck05MDBldlFEWlZMakxHNHVyZXZNclRWLVhYdzlITXQ1VU5qcGpTM3Jyd2FnZldVV0FiTEVUNUNvNERhd3gzT3d3MVRNT3FZZWp0eGJhbmk2NVBSN09BNjE3SGpsTmgxbi1mdDRSNUtueGtRanNjekFXY2pUYkMtblNzQ1EwVDRyZmZENE5tUVdleWN0WUlvY0F1b0thNHFHZnhzVzAydHhoRGxadWtDQ2x3SlhERGxYRGZCV082alVWNWtZR3J1Y3dpQW9GZE4ySEplbHdCb0ZJ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONGNNWnVyYmFCbnA3UWZzYWE1ZTkzZnoybXFwYmM3SkVtVXUtZ0dxMHVXNFN0dl9sRlY2SUVHRjZGbFRyZlFaT0pzUGxBVm1UNnE0Rk1lX0gxTmJIbUFYaW1uNWk5bGlTVGFsZGdpN0RzV3BLaG1PazNhV2xfYUk4M0ZJYmJwS2xfczdxdWs1a3lTbTRsTzF1a295bEwxaUdDYlE4dlVCZ2xfZ0dhOVZwZU5oaElxTk11eXp2TzNwRngxTzU4N202X2I5MVQ2V3p6Rlg3M0xLQml0aE5VTGhYbXNBVDNnZEt5?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T17:00:29.000Z",
     "bron": "Google Nieuws",
@@ -2081,24 +2090,6 @@
     "foto": ""
    },
    {
-    "titel": "Ambachtscentrum is dolgelukkig met nieuwe plek in Kloetinge, maar de geveltjes keren niet terug",
-    "normalized": "ambachtscentrum is dolgelukkig met nieuwe plek in kloetinge maar de geveltjes keren niet terug",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb1cySnpGOHc1ckRyUzgyS2RRejVVZV8wTVloVUhYNWo2VmxhTlhYV19jR0MtUXNwQzBBZGcyaXp5akJYcGhOZFlHcmZ6SEowM3pCdGU3cmpJRlRCell2Rk5ZbVZJRTloWG04Y0d1Y0IzVkhWWnp4YUdpUnRGY3BkbjhlYkZpckttUHFFMDdQN3RxMVhER3NNM0FidWpxNzU1d1FYb0NRdnNmR0FwMGJLdkQwZ1hwMEMtYmY3cDBQd0ttdmFhQjRn?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-30T13:22:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Zegt u 't Maar - Omroep Zeeland",
-    "normalized": "zegt u t maar omroep zeeland",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qRFp6NWcyQWhKLXNBUGdqdzBnWjRnc2xaRWRrVHAyWk1kRldOaTRaRHVWOFhkVVhaVnZIc2N2MlNtSkNzSmsyd1FsZVBuUmpFS2ZiM3JTQ2NzT0c1MmFnRy16RlMtc2I1RnVVYmEzSHZFM3BuS005bQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-30T10:52:58.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Buurvrouw in Kortgene krijgt gelijk: rechter vernietigt gemeentelijke vergunning voor verbouwing",
     "normalized": "buurvrouw in kortgene krijgt gelijk rechter vernietigt gemeentelijke vergunning voor verbouwing",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU09uYmVwNllNLW5BbGJLVFVfRW5PTVRMNzBkeFZGSlRKM2s5Zk5UcEdLS2todFU0eTB0NkI4c0JzYkZGUm1MWEZNVmgyT0ZDTWNRTllhazBqdmRSUGJwWWpKbEo2ZlB0aUVJcXVaenhMYU10MmVpQ0VFeGlEb0h2ZElTTDVhTzJZUlZlbXlBb3hqSlYwNGdZdjc3eV9uLU9wcmY5SnRRM2gwZmVsakRRVE1CNm91UEF0UGQ5TVJYRER3LXNYaUtvQ0lURVlORjhncEM5X21B?oc=5",
@@ -2108,11 +2099,38 @@
     "foto": ""
    },
    {
+    "titel": "Straks staan hier 5000 auto’s: provincie legt tijdelijke parkeerterreinen aan voor Westerscheldetunnel",
+    "normalized": "straks staan hier 5000 auto s provincie legt tijdelijke parkeerterreinen aan voor westerscheldetunnel",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZXloaVM2Tl9ZN3FlRzY3MVhiUkpLemtZdmpkOWlHX2ptQWdOWl9KeF9zcTNKU1dSVV9CMkhnTVhsSWUzeUstMktDdHA2YnB2R3laMHdGTVpmNk1RU2xkVUdja0puY0JVVFNCQVpaTTR2M3NEaGtLSm5id0dzenBuYzJWckN5NFZFbEZWU0VYSjJIQ1Z6dmtUY2NZdXVueWNLbEV0aGZWWVhuWDZzZTZCeVN1T1hZZ2d1Qkg0WXp5NUR6SFhFTUZsR2R0a1dQZGlPd09rR1B3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T09:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Politie pakt 15-jarig meisje uit Deurne op in verband met oplichting door nepagenten in Zeeland",
     "normalized": "politie pakt 15 jarig meisje uit deurne op in verband met oplichting door nepagenten in zeeland",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLUoyUE12MXl6a1pGUEJZWFhGUFk3QkFYWGRkZmN3cXJVQ05EZTQ5WGhTZWRQU0poY0NwZTFpNGVEYmZQQzhqSndFYnY0YWZ0QmJWQVExT2NHNkdSTmNxRk1sZm1tWm9nUDRpZzZvU21VTy00cTNTQ2tMczg4b0FpV09sSmlwbjhXM0ZRS2lfUXZKWGtObXRmMnhhV2h1S3g3c1BTdUhVYlVFbGVzNUpqd25KSmpaMy0x?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T08:58:14.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Jaarwisseling is onvoorspelbaarder dan ooit: ‘We moeten snel schakelen’, zegt politiechef West-Brabant en Zeeland",
+    "normalized": "jaarwisseling is onvoorspelbaarder dan ooit we moeten snel schakelen zegt politiechef west brabant en zeeland",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTTFDUU9tSENaaFctRmp6dWo5TzVGWXdrVHNTenJqZ1Zod2RHOWhGSk5FME9QelhWYzUyQU5YbHRONE9uR3JJNWtTZHJpV2hyQTI2YVR6cXU2S2pQSWk3UUc4N1N6amZzZHZpakVmMk9iUnBhbmYtYUoyVW5LOUxyUVoxNUtEakFRbUNFcU9PcWV5WlNUanotZ1NIQlZrSldqVUJpSlB3eHJqUnp6V1d6MWJ3ckdjamlSbU1KTXFxYS1ONm0wa3BOcTFqMHRrd25RMmZQT01INTJGLWt3cnJwQnZ3Zw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T08:40:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Aan deze man hebben we ons zorgstelsel te danken: ‘Ouderen zouden zich anders nu blauw betalen’",
+    "normalized": "aan deze man hebben we ons zorgstelsel te danken ouderen zouden zich anders nu blauw betalen",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU1BCenRUV2VBRzVOY3JoSkdNVTBfUm9PSC1zMTgzRmJnc1dLRTNUQTJIbXFqNDcyeUM4VHVmSHFfUkRaY3VfdUtPd0xzdTdQWFFrMUVWUld4bHNBZ0R0RUVFNENXMnVfVlZqN09tWEJPSnBDa1JTcXZuX2ZUM1poUUMwMHkyRS1DMzB3NkN6cTZvOFRPMVc0WG81bWNGYXJ2N3NFeW1XYnk4d3RHeDJ2ZkF6TmpGWml0QXcycEdHUm1ORk1WMi1BNQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T08:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2160,27 +2178,18 @@
     "datum": "2026-12-29T20:17:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Wie denkt slim te zijn om vuurwerk net over de grens af te steken, riskeert een boete",
-    "normalized": "wie denkt slim te zijn om vuurwerk net over de grens af te steken riskeert een boete",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcE16RV9FUFpObFlFSENtNDB6OWJIMXN6cGVLVWFiMXpWOFBMZUFpRTdISmRpcUZZOVMwS2MycFdBN2d3QmMwLTFLU0tDWDhvLWdIM24xbXhUa1NuNUZNRXBHUTZVY3ppTnlMaVY4eURhMFBPMW55UXk2NVVKWWQ4S2pfejM0bVFCZ2swbFFuN1MwLVNUS1lfQTYwYlNKYW80d2V6YnJ0QXBNZ0FRa3hOdHI1c0trdXNMWFpIT1pEOEdpRHVmUTVQbg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T19:04:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Hoe nu verder met Cuba? Oud-diplomaat ziet vier mogelijke scenario’s",
-    "normalized": "hoe nu verder met cuba oud diplomaat ziet vier mogelijke scenario s",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUg0YWQ1TW9jODRIbldYaTFrMUdYLWUwU1Fxa2FORGRKTjlGQWotZkNzT3FPZGZKSk9YNU4tb3VRVkIzdU1aQ2UyZUx0cHhyREFtMThQQzZVamR6NHpfMWVTVTY5YTZFT3RrYWZiZHJXOTJMUE0tcWxSNWNOeWZJa2V3TDhXUkZIN1RyZEN1TU9zdW9xR0x6WG9wQ0lVeFZJMkNTV0Jyekdpdw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T19:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Terwijl Tilburg nog slaapt, bakt Hemmo oliebollen: &#39;Eet ze zelf elke dag&#39;",
+    "normalized": "terwijl tilburg nog slaapt bakt hemmo oliebollen 39 eet ze zelf elke dag 39",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041586/terwijl-tilburg-nog-slaapt-bakt-hemmo-oliebollen-eet-ze-zelf-elke-dag",
+    "samenvatting": "Oliebollenbakker Hemmo Kreekel was donderdag al om drie uur 's nachts aan het bakken in zijn kraam aan het Pater van den Elsenplein in Tilburg. Vanaf dat moment is het non-stop bakken geblazen. Enkele uren later staan ook de eerste klanten op de stoep. &ldquo;Ik eet zelf nog altijd iedere dag een ol",
+    "datum": "2026-12-31T07:24:00.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzY4NjctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1MUmcxcW8xbHdDVkQlMkJhRUEyQjFFRjE0TXo3eVhXamdvQVFVM0FEZVVSbzglM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
    {
     "titel": "Afgebeten oor, coke en hantavirus: Zico rapt het Brabantse nieuws",
     "normalized": "afgebeten oor coke en hantavirus zico rapt het brabantse nieuws",
@@ -2387,15 +2396,6 @@
     "datum": "2026-12-30T11:40:21.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzI5MTE0NzgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0lMkJaYm1jSGJ6Mm5UNzBEd0NDRlBHWGExbU5ocHphMmlZUzR1U095ZzNSTVklM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
-   },
-   {
-    "titel": "Jongen die op TikTok vuurwerkbom zou maken weer op vrije voeten",
-    "normalized": "jongen die op tiktok vuurwerkbom zou maken weer op vrije voeten",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041508/jongen-die-op-tiktok-vuurwerkbom-zou-maken-weer-op-vrije-voeten",
-    "samenvatting": "De minderjarige jongen die woensdagochtend werd opgepakt na de vondst van een mogelijke vuurwerkbom in Heeswijk-Dinther, is weer vrij. Door de vondst moesten de bewoners van negen huizen aan de Groote Hoeve hun huis uit. &#xD;&#xA; De politie ging rond half vijf 's ochtends na een tip naar het huis.",
-    "datum": "2026-12-30T11:32:18.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzY0NjEtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1JUmhNWkxBcnFtbGdMZGdBb21CTXRyUGVXWHN3M2lzcENteFRUQWc1ZCUyRmMlM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
     "titel": "Hackers slaan toe bij de Efteling, pretpark waarschuwt voor oplichters",
@@ -2652,15 +2652,6 @@
     "foto": ""
    },
    {
-    "titel": "Spreekuren wijkagent Borsele in januari en februari",
-    "normalized": "spreekuren wijkagent borsele in januari en februari",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXJNTlFVRkhyZGF0aHhCRnZfai0yb2FRUWlVb1RCVlY5N2o2b0FpYW9sc2FfckVmZVZhNkF3RGc5WnZuM1VTYzV0N2pxRDluVWVFTVJIazVteWtXT1dIeTE4VlVrTzdUVkU5RUpzenhGb0RzV0QtbmZzcFhodVl3bUhMeWZQU3AyZnMyQVBDNFgzVnVKXzQ4b3dsbl9HTmpLc2pEaA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-21T09:35:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Aantal leegstaande huizen in Borsele neemt iets toe",
     "normalized": "aantal leegstaande huizen in borsele neemt iets toe",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHNhTTJGR2RxZGppcU81SmVMQ2lVTGtwYndPRDFJV291NTZ0Z05oMl9JUWJTLXZfeGZQREs5YUp2Zm04ODVlMVhYZkFWSGY3OFhfY3ZGeE9zd0pLeGlxSzdibkRyM1pkOGNVemR1YUdPeTVjX0NIdUhrWDZGUnZIQ0pGd3BUSzViZ01WVTRNZ2M?oc=5",
@@ -2675,6 +2666,15 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeW5jQ2lfYTJYRUViOE43RWZ5Mk1sVmhKakNuX0FjbjRQTElvUjRmUFhOVzB3dE1Bc292cVpwTng4Y001M21jTWZvSzB4VnQ2cU5kdFhHMFFKVERjUmtnNExvOXdoYmhLUjRoNThfLWNtZ1NFNWlzLWdRdnlLZmxaNnk3czFnZFFUQlMwOU16akpPWTF4UXhLX3YweGk5LXZRRldZQ0dxZ19ES1FHb01raWV3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T14:55:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Feestelijk moment voor nieuwe Nederlanders in Borsele",
+    "normalized": "feestelijk moment voor nieuwe nederlanders in borsele",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWk1Jck4zQzFOYXBNSjd3eTVrUEZtZ0ZiUTZ3NW13WjdFUXhyU2RJeGR2QXFVenBCeXJNWFdQSy15S29aQnhyMVE1SXdZVGNxWm95QTRxQjR2azFlVzh0YmUwQ0Y3bElZOHR3amdLV3g1MnFrY1lNOF9NUi10Z2JwN0JtX1drV0tNR3JpSnJqTzM4dkhtZTVYT1RNX2hDV1dHLTJiT1pIOA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T09:24:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3009,7 +3009,7 @@
    {
     "titel": "‘Direct bij aankomst van de eerste huurder’ was er overlast bij deze illegaal verhuurde woning in Roosendaal: ‘Geur misselijkmakend’",
     "normalized": "direct bij aankomst van de eerste huurder was er overlast bij deze illegaal verhuurde woning in roosendaal geur misselijkmakend",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPS0VYa0dIZE9Cam02ZzZwVFd3enZmeURHSGs3eUs2dkpMSWNLUmhMYm4weHJ0RjdRMWI2QmZSZVUtNURjMmdqVDRpMkx4NWwzbVYtd0dVT0pOMUxxRktKOUhmeTN4UXJBNk9oWjBkZ3RNRkV6VU8zd3g2VkxFWlVLX1d2aXM0UWxtWnp3OS1pRlY2YXh4bVZGWTVYSkFpTkpvR3Y2UDVxUVY5bHNiaDZQVTlRN1J1N01BUmIzLW03M1REeTV3UHZONXpDRm1xZW1GdHpDRklaQjZhek12Rk9TOThNM21hMWwwUGMyZURiQkc3WVBTaFhTNkZsZW5LbktIcHc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOWJzMDR2dm5VNG14aGR0S2NmRmNtY0xpbm1Pb3A3cndyUG5qWF9CZ2FkR09zWkpTLV9MWmtTMkc5SnpQdGZ2eVAwYkxvQUJ4aDJiaDI5RG5sNkJ4M0NLTW54alFzenlQYnk0NzZMQTQ4dWpHa3VQZXkwdldrQ25TV1RMd0dGOHEzVVA2RTZJUng4NUZqQmZnWVJXSzJRbDhJdzJMd3dBdlZmRXB4OVU0SDExR1NxVG1mdWcyb2hWSk9EWWRRY3I3dTExNVBnYjM5REE3UG4ySjFMZURHcHE4WEcxRjFGMmQ5SkkwUjdVMDB3c2xRNjAxMDJ3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T17:02:30.000Z",
     "bron": "Google Nieuws",
