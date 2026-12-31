@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2026-12-31T01:59:18.899Z",
+ "gegenereerd": "2026-12-31T02:24:42.671Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Politie vindt ruim 3000 kilo sier- en knalvuurwerk, 68-jarige man aangehouden",
+    "normalized": "politie vindt ruim 3000 kilo sier en knalvuurwerk 68 jarige man aangehouden",
+    "link": "https://nos.nl/l/2645933",
+    "samenvatting": "De politie heeft ruim 3000 kilo vuurwerk gevonden in een bedrijfspand in Wateringen. Een 68-jarige man uit Den Haag is aangehouden voor het bezitten en verhandelen van illegaal vuurwerk. In het pand werden onder meer siervuurwerk en F3-vuurwerk aangetroffen, meldt de politie. Dat is middelzwaar vuur",
+    "datum": "2026-12-31T02:16:17.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/H/S/X/6/e/Jjb35sBPJs9ri6EjTqk5vkiGDVmpWx6jNG6y4Kb/0x0x800x450-800x450.webp"
+   },
    {
     "titel": "'Ook CIA zag geen serieus gevaar in Cubaanse drones'",
     "normalized": "ook cia zag geen serieus gevaar in cubaanse drones",
@@ -94,13 +103,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP301226166-1.jpg?itok=aJ9J4dAT&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Alle Nederlanders uitgeschakeld op WK darts na kansloos verlies Wattimena",
-    "normalized": "alle nederlanders uitgeschakeld op wk darts na kansloos verlies wattimena",
-    "link": "https://www.nu.nl/darts/6421404/alle-nederlanders-uitgeschakeld-op-wk-darts-na-kansloos-verlies-wattimena.html",
+    "titel": "Alle Nederlanders uitgeschakeld op WK darts na kansloos verlies Jermaine Wattimena",
+    "normalized": "alle nederlanders uitgeschakeld op wk darts na kansloos verlies jermaine wattimena",
+    "link": "https://www.nu.nl/darts/6421404/alle-nederlanders-uitgeschakeld-op-wk-darts-na-kansloos-verlies-jermaine-wattimena.html",
     "samenvatting": "Jermaine Wattimena heeft woensdag niet voor een stunt kunnen zorgen op het WK darts. 'The Machine Gun' verloor in de achtste finales met 4-1 van Luke Humphries. Daardoor zijn alle Nederlanders op het WK uitgeschakeld.",
     "datum": "2026-12-30T21:38:50.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/y0sxslua8byc_sqr256/1239/0/3600/3600/alle-nederlanders-uitgeschakeld-op-wk-darts-na-kansloos-verlies-wattimena.jpg"
+    "foto": "https://images.nu.nl/m/y0sxslua8byc_sqr256/1239/0/3600/3600/alle-nederlanders-uitgeschakeld-op-wk-darts-na-kansloos-verlies-jermaine-wattimena.jpg"
    },
    {
     "titel": "Op ruim 60 plekken mag toch vuurwerk worden afgestoken tijdens jaarwisseling",
@@ -263,18 +272,18 @@
     "datum": "2026-12-30T20:18:48.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/4/7/9/P/f/4/TpVCfgmzzPWPQcw21HFsojCYLWexdPwke1rBEd4/290x177x1248x702-1024x576.webp"
-   },
-   {
-    "titel": "Ellemieke Vermolen heeft al jaren geen contact meer met vader",
-    "normalized": "ellemieke vermolen heeft al jaren geen contact meer met vader",
-    "link": "https://www.rtl.nl/boulevard/video/5436707b-cd52-4357-b35b-e8220e89ef93/ellemieke-vermolen-heeft-al-jaren-geen-contact",
-    "samenvatting": "Ellemieke Vermolen (50) heeft een hechte band met haar moeder, maar haar vader speelt al jaren geen rol meer in haar leven. In 'Het Waren 2 Fantastische Dagen' vertelt de presentatrice meer over hun moeizame band.",
-    "datum": "2026-12-30T20:15:27.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=5436707b-cd52-4357-b35b-e8220e89ef93"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Politie vindt ruim 3000 kilo sier- en knalvuurwerk, 68-jarige man aangehouden",
+    "normalized": "politie vindt ruim 3000 kilo sier en knalvuurwerk 68 jarige man aangehouden",
+    "link": "https://nos.nl/l/2645933",
+    "samenvatting": "De politie heeft ruim 3000 kilo vuurwerk gevonden in een bedrijfspand in Wateringen. Een 68-jarige man uit Den Haag is aangehouden voor het bezitten en verhandelen van illegaal vuurwerk. In het pand werden onder meer siervuurwerk en F3-vuurwerk aangetroffen, meldt de politie. Dat is middelzwaar vuur",
+    "datum": "2026-12-31T02:16:17.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/H/S/X/6/e/Jjb35sBPJs9ri6EjTqk5vkiGDVmpWx6jNG6y4Kb/0x0x800x450-800x450.webp"
+   },
    {
     "titel": "Vreugdevuren Den Haag vervroegd aangestoken, ook vuurwerk al de lucht in",
     "normalized": "vreugdevuren den haag vervroegd aangestoken ook vuurwerk al de lucht in",
@@ -330,13 +339,13 @@
     "foto": "https://images.nu.nl/m/vbjxtfqaosa8_sqr256/220/0/1536/1536/beekse-bergen-plaatst-bankje-voor-verzorger-die-omkwam-bij-panteraanval.jpg"
    },
    {
-    "titel": "Live | Jaarwisseling | Vreugdevuren Duindorp en Scheveningen aangestoken",
-    "normalized": "live jaarwisseling vreugdevuren duindorp en scheveningen aangestoken",
-    "link": "https://www.nu.nl/binnenland/6421380/jaarwisseling-vreugdevuren-duindorp-en-scheveningen-aangestoken.html",
+    "titel": "Live | Jaarwisseling | Gehoorschade bij agenten, aftellen naar vreugdevuur",
+    "normalized": "live jaarwisseling gehoorschade bij agenten aftellen naar vreugdevuur",
+    "link": "https://www.nu.nl/binnenland/6421380/jaarwisseling-gehoorschade-bij-agenten-aftellen-naar-vreugdevuur.html",
     "samenvatting": "Welkom in dit liveblog! Hier houden we je op de hoogte van de jaarwisseling van 2026 naar 2027.",
     "datum": "2026-12-30T18:01:47.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/ig6x68malvsf_sqr256/874/0/5504/5504/jaarwisseling-vreugdevuren-duindorp-en-scheveningen-aangestoken.jpg"
+    "foto": "https://images.nu.nl/m/r47xsfla8w4d_sqr256/706/0/3223/3223/jaarwisseling-gehoorschade-bij-agenten-aftellen-naar-vreugdevuur.jpg"
    },
    {
     "titel": "In het brandwondencentrum weten ze het al jaren: 'kindervuurwerk' bestaat niet",
@@ -535,15 +544,6 @@
     "datum": "2026-12-29T15:44:12.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/wy4x9hmamyxy_sqr256/284/0/1294/1294/politie-schiet-twee-agressieve-honden-dood-in-drents-nieuwlande.jpg"
-   },
-   {
-    "titel": "Nijmegenaar (18) hoeft niet terug de cel in na zeer heftige woningoverval",
-    "normalized": "nijmegenaar 18 hoeft niet terug de cel in na zeer heftige woningoverval",
-    "link": "https://nos.nl/l/2645765",
-    "samenvatting": "Een 18-jarige Nijmegenaar is door de rechtbank Gelderland veroordeeld tot 270 dagen jeugddetentie, waarvan 219 dagen voorwaardelijk, voor een zeer heftige woningoverval in Ubbergen. Daarbij werden de ouders van een jong gezin vastgebonden en met de dood bedreigd en beroofd, terwijl hun kinderen bove",
-    "datum": "2026-12-29T15:39:44.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/F/7/L/E/L/bYFGMD9ntMBKAfyjch4ptiphuQLELEQovgdLFYm/4x2x2992x1683-1024x576.webp"
    }
   ],
   "buitenland": [
@@ -1002,13 +1002,13 @@
   ],
   "economie": [
    {
-    "titel": "Anthropic ontzegt medewerkers Musk toegang tot Claude omdat ze Grok trainen",
-    "normalized": "anthropic ontzegt medewerkers musk toegang tot claude omdat ze grok trainen",
-    "link": "https://www.nu.nl/tech/6421410/anthropic-ontzegt-medewerkers-musk-toegang-tot-claude-omdat-ze-grok-trainen.html",
+    "titel": "Anthropic weert SpaceX- en Tesla-personeel van AI-model omdat Grok meekijkt",
+    "normalized": "anthropic weert spacex en tesla personeel van ai model omdat grok meekijkt",
+    "link": "https://www.nu.nl/tech/6421410/anthropic-weert-spacex-en-tesla-personeel-van-ai-model-omdat-grok-meekijkt.html",
     "samenvatting": "Anthropic heeft medewerkers van SpaceX en Tesla de toegang tot zijn AI-modellen ontzegd, meldt The New York Times woensdagavond. Medewerkers van SpaceX zouden stiekem de AI-modellen van Anthropic gebruiken om Elon Musks chatbot Grok te trainen.",
     "datum": "2026-12-30T20:05:56.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/5zoxkxvag5eu_sqr256/1607/0/3667/3667/anthropic-ontzegt-medewerkers-musk-toegang-tot-claude-omdat-ze-grok-trainen.jpg"
+    "foto": "https://images.nu.nl/m/5zoxkxvag5eu_sqr256/1607/0/3667/3667/anthropic-weert-spacex-en-tesla-personeel-van-ai-model-omdat-grok-meekijkt.jpg"
    },
    {
     "titel": "De euro is 25 jaar: stormen doorstaan, maar nieuwe uitdagingen in zicht",
@@ -1991,24 +1991,6 @@
     "foto": ""
    },
    {
-    "titel": "Politie bereidt zich voor op onrustige oudjaarsnacht: 'We verwachten niet dat het muisstil wordt'",
-    "normalized": "politie bereidt zich voor op onrustige oudjaarsnacht we verwachten niet dat het muisstil wordt",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcUtLSjVRRzhESk9vZkJOelJsRmRmYWJidEFtak1tZm9hMlZlU1ZyTWZ6cXNENnN3YVRJSDV5MU5Vd2UwNUJVdkwxVXM5RG0zY2daaW5DNERRZTFJb0Fpd0k2ZVk3VW9KcGV5dHpkS1ZIT1FUbDM0MWVFMmNSMXFZMHBzQm5qcG0yT3ZMUGZvZWUyV0ZVd2dBZ0RvOWZXQndfRkhmVDkza0lnMmJfSEg5T2ZKNkFFVkNhcjRSVHBlTlhhSWpYdmtMeEdmMjFxckFzRzUwak9B?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-30T18:14:10.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Van internationale top in Ritthem tot aardappel in Geersdijk: dit zijn de nieuwe kunstwerken van 2026",
-    "normalized": "van internationale top in ritthem tot aardappel in geersdijk dit zijn de nieuwe kunstwerken van 2026",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNi1MMExZa1RPLXNmekVFS2tFYVpzcTd1SlpJdjg5ZUY2Nk1vN1JQZ2Q1cjBsWmZXZDNzdU8xQWpLTWpxZFlvcUdncVBQTXp5OWQzcXFnTFBNQnAtYkc0VHlVRDNHT3dOUnVQVmhFejhrT3RFd2YybTBQQkl4Q20xaU5TRkVxUk02MkUwUzYwZzV1M1ZBdUduSFp1UkN0VXp6NkFPbVJqRlJHZm9Ed2M1SnZFWHpwYUh6Vk4tNy1BQVF3WWJSVWotcVQ1NnpHcVBJajUxUDFpalU4RGN3U0E?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-30T18:04:08.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Werd hier soms het spektakelstuk van Heather uit Heel Holland Bakt verkocht?",
     "normalized": "werd hier soms het spektakelstuk van heather uit heel holland bakt verkocht",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMEJEbkd2ZVVHYzl2TExoRzZnUWFYMWREVU5iZ3NjeUFWMFNOVGtIc0psYVVKTG05R3JKUTJQOHlRdzlYWFBoVlRLWG5NZTRyWVVpZzFTMkhoZzNLME5zejZpMlBDS3M2R193ODRUZHJXZ01uaVlSVVVGaEhTU2t2OG9qNGswdmtUVGRIQ1ZhMWEwM0J1UmdFTTBiQWN2R1prcGZWaHlWbENmdkJKUFNGSVJHNk4?oc=5",
@@ -2063,6 +2045,15 @@
     "foto": ""
    },
    {
+    "titel": "Verzamelaarsobjecten scoren voor het goede doel: VV Groede haalt 6800 euro op",
+    "normalized": "verzamelaarsobjecten scoren voor het goede doel vv groede haalt 6800 euro op",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSVRUVm0xazA0SW5zbkVmOGkybF9TVmlhUnd2TUE1azc4ZGtDdkFVQVdaQmZEbHFGeU1DdzhZUXpOa0tIVXROYm5ESkF5Wi14dXdrUk50dmVsRU5HVzFTSmFZREprdmN1NllEbHVpcHpmNEt2OHRIS1VKSWtZZGJoSy14T3U3akh0Qk9lSzJDRWV2dnBGc2RSVGRxRkRVWU4tWWgtN3lKQ3JPZm1qTzFlbQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T15:24:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Meeste verkeersdoden in Zeeland sinds 2014, de helft was jonger dan dertig",
     "normalized": "meeste verkeersdoden in zeeland sinds 2014 de helft was jonger dan dertig",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa1B3Q1dVRDhZVVJlY1diMTVPT1d0c3NRaHZ6bXdSUHBGbDFod1YzbVVUbVRYSGdyTXVNY2lsaDhJZTgtdDBOdE5DUVByNEgwZjUtSk1rZklMTzFKd01jRnhXTHU1SndQQWQxb3NSRDlWbVNkRVJPZGhyWVRLVzVnMFZicUZLQjJDOXZZZzlfemU3OTNpbTJvS09tVm9DVEYwS1ZTMXZTNkhYcXlLUXh1UmZYRTRhY3JPMkE?oc=5",
@@ -2095,15 +2086,6 @@
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZGp1LXdZeEp2SHF3QWgxMWRTTTlOZllBV2ltMlNjaWpFaVZWdXVnT3MzVkpXMlpvSXA0Z3k0OG9lV0dJcUJxc1VMMVhxQk1CcndyYUFhYmYtOUhMaFo3YU53eC0tTkplVWpDMG9iS1VNTjF4VVI2NFluSmhHWXhwenFsa3ZMNVFxTVV0SHJuUTlkVmJjeHU1SmFiUFNVQ01CbVJDSkkyTWJndXBUZGRGbVA0eGZVakN5bEMzMVg3Q0MwZWxPQ3dNOVd5T05RSkNqUFhLQ1ZmTTl1cTR6bm0yTQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T13:42:26.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Ambachtscentrum is dolgelukkig met nieuwe plek in Kloetinge, maar de geveltjes keren niet terug",
-    "normalized": "ambachtscentrum is dolgelukkig met nieuwe plek in kloetinge maar de geveltjes keren niet terug",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb1cySnpGOHc1ckRyUzgyS2RRejVVZV8wTVloVUhYNWo2VmxhTlhYV19jR0MtUXNwQzBBZGcyaXp5akJYcGhOZFlHcmZ6SEowM3pCdGU3cmpJRlRCell2Rk5ZbVZJRTloWG04Y0d1Y0IzVkhWWnp4YUdpUnRGY3BkbjhlYkZpckttUHFFMDdQN3RxMVhER3NNM0FidWpxNzU1d1FYb0NRdnNmR0FwMGJLdkQwZ1hwMEMtYmY3cDBQd0ttdmFhQjRn?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-30T13:22:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2176,6 +2158,24 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSUlBRWVFb085LVBSb1U1cFU5alFHUzlZTmQwajdjemZnMkJXSmZGUjh3TVNhTDZWNi0yVlg5ajZ0SG9RajBFS2FXVV9JYlpjaXBQQ2ZJSW9WOTZHTzhlVV9ZZFAxTEZiVUhlRWxSaUJnWHJnTGxMdWZyUVBGQTFoT1BjU19QdW04TFUyWXVKV1B4UXF0bXR2THR2YjdLQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T20:27:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Winter Wonder Wandeling krijgt dankzij jonge organisatoren een tweede leven",
+    "normalized": "winter wonder wandeling krijgt dankzij jonge organisatoren een tweede leven",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNl9TSzc1ZF9sTjVCTElsNXFkT2QxcGtjY3RDRnB1blN0Wlg2NjFGVmIyaVYxV0RlRHN5NjViZ1ZXLWxRV2tJd3FoNFc4NDVRYjZnczAtYVlDWmg1b2Utc3hQdGQxN3ByeG9ubnNsNkhyYTA4TV95QUVYa2thdERsaWVrdzlyNFpwRXZIOFRWQU1KWTByNWp4b1o4R3V6bDg0b0RaX3l3b2cxWkJmS1llMmpUcGxqVFdQX2NNUQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T20:17:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Wie denkt slim te zijn om vuurwerk net over de grens af te steken, riskeert een boete",
+    "normalized": "wie denkt slim te zijn om vuurwerk net over de grens af te steken riskeert een boete",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcE16RV9FUFpObFlFSENtNDB6OWJIMXN6cGVLVWFiMXpWOFBMZUFpRTdISmRpcUZZOVMwS2MycFdBN2d3QmMwLTFLU0tDWDhvLWdIM24xbXhUa1NuNUZNRXBHUTZVY3ppTnlMaVY4eURhMFBPMW55UXk2NVVKWWQ4S2pfejM0bVFCZ2swbFFuN1MwLVNUS1lfQTYwYlNKYW80d2V6YnJ0QXBNZ0FRa3hOdHI1c0trdXNMWFpIT1pEOEdpRHVmUTVQbg?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T19:04:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3000,7 +3000,7 @@
    {
     "titel": "‘Direct bij aankomst van de eerste huurder’ was er overlast bij deze illegaal verhuurde woning in Roosendaal: ‘Geur misselijkmakend’",
     "normalized": "direct bij aankomst van de eerste huurder was er overlast bij deze illegaal verhuurde woning in roosendaal geur misselijkmakend",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPS0VYa0dIZE9Cam02ZzZwVFd3enZmeURHSGs3eUs2dkpMSWNLUmhMYm4weHJ0RjdRMWI2QmZSZVUtNURjMmdqVDRpMkx4NWwzbVYtd0dVT0pOMUxxRktKOUhmeTN4UXJBNk9oWjBkZ3RNRkV6VU8zd3g2VkxFWlVLX1d2aXM0UWxtWnp3OS1pRlY2YXh4bVZGWTVYSkFpTkpvR3Y2UDVxUVY5bHNiaDZQVTlRN1J1N01BUmIzLW03M1REeTV3UHZONXpDRm1xZW1GdHpDRklaQjZhek12Rk9TOThNM21hMWwwUGMyZURiQkc3WVBTaFhTNkZsZW5LbktIcHc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOWJzMDR2dm5VNG14aGR0S2NmRmNtY0xpbm1Pb3A3cndyUG5qWF9CZ2FkR09zWkpTLV9MWmtTMkc5SnpQdGZ2eVAwYkxvQUJ4aDJiaDI5RG5sNkJ4M0NLTW54alFzenlQYnk0NzZMQTQ4dWpHa3VQZXkwdldrQ25TV1RMd0dGOHEzVVA2RTZJUng4NUZqQmZnWVJXSzJRbDhJdzJMd3dBdlZmRXB4OVU0SDExR1NxVG1mdWcyb2hWSk9EWWRRY3I3dTExNVBnYjM5REE3UG4ySjFMZURHcHE4WEcxRjFGMmQ5SkkwUjdVMDB3c2xRNjAxMDJ3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T17:02:30.000Z",
     "bron": "Google Nieuws",
