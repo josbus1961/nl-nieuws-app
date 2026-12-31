@@ -1,22 +1,58 @@
 {
- "gegenereerd": "2026-12-31T20:16:09.579Z",
+ "gegenereerd": "2026-12-31T20:41:41.526Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
     "titel": "NIBC Bank haalt website tijdelijk uit de lucht om cyberdreiging",
     "normalized": "nibc bank haalt website tijdelijk uit de lucht om cyberdreiging",
-    "link": "https://www.nu.nl/tech/6421499/nibc-bank-haalt-website-tijdelijk-uit-de-lucht-om-cyberdreiging.html",
-    "samenvatting": "NIBC Bank heeft zijn reguliere website tijdelijk offline gehaald als gevolg van aanhoudende cybercriminaliteit. Daarmee lijken de problemen bij de bank, die tegenwoordig onderdeel is van ABN AMRO, te verergeren.",
-    "datum": "2026-12-31T20:12:30.000Z",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5673491/nibc-cyberaanval-website-offline",
+    "samenvatting": "NIBC Bank heeft zijn website vanavond tijdelijk offline gezet als gevolg van aanhoudende cyberactiviteit. Daarmee lijken de problemen bij de bank, die tegenwoordig onderdeel is van ABN AMRO, te verergeren.",
+    "datum": "2026-12-31T20:41:20.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/31/ANP-579713622.jpg?itok=QAw5oyCi&amp;offsetX=0&amp;offsetY=124&amp;cropWidth=1277&amp;cropHeight=718&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Spaarbank NIBC haalt website offline vanwege 'aanhoudende cyberactiviteit'",
+    "normalized": "spaarbank nibc haalt website offline vanwege aanhoudende cyberactiviteit",
+    "link": "https://nos.nl/l/2646033",
+    "samenvatting": "De website van spaarbank NIBC is uit voorzorg offline gehaald vanwege \"aanhoudende cyberactiviteiten\". Een woordvoerder van NIBC zegt dat de spaarbank daarmee \"het zekere voor het onzekere\" neemt. Op de site staat alleen een korte verklaring. Gisteren maakte de bank zijn spaarrekeningen voor de twee",
+    "datum": "2026-12-31T20:37:30.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/H/N/j/u/k/d9E7cptVby5LTx6Fa4DSToZvaz3Z5j2HWsvR3gT/201x530x3792x2133-1024x576.webp"
+   },
+   {
+    "titel": "Nederlandse jongen (14) overleden na skiongeluk in Oostenrijk",
+    "normalized": "nederlandse jongen 14 overleden na skiongeluk in oostenrijk",
+    "link": "https://www.nu.nl/buitenland/6421500/nederlandse-jongen-14-overleden-na-skiongeluk-in-oostenrijk.html",
+    "samenvatting": "Een Nederlandse jongen van veertien is donderdag overleden in Oostenrijk na een skiongeluk, meldt de politie van de deelstaat Tirol. Hij raakte een dag eerder zwaargewond na een val in het Oostenrijkse skigebied Fiss-Ladis.",
+    "datum": "2026-12-31T20:22:20.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/utrxoraasp5h_sqr256/201/1086/4418/4418/nibc-bank-haalt-website-tijdelijk-uit-de-lucht-om-cyberdreiging.jpg"
+    "foto": "https://images.nu.nl/m/fxzx0qkagcvv_sqr256/1035/0/3456/3456/nederlandse-jongen-14-overleden-na-skiongeluk-in-oostenrijk.jpg"
+   },
+   {
+    "titel": "Zes mensen gered bij brand in Den Haag",
+    "normalized": "zes mensen gered bij brand in den haag",
+    "link": "https://nos.nl/l/2646032",
+    "samenvatting": "De brandweer heeft zes mensen gered uit een portiekwoning in het centrum van Den Haag. In de kelderbox van het pand aan de Oog in 't Zeilstraat was brand ontstaan. De brand ontstond even voor 19.00 uur. \"Het was een zoekplaatje waar de brand precies woedde\", zegt een woordvoerder van de brandweer. D",
+    "datum": "2026-12-31T20:19:32.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/A/h/K/x/J/scSC2B96W13kriW6sa36pRMNspN5JczhnX6MESg/0x157x2400x1350-1024x576.webp"
+   },
+   {
+    "titel": "Video | Tientallen daklozen op straat na brand in Amsterdamse opvang",
+    "normalized": "video tientallen daklozen op straat na brand in amsterdamse opvang",
+    "link": "https://www.nu.nl/333732/video/tientallen-daklozen-op-straat-na-brand-in-amsterdamse-opvang.html",
+    "samenvatting": "",
+    "datum": "2026-12-31T20:09:45.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/hitxlwqaxpve_sqr256/511/3/1077/1077/tientallen-daklozen-op-straat-na-brand-in-amsterdamse-opvang.jpg"
    },
    {
     "titel": "Oekraïners gaan het nieuwe jaar in met stroomuitval en dreigende aanvallen",
     "normalized": "oekrainers gaan het nieuwe jaar in met stroomuitval en dreigende aanvallen",
     "link": "https://www.nu.nl/buitenland/6421496/oekrainers-gaan-het-nieuwe-jaar-in-met-stroomuitval-en-dreigende-aanvallen.html",
-    "samenvatting": "Te midden van grote stroomstoringen in het land zullen Oekraïners het nieuwe jaar inluiden. Daarnaast loopt het 48-uur durende staakt-het-vuren tussen Rusland en Oekraïne bijna af, waardoor nieuwe aanvallen in het vooruitzicht zitten.",
+    "samenvatting": "Oekraïners hebben rond de jaarwisseling te maken met grote stroomstoringen in het land. Daarnaast loopt het 48-uur durende staakt-het-vuren tussen Rusland en Oekraïne bijna af, waardoor nieuwe aanvallen verwacht kunnen worden.",
     "datum": "2026-12-31T19:53:59.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/migxtncaf1cv_sqr256/1205/0/3001/3001/oekrainers-gaan-het-nieuwe-jaar-in-met-stroomuitval-en-dreigende-aanvallen.jpg"
@@ -166,8 +202,8 @@
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=99d21c93-fa14-49ad-9f67-7e7884aae270"
    },
    {
-    "titel": "Van familieruzies tot huwelijksdrama's: deze tv-momenten deden het meeste stof opwaaien",
-    "normalized": "van familieruzies tot huwelijksdrama s deze tv momenten deden het meeste stof opwaaien",
+    "titel": "Van familieruzies tot huwelijksdrama's: deze tv-momenten deden in 2026 het meeste stof opwaaien",
+    "normalized": "van familieruzies tot huwelijksdrama s deze tv momenten deden in 2026 het meeste stof opwaaien",
     "link": "https://www.rtl.nl/boulevard/video/60feab9d-176d-41ec-acf9-fcf717cdcab1/van-familieruzies-tot-huwelijksdramas-deze-tv",
     "samenvatting": "Monique Hansler (65), die in één jaar tijd bijna twee schoondochters de laan uit jaagt, of runaway bride Sandra, die Rob in 'Married at First Sight' met een harde 'nee' laat staan. Het zijn zomaar wat tv-momenten van het afgelopen jaar die de tongen losmaakten.",
     "datum": "2026-12-31T18:35:26.000Z",
@@ -236,53 +272,35 @@
     "datum": "2026-12-31T17:18:39.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/08/17/ANP-544841423%20%281%29.jpg?itok=PbTmM_zH&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1998&amp;cropHeight=1124&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "René Froger zet Natasja in het zonnetje op 35-jarig huwelijksjubileum",
-    "normalized": "rene froger zet natasja in het zonnetje op 35 jarig huwelijksjubileum",
-    "link": "https://www.rtl.nl/boulevard/artikel/5673461/rene-en-natasja-froger-35-jaar-getrouwd",
-    "samenvatting": "René (66) en Natasja Froger (61) zijn op oudejaarsdag 35 jaar getrouwd. De zanger staat donderdag op Instagram stil bij hun huwelijksjubileum en steekt zijn liefde voor zijn vrouw niet onder stoelen of banken.",
-    "datum": "2026-12-31T17:13:47.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/ANP311226126-1.jpg?itok=HZE6ot9_&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Oud en nieuw saai zonder vuurwerk? Zo vermaken we ons alsnog",
-    "normalized": "oud en nieuw saai zonder vuurwerk zo vermaken we ons alsnog",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5672431/oudjaarsdag-nieuwspanel-vuurwerk-spelletjes-conference",
-    "samenvatting": "Vanavond is het dan zover: de eerste oudjaarsavond waarop het meeste vuurwerk verboden is. Wat kunnen we verwachten van de hoeveelheid vuurwerk en hoe vermaken we ons de rest van de avond? We vroegen het de leden van het RTL Nieuwspanel.",
-    "datum": "2026-12-31T17:12:57.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/24/FOTO%20ARTIKEL%20oud%20en%20nieuw%20iStock-2235827881-proxy.png?itok=mUnMJnhF&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Hackersgroep ShinyHunters eist losgeld na hack van groot sollicitatieplatform",
-    "normalized": "hackersgroep shinyhunters eist losgeld na hack van groot sollicitatieplatform",
-    "link": "https://www.nu.nl/tech/6421485/hackersgroep-shinyhunters-eist-losgeld-na-hack-van-groot-sollicitatieplatform.html",
-    "samenvatting": "De hack bij sollicitatieplatform Ubeeo is opgeëist door een partij die zich hackersgroep ShinyHunters noemt, bevestigt Ubeeo donderdag na berichtgeving van RTL Nieuws . Volgens een woordvoerder eisen de hackers losgeld.",
-    "datum": "2026-12-31T17:09:30.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/imfxmknawt9y_sqr256/133/7/1407/1407/hackersgroep-shinyhunters-eist-losgeld-na-hack-van-groot-sollicitatieplatform.jpg"
-   },
-   {
-    "titel": "Gegevens van vele tienduizenden sollicitanten mogelijk in handen van hackers, losgeld geëist",
-    "normalized": "gegevens van vele tienduizenden sollicitanten mogelijk in handen van hackers losgeld geeist",
-    "link": "https://nos.nl/l/2646025",
-    "samenvatting": "Na een hack bij sollicitatieplatform Ubeeo zijn mogelijk gegevens van vele tienduizenden sollicitanten in handen gekomen van cybercriminelen. Volgens Ubeeo is de aanval opgeëist door iemand die lid zegt te zijn van hackersgroep ShinyHunters. Een woordvoerder zegt dat er losgeld is geëist en dat er w",
-    "datum": "2026-12-31T16:46:40.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/D/5/h/r/T/8kQZumkwPj64dMsaa7Uag2tuMProFg8MqTiH9Fa/104x27x752x423-752x423.webp"
    }
   ],
   "binnenland": [
    {
-    "titel": "Politieagenten en brandweer door grote groep bekogeld met glas en vuurwerk",
-    "normalized": "politieagenten en brandweer door grote groep bekogeld met glas en vuurwerk",
-    "link": "https://www.nu.nl/jaarwisseling/6421494/politieagenten-en-brandweer-door-grote-groep-bekogeld-met-glas-en-vuurwerk.html",
-    "samenvatting": "In het Friese Dokkum heeft een groep van \"enkele tientallen personen\" donderdagavond rond 17.00 uur de politie en brandweer bekogeld met glas en vuurwerk, zegt de politie tegen NU.nl na berichtgeving van Omrop Fryslân . Een persoon is aangehouden.",
+    "titel": "Spaarbank NIBC haalt website offline vanwege 'aanhoudende cyberactiviteit'",
+    "normalized": "spaarbank nibc haalt website offline vanwege aanhoudende cyberactiviteit",
+    "link": "https://nos.nl/l/2646033",
+    "samenvatting": "De website van spaarbank NIBC is uit voorzorg offline gehaald vanwege \"aanhoudende cyberactiviteiten\". Een woordvoerder van NIBC zegt dat de spaarbank daarmee \"het zekere voor het onzekere\" neemt. Op de site staat alleen een korte verklaring. Gisteren maakte de bank zijn spaarrekeningen voor de twee",
+    "datum": "2026-12-31T20:37:30.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/H/N/j/u/k/d9E7cptVby5LTx6Fa4DSToZvaz3Z5j2HWsvR3gT/201x530x3792x2133-1024x576.webp"
+   },
+   {
+    "titel": "Zes mensen gered bij brand in Den Haag",
+    "normalized": "zes mensen gered bij brand in den haag",
+    "link": "https://nos.nl/l/2646032",
+    "samenvatting": "De brandweer heeft zes mensen gered uit een portiekwoning in het centrum van Den Haag. In de kelderbox van het pand aan de Oog in 't Zeilstraat was brand ontstaan. De brand ontstond even voor 19.00 uur. \"Het was een zoekplaatje waar de brand precies woedde\", zegt een woordvoerder van de brandweer. D",
+    "datum": "2026-12-31T20:19:32.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/A/h/K/x/J/scSC2B96W13kriW6sa36pRMNspN5JczhnX6MESg/0x157x2400x1350-1024x576.webp"
+   },
+   {
+    "titel": "Politie en brandweer in Dokkum door grote groep bekogeld met glas en vuurwerk",
+    "normalized": "politie en brandweer in dokkum door grote groep bekogeld met glas en vuurwerk",
+    "link": "https://www.nu.nl/jaarwisseling/6421494/politie-en-brandweer-in-dokkum-door-grote-groep-bekogeld-met-glas-en-vuurwerk.html",
+    "samenvatting": "In het Friese Dokkum heeft een groep van \"enkele tientallen personen\" donderdagavond rond 17.00 uur de politie en brandweer bekogeld met glas en vuurwerk. Dat bevestigt de politie tegenover NU.nl, na berichtgeving van Omrop Fryslân . Een persoon is aangehouden.",
     "datum": "2026-12-31T19:17:18.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/x31xb34a83lw_sqr256/555/0/1080/1080/politieagenten-en-brandweer-door-grote-groep-bekogeld-met-glas-en-vuurwerk.jpg"
+    "foto": "https://images.nu.nl/m/x31xb34a83lw_sqr256/555/0/1080/1080/politie-en-brandweer-in-dokkum-door-grote-groep-bekogeld-met-glas-en-vuurwerk.jpg"
    },
    {
     "titel": "Gegevens van vele tienduizenden sollicitanten mogelijk in handen van hackers, losgeld geëist",
@@ -294,13 +312,13 @@
     "foto": "https://images.cdn.nos.nl/4/D/5/h/r/T/8kQZumkwPj64dMsaa7Uag2tuMProFg8MqTiH9Fa/104x27x752x423-752x423.webp"
    },
    {
-    "titel": "Live | Jaarwisseling | Huis Maastricht ontruimd vanwege 'dartbom', site Staatsloterij plat door drukte",
-    "normalized": "live jaarwisseling huis maastricht ontruimd vanwege dartbom site staatsloterij plat door drukte",
-    "link": "https://www.nu.nl/binnenland/6421483/jaarwisseling-huis-maastricht-ontruimd-vanwege-dartbom-site-staatsloterij-plat-door-drukte.html",
+    "titel": "Live | Jaarwisseling | Geknal door vuurwerk in grote steden begint later, maar neemt nu toe",
+    "normalized": "live jaarwisseling geknal door vuurwerk in grote steden begint later maar neemt nu toe",
+    "link": "https://www.nu.nl/binnenland/6421483/jaarwisseling-geknal-door-vuurwerk-in-grote-steden-begint-later-maar-neemt-nu-toe.html",
     "samenvatting": "Welkom in dit liveblog! Hier houden we je op de hoogte van de jaarwisseling van 2026 naar 2027.",
     "datum": "2026-12-31T16:32:30.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/chnxhsfagezg_sqr256/926/0/4333/4333/jaarwisseling-huis-maastricht-ontruimd-vanwege-dartbom-site-staatsloterij-plat-door-drukte.jpg"
+    "foto": "https://images.nu.nl/m/chnxhsfagezg_sqr256/926/0/4333/4333/jaarwisseling-geknal-door-vuurwerk-in-grote-steden-begint-later-maar-neemt-nu-toe.jpg"
    },
    {
     "titel": "Verdachten in zaak rond steekpartij Poortugaal blijven nog zeker twee weken vast",
@@ -312,8 +330,8 @@
     "foto": "https://images.cdn.nos.nl/7/A/4/U/u/N/LEiKxwzebLK5JbBnxpNBE5JRRtHNKyKkfQ1Eeco/8x4x3984x2241-1024x576.webp"
    },
    {
-    "titel": "Op diverse plekken illegaal vuurwerp en geknutselde explosieven gevonden",
-    "normalized": "op diverse plekken illegaal vuurwerp en geknutselde explosieven gevonden",
+    "titel": "Op diverse plekken illegaal vuurwerk en geknutselde explosieven gevonden",
+    "normalized": "op diverse plekken illegaal vuurwerk en geknutselde explosieven gevonden",
     "link": "https://nos.nl/l/2646020",
     "samenvatting": "Op verschillende plekken in Nederland heeft de politie gisteren en vandaag illegaal vuurwerk opgespoord. Op twee plekken, in Maastricht en Winterswijk, vond de politie in elkaar geknutselde explosieven. In de berging van een woning in Katwijk trof de politie gisteren 162 kilo zwaar illegaal vuurwerk",
     "datum": "2026-12-31T16:23:51.000Z",
@@ -526,32 +544,23 @@
     "datum": "2026-12-30T12:56:44.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/q/a/N/v/c/XWScRY4huywrEGeNjtoEo1HGkHnJSPDg8Jx8oX/8x229x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Man wil in Utrecht inrijden op drie agenten en verwondt later agent bij aanhouding",
-    "normalized": "man wil in utrecht inrijden op drie agenten en verwondt later agent bij aanhouding",
-    "link": "https://www.nu.nl/binnenland/6421346/man-wil-in-utrecht-inrijden-op-drie-agenten-en-verwondt-later-agent-bij-aanhouding.html",
-    "samenvatting": "Een negentienjarige man heeft dinsdagavond in Utrecht geprobeerd met hoge snelheid in te rijden op drie politieagenten. Later die avond werd de man aangehouden, waarbij hij een agent verwondde.",
-    "datum": "2026-12-30T12:47:49.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/01lx1ftau2ns_sqr256/427/0/3413/3413/man-wil-in-utrecht-inrijden-op-drie-agenten-en-verwondt-later-agent-bij-aanhouding.jpg"
-   },
-   {
-    "titel": "Voor het eerst sinds augustus geen asielzoekers in noodnachtopvang",
-    "normalized": "voor het eerst sinds augustus geen asielzoekers in noodnachtopvang",
-    "link": "https://www.nu.nl/binnenland/6421345/voor-het-eerst-sinds-augustus-geen-asielzoekers-in-noodnachtopvang.html",
-    "samenvatting": "Het Rode Kruis heeft voor het eerst sinds begin augustus geen asielzoekers hoeven op te vangen in de noodnachtopvang, laat de hulporganisatie weten. Sinds 24 december sliepen er geen asielzoekers in de noodopvang in het Drentse Beilen.",
-    "datum": "2026-12-30T12:28:53.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/s4sxd9na32mt_sqr256/1482/3/3323/3323/voor-het-eerst-sinds-augustus-geen-asielzoekers-in-noodnachtopvang.jpg"
    }
   ],
   "buitenland": [
    {
+    "titel": "Nederlandse jongen (14) overleden na skiongeluk in Oostenrijk",
+    "normalized": "nederlandse jongen 14 overleden na skiongeluk in oostenrijk",
+    "link": "https://www.nu.nl/buitenland/6421500/nederlandse-jongen-14-overleden-na-skiongeluk-in-oostenrijk.html",
+    "samenvatting": "Een Nederlandse jongen van veertien is donderdag overleden in Oostenrijk na een skiongeluk, meldt de politie van de deelstaat Tirol. Hij raakte een dag eerder zwaargewond na een val in het Oostenrijkse skigebied Fiss-Ladis.",
+    "datum": "2026-12-31T20:22:20.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/fxzx0qkagcvv_sqr256/1035/0/3456/3456/nederlandse-jongen-14-overleden-na-skiongeluk-in-oostenrijk.jpg"
+   },
+   {
     "titel": "Oekraïners gaan het nieuwe jaar in met stroomuitval en dreigende aanvallen",
     "normalized": "oekrainers gaan het nieuwe jaar in met stroomuitval en dreigende aanvallen",
     "link": "https://www.nu.nl/buitenland/6421496/oekrainers-gaan-het-nieuwe-jaar-in-met-stroomuitval-en-dreigende-aanvallen.html",
-    "samenvatting": "Te midden van grote stroomstoringen in het land zullen Oekraïners het nieuwe jaar inluiden. Daarnaast loopt het 48-uur durende staakt-het-vuren tussen Rusland en Oekraïne bijna af, waardoor nieuwe aanvallen in het vooruitzicht zitten.",
+    "samenvatting": "Oekraïners hebben rond de jaarwisseling te maken met grote stroomstoringen in het land. Daarnaast loopt het 48-uur durende staakt-het-vuren tussen Rusland en Oekraïne bijna af, waardoor nieuwe aanvallen verwacht kunnen worden.",
     "datum": "2026-12-31T19:53:59.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/migxtncaf1cv_sqr256/1205/0/3001/3001/oekrainers-gaan-het-nieuwe-jaar-in-met-stroomuitval-en-dreigende-aanvallen.jpg"
@@ -807,15 +816,6 @@
     "datum": "2026-12-30T20:49:15.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/G/u/H/p/E/ZyvTs3xePJutpNqtMiJXQbAmb7YfZfuMcuiL6Ur/8x249x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Aanvallen en doden gemeld voorafgaand aan nieuw tijdelijk bestand in Oekraïne",
-    "normalized": "aanvallen en doden gemeld voorafgaand aan nieuw tijdelijk bestand in oekraine",
-    "link": "https://www.nu.nl/spanningen-oekraine/6421327/aanvallen-en-doden-gemeld-voorafgaand-aan-nieuw-tijdelijk-bestand-in-oekraine.html",
-    "samenvatting": "Het tweede tijdelijke staakt-het-vuren in Oekraïne is woensdagavond om 22.01 uur ingegaan. Het bestand rond de jaarwisseling loopt tot vrijdag 22.01 uur (Nederlandse tijd). In de aanloop naar het bestand voerde Rusland nog een grote aanval uit op de Oekraïense energievoorziening.",
-    "datum": "2026-12-30T20:15:13.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/727xgj3as0sg_sqr256/1055/0/2934/2934/aanvallen-en-doden-gemeld-voorafgaand-aan-nieuw-tijdelijk-bestand-in-oekraine.jpg"
    }
   ],
   "politiek": [
@@ -1937,11 +1937,29 @@
     "foto": ""
    },
    {
+    "titel": "Vrienden blijven Floortje (21) steunen na ongeluk: ‘Ze is een spontane meid, maar ineens kon ze amper praten’",
+    "normalized": "vrienden blijven floortje 21 steunen na ongeluk ze is een spontane meid maar ineens kon ze amper praten",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVzduRUFuM2ZpVk9ScFM0ZWQ3R0cxLW85YVpOMkIxc3NLeXN0RHk4Q2JOZ21xVFZIU0pxckxfMXAtb3lMZ2pQMWF2c1hBNWpBbmwxbzd5WlZCNVZha2xwMVVtZ2RWcUhrdVpqb2FkZWZtOFhoTGs3dHh6aHZieHVxSldpM21pM2xfWWpmNGtOTXRfTE5wMkZTMEJ2YUJBTVVIUWYwZGtJbE8xX3FwSWFlel9UR1hfcU4wWGQ0VEJpMWVQZnFFTGhCOGIyUGNsMUs1S0hDaVdQamJKN1E?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T19:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Nederlandse jongen (14) zwaargewond na val op Oostenrijkse piste in bijzijn van familie, traumaheli ingezet",
     "normalized": "nederlandse jongen 14 zwaargewond na val op oostenrijkse piste in bijzijn van familie traumaheli ingezet",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMEZyaTViQTQxVGtVbjBsaG1RMWNWWVlkdzJieHk4cnBNVTkyU2dFRjYzMHpkTUtUMzBjWDkxYzI5VXFpN1RRTEw5UWt0d3pLS1JjTEpHcmZhREI2eklwQVhBNURJb1lZS1VMQjl4MTViSE9xbU5pR24tblBaOHZoQzhadkRUdE9BSGdZdVAyRDd6WmxMV0l3d1ZxbUJDcWJyeWlNM3QyOFp0UG94ZTJPdWxsaDVIRHV0YjNEa1dXa0RELWEzaHo4cy1yNEhGSmZSTHRYaWgzaUxBa0dD?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T18:47:11.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Nederlandse jongen (14) overleden na val op Oostenrijkse piste",
+    "normalized": "nederlandse jongen 14 overleden na val op oostenrijkse piste",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMS1xazZBRUxEeld5T1ZHcjNzX2dSX1dJUTdSeTVmTTNFUjd1UldUMWJpU09Na2stMkJnN0JTYkNKc3VvamdneWpoVU5uZFlrSGktdGp0azNuRUp1UVA5MVVtMmlLbk5EVXA2a2NrbEpaYlZwZUlIVjRDRmtiY3FOTE9ORDBQdGhRRG1DNzh1T0JhYWhDTTgyVUxfU3JlakVsMEE?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T18:47:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1991,15 +2009,6 @@
     "foto": ""
    },
    {
-    "titel": "Betaal- en reisdocumentgegevens van miljoenen TUI-klanten op straat, mogelijk ook Nederlanders getroffen",
-    "normalized": "betaal en reisdocumentgegevens van miljoenen tui klanten op straat mogelijk ook nederlanders getroffen",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV1JZYjVSRmFEc011b2FaT1c0dFNuZVlnekYya2tUTWtSelJaWG4tR21YbGZNNVEtWWVJVzdxWFdFQmpjbFk4T3JxODlvNHRPV1p0MURxVlNwR1V2NnkzUUFWZ2dRRkF5WnhBZnphTHZtaEN6MGg5TllZX0FTZ05fczNrdkR4dzBOMGtuNllKLVlONE54blBGYTJPTGNTcE51d0NJdjd0dVZlUDRfWmxkMlZzcDY4NXMzTDMzdEFMajIxQzNObUdSQVBzelRjam5EZHlrbU5oaTlUZw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T16:02:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Live jaarwisseling Zeeland | Eerste jaarwisseling met landelijk vuurwerkverbod",
     "normalized": "live jaarwisseling zeeland eerste jaarwisseling met landelijk vuurwerkverbod",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTzY4T3lFZWtaWGlLWGtuZ2dHdWJrb1gtbXJsVDVnS1dVV2RuZFlKbEdDdXRERjBSa0M0ZHFUOTNwcHdaQ1l6dzBjWWlfeXZHY05UTlB4NUg5dk9GSXJaT09qX040Y0pqeVpYUGVoYkJOajd5SnUwNHNKdGJBTEl5QTRUR0V5YUt1UGZ6ZDZjS29JYmREZWV4LWp2N3Y0eDUwT1hKcVZsakxFSUVyNHBLb054SjVRY3c?oc=5",
@@ -2009,9 +2018,9 @@
     "foto": ""
    },
    {
-    "titel": "Eerste jaarwisseling met landelijk vuurwerkverbod: brandjes in Arnemuiden en carbidschieten in Tholen",
-    "normalized": "eerste jaarwisseling met landelijk vuurwerkverbod brandjes in arnemuiden en carbidschieten in tholen",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd2hFdG1tUnlEaXplaTR2S0N4U1A4dFhHZHZRZjJMNEU2OENVZHRfdU1JdlU4bXk5c2FEMEdodDdRV0xob2MxRFRKTjNxSWIwT20wNWxKbF9DM3JONlBRZWR1YmluV3E0WndMeWhHdHZISlAyLVZxZ0NjVUhUTEd2RXJhaE51LWFCTmEwakE5QWNGYV91T3VZdnJ0M0d5b1FKQklqekJaSFA0bmZycFFURFR3anc2RU1xUEwtZlFOVUx6bjM4WUktUkUwX2ZXNnhobDROaVVYNA?oc=5",
+    "titel": "Handhavers nemen vuurwerk in beslag, brandjes in Arnemuiden en carbidschieten in Tholen",
+    "normalized": "handhavers nemen vuurwerk in beslag brandjes in arnemuiden en carbidschieten in tholen",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMi1LbjFUSWJxUGRrblFLR3p3MVF5YVphdDdienNfM1ZNVm1MUWFTRzBJYVd0c1lJVHFoQWxKTjQ0SGtyZkRWZkdHUk9WZVM5S0FuSmRyMlMwbEl0QkNOQmVacXl6Tmt2c2J6WkpYdHQzSzBBdDNxWjNJc1lmTkVjMVA3LVhFcFdJQ0ZwbHp6UE8weVFVTGN6SU45VWVnM2EtYTdZWkk4UmpULUNfeVdQVWFEMEtRN202UDhqbjVLY0Zvb0kw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T16:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2054,6 +2063,15 @@
     "foto": ""
    },
    {
+    "titel": "Alleen traditionele oliebollen met krenten en poedersuiker? In Goes niet: daar bakken ze ook Stëlz-smaken",
+    "normalized": "alleen traditionele oliebollen met krenten en poedersuiker in goes niet daar bakken ze ook stelz smaken",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX1pqMnhpSmpocDBzdldqMGsySFByT21oRWplTlJyZXI2dHZ3eno5OGJYSnA5eEVMVlB0XzBaWXRkTDU1Q3kwOFVFdURBMWpac2lyNDBDUWwwNjZkVkdMUDF0aFpqQlBWRG9mMi1TUF9Ldzc2RVZwU0p1bWlGZUNxc0kxTU1FRFB4WDNhME5FZkd5VTBPZ2hySWVrenNlYThxRXJXejM1M0ZtNW1MSEM2dXl0NmtJQlRUOHVlYXBOZy1Hazh0cnlRWEhqaDFHdC05a1hZ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T13:03:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Nieuw-Zeeland verwelkomt 2027 met vuurwerkshow",
     "normalized": "nieuw zeeland verwelkomt 2027 met vuurwerkshow",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc3pXWWZud25oc2ZEaVY5eE44ajQ3a3Zwc2h4dzRqSUhiR0pmTmdpSEdHRzJXRzVwTW5XNWw1RTVTV052RWF4WDh1VEp0a2V5OWY4YXBUVkhpWVhvVU9hOS1IMC1mUlBCeTNJY0VoTHVacnZ6VW5KMUs4QUYxdC12Tk9sS2tOcXFNMFFIMzNMclZqYkEt?oc=5",
@@ -2074,7 +2092,7 @@
    {
     "titel": "Dit hield Zeeland in zijn greep: de tien best gelezen verhalen van 2026",
     "normalized": "dit hield zeeland in zijn greep de tien best gelezen verhalen van 2026",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUJCcjlJdHRhdHhGZjQ1V3FRUHE0enVqOHVzU2RxUkQ3eURmN2NUdTdJeXdEaHFnNzhhbXRfaUtJTUZPeGZ6dzJsc1RVcS0yQ05TYVRSVmZmTFlnY1k1blVZSUE0aTI1TGxzZURSdmxndUVTenNZMndHZlNNQmdMOURsd0d0SGJENGlOTzBxS05YLVR3MDhGaHJhSlZCQ3gwV3RZaWRIT2tPWEhSWXc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdHY1bnFuM2VKcHFTYXlBYk1zTURGNTJpSmFOdXVRanFINE4zUVY2RVNsOWhLZVpmWXpZN0VIS2hfZFk1UlFmelRlb2tHa1ZTNzNlM1lMaUN4LXBLMkdlVk90ZzVjZXhoSW5MN0hGdE03ZHJUbU5kQVdZWVl5LXRLUzlJUUZ1YVhpZmVBQ0p5c3BPenI5d1l5MUlUZ3hYbUNEaHRjYkhlb0w3RTJ4MVZz?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T11:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2135,6 +2153,15 @@
     "foto": ""
    },
    {
+    "titel": "16 jaar dakloos, maar geen jaar was zo krankzinnig als 2026",
+    "normalized": "16 jaar dakloos maar geen jaar was zo krankzinnig als 2026",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTGhLWHdWbXJCcVZTM0ZqYlVQQWRLUFpQcWNBRVlzZF9Ua3VRRkQ4ZUVWaFVOUWo2eVBocXMyMmFMV1A4bzZZMm5TNWpkaTZEbjRkSUpLRVhyRW5uRXJmc01pRTJiRnMwdlItb01haHluNXFTOTB5UEdqbUIxdDVLQ3ptVVJRQTBkcnhsSmpjU0xSYzdqbWFfMGtlb2JUZWM?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T08:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Deze Zeeuwse stad pakt landelijk warmterecord én is opnieuw de allerzonnigste plek",
     "normalized": "deze zeeuwse stad pakt landelijk warmterecord en is opnieuw de allerzonnigste plek",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONFZxUnJ6Y0VZXzZYa1JYWEpJazBGbnEtSlppemhaQ2ZYLW5HNWJSVEZYVFlGel96bVZ6M2gtWHlNQ25SQ1VWWnd2d2tNdnEtUGlwUWJkU3NYazlpWTd0YnpOQk9PM1FqVERIemMteDJSMjFLd1VFQlZqZjlBNUlzWWs5eVZ1TFhHd2JNWkhUSi1ueHJjSDhuZWF0YjhkeUxsUTFIaTNPcHlyaGtPQnZVTUdzSE1MaGtSc2VxSVhRZw?oc=5",
@@ -2149,33 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQczNZcmNZSFR4SFptN1oxV1V0cE5sampFWjdYdldnU3dRazA5NlpJY0JETGp2UE5nRjZUY3g4RDRKY0RmSkZxbG9aM0NyeTJjd0k1aW1BaHlsQ3BnV1pQUWQyakdKWWdzdVFEUDhNNWt2bW1xb0FjTnhIUWpjOWd4V0o0TmJ6MVRZUXN1UVB4dHdGcWprLWY1eXpzX2RFOTF2TkVKQzB4YnZLMXct?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T06:30:05.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Familie van Shane (16) is na vuurwerkdrama compleet ontwricht: ‘Het gemis is ondraaglijk’",
-    "normalized": "familie van shane 16 is na vuurwerkdrama compleet ontwricht het gemis is ondraaglijk",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ3l3ZEprVkdkNlJKTnZKS0pNSnZpQlNTN0MtOEo2WkdOZi14QnFUaE50MUVmbTdSazNIVmxPYlc0MlNsSGhzb19OcDdKWG9qUWJNU1J0cHZyVk9RVWdhek9JX3U1ZUp5MkZkM1JpN0FwSUMxSkt1WUNYS01Ec1RpcTFlWlpVMW9fTmJBUzJpeXAzS3RDREJyOWFfbUMtSlRpenIyOXNHXzR2azhOTHR3eWVMNmJ0dnJoYWJhdEhCeUVLUQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T06:30:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Van bankstoring tot phishing uit naam van Delta: cyberexpert Antoine de Keizer uit Goes geeft Zeeuwen een dringend digitaal noodplan",
-    "normalized": "van bankstoring tot phishing uit naam van delta cyberexpert antoine de keizer uit goes geeft zeeuwen een dringend digitaal noodplan",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSzFZYzRQLUM3QUM3ZkVuVkVIMDFWRU1hSW5mdHAxNjFUTEJrX08xTjNFQ1o3a3JkazJFVnRjOXZqOE1FZXo4NUFYbGd5WUxQUWZ5R0JETjdFV2JVRUlOeEdfNnVpcGtMUm92UlhKbkxIa1RmdHJadERJODJfb0lHVmVzeW9hZDNNZ05aLXByR2lxOHkzQVNQOUNqMjZYb3JMbi1vNUtqUFRIY2plbUg5dzVlMTFTeGdmRDF6T0RwV2RpeTd0cHk2NjQwQUE1aEdMYmF5TmtQVVdXcnIteGlSVm1TVk01U2dibTZKd1VIdnhvSnNVSmhYNw?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T05:15:02.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Dit gebeurde er in Zeeland het afgelopen jaar",
-    "normalized": "dit gebeurde er in zeeland het afgelopen jaar",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81S1lHM3pZUW9HWnRQcmhEVll6YmFKVG9icTBhTkx0c1R6SU5na1Q4cDNkdHR1SXpCQ0YzUWVwMW1IUndUNnRaSE1XX1d4YW5qWUZsQVpXQjAyUHl4eE1wSGtrTHV5MnpMbHNaYWpuRFZrRTk3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T05:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2203,7 +2203,7 @@
     "titel": "Vlammen slaan uit dak van basisschool in Oss",
     "normalized": "vlammen slaan uit dak van basisschool in oss",
     "link": "https://www.omroepbrabant.nl/nieuws/6041757/vlammen-slaan-uit-dak-van-basisschool-in-oss",
-    "samenvatting": "Bij een basisschool in Oss is brand uitgebroken. Rond kwart over zeven kwamen de eerste meldingen binnen. Het gaat om een middelbrand. De brandweer is met meerdere wagens uitgerukt.&nbsp; &#xD;&#xA; Het gaat om basisschool De Polderhof.&nbsp;Op de eerste beelden zijn flinke vlammen te zien op het da",
+    "samenvatting": "Bij een basisschool in Oss is brand uitgebroken. Rond kwart over zeven kwamen de eerste meldingen binnen. De brandweer rukte met meerdere wagens uit om de vlammen te bestrijden. &#xD;&#xA; Het gaat om basisschool De Polderhof. Op beelden zijn flinke vlammen te zien op het dak van het gebouw. In het ",
     "datum": "2026-12-31T18:35:49.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzc0NjYtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1wMlFSZURMeVhydFMxanFrVWw4V1ZXSnFIbyUyRjZ2dVpjM3NxNFpkZkgzMk0lM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
@@ -2389,13 +2389,13 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzU5NjctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz14VW9WcTNkWmpyeHZSJTJCbGRiSVJVVE9DVTBIbXJma2d0UW5ubEFjU05xVDglM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
-    "titel": "LIVE | Oudjaarsdag: fikse brand bij basisschool, illegaal vuurwerk ontdekt",
-    "normalized": "live oudjaarsdag fikse brand bij basisschool illegaal vuurwerk ontdekt",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041590/live-oudjaarsdag-fikse-brand-bij-basisschool-illegaal-vuurwerk-ontdekt",
+    "titel": "LIVE | Oudjaarsdag: Eindhoven klaar voor aftelmoment, basisschool in brand",
+    "normalized": "live oudjaarsdag eindhoven klaar voor aftelmoment basisschool in brand",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041590/live-oudjaarsdag-eindhoven-klaar-voor-aftelmoment-basisschool-in-brand",
     "samenvatting": "De laatste dag van het jaar is aangebroken. Terwijl de oliebollen over de toonbank gaan en mensen zich klaarmaken voor de jaarwisseling, bereiden ook de hulpdiensten zich voor op een bijzonder oud en nieuw. Voor het eerst geldt er een landelijk vuurwerkverbod, maar de vraag is hoe dat uitpakt. In di",
     "datum": "2026-12-31T08:00:00.000Z",
     "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzc0NjktMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1HTVFWMk16R2szMTZCNlRaaHhxYmY1QzVBVFRxWW9TZ1dBb2FHOExiZWYwJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzc1MDItMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0zTTdlOCUyRjhYamE4M2RET1BTNHU0dkcwVTFqQTNmZzJsOFJaRXF2Y1dNM1ElM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
     "titel": "Tot wel 100 vallende sterren per uur, op dit moment moet je kijken",
@@ -2408,6 +2408,15 @@
    }
   ],
   "borsele": [
+   {
+    "titel": "Carbidschieten op twee plekken in Borsele toegestaan tijdens jaarwisseling",
+    "normalized": "carbidschieten op twee plekken in borsele toegestaan tijdens jaarwisseling",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTi1qbHIyWXRkVVNjS1ZPY2NzdUFiTExTZlhZY0xDVHNGXy14RUxaaWg3NlM3VlBlTmRNQ1lzR0VjVlJtdlA0WTVYRlpXUU9EQjBiNkZBQmk2ZlVMWDRWTXphcldxNWEwdU50dDhwOGlDWC1EaGVlYldVa25laTd0cjhrRHROcDhXakVibmFyNnRqRWQ3d2Jnb1JaUHA1WHBOdWk1QlUydklnb0N6enZlX05R?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T08:40:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
    {
     "titel": "Mike (55) uit ‘s-Heerenhoek draagt zijn overleden vader Oscar op zijn huid: ‘Mijn grote held en beste vriend ineen’",
     "normalized": "mike 55 uit s heerenhoek draagt zijn overleden vader oscar op zijn huid mijn grote held en beste vriend ineen",
@@ -2440,7 +2449,7 @@
     "normalized": "broedplaats nesse in terneuzen bloeit op vlissingen en borsele moeten nog even wachten",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUFg0RWJ0dEE2dkN5RGF6V3MtSDRQd1A4TkZYaURucmJuU2NUc1ZFbXBKR2VCZHNWcHo2TDNENHYyZFo4R3Fsb0NHbTl6M3g5ZTVWTEp3OUxlUlJoUzYtYTlkMm00RmxtclpXM01IdkNkQUExRGVwTmE4MVZ1ZmxLWG04YmFqLVBENG1UNnRWTkRka25QODJBUjFUcGFMZzk0MUNQV0NEMlRINEJkOWFOY0taWXZLWTZLVzRiajRmdnRGWllhclJ1ZTNFQQ?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-30T13:38:00.000Z",
+    "datum": "2026-12-30T13:39:19.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2627,7 +2636,7 @@
    {
     "titel": "Openbare vuilnisbakken in Borsele gaan tijdelijk dicht rond jaarwisseling",
     "normalized": "openbare vuilnisbakken in borsele gaan tijdelijk dicht rond jaarwisseling",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0JnejNjVjYxQVVRczZzVU5qTEZqVkM2T01DZlJldVpYUXUwUi1YN2l3TDB6ZWEzNTlqY0JydTAwUVNDb3B6eTh6NTVoQkVqY1FaRDl6SmVqZ3hsMXJfc1VSZVdNa2lNSC1KZ19YendGREs0Tnh5OEVFbG14dDI4bmpyMmYyX0RwekNjMFVZMzBTVjVUQ0hHMTlVSnVWS1pSa2ZrNHhpZUVCQ1RERjl3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXVuQ2xuU3RicU5kU2thZ1NyS0FWcjBxbHo5NGV4bkpTUWJvOE9BQ2xrdVlnVGpOYzVINGdwWUxqMDVDQ3l1bC1SdUxYNVBucE9GR3RCUjJtdTZ6RHlkNVYwUUY2T2lyUkZqUXgwNTE4b0M4OTRIMnQxUzljNzRIRVVWZjQtTV9ObF9aVzN3REd5QXMtUXdVNEZ6QXR2ZlZTOG5PTk5KMlVEenRRb2c?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T13:35:24.000Z",
     "bron": "Google Nieuws",
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWk1Jck4zQzFOYXBNSjd3eTVrUEZtZ0ZiUTZ3NW13WjdFUXhyU2RJeGR2QXFVenBCeXJNWFdQSy15S29aQnhyMVE1SXdZVGNxWm95QTRxQjR2azFlVzh0YmUwQ0Y3bElZOHR3amdLV3g1MnFrY1lNOF9NUi10Z2JwN0JtX1drV0tNR3JpSnJqTzM4dkhtZTVYT1RNX2hDV1dHLTJiT1pIOA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-16T09:24:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Gemeentehuis Borsele heeft aangepaste openingstijden rond feestdagen",
-    "normalized": "gemeentehuis borsele heeft aangepaste openingstijden rond feestdagen",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTG9rTHBfY1VtX01CblgwSUZCLU5ibDNKOWNqd1BkbTB0MEVCaHhhV3NfYVA1VGk1bWxkZW1YU2xNcjViZnhKVVZ3eVlIRGYydWpmRE5UQmJMLVVFTEhvM21oa2VIbXVpZ1V1SG5HMEQ2RElWb01jYm9GUVQwdFVJYjFmSnBSdTFyUTRkTnJYS1FCUGoxbkl0R0RfWVd5Zk5uNVhtbjJnbGc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-15T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3036,7 +3036,7 @@
    {
     "titel": "Dutch Gymnastics brengt Your Stage naar Roosendaal",
     "normalized": "dutch gymnastics brengt your stage naar roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOHdGS2xyc1UySTlzVXlQWm9ITEpsQXVOWFBZUHVENE9yRlFGU1NqTHVOWDRBMHZMUWlhd2kyOEppcEdTdjE1QTB6dVluckFZeG5vVmJRTW5kSGRibndyTTJqS1hoMzI2aXI2U0xVR2xXdk5WbnpWaWhmekd6SnZBVkEtVURHYWIzQ3VWTnNNRUR2S1BKd25fdG13djl2S0k?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcjZyMkpmNjdzX29KRTN6aTVySTNTZ01YUkU1ZTFvYkEzY09Wb2VPOGhvQWpDck1xNFZ3WXdkRE94YmpmTnNZUzd0QkZWUEJoQUJhXzBjbGg0am1uV3pkTEhITFBYelNGWjNUV0hwRTJRTmhBRC00VHlrTTl2ZzVDMm9iOS1yZmJzYkllaTVkQmJmS1FaSjduQ19UcUlRNVpG?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T09:57:49.000Z",
     "bron": "Google Nieuws",
@@ -3090,7 +3090,7 @@
    {
     "titel": "Voertuigbrand op Gerard Doustraat in Roosendaal",
     "normalized": "voertuigbrand op gerard doustraat in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNalJFV1RZSllkYjM5V0RZZmc0WDBBaXZ2dUJ3UjdxS0lYSkNYS09sRmNxUFBuYnNHaXlRVDBtdkFveTZ6cExDTElwRkFPY2JvQ1VscWtOVVhYU2l4SXl3M2FscmFFVGwtX2dmcS16a1U1RW5IWHYtbHJTN3JFRWN1NGxMaFNvUE91UGMyRWt1N0dmRzhIYmxhSkQ4dXpxUG8?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbktuRHM4Z2pfbW5yRmFUWmZEZU9nMHZIbnBwdWZsbGE5TFh3THZRREo5b0hFcGxyLUUtYWVaek9MSUVhRzR0WFJpTlU4ZGJjNy05VWRfczUwNnFhVW9YZHdfS1M4XzhyVEFaX1h4Tmcwb2drbzhtT1B6VHViRUs0ckxxY2d0a3NfbkNVTjNfeE5yT3hzaG5iT3VLa0dQMVY3MzFnc1Vn?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T00:38:31.000Z",
     "bron": "Google Nieuws",
@@ -3135,7 +3135,7 @@
    {
     "titel": "Jos (70) wilde eigenlijk een Kattenrug, maar deze oude Amazon won het toch",
     "normalized": "jos 70 wilde eigenlijk een kattenrug maar deze oude amazon won het toch",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajl6NlpmeG1HbXdKQTM4cXdLMmFlZHRPZ3NKZlhCWHVUWjBCZDRfQ01DUjNIeXFGdlNDWHlSMXVxai1xWnNhdUdUeDhFdkJvTXVDWDFtRWU3WXQtSlhSMElQMFJjRnZ3c1NiZWlSODNPeVJELWZJNTVtb3hWanYxZDNxMGdfam5RMnNsRnJQQ1BmREdUNFFhNFhWRktTNGFsN29BNVh6LWt5RU01aGZyZg?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcUFXTmVyQzBnbXZNaVZ4bkxSeVdKTE1TOFY5U1V1NlhkMzRPeVFoMDgtN2s1ZHpLQlNPWGZ5OEl1V0tNSWpvN3RQajh4WVhZWFVMMXlsdzFWQjY4dFF1T2Q0VmIzWmgtc29XLXRuRnB6MEJaUEZENUUtWmo3a3U2RXFOdFhUUkMyTUtOUHZtMmMwd0lhb2E0TDlJSE0yN2xxUHpxellkcW5wYnN0b2VtUVhWTjhjbEk?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T12:00:41.000Z",
     "bron": "Google Nieuws",
