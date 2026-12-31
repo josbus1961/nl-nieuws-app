@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2026-12-31T04:06:34.240Z",
+ "gegenereerd": "2026-12-31T04:32:01.335Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Iemand overleden na steekincident in Vollenhove, een van verdachten ook gewond",
+    "normalized": "iemand overleden na steekincident in vollenhove een van verdachten ook gewond",
+    "link": "https://nos.nl/l/2645935",
+    "samenvatting": "In Vollenhove in Overijssel is vannacht iemand overleden na een steekincident. Rond 02.15 uur vannacht kregen de hulpdiensten een melding van een steekincident aan de Achter de Hare in Vollenhove. Er is eerste hulp verleend, maar die mocht niet baten. Het slachtoffer is ter plekke overleden. Kort na",
+    "datum": "2026-12-31T04:28:22.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/U/7/a/P/2/nrzuEKqu1uFbfmaZeMxfYHxE116Hfe9ad798C7/197x290x2832x1593-1024x576.webp"
+   },
+   {
+    "titel": "CNN: Cubaanse drones kunnen VS niet bereiken, blijkt uit recente CIA-analyse",
+    "normalized": "cnn cubaanse drones kunnen vs niet bereiken blijkt uit recente cia analyse",
+    "link": "https://nos.nl/l/2645934",
+    "samenvatting": "De Amerikaanse inlichtingendienst CIA zegt in een recente analyse dat Cuba's zelfgemaakte drones niet in staat zijn het Amerikaanse vasteland te bereiken. Dat meldt CNN op basis van drie ingewijden. Deze CIA-informatie van de afgelopen twee maanden gaat lijnrecht in tegen woorden van president Trump",
+    "datum": "2026-12-31T04:08:32.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/4/8/f/z/H/N1FBAAfUJDLSBHHBQeEJs1eGcd988d4oo9nE8ft/218x340x3376x1899-1024x576.webp"
+   },
    {
     "titel": "Recordaantal incidenten gemeld bij PersVeilig",
     "normalized": "recordaantal incidenten gemeld bij persveilig",
@@ -94,13 +112,13 @@
     "foto": "https://images.cdn.nos.nl/3/3/r/N/Z/m/C8PD2XLN7XSYJN7Q7DvDnpD1RdPHn3YbYz8ZTZD/61x19x1856x1044-1024x576.webp"
    },
    {
-    "titel": "Chinese advocaat had seks met Amerikaanse diplomaten om hen onder druk te zetten",
-    "normalized": "chinese advocaat had seks met amerikaanse diplomaten om hen onder druk te zetten",
-    "link": "https://www.nu.nl/buitenland/6421418/chinese-advocaat-had-seks-met-amerikaanse-diplomaten-om-hen-onder-druk-te-zetten.html",
+    "titel": "Chinese advocaat met banden in Peking had seks met Amerikaanse diplomaten",
+    "normalized": "chinese advocaat met banden in peking had seks met amerikaanse diplomaten",
+    "link": "https://www.nu.nl/buitenland/6421418/chinese-advocaat-met-banden-in-peking-had-seks-met-amerikaanse-diplomaten.html",
     "samenvatting": "Het Amerikaanse ministerie van Justitie doet onderzoek naar een voormalige medewerker van een groot Amerikaans advocatenkantoor. De Chinese advocaat zou seks hebben gehad met Amerikaanse diplomaten terwijl ze in contact stond met Chinese inlichtingendiensten.",
     "datum": "2026-12-30T22:03:22.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/goexnsyai5du_sqr256/1522/0/3825/3825/chinese-advocaat-had-seks-met-amerikaanse-diplomaten-om-hen-onder-druk-te-zetten.jpg"
+    "foto": "https://images.nu.nl/m/goexnsyai5du_sqr256/1522/0/3825/3825/chinese-advocaat-met-banden-in-peking-had-seks-met-amerikaanse-diplomaten.jpg"
    },
    {
     "titel": "Clint Eastwood stierf natuurlijke dood",
@@ -121,13 +139,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP301226166-1.jpg?itok=aJ9J4dAT&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Alle Nederlanders uitgeschakeld op WK darts na kansloos verlies Jermaine Wattimena",
-    "normalized": "alle nederlanders uitgeschakeld op wk darts na kansloos verlies jermaine wattimena",
-    "link": "https://www.nu.nl/darts/6421404/alle-nederlanders-uitgeschakeld-op-wk-darts-na-kansloos-verlies-jermaine-wattimena.html",
+    "titel": "Alle Nederlanders uitgeschakeld op WK darts na kansloos verlies Wattimena",
+    "normalized": "alle nederlanders uitgeschakeld op wk darts na kansloos verlies wattimena",
+    "link": "https://www.nu.nl/darts/6421404/alle-nederlanders-uitgeschakeld-op-wk-darts-na-kansloos-verlies-wattimena.html",
     "samenvatting": "Jermaine Wattimena heeft woensdag niet voor een stunt kunnen zorgen op het WK darts. 'The Machine Gun' verloor in de achtste finales met 4-1 van Luke Humphries. Daardoor zijn alle Nederlanders op het WK uitgeschakeld.",
     "datum": "2026-12-30T21:38:50.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/y0sxslua8byc_sqr256/1239/0/3600/3600/alle-nederlanders-uitgeschakeld-op-wk-darts-na-kansloos-verlies-jermaine-wattimena.jpg"
+    "foto": "https://images.nu.nl/m/y0sxslua8byc_sqr256/1239/0/3600/3600/alle-nederlanders-uitgeschakeld-op-wk-darts-na-kansloos-verlies-wattimena.jpg"
    },
    {
     "titel": "Op ruim 60 plekken mag toch vuurwerk worden afgestoken tijdens jaarwisseling",
@@ -254,27 +272,18 @@
     "datum": "2026-12-30T20:31:27.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/30/Scherm_afbeelding%202026-12-30%20om%2021.18.15-redacted_dot_app%20%281%29.png?itok=QIaN9u-z&amp;offsetX=0&amp;offsetY=301&amp;cropWidth=1232&amp;cropHeight=693&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Vincent Croiset ging op boksles na scheiding van Tjitske Reidinga: 'Mannelijkheid terugvinden'",
-    "normalized": "vincent croiset ging op boksles na scheiding van tjitske reidinga mannelijkheid terugvinden",
-    "link": "https://www.rtl.nl/boulevard/video/277f8c52-80a8-4983-b728-8705d83a0e64/vincent-croiset-ging-op-boksles-na-scheiding",
-    "samenvatting": "Vincent Croiset (54) zag zijn huwelijk met Tjitske Reidinga (54) in 2014 stranden nadat zij verliefd was geworden op Peter Blok (66). Gekrenkt in zijn trots besloot Vincent bokslessen te nemen om zijn mannelijkheid terug te vinden, zo vertelt hij in 'Het Waren 2 Fantastische Dagen'.",
-    "datum": "2026-12-30T20:30:38.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=277f8c52-80a8-4983-b728-8705d83a0e64"
-   },
-   {
-    "titel": "Nieuwe Corinthians-voorzitter hekelt Memphis: 'Had hem ontslagen na videoclip'",
-    "normalized": "nieuwe corinthians voorzitter hekelt memphis had hem ontslagen na videoclip",
-    "link": "https://www.nu.nl/voetbal/6421411/nieuwe-corinthians-voorzitter-hekelt-memphis-had-hem-ontslagen-na-videoclip.html",
-    "samenvatting": "De nieuwe Corinthians-voorzitter Armando Mendonça heeft hard uitgehaald naar Memphis Depay. De bestuurder zou de Oranjetopscorer aller tijden hebben ontslagen na een videoclip waarin het complex van de club in brand stond.",
-    "datum": "2026-12-30T20:27:38.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/r99xn2ian209_sqr256/956/194/2430/2430/nieuwe-corinthians-voorzitter-hekelt-memphis-had-hem-ontslagen-na-videoclip.jpg"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Iemand overleden na steekincident in Vollenhove, een van verdachten ook gewond",
+    "normalized": "iemand overleden na steekincident in vollenhove een van verdachten ook gewond",
+    "link": "https://nos.nl/l/2645935",
+    "samenvatting": "In Vollenhove in Overijssel is vannacht iemand overleden na een steekincident. Rond 02.15 uur vannacht kregen de hulpdiensten een melding van een steekincident aan de Achter de Hare in Vollenhove. Er is eerste hulp verleend, maar die mocht niet baten. Het slachtoffer is ter plekke overleden. Kort na",
+    "datum": "2026-12-31T04:28:22.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/U/7/a/P/2/nrzuEKqu1uFbfmaZeMxfYHxE116Hfe9ad798C7/197x290x2832x1593-1024x576.webp"
+   },
    {
     "titel": "Politie vindt ruim 3000 kilo sier- en knalvuurwerk, 68-jarige man aangehouden",
     "normalized": "politie vindt ruim 3000 kilo sier en knalvuurwerk 68 jarige man aangehouden",
@@ -339,13 +348,13 @@
     "foto": "https://images.nu.nl/m/vbjxtfqaosa8_sqr256/220/0/1536/1536/beekse-bergen-plaatst-bankje-voor-verzorger-die-omkwam-bij-panteraanval.jpg"
    },
    {
-    "titel": "Live | Jaarwisseling | Minderjarige vast na vuurwerkincident met twee agenten",
-    "normalized": "live jaarwisseling minderjarige vast na vuurwerkincident met twee agenten",
-    "link": "https://www.nu.nl/binnenland/6421380/jaarwisseling-minderjarige-vast-na-vuurwerkincident-met-twee-agenten.html",
+    "titel": "Live | Jaarwisseling | Vreugdevuren Duindorp en Scheveningen aangestoken",
+    "normalized": "live jaarwisseling vreugdevuren duindorp en scheveningen aangestoken",
+    "link": "https://www.nu.nl/binnenland/6421380/jaarwisseling-vreugdevuren-duindorp-en-scheveningen-aangestoken.html",
     "samenvatting": "Welkom in dit liveblog! Hier houden we je op de hoogte van de jaarwisseling van 2026 naar 2027.",
     "datum": "2026-12-30T18:01:47.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/r47xsfla8w4d_sqr256/706/0/3223/3223/jaarwisseling-minderjarige-vast-na-vuurwerkincident-met-twee-agenten.jpg"
+    "foto": "https://images.nu.nl/m/i7gxzjwaxucs_sqr256/1001/0/4000/4000/jaarwisseling-vreugdevuren-duindorp-en-scheveningen-aangestoken.jpg"
    },
    {
     "titel": "In het brandwondencentrum weten ze het al jaren: 'kindervuurwerk' bestaat niet",
@@ -535,18 +544,18 @@
     "datum": "2026-12-29T17:47:49.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/soox8piauz9l_sqr256/962/0/3999/3999/is-carbidschieten-het-alternatief-voor-vuurwerk-dan-maken-ze-explosieven.jpg"
-   },
-   {
-    "titel": "Politie schiet twee agressieve honden dood in Drents Nieuwlande",
-    "normalized": "politie schiet twee agressieve honden dood in drents nieuwlande",
-    "link": "https://www.nu.nl/binnenland/6421282/politie-schiet-twee-agressieve-honden-dood-in-drents-nieuwlande.html",
-    "samenvatting": "De politie heeft dinsdag twee honden doodgeschoten in het Drentse Nieuwlande. De honden zouden agressief zijn geweest.",
-    "datum": "2026-12-29T15:44:12.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/wy4x9hmamyxy_sqr256/284/0/1294/1294/politie-schiet-twee-agressieve-honden-dood-in-drents-nieuwlande.jpg"
    }
   ],
   "buitenland": [
+   {
+    "titel": "CNN: Cubaanse drones kunnen VS niet bereiken, blijkt uit recente CIA-analyse",
+    "normalized": "cnn cubaanse drones kunnen vs niet bereiken blijkt uit recente cia analyse",
+    "link": "https://nos.nl/l/2645934",
+    "samenvatting": "De Amerikaanse inlichtingendienst CIA zegt in een recente analyse dat Cuba's zelfgemaakte drones niet in staat zijn het Amerikaanse vasteland te bereiken. Dat meldt CNN op basis van drie ingewijden. Deze CIA-informatie van de afgelopen twee maanden gaat lijnrecht in tegen woorden van president Trump",
+    "datum": "2026-12-31T04:08:32.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/4/8/f/z/H/N1FBAAfUJDLSBHHBQeEJs1eGcd988d4oo9nE8ft/218x340x3376x1899-1024x576.webp"
+   },
    {
     "titel": "Na de bommen op Cuba verlangt Little Havana naar 'Cuba Libre': 'Ik hoop het nog mee te maken'",
     "normalized": "na de bommen op cuba verlangt little havana naar cuba libre ik hoop het nog mee te maken",
@@ -807,15 +816,6 @@
     "datum": "2026-12-30T09:00:30.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/8/D/N/f/y/p/MqZZX9M7eAfyaHmPUapkRoBeD9MnSpTJRngWhUF/1420x1118x1648x927-1024x576.webp"
-   },
-   {
-    "titel": "Poetin wil in Oekraïne door op ingeslagen weg van oorlog en verovering",
-    "normalized": "poetin wil in oekraine door op ingeslagen weg van oorlog en verovering",
-    "link": "https://www.nu.nl/spanningen-oekraine/6421317/poetin-wil-in-oekraine-door-op-ingeslagen-weg-van-oorlog-en-verovering.html",
-    "samenvatting": "De laatste twee weken van het jaar maken duidelijk dat Rusland niet bereid is de oorlog in Oekraïne te beëindigen. President Vladimir Poetin zegt zelf eerst zijn oorlogsdoelen te willen behalen. De Verenigde Staten staan hem daarbij amper in de weg.",
-    "datum": "2026-12-30T08:56:02.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/fcqx35pabl27_sqr256/3602/943/4521/4521/poetin-wil-in-oekraine-door-op-ingeslagen-weg-van-oorlog-en-verovering.jpg"
    }
   ],
   "politiek": [
@@ -1910,38 +1910,11 @@
   ],
   "zeeland": [
    {
-    "titel": "ME ter plaatse in Floradorp in Amsterdam-Noord vanwege onrust",
-    "normalized": "me ter plaatse in floradorp in amsterdam noord vanwege onrust",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM0dnNzNwNERDZXB4cFpwR1BWQnJfYUxrM3kwYkJ4em5oTWlDalZ6TUtmd3h6Y19zR1daOFRESmR4VDA2OTEzcV93djZ5bFZXWkQtUEUwQW1FczlqSE9RZlVPaVJxV1hfQnRWS2VEM195UktQcW5QTlNaSS0tSmcxVDJXQzU1dFRxUU9pdTJhbzRzMXRPOVE4TWRVVndZV3NuOGxv?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-30T22:18:18.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Auto op z'n kop na botsing in Terneuzen",
     "normalized": "auto op z n kop na botsing in terneuzen",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3NpRzJKTmNXRG5vampMVmFXMjBubmxtODZIOWhEaEFRakhYLXdoYXRteVJ4TmFwV0ctbWFKU00ybTZ2WXp6ZGZNUVBGOXZKbTlGcUdfeWJnbWp0ODZfNWVZWlU5QTFtb0FWMFlfUzYtMHZzaWxsT1lwekRXNVpKbzU4Zw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T21:25:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Gewone dolfijn aangespoeld op het strand bij Westkapelle",
-    "normalized": "gewone dolfijn aangespoeld op het strand bij westkapelle",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDZid2tlblhoVk9GVDNmbW81bVRxU081THFrRExsQ0ZpWEVMOE1NcFBHdUlBNkdEWGRsaG02OHlxcDhkUXlCX0pCejJfc0l5T0F1OVV0OXhwZldFMmFzSlktcmNIOGR3QTc0MDRFUnlCSVpVWkoyM3hmdXpsU3RSSmRWbE4wa1k3T1FvMGRyM3JlSkJ6LUFVV2FLOEhTQU5kM1RR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-30T21:09:23.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Tientallen deelnemers strijden om titel Koning(in) Slabberjannen 2026 in Oudelande: 'Mijn motto is om heel Nederland te laten Slaberjannen'",
-    "normalized": "tientallen deelnemers strijden om titel koning in slabberjannen 2026 in oudelande mijn motto is om heel nederland te laten slaberjannen",
-    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQWdwblRzdmdFWDRGcW9lTGVCVjNoQVZzRFBxQ1NnNUxzV2lZRlg5Tk1GX3o2alNQV3doWUNjck5pcXFpMnZibm8zd2RqV1Z6ZFFVT2hEbE1zeWRsV2RsVHh5a0RicHNUbTltYzVZNDR1YzRmOFNmX3pzVXl5bWVWNE1pTjhPTk5JVktBd255eVE1UXR4eDc3TzEzLUM2cGNVeldqT25mbUpNckJzYktGRXRRb2tmb2FWZU1ScXNQU0JxbDBuM1JNZEZoOUs4YkhjX0xTMWQ2emcwVUVscVhHZlZrWjRIWHl3c2YxVDU1Q1FDU0FJcmNaRFlTSEI4cHFCRFI4WXNUQUVaUGc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-30T20:49:28.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2117,6 +2090,15 @@
     "foto": ""
    },
    {
+    "titel": "Buurvrouw in Kortgene krijgt gelijk: rechter vernietigt gemeentelijke vergunning voor verbouwing",
+    "normalized": "buurvrouw in kortgene krijgt gelijk rechter vernietigt gemeentelijke vergunning voor verbouwing",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU09uYmVwNllNLW5BbGJLVFVfRW5PTVRMNzBkeFZGSlRKM2s5Zk5UcEdLS2todFU0eTB0NkI4c0JzYkZGUm1MWEZNVmgyT0ZDTWNRTllhazBqdmRSUGJwWWpKbEo2ZlB0aUVJcXVaenhMYU10MmVpQ0VFeGlEb0h2ZElTTDVhTzJZUlZlbXlBb3hqSlYwNGdZdjc3eV9uLU9wcmY5SnRRM2gwZmVsakRRVE1CNm91UEF0UGQ5TVJYRER3LXNYaUtvQ0lURVlORjhncEM5X21B?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T10:32:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Straks staan hier 5000 auto’s: provincie legt tijdelijke parkeerterreinen aan voor Westerscheldetunnel",
     "normalized": "straks staan hier 5000 auto s provincie legt tijdelijke parkeerterreinen aan voor westerscheldetunnel",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZXloaVM2Tl9ZN3FlRzY3MVhiUkpLemtZdmpkOWlHX2ptQWdOWl9KeF9zcTNKU1dSVV9CMkhnTVhsSWUzeUstMktDdHA2YnB2R3laMHdGTVpmNk1RU2xkVUdja0puY0JVVFNCQVpaTTR2M3NEaGtLSm5id0dzenBuYzJWckN5NFZFbEZWU0VYSjJIQ1Z6dmtUY2NZdXVueWNLbEV0aGZWWVhuWDZzZTZCeVN1T1hZZ2d1Qkg0WXp5NUR6SFhFTUZsR2R0a1dQZGlPd09rR1B3?oc=5",
@@ -2176,6 +2158,24 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSUlBRWVFb085LVBSb1U1cFU5alFHUzlZTmQwajdjemZnMkJXSmZGUjh3TVNhTDZWNi0yVlg5ajZ0SG9RajBFS2FXVV9JYlpjaXBQQ2ZJSW9WOTZHTzhlVV9ZZFAxTEZiVUhlRWxSaUJnWHJnTGxMdWZyUVBGQTFoT1BjU19QdW04TFUyWXVKV1B4UXF0bXR2THR2YjdLQQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T20:27:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Winter Wonder Wandeling krijgt dankzij jonge organisatoren een tweede leven",
+    "normalized": "winter wonder wandeling krijgt dankzij jonge organisatoren een tweede leven",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNl9TSzc1ZF9sTjVCTElsNXFkT2QxcGtjY3RDRnB1blN0Wlg2NjFGVmIyaVYxV0RlRHN5NjViZ1ZXLWxRV2tJd3FoNFc4NDVRYjZnczAtYVlDWmg1b2Utc3hQdGQxN3ByeG9ubnNsNkhyYTA4TV95QUVYa2thdERsaWVrdzlyNFpwRXZIOFRWQU1KWTByNWp4b1o4R3V6bDg0b0RaX3l3b2cxWkJmS1llMmpUcGxqVFdQX2NNUQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T20:17:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Wie denkt slim te zijn om vuurwerk net over de grens af te steken, riskeert een boete",
+    "normalized": "wie denkt slim te zijn om vuurwerk net over de grens af te steken riskeert een boete",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcE16RV9FUFpObFlFSENtNDB6OWJIMXN6cGVLVWFiMXpWOFBMZUFpRTdISmRpcUZZOVMwS2MycFdBN2d3QmMwLTFLU0tDWDhvLWdIM24xbXhUa1NuNUZNRXBHUTZVY3ppTnlMaVY4eURhMFBPMW55UXk2NVVKWWQ4S2pfejM0bVFCZ2swbFFuN1MwLVNUS1lfQTYwYlNKYW80d2V6YnJ0QXBNZ0FRa3hOdHI1c0trdXNMWFpIT1pEOEdpRHVmUTVQbg?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T19:04:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2463,15 +2463,6 @@
     "foto": ""
    },
    {
-    "titel": "Brand op Baarlandsezandweg in 's-Gravenpolder gemeld",
-    "normalized": "brand op baarlandsezandweg in s gravenpolder gemeld",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRFBYelUzMjVZZ2hucVUxVmtOQWw2QW4xT1k4QklWbVptRVFxUGhSZmNpRjM1dW8wd2dlbVNEc1paWmZGTGtrb2xidGJNclQxT2xDcG4tYmltQm9PS0F0U19lWmRUZ1hRaVRZTHRYakN4bGZobnJEd2tFU0dqTXBsOVUwRFZabWxWQk9BN0QwUWlQVTlHT3F3RlBzY0Y3R2Qx?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T21:53:59.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Kerstvakantie? Lever oude apparaten en batterijen in!",
     "normalized": "kerstvakantie lever oude apparaten en batterijen in",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdlhxSjJSVXdSMk9jYkZkd0c0NU4xU3pONkxxb0IzcTJjcnU5Nnl2YTZNYW5RZ2UwVzVXZlpDeU5NNHpkUlJRdGhDdEZKNnh5TmdITzAwOFhOd3FZb0V1TENrWFd4R2RGSTFWX1BBYnFWTlIzVmRhbnpzcVV6S1VMMzRodS0yNUJBX3dLTkJrRFA2a21GczMwQ0w2YVBzM0p6SktjRjFR?oc=5",
@@ -2648,6 +2639,15 @@
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV045cXFLMGFqdzdlZWZGQ19sZnc2blo3M1NxcEh0dy1oZHo3X3hHczdSNU1IU3pkT2E3Y09EQms1MnBnRXd3VDNfMHdYNkF1bXRJeXExLWJXeHFNNGN4Z2xwQzNFN2ZKck5zTFFLSk9JNDlWWkZVajJVa1JqOEVRaGRQdVBZOFE4R0x0N3VJQnFWMWV2N2xxaFJSWE43eVVv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T07:54:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Spreekuren wijkagent Borsele in januari en februari",
+    "normalized": "spreekuren wijkagent borsele in januari en februari",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXJNTlFVRkhyZGF0aHhCRnZfai0yb2FRUWlVb1RCVlY5N2o2b0FpYW9sc2FfckVmZVZhNkF3RGc5WnZuM1VTYzV0N2pxRDluVWVFTVJIazVteWtXT1dIeTE4VlVrTzdUVkU5RUpzenhGb0RzV0QtbmZzcFhodVl3bUhMeWZQU3AyZnMyQVBDNFgzVnVKXzQ4b3dsbl9HTmpLc2pEaA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-21T09:35:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3151,15 +3151,6 @@
     "foto": ""
    },
    {
-    "titel": "René Jaspers wint de Kerstverschieting 2026",
-    "normalized": "rene jaspers wint de kerstverschieting 2026",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONzYwMmsyT2xZV0t5eHNxTUZJVjMzQVBJOENqUWZ4Tnh3Z3h1LUdPb0VCZm9WN0c1cWFXekpMczBxNHdzMUpDSXRhUkk0TXY2RmFIUjBRN29yMDVMWjFJVzMtOTZiS2I4QWwteGVhV2t2UFROcUdOMGJ2d3VJUXFHbFMySUpwNDVzSkEwRUhzbFV1Znd0Y2hWNmxzVQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T12:02:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Etten-Leur en Roosendaal getroffen door storing bij bank: gemeenten kunnen geen betalingen doen",
     "normalized": "etten leur en roosendaal getroffen door storing bij bank gemeenten kunnen geen betalingen doen",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZU1iczJ1aGNvcXI2c3lKeDZSMk1hOHUweFNaZWIwUTdhaF8zUmtlZDB2dkZKUi00ZFdhb2d6cXRxVU5ubHkzTTZlemhObFZMOEhzN0lpLVFsUU5TTVdVT0g1MDFJWUVYd0dKUkd6dDEwc0VqcE9WY28xZUlGSk1XcWVoNW1TLVJIbkFHQ2w2Z0lxaXM0ZHNRVlQtYlNjczFfMHkyQ1laZEIwQ29EYmpLc1B3WU9KYV9ZQ3B2aXI0M01xUnF5WkswcVRuSy0?oc=5",
@@ -3217,6 +3208,15 @@
     "titel": "‘Ik fiets geen vijf meter meer zonder helm’: Mark en Christel Buijs blikken samen terug op een bewogen jaar",
     "normalized": "ik fiets geen vijf meter meer zonder helm mark en christel buijs blikken samen terug op een bewogen jaar",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMUFmQXJnQWFQSS1XTDhZZHJuMUtkemRnelR0dTZtaTNsclhQd0czVmdxZ3BHY19tRWU0MDRJdURPcEtwZ193ZTBtMVJmU0Q4TndWY2paTW9OWkMzaHc1bU1tMGM4OTJ6R3E4bGg1NzR1amFvdHFQQ0xFa1daMkNGSFJrOENMMFRUeDhGaGUtQzdfdDBkMlZpQ2tCYm5uZExlR2p6bk1nRUN2WDFIUmdrN21tMTJtUEhrVVhlSE1FUzV2bTRTR0hqVExfbXl4cElWSmowN3V1NW8xY2t2LVVKcWctcw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T09:26:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Mark en Christel Buijs sluiten jaar af dat ze nooit vergeten: ‘Ik heb dezelfde Mark teruggekregen’",
+    "normalized": "mark en christel buijs sluiten jaar af dat ze nooit vergeten ik heb dezelfde mark teruggekregen",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaWdUUGNhWUgwRUVKeTExbW1rOUE2bkdrOGh5bjkxRlZ3d0Q0YjczS2dxbVpfTk5ydW9WQlhDZUVlMTdabmhVcktxSGZyUUJud2dvaDRYYXNCQzFWWmN2c0U0bjZxVHNTTHFNak1NWG5aNUxIN0lqSjVyc0NWQVM3WnF6NmpaMVhQVExjb0hZUGR4T2tPeFphR3pYWm51LU5TclBlcnN6aGRsLXV4M2ZCd0pCc3RIcG5BS0dvSFNsRlBDd0d6TlBwMG5qRTNwY0kwb3hNdW9aTQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T09:26:00.000Z",
     "bron": "Google Nieuws",
