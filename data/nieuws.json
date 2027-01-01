@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2027-01-01T02:37:29.333Z",
+ "gegenereerd": "2027-01-01T03:02:52.047Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Ondanks verbod toch wat vuurwerk afgestoken op sommige plekken",
+    "normalized": "ondanks verbod toch wat vuurwerk afgestoken op sommige plekken",
+    "link": "https://www.rtl.nl/nieuws/video/video/de0f758d-9e85-44a8-9eb9-f0a7dc35dd90/ondanks-verbod-toch-wat-vuurwerk-afgestoken",
+    "samenvatting": "Voor het eerst geld in Nederland deze nieuwjaarsnacht een algeheel vuurwerkverbod. Op sommige plekken in het land werd toch nog wat vuurwerk afgestoken.",
+    "datum": "2027-01-01T03:01:48.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=de0f758d-9e85-44a8-9eb9-f0a7dc35dd90"
+   },
+   {
+    "titel": "Nachtelijke herdenking in Crans-Montana, jaar na fatale cafébrand",
+    "normalized": "nachtelijke herdenking in crans montana jaar na fatale cafebrand",
+    "link": "https://nos.nl/l/2646049",
+    "samenvatting": "In het Zwitserse bergdorp Crans-Montana is stilgestaan bij de dodelijke cafébrand van een jaar geleden. Honderden overlevenden en nabestaanden waren afgekomen op de nachtelijke herdenking, kort na de jaarwisseling. In de nieuwjaarsnacht van 2026 kwamen 41 bezoekers van de bar Le Constellation om het",
+    "datum": "2027-01-01T02:58:03.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/C/H/y/3/t/LMUe3zJjFrFfVF6hW6YVqL2PnhxepHU4VzLmVjr/1x313x3008x1692-1024x576.webp"
+   },
    {
     "titel": "Vuurwerk-kanonnen afgeschoten in Rotterdam, ook politie bekogeld",
     "normalized": "vuurwerk kanonnen afgeschoten in rotterdam ook politie bekogeld",
@@ -254,24 +272,6 @@
     "datum": "2026-12-31T19:14:44.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/31/Scherm%C2%ADafbeelding%202026-12-31%20om%2020.30.39.png?itok=QX3th2eQ&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=856&amp;cropHeight=481&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "In memoriam: van deze sterren moesten we in 2026 afscheid nemen",
-    "normalized": "in memoriam van deze sterren moesten we in 2026 afscheid nemen",
-    "link": "https://www.rtl.nl/boulevard/video/7735c1b2-b842-46f3-b337-d4e61ed325ae/memoriam-van-deze-sterren-moesten-we-2026",
-    "samenvatting": "Ook in 2026 hebben we helaas afscheid moeten nemen van veel geliefde sterren. Van Nederlandse publieksfavorieten tot internationale iconen: stuk voor stuk lieten zij een onuitwisbare indruk achter.",
-    "datum": "2026-12-31T19:05:27.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=7735c1b2-b842-46f3-b337-d4e61ed325ae"
-   },
-   {
-    "titel": "Justen de Wildt blikt op feestelijke wijze terug op topjaar met speciale versie van Cheerio",
-    "normalized": "justen de wildt blikt op feestelijke wijze terug op topjaar met speciale versie van cheerio",
-    "link": "https://www.rtl.nl/boulevard/video/36ff9cfb-64ce-4dd7-aa14-40fd1c73e0f7/justen-de-wildt-blikt-op-feestelijke-wijze",
-    "samenvatting": "Justen de Wildt (23) haalt alles uit de kast met zijn vertolking van 'Cheerio'. De zanger geeft zijn eigen draai aan de bekende meezinger en zorgt voor een muzikaal moment in de uitzending.",
-    "datum": "2026-12-31T19:00:33.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=36ff9cfb-64ce-4dd7-aa14-40fd1c73e0f7"
    }
   ],
   "binnenland": [
@@ -548,6 +548,15 @@
   ],
   "buitenland": [
    {
+    "titel": "Nachtelijke herdenking in Crans-Montana, jaar na fatale cafébrand",
+    "normalized": "nachtelijke herdenking in crans montana jaar na fatale cafebrand",
+    "link": "https://nos.nl/l/2646049",
+    "samenvatting": "In het Zwitserse bergdorp Crans-Montana is stilgestaan bij de dodelijke cafébrand van een jaar geleden. Honderden overlevenden en nabestaanden waren afgekomen op de nachtelijke herdenking, kort na de jaarwisseling. In de nieuwjaarsnacht van 2026 kwamen 41 bezoekers van de bar Le Constellation om het",
+    "datum": "2027-01-01T02:58:03.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/8/C/H/y/3/t/LMUe3zJjFrFfVF6hW6YVqL2PnhxepHU4VzLmVjr/1x313x3008x1692-1024x576.webp"
+   },
+   {
     "titel": "In beeld | Zo verliep de jaarwisseling in Nederland en andere landen",
     "normalized": "in beeld zo verliep de jaarwisseling in nederland en andere landen",
     "link": "https://www.nu.nl/jaarwisseling/6421512/zo-verliep-de-jaarwisseling-in-nederland-en-andere-landen.html",
@@ -807,15 +816,6 @@
     "datum": "2026-12-30T22:03:22.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/goexnsyai5du_sqr256/1522/0/3825/3825/chinese-advocaat-met-banden-in-peking-had-seks-met-amerikaanse-diplomaten.jpg"
-   },
-   {
-    "titel": "Nieuw bestand tussen Rusland en Oekraïne ingegaan, na dag vol wapengekletter",
-    "normalized": "nieuw bestand tussen rusland en oekraine ingegaan na dag vol wapengekletter",
-    "link": "https://nos.nl/l/2645921",
-    "samenvatting": "Om 22.01 uur Nederlandse tijd is een nieuw bestand ingegaan in de oorlog tussen Rusland en Oekraïne. Het gaat om het tweede van de drie staakt-het-vurens waarover deze maand afspraken werden gemaakt. Het bestand duurt 48 uur, dus tot 22.01 uur op nieuwjaarsdag. Het is nog onduidelijk in hoeverre bei",
-    "datum": "2026-12-30T21:05:43.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/2/w/N/q/9/TYrtQUpQYiJhPwe9WK69Bh5Cm7qv9KvS4uzJ843/8x420x3984x2241-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1946,6 +1946,15 @@
     "foto": ""
    },
    {
+    "titel": "Dode bij vuurwerkongeluk in Oldenzaal, politie doet onderzoek",
+    "normalized": "dode bij vuurwerkongeluk in oldenzaal politie doet onderzoek",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGhPdEhuaFJkTjZmR3JCN19IOE1RdjV5SVdrWngtY1BWS1Q2SlFyeDJtSWV3YVhGUHBEWVpTSnhBYUYxb0Z6aUVDeHM2b1FZNVFveXNmWEdlNm1SaEl2S0NONVN6SzY4UE1xU1FDaEFKVGpMSzZ6emdfa0Q2ZWxYMDdBdk9oeDllU19qZkR0TFE3OU9CdkptZ0NCakRnUEFDeXc?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T20:38:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Ondanks verbod op veel plekken toch siervuurwerk de lucht in, maar overlast ‘vele malen minder’",
     "normalized": "ondanks verbod op veel plekken toch siervuurwerk de lucht in maar overlast vele malen minder",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVlc2T0dkWlQxNGM3ZllwV09Vdl92cFcwOWZXeTBfZEdJVkd2WDc4ZkpKZUZNQmVXNE5tRDN3TUdCLVlJSnItXzdqRU45ajFWWkRUZjJaVjlna2tXUldyVDVKZ0RBUlpVNGJEc0ViRUxiYmd2S1Y0LUE0Tm5EMXNjVHJWb1ZzVGU2dEpjcG1xb1MzUVRNcjZreG5FV3RFQktKbmpTTThFaDhaMlRFVUdSbURjcW1NRXUwRWlhWjJTNFpFSUVsa3FvTHZIdw?oc=5",
@@ -2167,15 +2176,6 @@
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGVMdWVoSnNRM2xidl9xaXdBeEN4UEM2T1NNSWdmMGRaUjhxekdPM1htd3NJWVBzSjY2alJBdUs2TEVtYU95ZWNXNWhkY0pXMU1mVEU0Z0xaRlphUlpLeDNDS3FoVEhLUkVEZFo0cTZpLURfMzZUV0pUNzBoRHpNcVBEYmg4cjVHRUo2SFdZOTBkaGhh?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T09:30:07.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Goedemorgen! Carbidschieten, slabberjannen en nieuwe plek voor ambachtscentrum",
-    "normalized": "goedemorgen carbidschieten slabberjannen en nieuwe plek voor ambachtscentrum",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYkRhdkxtMkpMNmJpWEhnZGlzV2lXbENySXEyMU0wMklPazN6Z2dsTjFfdGRTTzlhY25UdGdZOFFmQzEwcW9UOEVYSHBNUzE1Sm9iSWx5RmYxVkd5WmpWdGxRUlc4cFU2dVczTG55elhpeEgxM1dEOEpEU2JhbVA2bEhENHp6S1dZNVpOaHVMbGswSnlNN3BXMDZMU0lmNTJqeThNcDNHX1FNNVlRX2pPc0trR0h0MzlLcGlNOFVn?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T09:00:30.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2627,7 +2627,7 @@
    {
     "titel": "Openbare vuilnisbakken in Borsele gaan tijdelijk dicht rond jaarwisseling",
     "normalized": "openbare vuilnisbakken in borsele gaan tijdelijk dicht rond jaarwisseling",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0JnejNjVjYxQVVRczZzVU5qTEZqVkM2T01DZlJldVpYUXUwUi1YN2l3TDB6ZWEzNTlqY0JydTAwUVNDb3B6eTh6NTVoQkVqY1FaRDl6SmVqZ3hsMXJfc1VSZVdNa2lNSC1KZ19YendGREs0Tnh5OEVFbG14dDI4bmpyMmYyX0RwekNjMFVZMzBTVjVUQ0hHMTlVSnVWS1pSa2ZrNHhpZUVCQ1RERjl3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXVuQ2xuU3RicU5kU2thZ1NyS0FWcjBxbHo5NGV4bkpTUWJvOE9BQ2xrdVlnVGpOYzVINGdwWUxqMDVDQ3l1bC1SdUxYNVBucE9GR3RCUjJtdTZ6RHlkNVYwUUY2T2lyUkZqUXgwNTE4b0M4OTRIMnQxUzljNzRIRVVWZjQtTV9ObF9aVzN3REd5QXMtUXdVNEZ6QXR2ZlZTOG5PTk5KMlVEenRRb2c?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T13:35:24.000Z",
     "bron": "Google Nieuws",
@@ -3045,7 +3045,7 @@
    {
     "titel": "Dutch Gymnastics brengt Your Stage naar Roosendaal",
     "normalized": "dutch gymnastics brengt your stage naar roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcjZyMkpmNjdzX29KRTN6aTVySTNTZ01YUkU1ZTFvYkEzY09Wb2VPOGhvQWpDck1xNFZ3WXdkRE94YmpmTnNZUzd0QkZWUEJoQUJhXzBjbGg0am1uV3pkTEhITFBYelNGWjNUV0hwRTJRTmhBRC00VHlrTTl2ZzVDMm9iOS1yZmJzYkllaTVkQmJmS1FaSjduQ19UcUlRNVpG?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOHdGS2xyc1UySTlzVXlQWm9ITEpsQXVOWFBZUHVENE9yRlFGU1NqTHVOWDRBMHZMUWlhd2kyOEppcEdTdjE1QTB6dVluckFZeG5vVmJRTW5kSGRibndyTTJqS1hoMzI2aXI2U0xVR2xXdk5WbnpWaWhmekd6SnZBVkEtVURHYWIzQ3VWTnNNRUR2S1BKd25fdG13djl2S0k?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T09:57:49.000Z",
     "bron": "Google Nieuws",
@@ -3162,7 +3162,7 @@
    {
     "titel": "Voorrangsregeling bij kruispunt Zwaanhoefstraat in Roosendaal tijdelijk aangepast",
     "normalized": "voorrangsregeling bij kruispunt zwaanhoefstraat in roosendaal tijdelijk aangepast",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeS01bk9vYzJDUThzbDU4c2s1R19wdmRTUGRCcDJZenl3Qi1GU3pCeHIyRlJyWEo1eWFwWkN2b3FHaFloUFRIZXlnamwwYUVoTHdCWFFyU1RlMnpXak85Q1Vxei03aENSdGZRSDdRRzZ4aHBxSWh0UGl3cjBJRUpMay1MS3lLeWZoRkxkOVdFM3ZmWWtoalkzbXBZV01xTjc3TXV0X1E3OVhjZWVOU2piM1ZsUlJ5ZGJRTUNwVlozMG12SnNXUFE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT21GbzZlclF4TWUwOEpoVzRoandLLTJmR2hNZm1LRko0eUxmSWJOR1MyWWFYbWpvM3JpZ3ZZbHh0OFp0bXhJbmw0WVhseDFCa2Juazd1ZHVCTmh3Xzhlbnp0eElOTTlKb1l5cElHVzNReXFYXzZJdzFxX1ZabHVxeXBiQjJlZ3U3VFlNVEotRFktRllFN0g2eGdfZWtzVG85Nl90aWdpR3NxZmN2d1B3QmViTGpEa2tsYk9oWERPcw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T09:10:00.000Z",
     "bron": "Google Nieuws",
