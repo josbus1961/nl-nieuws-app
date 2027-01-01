@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2027-01-01T01:21:18.768Z",
+ "gegenereerd": "2027-01-01T01:46:40.227Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Weinig vuurwerk in Groningen: 'Samenzijn is het belangrijkst'",
+    "normalized": "weinig vuurwerk in groningen samenzijn is het belangrijkst",
+    "link": "https://www.rtl.nl/nieuws/binnenland/video/53c621c0-3ad6-4665-84db-5e61109fda0a/weinig-vuurwerk-groningen-samenzijn",
+    "samenvatting": "RTL Nieuws luidde het nieuwe jaar in in Groningen. Op straat dachten mensen toch wat minder vuurwerk te zien dan de afgelopen jaren. Voor het eerst geldt een algeheel vuurwerkverbod tijdens de nieuwjaarsnacht.",
+    "datum": "2027-01-01T01:21:34.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=53c621c0-3ad6-4665-84db-5e61109fda0a"
+   },
    {
     "titel": "In beeld | Zo verliep de jaarwisseling in Nederland en andere landen",
     "normalized": "in beeld zo verliep de jaarwisseling in nederland en andere landen",
@@ -263,15 +272,6 @@
     "datum": "2026-12-31T18:54:10.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2024/03/14/ANP-54204174.jpg?itok=fme3Oo02&amp;offsetX=0&amp;offsetY=68&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Bekend Nederland blikt terug op de sterren die ons ontvielen",
-    "normalized": "bekend nederland blikt terug op de sterren die ons ontvielen",
-    "link": "https://www.rtl.nl/boulevard/video/1ac85707-5a94-47c1-b57a-99f387ba232a/bekend-nederland-blikt-terug-op-de-sterren-die",
-    "samenvatting": "In 2026 moesten we helaas afscheid nemen van een hoop sterren die een grote indruk hebben achtergelaten in de entertainmentwereld. In Nederland zijn dat onder andere Paulien Cornelisse, Jerney Kaagman en Ben Saunders. Maar ook internationaal wordt er dit jaar gerouwd om beroemdheden als Eric Dane en",
-    "datum": "2026-12-31T18:50:31.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=1ac85707-5a94-47c1-b57a-99f387ba232a"
    }
   ],
   "binnenland": [
@@ -1910,6 +1910,24 @@
   ],
   "zeeland": [
    {
+    "titel": "Brandweer druk met kleine brandjes • Veel vuurwerk ondanks verbod",
+    "normalized": "brandweer druk met kleine brandjes veel vuurwerk ondanks verbod",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa012dkx0b2xMTmRuall1anBJaDgzZGc1WFpOdkNLTE8zOTBOMmlBZEFIT09sUzJGT04tbmdxLTZONlJON2UyajlNOU5KSFJjbEh4bkRoaFd1ajFUZ29veDNSb3RhZmllWHJ1QUw1dDlfcFllVkZQUjZhZkhEVWVyZTY0RFJ1ZGhsa1cybGRLbWFSckxBSG9KSjJ1clFGZzAzLWtuNHE0RW1rdGpW?oc=5",
+    "samenvatting": "",
+    "datum": "2027-01-01T00:22:30.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Gezellig druk bij eerste Nieuwjaarsproost Wemeldinge: ‘Straks staat het hier ramvol’",
+    "normalized": "gezellig druk bij eerste nieuwjaarsproost wemeldinge straks staat het hier ramvol",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMVhkUUJZV09UNW9DYURLNlY0eDJBOFl4OENNT2ZwdVZkcHNnVEIyYnh1dWV4UTZSeUZEQnRWM0xzY3JYREVDeWlyb01rSkp1SnozdG1vSEMweXhSQlZwMVVadzJzbXpraTc0a0NyaWtCbEtreHkza1BpaVJySDc2NVllUEVzYk9PNlBaVmtrZ2RkUTdldGJyREptQjhsTHl4dWlIYzFBLVFaY3BnQUFDa3JJQVA3UnhjQWc?oc=5",
+    "samenvatting": "",
+    "datum": "2027-01-01T00:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Nieuws Vrije Tijd en Recreatie over buitenactiviteit outdoor op 1 oktober 2027 in Zeeland",
     "normalized": "nieuws vrije tijd en recreatie over buitenactiviteit outdoor op 1 oktober 2027 in zeeland",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PczR4Ym9yXzJ5VlJSOUtWNzZiQ2ZYcU41T2NFVnhYOHBicHJ0NF9RbkU4cU9LNlExeVdzRllWQ0UxUURpb0p1S0JGTlh3Nlh5YjhiU1VhQ3Zsemlwc3NNaUFWZ1V0SDJ0dWlRNFBB?oc=5",
@@ -1919,47 +1937,11 @@
     "foto": ""
    },
    {
-    "titel": "Ondanks verbod overal vuurwerk • Brandweer vooral druk met afvalbrandjes",
-    "normalized": "ondanks verbod overal vuurwerk brandweer vooral druk met afvalbrandjes",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXdIUEQycHhuQXVFVVdKS0JCYTRsTFZqSDdnbk1CWnQ0VmplcGpxNkl4S0lSZ1B6VW5PX3dYbWZzWmkyN3dvLTEyMEpJdk1GejIzTmQ0MktlcnlRWks2LUtWZmVlT0JVTGdzTGxhaW1Sejh1TEhCal9jb0hOaXk3bkxkUG1YWjl1OTZMWkJ0MEhaV25Kc2FiRHNXbUNwSmZUT1hoQTFEcmtoS2ZqdWQwT2xqT0NXQQ?oc=5",
+    "titel": "Afvalbrandje snel onder controle in Middelburg",
+    "normalized": "afvalbrandje snel onder controle in middelburg",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0l6eWVTMXlsNWdtRnlOeVlrNEtROVBmWXRHVWhPWjBEWml3bmNuRUVzYnFRWnROZDUyUXF2bW5OMFpjRXgwRW95VVNQUVZpRzdFZVd2a210aUlBZGFtR3dDZFZIMGVUTjR3QktPdkp5N0poVmZiTXlfamRFYzEtQ0VuaTlfcTlyejNjNk9R?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-31T23:39:19.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Uitslag Oudejaarsloterij bekend: deze lotnummers zijn miljoenen waard",
-    "normalized": "uitslag oudejaarsloterij bekend deze lotnummers zijn miljoenen waard",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTFfal8xd093Tld1cDlsQVpoT3U2VlVaMXVBWWFJeHV0ZlVyMVg3bGlLbXBkQUdxdWZLaTM5UlFaaE5YNW1DYno3aC11MDAzem4zME5TQXZ1emc2RUt5MGNXcHVyaER1NUwwcnBqc3lBQkw5ZTRHOGFnME5nLXI0dnVzLW5TS0Vfei0tYUNFSGpldndIanp3cDhGNXcybWl5ZjBuNGtqU1g2b2Z0?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T23:02:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Dode door vuurwerkincident in Oldenzaal",
-    "normalized": "dode door vuurwerkincident in oldenzaal",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VemN6SWlpc2pRVnpRYlhUa1BKVW1UWUpmdzRHTXZlUW9OU2FsZVpkSkozbmpMLUF3TkJiWGk0amZIMV9VN2tnVVg3UHduTEFISlY3b0VPNGpoT1JESGVJRndoSlZTRzVFT0pGUkJaSDN4QmxqZUU4SWd2NXg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T21:46:02.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "7,9 miljoen oudejaarsloten verkocht, evenaring van record",
-    "normalized": "7 9 miljoen oudejaarsloten verkocht evenaring van record",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONS1iN1ZzXzNaNGdKOUxMNkw1aDVtak9TS2dlby02Q29hdTkzTDRfTjZZRW10Qlp0OVdHREwyaDVFWVJ2d0NrejZBN183Z2tqaVVReGpoZkVONGZ4RUw5S0VtNWJQeFJhcTYtWE1kd3hXQ0VqaW1Gd2VTZHFhLWxQeWR6a2JieUE2Q0M5TmF3MFE3UQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T20:25:46.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Nederlandse jongen (14) overleden na val op Oostenrijkse piste",
-    "normalized": "nederlandse jongen 14 overleden na val op oostenrijkse piste",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMS1xazZBRUxEeld5T1ZHcjNzX2dSX1dJUTdSeTVmTTNFUjd1UldUMWJpU09Na2stMkJnN0JTYkNKc3VvamdneWpoVU5uZFlrSGktdGp0azNuRUp1UVA5MVVtMmlLbk5EVXA2a2NrbEpaYlZwZUlIVjRDRmtiY3FOTE9ORDBQdGhRRG1DNzh1T0JhYWhDTTgyVUxfU3JlakVsMEE?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T18:47:00.000Z",
+    "datum": "2026-12-31T20:57:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1982,20 +1964,29 @@
     "foto": ""
    },
    {
-    "titel": "Zwarte rookwolken boven de A58: bij Kruiningen gaan auto’s op de brandstapel als ‘vreugdevuren’",
-    "normalized": "zwarte rookwolken boven de a58 bij kruiningen gaan auto s op de brandstapel als vreugdevuren",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc2RsSTdtYU8wNUEzUUs3Y3JnVHhPMFZ4UkZsZzg2NURvNl94aWlLMWFmSnNLREpZWlpGQUNnQU1mLW1KQ05PcEVPeUxHZlB2WkRtNDREVTBlNjJLT2dlNzAxdEsxT0FHUmt4RmprOVB0NU9EbE5OWkN1TEN1RF94TEVIWnZPZ1RlX2l4SzYzSS05SEhLemd2ako4ZGdHQ2dkWnF1eFVieU5XY1VtZnZfQXRFdjVJSWxqdVJPX0xZTGROaTNZbXZINm5YNG1EZw?oc=5",
+    "titel": "Het jaar van onze fotografen",
+    "normalized": "het jaar van onze fotografen",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xVUdrdkhncldnRWktS1dxa0xITndhUk5BTUdTb3NnaW5IZWhxSjJKckRic2VURzVKUW1nUXAwcGxVU1JfazRNYkJXMDBNOG5jTVZMRy1Xb0JRTDR6TW1QQ01iX3dqam9SR2JPelhGZ0FRcHNyS0pB?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-31T18:13:00.000Z",
+    "datum": "2026-12-31T17:00:30.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Live jaarwisseling Zeeland | Eerste jaarwisseling met landelijk vuurwerkverbod",
-    "normalized": "live jaarwisseling zeeland eerste jaarwisseling met landelijk vuurwerkverbod",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTzY4T3lFZWtaWGlLWGtuZ2dHdWJrb1gtbXJsVDVnS1dVV2RuZFlKbEdDdXRERjBSa0M0ZHFUOTNwcHdaQ1l6dzBjWWlfeXZHY05UTlB4NUg5dk9GSXJaT09qX040Y0pqeVpYUGVoYkJOajd5SnUwNHNKdGJBTEl5QTRUR0V5YUt1UGZ6ZDZjS29JYmREZWV4LWp2N3Y0eDUwT1hKcVZsakxFSUVyNHBLb054SjVRY3c?oc=5",
+    "titel": "Weekendtips: deze dingen doe je in Vlissingen (1-3 januari)",
+    "normalized": "weekendtips deze dingen doe je in vlissingen 1 3 januari",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOREtleFk1X1AyX3dQXy1Cb1AtQmhnZ3JJeS1QWU9CbkZ2Q2gwX2NGM3lvZTgwSkNMckVVUzdyQjY0WGxkZG1GN3FweDAxSTJRb0J4bWtEWGtUa2FoeGVlNXpoMzhMZTVoREdqbVNwcGJmdFhRWE1jWHJ5NWhJOTNwQy1WSkVQODhMd0hRcG9LdHY3VkVkTThOMWd1RFE?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-31T16:00:48.000Z",
+    "datum": "2026-12-31T16:30:08.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Brand op Verbindingsweg in Zeeland",
+    "normalized": "brand op verbindingsweg in zeeland",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdzVTRFA3eDhVcmxsbXNCSTJkTlFHVENaZHdTcm1HRlplNVhqLW9aVFJEWXJxUkg3MmNDc0VvQzdqRjFTdHRJOE40QkxOa2VRNVh4emZITEhQYkJTX1B4QUJDS19yazJXdlhXZmFhandPWFhxNEEyWFZiTVJuRmZqa3Rn?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T16:28:47.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2009,83 +2000,56 @@
     "foto": ""
    },
    {
-    "titel": "Zeeland ondanks vuurwerkverbod knallend het nieuwe jaar in, gezelligheid in Wemeldinge",
-    "normalized": "zeeland ondanks vuurwerkverbod knallend het nieuwe jaar in gezelligheid in wemeldinge",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX1BzYlhDT0NuTC11cUN2aEVITkphbFJlOXNBNDNwZmo5VlZyWXg3dmdHSEEyUjQwNFlxSUh0bmluUlJyT0wxSlpfUEU3eXR2MnVEYm5yekRpQ2l0OXJYeGJfOFFxWlJQNWNzRGprY2E3QkhzYVl0V0lLSnF1THA4UnpYTXplaXMzOHpqaHJhVG45dWJlQVdUZGl2X1BPdElIZVY5QUotbWxpQWxYS0szR3BXLXM5WlQ1bVVWb01tNWRzWkk?oc=5",
+    "titel": "Politie naar - Nieuwe Postweg in Tholen voor een melding",
+    "normalized": "politie naar nieuwe postweg in tholen voor een melding",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS2JwbVNJVHA0cGRUUWduNDJ0OXlVal9EU0laQVU1LWhEc0xRTU5YN2V5ZlpKRXVYU25sR21oN3lCRk5xSlZaTTNVZkZleU5ZeFhQNlN5cEdBNXJsOUdwdG1xQVVVZ2ltcnpENlNnUjA1dUc1MnRCQnBqMVU1WFBSajhMTG5hSks3Mm9kaXRQa0xFUS1PcWZLYlJIYmxwZVk?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-31T16:00:00.000Z",
+    "datum": "2026-12-31T15:06:51.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Woning in Middelburg gecontroleerd na brand, handhavers nemen vuurwerk in beslag",
-    "normalized": "woning in middelburg gecontroleerd na brand handhavers nemen vuurwerk in beslag",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON2VVU05nLTZoMmdjcTJRRE5FR0RNQy05MGxsQlNFSWw2ZFdSX3lrSHIyX1pjQTVjamN0aFFieTNOMVoxVlhTc0x2ekN0ZmpZOXRaMjB3QV9wTDhVdFdPWmozLVZjdzlXZkVsWXhkRno4UVVQdnRpUWFvQ1ZfWEl6SW1WZzVzV0tfTG0wYjhDbnYyMVNZdExiS2pvOE14cFJiVlNnYm5faFh6T1BLN0JSSW1la0d6ZVBGdjln?oc=5",
+    "titel": "Brand op Steigerweg in Arnemuiden",
+    "normalized": "brand op steigerweg in arnemuiden",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV29pOFFjdzRXYlVxakNGT2pMdkM0NXZ3N3kyaFNuMHJFZ20zZEs4VDV5aFRDWTVYekxrSTNjRGxoY2hiaEl6QzN1YzFhWkVDZm00QmQ1eU4xNEpHbXhfRkotaTc5SlgxQjlQZk13U0FVODhKX3h1eDMxeXZiYkRYWA?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-31T16:00:00.000Z",
+    "datum": "2026-12-31T14:21:16.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Gezellig rond de vuurkorf in Krabbendijke, woning in Middelburg gecontroleerd na brand",
-    "normalized": "gezellig rond de vuurkorf in krabbendijke woning in middelburg gecontroleerd na brand",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbGtUWHlGLXlIMnNmYWx5Q2FhN0tQUFpnUzVUal9UTmZnTk1qc0JTMVNEM0V2R0NzbTlvMW1xSk43V250UHktUzZCSUZJOEJaQVlyZ3hULVlabzUzSDVUMGpHNTlaWGxyOU4xYXNxbW1oamUzcGJibHdwYWZSVU1zQXFHWHl4RlNSX194ckpzRTZjMER3Z1BUX2N1Y3dYVzRFZkIyR2NlMjVfeHNIdWVvMkZzNTlUZi1SRGl1ZGE5OUZMeEU?oc=5",
+    "titel": "Rob woont in Nieuw-Zeeland en is al in 2027 beland",
+    "normalized": "rob woont in nieuw zeeland en is al in 2027 beland",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbVJVZmoycnBrS2theFl5WUtjUjFxSHNjRUhucFd4MWVPU1ZJdTJYeExJNjJWbGZNNnluNkhHMzZ4YU5WYTJILU1BQUhxN2FFUlE2QUM2LXJJQkxpUXVOUDRKYlBwRGpyRzJUNkp4RDFmXzNQUVRuclN1eTNjclBBWlpva00xMHJ5S2dURWNR?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-31T16:00:00.000Z",
+    "datum": "2026-12-31T13:51:36.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Eerste jaarwisseling met landelijk vuurwerkverbod: brandjes in Arnemuiden en carbidschieten in Tholen",
-    "normalized": "eerste jaarwisseling met landelijk vuurwerkverbod brandjes in arnemuiden en carbidschieten in tholen",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd2hFdG1tUnlEaXplaTR2S0N4U1A4dFhHZHZRZjJMNEU2OENVZHRfdU1JdlU4bXk5c2FEMEdodDdRV0xob2MxRFRKTjNxSWIwT20wNWxKbF9DM3JONlBRZWR1YmluV3E0WndMeWhHdHZISlAyLVZxZ0NjVUhUTEd2RXJhaE51LWFCTmEwakE5QWNGYV91T3VZdnJ0M0d5b1FKQklqekJaSFA0bmZycFFURFR3anc2RU1xUEwtZlFOVUx6bjM4WUktUkUwX2ZXNnhobDROaVVYNA?oc=5",
+    "titel": "Twee doden door geweld dit jaar: in Goes en Vlissingen",
+    "normalized": "twee doden door geweld dit jaar in goes en vlissingen",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUZBazRUck9FMWx3aEcyb0N4SGsyZFZ4YVVFcjgzNGdPTFBKUTlSRnB5UlZaNGpEQUd0STNQZGFzX21udTR3bGNfNDZTQU9SM0tIVEx2RlNEM2ZvUzRKUzdaLVJ6aElzWklKQWM3LW4xTzRlbnNudk5fWVRDVGs1TklyZllLaUpSNWczU2pVbl85Tm1TcDBqaUlzNFJmdkU?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-31T16:00:00.000Z",
+    "datum": "2026-12-31T13:49:15.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Jammer voor fatbike-bezitters: Harms Rijwielcentrale sluit",
-    "normalized": "jammer voor fatbike bezitters harms rijwielcentrale sluit",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLXhQaWtfaFhiSVpIWU9tekNLLUNBX1VuNGZoVHU3czl3M255WkpLaTgtby1MN3ZNS2RNSTB1WEo5UjdjcVhaV3A2RjJvVGVGTDZzMjZkN2ozR0NiR3ZwT3NOSXItTDA0dy1faVAtM19lX0FYblJ6cmJWRlY0Z2RUVVRwQ29UbktiVkI5ZHJrUjFmUHRjUHhzQXhPSGF6UQ?oc=5",
+    "titel": "Danny Huibregtse wint Tankloop 2023 in Zeeland",
+    "normalized": "danny huibregtse wint tankloop 2023 in zeeland",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVWJRdWZ2ejFUMXpPSkdxSXMwTi0ydVFHN1hIRVR5MWJfRG9vVGxkUFFCZ1dGMU00THpMUzhSeTZPT0tSS2oxZ0ZoX1RJenBhLUg0YW42UDVqVDR6M3Bpc3RfaGR4M1gwbjE3OGk0d1Z0ekJyMU5adFNITXhxRTdlYnBxU296RHZkUFB5X0dmNA?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-31T15:30:24.000Z",
+    "datum": "2026-12-31T13:48:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Met hun eigen beunschip voor het eerst op Flupland: ‘Ik zou nergens anders willen liggen dan hier’",
-    "normalized": "met hun eigen beunschip voor het eerst op flupland ik zou nergens anders willen liggen dan hier",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZkoxaVVMNWNDTkV4dVlieGlmVHVBX09Sd1ozNUJqUmNQdzhYTnpJaXEzRkljQko0TjRmVTZPVG1UcmZ5M0JZaGxUQ05Dd1ZaV0V4U3ZhRXBRb1prV2h2THBKeUxRTjl1Tkl4M2U4a1FUZWpfMDZIY0Nka09DeVoydnZETklPLWtqQlpIMi02aTZZVExmRXJvUV92YXE0VlNlbkZLRGxrZWRtSGZIWkZGV3NJOWE4X0xaUFo5aHBJVUNCMW5rZzQ0dFZhMA?oc=5",
+    "titel": "Oliebol levert geld op voor het goede doel: ‘Ze smaken wel degelijk, die oliebollen uit Zeeland!’",
+    "normalized": "oliebol levert geld op voor het goede doel ze smaken wel degelijk die oliebollen uit zeeland",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdnJvcjNzS2FiWG9SMHVPYkdPSEsxd2p6ZmE3dll5by1yZXRoSWhJMjE4QVBlSjNzbG1LT0NWQm9tYzJHRl9XcDVVakFSN3ZvcmNaaC1YNVlOUnlTZnJOTUMyMVJiREFfXy1PYXdXU0psY3JUT1hVbnBscnJyNUlCWVdpSnVMalBMRXlXYTZLRVlESTA1YUFVb2hxQjU1OG85OVZTUVlmMU1YOUM0MEVzdzl6TUlFMVdCLWZwX3BrM3lpR1poLWxkUW9RWldCcWV1Z1c1VV9BcG5aWFhCZFU1RXctblQ0cEVVOEhJ?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-31T15:00:12.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Ernstig vuurwerkongeluk in Drenthe: slachtoffer met spoed naar ziekenhuis",
-    "normalized": "ernstig vuurwerkongeluk in drenthe slachtoffer met spoed naar ziekenhuis",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS1VlOUNBbUhXQUpocmtKMXlBejhpc2pWSS1LUTY5X1RkYm9IUloweFFCTHo4YWF5aHlPUDljTk9PTWRCWlp1V0ZvUDNBQTk3VDVpYTJhVkxaeTQ4bDJ6azNlNVdIWHYtREUtZ2hyLU5ub3lhdVNCLUtYeXRxZzhVcGtKdlduM2dKVVpNMERXNGVJb0tpV1dHVXhBN25sNzZzMlJYV3FEQkNtS2FJcXlxZkNB?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T13:16:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Man (24) zwaargewond bij vuurwerkongeluk in Drenthe: vuurwerk ontploft in gezicht",
-    "normalized": "man 24 zwaargewond bij vuurwerkongeluk in drenthe vuurwerk ontploft in gezicht",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVZlR1dNY2Z2RV9sYUpJb2hZNUVwaHhsVWhtQmZLSmZoTGNmTzkySWFYUkU5S2V2akVLQ1Z1QnZaWmZVS2tDNW1yMlRwcXF6VFljRXluV2NpNXN5NnlGN0YxWDZWbnJOX1d4b3FXdmFNV1J2SC0tdEZYU0JoeV9OVmlLdzN1aF85SW1UcG1fY0NpS2JSVTdSYnZLOGc2UkEwYUJ4LUk0UTNHVWQ4QUxxRGZ3N1F6RC1JX0E?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T13:16:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Alleen traditionele oliebollen met krenten en poedersuiker? In Goes niet: daar bakken ze ook Stëlz-smaken",
-    "normalized": "alleen traditionele oliebollen met krenten en poedersuiker in goes niet daar bakken ze ook stelz smaken",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX1pqMnhpSmpocDBzdldqMGsySFByT21oRWplTlJyZXI2dHZ3eno5OGJYSnA5eEVMVlB0XzBaWXRkTDU1Q3kwOFVFdURBMWpac2lyNDBDUWwwNjZkVkdMUDF0aFpqQlBWRG9mMi1TUF9Ldzc2RVZwU0p1bWlGZUNxc0kxTU1FRFB4WDNhME5FZkd5VTBPZ2hySWVrenNlYThxRXJXejM1M0ZtNW1MSEM2dXl0NmtJQlRUOHVlYXBOZy1Hazh0cnlRWEhqaDFHdC05a1hZ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T13:03:00.000Z",
+    "datum": "2026-12-31T13:45:35.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2099,20 +2063,29 @@
     "foto": ""
    },
    {
-    "titel": "Video | Nieuw-Zeeland verwelkomt 2027 met vuurwerkshow",
-    "normalized": "video nieuw zeeland verwelkomt 2027 met vuurwerkshow",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeWlpSk5KYUFwalhvYVE2Smtrclo2NC1fSHNnYkhldkpYLWk1dl9RbHRPWFRmTDJsQWtwVHQ2MEFHdGZsT0J5UlVVY2RBaVM4MzlYQUZOckZKUGpLWmNUN2FRYnlPeXJITUUwWm1vMW44YmJmNS1uVE95ak95T09kUUJPMTJUWGo4MkE?oc=5",
+    "titel": "Nieuw-Zeeland verwelkomt 2027 met vuurwerkshow",
+    "normalized": "nieuw zeeland verwelkomt 2027 met vuurwerkshow",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNGg2dy1uYlZHbDNrNzg1Y016X0xKSTZNdGVCQzA4Yk5XVno4c0d0WDhFQkpSR0paRWtWaEs2aU5vZU84bXl5QkViZUUzUzRyNnltdDlGakw0S1E1WEtKeXpfWWxDd0hjZWpLVTV6ZDZxOV9Wc2hOX1RWWU5kVUNiMWFfb0JTaGYtTG8tcU85UXk1Uk5J?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-31T11:39:30.000Z",
+    "datum": "2026-12-31T11:42:45.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
    {
-    "titel": "Datalek treft gemeente Veere: gegevens van tachtig sollicitanten gestolen, mogelijk ook cv’s",
-    "normalized": "datalek treft gemeente veere gegevens van tachtig sollicitanten gestolen mogelijk ook cv s",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRlRlUkt0akJCdzY4Y05jaUtYLXNscU5ESGJfNzl3ZmZTZmJIQjgyVTUyNnlqV0dDaWlYT3NrRVdQeThFREtYN3IzUU5zMUNCUkZ4RVdkTDJZYmRsZEZ2b1d2NVp0dHo5TmVFN1l5RDZjelpzYktFbE9FM21HM0xfOW8xUUdZVXVRR0VIM2d2RlZCU2h3ZTJWbmdtc0ZpSzZQUjR2ZklKdDZMSkR1bUdTNkpxVHdZUmF3dkxXOHdYWmliZw?oc=5",
+    "titel": "Nieuw-Zeeland luidt nieuw jaar in, veel vuurwerk bij Sky Tower",
+    "normalized": "nieuw zeeland luidt nieuw jaar in veel vuurwerk bij sky tower",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcEtqMjBXTDMtckZjMkVackdQWHNqWUxNYzF2aGpkWWVYSmZmLWgya1JVeFAwbTB1bW5QOGlYX3AyTUF0MWRVcmIxZ2hPYks5ejk0SENKYUlvMlNfbDAwbkw1V3N3WGdFa2o4X3JwYUVjS1lDck5OX255QTc2eTRGU01yU0NEU0g1bVY1X2lBMlFTel9EVmJQOThSMFkyTkJieElmbjFQbWlzVzZHRXRF?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-31T11:04:00.000Z",
+    "datum": "2026-12-31T11:23:27.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Directeur Westerscheldetunnel over tunnelsluiting: 'We zijn op alle scenario's voorbereid'",
+    "normalized": "directeur westerscheldetunnel over tunnelsluiting we zijn op alle scenario s voorbereid",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWmpOWDh5Nkk4S3dNT0RfV2t3OGgwbkpRRVVsQ1ZXdlRTTjFlUW5RX19zS3NhNzNJWU5QUlRRVE01LTVELVN1THh5NEQxQWs2SmtHTTl3NENaM29wNFRreVlVS0FNdXlTYXlmRWQwM1dyWHBRcTdHVnRQd3VMVHpobzlUR0ljcGxfUU1XZzgyektPUm4zLVNXY1NDeHlJTjFxOGNyX1ktNXlZVXRQek9TaS1UcTMwQzJkUEgwMV85M3Z4LXF0cVRtdlJZYw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T11:14:26.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2126,9 +2099,9 @@
     "foto": ""
    },
    {
-    "titel": "Hier kon Zeeland geen genoeg van krijgen: de tien best gelezen verhalen van 2026",
-    "normalized": "hier kon zeeland geen genoeg van krijgen de tien best gelezen verhalen van 2026",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNjQyM2ItWThIWGlMOGVsSmNZbDhHRnY0QzVXZVNjTUgxbC1WbmlhRHg0SEJCdXhOckJWZzdsQmNwUWc0dlBhZWxSTDdZbnFsWWpiWldnbVJubGpRSW5lT29YVkZmMXRsNWlnS0UtdVkyS0FWSnpsZTNKdHVUY2p0Z2d0dURRWHc1eXJfbldaVWdNdGVpT3Q2M01DNDlIVUprWUw3YWVqTk1iVkpMRkNhVDdZcnhWdnFhdW9Z?oc=5",
+    "titel": "Wegracer Wesley Ankersmid hangt niet alleen de toerist uit in Nieuw-Zeeland: beste overzeese coureur én nieuwkomer",
+    "normalized": "wegracer wesley ankersmid hangt niet alleen de toerist uit in nieuw zeeland beste overzeese coureur en nieuwkomer",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOb0FsTWJzY1Bhb0N3b0puUUdkMC1IcXFGTTczdkhXSk5KcGlKeklUWW5kVlRnVjFZdk1VM3RmalVoSHFWZHMtVV9fVGI5NEpudXBQWVBIc24tS2F6R3c3LXVKWldFSTg3aVFGQTFHWUliR2Faa2NnN1lRM1JVZTRvazlCREYyZ2tNaU5LemV2dFJBcldsWlFpelQ2OGx3VEs4VjBjUnJiVmlrY1R0U25WNTAycmVlcUFnenZob1J3UUg0LWN0bmV4WUxrXzVpbmRpWWNaeWhjZ1drY0lzOTZtbnY2dXV3YTZNWWlIckFXS3pCSGJ2?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T11:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2144,20 +2117,38 @@
     "foto": ""
    },
    {
-    "titel": "Tussen zes en acht mag in Reimerswaal even alles: brommers zonder demper en auto’s die elkaar een zetje geven",
-    "normalized": "tussen zes en acht mag in reimerswaal even alles brommers zonder demper en auto s die elkaar een zetje geven",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORGNtRTRoTDNJbnZQaFpKQ0VnR2E1Y29SUjVkeXAycDN6RFRacE05ZWZERUNmZ0d4aUMyRW9FeFNWakYxbkpkUmp6VjdNR2F5UlpycXJLcDlYaEhWNE1HaUVZdXc4NXB3RDhJbEpGdFpTbHdzQ3RBaFdhOWw4bVV2Z3Y2a29PZU1CVkZ1QXMwNDVNa0VjWGhhNTV0NGxEU19uWWwzREtzRzFIVTFiVGRiWG5CRExudm1RZDc5X1U2Q3htSXpRWUNwZnlPYnZjNjRZTlVUNlc4WmpyRHIzRXNNNG1R?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T10:16:15.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Oud en Nieuw in Nieuw-Zeeland, kijk live mee",
     "normalized": "oud en nieuw in nieuw zeeland kijk live mee",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmt6dWloU0s4LXpxZmU2SmtoaUdHZVBlRHhqZWdwb0x6aVZPX1RsQjAybmZTeW9IRWl1Tk1TZnozbjVOVndkQ1E1UEpvejlITHN1M0YwS3VpMklnQnRHTGRlbzJLN2ZrV3RrbVVPOGZ2bVB2bi1FT08tNEdnSWxfZkdlTQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T09:55:55.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Welk land viert als eerste nieuwjaar? Daar proosten ze als jij koffie drinkt",
+    "normalized": "welk land viert als eerste nieuwjaar daar proosten ze als jij koffie drinkt",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03WTRsR1BnNFFrdGtMMXZ0Q3ZENlJJeGdOQkZqbWV0S2pGeGNnZUdFWThIZTlLTkhfa0Mzb1NKeGN1eTFOZ1VWeW1yZEJlTWp5ZlZSbzJjSTNyT19ISDljRFg5YkpnMTZhNmwtbGl3cWZ2Q0dCeXdN?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T09:47:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Brand in Arnemuiden - 112Meldkamer.nl",
+    "normalized": "brand in arnemuiden 112meldkamer nl",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wbkpRaEIyazNWLTR5cXVMc21nTWU1OTY4QzVVSEVsWmJubkhka256R24tcXlIaFRLcEtMSXg5bjhPNnNLOXJIcTRnSDQ3X2tsYUgtUC1UTVVwSjdfWEdFaEdtRDNoZmswR0JzWXRB?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T09:46:35.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Last onder dwangsom na vondst 130 kilo illegaal vuurwerk",
+    "normalized": "last onder dwangsom na vondst 130 kilo illegaal vuurwerk",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTZ5MlRkTkxUMEhqRmdOX2lrbzJrRWZnTXF0UkxYQ1BxQ0kzdFM3UU1OMGdVekI1MGhGclRHS3ZtSnp0aTU5SFd6cEthR091THFMclFjTlVOUEdBSzM1eE1oMmZlWDRvM21yUG9UelpVM19HSmNCTmZPYjhpUU0yZUZfN292UnozT2VQbm9uc2l4YXNmM2J0a3J4dw?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T09:28:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2171,11 +2162,20 @@
     "foto": ""
    },
    {
-    "titel": "Storing interactieve televisie Delta: technici werken aan oplossing, bedrijf kan stabiliteit nog niet garanderen",
-    "normalized": "storing interactieve televisie delta technici werken aan oplossing bedrijf kan stabiliteit nog niet garanderen",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbGRQTjZ2U3lTSTJrVWFnN3JMMVUwVlZpdER3Z09QOWNYVzNVNURFQ0RaendtVEF4Z0ZEb3UzVURKUFVCR0JNTnlNMnVhNFZjV3k1V2dqdW41eFhVb1hUT04tWWp1VlBQUjhnUnIxZEJYWnlxOGMwaU9pOVA2U3Nib3R0TkR0M3RPb01FS3JsaVdIbmxxTV9zQ18wMkdDazhMMUE4YUgydFR2Q19ZTnVuV0pZMXR0X1Jabnh0aTVrWnJEYnVBVEdxbDdURThGTTZWZHF5Y2NTVWVIQzV3aXAwQm01S0E?oc=5",
+    "titel": "Dit gebeurde er in Zeeland in 2026: een terugblik in een paar minuten",
+    "normalized": "dit gebeurde er in zeeland in 2026 een terugblik in een paar minuten",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQczNZcmNZSFR4SFptN1oxV1V0cE5sampFWjdYdldnU3dRazA5NlpJY0JETGp2UE5nRjZUY3g4RDRKY0RmSkZxbG9aM0NyeTJjd0k1aW1BaHlsQ3BnV1pQUWQyakdKWWdzdVFEUDhNNWt2bW1xb0FjTnhIUWpjOWd4V0o0TmJ6MVRZUXN1UVB4dHdGcWprLWY1eXpzX2RFOTF2TkVKQzB4YnZLMXct?oc=5",
     "samenvatting": "",
-    "datum": "2026-12-31T08:42:00.000Z",
+    "datum": "2026-12-31T06:30:05.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Dit gebeurde er in Zeeland het afgelopen jaar",
+    "normalized": "dit gebeurde er in zeeland het afgelopen jaar",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81S1lHM3pZUW9HWnRQcmhEVll6YmFKVG9icTBhTkx0c1R6SU5na1Q4cDNkdHR1SXpCQ0YzUWVwMW1IUndUNnRaSE1XX1d4YW5qWUZsQVpXQjAyUHl4eE1wSGtrTHV5MnpMbHNaYWpuRFZrRTk3?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T05:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2191,13 +2191,13 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzc2NzItMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1lOGFCamtsQk15VmJPWlUydkxjY3Zybm9Td095WjUxd0olMkZCaGwwNVZqMGslM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
-    "titel": "LIVE | Oudjaarsdag: rieten dak in brand, overal vuurwerk",
-    "normalized": "live oudjaarsdag rieten dak in brand overal vuurwerk",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041764/live-oudjaarsdag-rieten-dak-in-brand-overal-vuurwerk",
-    "samenvatting": "Nog even en het nieuwe jaar is begonnen. De oliebollen worden volop gegeten en de bubbels staan vast klaar. Voor het eerst geldt er een landelijk vuurwerkverbod, maar de vraag is hoe dat uitpakt. In dit tweede liveblog houden we je de nacht op de hoogte van alles wat er in Brabant gebeurt.",
+    "titel": "LIVE | Oudjaarsdag: feestend de nacht door, op meerdere plekken brand",
+    "normalized": "live oudjaarsdag feestend de nacht door op meerdere plekken brand",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041764/live-oudjaarsdag-feestend-de-nacht-door-op-meerdere-plekken-brand",
+    "samenvatting": "Welkom in 2027.&nbsp; In Brabant was overal vuurwerk te zien. Mensen zijn vrolijk aan het feesten en de brandweer heeft het druk met brandjes. In dit tweede liveblog houden we je de nacht op de hoogte van alles wat er in Brabant gebeurt.",
     "datum": "2026-12-31T21:01:01.000Z",
     "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzc2OTctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1PeCUyRlFkZ0tzd09FU0tTTE5YQ0oxcnRuUVFIM1FWUWtwU1diYTBzbWVZQmslM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzc3NDQtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1adjQ5MyUyQkR6V2xOQ0hrQWFnMGFHOGJsaHNpb3ZjdUJkQ2hYNUgwbktjU1ElM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
     "titel": "Camper gaat in vlammen op, oorzaak vermoedelijk vuurwerk",
@@ -2627,7 +2627,7 @@
    {
     "titel": "Openbare vuilnisbakken in Borsele gaan tijdelijk dicht rond jaarwisseling",
     "normalized": "openbare vuilnisbakken in borsele gaan tijdelijk dicht rond jaarwisseling",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXVuQ2xuU3RicU5kU2thZ1NyS0FWcjBxbHo5NGV4bkpTUWJvOE9BQ2xrdVlnVGpOYzVINGdwWUxqMDVDQ3l1bC1SdUxYNVBucE9GR3RCUjJtdTZ6RHlkNVYwUUY2T2lyUkZqUXgwNTE4b0M4OTRIMnQxUzljNzRIRVVWZjQtTV9ObF9aVzN3REd5QXMtUXdVNEZ6QXR2ZlZTOG5PTk5KMlVEenRRb2c?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0JnejNjVjYxQVVRczZzVU5qTEZqVkM2T01DZlJldVpYUXUwUi1YN2l3TDB6ZWEzNTlqY0JydTAwUVNDb3B6eTh6NTVoQkVqY1FaRDl6SmVqZ3hsMXJfc1VSZVdNa2lNSC1KZ19YendGREs0Tnh5OEVFbG14dDI4bmpyMmYyX0RwekNjMFVZMzBTVjVUQ0hHMTlVSnVWS1pSa2ZrNHhpZUVCQ1RERjl3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T13:35:24.000Z",
     "bron": "Google Nieuws",
@@ -2953,6 +2953,15 @@
   ],
   "roosendaal": [
    {
+    "titel": "Auto crasht na botsing op boom in Roosendaal",
+    "normalized": "auto crasht na botsing op boom in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ0JSMVVWaVNLUW16Vzk5NmlNOW5lcm1QZm9jeGphZWVZWDlaRGFOM1AwaEc3Y1F3M3lBczdCMkVweUR0LWNXR3I2d2hFQlJYdXBENnp3T2RTVnNmZ0V2Vlc2R0pFVDdfYXpZbHcxVUJndzBCSDFvQWV3Yy1DSklHajE4Q3ljUDU4TXNSMHpNU2tzUQ?oc=5",
+    "samenvatting": "",
+    "datum": "2027-01-01T01:34:38.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Voertuigbrand op Amethistdijk in Roosendaal",
     "normalized": "voertuigbrand op amethistdijk in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQkZvVUJhdDZRaWZ0aHA5V084WkRJSlRkWW95UXd6VC1uSE9GWHlmR09pQWcwSEhsMm9TN2kyNGQyNXdOSEpTcFhDR2tjVmIyMC1jUDVJanowdGlEejFXTlJjM21UcG5XTUtOdzlxOFRVSk8yb0RfeFNZTU1aa1R1bzlsalkzSG5mUzQwWk1XUzNmNFNURmNwRA?oc=5",
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcjc4SHc3TzY1VTExaFdScGJUZW1WVHBwTWwxOHE1MnY5cGFYOV9rdnE0XzRrM09OeDVnZ3V3ZG9IdEtqT0lTTjFKOXVGTnQ5SmRXLWJ6X0RpbXRhaXg3NS00MnNwMzIxUzdpUG51cE9QQkhqVzZibERiTXdFUU9EbDZRRDZPblFJOFFOVHBObndMZHB5X3JSd1NnejZ5QW56TjlOLXJEMDZkc1hrb3NlTVNGZWc1Z2M?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T16:04:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Etten-Leur en Roosendaal getroffen door storing bij bank: gemeenten kunnen geen betalingen doen",
-    "normalized": "etten leur en roosendaal getroffen door storing bij bank gemeenten kunnen geen betalingen doen",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZU1iczJ1aGNvcXI2c3lKeDZSMk1hOHUweFNaZWIwUTdhaF8zUmtlZDB2dkZKUi00ZFdhb2d6cXRxVU5ubHkzTTZlemhObFZMOEhzN0lpLVFsUU5TTVdVT0g1MDFJWUVYd0dKUkd6dDEwc0VqcE9WY28xZUlGSk1XcWVoNW1TLVJIbkFHQ2w2Z0lxaXM0ZHNRVlQtYlNjczFfMHkyQ1laZEIwQ29EYmpLc1B3WU9KYV9ZQ3B2aXI0M01xUnF5WkswcVRuSy0?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T11:30:17.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
