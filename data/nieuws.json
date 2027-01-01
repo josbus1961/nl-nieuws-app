@@ -1,8 +1,44 @@
 {
- "gegenereerd": "2027-01-01T21:16:40.463Z",
+ "gegenereerd": "2027-01-01T21:41:59.342Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Cuba gunt journalisten kijkje in aangevallen dronefabriek: 'Defensief bedoeld'",
+    "normalized": "cuba gunt journalisten kijkje in aangevallen dronefabriek defensief bedoeld",
+    "link": "https://nos.nl/l/2646136",
+    "samenvatting": "Cuba heeft journalisten rondgeleid door de dronefabriek die deze week werd aangevallen door de VS. Het land gebruikte het bezoekje om te onderstrepen dat het wapentuig dat er gefabriceerd werd geen dreiging vormde voor de VS. \"Er was helemaal niets agressief of offensief aan\", benadrukte leidinggeve",
+    "datum": "2027-01-01T21:34:52.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/F/3/U/h/p/kceVhMxiY2sP5n3g2ehi8WUrjHyD7CcfwBGEfxF/0x509x4000x2250-1024x576.webp"
+   },
+   {
+    "titel": "Nederlandse wereldkampioen kunstfluiten eindelijk gestrikt door orkest Sarajevo",
+    "normalized": "nederlandse wereldkampioen kunstfluiten eindelijk gestrikt door orkest sarajevo",
+    "link": "https://nos.nl/l/2646134",
+    "samenvatting": "Vier jaar lang deden ze poging na poging, tevergeefs. Maar vandaag ging een langgekoesterde wens van het Filharmonisch Orkest in de Bosnische hoofdstad Sarajevo in vervulling: de Nederlander Geert Chatrou maakte zijn opwachting als gastmuzikant bij het nieuwjaarsconcert. Niet met een viool, klarinet",
+    "datum": "2027-01-01T21:27:33.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/9/J/a/Y/k/27EzEbBqNuRZsED1aZdqpbkdMbsunTwSbc7CTng/0x0x1920x1080-1024x576.webp"
+   },
+   {
+    "titel": "VK evacueert diplomaten uit Iran, geruchten over mogelijk nieuwe escalatie",
+    "normalized": "vk evacueert diplomaten uit iran geruchten over mogelijk nieuwe escalatie",
+    "link": "https://nos.nl/l/2646133",
+    "samenvatting": "Het Britse ministerie van Buitenlandse Zaken heeft het personeel van de Britse ambassade in Iran teruggeroepen. Dat gebeurt vanwege de huidige \"veiligheidssituatie\". Verschillende nieuwssites hinten op een nieuwe escalatie in de Golfregio, vaak op basis van anonieme bronnen. De Amerikaanse nieuwssit",
+    "datum": "2027-01-01T21:21:36.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/G/W/W/G/6/AQikaHpK6TjLz7phk4Ejy6bbckE7sytGvgMi177/1x189x2048x1152-1024x576.webp"
+   },
+   {
+    "titel": "Oudste nog actieve priester ter wereld Álvares da Silva (100) overleden",
+    "normalized": "oudste nog actieve priester ter wereld alvares da silva 100 overleden",
+    "link": "https://www.nu.nl/opmerkelijk/6421573/oudste-nog-actieve-priester-ter-wereld-alvares-da-silva-100-overleden.html",
+    "samenvatting": "De Portugese Tobias Álvares da Silva, die met zijn honderd jaar bekendstond als de oudste priester ter wereld, is donderdag overleden. Hij was maar liefst 76 jaar actief als priester in het Noord-Portugese district Braga. In september kende paus Leo XIV hem de titel van monseigneur toe.",
+    "datum": "2027-01-01T21:14:34.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/inbx5bwazrqc_sqr256/236/0/658/658/oudste-nog-actieve-priester-ter-wereld-alvares-da-silva-100-overleden.jpg"
+   },
    {
     "titel": "Inlichtingendiensten VS leveren geen bewijs voor dreiging vanuit Cuba",
     "normalized": "inlichtingendiensten vs leveren geen bewijs voor dreiging vanuit cuba",
@@ -20,6 +56,15 @@
     "datum": "2027-01-01T21:01:13.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=9d5c26e4-b41c-4110-b8cf-f4f64258a2c6"
+   },
+   {
+    "titel": "Aanval op 'drugsbende' in Colombia: 29 doden",
+    "normalized": "aanval op drugsbende in colombia 29 doden",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5673634/aanval-op-drugsbende-eln-colombia-doden-guerillagroep",
+    "samenvatting": "Een militaire luchtaanval op een guerillagroep in het noorden van Colombia heeft volgens president Abelardo de la Espriella gezorgd voor 29 doden. De president claimt dat het om drugssmokkelaars gaat.",
+    "datum": "2027-01-01T21:00:37.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2027/01/01/ANP-578751192.jpg?itok=16TXphFK&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Dovydas (11) krijgt bijzonder verzoek van Flemming na optreden in The Voice Kids",
@@ -79,7 +124,7 @@
     "titel": "Oekraïne en Rusland beschuldigen elkaar van schenden nieuwjaarsbestand",
     "normalized": "oekraine en rusland beschuldigen elkaar van schenden nieuwjaarsbestand",
     "link": "https://nos.nl/l/2646129",
-    "samenvatting": "Oekraïne en Rusland beschuldigen elkaar van het schenden van het tijdelijke bestand, dat tot 22.01 uur Nederlandse tijd op nieuwjaarsavond geldt. Het 48-urige bestand ging woensdag in. Sindsdien zouden er volgens de landen duizenden schendingen hebben plaatsgevonden, al zijn er geen meldingen over g",
+    "samenvatting": "Oekraïne en Rusland beschuldigen elkaar van het schenden van het tijdelijke bestand, dat om 22.01 uur Nederlandse tijd op nieuwjaarsavond afliep. Meteen na het aflopen van het bestand meldden Oekraïense autoriteiten dat Rusland raketaanvallen uitvoert op de Oekraïense hoofdstad Kyiv. Ook andere gebi",
     "datum": "2027-01-01T20:07:51.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/7/o/M/a/H/7wGSXC3UDFNQMsby9qp6tbJe9VNVrsF34H9AB1y/8x212x3984x2241-1024x576.webp"
@@ -227,51 +272,6 @@
     "datum": "2027-01-01T18:30:53.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/frpxmo5ac16v_sqr256/64/1/682/682/rutte-dreigt-door-houding-richting-trump-onderdeel-van-probleem-te-worden.jpg"
-   },
-   {
-    "titel": "Kinderen ernstig gewond door vuurwerk in Utrecht",
-    "normalized": "kinderen ernstig gewond door vuurwerk in utrecht",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5673595/kinderen-utrecht-op-nieuwjaarsdag-zwaargewond-door-vuurwerk",
-    "samenvatting": "Twee kinderen zijn in Utrecht ernstig gewond geraakt bij een ongeluk met vuurwerk. De politie bevestigt dat na berichtgeving van RTV Utrecht.",
-    "datum": "2027-01-01T18:29:44.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2027/01/01/ANP-579898269.jpg?itok=Y8v_kR50&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Inlichtingen VS: China en Rusland leveren Cuba droneonderdelen",
-    "normalized": "inlichtingen vs china en rusland leveren cuba droneonderdelen",
-    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5673597/china-en-rusland-leveren-cuba-droneonderdelen",
-    "samenvatting": "Cuba is sterk afhankelijk van China voor het ontwikkelen van drones, staat in vrijgegeven Amerikaanse inlichtingen die zijn ingezien door persbureau Reuters. Ook andere landen, zoals Rusland, zouden onderdelen leveren en technische steun bieden.",
-    "datum": "2027-01-01T18:11:30.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2027/01/01/ANP-579912670.jpg?itok=hJr2MEUh&amp;offsetX=0&amp;offsetY=107&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Welmoed Sijtsma wil in talkshow meer 'echte mensen'",
-    "normalized": "welmoed sijtsma wil in talkshow meer echte mensen",
-    "link": "https://www.rtl.nl/boulevard/artikel/5673594/welmoed-sijtsma-wil-talkshow-meer-echte-mensen",
-    "samenvatting": "Welmoed Sijtsma (36) wil in haar nieuwe talkshow 'meer gesprekken met echte mensen'. \"Ik vind nu soms dat er veel over mensen wordt gepraat en te weinig mét mensen. Dus bij ons zul je ook 'normale mensen' zien\", zei de presentator vrijdag in RTL Boulevard.",
-    "datum": "2027-01-01T18:07:57.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/17/Welmoed_RTL4_1280x720-clean_RD_02.png?itok=dTN9YyCQ&amp;offsetX=0&amp;offsetY=0&amp;cropWidth=1279&amp;cropHeight=720&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Video | Mogelijke meteoor lijkt in uitbarstende vulkaan te verdwijnen",
-    "normalized": "video mogelijke meteoor lijkt in uitbarstende vulkaan te verdwijnen",
-    "link": "https://www.nu.nl/333751/video/mogelijke-meteoor-lijkt-in-uitbarstende-vulkaan-te-verdwijnen.html",
-    "samenvatting": "",
-    "datum": "2027-01-01T18:05:43.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/wknxmcua7z5c_sqr256/370/0/1080/1080/mogelijke-meteoor-lijkt-in-uitbarstende-vulkaan-te-verdwijnen.jpg"
-   },
-   {
-    "titel": "Jade Anna duikt op bij oud-en-nieuwfeest familie Roelvink: geruchten over Donny laaien op",
-    "normalized": "jade anna duikt op bij oud en nieuwfeest familie roelvink geruchten over donny laaien op",
-    "link": "https://www.rtl.nl/boulevard/video/fb954f0d-a82d-4d04-b3b3-191abac29b2e/jade-anna-duikt-op-bij-oud-en-nieuwfeest",
-    "samenvatting": "Lege champagneflessen, de laatste oliebollen in de magnetron en de eerste goede voornemens alweer gesneuveld. Dat kan maar één ding betekenen: we hebben weer een rondje om de zon achter de rug! En wie dacht dat de sterretjes vannacht alleen aan de hemel schitterden, heeft het mis. Ook de sterren van",
-    "datum": "2027-01-01T17:58:12.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=fb954f0d-a82d-4d04-b3b3-191abac29b2e"
    }
   ],
   "binnenland": [
@@ -548,6 +548,24 @@
   ],
   "buitenland": [
    {
+    "titel": "Cuba gunt journalisten kijkje in aangevallen dronefabriek: 'Defensief bedoeld'",
+    "normalized": "cuba gunt journalisten kijkje in aangevallen dronefabriek defensief bedoeld",
+    "link": "https://nos.nl/l/2646136",
+    "samenvatting": "Cuba heeft journalisten rondgeleid door de dronefabriek die deze week werd aangevallen door de VS. Het land gebruikte het bezoekje om te onderstrepen dat het wapentuig dat er gefabriceerd werd geen dreiging vormde voor de VS. \"Er was helemaal niets agressief of offensief aan\", benadrukte leidinggeve",
+    "datum": "2027-01-01T21:34:52.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/1/F/3/U/h/p/kceVhMxiY2sP5n3g2ehi8WUrjHyD7CcfwBGEfxF/0x509x4000x2250-1024x576.webp"
+   },
+   {
+    "titel": "VK evacueert diplomaten uit Iran, geruchten over mogelijk nieuwe escalatie",
+    "normalized": "vk evacueert diplomaten uit iran geruchten over mogelijk nieuwe escalatie",
+    "link": "https://nos.nl/l/2646133",
+    "samenvatting": "Het Britse ministerie van Buitenlandse Zaken heeft het personeel van de Britse ambassade in Iran teruggeroepen. Dat gebeurt vanwege de huidige \"veiligheidssituatie\". Verschillende nieuwssites hinten op een nieuwe escalatie in de Golfregio, vaak op basis van anonieme bronnen. De Amerikaanse nieuwssit",
+    "datum": "2027-01-01T21:21:36.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/7/G/W/W/G/6/AQikaHpK6TjLz7phk4Ejy6bbckE7sytGvgMi177/1x189x2048x1152-1024x576.webp"
+   },
+   {
     "titel": "Inlichtingendiensten VS leveren geen bewijs voor dreiging vanuit Cuba",
     "normalized": "inlichtingendiensten vs leveren geen bewijs voor dreiging vanuit cuba",
     "link": "https://www.nu.nl/buitenland/6421569/inlichtingendiensten-vs-leveren-geen-bewijs-voor-dreiging-vanuit-cuba.html",
@@ -560,7 +578,7 @@
     "titel": "Oekraïne en Rusland beschuldigen elkaar van schenden nieuwjaarsbestand",
     "normalized": "oekraine en rusland beschuldigen elkaar van schenden nieuwjaarsbestand",
     "link": "https://nos.nl/l/2646129",
-    "samenvatting": "Oekraïne en Rusland beschuldigen elkaar van het schenden van het tijdelijke bestand, dat tot 22.01 uur Nederlandse tijd op nieuwjaarsavond geldt. Het 48-urige bestand ging woensdag in. Sindsdien zouden er volgens de landen duizenden schendingen hebben plaatsgevonden, al zijn er geen meldingen over g",
+    "samenvatting": "Oekraïne en Rusland beschuldigen elkaar van het schenden van het tijdelijke bestand, dat om 22.01 uur Nederlandse tijd op nieuwjaarsavond afliep. Meteen na het aflopen van het bestand meldden Oekraïense autoriteiten dat Rusland raketaanvallen uitvoert op de Oekraïense hoofdstad Kyiv. Ook andere gebi",
     "datum": "2027-01-01T20:07:51.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/6/7/o/M/a/H/7wGSXC3UDFNQMsby9qp6tbJe9VNVrsF34H9AB1y/8x212x3984x2241-1024x576.webp"
@@ -798,24 +816,6 @@
     "datum": "2026-12-31T15:11:43.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/3/F/i/t/k/B/itTR2vs2RwyZWyo4YPqroSGwMrdW4y6Q9vuVEEP/8x298x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Australische supermarktketen loopt honderden miljoenen aan omzet mis door hack",
-    "normalized": "australische supermarktketen loopt honderden miljoenen aan omzet mis door hack",
-    "link": "https://nos.nl/l/2646010",
-    "samenvatting": "De grootste supermarktketen van Australië, Woolworths, zegt vanwege de gevolgen van een cyberaanval een enorm bedrag aan omzet te zijn misgelopen tijdens een van de drukste periodes van het jaar. Begin deze maand verschaften cybercriminelen zich meermaals toegang tot de systemen van de keten, iets w",
-    "datum": "2026-12-31T15:07:32.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/8/8/F/x/L/aQYgPYNjaNfifbxbk4FKe9kJcSzrGfPTM4JHKpi/8x4x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Vierde besmetting vastgesteld bij uitbraak MERS-virus in China",
-    "normalized": "vierde besmetting vastgesteld bij uitbraak mers virus in china",
-    "link": "https://nos.nl/l/2646009",
-    "samenvatting": "Na drie recente besmettingen is in China nu nog een besmetting met het MERS-virus vastgesteld. De persoon is positief getest, maar vertoont geen symptomen. De Wereldgezondheidsorganisatie (WHO) meldt dat in een update over de uitbraak in de Chinese regio Xinjiang. Het totale aantal vastgestelde besm",
-    "datum": "2026-12-31T15:02:10.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/2/G/C/j/B/n/o8ZrS72qsj5tRN3gLnamfqHSCYuMP9fVyEb2Dhm/0x501x3184x1791-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1546,6 +1546,15 @@
   ],
   "cultuur": [
    {
+    "titel": "Nederlandse wereldkampioen kunstfluiten eindelijk gestrikt door orkest Sarajevo",
+    "normalized": "nederlandse wereldkampioen kunstfluiten eindelijk gestrikt door orkest sarajevo",
+    "link": "https://nos.nl/l/2646134",
+    "samenvatting": "Vier jaar lang deden ze poging na poging, tevergeefs. Maar vandaag ging een langgekoesterde wens van het Filharmonisch Orkest in de Bosnische hoofdstad Sarajevo in vervulling: de Nederlander Geert Chatrou maakte zijn opwachting als gastmuzikant bij het nieuwjaarsconcert. Niet met een viool, klarinet",
+    "datum": "2027-01-01T21:27:33.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/4/9/J/a/Y/k/27EzEbBqNuRZsED1aZdqpbkdMbsunTwSbc7CTng/0x0x1920x1080-1024x576.webp"
+   },
+   {
     "titel": "Geen nieuwjaarsduik, maar naar een clubfeest: 'Knallend het nieuwe jaar in'",
     "normalized": "geen nieuwjaarsduik maar naar een clubfeest knallend het nieuwe jaar in",
     "link": "https://nos.nl/l/2646075",
@@ -1715,15 +1724,6 @@
     "datum": "2026-12-22T20:53:09.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/8/D/N/9/e/N/z77XzX69jfJ4z3fcnSXdnicxZs8kL53auaDG32K/183x152x3472x1953-1024x576.webp"
-   },
-   {
-    "titel": "Presentator Jeroen Pauw ernstig gewond bij ongeluk, voorlopig niet op tv",
-    "normalized": "presentator jeroen pauw ernstig gewond bij ongeluk voorlopig niet op tv",
-    "link": "https://nos.nl/l/2645024",
-    "samenvatting": "Jeroen Pauw is ernstig gewond geraakt bij een fietsongeluk. De presentator is daarom voorlopig afwezig in het programma Pauw & De Wit . Pauw (66) is gewond geraakt aan zijn nek. \"Op dit moment is nog niet duidelijk wat de gevolgen van zijn verwondingen zullen zijn\", schrijft omroep BNNVARA in een ve",
-    "datum": "2026-12-22T16:10:50.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/H/a/e/b/o/oSk8UkfXwNHP1zDqpfhxsRknn4KmuXUZ5LG9ppx/1218x1142x1552x873-1024x576.webp"
    }
   ],
   "tech": [
@@ -1955,11 +1955,29 @@
     "foto": ""
    },
    {
+    "titel": "Jaarwisseling op Polderplein in Goes loopt volledig uit de hand: ‘Het is wachten totdat er iemand doodgaat’",
+    "normalized": "jaarwisseling op polderplein in goes loopt volledig uit de hand het is wachten totdat er iemand doodgaat",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcUpnVHNjRmQwN3ZybWV5YlhrSEJRaHlCeWQwejVYR2pwYlZfVjBfaGJBRnpNZ2ZPakY5TnNmUDNST3RqeGJEZEpqRHIwNnFwWDh2dUk5cW9GeEU0dUJMWXJvZ0w5RUtENVM2R1pXMW1UajNQQ3RIOGZlb2FZU2tHNWxnbko2d2JrUWZkcmE1aXFqaG1VOVByRVBLRnJUai12cVBQTnlfb0dOTTgwamdmUzF3dlpDY3VJbmZ4TmtCMHpJSGRJd21TN19HSTFneVVsYklvNA?oc=5",
+    "samenvatting": "",
+    "datum": "2027-01-01T15:07:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "'Geweld tijdens jaarwisseling beschamend voor Zeeland'",
     "normalized": "geweld tijdens jaarwisseling beschamend voor zeeland",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWURUaklNa1lvdmc3aWhfZlRpOXhuT2Y1TlZUdDZDUFU4R1ktRDNPUXFENmFkMnFiWnFkQUJDci1kWEpSZ3hySzFfdHNybV9zNWpYUTZ3T25lZm4xTHJocWhhOGdHamVTMl9IY29QdU4tNWloaFNVNGxmLWMwRldadmhQNDdCZ1FmVExZRC0xNzRkWlZ1ZVE?oc=5",
     "samenvatting": "",
     "datum": "2027-01-01T14:47:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Agenten gewond en dienstauto vernield bij 'niet-Zeeuwse jaarwisseling'",
+    "normalized": "agenten gewond en dienstauto vernield bij niet zeeuwse jaarwisseling",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDhFUkI4YmlmUWNVYS1SdEZrSmNaTFNjeUozVXZCNmpQdzNQVkJKTXIzdVdyOVRVbjBTdWR6LWVKSTl6OUtMbTB2QlY1dGJzZDhucFBCem1YZkFMeWwyRlFLaS1DQ2Ftb3Z4Xzc3WFk5SE5aNTBqSEw1ckJ2YnpjVjB2OHB4RFVFSTJSYUJob0xHY01wQWRsLWMweXVxbUxWZzN3T1RvMW1QaFU?oc=5",
+    "samenvatting": "",
+    "datum": "2027-01-01T14:08:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2014,15 +2032,6 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3dXYlVHUFYxVHM1VFk0WFEzN3ZIR2F4MGFMc0oyRWNLSXFVYlM3WEUwNjdYbkVwU05mWjJuaXJ6SXpEX3VGN0U5eTYxd0t0NGNreGtWMGlIZDJhTVYyT3A1RW94RHQ1WnU0N29uMlBhckFUS016U2x2blhRT01hWVJqUW5ibkJXQWVPdUVjRThNZHZwZ2ZqZ2xzbHZpc19reEdSUTdfaGRNdw?oc=5",
     "samenvatting": "",
     "datum": "2027-01-01T11:12:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Onze verslaggevers zagen het in heel Nederland: vuurwerkverbod werkte vooral vóór middernacht",
-    "normalized": "onze verslaggevers zagen het in heel nederland vuurwerkverbod werkte vooral voor middernacht",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPckZYbDdUZDcxXzB1eTFjNkR4Y2JBbEZ1cWlXSFVzMjdoSmVsbHdLVl81MWs5MzlRdFZUX3VtNFRlWHJMU01yYWNyazJPeEIyNjBUMlFLeG1GeUotNWp1R1JBMklTNm5pMVJpckREcTZpREN6UzUtUlVXWmNyVkdHSnloQkdfZ3ZGUjRNT0hlSHl2SlM2aXZwZGFWRUdBeVFSUzNMWFNldm5aNzNxUEZwX2k1Z0VqTExPR0YybkRwY0hHbko2X2pFdXJtOA?oc=5",
-    "samenvatting": "",
-    "datum": "2027-01-01T09:13:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2169,15 +2178,6 @@
     "datum": "2026-12-31T16:00:48.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Veel vuurwerk in Zeeland ondanks verbod, autobrand in Dreischor en caravan op het vuur in Krabbendijke",
-    "normalized": "veel vuurwerk in zeeland ondanks verbod autobrand in dreischor en caravan op het vuur in krabbendijke",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTVVuWUF0Qk1Ram9pUHd6c1RQb3J2QXdLVXBRaWdDaDQ1bi0tSXpqLURCczAwLTlVVVo1VkEtbUI2eTlyazN3V3FvY2oyM1BDYW9PWDRldWhxSEVkS1BCellWM2JUU2Vwa0t1M1FRWjZLd1RpcEhWYTY1SDlqa0Y1NEZYcVlNdkRGZlFoWmd0RlFJUWRnRU8yV3dCRGdfN2dmTWRHclA4MklocDNOc0hmWU51QVFYQ0JEMXZOLV9xM3lxMk1UNUJDUnNPMHZVdV9ROGkxenlaS2Y?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T16:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
@@ -2194,7 +2194,7 @@
     "titel": "Chido Obi vertrekt bij Willem II en keert terug naar Manchester United",
     "normalized": "chido obi vertrekt bij willem ii en keert terug naar manchester united",
     "link": "https://www.omroepbrabant.nl/nieuws/6041864/chido-obi-vertrekt-bij-willem-ii-en-keert-terug-naar-manchester-united",
-    "samenvatting": "Chido Obi keert terug naar Manchester United. De 19-jarige aanvaller vertrekt eerder dan gepland bij Willem II, meldt de Tilburgse voetbalclub vrijdag.&nbsp; &#xD;&#xA; Manchester United verhuurde Obi afgelopen zomer aan de Tilburgse club voor de rest van het seizoen, dat tot eind mei duurt. De aanv",
+    "samenvatting": "Chido Obi keert terug naar Manchester United. De 19-jarige aanvaller vertrekt eerder dan gepland bij Willem II, meldt de Tilburgse voetbalclub vrijdag.&nbsp; &#xD;&#xA; Manchester United verhuurde Obi afgelopen zomer aan de Tilburgse club voor de rest van het seizoen, dat tot eind mei duurt. De huur",
     "datum": "2027-01-01T19:58:02.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.43/0.48/cmV2aXNpb25zLzUwMzgxMDYtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1qdjVJS0NEU2hvSzF4TlpQOFo2ZER4JTJCT3dKNzJEWGtvNm5xODNJWDFaT1ElM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
@@ -2227,10 +2227,10 @@
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzc4NjgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1lRkdiSVRtWUxxcUFaVXlLNFAyZVhFN2tmUVg1ZERkRHprS3FOWVNtT1RrJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    },
    {
-    "titel": "Sneeuw blijft liggen rond Eindhoven: Rijkswaterstaat gaat strooien",
-    "normalized": "sneeuw blijft liggen rond eindhoven rijkswaterstaat gaat strooien",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041851/sneeuw-blijft-liggen-rond-eindhoven-rijkswaterstaat-gaat-strooien",
-    "samenvatting": "Sneeuw blijft vrijdagavond liggen op wegen rondom Eindhoven. Rijkswaterstaat stuurt daarom strooiwagens op pad en waarschuwt voor gladheid.&nbsp; &#xD;&#xA; Een woordvoerder van Rijkswaterstaat laat weten dat er gestrooid gaat worden op delen van de A2, A58, A67 en A50. &#xA; Rijkswaterstaat verwach",
+    "titel": "Sneeuw blijft liggen rond Eindhoven: Rijkswaterstaat heeft gestrooid",
+    "normalized": "sneeuw blijft liggen rond eindhoven rijkswaterstaat heeft gestrooid",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041851/sneeuw-blijft-liggen-rond-eindhoven-rijkswaterstaat-heeft-gestrooid",
+    "samenvatting": "Sneeuw blijft vrijdagavond liggen op wegen rondom Eindhoven. Rijkswaterstaat heeft daarom strooiwagens op pad gestuurd en waarschuwt voor gladheid.&nbsp; &#xD;&#xA; Een woordvoerder van Rijkswaterstaat liet rond 18.00 uur weten dat er gestrooid gaat worden op delen van de A2, A58, A67 en A50.&nbsp; ",
     "datum": "2027-01-01T17:11:19.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzgwODItMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1JRWJJWTN6cnhIcG5JWmx0ZVQyZXpsTXRtaHhza294VTNFU2puMG1TR05BJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
@@ -2501,7 +2501,7 @@
    {
     "titel": "Inzameling van kerstbomen in gemeente Borsele op 6 januari",
     "normalized": "inzameling van kerstbomen in gemeente borsele op 6 januari",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkZqYVltVVd2SVdic19NY1FqRTNwNTRiQUhWRkRyRElxQlM3ckdYOER0aVdZcUU0NUVvZXNNQXB6dDF5RjRFaTN3eXJhVVhXUG00STZXUjdIU1Q0MGJRbjgwSkxINW1ZVTA0MURESXNaeUFOT2pYeWNJcTJuTHNuaTdRVGd3RXBiQVVYVHdibnhrak1jWm8wUmFLdw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWnIxSEoxcnRTS1RpX1I0QXNiOW9sUlpxSU5naVVkMENKNUptUW9lSk1OWWlFSHAzcTZnYklwNDZuT2p1YXVROWJLUGFyNDZ3bk9LbFRFLTlxTjVkU0ZVT1RGUTc5ZnlZdTUyREZqSWZRRF9qdVlJeHNxcGE3RWpiSXFXMWppSklTQ1MzTGxmYkhQeXRuU2h3Y0hB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T14:04:38.000Z",
     "bron": "Google Nieuws",
@@ -2634,15 +2634,6 @@
     "foto": ""
    },
    {
-    "titel": "Gemiddeld 172.000 euro overwaarde op een huis in Borsele",
-    "normalized": "gemiddeld 172 000 euro overwaarde op een huis in borsele",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVHIzcDVpZWhTRGpXQ1hGY3JOR1lmSUw1V3FvWWFnbVZSY2JlYTl1SG9ua2k3Zjc3aFZfYlVBT3lXOVFwU2Z2YmkxcnFpUGRVUWNmdlB6RGZLWWdmaEhfQ3Uzc0oyS3FfVGdWcGVBb2VWbFgxLW02WkdMZlpLbWkzb2gxOWR0djh3M0pyaUx6d1p1QWhyOV9obA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-23T16:34:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Openbare vuilnisbakken in Borsele gaan tijdelijk dicht rond jaarwisseling",
     "normalized": "openbare vuilnisbakken in borsele gaan tijdelijk dicht rond jaarwisseling",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXVuQ2xuU3RicU5kU2thZ1NyS0FWcjBxbHo5NGV4bkpTUWJvOE9BQ2xrdVlnVGpOYzVINGdwWUxqMDVDQ3l1bC1SdUxYNVBucE9GR3RCUjJtdTZ6RHlkNVYwUUY2T2lyUkZqUXgwNTE4b0M4OTRIMnQxUzljNzRIRVVWZjQtTV9ObF9aVzN3REd5QXMtUXdVNEZ6QXR2ZlZTOG5PTk5KMlVEenRRb2c?oc=5",
@@ -2677,6 +2668,15 @@
     "datum": "2026-12-17T14:55:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
+   },
+   {
+    "titel": "Feestelijk moment voor nieuwe Nederlanders in Borsele",
+    "normalized": "feestelijk moment voor nieuwe nederlanders in borsele",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWk1Jck4zQzFOYXBNSjd3eTVrUEZtZ0ZiUTZ3NW13WjdFUXhyU2RJeGR2QXFVenBCeXJNWFdQSy15S29aQnhyMVE1SXdZVGNxWm95QTRxQjR2azFlVzh0YmUwQ0Y3bElZOHR3amdLV3g1MnFrY1lNOF9NUi10Z2JwN0JtX1drV0tNR3JpSnJqTzM4dkhtZTVYT1RNX2hDV1dHLTJiT1pIOA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-16T09:24:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
    }
   ],
   "kwadendamme": [
@@ -2695,15 +2695,6 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVZnUWpVeVBCT3FibEo1QXVoczNrbHhQTkRuNjFFY1gyMTNTaS1DR3lhajRjbUZyb01ORlhiT01wVy1Ebk5vQ0x5bHJJbW1DWWpIXzNUOHU1RFdMbjBNbkdPa2pGM3haRHBydGFTNm1hY3FQZ3diSTh4YnVfUGxLd3IzWWRvQTFUX2tFenkxb1U5RnVjWFFHM2dURTBPSjQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-18T08:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Meerdere woninginbraken in omgeving Kwadendamme en Ovezande",
-    "normalized": "meerdere woninginbraken in omgeving kwadendamme en ovezande",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjVMRFdpREZhWmx3WHlEWGlzUk1YZ0NsMk1FRkl1c2g0YUZPa3NKaENWSjA3dF8wZXc2amp5X0l2RUJONFZoeDNMb2EwaXZtS21uTklFR05yOVRiTHBpV2N2anVCQW5DQkRHRzZiWVpGZ1R2bFZMUVVpaEFlWGtCc2k0SFlIQkxGdnlNNGJ2Sl80SzlUQ3hxN2w5Z3A4Yk13VndKYTBfZjMzTEFoUGln?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-14T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2949,6 +2940,15 @@
     "datum": "2026-05-11T21:57:48.000Z",
     "bron": "Google Nieuws",
     "foto": ""
+   },
+   {
+    "titel": "Trouwe bluesfan Joop (84) slaapt in tent van 60 jaar oud in Kwadendamme: 'Ik ga er altijd met open vizier in'",
+    "normalized": "trouwe bluesfan joop 84 slaapt in tent van 60 jaar oud in kwadendamme ik ga er altijd met open vizier in",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2w1RWFEUE1LSzlkaUZuWnJUeTlZYTRDVlh6SlRmVkg0akdtNVFka2c0ZFYwTy1FbVk1N05DYmdlRFhCc3NZbE9tWE53RlpTN2x6aXZtaWpCaThVSF9CeVNlTWJaa1dWdFhCSEdmOEFJbmR5ZlRnc050MF9mRXNrNVBpNmdGa2Y1bXNXSVFSa2dKT0VNQlVzMDMtM0JjZUdlaFhIRmhYX0ZBWWFNd3p0VGI2UkQ4ZHVYWFNhajg1V0YyRVpQQjY3WEpIYWlBd01iZmtpVkZKSFM?oc=5",
+    "samenvatting": "",
+    "datum": "2026-05-10T07:00:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
    }
   ],
   "roosendaal": [
@@ -3018,9 +3018,18 @@
    {
     "titel": "Reanimatie in stationshal Roosendaal, traumahelikopter landt op de busbaan",
     "normalized": "reanimatie in stationshal roosendaal traumahelikopter landt op de busbaan",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMVFNZjFucjdvcTkyR3o3MklRNlp4bDZwWUd3MkpGVm5COFdqTTR3YXktLWFkeXBjQ3FXS1NqVlk2TE93NnJJejRZbk8wRVdoMWp0eDRwekxWeUdnYXdXNzBsWDg3ckM5ZVFwSFZRODNQOHNYcldEOHc4SjlpQnhBeWhUcE1yVlJDNXlyZkxUVVZWOWdZWmlwMXF1d05LdzJkUWdPd2hvRXZqSE5BMWZBaXpJMA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcUdNbm1UOTJsU0VHNDRRTlRyb2tQbXpkTl94WE5jUWxZeEpwMHdaZjlFWDdTZDAwX3ZQOWZ2Nnc0NHR1bFg0UE5LZi1ZeTF2N2tlS2pubUQyN25ua0stdjNVYnR5emNLNm9YYXQ5RUQ2cFpTLXU3aERORTVENmpMWDBWSVhCMVM1LW5Qd1plQ1FiV2J2Y0FQdE9LSlp1cFBVZWYyd0RTeTlHUnFtQWgyYlF4eHVnZGxnVUtFdkZpTDg4NWtIZ0JfYg?oc=5",
     "samenvatting": "",
     "datum": "2027-01-01T12:05:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Leger des Heils: ‘Of je wel of niet gebruikt zegt ons niets, het gaat ons om de mens’",
+    "normalized": "leger des heils of je wel of niet gebruikt zegt ons niets het gaat ons om de mens",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0xMX3dIQ1RDN1RJX0FTcmFvbEF4RnZmV0M4VVlGamJHdDhtQ1RQQjdmdTVBVEZMSWVMX1RzT1BNazRuR2ZrT3hQOHZvQ24tSFJuOGtKSVIzN1NCUGpfemJZc0JKdU1tRy1jbXhPU18zekt1LWdBeHE2eGVlQkFYbmh3dEdBQ3NocjNfem90ZWp0bEp6NmdPWW82YkFYOFRZYVBsZ1NQY0pMMWd3d0tGZThHZFpCTS0xdkNCZGdMb1lFNUw2?oc=5",
+    "samenvatting": "",
+    "datum": "2027-01-01T11:56:43.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -3120,15 +3129,6 @@
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ0JSMVVWaVNLUW16Vzk5NmlNOW5lcm1QZm9jeGphZWVZWDlaRGFOM1AwaEc3Y1F3M3lBczdCMkVweUR0LWNXR3I2d2hFQlJYdXBENnp3T2RTVnNmZ0V2Vlc2R0pFVDdfYXpZbHcxVUJndzBCSDFvQWV3Yy1DSklHajE4Q3ljUDU4TXNSMHpNU2tzUQ?oc=5",
     "samenvatting": "",
     "datum": "2027-01-01T01:34:38.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Voertuigbrand op Amethistdijk in Roosendaal",
-    "normalized": "voertuigbrand op amethistdijk in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQkZvVUJhdDZRaWZ0aHA5V084WkRJSlRkWW95UXd6VC1uSE9GWHlmR09pQWcwSEhsMm9TN2kyNGQyNXdOSEpTcFhDR2tjVmIyMC1jUDVJanowdGlEejFXTlJjM21UcG5XTUtOdzlxOFRVSk8yb0RfeFNZTU1aa1R1bzlsalkzSG5mUzQwWk1XUzNmNFNURmNwRA?oc=5",
-    "samenvatting": "",
-    "datum": "2027-01-01T01:14:33.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
