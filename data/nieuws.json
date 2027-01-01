@@ -1,8 +1,26 @@
 {
- "gegenereerd": "2027-01-01T06:26:03.757Z",
+ "gegenereerd": "2027-01-01T06:51:28.298Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "23 gewonden, van wie 6 kritiek, na explosie bij nieuwjaarsvuur Frankrijk",
+    "normalized": "23 gewonden van wie 6 kritiek na explosie bij nieuwjaarsvuur frankrijk",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5673508/gewonden-na-explosie-bij-nieuwjaarsvuur-frankrijk",
+    "samenvatting": "23 mensen zijn gewond geraakt bij een explosie en daaropvolgende brand in Montataire, ongeveer 70 kilometer ten noorden van Parijs. De ontploffing vond plaats bij het aansteken van een vuur tijdens een nieuwjaarsviering.",
+    "datum": "2027-01-01T06:38:13.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2027/01/01/ANP-573149665.jpg?itok=eT7CnXVp&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Oogziekenhuis ziet helft minder vuurwerkslachtoffers: 'We zijn heel blij'",
+    "normalized": "oogziekenhuis ziet helft minder vuurwerkslachtoffers we zijn heel blij",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5673507/oogziekenhuis-minder-vuurwerkslachtoffers-jaarwisseling-verbod",
+    "samenvatting": "Het Oogziekenhuis Rotterdam heeft tijdens de eerste jaarwisseling met een landelijk vuurwerkverbod aanzienlijk minder patiënten met oogletsel door vuurwerk behandeld. Tot nu toe zijn zes mensen binnengekomen met oogletsel. Vorig jaar waren dat er op hetzelfde moment veertien.",
+    "datum": "2027-01-01T06:18:46.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2027/01/01/ANP-579848202.jpg?itok=sxlVlbYm&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
    {
     "titel": "Wolken en zon, later vandaag regen en natte sneeuw",
     "normalized": "wolken en zon later vandaag regen en natte sneeuw",
@@ -254,27 +272,18 @@
     "datum": "2026-12-31T20:41:20.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/31/ANP-579713622.jpg?itok=QAw5oyCi&amp;offsetX=0&amp;offsetY=124&amp;cropWidth=1277&amp;cropHeight=718&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Bank NIBC haalt website offline vanwege 'aanhoudende cyberactiviteit'",
-    "normalized": "bank nibc haalt website offline vanwege aanhoudende cyberactiviteit",
-    "link": "https://nos.nl/l/2646033",
-    "samenvatting": "De website van de NIBC-bank is uit voorzorg offline gehaald vanwege \"aanhoudende cyberactiviteiten\". Een woordvoerder van NIBC zegt dat de bank daarmee \"het zekere voor het onzekere\" neemt. Op de site staat alleen een korte verklaring. Gisteren maakte de bank zijn spaarrekeningen voor de tweede keer",
-    "datum": "2026-12-31T20:37:30.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/H/N/j/u/k/d9E7cptVby5LTx6Fa4DSToZvaz3Z5j2HWsvR3gT/201x530x3792x2133-1024x576.webp"
-   },
-   {
-    "titel": "Zes mensen gered bij brand in Den Haag",
-    "normalized": "zes mensen gered bij brand in den haag",
-    "link": "https://nos.nl/l/2646032",
-    "samenvatting": "De brandweer heeft zes mensen gered uit een portiekwoning in het centrum van Den Haag. In de kelderbox van het pand aan de Oog in 't Zeilstraat was brand ontstaan. De brand ontstond even voor 19.00 uur. \"Het was een zoekplaatje waar de brand precies woedde\", zegt een woordvoerder van de brandweer. D",
-    "datum": "2026-12-31T20:19:32.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/1/A/h/K/x/J/scSC2B96W13kriW6sa36pRMNspN5JczhnX6MESg/0x157x2400x1350-1024x576.webp"
    }
   ],
   "binnenland": [
+   {
+    "titel": "Oogziekenhuis Rotterdam ziet 'significant minder' patiënten dan jaar geleden",
+    "normalized": "oogziekenhuis rotterdam ziet significant minder patienten dan jaar geleden",
+    "link": "https://www.nu.nl/binnenland/6421516/oogziekenhuis-rotterdam-ziet-significant-minder-patienten-dan-jaar-geleden.html",
+    "samenvatting": "Het Oogziekenhuis in Rotterdam behandelde deze oudejaarsnacht tot nu toe zes patiënten. Dat waren er een jaar geleden op hetzelfde tijdstip veertien. Dit jaar was er voor het eerst een vuurwerkverbod, hoewel in de praktijk toch erg veel vuurwerk werd afgestoken.",
+    "datum": "2027-01-01T06:47:32.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/3h7x70fa4w1s_sqr256/802/0/5108/5108/oogziekenhuis-rotterdam-ziet-significant-minder-patienten-dan-jaar-geleden.jpg"
+   },
    {
     "titel": "Wekdienst 1/1: Het nieuwe jaar is begonnen • Nieuwjaarsbrand Zwitserland wordt herdacht",
     "normalized": "wekdienst 1 1 het nieuwe jaar is begonnen nieuwjaarsbrand zwitserland wordt herdacht",
@@ -535,15 +544,6 @@
     "datum": "2026-12-30T21:40:50.000Z",
     "bron": "NOS",
     "foto": "https://images.cdn.nos.nl/5/5/5/V/f/7/bNqVyFubsCtFUevE6jtrTBRcvAcTon3XWq3a9of/8x101x3984x2241-1024x576.webp"
-   },
-   {
-    "titel": "Op ruim 60 plekken mag toch vuurwerk worden afgestoken tijdens jaarwisseling",
-    "normalized": "op ruim 60 plekken mag toch vuurwerk worden afgestoken tijdens jaarwisseling",
-    "link": "https://nos.nl/l/2645922",
-    "samenvatting": "Op ruim 60 plekken in Nederland mag tijdens de jaarwisseling toch vuurwerk worden afgestoken. De ontheffingen zijn verleend in ongeveer 20 gemeenten, zegt Annet Bertram, staatssecretaris van Infrastructuur en Waterstaat, tegen de NOS. Sinds dit jaar geldt er een landelijk vuurwerkverbod. Aanvragers ",
-    "datum": "2026-12-30T21:33:54.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/4/7/c/H/o/sQCK2CJUJZGpUDB7xCLi3yHwCBTdL1BWqQBR61G/8x212x3984x2241-1024x576.webp"
    }
   ],
   "buitenland": [
@@ -1919,11 +1919,11 @@
     "foto": ""
    },
    {
-    "titel": "Blokrijden door de tunnel, wéér naar de stembus en Bryan Adams: dit staat Zeeland in 2027 te wachten",
-    "normalized": "blokrijden door de tunnel weer naar de stembus en bryan adams dit staat zeeland in 2027 te wachten",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcjJKaHhfTF9qUmJNQkU4NmdGckJUY3g3YnNQbkJhUC1CQ3lMNGhtejc5MmtrS2g4RGpQem53RE5IOWdoRjI5SG03UEpXaUZaeF96cTg0RnZ0eF9xQ3ljaF9zdHltV0dDeWxSRS1qNDJCOFZKd1V3NS1hUUNRdk91NTV5aFJXbjlDdGJYY3cyV1g4S2VHcjJiRmhOdUIySGFRU2RobGhBNk9ZVkRSc0JKd0NyRVBaREhtaVlLRkxNN2Y2WElxYkdFX1dpbjFLTmMxZ2ZEd2x5aTBkQQ?oc=5",
+    "titel": "Blokrijden, stemmen en bouwen: dit is wat 2027 voor Zeeland in petto heeft",
+    "normalized": "blokrijden stemmen en bouwen dit is wat 2027 voor zeeland in petto heeft",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaDd2eU9SUU54eHdRRjMtOVpVUVEyRzQtYW5OX3RjN3BDN21rdlVXSlhraVhKWGFNdjd3bEw5Z3J1OGY0RE9GVkZfbVV5RXBPUzF6Z2RtWEw4WGRFcmxWMmMyUTJpUk1ZUGxzckZBLUZnYjdsS0lEbFBHWFJxUTY3dlBFUEtyd0s4U19hUWNJWlNKT05rZC1IOUxoc1liaEZPOU15LUNIVl9LRmxmVWdpbjJiZTVqZTg?oc=5",
     "samenvatting": "",
-    "datum": "2027-01-01T05:15:28.000Z",
+    "datum": "2027-01-01T05:15:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1960,15 +1960,6 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMS1xazZBRUxEeld5T1ZHcjNzX2dSX1dJUTdSeTVmTTNFUjd1UldUMWJpU09Na2stMkJnN0JTYkNKc3VvamdneWpoVU5uZFlrSGktdGp0azNuRUp1UVA5MVVtMmlLbk5EVXA2a2NrbEpaYlZwZUlIVjRDRmtiY3FOTE9ORDBQdGhRRG1DNzh1T0JhYWhDTTgyVUxfU3JlakVsMEE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T18:47:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Vuurwerk in beslag genomen in Bruinisse en Kamperland",
-    "normalized": "vuurwerk in beslag genomen in bruinisse en kamperland",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVo2V2YtTGFFMzZtXzJ2aWpyT0tTdm0wQnZTRHhVOE9PbHVldDN1SzQ4QWdNVlBSbkNKR3I5MTNHVWIta19scFNlbDZCYUJHeXA5YmhxaGRhdUVTanJsNjgyTGxqMWowTEI5c3VuU21PckxGd1lCS2lSMTdCTkZmYU42UzFCRTRQUjhtemptSGdySHVCTmJR?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T18:31:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2095,6 +2086,15 @@
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVZlR1dNY2Z2RV9sYUpJb2hZNUVwaHhsVWhtQmZLSmZoTGNmTzkySWFYUkU5S2V2akVLQ1Z1QnZaWmZVS2tDNW1yMlRwcXF6VFljRXluV2NpNXN5NnlGN0YxWDZWbnJOX1d4b3FXdmFNV1J2SC0tdEZYU0JoeV9OVmlLdzN1aF85SW1UcG1fY0NpS2JSVTdSYnZLOGc2UkEwYUJ4LUk0UTNHVWQ4QUxxRGZ3N1F6RC1JX0E?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T13:16:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Autobanden in brand Arnemuiden",
+    "normalized": "autobanden in brand arnemuiden",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ocWJuT1RkcFRKTmdMTVJzQnpRYjBCZGtFWmlwTjN6dFhHNkNnaVlGQVZNVm5XOGxhOUpKUjBrSl9EemxOcXJESDMxZFFFSnRyelBhQTdINDIxODAzSDFhWi1aaUtrejRkWHcwY29sT3VpODd6RTJhSA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T12:33:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2445,6 +2445,15 @@
     "foto": ""
    },
    {
+    "titel": "Broedplaats Nesse in Terneuzen open, Borsele en Vlissingen volgen later",
+    "normalized": "broedplaats nesse in terneuzen open borsele en vlissingen volgen later",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTmhSdEpWSi1IS2dweWxNVE5ER0VraTUwNjFnbXc5a05IQngzdDhsY2o4dWItRGhELWN4TkFCMnozWXBUSmdjcnEtY0NRTzJIeXRrQ1Ytb2ZlcU5nbDhXYlVHRHdydF93R0oxVXF4VUVSczRtbXpNNUhuQ2ZpZ3U1emFWZmxPSjlhcTYxWGhUMjFiSDN5TWpNcGxEQQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-30T13:40:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Broedplaats Nesse in Terneuzen bloeit op, Vlissingen en Borsele moeten nog even wachten",
     "normalized": "broedplaats nesse in terneuzen bloeit op vlissingen en borsele moeten nog even wachten",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUFg0RWJ0dEE2dkN5RGF6V3MtSDRQd1A4TkZYaURucmJuU2NUc1ZFbXBKR2VCZHNWcHo2TDNENHYyZFo4R3Fsb0NHbTl6M3g5ZTVWTEp3OUxlUlJoUzYtYTlkMm00RmxtclpXM01IdkNkQUExRGVwTmE4MVZ1ZmxLWG04YmFqLVBENG1UNnRWTkRka25QODJBUjFUcGFMZzk0MUNQV0NEMlRINEJkOWFOY0taWXZLWTZLVzRiajRmdnRGWllhclJ1ZTNFQQ?oc=5",
@@ -2573,7 +2582,7 @@
    {
     "titel": "Zeeuwse divisionisten treffen de talenten van NAC, Sparta en Willem II op de Borsele Sloepoort Cup",
     "normalized": "zeeuwse divisionisten treffen de talenten van nac sparta en willem ii op de borsele sloepoort cup",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQkI3WHVYaWc5ell1WUlqeW5nOFJvdFctU3ZjaGF2ZzFBajVyWk12bTJmVFhSRXJURDdrVXpTNS0ydUtzaFEtYk11U1FrbEFSUHV1SlExeFNmNVZRTzNGWWJiY3pKSE5fRzhydTAtRDZRb2VuckpQeThHblVQU2dUNTBTT0VGbE9VUlVzWXJPaE1xVkx5TXhlZXZLMWRWWTY1LVQyMkJLSDJaVGJDRG52QUk3X241WTVwOVhXVllfZUYwbEVjSXhNT25MZ2NidFNpcHM1TmVmT3o?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS2ctbjBOcXJYYnByOW1NSFdSYWw2UDQyYVlYUUQzR1Uzd1FMcklFbXUxaldWS2FIR3Q4bDFmR0xCNWR2dE1SOXNCbURmaHZaaHFqUzd5NXUxSF96MmZ2QkdzblBXbkZFUTVOMTBLNFN0Rkhjd3ZQaXpJcmVzV1hDOU0tcE1IT1dkNTQ1cV9XTDFNRExFN2tYaFlSSVJPRURMMzdkbWp3UWUwaEVmZnRYcVhtSUY1T2xIbDI1eElaR2h0TmYzdFdyVTUyeHZidw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-26T21:49:20.000Z",
     "bron": "Google Nieuws",
@@ -2625,6 +2634,15 @@
     "foto": ""
    },
    {
+    "titel": "Gemiddeld 172.000 euro overwaarde op een huis in Borsele",
+    "normalized": "gemiddeld 172 000 euro overwaarde op een huis in borsele",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVHIzcDVpZWhTRGpXQ1hGY3JOR1lmSUw1V3FvWWFnbVZSY2JlYTl1SG9ua2k3Zjc3aFZfYlVBT3lXOVFwU2Z2YmkxcnFpUGRVUWNmdlB6RGZLWWdmaEhfQ3Uzc0oyS3FfVGdWcGVBb2VWbFgxLW02WkdMZlpLbWkzb2gxOWR0djh3M0pyaUx6d1p1QWhyOV9obA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-23T16:34:00.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Openbare vuilnisbakken in Borsele gaan tijdelijk dicht rond jaarwisseling",
     "normalized": "openbare vuilnisbakken in borsele gaan tijdelijk dicht rond jaarwisseling",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXVuQ2xuU3RicU5kU2thZ1NyS0FWcjBxbHo5NGV4bkpTUWJvOE9BQ2xrdVlnVGpOYzVINGdwWUxqMDVDQ3l1bC1SdUxYNVBucE9GR3RCUjJtdTZ6RHlkNVYwUUY2T2lyUkZqUXgwNTE4b0M4OTRIMnQxUzljNzRIRVVWZjQtTV9ObF9aVzN3REd5QXMtUXdVNEZ6QXR2ZlZTOG5PTk5KMlVEenRRb2c?oc=5",
@@ -2657,24 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeW5jQ2lfYTJYRUViOE43RWZ5Mk1sVmhKakNuX0FjbjRQTElvUjRmUFhOVzB3dE1Bc292cVpwTng4Y001M21jTWZvSzB4VnQ2cU5kdFhHMFFKVERjUmtnNExvOXdoYmhLUjRoNThfLWNtZ1NFNWlzLWdRdnlLZmxaNnk3czFnZFFUQlMwOU16akpPWTF4UXhLX3YweGk5LXZRRldZQ0dxZ19ES1FHb01raWV3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T14:55:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Feestelijk moment voor nieuwe Nederlanders in Borsele",
-    "normalized": "feestelijk moment voor nieuwe nederlanders in borsele",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWk1Jck4zQzFOYXBNSjd3eTVrUEZtZ0ZiUTZ3NW13WjdFUXhyU2RJeGR2QXFVenBCeXJNWFdQSy15S29aQnhyMVE1SXdZVGNxWm95QTRxQjR2azFlVzh0YmUwQ0Y3bElZOHR3amdLV3g1MnFrY1lNOF9NUi10Z2JwN0JtX1drV0tNR3JpSnJqTzM4dkhtZTVYT1RNX2hDV1dHLTJiT1pIOA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-16T09:24:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Gemeentehuis Borsele heeft aangepaste openingstijden rond feestdagen",
-    "normalized": "gemeentehuis borsele heeft aangepaste openingstijden rond feestdagen",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTG9rTHBfY1VtX01CblgwSUZCLU5ibDNKOWNqd1BkbTB0MEVCaHhhV3NfYVA1VGk1bWxkZW1YU2xNcjViZnhKVVZ3eVlIRGYydWpmRE5UQmJMLVVFTEhvM21oa2VIbXVpZ1V1SG5HMEQ2RElWb01jYm9GUVQwdFVJYjFmSnBSdTFyUTRkTnJYS1FCUGoxbkl0R0RfWVd5Zk5uNVhtbjJnbGc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-15T08:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -2955,7 +2955,7 @@
    {
     "titel": "Auto slaat over de kop na botsing met lantaarnpaal in Roosendaal",
     "normalized": "auto slaat over de kop na botsing met lantaarnpaal in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUTVxR290UmhXenJCanBXdzQ5SXhvWlNMODNYTm9iZzRNZWlfbUp0YTlTRTFMbmxiR241c2xDalE3d3dQNmdCVDFCUkVzRGxuVWp6V1FFMXIxMEU4WVZUc0JGdEh4bUJnXzlENzZUcXpEaE5FZkItSzRPeFJRZVlwdElhdFUyakhmMHFxUUJrdG9qaW1GWndKcmUyRnhqdVU4STRBRHZub3N5bzJiVl84?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeWNXNGE4VkVIZTEtTXdsTVhWaFVKRE1BZjFPaFFDdWlFZnphMFpRaFFfQTBaR2ZaT3A4VENiSFFROUJmMFBIZGR1Qy1NckRWVkFhS0tKX0tVT2xseGVEZWZ2cHNtVkJQa1Nhdmd4cV9ka25hWkUtQWV6alM0VXAxTlRQS1hkMEEtUXJTNFE4c3huc2NHdDF3c2wxMUNlTUNEenZVYVB1QmhLMzM4WGc?oc=5",
     "samenvatting": "",
     "datum": "2027-01-01T05:56:45.000Z",
     "bron": "Google Nieuws",
@@ -2964,7 +2964,7 @@
    {
     "titel": "Auto belandt op zijkant na botsing tegen boom in Roosendaal, bestuurder mee naar politiebureau",
     "normalized": "auto belandt op zijkant na botsing tegen boom in roosendaal bestuurder mee naar politiebureau",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPclZoc1FTMmdHOS1weXMtempvck9tMFYxMGlhbE5LdUJOM09SWlpuaWJpY0J4RzdJSWE0QU9pbmItcC1Eay0tZnpNdkw3Ym9BenRTSVVlRkVmT0dRNlgtMm1BWDU4YnBhei1QSEhFZ1RMRFdUdHdfb1gwb3VLanJyM0RQYlozZmtvRXY5MFFRc01PZmduUmhfWEYzaDRlTzZqQl9KT3dfMFdnellPdE1UUWoxZ0xKZFBqSjBOOHMwamt3YnoyZm1ySENqSXgzZHVxamVicw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWWticnZTeS1rZ0p0M242NkxxaHFXWEg1ZDF6ZEFrRS1GRmJSYzlJYjZBcnJ5djZIal9JekhYYjBmeE5CVHlJMzRYS01KN3BzUlNkcm5jd1JXa01Xbkc1VE1vQjg5ZWphWlhNTmJCNmdZZjkzZ2R5LVdyUzRTYU5HaXdCVk55UzJnY0VpOXloMUo4M3pnZU80dVZnbmk0dTROUmtmcVh1aXNQLVppNGJMTU40VXAyNzBiSU1tVDdReUt4Q3NGd2plcUFxU1k?oc=5",
     "samenvatting": "",
     "datum": "2027-01-01T05:50:36.000Z",
     "bron": "Google Nieuws",
@@ -3099,7 +3099,7 @@
    {
     "titel": "Gaslekkage op Jan Vermeerlaan in Roosendaal",
     "normalized": "gaslekkage op jan vermeerlaan in roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjRaS3diblJTZDdOSDJNNWVXMXllN2FBMlF4Q0pqMVVEbWZybE4tR090emJja3RvUHhadElWWW5UT3JDMGc5YnV2TGVmdk1wdnM2QXJDXzhXVVFaOGE3ZlJYcWVEZUpTOUkyMDZ2V1VKRVlTSlJzdWJRLUgwWHZmSW51bHZZaVZOeEQ5Y1kyZ0hfOURBTTNCVFFDcFhza2pG?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSGJHSi1UUUF4b0ROZFBZQ1dNdER3YjhRSVJadTc4WEdrLUVhTXpnU3JoSTRXcUF1aUVyRU9BMWFsMGdnUkdVU0xGQlEwZUltSWc4OUszMU5qbDRRdTY2cjI1TkNXcjBNTlBxNEJHVTVpeWZYRHlYYVVQZFZ0M3RHYjRKQ2RKbXFwN3FnTmUxZHBOZU9GSVZ4Sw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T18:00:02.000Z",
     "bron": "Google Nieuws",
