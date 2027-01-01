@@ -1,31 +1,85 @@
 {
- "gegenereerd": "2027-01-01T08:07:26.460Z",
+ "gegenereerd": "2027-01-01T08:32:44.205Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
    {
-    "titel": "ME op zeker 15 plekken ingezet, honderden branden: hier ging het vannacht allemaal mis",
-    "normalized": "me op zeker 15 plekken ingezet honderden branden hier ging het vannacht allemaal mis",
+    "titel": "Hof Californië handhaaft doodstraf, voorstel om straffen om te zetten afgewezen",
+    "normalized": "hof californie handhaaft doodstraf voorstel om straffen om te zetten afgewezen",
+    "link": "https://nos.nl/l/2646066",
+    "samenvatting": "De doodstraffen van honderden gevangenen in Californië worden niet omgezet in levenslang. Het Hooggerechtshof van de staat heeft een verzoek van gouverneur Gavin Newsom afgewezen. Newsom kondigde begin november aan dat hij de doodstraffen van alle 548 terdoodveroordeelden in de Amerikaanse staat wil",
+    "datum": "2027-01-01T08:26:38.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/E/K/2/z/j/RLbrpmguSBULkY8sMu8Zj48fL1PR5mD4VEWH3Nu/8x4x3984x2241-1024x576.webp"
+   },
+   {
+    "titel": "Naruhito hoopt in toespraak dat Japanners verschillen overwinnen",
+    "normalized": "naruhito hoopt in toespraak dat japanners verschillen overwinnen",
+    "link": "https://www.rtl.nl/boulevard/entertainment/artikel/5673520/naruhito-hoopt-toespraak-dat-japanners-verschillen",
+    "samenvatting": "Keizer Naruhito hoopt dat Japanners komend jaar samenwerken om hun verschillen te overwinnen. Dat zei hij vrijdag tijdens zijn nieuwjaarstoespraak, meldt het Japanse persbureau Jiji Press. Naruhito ging overigens niet specifiek op die verschillen in.",
+    "datum": "2027-01-01T08:26:24.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP010127068-1.jpg?itok=Ogz0KINj&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Verdediger Rente verlaat FC Groningen voor Shanghai Shenhua FC",
+    "normalized": "verdediger rente verlaat fc groningen voor shanghai shenhua fc",
+    "link": "https://www.rtl.nl/nieuws/sport/artikel/5673518/verdediger-rente-verlaat-fc-groningen-voor-shanghai-shenhua-fc",
+    "samenvatting": "Marco Rente heeft afscheid genomen van FC Groningen. De 29-jarige verdediger is een meerjarig contract overeengekomen met de Chinese club Shanghai Shenhua FC.",
+    "datum": "2027-01-01T08:20:54.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/ANP010127065-1.jpg?itok=7NlMF3nw&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Geen Russisch vloeibaar gas naar EU: 'Verschuiving van handelsstromen'",
+    "normalized": "geen russisch vloeibaar gas naar eu verschuiving van handelsstromen",
+    "link": "https://www.rtl.nl/nieuws/economie/artikel/5673433/eu-import-russisch-lng",
+    "samenvatting": "In de Europese Unie geldt er per vandaag een verbod op de import van Russisch vloeibaar gemaakt aardgas (LNG). De EU haalde in 2025 nog zo'n 14 procent van haar LNG uit Rusland. De wereldwijde handelsstromen komen er hierdoor anders uit te zien, zeggen experts.",
+    "datum": "2027-01-01T08:19:09.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2026/12/31/ANP-556196182.jpg?itok=srOsiLP5&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+   },
+   {
+    "titel": "Vuurwerkslachtoffer Oldenzaal (40) stak zelf illegaal vuurwerk af, was op slag dood",
+    "normalized": "vuurwerkslachtoffer oldenzaal 40 stak zelf illegaal vuurwerk af was op slag dood",
+    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5673521/vuurwerk-oldenzaal-illegaal-vuurwerk-dood-dode",
+    "samenvatting": "De 40-jarige man die gisteravond om het leven kwam bij het afsteken van vuurwerk, heeft dit vuurwerk zelf afgestoken. Het ging mis toen een zogenoemde shell vrijwel direct na het afsteken ontplofte, meldt de politie. De man overleed ter plekke.",
+    "datum": "2027-01-01T08:18:04.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2027/01/01/ANP-579862568.jpg?itok=coakzuCJ&amp;offsetX=0&amp;offsetY=75&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
+   },
+   {
+    "titel": "Video | ME trekt zich terug bij illegale rave in Amsterdam",
+    "normalized": "video me trekt zich terug bij illegale rave in amsterdam",
+    "link": "https://www.nu.nl/333738/video/me-trekt-zich-terug-bij-illegale-rave-in-amsterdam.html",
+    "samenvatting": "",
+    "datum": "2027-01-01T08:10:26.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/6a4x490apfvn_sqr256/625/0/1079/1079/me-trekt-zich-terug-bij-illegale-rave-in-amsterdam.jpg"
+   },
+   {
+    "titel": "Ondanks vuurwerkverbod een waslijst aan incidenten, hier ging het mis in jouw provincie",
+    "normalized": "ondanks vuurwerkverbod een waslijst aan incidenten hier ging het mis in jouw provincie",
     "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5673503/overzicht-jaarwisseling-incidenten-mobiele-eenheid",
-    "samenvatting": "De jaarwisseling lijkt rustiger te zijn verlopen dan andere jaren, maar dat neemt niet weg dat de hulpdiensten een drukke nacht hebben gehad. Op meerdere plekken moest de ME in actie komen. Een overzicht van de incidenten tijdens de nieuwjaarsnacht per provincie.",
+    "samenvatting": "De jaarwisseling lijkt rustiger te zijn verlopen dan in andere jaren, maar dat neemt niet weg dat de hulpdiensten een drukke nacht hebben gehad. Op meerdere plekken moest de ME in actie komen. De brandweer kreeg tijdens de jaarwisseling meer dan 1800 meldingen van branden binnen, blijkt uit cijfers ",
     "datum": "2027-01-01T08:02:37.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2027/01/01/ANP-579872079.jpg?itok=HW_494vh&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
+    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2027/01/01/ANP-579874128.jpg?itok=mAmg13IW&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
     "titel": "Op deze plekken was weinig te merken van het vuurwerkverbod",
     "normalized": "op deze plekken was weinig te merken van het vuurwerkverbod",
-    "link": "https://www.rtl.nl/nieuws/binnenland/video/9a5f6a7f-664f-4101-a852-7edde1fd501d/jaarwisseling-incidenten-rotterdam",
+    "link": "https://www.rtl.nl/nieuws/binnenland/video/c039ec92-a021-479a-a6a3-3696e7cd568e/jaarwisseling-incidenten-rotterdam",
     "samenvatting": "Op sommige plekken in het land was er vannacht onrust. In Rotterdam werden bijvoorbeeld politie- en brandweermensen bekogeld met zwaar vuurwerk. Meerdere mensen zijn opgepakt.",
     "datum": "2027-01-01T07:55:19.000Z",
     "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=9a5f6a7f-664f-4101-a852-7edde1fd501d"
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=c039ec92-a021-479a-a6a3-3696e7cd568e"
    },
    {
     "titel": "Hooggerechtshof Californië wil niet alle doodstraffen omzetten in levenslang",
     "normalized": "hooggerechtshof californie wil niet alle doodstraffen omzetten in levenslang",
     "link": "https://www.nu.nl/buitenland/6421518/hooggerechtshof-californie-wil-niet-alle-doodstraffen-omzetten-in-levenslang.html",
-    "samenvatting": "Het hooggerechtshof van Californië heeft het verzoek van gouverneur Gavin Newsom verworpen om alle doodstraffen in de staat om te zetten in levenslange gevangenisstraffen. Mensen die meermaals zijn veroordeeld, komen niet in aanmerking.",
+    "samenvatting": "Het hooggerechtshof van Californië heeft het verzoek van gouverneur Gavin Newsom verworpen om alle doodstraffen in de Amerikaanse staat om te zetten in levenslange gevangenisstraffen. Mensen die meermaals zijn veroordeeld, komen niet in aanmerking.",
     "datum": "2027-01-01T07:48:24.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/yexxqs6asp2s_sqr256/359/0/3812/3812/hooggerechtshof-californie-wil-niet-alle-doodstraffen-omzetten-in-levenslang.jpg"
@@ -76,13 +130,13 @@
     "foto": "https://redactie.rtl.nl/sites/default/files/ANP010127054-1.jpg?itok=yVLymM2S&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
    },
    {
-    "titel": "Oogziekenhuis Rotterdam ziet 'significant minder' patiënten dan jaar geleden",
-    "normalized": "oogziekenhuis rotterdam ziet significant minder patienten dan jaar geleden",
-    "link": "https://www.nu.nl/binnenland/6421516/oogziekenhuis-rotterdam-ziet-significant-minder-patienten-dan-jaar-geleden.html",
-    "samenvatting": "Het Oogziekenhuis in Rotterdam behandelde deze oudejaarsnacht tot nu toe zes patiënten. Dat waren er een jaar geleden op hetzelfde tijdstip veertien. Dit jaar was er voor het eerst een vuurwerkverbod, hoewel in de praktijk toch erg veel vuurwerk werd afgestoken.",
+    "titel": "Oogziekenhuis 'echt blij' na jaarwisseling, maar niet alle artsen even positief",
+    "normalized": "oogziekenhuis echt blij na jaarwisseling maar niet alle artsen even positief",
+    "link": "https://www.nu.nl/binnenland/6421516/oogziekenhuis-echt-blij-na-jaarwisseling-maar-niet-alle-artsen-even-positief.html",
+    "samenvatting": "Het Oogziekenhuis Rotterdam heeft deze jaarwisseling tot nu toe zes patiënten behandeld. Dat waren er een jaar geleden op hetzelfde tijdstip veertien. Dit jaar was er voor het eerst een vuurwerkverbod, hoewel alsnog erg veel vuurwerk werd afgestoken.",
     "datum": "2027-01-01T06:47:32.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/3h7x70fa4w1s_sqr256/802/0/5108/5108/oogziekenhuis-rotterdam-ziet-significant-minder-patienten-dan-jaar-geleden.jpg"
+    "foto": "https://images.nu.nl/m/3h7x70fa4w1s_sqr256/802/0/5108/5108/oogziekenhuis-echt-blij-na-jaarwisseling-maar-niet-alle-artsen-even-positief.jpg"
    },
    {
     "titel": "23 gewonden, van wie 6 kritiek, na explosie bij nieuwjaarsvuur Frankrijk",
@@ -124,7 +178,7 @@
     "titel": "Jaar begint ondanks verbod met veel vuurwerk en belaagde hulpdiensten",
     "normalized": "jaar begint ondanks verbod met veel vuurwerk en belaagde hulpdiensten",
     "link": "https://www.nu.nl/binnenland/6421513/jaar-begint-ondanks-verbod-met-veel-vuurwerk-en-belaagde-hulpdiensten.html",
-    "samenvatting": "Tijdens de jaarwisseling gold voor het eerst een landelijk vuurwerkverbod, maar gingen op veel plekken toch vuurpijlen de lucht in. In Oldenzaal kwam een veertigjarige man om bij een vuurwerkincident en op meerdere plekken werden hulpdiensten belaagd met vuurwerk.",
+    "samenvatting": "Tijdens de jaarwisseling gold voor het eerst een landelijk vuurwerkverbod, maar gingen op veel plekken toch vuurpijlen de lucht in. Op meerdere plekken eindigden festiviteiten in een veldslag en werden hulpdiensten bekogeld. In Oldenzaal viel een dode.",
     "datum": "2027-01-01T06:04:20.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/91jxw35az66u_sqr256/0/0/3001/3001/jaar-begint-ondanks-verbod-met-veel-vuurwerk-en-belaagde-hulpdiensten.jpg"
@@ -181,7 +235,7 @@
     "samenvatting": "Bij de eerste jaarwisseling sinds het ingaan van het vuurwerkverbod is toch veel vuurwerk afgestoken. Van Leeuwarden tot Maastricht en van Den Haag tot Enschede gingen pijlen de lucht in, zo is te zien op beelden. Ook is op veel plaatsen knalvuurwerk afgestoken. Voor het eerst was vrijwel geen vuurw",
     "datum": "2027-01-01T04:55:10.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/5/Z/L/b/o/QEcLtKZ2bDaWBF77H6FUXK1A5v5zznnVQ7WfgYy/8x421x3984x2241-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/3/E/b/y/D/5/LTgLZ25yJQYuWoiroDVzsjAQ1daqHMhoMENVFf3/8x325x3984x2241-1024x576.webp"
    },
    {
     "titel": "Ondanks verbod toch vuurwerk afgestoken op sommige plekken",
@@ -218,60 +272,6 @@
     "datum": "2027-01-01T01:21:34.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=53c621c0-3ad6-4665-84db-5e61109fda0a"
-   },
-   {
-    "titel": "In beeld | Zo verliep de jaarwisseling in Nederland en andere landen",
-    "normalized": "in beeld zo verliep de jaarwisseling in nederland en andere landen",
-    "link": "https://www.nu.nl/jaarwisseling/6421512/zo-verliep-de-jaarwisseling-in-nederland-en-andere-landen.html",
-    "samenvatting": "Nederland luidde 2027 in met aardig vuurwerk ondanks een verbod. Zo verliep de jaarwisseling hier en in het buitenland.",
-    "datum": "2027-01-01T00:52:12.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/48sxbncaaqj0_sqr256/721/0/3739/3739/zo-verliep-de-jaarwisseling-in-nederland-en-andere-landen.jpg"
-   },
-   {
-    "titel": "Website Staatsloterij na middernacht uit de lucht: deze twee halve loten wonnen de hoofdprijs",
-    "normalized": "website staatsloterij na middernacht uit de lucht deze twee halve loten wonnen de hoofdprijs",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5673496/website-staatsloterij-oudejaarstrekking-twee-halve-loten-delft",
-    "samenvatting": "De website van de Staatsloterij lag kort na middernacht plat. Er was al rekening mee gehouden dat dit kon gebeuren, omdat veel mensen willen kijken of zij in de prijzen zijn gevallen.",
-    "datum": "2027-01-01T00:21:20.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2027/01/01/ANP-579725038.jpg?itok=RR4sYkdr&amp;width=1024&amp;height=576&amp;impolicy=semi_dynamic"
-   },
-   {
-    "titel": "Beruchte Britse vrouw overleden die als tienjarige twee andere kinderen doodde",
-    "normalized": "beruchte britse vrouw overleden die als tienjarige twee andere kinderen doodde",
-    "link": "https://www.nu.nl/buitenland/6421507/beruchte-britse-vrouw-overleden-die-als-tienjarige-twee-andere-kinderen-doodde.html",
-    "samenvatting": "De Britse Mary Bell, die als tienjarige twee andere kinderen doodde, is overleden. Dat meldt de BBC . Bell werd in de jaren zestig berucht na het doden van een vierjarig en een driejarig kind.",
-    "datum": "2027-01-01T00:21:09.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/umexlofa3cdy_sqr256/0/0/3392/3392/beruchte-britse-vrouw-overleden-die-als-tienjarige-twee-andere-kinderen-doodde.jpg"
-   },
-   {
-    "titel": "Vuurwerkincident Oldenzaal 'verschrikkelijk drama': 40-jarige man omgekomen",
-    "normalized": "vuurwerkincident oldenzaal verschrikkelijk drama 40 jarige man omgekomen",
-    "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5673495/vuurwerkdode-oldenzaal-40-jarige-man",
-    "samenvatting": "De eerste vuurwerkdode van deze jaarwisseling is een 40-jarige man uit Oldenzaal. Het ging op oudejaarsavond rond 21.00 uur mis in de Overijsselse plaats.",
-    "datum": "2027-01-01T00:10:58.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2027/01/01/ANP-579862568.jpg?itok=coakzuCJ&amp;offsetX=0&amp;offsetY=75&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
-   },
-   {
-    "titel": "Video | Drones filmen vuurwerk in Nederland bij jaarwisseling ondanks verbod",
-    "normalized": "video drones filmen vuurwerk in nederland bij jaarwisseling ondanks verbod",
-    "link": "https://www.nu.nl/333736/video/drones-filmen-vuurwerk-in-nederland-bij-jaarwisseling-ondanks-verbod.html",
-    "samenvatting": "",
-    "datum": "2027-01-01T00:02:13.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/g7cxx51ax7q4_sqr256/553/160/734/734/drones-filmen-vuurwerk-in-nederland-bij-jaarwisseling-ondanks-verbod.jpg"
-   },
-   {
-    "titel": "Hoofdprijs Staatsloterij van 30 miljoen euro gevallen in Delft en Utrecht",
-    "normalized": "hoofdprijs staatsloterij van 30 miljoen euro gevallen in delft en utrecht",
-    "link": "https://www.nu.nl/jaarwisseling/6421449/hoofdprijs-staatsloterij-van-30-miljoen-euro-gevallen-in-delft-en-utrecht.html",
-    "samenvatting": "De hoofdprijs van 30 miljoen euro van de Staatsloterij Oudejaarstrekking is gevallen in Utrecht en Delft. De winnaars hadden halve loten gekocht en krijgen dus ieder 15 miljoen euro. Het winnende lotnummer van de belastingvrije prijs is CD 60869.",
-    "datum": "2026-12-31T23:18:41.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/yt5xfnna7ruz_sqr256/1491/6/4329/4329/hoofdprijs-staatsloterij-van-30-miljoen-euro-gevallen-in-delft-en-utrecht.jpg"
    }
   ],
   "binnenland": [
@@ -309,7 +309,7 @@
     "samenvatting": "Bij de eerste jaarwisseling sinds het ingaan van het vuurwerkverbod is toch veel vuurwerk afgestoken. Van Leeuwarden tot Maastricht en van Den Haag tot Enschede gingen pijlen de lucht in, zo is te zien op beelden. Ook is op veel plaatsen knalvuurwerk afgestoken. Voor het eerst was vrijwel geen vuurw",
     "datum": "2027-01-01T04:55:10.000Z",
     "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/4/5/Z/L/b/o/QEcLtKZ2bDaWBF77H6FUXK1A5v5zznnVQ7WfgYy/8x421x3984x2241-1024x576.webp"
+    "foto": "https://images.cdn.nos.nl/3/E/b/y/D/5/LTgLZ25yJQYuWoiroDVzsjAQ1daqHMhoMENVFf3/8x325x3984x2241-1024x576.webp"
    },
    {
     "titel": "In beeld | Zo verliep de jaarwisseling in Nederland en andere landen",
@@ -393,13 +393,13 @@
     "foto": "https://images.cdn.nos.nl/4/D/5/h/r/T/8kQZumkwPj64dMsaa7Uag2tuMProFg8MqTiH9Fa/104x27x752x423-752x423.webp"
    },
    {
-    "titel": "Live | Jaarwisseling | Fors minder patiënten in oogziekenhuis dan vorig jaar",
-    "normalized": "live jaarwisseling fors minder patienten in oogziekenhuis dan vorig jaar",
-    "link": "https://www.nu.nl/binnenland/6421483/jaarwisseling-fors-minder-patienten-in-oogziekenhuis-dan-vorig-jaar.html",
+    "titel": "Live | Jaarwisseling | Kou, regen en wind verwacht tijdens nieuwjaarsduik",
+    "normalized": "live jaarwisseling kou regen en wind verwacht tijdens nieuwjaarsduik",
+    "link": "https://www.nu.nl/binnenland/6421483/jaarwisseling-kou-regen-en-wind-verwacht-tijdens-nieuwjaarsduik.html",
     "samenvatting": "Welkom in dit liveblog! Hier houden we je op de hoogte van de jaarwisseling van 2026 naar 2027.",
     "datum": "2026-12-31T16:32:30.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/5icx5biaphgl_sqr256/181/0/5544/5544/jaarwisseling-fors-minder-patienten-in-oogziekenhuis-dan-vorig-jaar.jpg"
+    "foto": "https://images.nu.nl/m/r9jxuj2a72j1_sqr256/0/0/4000/4000/jaarwisseling-kou-regen-en-wind-verwacht-tijdens-nieuwjaarsduik.jpg"
    },
    {
     "titel": "Verdachten in zaak rond steekpartij Poortugaal blijven nog zeker twee weken vast",
@@ -548,10 +548,19 @@
   ],
   "buitenland": [
    {
+    "titel": "Hof Californië handhaaft doodstraf, voorstel om straffen om te zetten afgewezen",
+    "normalized": "hof californie handhaaft doodstraf voorstel om straffen om te zetten afgewezen",
+    "link": "https://nos.nl/l/2646066",
+    "samenvatting": "De doodstraffen van honderden gevangenen in Californië worden niet omgezet in levenslang. Het Hooggerechtshof van de staat heeft een verzoek van gouverneur Gavin Newsom afgewezen. Newsom kondigde begin november aan dat hij de doodstraffen van alle 548 terdoodveroordeelden in de Amerikaanse staat wil",
+    "datum": "2027-01-01T08:26:38.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/E/K/2/z/j/RLbrpmguSBULkY8sMu8Zj48fL1PR5mD4VEWH3Nu/8x4x3984x2241-1024x576.webp"
+   },
+   {
     "titel": "Hooggerechtshof Californië wil niet alle doodstraffen omzetten in levenslang",
     "normalized": "hooggerechtshof californie wil niet alle doodstraffen omzetten in levenslang",
     "link": "https://www.nu.nl/buitenland/6421518/hooggerechtshof-californie-wil-niet-alle-doodstraffen-omzetten-in-levenslang.html",
-    "samenvatting": "Het hooggerechtshof van Californië heeft het verzoek van gouverneur Gavin Newsom verworpen om alle doodstraffen in de staat om te zetten in levenslange gevangenisstraffen. Mensen die meermaals zijn veroordeeld, komen niet in aanmerking.",
+    "samenvatting": "Het hooggerechtshof van Californië heeft het verzoek van gouverneur Gavin Newsom verworpen om alle doodstraffen in de Amerikaanse staat om te zetten in levenslange gevangenisstraffen. Mensen die meermaals zijn veroordeeld, komen niet in aanmerking.",
     "datum": "2027-01-01T07:48:24.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/yexxqs6asp2s_sqr256/359/0/3812/3812/hooggerechtshof-californie-wil-niet-alle-doodstraffen-omzetten-in-levenslang.jpg"
@@ -807,15 +816,6 @@
     "datum": "2026-12-31T04:59:07.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/j3ixkioa9zwp_sqr256/1475/5/4482/4482/cia-zag-juist-geen-gevaar-in-cubaanse-drones-konden-vs-niet-bereiken.jpg"
-   },
-   {
-    "titel": "CNN: Cubaanse drones kunnen VS niet bereiken, blijkt uit recente CIA-analyse",
-    "normalized": "cnn cubaanse drones kunnen vs niet bereiken blijkt uit recente cia analyse",
-    "link": "https://nos.nl/l/2645934",
-    "samenvatting": "De Amerikaanse inlichtingendienst CIA zegt in een recente analyse dat Cuba's zelfgemaakte drones niet in staat zijn het Amerikaanse vasteland te bereiken. Dat meldt CNN op basis van drie ingewijden. Deze CIA-informatie van de afgelopen twee maanden gaat lijnrecht in tegen woorden van president Trump",
-    "datum": "2026-12-31T04:08:32.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/7/4/8/f/z/H/N1FBAAfUJDLSBHHBQeEJs1eGcd988d4oo9nE8ft/218x340x3376x1899-1024x576.webp"
    }
   ],
   "politiek": [
@@ -1002,13 +1002,13 @@
   ],
   "economie": [
    {
-    "titel": "Trump gaat importheffing op auto's uit Canada tot 35 procent verhogen",
-    "normalized": "trump gaat importheffing op auto s uit canada tot 35 procent verhogen",
-    "link": "https://www.nu.nl/economie/6421508/trump-gaat-importheffing-op-autos-uit-canada-tot-35-procent-verhogen.html",
+    "titel": "Trump gaat importheffing op auto's Canada tot 35 procent verhogen",
+    "normalized": "trump gaat importheffing op auto s canada tot 35 procent verhogen",
+    "link": "https://www.nu.nl/economie/6421508/trump-gaat-importheffing-op-autos-canada-tot-35-procent-verhogen.html",
     "samenvatting": "De Amerikaanse president Donald Trump heeft donderdag opdracht gegeven de importheffingen op voertuigen en auto-onderdelen uit Canada te verhogen van 25 naar 35 procent. Dat is een forse escalatie in de handelsstrijd tussen de twee bondgenoten.",
     "datum": "2026-12-31T22:51:13.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/wdzx3c7ait03_sqr256/1462/0/5504/5504/trump-gaat-importheffing-op-autos-uit-canada-tot-35-procent-verhogen.jpg"
+    "foto": "https://images.nu.nl/m/wdzx3c7ait03_sqr256/1462/0/5504/5504/trump-gaat-importheffing-op-autos-canada-tot-35-procent-verhogen.jpg"
    },
    {
     "titel": "NIBC Bank haalt website tijdelijk uit de lucht om cyberdreiging",
@@ -1274,6 +1274,42 @@
   ],
   "sport": [
    {
+    "titel": "20 jaar na legendarische finale 'Barney'-Taylor: 'Phil droeg oranje ter provocatie'",
+    "normalized": "20 jaar na legendarische finale barney taylor phil droeg oranje ter provocatie",
+    "link": "https://www.nu.nl/darts/6421032/20-jaar-na-legendarische-finale-barney-taylor-phil-droeg-oranje-ter-provocatie.html",
+    "samenvatting": "Twintig jaar geleden kroonde Raymond van Barneveld zich ten koste van Phil Taylor tot wereldkampioen bij de PDC. Over de aanloop naar de meest legendarische dartsfinale ooit, de invloed van Wageningen en het allesbepalende moment. \"Phil gaf me de eye of the tiger .\"",
+    "datum": "2027-01-01T08:31:27.000Z",
+    "bron": "NU.nl",
+    "foto": "https://images.nu.nl/m/6nqxgf8a8cw5_sqr256/481/0/1959/1959/20-jaar-na-legendarische-finale-barney-taylor-phil-droeg-oranje-ter-provocatie.jpg"
+   },
+   {
+    "titel": "Zestig jaar Langs de Lijn: 'Commentatoren zorgen dat je eigenlijk geen tv nodig hebt'",
+    "normalized": "zestig jaar langs de lijn commentatoren zorgen dat je eigenlijk geen tv nodig hebt",
+    "link": "https://nos.nl/l/2646065",
+    "samenvatting": "Voor sport- en radioliefhebbers wordt de eerste week van januari een traktatie. Langs de Lijn bestaat vandaag zestig jaar en viert dat met een week vol jubileumuitzendingen en podcasts op NPO Radio 1. Iconische verslaggevers en commentatoren als Gio Lippens schuiven tussen 3 en 10 januari aan, net a",
+    "datum": "2027-01-01T08:18:12.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/6/7/G/i/j/e/D5QbsAevKLw2qXvhEdnnywFe4KpQU2yoLMNxXGi/5x3x2720x1530-1024x576.webp"
+   },
+   {
+    "titel": "Sportjaar 2027 biedt super-WK's en volop actie op Nederlandse bodem",
+    "normalized": "sportjaar 2027 biedt super wk s en volop actie op nederlandse bodem",
+    "link": "https://nos.nl/l/2646064",
+    "samenvatting": "2026 was het jaar van mega-evenementen zoals de Olympische Winterspelen en het WK mannenvoetbal, maar dat betekent niet dat 2027 op sportgebied een saai jaar wordt. Integendeel: er is meer dan genoeg om naar uit te kijken. Zo spelen de vrouwen het WK voetbal, wordt er twee maanden lang vrijwel onafg",
+    "datum": "2027-01-01T08:15:42.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/3/C/U/x/e/o/qmgmLdzrt1ocJzgMveByDTbdS2sf8yjFep7E2pe/0x0x1920x1080-1024x576.webp"
+   },
+   {
+    "titel": "Judobond haalt Japanse olympisch kampioen bij staf na 'jaar intensief contact'",
+    "normalized": "judobond haalt japanse olympisch kampioen bij staf na jaar intensief contact",
+    "link": "https://nos.nl/l/2646063",
+    "samenvatting": "De Nederlandse Judo Bond (NJB) versterkt de coachingstaf per direct met voormalig olympisch kampioen Mashu Baker. De 32-jarige Japanner won in Rio de Janeiro in 2014 goud in de klasse tot 90 kilogram. Het Nederlandse judo is de laatste jaren in een neerwaartse spiraal beland: zo wisten de Nederlands",
+    "datum": "2027-01-01T08:13:20.000Z",
+    "bron": "NOS",
+    "foto": "https://images.cdn.nos.nl/5/F/r/6/K/d/P6xjLqFfmQ13yxB1aXzjha6gWvxDdCuFFErHbJt/5x210x3648x2052-1024x576.webp"
+   },
+   {
     "titel": "Santos dient contract overleden keeper uit, weduwe getuigt over bootongeluk",
     "normalized": "santos dient contract overleden keeper uit weduwe getuigt over bootongeluk",
     "link": "https://www.nu.nl/voetbal/6421476/santos-dient-contract-overleden-keeper-uit-weduwe-getuigt-over-bootongeluk.html",
@@ -1506,42 +1542,6 @@
     "datum": "2026-12-30T13:14:57.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/d1yxva6a25uz_sqr256/1694/0/4897/4897/griekspoor-en-van-de-zandschulp-niet-met-davis-cup-team-naar-brazilie.jpg"
-   },
-   {
-    "titel": "Santos-doelman Diógenes (25) omgekomen bij bootongeluk in Brazilië",
-    "normalized": "santos doelman diogenes 25 omgekomen bij bootongeluk in brazilie",
-    "link": "https://www.nu.nl/voetbal/6421360/santos-doelman-diogenes-25-omgekomen-bij-bootongeluk-in-brazilie.html",
-    "samenvatting": "Santos-doelman Diógenes is op 25-jarige leeftijd omgekomen bij een bootongeluk in Brazilië. Het lichaam van de teamgenoot van Neymar werd woensdag gevonden.",
-    "datum": "2026-12-30T12:54:37.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/8zxxjbga47c2_sqr256/554/0/2794/2794/santos-doelman-diogenes-25-omgekomen-bij-bootongeluk-in-brazilie.jpg"
-   },
-   {
-    "titel": "Verstappen ook door collega's verkozen tot beste coureur van 2026",
-    "normalized": "verstappen ook door collega s verkozen tot beste coureur van 2026",
-    "link": "https://www.nu.nl/formule-1/6421356/verstappen-ook-door-collegas-verkozen-tot-beste-coureur-van-2026.html",
-    "samenvatting": "Max Verstappen is woensdag voor het zesde jaar op rij door zijn collega's verkozen tot beste Formule 1-coureur van het seizoen. De viervoudig wereldkampioen kreeg dinsdag al dezelfde uitverkiezing van de teambazen.",
-    "datum": "2026-12-30T12:25:39.000Z",
-    "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/zkbxsk5avuuz_sqr256/1019/6/3136/3136/verstappen-ook-door-collegas-verkozen-tot-beste-coureur-van-2026.jpg"
-   },
-   {
-    "titel": "Veeleisend reisschema dwingt Van de Zandschulp en Griekspoor tot afmelding Davis Cup",
-    "normalized": "veeleisend reisschema dwingt van de zandschulp en griekspoor tot afmelding davis cup",
-    "link": "https://nos.nl/l/2645861",
-    "samenvatting": "Botic van de Zandschulp en Tallon Griekspoor hebben zich afgemeld voor de uitwedstrijd van Nederland tegen Brazilië in de Davis Cup op 5 en 6 februari. De tennissers geven in die periode de voorkeur aan een gedegen voorbereiding op het ABN Amro Open in Rotterdam. Het tennistoernooi in sportpaleis Ah",
-    "datum": "2026-12-30T11:05:39.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/5/8/p/d/2/5/FDDw98zQ3sbWrUudajMd5myxCUKnPq9Yc6w1gnv/61x361x3120x1755-1024x576.webp"
-   },
-   {
-    "titel": "Shorttracker Melle van 't Wout mist NK door blessureleed",
-    "normalized": "shorttracker melle van t wout mist nk door blessureleed",
-    "link": "https://nos.nl/l/2645846",
-    "samenvatting": "Shorttracker Melle van 't Wout doet komend weekend niet mee aan het Nederlands kampioenschap in Leeuwarden. Hij heeft last van een pijnlijke knie. De 26-jarige Van 't Wout, die al eerder met knieproblemen kampte, grossierde op NK's in medailles, maar een gouden kreeg hij nog niet omgehangen. Hij was",
-    "datum": "2026-12-30T09:56:11.000Z",
-    "bron": "NOS",
-    "foto": "https://images.cdn.nos.nl/8/D/s/6/7/i/4NcKtiuNTFeMi6kVP7QVf5VRqej2DgQzZ9GUtYL/696x429x1952x1098-1024x576.webp"
    }
   ],
   "cultuur": [
@@ -1910,6 +1910,15 @@
   ],
   "zeeland": [
    {
+    "titel": "Veel vuurwerk en vooral kleine buitenbrandjes, zo verliep de jaarwisseling in Zeeland",
+    "normalized": "veel vuurwerk en vooral kleine buitenbrandjes zo verliep de jaarwisseling in zeeland",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZWFyRXg3MGdPcVJjYTVXOHcyNFh5Z0JFdFctczRuRUxnbWg0ZjJhdzQ2VmpHMEZGVEx2d1NCNXRlX0x1QXI0aDdpRGNyN25zZ0xoS0JFVHU3LUxSOUNiZzBpOF9JbTZvNWlnTGZYZnpkelRUYlc0UkVFVUlxQUtHbHhvNlRSNXRmc3diWl9FVHltMEV5dEU2VWxWRDNueDctYXJqT25XSHdLbmpJaHlqNFgyU0xLenlJaUVMenRwRkFjSE1KeXdkNw?oc=5",
+    "samenvatting": "",
+    "datum": "2027-01-01T08:00:01.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Geen grote branden tijdens jaarwisseling in Zeeland",
     "normalized": "geen grote branden tijdens jaarwisseling in zeeland",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUdDQ1h3emN3bE5VUHZLZEh6eEZjdUZ1YkdVcXl1enFOUEo1aUZnWkNXNmZfM25FaktOVWU5UF9nblVxNTJyWExEeGRyWEI3NGplWEh2Q3BlYnVmdWc5WnQtY0g3STJTVWstb3NSQ0RjV3Vwc0JpcU1oLXlBMnFPcnBYeC1ZRHdEdzh5SUFTdC1pUUc0?oc=5",
@@ -1919,11 +1928,11 @@
     "foto": ""
    },
    {
-    "titel": "Veel vuurwerk en vooral kleine buitenbrandjes, zo verliep de jaarwisseling in Zeeland",
-    "normalized": "veel vuurwerk en vooral kleine buitenbrandjes zo verliep de jaarwisseling in zeeland",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZWFyRXg3MGdPcVJjYTVXOHcyNFh5Z0JFdFctczRuRUxnbWg0ZjJhdzQ2VmpHMEZGVEx2d1NCNXRlX0x1QXI0aDdpRGNyN25zZ0xoS0JFVHU3LUxSOUNiZzBpOF9JbTZvNWlnTGZYZnpkelRUYlc0UkVFVUlxQUtHbHhvNlRSNXRmc3diWl9FVHltMEV5dEU2VWxWRDNueDctYXJqT25XSHdLbmpJaHlqNFgyU0xLenlJaUVMenRwRkFjSE1KeXdkNw?oc=5",
+    "titel": "ME en waterwerper ingezet bij ongeregeldheden in Arnemuiden en Goes",
+    "normalized": "me en waterwerper ingezet bij ongeregeldheden in arnemuiden en goes",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1l6dm9yVm5fNnNJendBZVhZQ282T0xzUHpfOHlzbklfRkpkV2lYcFVsTVM5a0VSVzJPT003VHZtSXNFTmFTU29ZdmMyc0FUU2JIN1RfTzNjZUkwR3Vuc1pPVzBqMHE3MUk1V04ydmVpSUx0R09jZXhwaGxXdWJITkFHQkpOZGdKX1VaSXloUXgwZC1fSkl5NmE5N3p4RVNnSW13?oc=5",
     "samenvatting": "",
-    "datum": "2027-01-01T05:38:05.000Z",
+    "datum": "2027-01-01T07:08:37.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2009,15 +2018,6 @@
     "foto": ""
    },
    {
-    "titel": "Weekendtips: deze dingen doe je in Middelburg (1-3 januari)",
-    "normalized": "weekendtips deze dingen doe je in middelburg 1 3 januari",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNckh0a3ZTZW5mT1lQZktkcDJnaXkxWVpRWVhZOHlUSG5jZXRUOGFxOElkVkZ5d25CLTFWblhmZVgwOEk3TkVYX2FhdEhEUTBsTkpfb3EyNFEyMHhfSlVhLUhPX1lsdmVLLWU0RENaQ0hrR2xsYy1KcjNnTHZKS2dxSS1JVjNNSkh5VDBOUTZraHFGbGVXRkt3bFdYNjBKUQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T16:30:08.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Brand op Verbindingsweg in Zeeland",
     "normalized": "brand op verbindingsweg in zeeland",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdzVTRFA3eDhVcmxsbXNCSTJkTlFHVENaZHdTcm1HRlplNVhqLW9aVFJEWXJxUkg3MmNDc0VvQzdqRjFTdHRJOE40QkxOa2VRNVh4emZITEhQYkJTX1B4QUJDS19yazJXdlhXZmFhandPWFhxNEEyWFZiTVJuRmZqa3Rn?oc=5",
@@ -2027,9 +2027,9 @@
     "foto": ""
    },
    {
-    "titel": "Veel vuurwerk in Zeeland ondanks verbod, schietpartij in Vlissingen en caravan op het vuur in Krabbendijke",
-    "normalized": "veel vuurwerk in zeeland ondanks verbod schietpartij in vlissingen en caravan op het vuur in krabbendijke",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdlB3VENnVHY2aGhYTkY2eWdJUUdRYm9ObUFhdzdtVUVwWGlsZ1pvZUk2Um03UVJ6XzhrUE8yYkI3V01DUGFTdk80OFRseXdZNXlZQzg2YzBRY1NFOHRkeWQ4TnZ3c1I5cjJyT0pJZnU1UUVWQU51aS1xTkF4S3VnQ2VCTTVoRVMyQzI1QnF5NFlCcVlwTDNCWGZQLWJxd2lFck5SSERoWnJ4R0I2UXJQMjRvWHY1VXJ4YVBsaXNxQ3F4TFI4dE4yY1NnM2dBZWpmX1IwMG0yQmEtbEM0SXc?oc=5",
+    "titel": "Veel vuurwerk in Zeeland ondanks verbod, schietpartij in Vlissingen en ME ingezet in Arnemuiden en Goes",
+    "normalized": "veel vuurwerk in zeeland ondanks verbod schietpartij in vlissingen en me ingezet in arnemuiden en goes",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbVVmYS14M2swNkZDOUVVNUhSTUZST1lmZUZFMktLUGJOVlR4Rld3WDlxVkU1ZEI2MUVOYXBNYk5HdkpRTWRjNUZGb21Sc0o0RVJ5bTROUzFvbXFxaVJ6YVk2TkF2YmFDc29sQ1pYUFJsZXZiLVNYcDB0VmpoQWswZVdRMEIxTGYzeUdmWmd1cnhibE9md2VfWDRqbUtRbnNJM3RkU1NJNkI3RlZzMXZydWY1enpmSklhbmRPRjJ3X1gtak5mUzhMMWk5NFg0MUhlZHpTRzlSU2dRdw?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T16:00:00.000Z",
     "bron": "Google Nieuws",
@@ -2050,6 +2050,15 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQmtXU2cwWjZ0RW5FcEhmSi0tQnBWVkpwZ2RDLTRuODE5aHkyUFNIdDNjd0xiUkdva0E1aXFKb2d1cmswNXlDdkZFTVh6ZExOT25kRUNMbHBUQlQ4U1ozT1N1WmhoamNPdklhZVpQaXRuTjY5RlRMSEgtZjZkX09TeVhIeUN6WG54SURtUTluWFNvNnRDM292NWdxZG5jVXR0VHhxZWtlLTNmYzQ?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T15:04:14.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Leuntje zoekt namen bij oude Zeeuwse portretten: ‘Op Facebook dan maar, dacht ik’",
+    "normalized": "leuntje zoekt namen bij oude zeeuwse portretten op facebook dan maar dacht ik",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbzF6a2o3Z1FGYWI0Um93T25ocmZVZFd4WFdOWWJ1NUw0cmlxV3lsNkkxVE12M0d5b3R3YW5tREdiNEtYVnZOMHI3OGQzRnp0bS1jb0hyREY3NlBUejFpLUkzMlFKRU9UVklQMmNPbDlzTE43UnY0ekQwMDZaRWNmRjFJTHF1djlkeTN6M3dhS2NwMUZBQlczeFlpU3RtenFVRVhlOVBKUzJBOVlSYm9QVVI1RQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T14:00:24.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2169,18 +2178,18 @@
     "datum": "2026-12-31T02:36:15.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Nieuws Vrije Tijd en Recreatie over zeeland met kinderen op 31 december 2026",
-    "normalized": "nieuws vrije tijd en recreatie over zeeland met kinderen op 31 december 2026",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QVnR5STBmNmFKdVVfTGtaOVZEa3FYQkdkMWZSQXVWY1V2bXBoTGpuWjdQd3JLRXI4YkNLVUNrVDhLaHViUTBFWUpCTEtaMFlLdmxYTnhTa05WLUw5Sl95cWtFUVBTdlcxajhCaVF0YkFMQQ?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-30T23:28:05.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Nieuwjaarsdag: wisselende drukte in de Brabantse ziekenhuizen",
+    "normalized": "nieuwjaarsdag wisselende drukte in de brabantse ziekenhuizen",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041808/nieuwjaarsdag-wisselende-drukte-in-de-brabantse-ziekenhuizen",
+    "samenvatting": "Welkom in 2027! Brabant wordt wakker na een nacht vol vuurwerk - ondanks een verbod. Mensen waren vrolijk aan het feesten, terwijl de brandweer het druk had met brandjes. Ondertussen maken de ziekenhuizen de balans op. In dit liveblog houden we je op de hoogte van de eerste dag van 2027.",
+    "datum": "2027-01-01T08:08:30.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzc2NjctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz03Y3klMkJxdHRuZmJ2QTBWNFkzeWxyTWg2MkgxdXdjVEJGRE4xRWdOTWh3Z2slM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
+   },
    {
     "titel": "Januari zonder kater: zo houd je een maand zonder alcohol vol",
     "normalized": "januari zonder kater zo houd je een maand zonder alcohol vol",
@@ -2234,15 +2243,6 @@
     "datum": "2026-12-31T18:55:48.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzc0NTEtMi5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1mZ2dZWFp2MVJ0ejJrWU9lTnBVdlNBbzVnY3pwVzN5WW8xNFRFSnFxeEVZJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
-   },
-   {
-    "titel": "Kijk nu naar ons exclusieve jubileumconcert met Brabantse artiesten",
-    "normalized": "kijk nu naar ons exclusieve jubileumconcert met brabantse artiesten",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041740/kijk-nu-naar-ons-exclusieve-jubileumconcert-met-brabantse-artiesten",
-    "samenvatting": "Oudjaarsavond lekker op de bank doorbrengen met Brabantse artiesten? Kijk dan hier naar 50 Jaar Omroep Brabant in Concert. Ter ere van onze vijftigste verjaardag zingen bekende Brabantse artiesten niet alleen hun eigen hits, maar brengen ze ook een ode aan andere artiesten. &#xD;&#xA; Django Wagner ",
-    "datum": "2026-12-31T18:55:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzQ2NDctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz10eWc4c0lubmYwYlU2V1pMRWFFTm8lMkIzNkRWeHN0eURkajN5VnVSaGRuMXclM0Qmc3A9ciZzcHI9aHR0cHMmc3I9YiZzdD0yMDI1LTAxLTAxVDEwJTNBNDAlM0EwMFomc3Y9MjAyNi0xMi0wNg=="
    },
    {
     "titel": "Felle brand bij basisschool in Oss, schade aan gevel en dak",
@@ -2953,6 +2953,15 @@
   ],
   "roosendaal": [
    {
+    "titel": "Auto botst tegen boom en belandt op zijkant in Roosendaal",
+    "normalized": "auto botst tegen boom en belandt op zijkant in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTkVZRENia2swN1ZCdmd5UzJZRHBuZnhzcHFnZHJ5VjE4TjFzWE5pZWpBRV9nLWxfOGJ2eThXR0xQWXJRcmlzZjVWcTFCeHdkXzdVRjZhWmgxTS1FNS14Q0Rody14c2pRc2V5N0hfS1lES2ZhQjVqY0FUTXJpMFM4LQ?oc=5",
+    "samenvatting": "",
+    "datum": "2027-01-01T08:28:20.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Nieuwjaarsboodschap burgemeester Mark Buijs: ‘Blijf investeren in wat ons verbindt’",
     "normalized": "nieuwjaarsboodschap burgemeester mark buijs blijf investeren in wat ons verbindt",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN3JKVkFzd3BDQ1Y0MktFZW9TYmpqZjdQVDc1S3FHVkx3T3VuV2tMUktUSGQ5ZzZna3hXN19oM3dWekFBWGhkbXhkRmVVckFfTnIybnY2Q0t2QmgzLWlMN2w0eDlSVVRubnVtNUhIVHYwdElNSi10Y3kxNUtfM3pQWFA4dTlfRmx6VjA5dDExMjd4Rl9KUFNkMG5HSWZPbVZrZ2lrS1Y0cEtDblBfd3hmbmJYUlQ3aEllREJCdFdQYVpHZ1Fz?oc=5",
@@ -3063,7 +3072,7 @@
    {
     "titel": "Dutch Gymnastics brengt Your Stage naar Roosendaal",
     "normalized": "dutch gymnastics brengt your stage naar roosendaal",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOHdGS2xyc1UySTlzVXlQWm9ITEpsQXVOWFBZUHVENE9yRlFGU1NqTHVOWDRBMHZMUWlhd2kyOEppcEdTdjE1QTB6dVluckFZeG5vVmJRTW5kSGRibndyTTJqS1hoMzI2aXI2U0xVR2xXdk5WbnpWaWhmekd6SnZBVkEtVURHYWIzQ3VWTnNNRUR2S1BKd25fdG13djl2S0k?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcjZyMkpmNjdzX29KRTN6aTVySTNTZ01YUkU1ZTFvYkEzY09Wb2VPOGhvQWpDck1xNFZ3WXdkRE94YmpmTnNZUzd0QkZWUEJoQUJhXzBjbGg0am1uV3pkTEhITFBYelNGWjNUV0hwRTJRTmhBRC00VHlrTTl2ZzVDMm9iOS1yZmJzYkllaTVkQmJmS1FaSjduQ19UcUlRNVpG?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T09:57:49.000Z",
     "bron": "Google Nieuws",
@@ -3090,7 +3099,7 @@
    {
     "titel": "Roosendaal blies zijn wielerparel nieuw leven in, nu wil de Draai van de Kaai verder groeien",
     "normalized": "roosendaal blies zijn wielerparel nieuw leven in nu wil de draai van de kaai verder groeien",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMThLQzhmdUQ3Q21iamxnOFR6VnpfTFhDc25Oa3F2T3ExZ2YxZlB1OVpONmFnWnRVUUhRTjlaN0x0RVkxSlVhN0V1ZnQ1aC1IdGJUaElCNlZScV84d0hBN3RLY2NKQmV1MHBsOXNrN0xzVW1HeTFnbWZfYVVISWZnSjFkd0xmN2NxWEVRQmswc2QxR3BFbElPTkczbE5EdWFVZTBudTR2TkR5eVYzRTY4UGdPSWtuVEZGNHI5aU9LTE55Nm03M0RHY3lYY09WWEZlR2c?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdWVRb1Vnb19CSmdkc2NwZU1PbEptUnpoN284QUp6b3FjZ0s5aUptbHBteFVLSUtGcjFib3I2aGVlbzBheTFJRkJfeUcycFBRVTA4M3pFWWVBSFNuQWhuZzhTYWRORlZCX0pMR0c4UDk1dnJzQmJDM2JzM2ZTcndiYk1RQnRQR0Z1YWVFRU5aQ2dqSlQ5VENyX19FOFd3MFd2OENEREQ0Nk9LMGlfSUxGM3BXblN5eG8yeWdvR1hidnZRYjZYRTMyejJSMmxTRmFscWVv?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T08:45:37.000Z",
     "bron": "Google Nieuws",
@@ -3165,15 +3174,6 @@
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeS01bk9vYzJDUThzbDU4c2s1R19wdmRTUGRCcDJZenl3Qi1GU3pCeHIyRlJyWEo1eWFwWkN2b3FHaFloUFRIZXlnamwwYUVoTHdCWFFyU1RlMnpXak85Q1Vxei03aENSdGZRSDdRRzZ4aHBxSWh0UGl3cjBJRUpMay1MS3lLeWZoRkxkOVdFM3ZmWWtoalkzbXBZV01xTjc3TXV0X1E3OVhjZWVOU2piM1ZsUlJ5ZGJRTUNwVlozMG12SnNXUFE?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T09:10:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Lone van Roosendaal zag haar gedwongen vertrek uit GTST al aankomen",
-    "normalized": "lone van roosendaal zag haar gedwongen vertrek uit gtst al aankomen",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd05QZDRYYk5fTm1sNVUxNkN6NUs3LVR5WmpJQXlheDR0NUdzSURQVFNfVTEyTnl1MnhaSlMtNlJJMi1zUWt2eGVEMUFLc1FuMHU2OEQ4MHNYOVFpUUN3YUVORDNhVGhNWmNybXpJazg4N083SV8tX1ZCTnA0NF8xMUlRQzNlVXU1dVpVUU9LRXlOdEp4aTh1aDZLdFh4RDd3Uk4zWg?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-30T08:49:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
