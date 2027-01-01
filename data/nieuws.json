@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2027-01-01T01:46:40.227Z",
+ "gegenereerd": "2027-01-01T02:12:05.932Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Vuurwerk-kanonnen afgeschoten in Rotterdam, ook politie bekogeld",
+    "normalized": "vuurwerk kanonnen afgeschoten in rotterdam ook politie bekogeld",
+    "link": "https://www.rtl.nl/nieuws/binnenland/video/6742edc9-63f2-4098-bf71-57069e6c1a45/vuurwerk-kanonnen-afgeschoten",
+    "samenvatting": "Op meerdere plekken in Nederland is politie bekogeld met zwaar vuurwerk. Zo ook hier in Rotterdam. Mensen schieten ook met vuurwerk-kanonnen laag over de grond.",
+    "datum": "2027-01-01T01:46:56.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=6742edc9-63f2-4098-bf71-57069e6c1a45"
+   },
    {
     "titel": "Weinig vuurwerk in Groningen: 'Samenzijn is het belangrijkst'",
     "normalized": "weinig vuurwerk in groningen samenzijn is het belangrijkst",
@@ -263,15 +272,6 @@
     "datum": "2026-12-31T19:00:33.000Z",
     "bron": "RTL Nieuws",
     "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=36ff9cfb-64ce-4dd7-aa14-40fd1c73e0f7"
-   },
-   {
-    "titel": "Streamz biedt excuses aan: Jan Jaap van der Wal in AI-beeld te zien zonder littekens",
-    "normalized": "streamz biedt excuses aan jan jaap van der wal in ai beeld te zien zonder littekens",
-    "link": "https://www.rtl.nl/boulevard/artikel/5673484/streams-jan-jaap-van-der-wal-littekens-excuses",
-    "samenvatting": "Jan Jaap van der Wal (47) ontdekte onlangs tot zijn verbazing dat Streamz een foto van hem met AI had bewerkt. Zijn schisis en littekens waren daarop weggepoetst. De streamingdienst heeft donderdag excuses aangeboden voor de fout.",
-    "datum": "2026-12-31T18:54:10.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://redactie.rtl.nl/sites/default/files/content/images/2024/03/14/ANP-54204174.jpg?itok=fme3Oo02&amp;offsetX=0&amp;offsetY=68&amp;cropWidth=1023&amp;cropHeight=575&amp;width=1024&amp;height=576&amp;impolicy=dynamic"
    }
   ],
   "binnenland": [
@@ -1910,11 +1910,11 @@
   ],
   "zeeland": [
    {
-    "titel": "Brandweer druk met kleine brandjes • Veel vuurwerk ondanks verbod",
-    "normalized": "brandweer druk met kleine brandjes veel vuurwerk ondanks verbod",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa012dkx0b2xMTmRuall1anBJaDgzZGc1WFpOdkNLTE8zOTBOMmlBZEFIT09sUzJGT04tbmdxLTZONlJON2UyajlNOU5KSFJjbEh4bkRoaFd1ajFUZ29veDNSb3RhZmllWHJ1QUw1dDlfcFllVkZQUjZhZkhEVWVyZTY0RFJ1ZGhsa1cybGRLbWFSckxBSG9KSjJ1clFGZzAzLWtuNHE0RW1rdGpW?oc=5",
+    "titel": "Brand in Vlissingen - 112Meldkamer.nl",
+    "normalized": "brand in vlissingen 112meldkamer nl",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4LW5ydVpQNGNVLVhyRFpOQzAyb1RIUDhtcV9vRnRraGU2ekxGdHdaRS10N0RhLTRVWXA1VEZJUDNENmZPcEVld0htRnFBYXJEUWY0ZjhwREtsYTdBa2U1LVJ5emFtMEw4TVNVQmVrVUs?oc=5",
     "samenvatting": "",
-    "datum": "2027-01-01T00:22:30.000Z",
+    "datum": "2027-01-01T00:07:34.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -1937,6 +1937,24 @@
     "foto": ""
    },
    {
+    "titel": "Veel vuurwerk en vooral kleine buitenbrandjes, zo verliep de jaarwisseling in Zeeland",
+    "normalized": "veel vuurwerk en vooral kleine buitenbrandjes zo verliep de jaarwisseling in zeeland",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXdIUEQycHhuQXVFVVdKS0JCYTRsTFZqSDdnbk1CWnQ0VmplcGpxNkl4S0lSZ1B6VW5PX3dYbWZzWmkyN3dvLTEyMEpJdk1GejIzTmQ0MktlcnlRWks2LUtWZmVlT0JVTGdzTGxhaW1Sejh1TEhCal9jb0hOaXk3bkxkUG1YWjl1OTZMWkJ0MEhaV25Kc2FiRHNXbUNwSmZUT1hoQTFEcmtoS2ZqdWQwT2xqT0NXQQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T23:57:09.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Brand op Leeuwenlaan in Terneuzen",
+    "normalized": "brand op leeuwenlaan in terneuzen",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRl91MmwyaWh3Qk9aaTY3ZE9EeXlqaEZZTUpSVVdtcGR1R2dlbmI5bi1LUmxOMGxxWk9vNnRCWDFmUnZQY05OakExVmNsNHdDaFVXeTh5RHQxazFmSlQzdWJQT3B6UGxlU01iUDdQQmtWU1BaX0RqeWRCOHNLbGVJaA?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T23:39:15.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Afvalbrandje snel onder controle in Middelburg",
     "normalized": "afvalbrandje snel onder controle in middelburg",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0l6eWVTMXlsNWdtRnlOeVlrNEtROVBmWXRHVWhPWjBEWml3bmNuRUVzYnFRWnROZDUyUXF2bW5OMFpjRXgwRW95VVNQUVZpRzdFZVd2a210aUlBZGFtR3dDZFZIMGVUTjR3QktPdkp5N0poVmZiTXlfamRFYzEtQ0VuaTlfcTlyejNjNk9R?oc=5",
@@ -1951,15 +1969,6 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVo2V2YtTGFFMzZtXzJ2aWpyT0tTdm0wQnZTRHhVOE9PbHVldDN1SzQ4QWdNVlBSbkNKR3I5MTNHVWIta19scFNlbDZCYUJHeXA5YmhxaGRhdUVTanJsNjgyTGxqMWowTEI5c3VuU21PckxGd1lCS2lSMTdCTkZmYU42UzFCRTRQUjhtemptSGdySHVCTmJR?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T18:31:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Marianne woont met haar Cubaanse vriend Yovanny in Zonnemaire: ‘Cuba had al jaren in het nieuws moeten komen’",
-    "normalized": "marianne woont met haar cubaanse vriend yovanny in zonnemaire cuba had al jaren in het nieuws moeten komen",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObVJ6SGl5YzY5blp6ajVxaFZOZEFQTy1CTG1XV1dtRko5Q1JYdGdIZHZJSUNfdmJVcDgwTVRXTXJBdVlWRXdUcWFoXzVwRmg0SXFkNzBqRVdkaERkQmloMEMxRDc2UHhFVllxb1VqNm9DMWJVTkxtYUFfQTBvVW9hRWRmbUhHTmZnbVFvZVg4cllEOFVJNW1YQUwxTGxWbHNMRDduX2c2TzBNR1JjZ2xzY1FpeHYtYlBqSGdtOU9qX0d5TTBFOHlSd25TMmRIMUdWcUkxdm1xcUtKd25EanQyeTJNQ2RpME0xNnc?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T18:30:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2014,6 +2023,15 @@
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV29pOFFjdzRXYlVxakNGT2pMdkM0NXZ3N3kyaFNuMHJFZ20zZEs4VDV5aFRDWTVYekxrSTNjRGxoY2hiaEl6QzN1YzFhWkVDZm00QmQ1eU4xNEpHbXhfRkotaTc5SlgxQjlQZk13U0FVODhKX3h1eDMxeXZiYkRYWA?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T14:21:16.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Leuntje zoekt namen bij oude Zeeuwse portretten: ‘Op Facebook dan maar, dacht ik’",
+    "normalized": "leuntje zoekt namen bij oude zeeuwse portretten op facebook dan maar dacht ik",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbzF6a2o3Z1FGYWI0Um93T25ocmZVZFd4WFdOWWJ1NUw0cmlxV3lsNkkxVE12M0d5b3R3YW5tREdiNEtYVnZOMHI3OGQzRnp0bS1jb0hyREY3NlBUejFpLUkzMlFKRU9UVklQMmNPbDlzTE43UnY0ekQwMDZaRWNmRjFJTHF1djlkeTN6M3dhS2NwMUZBQlczeFlpU3RtenFVRVhlOVBKUzJBOVlSYm9QVVI1RQ?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-31T14:00:24.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2135,15 +2153,6 @@
     "foto": ""
    },
    {
-    "titel": "Brand in Arnemuiden - 112Meldkamer.nl",
-    "normalized": "brand in arnemuiden 112meldkamer nl",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wbkpRaEIyazNWLTR5cXVMc21nTWU1OTY4QzVVSEVsWmJubkhka256R24tcXlIaFRLcEtMSXg5bjhPNnNLOXJIcTRnSDQ3X2tsYUgtUC1UTVVwSjdfWEdFaEdtRDNoZmswR0JzWXRB?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T09:46:35.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
     "titel": "Last onder dwangsom na vondst 130 kilo illegaal vuurwerk",
     "normalized": "last onder dwangsom na vondst 130 kilo illegaal vuurwerk",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTZ5MlRkTkxUMEhqRmdOX2lrbzJrRWZnTXF0UkxYQ1BxQ0kzdFM3UU1OMGdVekI1MGhGclRHS3ZtSnp0aTU5SFd6cEthR091THFMclFjTlVOUEdBSzM1eE1oMmZlWDRvM21yUG9UelpVM19HSmNCTmZPYjhpUU0yZUZfN292UnozT2VQbm9uc2l4YXNmM2J0a3J4dw?oc=5",
@@ -2169,18 +2178,18 @@
     "datum": "2026-12-31T06:30:05.000Z",
     "bron": "Google Nieuws",
     "foto": ""
-   },
-   {
-    "titel": "Dit gebeurde er in Zeeland het afgelopen jaar",
-    "normalized": "dit gebeurde er in zeeland het afgelopen jaar",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81S1lHM3pZUW9HWnRQcmhEVll6YmFKVG9icTBhTkx0c1R6SU5na1Q4cDNkdHR1SXpCQ0YzUWVwMW1IUndUNnRaSE1XX1d4YW5qWUZsQVpXQjAyUHl4eE1wSGtrTHV5MnpMbHNaYWpuRFZrRTk3?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-31T05:00:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
    }
   ],
   "brabant": [
+   {
+    "titel": "Auto eindigt ondersteboven na botsing tegen lantaarnpaal in Roosendaal",
+    "normalized": "auto eindigt ondersteboven na botsing tegen lantaarnpaal in roosendaal",
+    "link": "https://www.omroepbrabant.nl/nieuws/6041790/auto-eindigt-ondersteboven-na-botsing-tegen-lantaarnpaal-in-roosendaal",
+    "samenvatting": "Een auto is tijdens de oudejaarsnacht gecrasht op de Nelson Mandelaweg in Roosendaal. De bestuurder botste met de auto op een lantaarnpaal. De auto eindigde ondersteboven, om de lantaarnpaal heen gevouwen.&nbsp; &#xD;&#xA; De bestuurder kon zelf uit de auto komen, maar is wel voor verdere behandelin",
+    "datum": "2027-01-01T01:46:15.000Z",
+    "bron": "Omroep Brabant",
+    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzc3NTAtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz0xazluQmZ5a0I5U3BReWVYR25Fd0llUmhEWUV1RjhHdWlReVpibXRiU0NRJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
+   },
    {
     "titel": "Brand in rieten dak van huis in Wijk en Aalburg, bewoners op vakantie",
     "normalized": "brand in rieten dak van huis in wijk en aalburg bewoners op vakantie",
@@ -2351,15 +2360,6 @@
     "datum": "2026-12-31T12:37:00.000Z",
     "bron": "Omroep Brabant",
     "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.55/cmV2aXNpb25zLzUwMzcwNzktMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1GN0luJTJCdzhzYjJqc1lRejElMkZmVWR2Y1d4UmRjakRUeXdaYVRXMVpyVXozUSUzRCZzcD1yJnNwcj1odHRwcyZzcj1iJnN0PTIwMjUtMDEtMDFUMTAlM0E0MCUzQTAwWiZzdj0yMDI2LTEyLTA2"
-   },
-   {
-    "titel": "Vroege uitschakeling heeft grote gevolgen voor Van Gerwen: &#39;Geen vakantie&#39;",
-    "normalized": "vroege uitschakeling heeft grote gevolgen voor van gerwen 39 geen vakantie 39",
-    "link": "https://www.omroepbrabant.nl/nieuws/6041581/vroege-uitschakeling-heeft-grote-gevolgen-voor-van-gerwen-geen-vakantie",
-    "samenvatting": "Een teleurstellend WK voor de Brabantse darters in Londen, dat is de simpele conclusie die je kunt trekken. Alle vijf vlogen ze er vroeg uit, terwijl Gian van Veen en Michael van Gerwen tot de favorieten behoorden. Vooral voor die laatste heeft de vroege uitschakeling grote gevolgen, vertelt Damian ",
-    "datum": "2026-12-31T12:00:00.000Z",
-    "bron": "Omroep Brabant",
-    "foto": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzQ5OTY2MzgtMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1XMmpaYnNPelk3VTFGUGVXZ3N4JTJCREh3dEFIbndjJTJCMmhIJTJGM3U5aEJFVGcwJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY="
    },
    {
     "titel": "Eindejaarsshows niet afgelast ondanks onstuimig weer",
@@ -2627,7 +2627,7 @@
    {
     "titel": "Openbare vuilnisbakken in Borsele gaan tijdelijk dicht rond jaarwisseling",
     "normalized": "openbare vuilnisbakken in borsele gaan tijdelijk dicht rond jaarwisseling",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0JnejNjVjYxQVVRczZzVU5qTEZqVkM2T01DZlJldVpYUXUwUi1YN2l3TDB6ZWEzNTlqY0JydTAwUVNDb3B6eTh6NTVoQkVqY1FaRDl6SmVqZ3hsMXJfc1VSZVdNa2lNSC1KZ19YendGREs0Tnh5OEVFbG14dDI4bmpyMmYyX0RwekNjMFVZMzBTVjVUQ0hHMTlVSnVWS1pSa2ZrNHhpZUVCQ1RERjl3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXVuQ2xuU3RicU5kU2thZ1NyS0FWcjBxbHo5NGV4bkpTUWJvOE9BQ2xrdVlnVGpOYzVINGdwWUxqMDVDQ3l1bC1SdUxYNVBucE9GR3RCUjJtdTZ6RHlkNVYwUUY2T2lyUkZqUXgwNTE4b0M4OTRIMnQxUzljNzRIRVVWZjQtTV9ObF9aVzN3REd5QXMtUXdVNEZ6QXR2ZlZTOG5PTk5KMlVEenRRb2c?oc=5",
     "samenvatting": "",
     "datum": "2026-12-22T13:35:24.000Z",
     "bron": "Google Nieuws",
@@ -2953,6 +2953,15 @@
   ],
   "roosendaal": [
    {
+    "titel": "Auto eindigt ondersteboven na botsing tegen lantaarnpaal in Roosendaal",
+    "normalized": "auto eindigt ondersteboven na botsing tegen lantaarnpaal in roosendaal",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMndkR1FIWkJGT1RPWmk1NGdSSGpVRVpzdmhINERJcVhPc3VPTGxfdElPaUl1Tk1UQ3ZKLXAtcDE1UXp4SldiR0Eydl93cW5Cd0VOanBXSW5qNmhMUXlMeW9pWE1HZUtwSnJwT0dfcmpVYmdTcGNPVGkzbUlNa2V6d3NwU0QyVkxudzNzcmpYZWcyS1IxQklLTEdCRk1kb2IxOV9MOFBWQ1ZWanNDc3k2c0IydVE?oc=5",
+    "samenvatting": "",
+    "datum": "2027-01-01T01:46:15.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
     "titel": "Auto crasht na botsing op boom in Roosendaal",
     "normalized": "auto crasht na botsing op boom in roosendaal",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ0JSMVVWaVNLUW16Vzk5NmlNOW5lcm1QZm9jeGphZWVZWDlaRGFOM1AwaEc3Y1F3M3lBczdCMkVweUR0LWNXR3I2d2hFQlJYdXBENnp3T2RTVnNmZ0V2Vlc2R0pFVDdfYXpZbHcxVUJndzBCSDFvQWV3Yy1DSklHajE4Q3ljUDU4TXNSMHpNU2tzUQ?oc=5",
@@ -3018,7 +3027,7 @@
    {
     "titel": "Bevraging bij 688 Essenaren: grote tevredenheid over woongemeente, maar verkeersveiligheid verdient meer aandacht",
     "normalized": "bevraging bij 688 essenaren grote tevredenheid over woongemeente maar verkeersveiligheid verdient meer aandacht",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN2R4cWtJeEJlT0dGNmRPTEFqTm8wN0xXM0pnN3YtTl9mSUlwRnowY2FfMlpBdlZwWWFRaHlOdlZjS2RBS1Q1R2xTZEZFYTd4OGlUQVVNTnhONzkyMVN4bk1jTEtZZFl0cXV6dUV4ZGliV2tYbDhwY3lESTBwVUY3bVlqdE43U0dvRVZpVno1ZHJ6ODU2bUhVYkRGRUc1d1RwWnluUkF6X19oSVg0MFRDY2NWVUxqdnREOWNuMGNUNzlTUHh2Zlc1eWozc0VNSkotYkpUakI1OWVDQVhodnFNbWtVMzE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSVhHdGQyM2R3T3BOR1l6WmNCeEtLYVloV3VtVkdaTFZtZ0d0RTN3S2pSckl3ZFUzTXg5eUFmNFdLWHhkd1hNT3QxbjRyeHcwN1NvZEF1R3BZZ2E5aG56eXZTLW41QjRfYTZ3ZnNzMW4wUjJuZ1B3UkxpRVQzZFlYN0YxeHVTVnUyc1lHRk1mMEpvcnQ5cmh3Y19laElTWTl4Y0tMMHFVLVcwUnBWRk1OUlV4R056Q3JNU09Rd3hXU1hpWWZxVXhWaXJKcFQxOUxJSzk2NFc0RnJfajA2bFRnelpRcXBpNkZYRWVCcg?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T13:57:00.000Z",
     "bron": "Google Nieuws",
@@ -3210,15 +3219,6 @@
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMTRwOFFnZlUyYmR2bmxwLWE1M1FaWnN2ZWwzNHozbUUybkFzYXREdTc5TjBYUV9SbkFGU2ZoeUctOVl3OE5DTmpmcmFUVjNJR2xjYkhQenc3MWpndkFaR0kwWWREVzlXVXFXd1NZT0lONXFjMjB4VzMtQ2Y0VGZuelgyMmt1NVFZOE1KOGR4Mko5SjVlTVNpVFBVN2pHdS0yLUkwczdnV2ZIRU1fcWRFX3lucTFfNDNJRXNfQmpGcVZrQUgtOWpGT2lEZklZdzZuRXVOdURBZW42MTBOaWNYYTVBX0FjODctd210Q0Q3YkZxN00?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T16:04:20.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Mervo Sport sluit na vijftig jaar, maar is níet failliet: dit is de reden",
-    "normalized": "mervo sport sluit na vijftig jaar maar is niet failliet dit is de reden",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcjc4SHc3TzY1VTExaFdScGJUZW1WVHBwTWwxOHE1MnY5cGFYOV9rdnE0XzRrM09OeDVnZ3V3ZG9IdEtqT0lTTjFKOXVGTnQ5SmRXLWJ6X0RpbXRhaXg3NS00MnNwMzIxUzdpUG51cE9QQkhqVzZibERiTXdFUU9EbDZRRDZPblFJOFFOVHBObndMZHB5X3JSd1NnejZ5QW56TjlOLXJEMDZkc1hrb3NlTVNGZWc1Z2M?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-29T16:04:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
