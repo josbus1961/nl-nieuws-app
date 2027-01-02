@@ -1,8 +1,17 @@
 {
- "gegenereerd": "2027-01-02T04:05:12.929Z",
+ "gegenereerd": "2027-01-02T04:30:33.901Z",
  "bron": "diverse (NOS, NU.nl, RTL Nieuws, Omroep Brabant, Google Nieuws)",
  "feeds": {
   "algemeen": [
+   {
+    "titel": "Eerste beelden van aanvallen op VS en Israël op Iran",
+    "normalized": "eerste beelden van aanvallen op vs en israel op iran",
+    "link": "https://www.rtl.nl/nieuws/buitenland/video/c7435481-31f7-41de-91e4-efb6c4ba8aaf/eerste-beelden-van-aanvallen-op-vs-en",
+    "samenvatting": "Ooggetuigen in de Iraanse steden Mashad en Teheran filmen de aanvallen van de VS en Israël op het land. De Amerikaanse president Trump meldt dat de VS Iran hebben aangevallen met raketten, vliegtuigen en drones.",
+    "datum": "2027-01-02T04:04:56.000Z",
+    "bron": "RTL Nieuws",
+    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=c7435481-31f7-41de-91e4-efb6c4ba8aaf"
+   },
    {
     "titel": "Erik Mouthaan over aanvallen op Iran: 'Trump wil laten zien dat hij de baas is'",
     "normalized": "erik mouthaan over aanvallen op iran trump wil laten zien dat hij de baas is",
@@ -43,10 +52,10 @@
     "titel": "VS en Israël vallen opnieuw Iran aan, explosies gehoord in hele land",
     "normalized": "vs en israel vallen opnieuw iran aan explosies gehoord in hele land",
     "link": "https://www.nu.nl/midden-oostenconflict/6421586/vs-en-israel-vallen-opnieuw-iran-aan-explosies-gehoord-in-hele-land.html",
-    "samenvatting": "De Verenigde Staten en Israël hebben in de nacht van vrijdag op zaterdag opnieuw aanvallen uitgevoerd op Iran. Iraanse staatsmedia melden een reeks explosies in het hele land, waaronder in de hoofdstad Teheran.",
+    "samenvatting": "De Verenigde Staten en Israël hebben in de nacht van vrijdag op zaterdag opnieuw aanvallen uitgevoerd op Iran. Iraanse staatsmedia melden een reeks explosies in het hele land. Iran zegt \"vernietigend en beslissend\" te reageren.",
     "datum": "2027-01-01T23:40:48.000Z",
     "bron": "NU.nl",
-    "foto": "https://images.nu.nl/m/dgsxptdalh2t_sqr256/636/6/3814/3814/vs-en-israel-vallen-opnieuw-iran-aan-explosies-gehoord-in-hele-land.jpg"
+    "foto": "https://images.nu.nl/m/9xix09fa7dfp_sqr256/666/1087/2913/2913/vs-en-israel-vallen-opnieuw-iran-aan-explosies-gehoord-in-hele-land.jpg"
    },
    {
     "titel": "VS en Israël vallen Iran aan, Israëliërs gewaarschuwd voor raketaanvallen",
@@ -263,15 +272,6 @@
     "datum": "2027-01-01T20:03:06.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/kd4x0twaajod_sqr256/0/0/2161/2161/gevangenisstraf-brendan-dassey-van-making-a-murderer-met-twaalf-jaar-verlaagd.jpg"
-   },
-   {
-    "titel": "Ook Ruben houdt zich niet langer aan het pact in GTST: waarheid over dood Bruno komt dichterbij",
-    "normalized": "ook ruben houdt zich niet langer aan het pact in gtst waarheid over dood bruno komt dichterbij",
-    "link": "https://www.rtl.nl/boulevard/video/f1a388a3-5b2a-4abd-b142-6c008f547cce/julian-en-ruben-lijken-zich-te-keren-tegen",
-    "samenvatting": "Het belooft weer een roerige maand te worden in Meerdijk. In de nieuwe maandtrailer van 'Goede Tijden, Slechte Tijden' lijkt Julian schoon schip te willen maken over de dood van Bruno. Daarmee zet hij het pact met Bing, Stefano en Ruben op losse schroeven.",
-    "datum": "2027-01-01T19:58:16.000Z",
-    "bron": "RTL Nieuws",
-    "foto": "https://screenshots.rtl.nl/system/thumb/sz=1600x900/uuid=f1a388a3-5b2a-4abd-b142-6c008f547cce"
    }
   ],
   "binnenland": [
@@ -1005,7 +1005,7 @@
     "titel": "Landelijke pinstoring bij NS-kaartautomaten opgelost",
     "normalized": "landelijke pinstoring bij ns kaartautomaten opgelost",
     "link": "https://www.nu.nl/economie/6421575/landelijke-pinstoring-bij-ns-kaartautomaten-opgelost.html",
-    "samenvatting": "Reizigers in het hele land kunnen weer bij de kaartautomaten van de NS met pin betalen. Vrijdagochtend ontstond er een technische storing bij de leverancier van de automaten, waardoor pinbetalingen onmogelijk waren.",
+    "samenvatting": "Reizigers kunnen bij NS-kaartautomaten in het hele land weer met pin betalen. Door een technische storing bij de leverancier van de automaten was dat vrijdagochtend tijdelijk niet mogelijk.",
     "datum": "2027-01-01T19:41:38.000Z",
     "bron": "NU.nl",
     "foto": "https://images.nu.nl/m/txrxdysao6ng_sqr256/260/0/3999/3999/landelijke-pinstoring-bij-ns-kaartautomaten-opgelost.jpg"
@@ -2456,7 +2456,7 @@
    {
     "titel": "Afgelopen week 18 meldingen van de gemeente over onder meer bouw in Borsele",
     "normalized": "afgelopen week 18 meldingen van de gemeente over onder meer bouw in borsele",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYWNsdnFPZnVIYnB5RktCaEJMQ2tNckdvZ0JQRjRrN3VGNUtJWGs1RkpQUVd3RldnZ0FQRlNNdW0xNUVnMG04c2FXTFN2SURQNklYTlZUeS1jM2pWc1FOMUc0LTUzdnF1RFBRTDhnMzFERl80LTM3OG16X1J3V29FMXNIaHVVWVhwTzBTNlYwM3NlSnNucTZ5STlIREpHWWkxTzlVUThzOXh2UHkyZnNlNA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVnVOR21TQWRROG1pSVpZamMwVDZUZ1YwM2hMWUxudDJpYktDOERJc3d3dXQydC1ZcnVNUTc5YV9heGZPNWdtT1JBNVJfUC1VQnk1WlJpU0RTMFZIaVREc3pGcVlEa05Da3BaYU9zenNGZEZ2dWpRUkNIMWgxenJweXd6TDhGU0Y3Uk9GOThITldqcXNRN0FYNHQ0ZnlYRXB3ZnR4U0QyVFRzRWRDTl9lcjZB?oc=5",
     "samenvatting": "",
     "datum": "2026-12-30T10:04:00.000Z",
     "bron": "Google Nieuws",
@@ -2477,6 +2477,15 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQemtRV09BMHV6UUNjS3NYUTRqZEIxcjZ1YmxmckxSSHVwY3luMlduTEY3V0pBTHd4ZlgwclhBWHAtSUk3WW5HX3BGa0xBT2MzcUVpd04wLWZUbUNoX25sR0lFdjN0ZTk3N1JSWUtuUV9OWmMwU29LRU1BM2gyaHZlMHhjQlBkSzhtbk1qWmlPeGdXZVh2LXpuVmwtcHY4b0U?oc=5",
     "samenvatting": "",
     "datum": "2026-12-29T21:53:59.000Z",
+    "bron": "Google Nieuws",
+    "foto": ""
+   },
+   {
+    "titel": "Van ‘gekkenhuis’ naar wachten op klanten, maar toch gaat het Vuurwerkpaleis door",
+    "normalized": "van gekkenhuis naar wachten op klanten maar toch gaat het vuurwerkpaleis door",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdnVRbGM2Znk2X2JOdjVfaHJVOG43dS1XV0pxcF84M1ZaRERYZlhmWFViQ2cxTzQ2S3k1TkwxYUtOT1kxZHdZbExXQ1RRbVNLTTNoaC1aS1hsTDFpUTIxdzVpdVRKczFxbGMzdnhSMnJiZzJhcllyZlllMHhtbzFmQzkwV2txNVFhaE50anJ5dEdxeGN6TXRqc3dGeERyMzQ0MDE0c0tvRk1MSC00alVOblAyVnk?oc=5",
+    "samenvatting": "",
+    "datum": "2026-12-29T19:00:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    },
@@ -2666,15 +2675,6 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeW5jQ2lfYTJYRUViOE43RWZ5Mk1sVmhKakNuX0FjbjRQTElvUjRmUFhOVzB3dE1Bc292cVpwTng4Y001M21jTWZvSzB4VnQ2cU5kdFhHMFFKVERjUmtnNExvOXdoYmhLUjRoNThfLWNtZ1NFNWlzLWdRdnlLZmxaNnk3czFnZFFUQlMwOU16akpPWTF4UXhLX3YweGk5LXZRRldZQ0dxZ19ES1FHb01raWV3?oc=5",
     "samenvatting": "",
     "datum": "2026-12-17T14:55:00.000Z",
-    "bron": "Google Nieuws",
-    "foto": ""
-   },
-   {
-    "titel": "Feestelijk moment voor nieuwe Nederlanders in Borsele",
-    "normalized": "feestelijk moment voor nieuwe nederlanders in borsele",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWk1Jck4zQzFOYXBNSjd3eTVrUEZtZ0ZiUTZ3NW13WjdFUXhyU2RJeGR2QXFVenBCeXJNWFdQSy15S29aQnhyMVE1SXdZVGNxWm95QTRxQjR2azFlVzh0YmUwQ0Y3bElZOHR3amdLV3g1MnFrY1lNOF9NUi10Z2JwN0JtX1drV0tNR3JpSnJqTzM4dkhtZTVYT1RNX2hDV1dHLTJiT1pIOA?oc=5",
-    "samenvatting": "",
-    "datum": "2026-12-16T09:24:00.000Z",
     "bron": "Google Nieuws",
     "foto": ""
    }
@@ -3009,7 +3009,7 @@
    {
     "titel": "ME en waterwerper ingezet tijdens jaarwisseling in Midden- en West-Brabant: tientallen aanhoudingen",
     "normalized": "me en waterwerper ingezet tijdens jaarwisseling in midden en west brabant tientallen aanhoudingen",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMHowaDFEQk56WmN4Mm9wZG1JazNVcE5SQlB3bmRSd29GcjV6ZmlBZEhjelQ1dFAwdC1ZZE0zazgyN2ZtZl9VeVlsN2VMM2VYX183OF9zX2UxdmdNalVUWk9EbUpLejliQm1pSlo1ZHoyU0dRdEstZnB2NjNLVEljSVhZLUtZdnhtV3NCVUdmNVJoQk1Xc09PWWNnRjdka25YQTg1U3I1d0hVQnFJTGtSQWxGelhwSkdnRTZTUzh5ZFZ6RldUNG1CS0ljbVVRVVp6Tl9mR1lB?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQlV1U1ZIV1BEWU9RZ2xmUXRMOGZIS2pHMU5JanZxZWdMaS1vMXA2YW9rdm1CUEtXZk9SSEZoRUFrbkpnUkNlTVB0ejNyY24xSHpJWEFFRzdtU0ttVkV1NGF0amJ6cEN1ZXFoVXNONFBURWhwVC0wVTlJN1lXMzZwaVpiUGNOQWJTS2o2bmtvMk1Hd19fb0hsNjQtY0s5Vk11QW1OZmxlSmFRZ1F4Rk1mX1dXbmZTQWZMTTdZZUxJN3FWbXVHMGdacTVuUkdUZw?oc=5",
     "samenvatting": "",
     "datum": "2027-01-01T12:26:00.000Z",
     "bron": "Google Nieuws",
@@ -3018,7 +3018,7 @@
    {
     "titel": "Reanimatie in stationshal Roosendaal, traumahelikopter landt op de busbaan",
     "normalized": "reanimatie in stationshal roosendaal traumahelikopter landt op de busbaan",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlZ4RVppa2phM2x6MzNUcnJZNkMyZVdTeGR1T0tBa2ljQjJhblpDeFM3X3BjYU56czB3V21wVUdEc0YzRFdESHZUQUtLTmplLVlpR0JRMHJmX3hGb1FOZnFKdW5iR290eDg1dlpYYnY0RFdidlhKZURBdzE2cThydS15ZjR2MllncGZwMHhQMURHZUx6QkdSR050cC1ya0tiSkNnaXNEZFd6dzBnLW5PRlN3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcUdNbm1UOTJsU0VHNDRRTlRyb2tQbXpkTl94WE5jUWxZeEpwMHdaZjlFWDdTZDAwX3ZQOWZ2Nnc0NHR1bFg0UE5LZi1ZeTF2N2tlS2pubUQyN25ua0stdjNVYnR5emNLNm9YYXQ5RUQ2cFpTLXU3aERORTVENmpMWDBWSVhCMVM1LW5Qd1plQ1FiV2J2Y0FQdE9LSlp1cFBVZWYyd0RTeTlHUnFtQWgyYlF4eHVnZGxnVUtFdkZpTDg4NWtIZ0JfYg?oc=5",
     "samenvatting": "",
     "datum": "2027-01-01T12:05:00.000Z",
     "bron": "Google Nieuws",
@@ -3198,7 +3198,7 @@
    {
     "titel": "Roosendaal blies zijn wielerparel nieuw leven in, nu wil de Draai van de Kaai verder groeien",
     "normalized": "roosendaal blies zijn wielerparel nieuw leven in nu wil de draai van de kaai verder groeien",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeEZGbkFYcE1yY0NEMTFybWJ6TVZhNmVqU09HNldNSFAybl9wWWRyeWVERHBPNG9YWVhOQWJJZ0VUdjR2UjNRalRiVzlkODlGVHBLQUduWmpVNFc4XzFlLUZEQUdJMW52bzFwWFo4R1o1Wm5zaEphem5VMUdwVzN0YWtsdUFyOWJ2OFFiQkgzbXFQZjRRVTBESGk5MW1fWjc4bGt5RkZURTNFQ1MwRWJiRTZWdFE2YTFBM2xyOU9LNjVRY1NzeVE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMThLQzhmdUQ3Q21iamxnOFR6VnpfTFhDc25Oa3F2T3ExZ2YxZlB1OVpONmFnWnRVUUhRTjlaN0x0RVkxSlVhN0V1ZnQ1aC1IdGJUaElCNlZScV84d0hBN3RLY2NKQmV1MHBsOXNrN0xzVW1HeTFnbWZfYVVISWZnSjFkd0xmN2NxWEVRQmswc2QxR3BFbElPTkczbE5EdWFVZTBudTR2TkR5eVYzRTY4UGdPSWtuVEZGNHI5aU9LTE55Nm03M0RHY3lYY09WWEZlR2c?oc=5",
     "samenvatting": "",
     "datum": "2026-12-31T08:45:37.000Z",
     "bron": "Google Nieuws",
